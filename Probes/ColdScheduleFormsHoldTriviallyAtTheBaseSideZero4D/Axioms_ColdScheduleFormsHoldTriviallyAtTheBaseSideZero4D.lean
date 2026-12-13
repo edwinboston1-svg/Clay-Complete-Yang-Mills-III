@@ -1,0 +1,5 @@
+import Aperanton.ColdScheduleFormsHoldTriviallyAtTheBaseSideZero4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.ColdScheduleFormsHoldTriviallyAtTheBaseSideZero4D.claim

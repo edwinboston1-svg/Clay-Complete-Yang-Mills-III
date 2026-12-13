@@ -1,0 +1,5 @@
+import Aperanton.PureTwoLoopScheduleViolatesTheStepSandwichOfTheLastColdSchedule4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.PureTwoLoopScheduleViolatesTheStepSandwichOfTheLastColdSchedule4D.claim

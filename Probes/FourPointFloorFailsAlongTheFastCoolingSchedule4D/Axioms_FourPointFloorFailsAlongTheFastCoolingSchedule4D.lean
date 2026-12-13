@@ -1,0 +1,5 @@
+import Aperanton.FourPointFloorFailsAlongTheFastCoolingSchedule4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.FourPointFloorFailsAlongTheFastCoolingSchedule4D.claim

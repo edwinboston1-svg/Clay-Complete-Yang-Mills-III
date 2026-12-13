@@ -17,9 +17,25 @@
   the smaller box is cold, and only to the bar 1 / 45; FROM it, cold boxes at unbounded
   couplings for every compact connected simple Lie group with a cold base window, and for
   SU(2) with the window of the decimation bound; the thick-sheet step above a cold window.
+  Route A is a cold orbit of the explicit two-loop step. The ladder of windows: the step asked
+  from one window of couplings to the next and nowhere between two windows; FROM it, cold boxes
+  at unbounded couplings, with the first window proved for every group and for SU(2). Cold
+  boxes at unbounded couplings give the anchor of Route B at every threshold; FROM them, the
+  sandwich, the four statements and the statement on the tower: the complete theory, for every
+  simply connected group. The lattice half brick by brick, each brick proved for every group.
+  The forms of the premises that are ruled out, by name. The anchor of Route B from root 945's
+  compact window with a free landing: the premise on the gap as two statements, the free landing
+  on a bounded window below the threshold and the sandwich above it.
 -/
 import Aperanton.FinishLineOnEveryReducedFormAtOnceWithTheEntryBoxFromDecimation4D
 import Aperanton.PeriodicTwistWalshAndThickVortexStiffness4D
+import Aperanton.AnchorRefutesTheUnreachedThresholdOfTheSandwich4D
+import Aperanton.ThreeFormsOfTheAnchorAreRuledOut4D
+import Aperanton.FirstStatementExactForm4D
+import Aperanton.PureTwoLoopScheduleViolatesTheStepSandwichOfTheLastColdSchedule4D
+import Aperanton.FourPointFloorFailsAtTheHaarSchedule4D
+import Aperanton.ColdScheduleFormsHoldTriviallyAtTheBaseSideZero4D
+import Aperanton.FourPointFloorFailsAlongTheFastCoolingSchedule4D
 
 set_option linter.style.header false
 
@@ -60,17 +76,49 @@ centre twists and the twisted partition functions `Zt`.
   `su2_unboundedCold_of_coldWindowStep`, `SU2ThickSheetColdStep`,
   `su2_coldWindowStep_of_thickSheetColdStep`, `SU2ColdWindowRoute`,
   `su2_coldSequence_of_coldWindowRoute`, `su2_groundedTheory_of_coldWindowRoute`.
+* Piece 14, Route A is a cold orbit: `matchingRoute_iff_cold_orbit`.
+* Piece 15, the ladder of windows: `unboundedCold_of_windowLadder`,
+  `everyGroup_unboundedCold_of_windowLadder`, `su2_unboundedCold_of_windowLadder`.
+* Piece 16, the anchor from cold boxes at unbounded couplings:
+  `sandwichRoute_of_unboundedCold`, `coldSequence_of_unboundedCold_and_sandwich`,
+  `groundedTheory_of_unboundedCold_and_sandwich`,
+  `completeTheory_of_unboundedCold_and_sandwich`,
+  `everyGroup_completeTheory_of_windowLadder`, `su2_completeTheory_of_coldWindowRoute`.
+* Piece 17, the lattice half brick by brick: `brick1_defect_zero_and_nonneg`,
+  `brick2_doubling`, `brick3_entrance`, `brick4_lastCold`, `brick5_gap_along_lastCold`,
+  `brick6_limit_of_lastCold`, `crossing_iff_lastCold_tendsto`.
+* Piece 18, the forms that are ruled out: `anchor_refutes_unreached_threshold`,
+  `sandwich_exact_form`, `bounded_sides_are_hot_beyond`, `half_side_is_hot_at_next_lastCold`,
+  `pureTwoLoopSchedule_violates_stepSandwich`, `fourPointFloor_fails_at_haar_schedule`,
+  `fourPointFloor_fails_along_fastCooling`, `coldSchedule_exists_at_base_zero`,
+  `continuumScheduleBundle_isEmpty`.
+* Piece 19, the anchor from a compact window with a free landing:
+  `sandwichRoute_of_compactWindow_coldGain`, `everyGroup_coldCoupling_of_entrance`,
+  `everyGroup_groundedTheory_of_compactWindow_coldGain`,
+  `everyGroup_completeTheory_of_compactWindow_coldGain`.
 
 ## The premises
-Every premise of a statement of this module is written in that statement: the route, the four
-statements on the fields, the statement on the tower. No statement of this module derives one
-of them for Wilson's weight.
+A statement of this module that concludes a theory takes three premises, each written in the
+statement: the premise on the gap (a route; or cold boxes at unbounded couplings with the
+sandwich; or the free landing on a compact window with the sandwich), the four statements on
+the fields, the statement on the tower. A term of each of
+the three, for one simply connected group with a faithful carrier, one length `ℓ_conf > 0` and
+base sides that are not zero, makes `completeTheory_of_either_route` the complete theory of
+that group. The statements of Piece 12 marked "with no premise" and the bricks of Piece 17
+are proved with no premise; the doubling law among the bricks is asked of a cold box. In
+Piece 15 the first window of the ladder is proved, and the step from each window to the next
+is the premise.
 
 ## The domain
 Pieces 2 to 8: compact connected simple Lie groups with a faithful carrier; Piece 8 asks the
 group to be simply connected. Pieces 9 to 11: SU(2). Piece 12: the domains of root 1260.
 Piece 13: compact connected simple Lie groups for `unboundedCold_of_coldWindowStep`, SU(2)
-for the rest.
+for the rest. Piece 14: every faithful carrier. Piece 15: compact connected simple Lie groups,
+and SU(2) for its last statement. Piece 16: compact connected simple Lie groups with a
+faithful carrier, simply connected for the complete theory, and SU(2) for its last statement.
+Piece 17: compact connected simple Lie groups. Piece 18: the domains of the roots named.
+Piece 19: compact connected simple Lie groups with a faithful carrier, simply connected for
+the complete theory.
 -/
 
 set_option autoImplicit false
@@ -793,6 +841,657 @@ theorem su2_groundedTheory_of_coldWindowRoute {ℓ_conf : ℝ} (hℓ : 0 < ℓ_c
     su2_carrier_faithful hℓ (hseq hroute) hS3 hS4 hS5 hS6
 
 end ColdWindow
+
+/-! ## Piece 14. Route A is a cold orbit
+
+The losses of Route A carry no content of their own. The matching with losses of bounded
+partial sums holds exactly when every box along the orbit of the explicit two-loop step is
+cold. -/
+
+/-- **PIECE 14 (`matchingRoute_iff_cold_orbit`).** ROUTE A IS A COLD ORBIT. For a faithful
+    carrier and a base side `M`: Route A holds if and only if some coupling `x₀ > 0` has every
+    box of its orbit under the explicit two-loop step cold, the box of the side `2 ^ k M` at
+    the `k`-th point of the orbit. From a cold orbit the margin is `1 / 80` minus the defect
+    of the first box, and the loss of a step is the rise of the defect over that step. -/
+theorem matchingRoute_iff_cold_orbit
+    {G : Type*} [Group G] [TopologicalSpace G] [IsTopologicalGroup G]
+    [CompactSpace G] [T2Space G] [SecondCountableTopology G]
+    [MeasurableSpace G] [BorelSpace G] {d : ℕ}
+    (F : FaithfulGaugeCarrier G d) (M : ℕ) :
+    MatchingRoute F M ↔
+      ∃ x₀ : ℝ, 0 < x₀ ∧ ∀ k : ℕ,
+        swapDefect4D G F.wilsonPlaq ((carrierTwoLoopStep F)^[k] x₀)
+          (dyadicConfBase M k) ≤ 1 / 80 := by
+  constructor
+  · rintro ⟨x₀, Δ, δ, hx₀, hsum, hentry, hmatch⟩
+    have hk : ∀ k : ℕ,
+        swapDefect4D G F.wilsonPlaq ((carrierTwoLoopStep F)^[k] x₀) (dyadicConfBase M k) ≤
+          swapDefect4D G F.wilsonPlaq x₀ (dyadicConfBase M 0) +
+            ∑ j ∈ Finset.range k, δ j := by
+      intro k
+      induction k with
+      | zero => simp
+      | succ m ih =>
+        rw [Finset.sum_range_succ]
+        linarith [hmatch m]
+    exact ⟨x₀, hx₀, fun k ↦ by linarith [hk k, hsum k, hentry]⟩
+  · rintro ⟨x₀, hx₀, hcold⟩
+    have hsum : ∀ k : ℕ,
+        ∑ j ∈ Finset.range k,
+            (swapDefect4D G F.wilsonPlaq ((carrierTwoLoopStep F)^[j + 1] x₀)
+                (dyadicConfBase M (j + 1)) -
+              swapDefect4D G F.wilsonPlaq ((carrierTwoLoopStep F)^[j] x₀)
+                (dyadicConfBase M j)) ≤
+          1 / 80 - swapDefect4D G F.wilsonPlaq x₀ (dyadicConfBase M 0) := by
+      intro k
+      rw [Finset.sum_range_sub (fun j ↦ swapDefect4D G F.wilsonPlaq
+        ((carrierTwoLoopStep F)^[j] x₀) (dyadicConfBase M j)) k]
+      have h := hcold k
+      simp only [Function.iterate_zero, id_eq]
+      linarith
+    unfold MatchingRoute
+    exact ⟨x₀, _, _, hx₀, hsum, by linarith, fun k ↦ by linarith⟩
+
+/-! ## Piece 15. The ladder of windows
+
+The cold-window step of Piece 13 is asked at every coupling above the base window, so it is
+false for a group that has one coupling at which the enlarged box is above `1 / 45` while the
+smaller box is cold on the window below. The ladder of windows asks the step from one window
+of couplings to the next: a box that is cold on the `n`-th window gives the enlarged box at
+most `1 / 45` on the window after it. It asks nothing between two windows, so such a coupling
+can be left between two windows. -/
+
+section WindowLadder
+
+open Aperanton.UnboundedCold
+open Aperanton.SwapDefectEnlargement Aperanton.OptimalFourDimSymBoxContraction4D
+
+/-- **PIECE 15 (`unboundedCold_of_windowLadder`).** COLD BOXES AT UNBOUNDED COUPLINGS FROM A
+    LADDER OF WINDOWS. For a compact connected simple Lie group: FROM windows `[lo n, hi n]`
+    of couplings, none empty, whose upper ends are unbounded; a side `M₀ > 0` cold on the
+    first window; and, for one blocking ratio `b ≥ 1`, the step from each window to the next
+    (for every side `N ≥ 32 M₀` whose box is cold at every coupling of the `n`-th window, the
+    box of side `b N` is at most `1 / 45` at every coupling of the window after it): cold
+    boxes at unbounded couplings. Nothing is asked at a coupling that lies in no window. -/
+theorem unboundedCold_of_windowLadder
+    {G : Type*} [Group G] [TopologicalSpace G] [IsTopologicalGroup G]
+    [CompactSpace G] [T2Space G] [SecondCountableTopology G]
+    [MeasurableSpace G] [BorelSpace G]
+    (L : IsCompactConnectedSimpleLieGroup G)
+    {M₀ b : ℕ} (hM₀ : 0 < M₀) (hb : 1 ≤ b) (lo hi : ℕ → ℝ)
+    (hne : ∀ n : ℕ, lo n ≤ hi n) (hunb : ∀ B : ℝ, ∃ n : ℕ, B ≤ hi n)
+    (hbase : ∀ γ : ℝ, lo 0 ≤ γ → γ ≤ hi 0 →
+      swapDefect4D G L.carrier.wilsonPlaq γ M₀ ≤ 1 / 80)
+    (hstep : ∀ (n N : ℕ), 32 * M₀ ≤ N →
+      (∀ γ : ℝ, lo n ≤ γ → γ ≤ hi n →
+        swapDefect4D G L.carrier.wilsonPlaq γ N ≤ 1 / 80) →
+      ∀ β : ℝ, lo (n + 1) ≤ β → β ≤ hi (n + 1) →
+        swapDefect4D G L.carrier.wilsonPlaq β (b * N) ≤ 1 / 45) :
+    UnboundedCold (swapDefect4D G L.carrier.wilsonPlaq) := by
+  have h32_pos : 0 < 32 * M₀ := Nat.mul_pos (by decide) hM₀
+  have hind : ∀ (n : ℕ) (β : ℝ), lo n ≤ β → β ≤ hi n →
+      swapDefect4D G L.carrier.wilsonPlaq β (walkSide b M₀ n) ≤ 1 / 80 := by
+    intro n
+    induction n with
+    | zero =>
+      intro β hlo hhi
+      have h700 : swapDefect4D G L.carrier.wilsonPlaq β (32 * M₀) ≤ 1 / 700 :=
+        (carrier_far L.carrier _ hM₀ (hbase β hlo hhi) (le_refl (32 * M₀))).2
+      simp only [walkSide]
+      linarith
+    | succ m ih =>
+      intro β hlo hhi
+      have h45 : swapDefect4D G L.carrier.wilsonPlaq β (b * walkSide b M₀ m) ≤ 1 / 45 :=
+        hstep m (walkSide b M₀ m) (le_walkSide hb M₀ m) ih β hlo hhi
+      have hplaq : L.carrier.wilsonPlaq = charPlaq G L.carrier.rep := rfl
+      rw [hplaq] at h45
+      have h16 := swapDefect4D_sixteen_le_cold_of_le_one_fortyfifth G L.carrier.rep β
+        (b * walkSide b M₀ m) h45
+      simp only [walkSide]
+      rwa [← hplaq] at h16
+  intro B
+  obtain ⟨n, hn⟩ := hunb B
+  exact ⟨hi n, hn, walkSide b M₀ n,
+    lt_of_lt_of_le h32_pos (le_walkSide hb M₀ n), hind n (hi n) (hne n) le_rfl⟩
+
+/-- **PIECE 15 (`everyGroup_unboundedCold_of_windowLadder`).** FOR EVERY COMPACT CONNECTED
+    SIMPLE LIE GROUP THE FIRST WINDOW IS PROVED. With `d` the dimension of the carrier: FROM a
+    ladder of windows whose first window lies in `[0, 1 / (24 d)]` and the step from each
+    window to the next on the sides `N ≥ 32 · 13728`: cold boxes at unbounded couplings. The
+    first window is cold at the side `13728` by the entry box of Piece 12. -/
+theorem everyGroup_unboundedCold_of_windowLadder
+    {G : Type*} [Group G] [TopologicalSpace G] [IsTopologicalGroup G]
+    [CompactSpace G] [T2Space G] [SecondCountableTopology G]
+    [MeasurableSpace G] [BorelSpace G]
+    (L : IsCompactConnectedSimpleLieGroup G)
+    {b : ℕ} (hb : 1 ≤ b) (lo hi : ℕ → ℝ)
+    (hne : ∀ n : ℕ, lo n ≤ hi n) (hunb : ∀ B : ℝ, ∃ n : ℕ, B ≤ hi n)
+    (hlo : 0 ≤ lo 0) (hhi : hi 0 ≤ 1 / (24 * (L.repDim : ℝ)))
+    (hstep : ∀ (n N : ℕ), 32 * 13728 ≤ N →
+      (∀ γ : ℝ, lo n ≤ γ → γ ≤ hi n →
+        swapDefect4D G L.carrier.wilsonPlaq γ N ≤ 1 / 80) →
+      ∀ β : ℝ, lo (n + 1) ≤ β → β ≤ hi (n + 1) →
+        swapDefect4D G L.carrier.wilsonPlaq β (b * N) ≤ 1 / 45) :
+    UnboundedCold (swapDefect4D G L.carrier.wilsonPlaq) := by
+  refine unboundedCold_of_windowLadder L (M₀ := 13728) (by norm_num) hb lo hi hne hunb
+    (fun γ h1 h2 ↦ ?_) hstep
+  have h := simple_entry_box_of_oneLink L (le_trans hlo h1) (le_trans h2 hhi) (le_refl 13728)
+  linarith
+
+/-- **PIECE 15 (`su2_unboundedCold_of_windowLadder`).** FOR SU(2) THE FIRST WINDOW IS THE
+    WINDOW OF THE DECIMATION BOUND. There is a side `M₀ > 0` such that, for every blocking
+    ratio `b ≥ 1`, a ladder of windows whose first window lies in `[0, 241 / 2000]` and the
+    step from each window to the next on the sides `N ≥ 32 M₀` give cold boxes at unbounded
+    couplings. -/
+theorem su2_unboundedCold_of_windowLadder :
+    ∃ M₀ : ℕ, 0 < M₀ ∧ ∀ {b : ℕ}, 1 ≤ b → ∀ (lo hi : ℕ → ℝ),
+      (∀ n : ℕ, lo n ≤ hi n) → (∀ B : ℝ, ∃ n : ℕ, B ≤ hi n) →
+      0 ≤ lo 0 → hi 0 ≤ 241 / 2000 →
+      (∀ (n N : ℕ), 32 * M₀ ≤ N →
+        (∀ γ : ℝ, lo n ≤ γ → γ ≤ hi n →
+          swapDefect4D SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq γ N ≤
+            1 / 80) →
+        ∀ β : ℝ, lo (n + 1) ≤ β → β ≤ hi (n + 1) →
+          swapDefect4D SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq β
+            (b * N) ≤ 1 / 45) →
+      UnboundedCold
+        (swapDefect4D SU2Group su2IsCompactConnectedSimpleLieGroup.carrier.wilsonPlaq) := by
+  obtain ⟨N₁, hN₁⟩ := Aperanton.PerfectCoverDecimation4D.su2_cold_window_le_241
+  have hM : 0 < max N₁ 1 := lt_of_lt_of_le one_pos (le_max_right _ _)
+  refine ⟨max N₁ 1, hM, ?_⟩
+  intro b hb lo hi hne hunb hlo hhi hstep
+  refine unboundedCold_of_windowLadder su2IsCompactConnectedSimpleLieGroup
+    (M₀ := max N₁ 1) (b := b) hM hb lo hi hne hunb ?_ hstep
+  intro γ h1 h2
+  exact hN₁ (max N₁ 1) (le_max_left _ _) γ (le_trans hlo h1) (le_trans h2 hhi)
+
+end WindowLadder
+
+/-! ## Piece 16. The anchor is given by cold boxes at unbounded couplings
+
+Route B asks an anchor: one coupling of the last cold schedule at or above the threshold. Cold
+boxes at unbounded couplings give it at every threshold, because the last cold schedule of the
+base side `1` then tends to infinity. So Route B follows from three things: cold boxes at
+unbounded couplings (from the cold-window step, from a ladder of windows, or from any other
+statement that gives them), the two size conditions on one threshold, and the sandwich above
+it. -/
+
+section AnchorFromUnboundedCold
+
+open Aperanton.UnboundedCold
+
+/-- **PIECE 16 (`sandwichRoute_of_unboundedCold`).** ROUTE B FROM COLD BOXES AT UNBOUNDED
+    COUPLINGS. For a compact connected simple Lie group and a faithful carrier: FROM cold boxes
+    at unbounded couplings, the two size conditions on a threshold `β_uv` and the sandwich by
+    cold tilts above it: Route B on the base side `1`. No anchor is asked. -/
+theorem sandwichRoute_of_unboundedCold
+    {G : Type*} [Group G] [TopologicalSpace G] [IsTopologicalGroup G]
+    [CompactSpace G] [T2Space G] [SecondCountableTopology G]
+    [MeasurableSpace G] [BorelSpace G]
+    (L : IsCompactConnectedSimpleLieGroup G) {d : ℕ} (F : FaithfulGaugeCarrier G d)
+    (hU : UnboundedCold (swapDefect4D G L.carrier.wilsonPlaq)) {β_uv C_rem : ℝ}
+    (hc1 : faithfulOneLoopSlope F ≤ β_uv)
+    (hrem : C_rem ≤ (1 / 2 : ℝ) * (faithfulOneLoopSlope F * Real.log 2) * β_uv ^ (2 : ℕ))
+    (hsand : UVColdTiltTwoLoopSandwichAboveHyp L F β_uv C_rem) :
+    SandwichRoute L F 1 := by
+  have htop := (unboundedCold_iff_tendsto_dyadicLastColdSchedule G L (M₀ := 1) one_pos).mp hU
+  obtain ⟨m_anchor, hm⟩ := (htop.eventually_ge_atTop β_uv).exists
+  unfold SandwichRoute
+  exact ⟨β_uv, C_rem, m_anchor, hm, hc1, hrem, hsand⟩
+
+/-- **PIECE 16 (`coldSequence_of_unboundedCold_and_sandwich`).** THE HINGE FROM COLD BOXES AT
+    UNBOUNDED COUPLINGS AND THE SANDWICH: a cold sequence with summable two-loop steps on the
+    base side `1`. -/
+theorem coldSequence_of_unboundedCold_and_sandwich
+    {G : Type*} [Group G] [TopologicalSpace G] [IsTopologicalGroup G]
+    [CompactSpace G] [T2Space G] [SecondCountableTopology G]
+    [MeasurableSpace G] [BorelSpace G]
+    (L : IsCompactConnectedSimpleLieGroup G) {d : ℕ} (F : FaithfulGaugeCarrier G d)
+    (hplaq : F.wilsonPlaq = L.carrier.wilsonPlaq)
+    (hU : UnboundedCold (swapDefect4D G L.carrier.wilsonPlaq)) {β_uv C_rem : ℝ}
+    (hc1 : faithfulOneLoopSlope F ≤ β_uv)
+    (hrem : C_rem ≤ (1 / 2 : ℝ) * (faithfulOneLoopSlope F * Real.log 2) * β_uv ^ (2 : ℕ))
+    (hsand : UVColdTiltTwoLoopSandwichAboveHyp L F β_uv C_rem) :
+    ColdSequenceWithSummableTwoLoopSteps F 1 :=
+  coldSequence_of_sandwichRoute L F hplaq (sandwichRoute_of_unboundedCold L F hU hc1 hrem hsand)
+
+/-- **PIECE 16 (`groundedTheory_of_unboundedCold_and_sandwich`).** THE GROUNDED THEORY WITH
+    THE GAP FROM COLD BOXES AT UNBOUNDED COUPLINGS. For a compact connected simple Lie group
+    whose carrier is faithful: FROM cold boxes at unbounded couplings, the two size conditions
+    on a threshold, the sandwich above it and the four statements on the fields: a grounded
+    theory whose gap is `log (20 / 17) / ℓ_conf`. -/
+theorem groundedTheory_of_unboundedCold_and_sandwich
+    {G : Type} [Group G] [TopologicalSpace G] [IsTopologicalGroup G]
+    [CompactSpace G] [T2Space G] [SecondCountableTopology G]
+    [MeasurableSpace G] [BorelSpace G]
+    (L : IsCompactConnectedSimpleLieGroup G)
+    (hfaith : Function.Injective L.carrier.rep.ρ)
+    {ℓ_conf : ℝ} (hℓ : 0 < ℓ_conf)
+    (hU : UnboundedCold (swapDefect4D G L.carrier.wilsonPlaq)) {β_uv C_rem : ℝ}
+    (hc1 : faithfulOneLoopSlope (FaithfulGaugeCarrier.ofSimpleLieGroup L hfaith) ≤ β_uv)
+    (hrem : C_rem ≤ (1 / 2 : ℝ) *
+      (faithfulOneLoopSlope (FaithfulGaugeCarrier.ofSimpleLieGroup L hfaith) * Real.log 2) *
+        β_uv ^ (2 : ℕ))
+    (hsand : UVColdTiltTwoLoopSandwichAboveHyp L
+      (FaithfulGaugeCarrier.ofSimpleLieGroup L hfaith) β_uv C_rem)
+    (hfields : FieldStatements L hfaith ℓ_conf) :
+    ∃ T : GroundedYangMills4D G L, T.Δ = Real.log (20 / 17) / ℓ_conf := by
+  have hseq := coldSequence_of_unboundedCold_and_sandwich L
+    (FaithfulGaugeCarrier.ofSimpleLieGroup L hfaith) rfl hU hc1 hrem hsand
+  obtain ⟨hS3, hS4, hS5, hS6⟩ := hfields
+  exact groundedGap_of_coldSequence_and_reduced_forms L hfaith hℓ hseq hS3 hS4 hS5 hS6
+
+/-- **PIECE 16 (`completeTheory_of_unboundedCold_and_sandwich`).** THE COMPLETE THEORY FROM
+    COLD BOXES AT UNBOUNDED COUPLINGS. For a simply connected compact connected simple Lie
+    group whose carrier is faithful: FROM cold boxes at unbounded couplings, the two size
+    conditions on a threshold, the sandwich above it, the four statements on the fields and
+    the statement on the tower: the grounded theory, the complete theory and the complete
+    theory of a faithful carrier. -/
+theorem completeTheory_of_unboundedCold_and_sandwich
+    {G : Type} [Group G] [TopologicalSpace G] [IsTopologicalGroup G]
+    [CompactSpace G] [T2Space G] [SecondCountableTopology G]
+    [MeasurableSpace G] [BorelSpace G] [SimplyConnectedSpace G]
+    (L : IsCompactConnectedSimpleLieGroup G)
+    (hfaith : Function.Injective L.carrier.rep.ρ)
+    {ℓ_conf : ℝ} (hℓ : 0 < ℓ_conf)
+    (hU : UnboundedCold (swapDefect4D G L.carrier.wilsonPlaq)) {β_uv C_rem : ℝ}
+    (hc1 : faithfulOneLoopSlope (FaithfulGaugeCarrier.ofSimpleLieGroup L hfaith) ≤ β_uv)
+    (hrem : C_rem ≤ (1 / 2 : ℝ) *
+      (faithfulOneLoopSlope (FaithfulGaugeCarrier.ofSimpleLieGroup L hfaith) * Real.log 2) *
+        β_uv ^ (2 : ℕ))
+    (hsand : UVColdTiltTwoLoopSandwichAboveHyp L
+      (FaithfulGaugeCarrier.ofSimpleLieGroup L hfaith) β_uv C_rem)
+    (hfields : FieldStatements L hfaith ℓ_conf)
+    (htower : TowerStatement L hfaith ℓ_conf) :
+    Nonempty (GroundedYangMills4D G L) ∧
+    Nonempty (ClayCompleteYangMills4D G L) ∧
+    (∃ d_F : ℕ, ∃ F_faith : FaithfulGaugeCarrier G d_F,
+      Nonempty (ClayCompleteFaithfulYangMills4D G F_faith)) := by
+  have hseq := coldSequence_of_unboundedCold_and_sandwich L
+    (FaithfulGaugeCarrier.ofSimpleLieGroup L hfaith) rfl hU hc1 hrem hsand
+  obtain ⟨hS3, hS4, hS5, hS6⟩ := hfields
+  unfold TowerStatement at htower
+  exact clayComplete4D_of_coldSequence_and_reduced_forms L hfaith hℓ hseq hS3 hS4 hS5 hS6
+    htower
+
+/-- **PIECE 16 (`everyGroup_completeTheory_of_windowLadder`).** THE COMPLETE THEORY OF EVERY
+    GROUP FROM THE LADDER OF WINDOWS. For a simply connected compact connected simple Lie group
+    whose carrier is faithful, with `d` the dimension of the carrier: FROM a ladder of windows
+    whose first window lies in `[0, 1 / (24 d)]`, the step from each window to the next on the
+    sides `N ≥ 32 · 13728`, the two size conditions on a threshold, the sandwich above it, the
+    four statements on the fields and the statement on the tower: the grounded theory, the
+    complete theory and the complete theory of a faithful carrier. The first window is proved;
+    no entry box and no anchor is asked. -/
+theorem everyGroup_completeTheory_of_windowLadder
+    {G : Type} [Group G] [TopologicalSpace G] [IsTopologicalGroup G]
+    [CompactSpace G] [T2Space G] [SecondCountableTopology G]
+    [MeasurableSpace G] [BorelSpace G] [SimplyConnectedSpace G]
+    (L : IsCompactConnectedSimpleLieGroup G)
+    (hfaith : Function.Injective L.carrier.rep.ρ)
+    {ℓ_conf : ℝ} (hℓ : 0 < ℓ_conf)
+    {b : ℕ} (hb : 1 ≤ b) (lo hi : ℕ → ℝ)
+    (hne : ∀ n : ℕ, lo n ≤ hi n) (hunb : ∀ B : ℝ, ∃ n : ℕ, B ≤ hi n)
+    (hlo : 0 ≤ lo 0) (hhi : hi 0 ≤ 1 / (24 * (L.repDim : ℝ)))
+    (hstep : ∀ (n N : ℕ), 32 * 13728 ≤ N →
+      (∀ γ : ℝ, lo n ≤ γ → γ ≤ hi n →
+        swapDefect4D G L.carrier.wilsonPlaq γ N ≤ 1 / 80) →
+      ∀ β : ℝ, lo (n + 1) ≤ β → β ≤ hi (n + 1) →
+        swapDefect4D G L.carrier.wilsonPlaq β (b * N) ≤ 1 / 45)
+    {β_uv C_rem : ℝ}
+    (hc1 : faithfulOneLoopSlope (FaithfulGaugeCarrier.ofSimpleLieGroup L hfaith) ≤ β_uv)
+    (hrem : C_rem ≤ (1 / 2 : ℝ) *
+      (faithfulOneLoopSlope (FaithfulGaugeCarrier.ofSimpleLieGroup L hfaith) * Real.log 2) *
+        β_uv ^ (2 : ℕ))
+    (hsand : UVColdTiltTwoLoopSandwichAboveHyp L
+      (FaithfulGaugeCarrier.ofSimpleLieGroup L hfaith) β_uv C_rem)
+    (hfields : FieldStatements L hfaith ℓ_conf)
+    (htower : TowerStatement L hfaith ℓ_conf) :
+    Nonempty (GroundedYangMills4D G L) ∧
+    Nonempty (ClayCompleteYangMills4D G L) ∧
+    (∃ d_F : ℕ, ∃ F_faith : FaithfulGaugeCarrier G d_F,
+      Nonempty (ClayCompleteFaithfulYangMills4D G F_faith)) :=
+  completeTheory_of_unboundedCold_and_sandwich L hfaith hℓ
+    (everyGroup_unboundedCold_of_windowLadder L hb lo hi hne hunb hlo hhi hstep)
+    hc1 hrem hsand hfields htower
+
+/-- **PIECE 16 (`su2_completeTheory_of_coldWindowRoute`).** THE COMPLETE THEORY OF SU(2) FROM
+    THE COLD-WINDOW STEP. There is a side `M₀ > 0` such that the cold-window step with the
+    sandwich (`SU2ColdWindowRoute M₀`), the four statements on the fields and the statement on
+    the tower give the grounded theory, the complete theory and the complete theory of a
+    faithful carrier of SU(2). -/
+theorem su2_completeTheory_of_coldWindowRoute [SimplyConnectedSpace SU2Group]
+    {ℓ_conf : ℝ} (hℓ : 0 < ℓ_conf) :
+    ∃ M₀ : ℕ, 0 < M₀ ∧
+      (SU2ColdWindowRoute M₀ →
+        FieldStatements su2IsCompactConnectedSimpleLieGroup su2_carrier_faithful ℓ_conf →
+        TowerStatement su2IsCompactConnectedSimpleLieGroup su2_carrier_faithful ℓ_conf →
+        Nonempty (GroundedYangMills4D SU2Group su2IsCompactConnectedSimpleLieGroup) ∧
+        Nonempty (ClayCompleteYangMills4D SU2Group su2IsCompactConnectedSimpleLieGroup) ∧
+        (∃ d_F : ℕ, ∃ F_faith : FaithfulGaugeCarrier SU2Group d_F,
+          Nonempty (ClayCompleteFaithfulYangMills4D SU2Group F_faith))) := by
+  obtain ⟨M₀, hM₀, hseq⟩ := su2_coldSequence_of_coldWindowRoute
+  refine ⟨M₀, hM₀, fun hroute hfields htower => ?_⟩
+  obtain ⟨hS3, hS4, hS5, hS6⟩ := hfields
+  unfold TowerStatement at htower
+  exact clayComplete4D_of_coldSequence_and_reduced_forms su2IsCompactConnectedSimpleLieGroup
+    su2_carrier_faithful hℓ (hseq hroute) hS3 hS4 hS5 hS6 htower
+
+end AnchorFromUnboundedCold
+
+/-! ## Piece 17. The lattice half, brick by brick
+
+The statements of the lattice half in the order of the argument, each proved for every compact
+connected simple Lie group. The one hypothesis on Wilson's weight among them is the coldness
+of the box in the doubling law, which is part of that law. `A(β; N)` is the swap defect of the
+box of side `N` at the coupling `β`; the box is cold when `A(β; N) ≤ 1 / 80`. -/
+
+section Bricks
+
+open Aperanton.UnboundedCold Aperanton.UnboundedColdDichotomy
+open Aperanton.FiniteCeilingCriticalPointAndBoundedCouplingUNB4D
+
+/-- **PIECE 17, BRICK 1.** The swap defect is `0` at the coupling `0` and is nonnegative at
+    every coupling and every side. -/
+theorem brick1_defect_zero_and_nonneg
+    {G : Type*} [Group G] [TopologicalSpace G] [IsTopologicalGroup G]
+    [CompactSpace G] [T2Space G] [SecondCountableTopology G]
+    [MeasurableSpace G] [BorelSpace G]
+    (L : IsCompactConnectedSimpleLieGroup G) (β : ℝ) (N : ℕ) :
+    swapDefect4D G L.carrier.wilsonPlaq 0 N = 0 ∧
+      0 ≤ swapDefect4D G L.carrier.wilsonPlaq β N :=
+  ⟨swapDefect4D_beta_zero G L.carrier.wilsonPlaq N,
+    L.carrier.interfaceICrit_swapDefect4D.hA_nonneg β N⟩
+
+/-- **PIECE 17, BRICK 2.** The doubling law: at one coupling, a cold box of side `N` has, at
+    the side `2 N`, a defect of at most `68 A²`. -/
+theorem brick2_doubling
+    {G : Type*} [Group G] [TopologicalSpace G] [IsTopologicalGroup G]
+    [CompactSpace G] [T2Space G] [SecondCountableTopology G]
+    [MeasurableSpace G] [BorelSpace G]
+    (L : IsCompactConnectedSimpleLieGroup G) (β : ℝ) (N : ℕ)
+    (hcold : swapDefect4D G L.carrier.wilsonPlaq β N ≤ 1 / 80) :
+    swapDefect4D G L.carrier.wilsonPlaq β (2 * N) ≤
+      68 * (swapDefect4D G L.carrier.wilsonPlaq β N) ^ 2 :=
+  L.carrier.interfaceICrit_swapDefect4D.hdoub β N hcold
+
+/-- **PIECE 17, BRICK 3.** The entrance: with `d` the dimension of the carrier, every box of
+    side `M ≥ 13728` at every coupling `0 ≤ β ≤ 1 / (24 d)` is under the bar by `31 / 2800`. -/
+theorem brick3_entrance
+    {G : Type*} [Group G] [TopologicalSpace G] [IsTopologicalGroup G]
+    [CompactSpace G] [T2Space G] [SecondCountableTopology G]
+    [MeasurableSpace G] [BorelSpace G]
+    (L : IsCompactConnectedSimpleLieGroup G) {β : ℝ} (hβ : 0 ≤ β)
+    (hβ' : β ≤ 1 / (24 * (L.repDim : ℝ))) {M : ℕ} (hM : 13728 ≤ M) :
+    swapDefect4D G L.carrier.wilsonPlaq β M + 31 / 2800 ≤ 1 / 80 :=
+  simple_entry_box_of_oneLink L hβ hβ' hM
+
+/-- **PIECE 17, BRICK 4.** The last cold coupling of a side `N > 0`: its box is exactly at the
+    bar, every larger coupling is hot at that side, and it rises strictly when the side
+    doubles. -/
+theorem brick4_lastCold
+    {G : Type*} [Group G] [TopologicalSpace G] [IsTopologicalGroup G]
+    [CompactSpace G] [T2Space G] [SecondCountableTopology G]
+    [MeasurableSpace G] [BorelSpace G]
+    (L : IsCompactConnectedSimpleLieGroup G) {N : ℕ} (hN : 0 < N) :
+    swapDefect4D G L.carrier.wilsonPlaq (lastColdOf G L N) N = 1 / 80 ∧
+      (∀ β : ℝ, lastColdOf G L N < β → 1 / 80 < swapDefect4D G L.carrier.wilsonPlaq β N) ∧
+      lastColdOf G L N < lastColdOf G L (2 * N) :=
+  ⟨lastColdOf_bar G L hN, fun _ h ↦ hot_above_lastColdOf G L hN h,
+    lastColdOf_lt_double G L hN⟩
+
+/-- **PIECE 17, BRICK 5.** The gap of the lattice theory: on every base side `M ≠ 0` and at
+    every spacing `a_UV > 0`, the Osterwalder–Schrader datum of the time-slice fields along
+    the last cold couplings of the sides `13 ^ m * M` has the mass gap `(13 / 80) / (M a_UV)`. -/
+theorem brick5_gap_along_lastCold
+    {G : Type*} [Group G] [TopologicalSpace G] [IsTopologicalGroup G]
+    [CompactSpace G] [T2Space G] [SecondCountableTopology G]
+    [MeasurableSpace G] [BorelSpace G]
+    (L : IsCompactConnectedSimpleLieGroup G) (M : ℕ) [NeZero M] {a_UV : ℝ} (ha : 0 < a_UV) :
+    Aperanton.W4Bridge.OSHasMassGap
+      (Aperanton.SliceFieldState4D.sliceScheme (carrierRangeGaugeCarrier L)
+        (lastColdScheduleOf G L M) M ha).datum.toOSData
+      ((13 / 80 : ℝ) / ((M : ℝ) * a_UV)) :=
+  general_slice_gap_along_lastCold L M ha
+
+/-- **PIECE 17, BRICK 6.** The limit of the last cold couplings: they tend to `+∞`, or they
+    tend to a critical coupling `βc > 0` at and above which every box of every positive side
+    is hot and just below which, for every bound `K`, every box of a side at most `K` is
+    hot. -/
+theorem brick6_limit_of_lastCold
+    {G : Type*} [Group G] [TopologicalSpace G] [IsTopologicalGroup G]
+    [CompactSpace G] [T2Space G] [SecondCountableTopology G]
+    [MeasurableSpace G] [BorelSpace G]
+    (L : IsCompactConnectedSimpleLieGroup G) :
+    Tendsto (lastColdOf G L) atTop atTop ∨
+      ∃ βc : ℝ, 0 < βc ∧ Tendsto (lastColdOf G L) atTop (𝓝 βc) ∧
+        (∀ β : ℝ, βc ≤ β → ∀ N : ℕ, 0 < N →
+          1 / 80 < swapDefect4D G L.carrier.wilsonPlaq β N) ∧
+        (∀ K : ℕ, ∃ ε : ℝ, 0 < ε ∧ ∀ β : ℝ, βc - ε < β → β ≤ βc →
+          ∀ N : ℕ, 0 < N → N ≤ K → 1 / 80 < swapDefect4D G L.carrier.wilsonPlaq β N) :=
+  lastColdOf_tendsto_dichotomy G L
+
+/-- **PIECE 17, THE BRICK THAT FOLLOWS.** Cold boxes at unbounded couplings are the first
+    alternative of Brick 6: they hold exactly when the last cold couplings tend to `+∞`. -/
+theorem crossing_iff_lastCold_tendsto
+    {G : Type*} [Group G] [TopologicalSpace G] [IsTopologicalGroup G]
+    [CompactSpace G] [T2Space G] [SecondCountableTopology G]
+    [MeasurableSpace G] [BorelSpace G]
+    (L : IsCompactConnectedSimpleLieGroup G) :
+    UnboundedCold (swapDefect4D G L.carrier.wilsonPlaq) ↔
+      Tendsto (lastColdOf G L) atTop atTop :=
+  unboundedCold_iff_tendsto_lastColdOf G L
+
+end Bricks
+
+/-! ## Piece 18. The forms that are ruled out, by name
+
+The premises of this module are typed as they are because nearby forms are false or empty.
+Each statement below is a theorem of the library, carried here by name or read in the words of
+this module. -/
+
+open Aperanton.AnchorRefutesTheUnreachedThresholdOfTheSandwich4D in
+/-- **PIECE 18.** With an anchor (a coupling of the last cold schedule of a base side
+    `M₀ ≠ 0` at or above `β_uv`) it is false that the last cold coupling of every side lies
+    below `β_uv`: the sandwich is not had for free beside the anchor (root 1216). -/
+alias anchor_refutes_unreached_threshold := not_lastCold_below_of_anchor
+
+open Aperanton.FirstStatementIsTheWholeTiltSignAndTheUpperEndpoint4D in
+/-- **PIECE 18.** The exact form of the sandwich: it holds if and only if `0 ≤ C_rem` and, at
+    every side whose last cold coupling is at or above the threshold, the lower end of the step
+    is nonnegative, some tilt has a slope `≤ 0` on the whole of `[0, 1]`, and the last cold
+    coupling of the doubled side is at most the upper end of the step (root 1221). -/
+alias sandwich_exact_form := uvColdTiltSandwich_iff_wholeTilt_and_upperEndpoint
+
+open Aperanton.ThreeFormsOfTheAnchorAreRuledOut4D in
+/-- **PIECE 18.** For every bound `n` on the sides there is a coupling beyond which every box
+    of a side `0 < N ≤ n` is hot: cold boxes at unbounded couplings ask unbounded sides
+    (root 1219). -/
+alias bounded_sides_are_hot_beyond := hot_beyond_of_bounded_sides
+
+open Aperanton.ThreeFormsOfTheAnchorAreRuledOut4D in
+/-- **PIECE 18.** At the last cold coupling of the side `2 N` the box of the side `N > 0` is
+    hot (root 1219). -/
+alias half_side_is_hot_at_next_lastCold := half_side_not_cold_at_next_lastCold
+
+/-- **PIECE 18.** The pure two-loop schedule of a faithful carrier (its correction term zero)
+    violates the two-loop step bound with the remainder `C_rem / β ^ 2`, for every start, every
+    `C_rem` and every tail: the hinge asks a summable error and not that remainder
+    (root 1222). -/
+theorem pureTwoLoopSchedule_violates_stepSandwich
+    {G : Type} [Group G] [TopologicalSpace G] [IsTopologicalGroup G]
+    [CompactSpace G] [T2Space G] [SecondCountableTopology G]
+    [MeasurableSpace G] [BorelSpace G] {d : ℕ} (F : FaithfulGaugeCarrier G d)
+    (β₁ C_rem : ℝ) (m₀ : ℕ) :
+    ¬ ∀ m : ℕ, m₀ ≤ m →
+      |faithfulTwoLoopBetaSchedule F β₁ (fun _ => 0) (m + 1) -
+            faithfulTwoLoopBetaSchedule F β₁ (fun _ => 0) m -
+            faithfulOneLoopSlope F * Real.log 2 -
+            (51 / 121 : ℝ) * (faithfulOneLoopSlope F) ^ 2 * Real.log 2 /
+              faithfulTwoLoopBetaSchedule F β₁ (fun _ => 0) m| ≤
+        C_rem / (faithfulTwoLoopBetaSchedule F β₁ (fun _ => 0) m) ^ 2 := by
+  have h := Aperanton.PureTwoLoopScheduleViolatesTheStepSandwichOfTheLastColdSchedule4D.claim
+  unfold Aperanton.PureTwoLoopScheduleViolatesTheStepSandwichOfTheLastColdSchedule4D.Target at h
+  exact h.2 G d F β₁ C_rem m₀
+
+/-- **PIECE 18.** The floor of the four-point cumulant fails at the schedule `0`, where the
+    measure is the product of Haar measures, for every carrier, scale and base side once the
+    torus exponent tends to infinity: the floor is a statement about Wilson's weight
+    (root 1230). -/
+theorem fourPointFloor_fails_at_haar_schedule
+    {G : Type} [Group G] [TopologicalSpace G] [IsTopologicalGroup G]
+    [CompactSpace G] [T2Space G] [SecondCountableTopology G]
+    [MeasurableSpace G] [BorelSpace G] {d : ℕ} (F : FaithfulGaugeCarrier G d)
+    {ℓ_conf : ℝ} (hℓ : 0 < ℓ_conf) (M₁ : ℕ) [NeZero M₁] {K : ℕ → ℕ}
+    (hK : Tendsto K atTop atTop) :
+    ¬ CubeFieldFourPointFloorHyp F ℓ_conf M₁ K (fun _ => (0 : ℝ)) := by
+  have h := @Aperanton.FourPointFloorFailsAtTheHaarSchedule4D.claim
+  unfold Aperanton.FourPointFloorFailsAtTheHaarSchedule4D.Target at h
+  exact h F hℓ M₁ hK
+
+open Aperanton.FourPointFloorFailsAlongTheFastCoolingSchedule4D in
+/-- **PIECE 18.** The floor of the four-point cumulant fails along the fast-cooling schedule
+    of every scale `0 < c_min ≤ c_R`; root 1239 also holds that the fast-cooling schedule of
+    the scale `min c_R (killingRatio L)` tends to infinity. The floor is asked of the cold
+    two-loop schedules and not of every schedule that tends to infinity (root 1239). -/
+alias fourPointFloor_fails_along_fastCooling := not_cubeFieldFourPointFloor_fastCool
+
+/-- **PIECE 18.** At the base side `0` a faithful two-loop schedule all of whose dyadic boxes
+    are under the bar exists for every carrier, because the defect of the side `0` is `0`: a
+    statement that asks a cold schedule binds a base side that is not zero (root 1238). -/
+theorem coldSchedule_exists_at_base_zero
+    {G : Type} [Group G] [TopologicalSpace G] [IsTopologicalGroup G]
+    [CompactSpace G] [T2Space G] [SecondCountableTopology G]
+    [MeasurableSpace G] [BorelSpace G] {d : ℕ} (F : FaithfulGaugeCarrier G d) :
+    ∃ (β₁ : ℝ) (δβ : ℕ → ℝ), 2 * faithfulOneLoopSlope F ≤ β₁ ∧
+      (∀ m : ℕ, -faithfulOneLoopSlope F ≤ δβ m) ∧ Tendsto δβ atTop (𝓝 0) ∧
+      ∀ m : ℕ, swapDefect4D G F.wilsonPlaq (faithfulTwoLoopBetaSchedule F β₁ δβ m)
+        (dyadicConfBase 0 m) ≤ 1 / 80 := by
+  have h := @Aperanton.ColdScheduleFormsHoldTriviallyAtTheBaseSideZero4D.claim
+  unfold Aperanton.ColdScheduleFormsHoldTriviallyAtTheBaseSideZero4D.Target at h
+  exact h F
+
+open Aperanton.GroundedScheduleBundleEmpty4D in
+/-- **PIECE 18.** The bundle `GroundedContinuumScheduleHypotheses G L` of root 283 has no term,
+    for any group: a theorem that takes the bundle concludes nothing (root 340). -/
+alias continuumScheduleBundle_isEmpty := groundedContinuumScheduleHypotheses_isEmpty
+
+/-! ## Piece 19. The anchor from a compact window with a free landing
+
+Root 945 states the middle range of the dial on a bounded window: one step `δ_cross > 0` such
+that every cold coupling `b` of `[β_anchor, β_uv)` has a cold coupling at least `b + δ_cross`
+(`CompactWindowColdGainHyp`). With one cold coupling `β_anchor` it gives the anchor of Route B
+at the threshold `β_uv`, on every base side. The premise on the gap is then two statements:
+the free landing on the bounded window below the threshold, and the sandwich above the
+threshold with its two size conditions. For every group the coupling `β_anchor` is cold when
+it lies in `[0, 1 / (24 d)]`. -/
+
+section CompactWindow
+
+open Aperanton.ColdGainOneTargetWeakCoupling4D
+open Aperanton.CompactWindowFreeLandingColdGainAndTwoStageWeld4D
+
+/-- **PIECE 19 (`sandwichRoute_of_compactWindow_coldGain`).** ROUTE B FROM A COMPACT WINDOW
+    WITH A FREE LANDING. For a compact connected simple Lie group, a faithful carrier and a
+    base side `M₀ > 0`: FROM one cold coupling `β_anchor`, the free landing on the window
+    `[β_anchor, β_uv)` (root 945's `CompactWindowColdGainHyp`), the two size conditions on
+    `β_uv` and the sandwich above `β_uv`: Route B on the base side `M₀`. The anchor is root
+    945's entrance of the last cold schedule (`FLG2`). -/
+theorem sandwichRoute_of_compactWindow_coldGain
+    {G : Type*} [Group G] [TopologicalSpace G] [IsTopologicalGroup G]
+    [CompactSpace G] [T2Space G] [SecondCountableTopology G]
+    [MeasurableSpace G] [BorelSpace G]
+    (L : IsCompactConnectedSimpleLieGroup G) {d : ℕ} (F : FaithfulGaugeCarrier G d)
+    {M₀ : ℕ} (hM₀ : 0 < M₀) {β_anchor : ℝ}
+    (hcold : ColdCoupling (swapDefect4D G L.carrier.wilsonPlaq) β_anchor)
+    {β_uv C_rem : ℝ} (hgain : CompactWindowColdGainHyp L β_anchor β_uv)
+    (hc1 : faithfulOneLoopSlope F ≤ β_uv)
+    (hrem : C_rem ≤ (1 / 2 : ℝ) * (faithfulOneLoopSlope F * Real.log 2) * β_uv ^ (2 : ℕ))
+    (hsand : UVColdTiltTwoLoopSandwichAboveHyp L F β_uv C_rem) :
+    SandwichRoute L F M₀ := by
+  obtain ⟨m_anchor, hm⟩ := uvEntrance_of_compactWindow_coldGain L hM₀ hcold β_uv hgain
+  unfold SandwichRoute
+  exact ⟨β_uv, C_rem, m_anchor, hm, hc1, hrem, hsand⟩
+
+/-- **PIECE 19 (`everyGroup_coldCoupling_of_entrance`).** For every compact connected simple
+    Lie group, with `d` the dimension of the carrier, every coupling `0 ≤ β ≤ 1 / (24 d)` is a
+    cold coupling: the box of side `13728` is cold there (the entry box of Piece 12). -/
+theorem everyGroup_coldCoupling_of_entrance
+    {G : Type*} [Group G] [TopologicalSpace G] [IsTopologicalGroup G]
+    [CompactSpace G] [T2Space G] [SecondCountableTopology G]
+    [MeasurableSpace G] [BorelSpace G]
+    (L : IsCompactConnectedSimpleLieGroup G) {β : ℝ} (hβ : 0 ≤ β)
+    (hβ' : β ≤ 1 / (24 * (L.repDim : ℝ))) :
+    ColdCoupling (swapDefect4D G L.carrier.wilsonPlaq) β := by
+  have h := simple_entry_box_of_oneLink L hβ hβ' (le_refl 13728)
+  exact ⟨13728, by norm_num, by linarith⟩
+
+/-- **PIECE 19 (`everyGroup_groundedTheory_of_compactWindow_coldGain`).** THE GROUNDED THEORY
+    WITH THE GAP FROM THE TWO STATEMENTS ON THE GAP. For a compact connected simple Lie group
+    whose carrier is faithful, with `d` the dimension of the carrier: FROM the free landing on
+    a window `[β_anchor, β_uv)` with `0 ≤ β_anchor ≤ 1 / (24 d)`, the two size conditions on
+    `β_uv`, the sandwich above `β_uv` and the four statements on the fields: a grounded theory
+    whose gap is `log (20 / 17) / ℓ_conf`. -/
+theorem everyGroup_groundedTheory_of_compactWindow_coldGain
+    {G : Type} [Group G] [TopologicalSpace G] [IsTopologicalGroup G]
+    [CompactSpace G] [T2Space G] [SecondCountableTopology G]
+    [MeasurableSpace G] [BorelSpace G]
+    (L : IsCompactConnectedSimpleLieGroup G)
+    (hfaith : Function.Injective L.carrier.rep.ρ)
+    {ℓ_conf : ℝ} (hℓ : 0 < ℓ_conf)
+    {β_anchor : ℝ} (hβ : 0 ≤ β_anchor) (hβ' : β_anchor ≤ 1 / (24 * (L.repDim : ℝ)))
+    {β_uv C_rem : ℝ} (hgain : CompactWindowColdGainHyp L β_anchor β_uv)
+    (hc1 : faithfulOneLoopSlope (FaithfulGaugeCarrier.ofSimpleLieGroup L hfaith) ≤ β_uv)
+    (hrem : C_rem ≤ (1 / 2 : ℝ) *
+      (faithfulOneLoopSlope (FaithfulGaugeCarrier.ofSimpleLieGroup L hfaith) * Real.log 2) *
+        β_uv ^ (2 : ℕ))
+    (hsand : UVColdTiltTwoLoopSandwichAboveHyp L
+      (FaithfulGaugeCarrier.ofSimpleLieGroup L hfaith) β_uv C_rem)
+    (hfields : FieldStatements L hfaith ℓ_conf) :
+    ∃ T : GroundedYangMills4D G L, T.Δ = Real.log (20 / 17) / ℓ_conf :=
+  groundedTheory_of_either_route L hfaith hℓ (M := 1) Nat.one_pos (M₀ := 1)
+    (gapPremise_of_sandwichRoute 1
+      (sandwichRoute_of_compactWindow_coldGain L
+        (FaithfulGaugeCarrier.ofSimpleLieGroup L hfaith) Nat.one_pos
+        (everyGroup_coldCoupling_of_entrance L hβ hβ') hgain hc1 hrem hsand))
+    hfields
+
+/-- **PIECE 19 (`everyGroup_completeTheory_of_compactWindow_coldGain`).** THE COMPLETE THEORY
+    FROM THE TWO STATEMENTS ON THE GAP. For a simply connected compact connected simple Lie
+    group whose carrier is faithful, with `d` the dimension of the carrier: FROM the free
+    landing on a window `[β_anchor, β_uv)` with `0 ≤ β_anchor ≤ 1 / (24 d)`, the two size
+    conditions on `β_uv`, the sandwich above `β_uv`, the four statements on the fields and the
+    statement on the tower: the grounded theory, the complete theory and the complete theory
+    of a faithful carrier. The coupling `β_anchor` is cold by the entrance. No entry box and no
+    anchor is asked, and below the threshold the statement is asked on a bounded window. -/
+theorem everyGroup_completeTheory_of_compactWindow_coldGain
+    {G : Type} [Group G] [TopologicalSpace G] [IsTopologicalGroup G]
+    [CompactSpace G] [T2Space G] [SecondCountableTopology G]
+    [MeasurableSpace G] [BorelSpace G] [SimplyConnectedSpace G]
+    (L : IsCompactConnectedSimpleLieGroup G)
+    (hfaith : Function.Injective L.carrier.rep.ρ)
+    {ℓ_conf : ℝ} (hℓ : 0 < ℓ_conf)
+    {β_anchor : ℝ} (hβ : 0 ≤ β_anchor) (hβ' : β_anchor ≤ 1 / (24 * (L.repDim : ℝ)))
+    {β_uv C_rem : ℝ} (hgain : CompactWindowColdGainHyp L β_anchor β_uv)
+    (hc1 : faithfulOneLoopSlope (FaithfulGaugeCarrier.ofSimpleLieGroup L hfaith) ≤ β_uv)
+    (hrem : C_rem ≤ (1 / 2 : ℝ) *
+      (faithfulOneLoopSlope (FaithfulGaugeCarrier.ofSimpleLieGroup L hfaith) * Real.log 2) *
+        β_uv ^ (2 : ℕ))
+    (hsand : UVColdTiltTwoLoopSandwichAboveHyp L
+      (FaithfulGaugeCarrier.ofSimpleLieGroup L hfaith) β_uv C_rem)
+    (hfields : FieldStatements L hfaith ℓ_conf)
+    (htower : TowerStatement L hfaith ℓ_conf) :
+    Nonempty (GroundedYangMills4D G L) ∧
+    Nonempty (ClayCompleteYangMills4D G L) ∧
+    (∃ d_F : ℕ, ∃ F_faith : FaithfulGaugeCarrier G d_F,
+      Nonempty (ClayCompleteFaithfulYangMills4D G F_faith)) :=
+  completeTheory_of_either_route L hfaith hℓ (M := 1) Nat.one_pos (M₀ := 1)
+    (gapPremise_of_sandwichRoute 1
+      (sandwichRoute_of_compactWindow_coldGain L
+        (FaithfulGaugeCarrier.ofSimpleLieGroup L hfaith) Nat.one_pos
+        (everyGroup_coldCoupling_of_entrance L hβ hβ') hgain hc1 hrem hsand))
+    hfields htower
+
+end CompactWindow
 
 end
 

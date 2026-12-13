@@ -1,0 +1,14 @@
+SLOT 02:15:23 HEAD b894484a13
+ROOT LINE 1264 (kept); BUILD START 02:15:24
+B1 try=1 k=2 rc=0 verdict=OK real=0 env=0 other=0 neutral=0 failed=0 free_commit_before=52798MB avail_before=13761MB 02:19:10
+CB_RC=0 02:19:10
+PROBE LEAN_RC=0 asked=54 on_axioms=54 standard=54 on_none=0 errors=0
+COMMIT_RC=0 197cb6de46 unify: root 1264, ClayMasterAssembly4D, strengthened in place: ROUTE A IS A COL
+ LEAN/aperanton/Aperanton/ClayMasterAssembly4D.lean | 574 ++++++++++++++++++++-
+ .../Axioms_ClayMasterAssembly4D.lean               |  26 +
+ .../Axioms_ClayMasterAssembly4D.out                |  62 +++
+ ...1264_ClayMasterAssembly4D_bolstered.verdict.txt |   8 +-
+ 4 files changed, 662 insertions(+), 8 deletions(-)
+library after: 0 line(s); root lines 1264
+DONE ClayMasterAssembly4D root 1264 bolstered 02:19:39
+RC=0

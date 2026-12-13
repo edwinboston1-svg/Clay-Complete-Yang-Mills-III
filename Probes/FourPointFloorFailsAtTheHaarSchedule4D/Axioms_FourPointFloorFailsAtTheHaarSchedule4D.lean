@@ -1,0 +1,5 @@
+import Aperanton.FourPointFloorFailsAtTheHaarSchedule4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.FourPointFloorFailsAtTheHaarSchedule4D.claim

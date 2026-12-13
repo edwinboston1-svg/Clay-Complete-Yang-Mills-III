@@ -1,0 +1,12 @@
+SLOT 02:24:26 HEAD 197cb6de46
+ROOT LINE 1264 (kept); BUILD START 02:24:26
+B1 try=1 k=2 rc=0 verdict=OK real=0 env=0 other=0 neutral=0 failed=0 free_commit_before=52288MB avail_before=13358MB 02:25:21
+CB_RC=0 02:25:21
+PROBE LEAN_RC=0 asked=54 on_axioms=54 standard=54 on_none=0 errors=0
+COMMIT_RC=0 458f03fc3c unify: root 1264, ClayMasterAssembly4D, six comments of commit 197cb6de46 writt
+ LEAN/aperanton/Aperanton/ClayMasterAssembly4D.lean | 38 +++++++++++++---------
+ ...1264_ClayMasterAssembly4D_bolstered.verdict.txt |  4 +--
+ 2 files changed, 24 insertions(+), 18 deletions(-)
+library after: 0 line(s); root lines 1264
+DONE ClayMasterAssembly4D root 1264 bolstered 02:25:53
+RC=0

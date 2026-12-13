@@ -868,14 +868,19 @@
 1210	cited, not imported by the main module	HessianKernelEntriesOfTheOrderOfTheSharpnessAtEveryCleanCoarseField4D	root 1210
 1211	cited, not imported by the main module	ParametricJetsOfUnitaryWordsUnderOneParameterRightMoves4D	root 1211
 1213	cited, not imported by the main module	ColdReadSchedulesTendToInfinityUnderTheFirstTwoStatements4D	root 1213
-1216	cited, not imported by the main module	AnchorRefutesTheUnreachedThresholdOfTheSandwich4D	root 1216
-1219	cited, not imported by the main module	ThreeFormsOfTheAnchorAreRuledOut4D	root 1219
+1216	imported by the main module	AnchorRefutesTheUnreachedThresholdOfTheSandwich4D	root 1216
+1219	imported by the main module	ThreeFormsOfTheAnchorAreRuledOut4D	root 1219
+1221	imported by the main module	FirstStatementExactForm4D	
+1222	imported by the main module	PureTwoLoopScheduleViolatesTheStepSandwichOfTheLastColdSchedule4D	
 1224	imported by the main module	FinishLineOnTheFloorOfTheFourPointCumulantOfTheCubeField4D	declaration CubeFieldFourPointFloorHyp
 1228	imported by the main module	ShortDistanceBundlesFromTheTestFreeMidpointStatement4D	
+1230	imported by the main module	FourPointFloorFailsAtTheHaarSchedule4D	
 1231	cited, not imported by the main module	TwoLadderComparisonOnAGoodEventOfBaseFields4D	root 1231
 1232	imported by the main module	GoodEventIsEverythingAboveTwiceTheCarrierDimension4D	
 1234	imported by the main module	FourthAndSixthStatementsFromWilsonsOwnCorrelators4D	declaration WilsonTwoLoopTwoPointMatch
 1235	imported by the main module	FinishLineOnOneColdSequenceWithSummableTwoLoopSteps4D	root 1235
+1238	imported by the main module	ColdScheduleFormsHoldTriviallyAtTheBaseSideZero4D	
+1239	imported by the main module	FourPointFloorFailsAlongTheFastCoolingSchedule4D	
 1242	cited, not imported by the main module	WardIdentityOfTheLinkMeasureAlongAOneParameterSubgroup4D	root 1242
 1243	imported by the main module	FloorClauseOfTheStepLawFromPositivity4D	
 1245	cited, not imported by the main module	MeanMatrixOfTheLinkMeasureIsAMultipleOfTheUnit4D	root 1245

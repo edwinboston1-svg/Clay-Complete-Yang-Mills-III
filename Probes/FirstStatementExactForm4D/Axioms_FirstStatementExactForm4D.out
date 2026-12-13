@@ -1,0 +1,13 @@
+'Aperanton.FirstStatementIsTheWholeTiltSignAndTheUpperEndpoint4D.not_stapledReverseBoundAtCold_of_lastColdOf_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstStatementIsTheWholeTiltSignAndTheUpperEndpoint4D.reverseClause_iff_upperEndpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstStatementIsTheWholeTiltSignAndTheUpperEndpoint4D.stapledStepBoundAtCold_zero_iff_wholeTilt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstStatementIsTheWholeTiltSignAndTheUpperEndpoint4D.uvColdTiltSandwich_iff_wholeTilt_and_upperEndpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0
