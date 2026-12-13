@@ -1,0 +1,25 @@
+'Aperanton.SymbolOfTheHessianFormOnPlaneWavesAndFourthMomentRemainder4D.waveCos_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SymbolOfTheHessianFormOnPlaneWavesAndFourthMomentRemainder4D.dirForm_cosSinPair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SymbolOfTheHessianFormOnPlaneWavesAndFourthMomentRemainder4D.half_sum_mul_wavePhase_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SymbolOfTheHessianFormOnPlaneWavesAndFourthMomentRemainder4D.abs_dirForm_waveCos_sub_mass_add_stiffness_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SymbolOfTheHessianFormOnPlaneWavesAndFourthMomentRemainder4D.hessFormW_profileField_waveCos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SymbolOfTheHessianFormOnPlaneWavesAndFourthMomentRemainder4D.abs_hessFormW_waveCos_sub_mass_add_stiffness_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SymbolOfTheHessianFormOnPlaneWavesAndFourthMomentRemainder4D.hessFormW_profileField_waveCos_ladder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SymbolOfTheHessianFormOnPlaneWavesAndFourthMomentRemainder4D.abs_hessFormW_waveCos_sub_mass_add_stiffness_le_ladder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

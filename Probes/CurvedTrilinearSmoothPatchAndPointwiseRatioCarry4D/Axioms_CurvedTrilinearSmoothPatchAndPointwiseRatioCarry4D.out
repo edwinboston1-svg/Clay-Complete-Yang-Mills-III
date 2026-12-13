@@ -1,0 +1,67 @@
+'Aperanton.CurvedTrilinearSmoothPatchAndPointwiseRatioCarry4D.liftFromCarrier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedTrilinearSmoothPatchAndPointwiseRatioCarry4D.liftFromCarrier_laws' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedTrilinearSmoothPatchAndPointwiseRatioCarry4D.exp_four_prod_sub_one_sub_sum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedTrilinearSmoothPatchAndPointwiseRatioCarry4D.curvedCoarseChartField4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedTrilinearSmoothPatchAndPointwiseRatioCarry4D.curvedTrilinearNonTree4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedTrilinearSmoothPatchAndPointwiseRatioCarry4D.curvedTrilinearSmoothField4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedTrilinearSmoothPatchAndPointwiseRatioCarry4D.trilinearNonTreeChartLift_corner_and_local_norm_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedTrilinearSmoothPatchAndPointwiseRatioCarry4D.curvedTrilinearSmoothField4D_tree_and_corner_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedTrilinearSmoothPatchAndPointwiseRatioCarry4D.curvedTrilinearSmoothField4D_zero_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedTrilinearSmoothPatchAndPointwiseRatioCarry4D.curvedCoarseChartField4D_linPlaqCurl_sq_le_deficit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedTrilinearSmoothPatchAndPointwiseRatioCarry4D.curvedTrilinearSmoothField4D_plaq_and_stapled_deficits_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedTrilinearSmoothPatchAndPointwiseRatioCarry4D.curvedTrilinearSmoothField4D_global_wilsonEnergy_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedTrilinearSmoothPatchAndPointwiseRatioCarry4D.smoothTreeGaugeValues' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedTrilinearSmoothPatchAndPointwiseRatioCarry4D.smoothTrilinearRefPatch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedTrilinearSmoothPatchAndPointwiseRatioCarry4D.regionalCost_smoothTrilinearRefPatch_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedTrilinearSmoothPatchAndPointwiseRatioCarry4D.simple_badCellSet_stepSetCondExpect_le_of_smoothPatch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedTrilinearSmoothPatchAndPointwiseRatioCarry4D.pointwiseCarry_of_twoSidedRatio_on_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedTrilinearSmoothPatchAndPointwiseRatioCarry4D.strideAnnulusGroup_pointwiseCarry_stepSetCondExpect_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedTrilinearSmoothPatchAndPointwiseRatioCarry4D.iterTrajExpect_mul_trajCondExpect_eq_of_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedTrilinearSmoothPatchAndPointwiseRatioCarry4D.trajCondExpect_enlargingChain_telescope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedTrilinearSmoothPatchAndPointwiseRatioCarry4D.iterTrajExpect_exp_telescope_of_nestedLinkSets_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedTrilinearSmoothPatchAndPointwiseRatioCarry4D.iterTowerExpect4D_exp_telescope_of_nestedLinkSets_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

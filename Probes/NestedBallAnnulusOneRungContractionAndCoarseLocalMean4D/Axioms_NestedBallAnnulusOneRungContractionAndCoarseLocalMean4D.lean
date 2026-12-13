@@ -1,0 +1,25 @@
+import Aperanton.NestedBallAnnulusOneRungContractionAndCoarseLocalMean4D
+
+open Aperanton Aperanton.ClayYangMillsDefs Aperanton.LatticeGaugeModel4D
+open Aperanton.ContinuumO4Restoration4D
+open Aperanton.CovariantStapledBlockGauge4D
+open Aperanton.SUNCompactSimpleLieGroup4D
+open Aperanton.NestedBallAnnulusOneRungContractionAndCoarseLocalMean4D
+
+#print axioms cubeShiftSite_blockSite4D_zeroParity
+#print axioms plaqCubeCellCarrier4D
+#print axioms plaqCubeCellCarrier4D_carrierOnto_eq
+#print axioms plaqCubeCellCarrier4D_laws
+#print axioms stepSetIntegral_bilinear_of_subset_measurable
+#print axioms cleanBallGroupCutoff4D
+#print axioms cleanBallRefCenter4D
+#print axioms cleanBallRefCenter4D_locality_and_bound
+#print axioms concentricBlockBall_buffered_stepSetCondExpect_centred_allVc
+#print axioms nestedBallAnnulusBlockRegion4D
+#print axioms nestedBallAnnulusLinkSlice4D
+#print axioms nestedBallAnnulusLinkSlice4D_mono
+#print axioms strideAnnulusGroupCutoff4D
+#print axioms strideAnnulusGroup_stepSetCondExpect_two_sided
+#print axioms jointRoughGroupProd4D
+#print axioms nestedBallAnnulus_oneRung_centred_contraction
+#print axioms plaqCubeCellField_oneRung_centred_contraction

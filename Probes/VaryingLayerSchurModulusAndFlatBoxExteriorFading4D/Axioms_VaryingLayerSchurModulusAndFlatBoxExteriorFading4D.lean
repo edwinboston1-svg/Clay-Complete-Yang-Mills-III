@@ -1,0 +1,9 @@
+import Aperanton.VaryingLayerSchurModulusAndFlatBoxExteriorFading4D
+
+open Aperanton.VaryingLayerSchurModulusAndFlatBoxExteriorFading4D
+
+#print axioms layeredExteriorV_midConvexOn_and_coupling
+#print axioms boxProbExpect_response_behind_layersV
+#print axioms boxProbExpect_flatLayered_response
+#print axioms flatLayeredDensity_congr
+#print axioms boxProbExpect_flatLayered_response_two_exteriors

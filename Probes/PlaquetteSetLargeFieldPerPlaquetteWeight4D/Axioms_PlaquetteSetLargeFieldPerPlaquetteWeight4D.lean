@@ -1,0 +1,10 @@
+import Aperanton.PlaquetteSetLargeFieldPerPlaquetteWeight4D
+
+open Aperanton.PlaquetteSetLargeFieldPerPlaquetteWeight4D
+
+#print axioms perPlaquetteWeight_pow_24
+#print axioms le_perPlaquetteWeight_pow
+#print axioms wilsonProb4D_le_one
+#print axioms wilsonProb4D_plaquetteSet_rough_le_perPlaquette
+#print axioms plaquetteSet_largeField_perPlaquette_bound
+#print axioms simpleLie_plaquetteSet_largeField_perPlaquette_bound

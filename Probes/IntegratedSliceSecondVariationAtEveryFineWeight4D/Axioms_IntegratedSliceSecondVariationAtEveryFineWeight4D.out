@@ -1,0 +1,34 @@
+'Aperanton.IntegratedSliceSecondVariationAtEveryFineWeight4D.ymExpect4D_zero_eq_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceSecondVariationAtEveryFineWeight4D.weighted_stapledBlockKer_coarseCurve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceSecondVariationAtEveryFineWeight4D.hasDerivAt_log_weighted_stapled_oneParam' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceSecondVariationAtEveryFineWeight4D.hasDerivAt_weighted_stapled_first_variation_oneParam' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceSecondVariationAtEveryFineWeight4D.neg_log_weighted_stapled_second_variation_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceSecondVariationAtEveryFineWeight4D.continuous_firstRungWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceSecondVariationAtEveryFineWeight4D.firstRungWeight_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceSecondVariationAtEveryFineWeight4D.twoRungCoarseWeight_eq_ymExpect4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceSecondVariationAtEveryFineWeight4D.twoRungCoarseWeight_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceSecondVariationAtEveryFineWeight4D.hasDerivAt_log_twoRungCoarseWeight_oneParam' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceSecondVariationAtEveryFineWeight4D.neg_log_twoRungCoarseWeight_second_variation_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

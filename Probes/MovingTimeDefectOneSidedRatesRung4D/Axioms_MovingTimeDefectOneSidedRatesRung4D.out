@@ -1,0 +1,13 @@
+'Aperanton.MovingTimeDefectOneSidedRatesRung4D.rpow_taylor2_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MovingTimeDefectOneSidedRatesRung4D.hasDerivAt_rpowSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MovingTimeDefectOneSidedRatesRung4D.moving_defect_slope_nonpos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MovingTimeDefectOneSidedRatesRung4D.pathDefect_one_le_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

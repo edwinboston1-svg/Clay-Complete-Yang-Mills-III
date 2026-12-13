@@ -1,0 +1,7 @@
+import Aperanton.RungFromOneSidedRatesNoBudget4D
+
+open Aperanton.RungFromOneSidedRatesNoBudget4D
+
+#print axioms rayleighDiag_smul
+#print axioms polyAxis0Defect_moving_le_of_oneSided
+#print axioms swapDefect4D_rung_of_oneSided_rates_no_budget

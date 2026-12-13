@@ -1,0 +1,25 @@
+'Aperanton.HessianOfTheIntegratedSliceInTheWordsOfAnyLift4D.fibrePotentialAt_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceInTheWordsOfAnyLift4D.continuous_fibrePotentialAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceInTheWordsOfAnyLift4D.exists_abs_fibrePotentialAt_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceInTheWordsOfAnyLift4D.neg_log_ymExpect4D_rightMove_eq_haarFreeEnergy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceInTheWordsOfAnyLift4D.haarFibreMean_lift_first_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceInTheWordsOfAnyLift4D.hessFormAt_eq_of_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceInTheWordsOfAnyLift4D.hessFormAt_ge_of_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceInTheWordsOfAnyLift4D.hessFormAt_eq_of_trivialLift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

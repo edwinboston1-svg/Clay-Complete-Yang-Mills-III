@@ -1,0 +1,24 @@
+'Aperanton.LogSumOfLevelsCurvaturePlusSpread4D.levelSum_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LogSumOfLevelsCurvaturePlusSpread4D.hasDerivAt_levelSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogSumOfLevelsCurvaturePlusSpread4D.hasDerivAt_slopeSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogSumOfLevelsCurvaturePlusSpread4D.hasDerivAt_log_levelSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogSumOfLevelsCurvaturePlusSpread4D.hasDerivAt_meanSlope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogSumOfLevelsCurvaturePlusSpread4D.curvature_plus_spread' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogSumOfLevelsCurvaturePlusSpread4D.spread_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LogSumOfLevelsCurvaturePlusSpread4D.concaveOn_log_levelSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogSumOfLevelsCurvaturePlusSpread4D.monotone_levelSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

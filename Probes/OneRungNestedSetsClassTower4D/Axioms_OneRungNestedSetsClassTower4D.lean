@@ -1,0 +1,29 @@
+import Aperanton.OneRungNestedSetsClassTower4D
+
+open Aperanton.OneRungNestedSetsClassTower4D
+
+#print axioms patchLinks_patchLinks
+#print axioms stepSetIntegral_patchLinks_self
+#print axioms stepSetPartition_patchLinks_self
+#print axioms stepSetCondExpect_patchLinks_self
+#print axioms stepSetIntegral_congr_set
+#print axioms integrable_stepSet_of_measurable
+#print axioms stepSetIntegral_add
+#print axioms stepSetIntegral_const_mul
+#print axioms stepSetIntegral_of_indep
+#print axioms stepSetIntegral_const
+#print axioms stepSetIntegral_mono
+#print axioms measurable_stepSetIntegral_of_measurable
+#print axioms continuous_stepSetPartition
+#print axioms stepSetCondExpect_const
+#print axioms stepSetCondExpect_add
+#print axioms stepSetCondExpect_const_mul
+#print axioms stepSetCondExpect_mono
+#print axioms abs_stepSetCondExpect_le
+#print axioms measurable_stepSetCondExpect
+#print axioms stepSetCondExpect_tower
+#print axioms nested_of_step
+#print axioms stepSetClassTower
+#print axioms stepSetClassTower_E
+#print axioms stepSetClassTower_globalE
+#print axioms stepSetClassTower_adm

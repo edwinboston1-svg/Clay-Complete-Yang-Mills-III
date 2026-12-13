@@ -1,0 +1,49 @@
+'Aperanton.CanonicalCoarseChartCoverAndPeierlsWireLargeFieldMGF4D.frobLogRadius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CanonicalCoarseChartCoverAndPeierlsWireLargeFieldMGF4D.frobLogRadius_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CanonicalCoarseChartCoverAndPeierlsWireLargeFieldMGF4D.expEucl_logVec_of_lt_frobLogRadius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CanonicalCoarseChartCoverAndPeierlsWireLargeFieldMGF4D.continuous_canonicalCoarseBg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CanonicalCoarseChartCoverAndPeierlsWireLargeFieldMGF4D.canonicalCoarseBg_one_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CanonicalCoarseChartCoverAndPeierlsWireLargeFieldMGF4D.canonicalCoarseBg_su2AntipodalToron_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CanonicalCoarseChartCoverAndPeierlsWireLargeFieldMGF4D.nonTreeBgToGroupField_canonicalCoarseBg_blockSite4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CanonicalCoarseChartCoverAndPeierlsWireLargeFieldMGF4D.canonicalCoarseBg_stapledPathHolonomy_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CanonicalCoarseChartCoverAndPeierlsWireLargeFieldMGF4D.canonicalCoarseBg_plaquetteHolonomy4D_cases' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CanonicalCoarseChartCoverAndPeierlsWireLargeFieldMGF4D.canonicalCoarseBg_plaquette_frobNorm_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CanonicalCoarseChartCoverAndPeierlsWireLargeFieldMGF4D.stapledPathHolonomy_corner_deficit_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CanonicalCoarseChartCoverAndPeierlsWireLargeFieldMGF4D.canonicalCoarseChart_covers_smallPlaq_and_alignedWire' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CanonicalCoarseChartCoverAndPeierlsWireLargeFieldMGF4D.stapledBlockKer_wire_misalignment_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CanonicalCoarseChartCoverAndPeierlsWireLargeFieldMGF4D.iterTowerExpect4D_canonicalStepGoodEvent_compl_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CanonicalCoarseChartCoverAndPeierlsWireLargeFieldMGF4D.continuous_canonicalCondTentCenter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CanonicalCoarseChartCoverAndPeierlsWireLargeFieldMGF4D.iterTowerExpect4D_fullMeasure_canonical_tent_mgf_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

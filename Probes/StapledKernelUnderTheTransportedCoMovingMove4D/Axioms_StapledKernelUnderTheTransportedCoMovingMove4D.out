@@ -1,0 +1,76 @@
+'Aperanton.StapledKernelUnderTheTransportedCoMovingMove4D.measurePreserving_skewRightMul_linkHaar4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelUnderTheTransportedCoMovingMove4D.transField_blockSite' depends on axioms: [propext, Quot.sound]
+'Aperanton.StapledKernelUnderTheTransportedCoMovingMove4D.transMove_apply' depends on axioms: [propext, Quot.sound]
+'Aperanton.StapledKernelUnderTheTransportedCoMovingMove4D.transMove_intra' depends on axioms: [propext, Quot.sound]
+'Aperanton.StapledKernelUnderTheTransportedCoMovingMove4D.transMove_exitLink' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelUnderTheTransportedCoMovingMove4D.continuous_condStepHol'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelUnderTheTransportedCoMovingMove4D.continuous_fwdTransPath'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelUnderTheTransportedCoMovingMove4D.continuous_farTrans' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelUnderTheTransportedCoMovingMove4D.continuous_transField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelUnderTheTransportedCoMovingMove4D.continuous_transMove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelUnderTheTransportedCoMovingMove4D.condStepHol_congr_intra' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.StapledKernelUnderTheTransportedCoMovingMove4D.fwdTransPath_congr_intra' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.StapledKernelUnderTheTransportedCoMovingMove4D.transField_congr_intra' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.StapledKernelUnderTheTransportedCoMovingMove4D.fwdTransPath_transMove' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.StapledKernelUnderTheTransportedCoMovingMove4D.measurePreserving_transMove_linkHaar4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelUnderTheTransportedCoMovingMove4D.farLoop_self' depends on axioms: [propext, Quot.sound]
+'Aperanton.StapledKernelUnderTheTransportedCoMovingMove4D.longTwoStep_transMove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelUnderTheTransportedCoMovingMove4D.stapledPathHolonomy_transMove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelUnderTheTransportedCoMovingMove4D.stapledPathHolonomy_transMove_treeOrder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelUnderTheTransportedCoMovingMove4D.stapledLinkAct_transMove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelUnderTheTransportedCoMovingMove4D.stapledLinkAct_transMove_sub_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelUnderTheTransportedCoMovingMove4D.continuous_stapledLinkAct_mul_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelUnderTheTransportedCoMovingMove4D.log_stapledLinkNorm_transMove_sub_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelUnderTheTransportedCoMovingMove4D.log_stapledLinkKer_transMove_sub_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelUnderTheTransportedCoMovingMove4D.log_stapledBlockKer_eq_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelUnderTheTransportedCoMovingMove4D.log_stapledBlockKer_transMove_sub_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelUnderTheTransportedCoMovingMove4D.stapled_integratedSlice_secondDifference_le_wilson_add_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelUnderTheTransportedCoMovingMove4D.softFibreMean_mono'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelUnderTheTransportedCoMovingMove4D.stapled_integratedSlice_secondDifference_le_wilson_add_commutators' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

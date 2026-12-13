@@ -1,0 +1,795 @@
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.lamR_eq_xR' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.xR_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.xR_le_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.cs_two_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.sum_eq_mul_heatSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.integrableOn_pow_mul_exp_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.integral_pow_mul_exp_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.integrableOn_freeG' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.freeSummand_eq_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.sum4_prod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.sum_freeG' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.freeT_eq_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.xR_eq_sh' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.sh_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.sh_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.sh_reflect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.inv_sh_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.sum_inv_odd_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.sum_inv_sh_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.sixteen_mul_le_sq_sum_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.inv_lamR_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.boxSum_inv_lamR_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.p2R_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.p2R_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.abs_redT2_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.xR_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.heatSum_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.inv_sq_add_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.sum_inv_sq_add_odd_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.sum_exp_neg_odd_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.exp_neg_xR_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.heatSum_zero_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.pow_mul_exp_neg_le_factorial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.heatSum_le_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.xR_reflect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.xR_double' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.xR_two_mul_reflect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.sum_range_two_mul_reflect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.heatSum_two_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.sum_two_mul_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.scaling_zero_low' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.scaling_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.abs_heatSum_zero_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.abs_heatSum_zero_sub_le_explicit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.scaling_one_low' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.scaling_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.abs_heatSum_one_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.abs_heatSum_one_sub_le_explicit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.abs_midpoint_sum_sub_integral_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.gridMean_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.contMean_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.gridMean_sub_const_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.contMean_sub_const_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.four_sin_sq_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.abs_gridMean_sub_contMean_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.antitoneOn_exp_neg_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.antitoneOn_add_inv_mul_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.antitoneOn_quad_mul_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.abs_gridMean_sub_contMean_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.abs_gridMean_sub_contMean_add_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.abs_gridMean_sub_contMean_quad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.heatMean_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.abs_heatSum_zero_sub_heatMean_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.abs_heatSum_one_sub_heatMean_raw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.abs_heatSum_two_sub_heatMean_raw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.one_sub_exp_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.abs_heatSum_one_sub_heatMean_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.abs_heatSum_two_sub_heatMean_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.le_of_forall_le_add_div' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.exists_abs_heatSum_sub_heatMean_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.heatMean_le_of_heatSum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.heatSum_le_four_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.heatMean_le_four_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.heatMean_zero_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.heatMean_le_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.freeQ_eq_freeP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.freeP_eq_lead_add_rest' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.four_mul_freeLead' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.abs_mul4_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.abs_mul4_sub_mul4_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.abs_freeP_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.abs_freeLead_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.abs_freeRest_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.gaussR_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.gaussR_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.mul_gaussR_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.gaussR_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.gaussR_four_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.gaussR_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.gaussR_pow_five' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.sqrt_two_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.gauss_one_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.gauss_two_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.heatSum_le_gaussR' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.heatMean_le_gaussR' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.abs_le_of_nonneg_of_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.scale_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.scale_mono3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.abs_freeQ_sub_freeQinf_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.exp_neg_eight_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.abs_freeQ_sub_four_mul_freeQ_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.gaussA_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.gaussA_le_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.intervalIntegral_le_integral_Ioi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.sqrt_div_le_mul_gaussR' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.exp_neg_le_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.two_div_pi_mul_gauss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.sin_facts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.exp_neg_four_sin_sq_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.gauss_tail_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.integral_exp_four_sin_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.integral_exp_four_sin_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.heatMean_zero_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.abs_heatMean_zero_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.integral_sq_mul_exp_neg_mul_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.integrableOn_sq_mul_exp_neg_mul_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.add_inv_mul_exp_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.add_inv_four_sin_sq_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.contMean_add_inv_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.two_div_pi_mul_gauss_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.integral_add_inv_four_sin_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.integral_add_inv_four_sin_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.abs_contMean_add_inv_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.heatMean_one_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.abs_heatMean_one_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.gaussC_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.abs_freeQinf_add_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.integrableOn_freeQ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.integral_Ioi_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.abs_freeT_doubling_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.abs_freeT_doubling_sqrt_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.summable_freeT_doubling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.exists_tendsto_freeT_add_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.iotaIdx_of_lt' depends on axioms: [propext]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.iotaIdx_add' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.sum_range_two_mul_iota' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.sum_range_four_mul_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.sum_iota_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.sum_mid_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.abs_sum_four_mul_sub_iota_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.abs_sum_le_of_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.abs_boxSum_four_mul_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.boxSum_iota_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.boxSum_inv_lamR_succ_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.cs_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.sn_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.cs_add_four_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.sn_add_four_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.cs_matched' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.sn_matched' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.p2R_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.xR_matched' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.xR_matched_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.cs_lower_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.cs_iota_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.cs_mid_nonpos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.cs_iota_succ_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.xR_iota_le_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.two_le_xR_mid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.xR_iota_succ_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.one_div_le_sh' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.p2R_le_ten_mul_xR' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.xR_add_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.p2R_le_ten_mul_xR_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.lam_matched_alg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.inv_sq_matched_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.two_div_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.redT1_term_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.boxSum_const_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.boxSum_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.abs_boxSum_sub_boxSum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.iotaIdx_lt' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.cs_sq_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.redT1_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.abs_redT1Summand_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.redT1_matched_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.abs_boxSum_doubling_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.boxSum_inv_lamR_sq_four_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.abs_redT1_doubling_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.one_sub_cos_add_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.one_sub_cs_sum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.abs_cs_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.abs_chXiR_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.cs_matched_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.lam_matched' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.add_sq_mul_inv_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.abs_double_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.abs_double_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.chXi_matched_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.redT3_term_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.redT3_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.abs_redT3Summand_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.redT3_matched_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.abs_redT3_doubling_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.cs_mul_add_sn_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.sn_diff_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.xR_succ_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.lamR_succ_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.one_sub_cs_sq_le_xR' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.sn_succ_sq_le_xR' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.two_point_sq_le_gen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.far_two_point_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.redT4_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.abs_redT4Summand_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.comparable_of_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.two_point_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.tau_facts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.phi_facts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.cross_matched_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.sq_diff_assembly' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.redT4_term_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.lamR_matched_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.lamR_matched_succ_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.redT4_matched_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.abs_redT4_doubling_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.triSum_const_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.triSum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.abs_triSum_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.triSum_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.abs_triSum_four_mul_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.triSum_iota_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.sum3_prod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.amgm3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.sum_inv_odd_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.inv_xR_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.sum_inv_xR_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.gW_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.gW_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.abs_gW_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.pow_sub_pow_le_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.rho_sq_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.rho_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.rho_pow_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.rho_doubling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.wardT_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.wardRho_facts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.wardG_far_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.wardG_matched_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.triSum_wardG_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.p2R_four_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.one_le_sq_mul_p2R' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.p2R_four_mul_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.abs_triSum_wardG_doubling_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.abs_wardT_doubling_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.one_add_log_pow_four_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.p2R_mul_log_pow_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.abs_redT2_doubling_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.abs_oneLoopChargedPart_doubling_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.abs_oneLoopChargedPart_dyadic_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.summable_oneLoopChargedPart_doubling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.exists_tendsto_oneLoopChargedPart_add_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.exists_abs_oneLoopChargedPart_add_log_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.log_side_succ_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.abs_oneLoopChargedPart_dyadic_base_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.summable_oneLoopChargedPart_doubling_base' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.exists_abs_oneLoopChargedPart_base_add_log_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.eleven_div_three_pi_sq_mul_log_two_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.eleven_div_three_pi_sq_eq_eight_mul_beta0Coeff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.abs_oneLoopChargedPart_doubling_add_two_oneLoopStep_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.tendsto_oneLoopChargedPart_doubling_base' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.oneLoopLine_add_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.oneLoopLine_even' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.oneLoopLine_dyadic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.abs_oneLoopLine_gain_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.tendsto_oneLoopLine_gain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D.tendsto_oneLoopLine_atTop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

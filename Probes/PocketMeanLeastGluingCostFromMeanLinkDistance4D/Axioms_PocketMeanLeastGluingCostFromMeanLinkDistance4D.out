@@ -1,0 +1,36 @@
+'Aperanton.PocketMeanLeastGluingCostFromMeanLinkDistance4D.plaquetteHolonomy4D_congr_fourLinks' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.PocketMeanLeastGluingCostFromMeanLinkDistance4D.stapledPathDeficit_congr_ends' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PocketMeanLeastGluingCostFromMeanLinkDistance4D.touchCost_congr_on_reads' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PocketMeanLeastGluingCostFromMeanLinkDistance4D.touchCost_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PocketMeanLeastGluingCostFromMeanLinkDistance4D.touchCost_le_of_linkwise_on_reads' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PocketMeanLeastGluingCostFromMeanLinkDistance4D.gluingCost_le_of_reference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PocketMeanLeastGluingCostFromMeanLinkDistance4D.linkDistance_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PocketMeanLeastGluingCostFromMeanLinkDistance4D.continuous_linkDistance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PocketMeanLeastGluingCostFromMeanLinkDistance4D.gluingCost_le_of_linkDistance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PocketMeanLeastGluingCostFromMeanLinkDistance4D.meanLeastGluingCost_of_meanLinkDistance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PocketMeanLeastGluingCostFromMeanLinkDistance4D.pocketMeanLeastGluingCostHyp_of_meanLinkDistance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PocketMeanLeastGluingCostFromMeanLinkDistance4D.stepSetCondExpect_exists_connectedBadPocket_le_of_meanLinkDistance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

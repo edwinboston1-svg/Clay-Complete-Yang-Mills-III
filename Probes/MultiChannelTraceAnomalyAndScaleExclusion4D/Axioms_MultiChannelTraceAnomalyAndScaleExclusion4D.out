@@ -1,0 +1,4 @@
+'Aperanton.MultiChannelTraceAnomalyAndScaleExclusion4D.layer3B_clayComplete_of_goodEvent_cover_and_excited_noether' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

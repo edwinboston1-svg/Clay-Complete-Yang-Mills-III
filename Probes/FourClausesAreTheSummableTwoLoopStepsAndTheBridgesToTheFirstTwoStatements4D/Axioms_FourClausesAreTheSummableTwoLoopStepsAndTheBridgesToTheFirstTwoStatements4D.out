@@ -1,0 +1,46 @@
+'Aperanton.FourClausesAreTheSummableTwoLoopStepsAndTheBridgesToTheFirstTwoStatements4D.summableTwoLoopSteps_of_lastCold_oneStep_matching' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourClausesAreTheSummableTwoLoopStepsAndTheBridgesToTheFirstTwoStatements4D.summableTwoLoopSteps_of_lastCold_oneStep_matching_at_the_bar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourClausesAreTheSummableTwoLoopStepsAndTheBridgesToTheFirstTwoStatements4D.summableTwoLoopSteps_of_lastCold_twoLadder_matching_self_growing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourClausesAreTheSummableTwoLoopStepsAndTheBridgesToTheFirstTwoStatements4D.summableTwoLoopSteps_of_lastCold_twoLadder_matching_four_clauses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourClausesAreTheSummableTwoLoopStepsAndTheBridgesToTheFirstTwoStatements4D.summableTwoLoopSteps_of_fourClauses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourClausesAreTheSummableTwoLoopStepsAndTheBridgesToTheFirstTwoStatements4D.fourClauses_iff_summableTwoLoopSteps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourClausesAreTheSummableTwoLoopStepsAndTheBridgesToTheFirstTwoStatements4D.summableTwoLoopSteps_of_forward_twoLoop_invSq_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourClausesAreTheSummableTwoLoopStepsAndTheBridgesToTheFirstTwoStatements4D.summableTwoLoopSteps_of_uv_coldTilt_sandwich_and_anchor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourClausesAreTheSummableTwoLoopStepsAndTheBridgesToTheFirstTwoStatements4D.fourClauses_of_uv_coldTilt_sandwich_and_anchor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourClausesAreTheSummableTwoLoopStepsAndTheBridgesToTheFirstTwoStatements4D.anchor_at_every_threshold_of_summableTwoLoopSteps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourClausesAreTheSummableTwoLoopStepsAndTheBridgesToTheFirstTwoStatements4D.anchor_at_every_threshold_of_fourClauses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourClausesAreTheSummableTwoLoopStepsAndTheBridgesToTheFirstTwoStatements4D.anchor_of_one_cold_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourClausesAreTheSummableTwoLoopStepsAndTheBridgesToTheFirstTwoStatements4D.fourClauses_of_uv_coldTilt_sandwich_and_one_cold_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourClausesAreTheSummableTwoLoopStepsAndTheBridgesToTheFirstTwoStatements4D.fourClauses_iff_anchor_of_uv_coldTilt_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourClausesAreTheSummableTwoLoopStepsAndTheBridgesToTheFirstTwoStatements4D.uvColdTiltSandwich_of_lastCold_below' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

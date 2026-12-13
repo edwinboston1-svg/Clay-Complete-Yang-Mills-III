@@ -1,0 +1,6 @@
+import Aperanton.LastColdStepRemainderFromASecondOrderBound4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.LastColdStepRemainderFromASecondOrderBound4D.summable_remainder_of_second_order
+#print axioms Aperanton.LastColdStepRemainderFromASecondOrderBound4D.clayComplete4D_of_lastCold_twoLadder_matching_second_order

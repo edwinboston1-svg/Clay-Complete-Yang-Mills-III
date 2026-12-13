@@ -1,0 +1,16 @@
+'Aperanton.LayerChainNonnegativePickupRatioTwoExteriors4D.layeredExteriorV_linPath_diff_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LayerChainNonnegativePickupRatioTwoExteriors4D.boxProbExpect_nonneg_pickup_ratio_behind_chain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LayerChainNonnegativePickupRatioTwoExteriors4D.chainConvex_linPath_of_flat_ends' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LayerChainNonnegativePickupRatioTwoExteriors4D.boxProbExpect_flatLayered_nonneg_pickup_ratio_of_flat_ends' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LayerChainNonnegativePickupRatioTwoExteriors4D.boxProbExpect_flatLayered_nonneg_pickup_ratio_two_exteriors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

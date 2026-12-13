@@ -1,0 +1,16 @@
+'Aperanton.AnchorRefutesTheUnreachedThresholdOfTheSandwich4D.not_lastCold_below_of_side_reaches' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnchorRefutesTheUnreachedThresholdOfTheSandwich4D.lastCold_below_iff_no_side_reaches' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnchorRefutesTheUnreachedThresholdOfTheSandwich4D.not_lastCold_below_of_anchor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnchorRefutesTheUnreachedThresholdOfTheSandwich4D.uvColdTiltSandwich_iff_nonneg_of_lastCold_below' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnchorRefutesTheUnreachedThresholdOfTheSandwich4D.not_lastCold_below_of_uv_coldTilt_sandwich_and_anchor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

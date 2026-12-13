@@ -1,0 +1,19 @@
+'Aperanton.FinishLineOnTheStepLawOfTheLastColdCouplingAndTheNamedStatements4D.clayComplete4D_of_summableTwoLoopSteps_and_named_statements_along_read_schedules' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineOnTheStepLawOfTheLastColdCouplingAndTheNamedStatements4D.clayComplete4D_with_gap_of_summableTwoLoopSteps_and_named_statements_along_read_schedules' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineOnTheStepLawOfTheLastColdCouplingAndTheNamedStatements4D.groundedGap_of_summableTwoLoopSteps_and_named_statements_along_read_schedules' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineOnTheStepLawOfTheLastColdCouplingAndTheNamedStatements4D.clayCompleteFourStructures_of_summableTwoLoopSteps_and_hpyr_large_along_read_schedules' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineOnTheStepLawOfTheLastColdCouplingAndTheNamedStatements4D.clayComplete4D_of_summableTwoLoopSteps_and_rungProxies_and_named_statements' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineOnTheStepLawOfTheLastColdCouplingAndTheNamedStatements4D.clayComplete4D_of_summableTwoLoopSteps_and_rungMomentProduct_and_named_statements' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

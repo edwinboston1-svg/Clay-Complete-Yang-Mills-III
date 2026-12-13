@@ -1,0 +1,27 @@
+'Aperanton.LowEntropyWeibullCollarAndRiccatiFreeQuantifiedClayWeld4D.mul_factorial_le_pow_mul_factorial_pow' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.LowEntropyWeibullCollarAndRiccatiFreeQuantifiedClayWeld4D.weibull_pow_le_factorial_mul_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowEntropyWeibullCollarAndRiccatiFreeQuantifiedClayWeld4D.probGibbsExpect_exp_le_of_lowEntropy_kl_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowEntropyWeibullCollarAndRiccatiFreeQuantifiedClayWeld4D.ymExpect4D_exp_le_of_lowEntropy_collar_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowEntropyWeibullCollarAndRiccatiFreeQuantifiedClayWeld4D.ballCondExpect_weibull_moments_of_lowEntropy_collar_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowEntropyWeibullCollarAndRiccatiFreeQuantifiedClayWeld4D.hlfFree_hoffB_of_spanningCutSet_lowEntropy_collar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowEntropyWeibullCollarAndRiccatiFreeQuantifiedClayWeld4D.clayCompleteCorrelator_of_unboundedCold_lowEntropyCollar_and_algebraicCollar_layer3B' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowEntropyWeibullCollarAndRiccatiFreeQuantifiedClayWeld4D.su2_clayCompleteCorrelator_of_coldPointRates_lowEntropyCollar_and_algebraicCollar_layer3B' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowEntropyWeibullCollarAndRiccatiFreeQuantifiedClayWeld4D.const_magField_violates_pointwise_satisfies_kl_collar_foil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

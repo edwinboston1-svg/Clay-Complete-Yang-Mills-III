@@ -1,0 +1,15 @@
+import Aperanton.ExteriorMeanJensenOntoLadderPyramid4D
+
+open Aperanton.ExteriorMeanJensenOntoLadderPyramid4D
+
+#print axioms continuous_iterTrajBoltzmann_joint
+#print axioms continuous_trajTopConfig_joint
+#print axioms continuous_pyrCondExpect_joint
+#print axioms continuous_iterTowerBoltzmann4D
+#print axioms iterTowerBoltzmann4D_pos
+#print axioms integrable_iterTowerBoltzmann4D_mul
+#print axioms iterTowerExpect4D_mono
+#print axioms iterTowerExpect4D_add_const_mul
+#print axioms iterTowerExpect4D_topConfig_eq_ymExpect4D
+#print axioms ymExpect4D_weight_mul_exp_exteriorMean_le_iterTowerExpect4D_pyrCondExpect
+#print axioms ymExpect4D_weight_mul_exp_abs_exteriorMean_le_iterTowerExpect4D_pyrCondExpect

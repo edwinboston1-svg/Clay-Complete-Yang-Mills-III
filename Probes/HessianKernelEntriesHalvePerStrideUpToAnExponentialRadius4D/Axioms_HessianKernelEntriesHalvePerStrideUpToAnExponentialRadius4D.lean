@@ -1,0 +1,6 @@
+import Aperanton.HessianKernelEntriesHalvePerStrideUpToAnExponentialRadius4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.HessianKernelEntriesHalvePerStrideUpToAnExponentialRadius4D.card_regCollar3_strideGroup_le
+#print axioms Aperanton.HessianKernelEntriesHalvePerStrideUpToAnExponentialRadius4D.hessKernel_abs_le_half_pow_of_strides

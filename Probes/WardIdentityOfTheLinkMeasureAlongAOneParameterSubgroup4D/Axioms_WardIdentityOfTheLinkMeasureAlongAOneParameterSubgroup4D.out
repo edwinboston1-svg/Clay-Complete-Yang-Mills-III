@@ -1,0 +1,19 @@
+'Aperanton.WardIdentityOfTheLinkMeasureAlongAOneParameterSubgroup4D.continuous_re_trace_mul_rho' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WardIdentityOfTheLinkMeasureAlongAOneParameterSubgroup4D.re_trace_mul_rho_mul_oneParam' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WardIdentityOfTheLinkMeasureAlongAOneParameterSubgroup4D.hasDerivAt_re_trace_mul_rho_oneParam' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WardIdentityOfTheLinkMeasureAlongAOneParameterSubgroup4D.integral_orbit_derivative_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WardIdentityOfTheLinkMeasureAlongAOneParameterSubgroup4D.ward_identity_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WardIdentityOfTheLinkMeasureAlongAOneParameterSubgroup4D.ward_identity_linkTiltMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

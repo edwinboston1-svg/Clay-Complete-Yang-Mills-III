@@ -1,0 +1,12 @@
+import Aperanton.TiltSlopeFromFirstWeightAndHalfVariance4D
+
+open Aperanton.TiltSlopeFromFirstWeightAndHalfVariance4D
+
+#print axioms hasDerivAt_expMean_tilt
+#print axioms tiltPairSlope_le_zero_add
+#print axioms swapDefect4D_blocked_le_of_firstWeight
+#print axioms tiltRung_of_firstWeight
+#print axioms stapledStepBound_of_firstWeight
+#print axioms swapDefect4D_stapled_le_of_firstWeight
+#print axioms ymExpect4D_stapled_sub_coarse_eq_integral_expCov
+#print axioms abs_ymExpect4D_stapled_sub_coarse_le

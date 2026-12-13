@@ -1,0 +1,4 @@
+'Aperanton.ShortDistanceBundlesFromTheTestFreeMidpointStatement4D.threeBundles_of_testFreeMidpoint_and_named_statements' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

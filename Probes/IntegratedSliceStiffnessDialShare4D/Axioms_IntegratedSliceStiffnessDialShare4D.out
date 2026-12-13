@@ -1,0 +1,46 @@
+'Aperanton.IntegratedSliceStiffnessDialShare4D.wholeExpModeStiffness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessDialShare4D.fineOnlyModeStiffness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessDialShare4D.hasDerivAt_wholeExpModeStiffness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessDialShare4D.hasDerivAt_fineOnlyModeStiffness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessDialShare4D.cellDialShare4D_eq_one_sixteenth_ne_quarter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessDialShare4D.faceWeight_ratio_le_of_midpoint_convex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessDialShare4D.virialFaceDefect_abs_le_of_midpoint_convex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessDialShare4D.quadraticBox1D_stiffness_eq_schur_add_faceTerm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessDialShare4D.hasDerivAt_wholeExpQuadraticBox1D_stiffness_dialShare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessDialShare4D.evenPotential_oddLinear_oddDial_stiffnessResponse_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessDialShare4D.twoLoopEffectiveStiffness_dialShare_invSq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessDialShare4D.multiRung_dialShare_product_invSq_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessDialShare4D.oneRung_pinnedBlock_eq_softFibreMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessDialShare4D.oneRung_dialShare_coarseLink_first_and_second_response' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessDialShare4D.intraBlock_sixteenCells_pinnedBlock_sum_and_flatShare_one_sixteenth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

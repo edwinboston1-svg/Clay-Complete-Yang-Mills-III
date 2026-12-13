@@ -1,0 +1,13 @@
+import Aperanton.WittenSteinCramerRaoAndBondMoveWobbleBridge4D
+
+open MeasureTheory
+open Aperanton Aperanton.LatticeGaugeModel4D
+open Aperanton.BondMoveDecimation4D Aperanton.BondMoveAllAxes4D
+open Aperanton.WittenSteinCramerRaoAndBondMoveWobbleBridge4D
+
+#print axioms witten_stein_multimode_gram_bound
+#print axioms witten_stein_canonical_grad_cramer_rao_bound
+#print axioms stepAll_const_eq_six_plane_words
+#print axioms exists_permPlane4D_from_plane01
+#print axioms planePartition4D_double_all_target_in_ccss_slot
+#print axioms wobble_taylor_bridge_and_net_notch_rescue

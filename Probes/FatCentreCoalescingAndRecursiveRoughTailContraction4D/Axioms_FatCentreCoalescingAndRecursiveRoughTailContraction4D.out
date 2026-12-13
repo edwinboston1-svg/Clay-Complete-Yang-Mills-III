@@ -1,0 +1,59 @@
+'Aperanton.FatCentreCoalescingAndRecursiveRoughTailContraction4D.coreBlockDim' does not depend on any axioms
+'Aperanton.FatCentreCoalescingAndRecursiveRoughTailContraction4D.coalesceFatDim' does not depend on any axioms
+'Aperanton.FatCentreCoalescingAndRecursiveRoughTailContraction4D.coalesceFatEquiv' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.FatCentreCoalescingAndRecursiveRoughTailContraction4D.coreTopProj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FatCentreCoalescingAndRecursiveRoughTailContraction4D.coreBottomProj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FatCentreCoalescingAndRecursiveRoughTailContraction4D.coreInternalSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FatCentreCoalescingAndRecursiveRoughTailContraction4D.coalesceFatInnerPot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FatCentreCoalescingAndRecursiveRoughTailContraction4D.coalesceFatCoupling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FatCentreCoalescingAndRecursiveRoughTailContraction4D.coalesceFat_density_and_convex_preserve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FatCentreCoalescingAndRecursiveRoughTailContraction4D.flatLayered_fatCore_twoOuter_lipschitz_mean_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FatCentreCoalescingAndRecursiveRoughTailContraction4D.fatCore_outerShellCondMean_lipschitz_and_sq_mgf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FatCentreCoalescingAndRecursiveRoughTailContraction4D.embedFatCoreVec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FatCentreCoalescingAndRecursiveRoughTailContraction4D.concentricFatBall_twoCoarse_twoExteriors_lipschitzPickup_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FatCentreCoalescingAndRecursiveRoughTailContraction4D.concentricFatBall_outerShellCondMean_mgf_and_betaFree_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FatCentreCoalescingAndRecursiveRoughTailContraction4D.concentricFatBall_stepSetCondExpect_centred_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FatCentreCoalescingAndRecursiveRoughTailContraction4D.stepSetCondExpect_pull_out_off_set' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FatCentreCoalescingAndRecursiveRoughTailContraction4D.disjointSlices_stepSetCondExpect_prod_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FatCentreCoalescingAndRecursiveRoughTailContraction4D.roughRangeProd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FatCentreCoalescingAndRecursiveRoughTailContraction4D.closedForm_roughTail_on_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FatCentreCoalescingAndRecursiveRoughTailContraction4D.closedForm_nonnegRough_contraction_on_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FatCentreCoalescingAndRecursiveRoughTailContraction4D.closedForm_signed_centred_contraction_on_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

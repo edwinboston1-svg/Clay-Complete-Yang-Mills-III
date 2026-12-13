@@ -1,0 +1,9 @@
+import Aperanton.RoughCellSetJointBound4D
+
+open Aperanton.RoughCellSetJointBound4D
+
+#print axioms roughCells_iff_exists_choice
+#print axioms card_choice_image
+#print axioms measurableSet_allRough
+#print axioms wilsonProb4D_choice_rough_le
+#print axioms wilsonProb4D_roughCells_le

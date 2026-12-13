@@ -1,0 +1,11 @@
+import Aperanton.NestedBallConditionalTowerLaw4D
+
+#print axioms Aperanton.NestedBallConditionalTowerLaw4D.ballLinkPred_mono
+#print axioms Aperanton.NestedBallConditionalTowerLaw4D.ballCondExpect_congr_exterior
+#print axioms Aperanton.NestedBallConditionalTowerLaw4D.eq_zero_of_ymExpect4D_sq_eq_zero
+#print axioms Aperanton.NestedBallConditionalTowerLaw4D.ballCondExpect_tower
+#print axioms Aperanton.NestedBallConditionalTowerLaw4D.ballCondExpect_sub
+#print axioms Aperanton.NestedBallConditionalTowerLaw4D.ballCondExpect_increment_condMean_zero
+#print axioms Aperanton.NestedBallConditionalTowerLaw4D.ymExpect4D_ballCondExpect_eq
+
+-- DECLARATIONS LISTED 7

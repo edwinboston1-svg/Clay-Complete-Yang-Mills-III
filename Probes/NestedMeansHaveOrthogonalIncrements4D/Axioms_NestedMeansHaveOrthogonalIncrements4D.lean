@@ -1,0 +1,11 @@
+import Aperanton.NestedMeansHaveOrthogonalIncrements4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.NestedMeansHaveOrthogonalIncrements4D.mean_increment_eq_zero
+#print axioms Aperanton.NestedMeansHaveOrthogonalIncrements4D.increment_mem_range
+#print axioms Aperanton.NestedMeansHaveOrthogonalIncrements4D.inner_increment_eq_zero
+#print axioms Aperanton.NestedMeansHaveOrthogonalIncrements4D.sum_increment
+#print axioms Aperanton.NestedMeansHaveOrthogonalIncrements4D.norm_sq_sum_increment
+#print axioms Aperanton.NestedMeansHaveOrthogonalIncrements4D.norm_sq_le_of_budget
+#print axioms Aperanton.NestedMeansHaveOrthogonalIncrements4D.norm_sq_le_geometric

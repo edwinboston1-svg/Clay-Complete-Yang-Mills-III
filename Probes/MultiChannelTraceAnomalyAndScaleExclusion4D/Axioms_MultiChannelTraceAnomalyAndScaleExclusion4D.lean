@@ -1,0 +1,3 @@
+import Aperanton.MultiChannelTraceAnomalyAndScaleExclusion4D
+
+#print axioms Aperanton.MultiChannelTraceAnomalyAndScaleExclusion4D.layer3B_clayComplete_of_goodEvent_cover_and_excited_noether

@@ -1,0 +1,11 @@
+import Aperanton.CompactWindowFreeLandingColdGainAndTwoStageWeld4D
+
+open Aperanton.CompactWindowFreeLandingColdGainAndTwoStageWeld4D
+
+#print axioms compactWindowColdGain_of_window_empty
+#print axioms compactWindowColdTiltFreeLanding_of_carry
+#print axioms compactWindowColdGain_of_coldTiltFreeLanding
+#print axioms compactWindowColdGain_of_coldGainOn
+#print axioms uvEntrance_of_compactWindow_coldGain
+#print axioms simplyConnected_twoStage_of_compactWindow_coldGain
+#print axioms su2_twoStage_241_of_compactWindow_coldGain

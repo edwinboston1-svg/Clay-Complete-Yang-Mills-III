@@ -1,0 +1,19 @@
+'Aperanton.PuncturedFreeHoleChartEquipartitionAndFading4D.removal_inequality_twoCellSlice_flatBed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PuncturedFreeHoleChartEquipartitionAndFading4D.restFactor_singleSiteNonOriginGauge_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PuncturedFreeHoleChartEquipartitionAndFading4D.relTouchFactor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PuncturedFreeHoleChartEquipartitionAndFading4D.restFactor_relPocketRemoval_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PuncturedFreeHoleChartEquipartitionAndFading4D.relTouchFactor_le_of_badCells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PuncturedFreeHoleChartEquipartitionAndFading4D.puncturedFreeHole_chart_pairDeficit_mean_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

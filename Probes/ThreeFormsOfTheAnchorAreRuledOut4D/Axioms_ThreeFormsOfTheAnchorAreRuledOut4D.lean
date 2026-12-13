@@ -1,0 +1,5 @@
+import Aperanton.ThreeFormsOfTheAnchorAreRuledOut4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.ThreeFormsOfTheAnchorAreRuledOut4D.refutation

@@ -1,0 +1,19 @@
+'Aperanton.ZeroFreeStripFourthPowerAndNonColdZeroAccumulation4D.re_wilsonPartition4DComplex_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ZeroFreeStripFourthPowerAndNonColdZeroAccumulation4D.trivialZeroFreeLogPair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ZeroFreeStripFourthPowerAndNonColdZeroAccumulation4D.swapDefect4D_twoConstants_fourthPower_radius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ZeroFreeStripFourthPowerAndNonColdZeroAccumulation4D.exists_cold_side_of_cold_anchor_and_frequent_zeroFree_discs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ZeroFreeStripFourthPowerAndNonColdZeroAccumulation4D.finite_zeroFree_sides_of_noncold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ZeroFreeStripFourthPowerAndNonColdZeroAccumulation4D.finite_zeroFree_sides_at_first_noncold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

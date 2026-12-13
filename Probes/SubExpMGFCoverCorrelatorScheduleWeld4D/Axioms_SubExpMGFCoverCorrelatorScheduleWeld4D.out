@@ -1,0 +1,13 @@
+'Aperanton.SubExpMGFCoverCorrelatorScheduleWeld4D.exists_cantor_mixed_limit_along_schedule_subseq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SubExpMGFCoverCorrelatorScheduleWeld4D.layer3B_multichannel_subseq_along_schedule' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SubExpMGFCoverCorrelatorScheduleWeld4D.subExpMGF_cover_to_quotient_along_schedule' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SubExpMGFCoverCorrelatorScheduleWeld4D.clayCompleteCorrelator_of_subExpMGF_cover_uv_ward_and_ope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

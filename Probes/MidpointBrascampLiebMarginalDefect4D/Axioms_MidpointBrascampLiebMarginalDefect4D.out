@@ -1,0 +1,10 @@
+'Aperanton.MidpointBrascampLiebMarginalDefect4D.boxMarginalNegLog_midpoint_defect_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MidpointBrascampLiebMarginalDefect4D.boxMarginalNegLog_strong_midpoint_convex_of_fibre_and_cross' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MidpointBrascampLiebMarginalDefect4D.gaussianTwoBlock_one_marginal_parallelSum_of_fibre_and_cross' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

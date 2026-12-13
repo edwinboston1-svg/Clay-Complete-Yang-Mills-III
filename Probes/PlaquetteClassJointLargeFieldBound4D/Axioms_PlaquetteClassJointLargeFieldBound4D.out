@@ -1,0 +1,12 @@
+'Aperanton.PlaquetteClassJointLargeFieldBound4D.odd_val_eq_oddPos' depends on axioms: [propext, Quot.sound]
+'Aperanton.PlaquetteClassJointLargeFieldBound4D.val_add_parity' depends on axioms: [propext, Quot.sound]
+'Aperanton.PlaquetteClassJointLargeFieldBound4D.ymExpect4D_shiftedOrbit_set_exp_deficit_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteClassJointLargeFieldBound4D.ymExpect4D_planeClass_set_exp_deficit_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteClassJointLargeFieldBound4D.wilsonProb4D_le_of_planeClass_rough' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

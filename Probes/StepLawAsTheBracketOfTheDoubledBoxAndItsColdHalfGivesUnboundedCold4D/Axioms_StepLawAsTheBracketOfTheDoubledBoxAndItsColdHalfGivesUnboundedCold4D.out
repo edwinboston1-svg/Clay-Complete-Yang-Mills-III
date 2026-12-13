@@ -1,0 +1,16 @@
+'Aperanton.StepLawAsTheBracketOfTheDoubledBoxAndItsColdHalfGivesUnboundedCold4D.abs_lastColdOf_sub_le_iff_bracket' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepLawAsTheBracketOfTheDoubledBoxAndItsColdHalfGivesUnboundedCold4D.summableTwoLoopSteps_iff_doubledBoxBracket' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepLawAsTheBracketOfTheDoubledBoxAndItsColdHalfGivesUnboundedCold4D.fourClauses_iff_doubledBoxBracket' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepLawAsTheBracketOfTheDoubledBoxAndItsColdHalfGivesUnboundedCold4D.unboundedCold_of_cold_points_of_doubled_boxes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepLawAsTheBracketOfTheDoubledBoxAndItsColdHalfGivesUnboundedCold4D.unboundedCold_of_cold_half_of_bracket' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

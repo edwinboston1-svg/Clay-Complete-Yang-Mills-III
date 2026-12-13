@@ -1,0 +1,28 @@
+'Aperanton.NeutralColdFluxEquivUnboundedColdAndWindowForwardStep4D.NeutralColdFluxPointHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NeutralColdFluxEquivUnboundedColdAndWindowForwardStep4D.unboundedCold_of_neutralColdFluxPointHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NeutralColdFluxEquivUnboundedColdAndWindowForwardStep4D.neutralColdFluxPointHyp_of_seqHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NeutralColdFluxEquivUnboundedColdAndWindowForwardStep4D.neutralColdFluxSeqHyp_of_unboundedCold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NeutralColdFluxEquivUnboundedColdAndWindowForwardStep4D.unboundedCold_iff_neutralColdFluxSeqHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NeutralColdFluxEquivUnboundedColdAndWindowForwardStep4D.unboundedCold_iff_neutralColdFluxPointHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NeutralColdFluxEquivUnboundedColdAndWindowForwardStep4D.su2_unboundedCold_iff_neutralColdFluxSeqHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NeutralColdFluxEquivUnboundedColdAndWindowForwardStep4D.unboundedCold_of_window_forward_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NeutralColdFluxEquivUnboundedColdAndWindowForwardStep4D.unboundedCold_iff_no_barrier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

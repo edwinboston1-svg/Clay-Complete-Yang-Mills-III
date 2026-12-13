@@ -1,0 +1,11 @@
+import Aperanton.CubicColdBoxEquivalence4D
+
+#print axioms Aperanton.CubicColdBoxEquivalence4D.shifted_cubic_eq_sum_boxDefect
+#print axioms Aperanton.CubicColdBoxEquivalence4D.shifted_cubic_le_sharp_sum
+#print axioms Aperanton.CubicColdBoxEquivalence4D.shifted_cubic_le_140_sq
+#print axioms Aperanton.CubicColdBoxEquivalence4D.cubicDefect_two_mul_le_140_swapDefect_sq
+#print axioms Aperanton.CubicColdBoxEquivalence4D.cubicDefect_two_mul_le_140_sq
+#print axioms Aperanton.CubicColdBoxEquivalence4D.cubicDefect_eight_mul_le_bar_of_swapDefect_le_bar
+#print axioms Aperanton.CubicColdBoxEquivalence4D.unboundedCold_cubicDefect_iff_swapDefect4D
+
+-- DECLARATIONS LISTED 7

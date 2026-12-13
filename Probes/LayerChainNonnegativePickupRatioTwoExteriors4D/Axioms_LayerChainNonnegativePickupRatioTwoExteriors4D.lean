@@ -1,0 +1,9 @@
+import Aperanton.LayerChainNonnegativePickupRatioTwoExteriors4D
+
+open Aperanton.LayerChainNonnegativePickupRatioTwoExteriors4D
+
+#print axioms layeredExteriorV_linPath_diff_bounds
+#print axioms boxProbExpect_nonneg_pickup_ratio_behind_chain
+#print axioms chainConvex_linPath_of_flat_ends
+#print axioms boxProbExpect_flatLayered_nonneg_pickup_ratio_of_flat_ends
+#print axioms boxProbExpect_flatLayered_nonneg_pickup_ratio_two_exteriors

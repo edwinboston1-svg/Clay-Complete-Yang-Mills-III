@@ -1,0 +1,56 @@
+'Aperanton.FixedOctaveSmallFieldTruncationAndCoulombAF4D.globalPlaqSmallFieldEvent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FixedOctaveSmallFieldTruncationAndCoulombAF4D.smallFieldCondExpect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FixedOctaveSmallFieldTruncationAndCoulombAF4D.smallFieldCondSiteCorr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FixedOctaveSmallFieldTruncationAndCoulombAF4D.smallFieldCondCov2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FixedOctaveSmallFieldTruncationAndCoulombAF4D.globalPlaqSmallFieldEvent_open_gaugeInv_and_tail_evenBox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FixedOctaveSmallFieldTruncationAndCoulombAF4D.smallField_truncation_siteCorr24_and_cov2_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FixedOctaveSmallFieldTruncationAndCoulombAF4D.superpoly_tendsto_zero_smallField_truncation_sqrtInv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FixedOctaveSmallFieldTruncationAndCoulombAF4D.superpoly_tendsto_zero_smallField_truncation_constEps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FixedOctaveSmallFieldTruncationAndCoulombAF4D.fixedOctaveSide' depends on axioms: [propext]
+'Aperanton.FixedOctaveSmallFieldTruncationAndCoulombAF4D.instNeZeroFixedOctaveSide' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FixedOctaveSmallFieldTruncationAndCoulombAF4D.fixedOctave_rescaled_smallField_truncation_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FixedOctaveSmallFieldTruncationAndCoulombAF4D.fixedOctave_smallField_laplace_to_bare_coulomb' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FixedOctaveSmallFieldTruncationAndCoulombAF4D.movingOctave_iterCoarse_coulomb_of_smallField_laplace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FixedOctaveSmallFieldTruncationAndCoulombAF4D.deepUVReflPairTest4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FixedOctaveSmallFieldTruncationAndCoulombAF4D.deepUVBumpLatVar4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FixedOctaveSmallFieldTruncationAndCoulombAF4D.hLat_af_sc_and_hv_floor_of_movingOctave_coulomb' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FixedOctaveSmallFieldTruncationAndCoulombAF4D.fosc_master_hLat_af_sc_and_hv_floor_of_smallField_laplace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FixedOctaveSmallFieldTruncationAndCoulombAF4D.su2_globalPlaqSmallFieldEvent_tail_and_truncation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FixedOctaveSmallFieldTruncationAndCoulombAF4D.su2_smallField_empty_nonpos_and_zero_beta_foils' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

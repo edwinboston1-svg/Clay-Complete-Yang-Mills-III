@@ -1,0 +1,43 @@
+'Aperanton.CubicCoefficientOfIntegratedSliceIsDialResponseToFineForce4D.boxProbExpect_centred_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubicCoefficientOfIntegratedSliceIsDialResponseToFineForce4D.boxProbExpect_centredSq_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubicCoefficientOfIntegratedSliceIsDialResponseToFineForce4D.boxProbExpect_succ_force_mean_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubicCoefficientOfIntegratedSliceIsDialResponseToFineForce4D.boxProbExpect_succ_second_virial_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubicCoefficientOfIntegratedSliceIsDialResponseToFineForce4D.boxProbExpect_succ_centredCube_mul_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubicCoefficientOfIntegratedSliceIsDialResponseToFineForce4D.boxProbExpect_succ_centredCube_mul_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubicCoefficientOfIntegratedSliceIsDialResponseToFineForce4D.firstCoord_fibre_centredCube_mul_sharpness_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubicCoefficientOfIntegratedSliceIsDialResponseToFineForce4D.firstCoord_kernel_stiffness_third_variation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubicCoefficientOfIntegratedSliceIsDialResponseToFineForce4D.firstCoord_kernel_cubic_eq_dial_response' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubicCoefficientOfIntegratedSliceIsDialResponseToFineForce4D.blockKernelForce_id_single_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubicCoefficientOfIntegratedSliceIsDialResponseToFineForce4D.blockKernelForce_eq_fineForce_sub_fibreForce' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubicCoefficientOfIntegratedSliceIsDialResponseToFineForce4D.firstCoord_kernelForce_mean_eq_fineForce_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubicCoefficientOfIntegratedSliceIsDialResponseToFineForce4D.hasDerivAt_firstCoord_fineForce_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubicCoefficientOfIntegratedSliceIsDialResponseToFineForce4D.firstCoord_boxMarginal_first_variation_eq_fineForce_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,43 @@
+'Aperanton.TouchSplitPocketWeightByRemovalInequality4D.continuous_stapledPathDeficit_field' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TouchSplitPocketWeightByRemovalInequality4D.continuous_stapledLinkKer_field' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TouchSplitPocketWeightByRemovalInequality4D.stapledPathHolonomy_congr_ends' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TouchSplitPocketWeightByRemovalInequality4D.stapledLinkKer_congr_ends' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TouchSplitPocketWeightByRemovalInequality4D.plaquetteHolonomy4D_congr_off_touch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TouchSplitPocketWeightByRemovalInequality4D.stapledLinkKer_congr_off_touch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TouchSplitPocketWeightByRemovalInequality4D.blockStepDensity_eq_touch_mul_rest' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TouchSplitPocketWeightByRemovalInequality4D.restFactor_congr_off_touch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TouchSplitPocketWeightByRemovalInequality4D.touchFactor_le_of_badCells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TouchSplitPocketWeightByRemovalInequality4D.exp_neg_touchCost_le_touchFactor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TouchSplitPocketWeightByRemovalInequality4D.touchCost_le_of_linkwise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TouchSplitPocketWeightByRemovalInequality4D.removal_inequality_linkSet_of_integrands' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TouchSplitPocketWeightByRemovalInequality4D.touchSplit_removal_stepSetIntegral_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TouchSplitPocketWeightByRemovalInequality4D.touchSplit_pocket_stepSetCondExpect_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

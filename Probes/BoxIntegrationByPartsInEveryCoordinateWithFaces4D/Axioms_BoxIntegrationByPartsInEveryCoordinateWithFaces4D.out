@@ -1,0 +1,16 @@
+'Aperanton.BoxIntegrationByPartsInEveryCoordinateWithFaces4D.boxIterIntegral_coord_deriv_eq_faces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxIntegrationByPartsInEveryCoordinateWithFaces4D.boxIterIntegral_coord_weighted_ibp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxIntegrationByPartsInEveryCoordinateWithFaces4D.boxProbExpect_coord_ibp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxIntegrationByPartsInEveryCoordinateWithFaces4D.boxProbExpect_finsetSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxIntegrationByPartsInEveryCoordinateWithFaces4D.boxProbExpect_dir_ibp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

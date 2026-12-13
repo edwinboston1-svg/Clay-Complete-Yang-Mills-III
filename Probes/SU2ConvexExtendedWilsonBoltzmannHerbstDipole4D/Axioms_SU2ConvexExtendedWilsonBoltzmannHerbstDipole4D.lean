@@ -1,0 +1,19 @@
+import Aperanton.SU2ConvexExtendedWilsonBoltzmannHerbstDipole4D
+
+open Set
+open Aperanton Aperanton.ClayYangMillsDefs Aperanton.Peristrophe
+open Aperanton.LatticeGaugeModel4D
+open Aperanton.ColdBoxCompanionSpecs4D
+open Aperanton.SUNCompactSimpleLieGroup4D
+open Aperanton.SmoothConvexFibreExtensionAndPureUVCollar4D
+open Aperanton.PureUVCurvedFibreBakryEmeryAndWeibull4D
+open Aperanton.WeitzenbockLatticeGreenTent4D
+open Aperanton.SU2ConvexExtendedWilsonBoltzmannHerbstDipole4D
+
+#print axioms convexCosExt_even
+#print axioms one_sub_cos_le_convexCosExt
+#print axioms convexCosExt_gt_pi_div_two_fails_foil
+#print axioms su2ConvexWilsonBoltzmann4D_pos_gaugeInv_le_and_smallField_eq
+#print axioms tentAnnulus_curl_link_l2_le_inv_pow6_and_pow4
+#print axioms ymExpect4D_su2_smallField_herbst_lsi_mgf_le
+#print axioms ymExpect4D_su2_tentAnnulus_curl_dipole_mgf_le

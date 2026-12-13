@@ -1,0 +1,22 @@
+'Aperanton.UnboundedColdCorrelatorClayWeld4D.FreeScheduleLayer3BDataHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnboundedColdCorrelatorClayWeld4D.FreeScheduleLayer3BAtLatticeLimitHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnboundedColdCorrelatorClayWeld4D.clayCompleteCorrelator_of_meshContraction_and_layer3B_atLatticeLimit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnboundedColdCorrelatorClayWeld4D.clayCompleteCorrelator_of_coldSchedule_fourWalls_and_layer3B_atLatticeLimit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnboundedColdCorrelatorClayWeld4D.clayCompleteCorrelator_of_coldSchedule_spanningCutSet_and_layer3B_atLatticeLimit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnboundedColdCorrelatorClayWeld4D.clayCompleteCorrelator_of_unboundedCold_spanningCutSet_and_layer3B_atLatticeLimit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnboundedColdCorrelatorClayWeld4D.clayCompleteCorrelator_of_step_exit_spanningCutSet_and_layer3B_atLatticeLimit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

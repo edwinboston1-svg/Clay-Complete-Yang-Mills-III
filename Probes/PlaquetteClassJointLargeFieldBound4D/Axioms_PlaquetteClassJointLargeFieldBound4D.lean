@@ -1,0 +1,9 @@
+import Aperanton.PlaquetteClassJointLargeFieldBound4D
+
+open Aperanton.PlaquetteClassJointLargeFieldBound4D
+
+#print axioms odd_val_eq_oddPos
+#print axioms val_add_parity
+#print axioms ymExpect4D_shiftedOrbit_set_exp_deficit_le
+#print axioms ymExpect4D_planeClass_set_exp_deficit_le
+#print axioms wilsonProb4D_le_of_planeClass_rough

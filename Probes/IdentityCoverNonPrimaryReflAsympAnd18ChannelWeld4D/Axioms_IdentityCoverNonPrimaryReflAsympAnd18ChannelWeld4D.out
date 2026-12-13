@@ -1,0 +1,91 @@
+'Aperanton.IdentityCoverNonPrimaryReflAsympAnd18ChannelWeld4D.icnrReflStep0' depends on axioms: [propext]
+'Aperanton.IdentityCoverNonPrimaryReflAsympAnd18ChannelWeld4D.icnrPlaqSteps' does not depend on any axioms
+'Aperanton.IdentityCoverNonPrimaryReflAsympAnd18ChannelWeld4D.icnrLollipopSteps' depends on axioms: [propext]
+'Aperanton.IdentityCoverNonPrimaryReflAsympAnd18ChannelWeld4D.icnrParTransSpatialPlaq' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.IdentityCoverNonPrimaryReflAsympAnd18ChannelWeld4D.icnrCurvQuadParTrans' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverNonPrimaryReflAsympAnd18ChannelWeld4D.icnrCurvQuadCovDerivRem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverNonPrimaryReflAsympAnd18ChannelWeld4D.icnrCurvQuadAllReflRem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverNonPrimaryReflAsympAnd18ChannelWeld4D.figEightHead' depends on axioms: [propext]
+'Aperanton.IdentityCoverNonPrimaryReflAsympAnd18ChannelWeld4D.figEightMix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverNonPrimaryReflAsympAnd18ChannelWeld4D.emCovDerivHead' depends on axioms: [propext]
+'Aperanton.IdentityCoverNonPrimaryReflAsympAnd18ChannelWeld4D.emCovDerivMix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverNonPrimaryReflAsympAnd18ChannelWeld4D.curvQuadRaw_all256_cellRefl0_and_loopCombo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverNonPrimaryReflAsympAnd18ChannelWeld4D.centredShiftScale_cellRefl0_of_shift_add_rem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverNonPrimaryReflAsympAnd18ChannelWeld4D.siteSymSecondDiff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverNonPrimaryReflAsympAnd18ChannelWeld4D.schwartz_symSecondDiff_and_schwinger_o_a_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverNonPrimaryReflAsympAnd18ChannelWeld4D.hrefl_sc_asymp_of_unreflected_shiftDiff_and_damped_decomp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverNonPrimaryReflAsympAnd18ChannelWeld4D.icnrInrCombo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverNonPrimaryReflAsympAnd18ChannelWeld4D.IsReflWiredRenormPackage4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverNonPrimaryReflAsympAnd18ChannelWeld4D.hrefl_sc_asymp_of_reflWiredPackage_and_weibull_shell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverNonPrimaryReflAsympAnd18ChannelWeld4D.Layer3BIdentityCoverNonPrimaryReflReducedHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverNonPrimaryReflAsympAnd18ChannelWeld4D.Layer3BIdentityCoverNonPrimaryReflReducedAtLatticeLimitHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverNonPrimaryReflAsympAnd18ChannelWeld4D.Layer3BIdentityCoverNonPrimaryReflClusterFreeHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverNonPrimaryReflAsympAnd18ChannelWeld4D.Layer3BIdentityCoverNonPrimaryReflClusterFreeAtLatticeLimitHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverNonPrimaryReflAsympAnd18ChannelWeld4D.unifiedMinimal_of_nonPrimaryReflReduced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverNonPrimaryReflAsympAnd18ChannelWeld4D.specSO4Reduced_of_nonPrimaryReflReduced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverNonPrimaryReflAsympAnd18ChannelWeld4D.unifiedClusterFree_of_nonPrimaryReflClusterFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverNonPrimaryReflAsympAnd18ChannelWeld4D.j2_fourLayer_clayComplete4D_of_simplyConnected_nonPrimaryReflClusterFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverNonPrimaryReflAsympAnd18ChannelWeld4D.clayComplete4D_of_simplyConnected_nonPrimaryReflReduced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverNonPrimaryReflAsympAnd18ChannelWeld4D.sun_clayComplete4D_of_nonPrimaryReflReduced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverNonPrimaryReflAsympAnd18ChannelWeld4D.su3_clayComplete4D_of_nonPrimaryReflReduced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverNonPrimaryReflAsympAnd18ChannelWeld4D.reflPlaqWordAt0' depends on axioms: [propext]
+'Aperanton.IdentityCoverNonPrimaryReflAsympAnd18ChannelWeld4D.reflClosedLoopPolyAt0' depends on axioms: [propext]
+'Aperanton.IdentityCoverNonPrimaryReflAsympAnd18ChannelWeld4D.canonicalReflWiredPUV' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverNonPrimaryReflAsympAnd18ChannelWeld4D.canonicalReflWiredTower4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverNonPrimaryReflAsympAnd18ChannelWeld4D.canonicalReflWiredTower4D_laws_and_sun_weylDiff_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

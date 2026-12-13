@@ -1,0 +1,85 @@
+'Aperanton.HessianOfTheIntegratedSliceAtEveryCoarseField4D.hasDerivAt_stapledLinkAct_mul_oneParam' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAtEveryCoarseField4D.stapledBlockKer_eq_mul_exp_sum_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAtEveryCoarseField4D.rightMoveField_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAtEveryCoarseField4D.weightedForceAt_eq_forceSumAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAtEveryCoarseField4D.rayExpAt_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAtEveryCoarseField4D.hasDerivAt_rayExpAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAtEveryCoarseField4D.hasDerivAt_weightedForceAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAtEveryCoarseField4D.continuous_rayExpAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAtEveryCoarseField4D.continuous_weightedForceAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAtEveryCoarseField4D.continuous_forceSumAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAtEveryCoarseField4D.abs_rayExpAt_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAtEveryCoarseField4D.abs_weightedForceAt_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAtEveryCoarseField4D.stapledBlockKer_rightMoveField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAtEveryCoarseField4D.hasDerivAt_neg_log_ymExpect4D_rightMove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAtEveryCoarseField4D.hessFormAt_const_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAtEveryCoarseField4D.hasDerivAt_rightMove_force_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAtEveryCoarseField4D.hasDerivAt_rightMove_force_mean_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAtEveryCoarseField4D.softFibreMean_forceSumAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAtEveryCoarseField4D.softFibreMean_mul_forceSumAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAtEveryCoarseField4D.forceSumAt_linkDelta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAtEveryCoarseField4D.forceSumAt_mul_linkDelta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAtEveryCoarseField4D.hessFormAt_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAtEveryCoarseField4D.hessFormAt_linkDelta_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAtEveryCoarseField4D.hessFormAt_eq_sum_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAtEveryCoarseField4D.hessFormAt_eq_sum_hessKernelAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAtEveryCoarseField4D.hessKernelAt_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAtEveryCoarseField4D.softFibreMean_matrixRange_eq_oneRung_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAtEveryCoarseField4D.hessKernelAt_offDiag_eq_oneRung' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

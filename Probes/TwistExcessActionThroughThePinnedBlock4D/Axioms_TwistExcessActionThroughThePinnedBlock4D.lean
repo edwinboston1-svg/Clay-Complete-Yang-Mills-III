@@ -1,0 +1,21 @@
+import Aperanton.TwistExcessActionThroughThePinnedBlock4D
+
+open Aperanton.TwistExcessActionThroughThePinnedBlock4D
+
+#print axioms pinnedBlock_pos
+#print axioms pinnedBlock_tilt_sub_const
+#print axioms tiltedMean_le_of_tiltedPinnedBlock_le
+#print axioms le_tiltedMean_of_le_tiltedPinnedBlock
+#print axioms abs_tiltedMean_sub_le_of_tiltedPinnedBlock
+#print axioms abs_mean_sub_tiltedMean_sub_le_of_pinnedBlock_osc
+#print axioms continuous_twPlaqSum'
+#print axioms twExpect_eq_tiltedMean
+#print axioms abs_periodicVortexExcessAction_sub_le_of_pinnedBlock_osc
+#print axioms abs_periodicVortexExcessAction_le_of_pinnedBlock_osc
+#print axioms abs_deriv_log_periodicTwistRatio_le_of_pinnedBlock_osc
+#print axioms periodicTwistRatio_pos
+#print axioms periodicTwistRatio_mul_exp_le_and_le_mul_exp
+#print axioms tiltedPinnedBlock_one
+#print axioms tiltedPinnedBlock_const
+#print axioms tiltedPinnedBlock_zero_sharpness
+#print axioms periodicVortexExcessAction_eq_centres_mismatch_zero_sharpness

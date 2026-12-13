@@ -1,0 +1,9 @@
+import Aperanton.KernelStiffnessUpperSideByMeanCurvatureOnABox4D
+
+open Aperanton.KernelStiffnessUpperSideByMeanCurvatureOnABox4D
+
+#print axioms blockVariable_id_single_zero
+#print axioms sum_single_zero_sq
+#print axioms hasDerivAt_blockKernelPotential_firstCoord
+#print axioms hasDerivAt_firstCoordFibreForce
+#print axioms firstCoord_kernel_stiffness_upper_side

@@ -1,0 +1,65 @@
+'Aperanton.KnabeHeatBathBlockAndInnerZoneCrossover4D.NonInteractingPair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KnabeHeatBathBlockAndInnerZoneCrossover4D.gibbsFluctProj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KnabeHeatBathBlockAndInnerZoneCrossover4D.patchUpdate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KnabeHeatBathBlockAndInnerZoneCrossover4D.condExpSub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KnabeHeatBathBlockAndInnerZoneCrossover4D.gibbsFluctProj_comm_and_inner_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KnabeHeatBathBlockAndInnerZoneCrossover4D.patch_operatorSq_of_frozenBoundary_poincare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KnabeHeatBathBlockAndInnerZoneCrossover4D.knabe_heatBath_poincare_of_operatorSq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KnabeHeatBathBlockAndInnerZoneCrossover4D.knabe_exactOverlap_poincare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KnabeHeatBathBlockAndInnerZoneCrossover4D.knabe_variableOverlap_poincare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KnabeHeatBathBlockAndInnerZoneCrossover4D.izCommEnergy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KnabeHeatBathBlockAndInnerZoneCrossover4D.izCommFloor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KnabeHeatBathBlockAndInnerZoneCrossover4D.simpleLie_izComm_groundState_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KnabeHeatBathBlockAndInnerZoneCrossover4D.abelian_izComm_infimum_zero_and_central_zeroGap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KnabeHeatBathBlockAndInnerZoneCrossover4D.twistedPlaneConfig4D' depends on axioms: [propext, Quot.sound]
+'Aperanton.KnabeHeatBathBlockAndInnerZoneCrossover4D.twistedPlaneConfig4D_holonomy_and_no_flat_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KnabeHeatBathBlockAndInnerZoneCrossover4D.so3_and_chiralSpin4k_falsifiers_vs_simplyConnected_faithful' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KnabeHeatBathBlockAndInnerZoneCrossover4D.rp_kernel_unitaryChar_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KnabeHeatBathBlockAndInnerZoneCrossover4D.pinned_classFunction_centerOdd_and_casimir_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KnabeHeatBathBlockAndInnerZoneCrossover4D.dressedCubePatch4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KnabeHeatBathBlockAndInnerZoneCrossover4D.knabe_dressedCutMid_poincare_of_patch_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KnabeHeatBathBlockAndInnerZoneCrossover4D.exists_exitSide_for_knabe_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KnabeHeatBathBlockAndInnerZoneCrossover4D.faithfulFormB_of_generalRangeExit_and_knabe_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

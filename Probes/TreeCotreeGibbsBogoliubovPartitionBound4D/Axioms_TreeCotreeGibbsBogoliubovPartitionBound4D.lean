@@ -1,0 +1,8 @@
+import Aperanton.TreeCotreeGibbsBogoliubovPartitionBound4D
+
+#print axioms Aperanton.TreeCotreeGibbsBogoliubovPartitionBound4D.one_sub_pow_le_nat_mul_one_sub
+#print axioms Aperanton.TreeCotreeGibbsBogoliubovPartitionBound4D.gibbs_bogoliubov_partition_lower_bound
+#print axioms Aperanton.TreeCotreeGibbsBogoliubovPartitionBound4D.cotree_vmf_six_beta_exact_cancellation
+#print axioms Aperanton.TreeCotreeGibbsBogoliubovPartitionBound4D.antitone_expect_le_neg_log_partition_div
+
+-- DECLARATIONS LISTED 4

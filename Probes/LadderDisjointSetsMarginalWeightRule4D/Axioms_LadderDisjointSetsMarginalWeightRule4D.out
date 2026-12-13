@@ -1,0 +1,17 @@
+'Aperanton.LadderDisjointSetsMarginalWeightRule4D.trajCondExpectW' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderDisjointSetsMarginalWeightRule4D.trajCondExpectW_iterTrajBoltzmann' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderDisjointSetsMarginalWeightRule4D.unionLinkEquiv' depends on axioms: [Classical.choice]
+'Aperanton.LadderDisjointSetsMarginalWeightRule4D.integral_patchTraj_union_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderDisjointSetsMarginalWeightRule4D.trajCondPartition_union_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderDisjointSetsMarginalWeightRule4D.trajCondExpect_union_eq_trajCondExpectW' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,7 @@
+import Aperanton.LadderStepMidpointCoerciveEffectiveWeight4D
+
+open Aperanton.LadderStepMidpointCoerciveEffectiveWeight4D
+
+#print axioms boxIterIntegral_mono_on_box
+#print axioms boxMarginalNegLog_sub_le
+#print axioms midpointCoercive_boxMarginal_of_ladder_step

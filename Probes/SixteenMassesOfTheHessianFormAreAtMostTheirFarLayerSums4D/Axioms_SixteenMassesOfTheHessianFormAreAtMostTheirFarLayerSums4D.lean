@@ -1,0 +1,12 @@
+import Aperanton.SixteenMassesOfTheHessianFormAreAtMostTheirFarLayerSums4D
+
+set_option autoImplicit false
+
+open Aperanton.SixteenMassesOfTheHessianFormAreAtMostTheirFarLayerSums4D
+
+#print axioms abs_sum_crossKernel_le_side_mul_layer_abs
+#print axioms abs_sum_crossKernel_le_of_layer_bound
+#print axioms abs_sum_crossKernel_hessKernelW_le_side_mul_layer_abs
+#print axioms abs_sum_crossKernel_hessKernelW_le_side_mul_layer_abs_ladder
+#print axioms abs_hessKernel_crossTotal_le_of_far_layer
+#print axioms abs_hessKernel_crossTotal_le_of_far_layer_strideGroups

@@ -1,0 +1,12 @@
+import Aperanton.ZeroSharpnessRungCutsTheLadder4D
+
+open Aperanton.ZeroSharpnessRungCutsTheLadder4D
+
+#print axioms trajLevelConfig_patch_levelAbove_of_le
+#print axioms trajLevelConfig_patch_levelAbove_of_lt
+#print axioms iterTrajBoltzmann_patch_levelAbove_proportional
+#print axioms levelBlock_eq_of_zero_sharpness
+#print axioms levelBlock_oscLe_zero_of_zero_sharpness
+#print axioms softRung_of_zero_sharpness
+#print axioms levelBlock_eq_of_zero_sharpness_above
+#print axioms pinnedBlock_eq_of_zero_sharpness_rung

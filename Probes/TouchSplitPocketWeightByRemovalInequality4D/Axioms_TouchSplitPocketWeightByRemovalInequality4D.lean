@@ -1,0 +1,18 @@
+import Aperanton.TouchSplitPocketWeightByRemovalInequality4D
+
+open Aperanton.TouchSplitPocketWeightByRemovalInequality4D
+
+#print axioms continuous_stapledPathDeficit_field
+#print axioms continuous_stapledLinkKer_field
+#print axioms stapledPathHolonomy_congr_ends
+#print axioms stapledLinkKer_congr_ends
+#print axioms plaquetteHolonomy4D_congr_off_touch
+#print axioms stapledLinkKer_congr_off_touch
+#print axioms blockStepDensity_eq_touch_mul_rest
+#print axioms restFactor_congr_off_touch
+#print axioms touchFactor_le_of_badCells
+#print axioms exp_neg_touchCost_le_touchFactor
+#print axioms touchCost_le_of_linkwise
+#print axioms removal_inequality_linkSet_of_integrands
+#print axioms touchSplit_removal_stepSetIntegral_le
+#print axioms touchSplit_pocket_stepSetCondExpect_le

@@ -1,0 +1,79 @@
+'Aperanton.GaugeNullRelationsOfTheStiffnessTensorWithAThirdCoordinate4D.rowKernel_gaugeNull' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullRelationsOfTheStiffnessTensorWithAThirdCoordinate4D.crossKernel_rowKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullRelationsOfTheStiffnessTensorWithAThirdCoordinate4D.side_mul_crossTensor_own_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullRelationsOfTheStiffnessTensorWithAThirdCoordinate4D.abs_crossTensor_own_le_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullRelationsOfTheStiffnessTensorWithAThirdCoordinate4D.side_mul_crossFirstMoment_own_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullRelationsOfTheStiffnessTensorWithAThirdCoordinate4D.sum_fin4_eq_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullRelationsOfTheStiffnessTensorWithAThirdCoordinate4D.gaugeNull_three_coord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullRelationsOfTheStiffnessTensorWithAThirdCoordinate4D.cyclic_three_coord_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullRelationsOfTheStiffnessTensorWithAThirdCoordinate4D.abs_mul_two_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullRelationsOfTheStiffnessTensorWithAThirdCoordinate4D.abs_mul_three_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullRelationsOfTheStiffnessTensorWithAThirdCoordinate4D.abs_seamA_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullRelationsOfTheStiffnessTensorWithAThirdCoordinate4D.abs_cyclic_three_coord_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullRelationsOfTheStiffnessTensorWithAThirdCoordinate4D.plane_secondMoment_relation_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullRelationsOfTheStiffnessTensorWithAThirdCoordinate4D.two_mixed_add_square_row_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullRelationsOfTheStiffnessTensorWithAThirdCoordinate4D.abs_two_mixed_add_square_row_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullRelationsOfTheStiffnessTensorWithAThirdCoordinate4D.firstMoment_pair_row_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullRelationsOfTheStiffnessTensorWithAThirdCoordinate4D.crossKernel_neg_of_symm_translation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullRelationsOfTheStiffnessTensorWithAThirdCoordinate4D.sum_crossKernel_transpose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullRelationsOfTheStiffnessTensorWithAThirdCoordinate4D.centredCoord_neg_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullRelationsOfTheStiffnessTensorWithAThirdCoordinate4D.firstMoment_transpose_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullRelationsOfTheStiffnessTensorWithAThirdCoordinate4D.stiffTensor_transpose_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullRelationsOfTheStiffnessTensorWithAThirdCoordinate4D.abs_stiffTensor_transpose_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullRelationsOfTheStiffnessTensorWithAThirdCoordinate4D.hessKernelW_gaugeNull_symm_translation_ladder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullRelationsOfTheStiffnessTensorWithAThirdCoordinate4D.side_mul_hessKernelW_crossTensor_own_eq_ladder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullRelationsOfTheStiffnessTensorWithAThirdCoordinate4D.abs_hessKernelW_cyclic_three_coord_le_ladder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeNullRelationsOfTheStiffnessTensorWithAThirdCoordinate4D.abs_hessKernelW_stiffTensor_transpose_sub_le_ladder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

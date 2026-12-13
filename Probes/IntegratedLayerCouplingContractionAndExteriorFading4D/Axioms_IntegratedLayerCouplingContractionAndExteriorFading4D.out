@@ -1,0 +1,16 @@
+'Aperanton.IntegratedLayerCouplingContractionAndExteriorFading4D.sqrt_sum_sq_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedLayerCouplingContractionAndExteriorFading4D.pathCrossLipOn_boxFreeEnergy_of_layer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedLayerCouplingContractionAndExteriorFading4D.boxProbExpect_response_of_pathCrossLipOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedLayerCouplingContractionAndExteriorFading4D.pathCrossLipOn_layeredExterior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedLayerCouplingContractionAndExteriorFading4D.boxProbExpect_response_behind_layers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

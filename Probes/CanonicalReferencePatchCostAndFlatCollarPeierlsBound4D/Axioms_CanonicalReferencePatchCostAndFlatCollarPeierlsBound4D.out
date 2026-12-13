@@ -1,0 +1,48 @@
+'Aperanton.CanonicalReferencePatchCostAndFlatCollarPeierlsBound4D.regCollarBlocks_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CanonicalReferencePatchCostAndFlatCollarPeierlsBound4D.mem_regCollarBlocks_of_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CanonicalReferencePatchCostAndFlatCollarPeierlsBound4D.regActive_endpoints_mem_collar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CanonicalReferencePatchCostAndFlatCollarPeierlsBound4D.regionalCost_gaugeTransform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CanonicalReferencePatchCostAndFlatCollarPeierlsBound4D.regionalCost_congr_collar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CanonicalReferencePatchCostAndFlatCollarPeierlsBound4D.canonicalFineField_plaquetteDeficit_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CanonicalReferencePatchCostAndFlatCollarPeierlsBound4D.canonicalFineField_stapledPathDeficit_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CanonicalReferencePatchCostAndFlatCollarPeierlsBound4D.regionalCost_canonicalFineField_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CanonicalReferencePatchCostAndFlatCollarPeierlsBound4D.gaugeTransform4D_patchLinks_canonicalRefPatch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CanonicalReferencePatchCostAndFlatCollarPeierlsBound4D.regionalCost_canonicalRefPatch_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CanonicalReferencePatchCostAndFlatCollarPeierlsBound4D.intraBlockTreeGauge_blockSite4D_eq' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.CanonicalReferencePatchCostAndFlatCollarPeierlsBound4D.treeGauge_nonTree_near_canonical_of_cell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CanonicalReferencePatchCostAndFlatCollarPeierlsBound4D.flatCollar_of_goodCells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CanonicalReferencePatchCostAndFlatCollarPeierlsBound4D.treeGaugeFixedNonTree_patchLinks_of_notMem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CanonicalReferencePatchCostAndFlatCollarPeierlsBound4D.simple_badCellSet_stepSetCondExpect_le_of_flatCollar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CanonicalReferencePatchCostAndFlatCollarPeierlsBound4D.simple_badCellSet_stepSetCondExpect_le_of_goodCollar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

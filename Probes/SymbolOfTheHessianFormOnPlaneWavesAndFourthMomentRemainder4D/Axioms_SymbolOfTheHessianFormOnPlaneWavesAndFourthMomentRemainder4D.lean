@@ -1,0 +1,14 @@
+import Aperanton.SymbolOfTheHessianFormOnPlaneWavesAndFourthMomentRemainder4D
+
+set_option autoImplicit false
+
+open Aperanton.SymbolOfTheHessianFormOnPlaneWavesAndFourthMomentRemainder4D
+
+#print axioms waveCos_add
+#print axioms dirForm_cosSinPair
+#print axioms half_sum_mul_wavePhase_sq
+#print axioms abs_dirForm_waveCos_sub_mass_add_stiffness_le
+#print axioms hessFormW_profileField_waveCos
+#print axioms abs_hessFormW_waveCos_sub_mass_add_stiffness_le
+#print axioms hessFormW_profileField_waveCos_ladder
+#print axioms abs_hessFormW_waveCos_sub_mass_add_stiffness_le_ladder

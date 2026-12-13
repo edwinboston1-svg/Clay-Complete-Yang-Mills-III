@@ -1,0 +1,68 @@
+'Aperanton.WilsonMeasureOfAProductOfTwoGaugeGroupsFactorises4D.plaquetteHolonomy4D_fstConf' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.WilsonMeasureOfAProductOfTwoGaugeGroupsFactorises4D.plaquetteHolonomy4D_sndConf' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.WilsonMeasureOfAProductOfTwoGaugeGroupsFactorises4D.wilsonAction4D_sumAction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonMeasureOfAProductOfTwoGaugeGroupsFactorises4D.wilsonBoltzmann4D_sumAction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonMeasureOfAProductOfTwoGaugeGroupsFactorises4D.wilsonAction4D_diagConf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonMeasureOfAProductOfTwoGaugeGroupsFactorises4D.wilsonBoltzmann4D_diagConf_two_dials' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonMeasureOfAProductOfTwoGaugeGroupsFactorises4D.unpairConf_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonMeasureOfAProductOfTwoGaugeGroupsFactorises4D.probHaar_prod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonMeasureOfAProductOfTwoGaugeGroupsFactorises4D.measurePreserving_unpairConf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonMeasureOfAProductOfTwoGaugeGroupsFactorises4D.integral_linkHaar4D_prod_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonMeasureOfAProductOfTwoGaugeGroupsFactorises4D.wilsonPartition4D_prod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonMeasureOfAProductOfTwoGaugeGroupsFactorises4D.ymExpect4D_prod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonMeasureOfAProductOfTwoGaugeGroupsFactorises4D.ymExpect4D_prod_fst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonMeasureOfAProductOfTwoGaugeGroupsFactorises4D.ymExpect4D_prod_snd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonMeasureOfAProductOfTwoGaugeGroupsFactorises4D.ymExpect4D_prod_connected_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonMeasureOfAProductOfTwoGaugeGroupsFactorises4D.log_wilsonPartition4D_prod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonMeasureOfAProductOfTwoGaugeGroupsFactorises4D.swapDefect4D_prod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonMeasureOfAProductOfTwoGaugeGroupsFactorises4D.wilsonPartition4D_prod₃' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonMeasureOfAProductOfTwoGaugeGroupsFactorises4D.ymExpect4D_prod₃' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonMeasureOfAProductOfTwoGaugeGroupsFactorises4D.circle_su2_su3_partition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonMeasureOfAProductOfTwoGaugeGroupsFactorises4D.circle_su2_su3_expect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonMeasureOfAProductOfTwoGaugeGroupsFactorises4D.linkHaar4D_eq_probHaar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonMeasureOfAProductOfTwoGaugeGroupsFactorises4D.eq_linkHaar4D_of_isMulLeftInvariant_prob' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

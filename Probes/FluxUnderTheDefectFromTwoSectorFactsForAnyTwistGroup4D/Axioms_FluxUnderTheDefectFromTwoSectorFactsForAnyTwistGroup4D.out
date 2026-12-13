@@ -1,0 +1,10 @@
+'Aperanton.FluxUnderTheDefectFromTwoSectorFactsForAnyTwistGroup4D.wilsonPartition4D_boxFull_le_of_sector_facts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxUnderTheDefectFromTwoSectorFactsForAnyTwistGroup4D.log_one_add_fluxSum_le_swapDefect4D_of_sector_facts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxUnderTheDefectFromTwoSectorFactsForAnyTwistGroup4D.fluxSum_le_of_cold_of_sector_facts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

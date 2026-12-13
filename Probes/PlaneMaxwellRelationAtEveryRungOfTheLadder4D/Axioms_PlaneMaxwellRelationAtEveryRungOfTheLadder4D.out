@@ -1,0 +1,25 @@
+'Aperanton.PlaneMaxwellRelationAtEveryRungOfTheLadder4D.hessKernelW_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaneMaxwellRelationAtEveryRungOfTheLadder4D.dirKernel_hessKernelW_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaneMaxwellRelationAtEveryRungOfTheLadder4D.side_mul_hessKernelW_longitudinalStiffness_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaneMaxwellRelationAtEveryRungOfTheLadder4D.hessKernelW_transverse_add_two_mixed_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaneMaxwellRelationAtEveryRungOfTheLadder4D.abs_hessKernelW_transverse_add_two_mixed_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaneMaxwellRelationAtEveryRungOfTheLadder4D.side_mul_hessKernelW_longitudinalStiffness_eq_ladder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaneMaxwellRelationAtEveryRungOfTheLadder4D.hessKernelW_transverse_add_two_mixed_eq_ladder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaneMaxwellRelationAtEveryRungOfTheLadder4D.abs_hessKernelW_transverse_add_two_mixed_le_ladder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

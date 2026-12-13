@@ -1,0 +1,25 @@
+'Aperanton.SharpnessFreeGaugeFixedFibreIdentity4D.continuous_gaugeAveraged' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SharpnessFreeGaugeFixedFibreIdentity4D.gaugeAveraged_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SharpnessFreeGaugeFixedFibreIdentity4D.gaugeAveraged_div_self_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SharpnessFreeGaugeFixedFibreIdentity4D.integral_gaugeFixingWeight_insert_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SharpnessFreeGaugeFixedFibreIdentity4D.integral_kernel_eq_gaugeFixed_averaged' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SharpnessFreeGaugeFixedFibreIdentity4D.gaugeFixed_density_same_sharpness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SharpnessFreeGaugeFixedFibreIdentity4D.condFluctExpect_eq_sharpnessFree_gaugeFixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SharpnessFreeGaugeFixedFibreIdentity4D.condFluctExpect_eq_sharpnessFree_nonTree_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

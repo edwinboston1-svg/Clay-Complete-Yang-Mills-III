@@ -1,0 +1,7 @@
+'Aperanton.PuncturedRegionStoppingTripleBound4D.triple_gluingCost_integral_le_orp2b' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PuncturedRegionStoppingTripleBound4D.stoppingTriple_rate_rem_le_orp2b' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

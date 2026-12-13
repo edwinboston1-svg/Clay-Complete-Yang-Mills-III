@@ -1,0 +1,14 @@
+'Aperanton.OneRungStrideGroupShieldForATwoBlockPickup4D.readsTreeGaugeOn_corePickup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungStrideGroupShieldForATwoBlockPickup4D.oneRung_twoBlockCore_strideGroups_shield_all_outsides' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungStrideGroupShieldForATwoBlockPickup4D.oneRung_twoBlockCore_strideGroups_cov_decay_all_outsides' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungStrideGroupShieldForATwoBlockPickup4D.kernelForce_strideGroups_cov_decay_all_outsides' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'probe_const_pickup_reads' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,13 @@
+'Aperanton.RegionalFourPointBufferStep4D.integral_patchNonTree_union_eq_of_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalFourPointBufferStep4D.integrable_regTreeGauge_prod_of_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalFourPointBufferStep4D.regTreeGaugeIntegral_union_eq_of_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalFourPointBufferStep4D.regTreeGaugeIntegral_fourPoint_buffer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

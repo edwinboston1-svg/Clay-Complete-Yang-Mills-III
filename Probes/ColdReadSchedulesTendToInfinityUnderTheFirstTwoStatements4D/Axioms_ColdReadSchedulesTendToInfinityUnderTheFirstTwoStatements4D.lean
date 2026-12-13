@@ -1,0 +1,5 @@
+import Aperanton.ColdReadSchedulesTendToInfinityUnderTheFirstTwoStatements4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.ColdReadSchedulesTendToInfinityUnderTheFirstTwoStatements4D.coldReadSchedule_tendsto_atTop

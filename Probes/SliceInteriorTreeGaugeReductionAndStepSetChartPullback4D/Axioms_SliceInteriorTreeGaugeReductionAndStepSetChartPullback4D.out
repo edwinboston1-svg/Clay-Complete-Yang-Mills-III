@@ -1,0 +1,64 @@
+'Aperanton.SliceInteriorTreeGaugeReductionAndStepSetChartPullback4D.SliceCoversBlockInterior4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SliceInteriorTreeGaugeReductionAndStepSetChartPullback4D.regInTreeLinkSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SliceInteriorTreeGaugeReductionAndStepSetChartPullback4D.sliceRimPred4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SliceInteriorTreeGaugeReductionAndStepSetChartPullback4D.sliceRimInducedOut4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SliceInteriorTreeGaugeReductionAndStepSetChartPullback4D.continuous_sliceRimInducedOut4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SliceInteriorTreeGaugeReductionAndStepSetChartPullback4D.stepSetIntegral_eq_rim_nonTreeIn_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SliceInteriorTreeGaugeReductionAndStepSetChartPullback4D.stepSetPartition_eq_rim_regTreeGaugePartition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SliceInteriorTreeGaugeReductionAndStepSetChartPullback4D.stepSetCondExpect_eq_rim_regTreeGauge_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SliceInteriorTreeGaugeReductionAndStepSetChartPullback4D.sliceCoversBlockInterior_of_blockCollar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SliceInteriorTreeGaugeReductionAndStepSetChartPullback4D.pyrFinestSlice_covers_of_coarseProj_collar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SliceInteriorTreeGaugeReductionAndStepSetChartPullback4D.pyrFinestSlice_covers_concentricBlockBall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SliceInteriorTreeGaugeReductionAndStepSetChartPullback4D.pyrFinestSlice_covers_concentricBlockBall_origin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SliceInteriorTreeGaugeReductionAndStepSetChartPullback4D.regInChartSet4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SliceInteriorTreeGaugeReductionAndStepSetChartPullback4D.regChartBoxPartition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SliceInteriorTreeGaugeReductionAndStepSetChartPullback4D.regOffBoxPartition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SliceInteriorTreeGaugeReductionAndStepSetChartPullback4D.regOffBoxWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SliceInteriorTreeGaugeReductionAndStepSetChartPullback4D.nonTreeIn_regInChartSet_integral_eq_boxProbExpect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SliceInteriorTreeGaugeReductionAndStepSetChartPullback4D.regTreeGaugePartition_eq_box_add_offBox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SliceInteriorTreeGaugeReductionAndStepSetChartPullback4D.regTreeGaugeCondExpect_sub_boxProbExpect_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SliceInteriorTreeGaugeReductionAndStepSetChartPullback4D.concentricBlockAnnulus_regTreeGaugeCondExpect_twoExteriors_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SliceInteriorTreeGaugeReductionAndStepSetChartPullback4D.concentricBlockAnnulus_stepSetCondExpect_regNonTree_twoConfigs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,37 @@
+'Aperanton.UVScoreboardSeamFastCoolAndTwoLoopRung4D.hmatch_uvWindow_cAFCube_of_spanningCutSet_logSubgrid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVScoreboardSeamFastCoolAndTwoLoopRung4D.hcoarse_af_of_spanningCutSet_logSubgrid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVScoreboardSeamFastCoolAndTwoLoopRung4D.uvWindow_goodEvent_and_coverSpanningCutSet_of_named_statements' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVScoreboardSeamFastCoolAndTwoLoopRung4D.layer3BIdentityCoverClusterFree_of_freeBaseTowerClass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVScoreboardSeamFastCoolAndTwoLoopRung4D.clayComplete4D_of_uvSandwich_and_named_statements' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVScoreboardSeamFastCoolAndTwoLoopRung4D.centralCover_clayComplete4D_of_named_statements' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVScoreboardSeamFastCoolAndTwoLoopRung4D.ymExpect4D_totalPlaqDeficit_tail_and_cell_pinch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVScoreboardSeamFastCoolAndTwoLoopRung4D.fastCoolSchedule_tendsto_S5_holds_and_refutes_S4_and_S6' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVScoreboardSeamFastCoolAndTwoLoopRung4D.condSiteCorrSitesMid4D_torusPeriod_wrap_and_constK_collision' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVScoreboardSeamFastCoolAndTwoLoopRung4D.rungPartD_nonTree_haar_parity_twoLoop_cumulant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVScoreboardSeamFastCoolAndTwoLoopRung4D.rungPartD_zero_beta_and_abelian_beds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVScoreboardSeamFastCoolAndTwoLoopRung4D.rungPartD_caswellJones_51_div_121_unifies_S1_and_S6' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

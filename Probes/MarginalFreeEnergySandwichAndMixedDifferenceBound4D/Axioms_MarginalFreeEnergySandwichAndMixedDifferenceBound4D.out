@@ -1,0 +1,19 @@
+'Aperanton.MarginalFreeEnergySandwichAndMixedDifferenceBound4D.boxProbExpect_exp_neg_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalFreeEnergySandwichAndMixedDifferenceBound4D.boxFreeEnergy_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalFreeEnergySandwichAndMixedDifferenceBound4D.le_boxFreeEnergy_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalFreeEnergySandwichAndMixedDifferenceBound4D.boxFreeEnergy_mixed_step_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalFreeEnergySandwichAndMixedDifferenceBound4D.boxFreeEnergy_mixed_difference_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarginalFreeEnergySandwichAndMixedDifferenceBound4D.boxFreeEnergy_abs_mixed_difference_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

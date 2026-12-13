@@ -1,0 +1,37 @@
+'Aperanton.SwapDefectSlopeThroughThePinnedBlock4D.pinnedBlock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SwapDefectSlopeThroughThePinnedBlock4D.ymExpect4D_eq_coarse_integral_pinnedBlock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SwapDefectSlopeThroughThePinnedBlock4D.ymExpect4D_le_of_pinnedBlock_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SwapDefectSlopeThroughThePinnedBlock4D.le_ymExpect4D_of_le_pinnedBlock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SwapDefectSlopeThroughThePinnedBlock4D.abs_ymExpect4D_sum_sub_le_of_pinnedBlock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SwapDefectSlopeThroughThePinnedBlock4D.abs_defectSlope_le_of_pinnedBlock_osc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SwapDefectSlopeThroughThePinnedBlock4D.abs_defectSlope_le_of_pinnedBlock_osc_baseCells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SwapDefectSlopeThroughThePinnedBlock4D.swapDefect4D_slope_le_of_pinnedBlock_osc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SwapDefectSlopeThroughThePinnedBlock4D.unboundedCold_of_pinnedBlock_osc_linear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SwapDefectSlopeThroughThePinnedBlock4D.pinnedBlock_zero_rungs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SwapDefectSlopeThroughThePinnedBlock4D.pinnedBlock_zero_sharpness_eq_ymExpect4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SwapDefectSlopeThroughThePinnedBlock4D.su2_exists_pinnedBlock_const_and_slope_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

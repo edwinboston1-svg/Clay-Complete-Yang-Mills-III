@@ -1,0 +1,13 @@
+'Aperanton.NormalizationOfTwoPositiveDensitiesOnACommonSet4D.exp_neg_mul_le_partition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizationOfTwoPositiveDensitiesOnACommonSet4D.partition_le_exp_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizationOfTwoPositiveDensitiesOnACommonSet4D.neg_two_mul_le_log_one_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizationOfTwoPositiveDensitiesOnACommonSet4D.abs_log_partition_div_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,19 @@
+'Aperanton.RayleighRatesAtLastColdUnboundedCold4D.swapDefect4D_step_of_eventually_rayleigh_stretch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RayleighRatesAtLastColdUnboundedCold4D.RayleighStretchOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RayleighRatesAtLastColdUnboundedCold4D.RayleighRatesAtLastColdHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RayleighRatesAtLastColdUnboundedCold4D.unboundedCold_of_rayleighRates_at_lastCold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RayleighRatesAtLastColdUnboundedCold4D.gramSliceRayleighRates_of_generatorForms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RayleighRatesAtLastColdUnboundedCold4D.clayCompleteCorrelator_of_rayleighRates_farGeometry_twoLoop_and_primitive_or_spectral_layer3B' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

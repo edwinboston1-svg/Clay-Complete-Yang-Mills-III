@@ -1,0 +1,25 @@
+'Aperanton.ConnectedBadPocketPolymerSumAndSeparatingShellCutSet4D.card_siteInfBall_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConnectedBadPocketPolymerSumAndSeparatingShellCutSet4D.exists_stepWalk_of_isStepConnected4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConnectedBadPocketPolymerSumAndSeparatingShellCutSet4D.card_stepConnectedPocketsOfSize_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConnectedBadPocketPolymerSumAndSeparatingShellCutSet4D.iterTowerExpect4D_exists_connectedBadPocket_ge_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConnectedBadPocketPolymerSumAndSeparatingShellCutSet4D.separatingCleanBufferShell_collar_and_cutset_of_no_spanningPocket' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConnectedBadPocketPolymerSumAndSeparatingShellCutSet4D.iterTowerExpect4D_hasSpanningBadPocket_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConnectedBadPocketPolymerSumAndSeparatingShellCutSet4D.ballCondExpect_abs_le_of_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConnectedBadPocketPolymerSumAndSeparatingShellCutSet4D.ballCondExpect_centered_diff_le_of_cleanEvent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

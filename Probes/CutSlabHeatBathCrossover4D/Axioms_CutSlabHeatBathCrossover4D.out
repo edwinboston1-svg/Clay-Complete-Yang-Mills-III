@@ -1,0 +1,98 @@
+'Aperanton.CutSlabHeatBathCrossover4D.heatBathDirichlet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutSlabHeatBathCrossover4D.gibbsVar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutSlabHeatBathCrossover4D.gibbsCov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutSlabHeatBathCrossover4D.unifHeatBathStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutSlabHeatBathCrossover4D.lazyBallStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutSlabHeatBathCrossover4D.lazyHeatBathStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutSlabHeatBathCrossover4D.adjStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutSlabHeatBathCrossover4D.obs_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutSlabHeatBathCrossover4D.obs_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutSlabHeatBathCrossover4D.obs_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutSlabHeatBathCrossover4D.obs_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutSlabHeatBathCrossover4D.obs_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutSlabHeatBathCrossover4D.obs_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutSlabHeatBathCrossover4D.obs_finset_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutSlabHeatBathCrossover4D.gibbs_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutSlabHeatBathCrossover4D.gibbs_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutSlabHeatBathCrossover4D.gibbs_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutSlabHeatBathCrossover4D.gibbs_finset_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutSlabHeatBathCrossover4D.gibbs_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutSlabHeatBathCrossover4D.gibbs_cauchy_schwarz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutSlabHeatBathCrossover4D.gibbs_condExp_mul_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutSlabHeatBathCrossover4D.heatBathDirichlet_ge_of_interdep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CutSlabHeatBathCrossover4D.lazyHeatBathStep_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutSlabHeatBathCrossover4D.gibbsCov_le_of_lazyHeatBath_gap_and_rangeOne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CutSlabHeatBathCrossover4D.bulkCoexistenceDefect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutSlabHeatBathCrossover4D.bulkCoexistenceDefect_bar_and_quartic_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CutSlabHeatBathCrossover4D.isCutPlaq4D' depends on axioms: [propext]
+'Aperanton.CutSlabHeatBathCrossover4D.isMidSlabPlaq4D' depends on axioms: [propext]
+'Aperanton.CutSlabHeatBathCrossover4D.cutPlaquettes4D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutSlabHeatBathCrossover4D.midSlabPlaquettes4D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutSlabHeatBathCrossover4D.cutMidPlaqCoupling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutSlabHeatBathCrossover4D.cutMidSlabBoltzmann4D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutSlabHeatBathCrossover4D.cutOpenedBoltzmann4D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutSlabHeatBathCrossover4D.cutOpened_swapDefect_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CutSlabHeatBathCrossover4D.cutMidSlab_zero_expect_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CutSlabHeatBathCrossover4D.swapDefect4D_le_of_cutMidSlab_cov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CutSlabHeatBathCrossover4D.isDressedCutSite4D' depends on axioms: [propext]
+'Aperanton.CutSlabHeatBathCrossover4D.isDressedMidSite4D' depends on axioms: [propext]
+'Aperanton.CutSlabHeatBathCrossover4D.dressedCutSites4D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutSlabHeatBathCrossover4D.dressedMidSites4D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutSlabHeatBathCrossover4D.dressedCutMidBoltzmann4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CutSlabHeatBathCrossover4D.dressedCutMidSlab_swapDefect_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CutSlabHeatBathCrossover4D.plaqAdjC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutSlabHeatBathCrossover4D.IsGaugeInvariantObs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutSlabHeatBathCrossover4D.modTorusLev' depends on axioms: [propext]
+'Aperanton.CutSlabHeatBathCrossover4D.swapDefect4D_le_bar_of_cutMidSlab_heatBath_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CutSlabHeatBathCrossover4D.dressedSwapDefect4D_le_bar_of_cutMidSlab_heatBath_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CutSlabHeatBathCrossover4D.wilson_cutMidSlab_heatBathDirichlet_ge_of_dobrushin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CutSlabHeatBathCrossover4D.linearGaugeAdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutSlabHeatBathCrossover4D.linearPlaqCurl01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutSlabHeatBathCrossover4D.transverseCosWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutSlabHeatBathCrossover4D.transverseFourierMode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutSlabHeatBathCrossover4D.linearMaxwellLinkCoeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutSlabHeatBathCrossover4D.transverseTestPotential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CutSlabHeatBathCrossover4D.linearMaxwell_fourierMode_dirichlet_le_inv_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CutSlabHeatBathCrossover4D.cylSite' depends on axioms: [propext]
+'Aperanton.CutSlabHeatBathCrossover4D.cylPlaq01' depends on axioms: [propext]
+'Aperanton.CutSlabHeatBathCrossover4D.polyakovLoop0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutSlabHeatBathCrossover4D.circleCylinderSheet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutSlabHeatBathCrossover4D.circle_cylinderSheet_interior_osc_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CutSlabHeatBathCrossover4D.simpleLie_continuous_circleHom_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CutSlabHeatBathCrossover4D.so3_and_chiral_cocycle_vs_simplyConnected_faithful' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CutSlabHeatBathCrossover4D.faithfulFormB_of_uvExit_cutMidSlab_heatBath_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

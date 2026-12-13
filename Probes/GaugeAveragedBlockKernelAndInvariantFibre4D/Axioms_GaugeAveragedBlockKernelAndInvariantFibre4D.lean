@@ -1,0 +1,11 @@
+import Aperanton.GaugeAveragedBlockKernelAndInvariantFibre4D
+
+open Aperanton.GaugeAveragedBlockKernelAndInvariantFibre4D
+
+#print axioms continuous_gaugeTransform4D_pair
+#print axioms gaugeAveraged_const
+#print axioms integral_gaugeAveraged_mul_eq
+#print axioms gaugeAveraged_gaugeTransform4D_of_left_invariant
+#print axioms condFluctExpect_eq_gaugeAveraged_kernel
+#print axioms siteHaar4D_left_invariant
+#print axioms condFluctExpect_eq_haarAveraged_kernel_and_fibre_gauge_inv

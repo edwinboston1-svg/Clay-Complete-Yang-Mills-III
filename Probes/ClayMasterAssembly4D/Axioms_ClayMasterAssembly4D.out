@@ -1,0 +1,73 @@
+'Aperanton.ClayMasterAssembly4D.coldSequence_of_matchingRoute' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayMasterAssembly4D.coldSequence_of_sandwichRoute' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayMasterAssembly4D.gapPremise_of_matchingRoute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClayMasterAssembly4D.gapPremise_of_sandwichRoute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClayMasterAssembly4D.sandwichRoute_of_gapPremise_of_not_matchingRoute' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayMasterAssembly4D.matchingRoute_of_gapPremise_of_not_sandwichRoute' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayMasterAssembly4D.coldSequence_of_either_route' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClayMasterAssembly4D.groundedTheory_of_either_route' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayMasterAssembly4D.completeTheory_of_either_route' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayMasterAssembly4D.su2_coldSequence_of_either_route' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayMasterAssembly4D.su2_groundedTheory_of_either_route' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayMasterAssembly4D.su2_completeTheory_of_either_route' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayMasterAssembly4D.su2_coarseStep_of_thickSheetStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayMasterAssembly4D.su2_coarseStepRoute_of_thickSheetStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayMasterAssembly4D.le_walkSide' depends on axioms: [propext]
+'Aperanton.ClayMasterAssembly4D.unboundedCold_of_coldWindowStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayMasterAssembly4D.su2_coldWindowStep_of_coarseStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayMasterAssembly4D.su2_unboundedCold_of_coldWindowStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayMasterAssembly4D.su2_coldWindowStep_of_thickSheetColdStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayMasterAssembly4D.su2_coldSequence_of_coldWindowRoute' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayMasterAssembly4D.su2_groundedTheory_of_coldWindowRoute' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayMasterAssembly4D.groundedTheory_of_one_cold_schedule' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayMasterAssembly4D.completeTheory_of_one_cold_schedule' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayMasterAssembly4D.clayStatements_of_one_cold_schedule_per_group' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayMasterAssembly4D.su2_entry_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClayMasterAssembly4D.everyGroup_entry_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClayMasterAssembly4D.everyGroup_gap_along_lastCold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayMasterAssembly4D.everyGroup_lastCold_at_the_bar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

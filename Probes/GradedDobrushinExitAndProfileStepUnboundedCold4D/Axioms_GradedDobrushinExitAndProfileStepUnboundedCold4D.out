@@ -1,0 +1,53 @@
+'Aperanton.GradedDobrushinExitAndProfileStepUnboundedCold4D.embedPatchIdx_self' depends on axioms: [Quot.sound]
+'Aperanton.GradedDobrushinExitAndProfileStepUnboundedCold4D.singleScaleWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedDobrushinExitAndProfileStepUnboundedCold4D.gradedKPPatchPotential_singleScaleWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedDobrushinExitAndProfileStepUnboundedCold4D.singleScaleWeight_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedDobrushinExitAndProfileStepUnboundedCold4D.abs_singleScaleWeight_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedDobrushinExitAndProfileStepUnboundedCold4D.dressedCutMid_heatBath_poincare_of_singleScale_gradedDobrushin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedDobrushinExitAndProfileStepUnboundedCold4D.window_poincare_of_gradedDobrushin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedDobrushinExitAndProfileStepUnboundedCold4D.exists_minSide_exitX_of_gradedDobrushin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedDobrushinExitAndProfileStepUnboundedCold4D.unboundedCold_of_step_and_gradedDobrushinWindow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedDobrushinExitAndProfileStepUnboundedCold4D.InProfileExitTube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedDobrushinExitAndProfileStepUnboundedCold4D.StepSP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedDobrushinExitAndProfileStepUnboundedCold4D.profileTube_of_tube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedDobrushinExitAndProfileStepUnboundedCold4D.tube_of_profileTube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedDobrushinExitAndProfileStepUnboundedCold4D.profileExit_cold_of_gradedDobrushin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedDobrushinExitAndProfileStepUnboundedCold4D.unboundedCold_of_profileStep_and_gradedDobrushinWindow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedDobrushinExitAndProfileStepUnboundedCold4D.theoryDefect_record_eq_swapDefect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedDobrushinExitAndProfileStepUnboundedCold4D.exists_minSide_coldBox_of_windowRecord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedDobrushinExitAndProfileStepUnboundedCold4D.unboundedCold_of_windowRecords' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

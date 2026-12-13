@@ -1,0 +1,16 @@
+'Aperanton.KleinSandwichAndSpectralSumDerivative4D.overlapSq_row_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KleinSandwichAndSpectralSumDerivative4D.overlapSq_col_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KleinSandwichAndSpectralSumDerivative4D.rayleighDiag_eq_sum_overlap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KleinSandwichAndSpectralSumDerivative4D.klein_two_sided' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KleinSandwichAndSpectralSumDerivative4D.hasDerivAt_spectralSum_param' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

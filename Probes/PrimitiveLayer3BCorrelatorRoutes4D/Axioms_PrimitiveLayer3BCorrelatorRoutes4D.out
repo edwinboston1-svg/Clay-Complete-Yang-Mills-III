@@ -1,0 +1,31 @@
+'Aperanton.PrimitiveLayer3BCorrelatorRoutes4D.PrimitiveLayer3BAtScheduleLimitHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PrimitiveLayer3BCorrelatorRoutes4D.PrimitiveLayer3BAtLatticeLimitHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PrimitiveLayer3BCorrelatorRoutes4D.KernelLayer3BAtScheduleLimitHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PrimitiveLayer3BCorrelatorRoutes4D.KernelLayer3BAtLatticeLimitHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PrimitiveLayer3BCorrelatorRoutes4D.primitiveAtLatticeLimit_of_kernelAtLatticeLimit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PrimitiveLayer3BCorrelatorRoutes4D.latticeLimitTarget_of_primitiveAtLatticeLimit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PrimitiveLayer3BCorrelatorRoutes4D.clayCompleteCorrelator_of_unboundedCold_farGeometry_twoLoop_and_primitive_layer3B' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PrimitiveLayer3BCorrelatorRoutes4D.clayCompleteCorrelator_of_step_exit_farGeometry_twoLoop_and_primitive_layer3B' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PrimitiveLayer3BCorrelatorRoutes4D.clayCompleteCorrelator_of_unboundedCold_farGeometry_twoLoop_and_kernel_layer3B' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PrimitiveLayer3BCorrelatorRoutes4D.clayCompleteCorrelator_of_step_exit_farGeometry_twoLoop_and_kernel_layer3B' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,10 @@
+import Aperanton.PlaquetteSetJointLargeFieldBound4D
+
+open Aperanton.PlaquetteSetJointLargeFieldBound4D
+
+#print axioms prod_zmod_val_eq_prod_range
+#print axioms orbitProd_eq_evenOrbitProd
+#print axioms ymExpect4D_evenOrbitProd_exp_le
+#print axioms ymExpect4D_orbit_set_exp_deficit_le
+#print axioms orbit_plaquetteSet_largeField_of_floor
+#print axioms orbit_plaquetteSet_largeField_bound

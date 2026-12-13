@@ -1,0 +1,6 @@
+import Aperanton.ColdPointRatesFromColdAnchorUnboundedCold4D
+
+open Aperanton.ColdPointRatesFromColdAnchorUnboundedCold4D
+
+#print axioms unboundedCold_of_coldPointRates_from
+#print axioms su2_unboundedCold_of_coldPointRates_above_proved_window

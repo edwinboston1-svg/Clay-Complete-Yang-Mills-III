@@ -1,0 +1,14 @@
+'Aperanton.OneRungShieldForATwoBlockPickupAndCovarianceDecay4D.concentricTwoBlockCore_buffered_stepSetCondExpect_centred_allVc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungShieldForATwoBlockPickupAndCovarianceDecay4D.oneRung_twoBlockCore_shield_all_outsides' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungShieldForATwoBlockPickupAndCovarianceDecay4D.stepSetCondExpect_cov_le_of_pinned' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungShieldForATwoBlockPickupAndCovarianceDecay4D.oneRung_twoBlockCore_cov_decay_all_outsides' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'probe_const_pickup_cov' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,31 @@
+'Aperanton.BoxCovarianceOfACentrePickupAndAnOuterPickupDecaysThroughTheLayers4D.continuous_flatOuter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxCovarianceOfACentrePickupAndAnOuterPickupDecaysThroughTheLayers4D.flatOuter_succ_append' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxCovarianceOfACentrePickupAndAnOuterPickupDecaysThroughTheLayers4D.flatOuter_flatSplitOutVec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxCovarianceOfACentrePickupAndAnOuterPickupDecaysThroughTheLayers4D.boxProbExpect_outer_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxCovarianceOfACentrePickupAndAnOuterPickupDecaysThroughTheLayers4D.boxProbExpect_centre_mul_outer_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxCovarianceOfACentrePickupAndAnOuterPickupDecaysThroughTheLayers4D.boxProbExpect_centred_mul_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxCovarianceOfACentrePickupAndAnOuterPickupDecaysThroughTheLayers4D.abs_boxProbExpect_cov_le_of_lipschitz' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxCovarianceOfACentrePickupAndAnOuterPickupDecaysThroughTheLayers4D.abs_boxCov_centre_outer_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxCovarianceOfACentrePickupAndAnOuterPickupDecaysThroughTheLayers4D.boxProbExpect_eq_of_reindex_density' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxCovarianceOfACentrePickupAndAnOuterPickupDecaysThroughTheLayers4D.abs_boxCov_fatCore_outer_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,7 @@
+import Aperanton.CorrelatorFinishLineScoreboardFromNamedStatements4D
+
+open Aperanton.CorrelatorFinishLineScoreboardFromNamedStatements4D
+
+#print axioms cold_threshold_lt_step_bar
+#print axioms uvWindowSpanningCutSet_of_named_statements
+#print axioms clayCompleteCorrelator_of_named_statements

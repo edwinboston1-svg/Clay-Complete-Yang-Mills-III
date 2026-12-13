@@ -1,0 +1,28 @@
+'Aperanton.UVLogSubgridTwoLoopTwoPointMatch4D.logSubgridDepth_pow_and_log_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVLogSubgridTwoLoopTwoPointMatch4D.movingOctave_s1_log_cancellation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVLogSubgridTwoLoopTwoPointMatch4D.constSubgrid_twoLoopWeight_diverges_foil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVLogSubgridTwoLoopTwoPointMatch4D.mismatchedScale_twoLoopWeight_tendsto_pos_foil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVLogSubgridTwoLoopTwoPointMatch4D.hmatch_uvWindow_of_spanningCutSet_logSubgrid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVLogSubgridTwoLoopTwoPointMatch4D.hcoarse_af_of_hmatch_uvWindow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVLogSubgridTwoLoopTwoPointMatch4D.uvWindowSpanningCutSet_and_goodEvent_of_clauses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVLogSubgridTwoLoopTwoPointMatch4D.zero_beta_siteCorr2_eventually_zero_on_pairWindow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVLogSubgridTwoLoopTwoPointMatch4D.zero_beta_refutes_latticeTwoPointMatch_twoLoop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

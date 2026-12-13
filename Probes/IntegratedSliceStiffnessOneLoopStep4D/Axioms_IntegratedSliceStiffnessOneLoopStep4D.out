@@ -1,0 +1,52 @@
+'Aperanton.IntegratedSliceStiffnessOneLoopStep4D.blockKernel_shift_along_lift_eliminates_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessOneLoopStep4D.backgroundLogDetFreeEnergy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessOneLoopStep4D.hasDerivAt_backgroundLogDetFreeEnergy_first_and_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessOneLoopStep4D.spin1TransversePair_logDet_secondDeriv_eq_neg_eleven_thirds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessOneLoopStep4D.haarCancelled_nonTree_oneLoop_shift_eq_faithfulOneLoopSlope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessOneLoopStep4D.continuum4DShell_eq_faithfulOneLoopSlope_mul_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessOneLoopStep4D.latticeShellLeftSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessOneLoopStep4D.latticeShellLeftSum_sub_continuum_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessOneLoopStep4D.dyadicTorusShellArtifact_abs_and_sum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessOneLoopStep4D.latticeSineDispersionSq_sub_continuum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessOneLoopStep4D.symanzikDyadicArtifact_sum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessOneLoopStep4D.baseModeCompliance4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessOneLoopStep4D.baseModeStiffness4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessOneLoopStep4D.baseModeStiffness4D_step_diff_le_four_inv_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessOneLoopStep4D.unscaledCompliance0D_foil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessOneLoopStep4D.fiveDimShellIntegral_linear_cutoff_foil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessOneLoopStep4D.oneRung_coarseLink_integratedSlice_softening_on_ymExpect4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

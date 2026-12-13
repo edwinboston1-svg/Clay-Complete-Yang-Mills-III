@@ -1,0 +1,12 @@
+import Aperanton.SharpnessFreeGaugeFixedFibreIdentity4D
+
+open Aperanton.SharpnessFreeGaugeFixedFibreIdentity4D
+
+#print axioms continuous_gaugeAveraged
+#print axioms gaugeAveraged_pos
+#print axioms gaugeAveraged_div_self_eq_one
+#print axioms integral_gaugeFixingWeight_insert_eq
+#print axioms integral_kernel_eq_gaugeFixed_averaged
+#print axioms gaugeFixed_density_same_sharpness
+#print axioms condFluctExpect_eq_sharpnessFree_gaugeFixed
+#print axioms condFluctExpect_eq_sharpnessFree_nonTree_integral

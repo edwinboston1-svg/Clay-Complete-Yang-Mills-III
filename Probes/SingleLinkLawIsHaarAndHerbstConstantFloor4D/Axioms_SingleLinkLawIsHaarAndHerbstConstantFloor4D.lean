@@ -1,0 +1,13 @@
+import Aperanton.SingleLinkLawIsHaarAndHerbstConstantFloor4D
+
+open Aperanton.SingleLinkLawIsHaarAndHerbstConstantFloor4D
+
+#print axioms weighted_link_right_translate
+#print axioms weighted_link_marginal_eq_haar
+#print axioms ymExpect4D_link_eq_haar
+#print axioms two_add_sq_le_exp_add_exp_neg
+#print axioms sq_integral_le_of_mgf_le
+#print axioms herbst_constant_ge_haar_sq_of_single_link
+#print axioms su2ConvexWilson_herbst_premise_single_link_floor
+#print axioms su2ConvexWilson_herbst_premise_false_of_small_constant
+#print axioms su2ConvexWilson_herbst_premise_false_for_trace_of_one_link

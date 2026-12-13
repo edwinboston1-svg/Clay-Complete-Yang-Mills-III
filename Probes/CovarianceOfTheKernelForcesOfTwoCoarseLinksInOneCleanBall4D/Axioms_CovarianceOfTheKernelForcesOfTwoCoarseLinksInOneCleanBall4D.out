@@ -1,0 +1,10 @@
+'Aperanton.CovarianceOfTheKernelForcesOfTwoCoarseLinksInOneCleanBall4D.kernelForce_outerBlock_chart_lipschitz' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfTheKernelForcesOfTwoCoarseLinksInOneCleanBall4D.kernelForces_cov_all_outsides' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfTheKernelForcesOfTwoCoarseLinksInOneCleanBall4D.hessKernel_abs_le_twoLinks_inOneBall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

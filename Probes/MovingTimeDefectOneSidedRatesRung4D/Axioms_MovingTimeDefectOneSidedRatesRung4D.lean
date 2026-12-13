@@ -1,0 +1,6 @@
+import Aperanton.MovingTimeDefectOneSidedRatesRung4D
+
+#print axioms Aperanton.MovingTimeDefectOneSidedRatesRung4D.rpow_taylor2_uniform
+#print axioms Aperanton.MovingTimeDefectOneSidedRatesRung4D.hasDerivAt_rpowSum
+#print axioms Aperanton.MovingTimeDefectOneSidedRatesRung4D.moving_defect_slope_nonpos
+#print axioms Aperanton.MovingTimeDefectOneSidedRatesRung4D.pathDefect_one_le_zero

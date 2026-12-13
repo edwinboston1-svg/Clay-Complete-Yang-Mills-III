@@ -1,0 +1,34 @@
+'Aperanton.SoftBlockClosedFormAndMismatchCarriesTheSlope4D.card_link4D_scaleBox4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SoftBlockClosedFormAndMismatchCarriesTheSlope4D.sum_lowLink_level' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SoftBlockClosedFormAndMismatchCarriesTheSlope4D.softTopCount_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SoftBlockClosedFormAndMismatchCarriesTheSlope4D.softBotOsc_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SoftBlockClosedFormAndMismatchCarriesTheSlope4D.softErr_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SoftBlockClosedFormAndMismatchCarriesTheSlope4D.one_sub_ratio_sq_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SoftBlockClosedFormAndMismatchCarriesTheSlope4D.one_sub_softLam_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SoftBlockClosedFormAndMismatchCarriesTheSlope4D.softBlock_factor_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SoftBlockClosedFormAndMismatchCarriesTheSlope4D.softBlock_factor_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SoftBlockClosedFormAndMismatchCarriesTheSlope4D.abs_centres_mismatch_le_abs_defectSlope_add_osc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SoftBlockClosedFormAndMismatchCarriesTheSlope4D.abs_pinnedBlock_mismatch_le_abs_defectSlope_add_osc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

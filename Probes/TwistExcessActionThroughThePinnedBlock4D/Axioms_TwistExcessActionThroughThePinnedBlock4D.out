@@ -1,0 +1,52 @@
+'Aperanton.TwistExcessActionThroughThePinnedBlock4D.pinnedBlock_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwistExcessActionThroughThePinnedBlock4D.pinnedBlock_tilt_sub_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwistExcessActionThroughThePinnedBlock4D.tiltedMean_le_of_tiltedPinnedBlock_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwistExcessActionThroughThePinnedBlock4D.le_tiltedMean_of_le_tiltedPinnedBlock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwistExcessActionThroughThePinnedBlock4D.abs_tiltedMean_sub_le_of_tiltedPinnedBlock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwistExcessActionThroughThePinnedBlock4D.abs_mean_sub_tiltedMean_sub_le_of_pinnedBlock_osc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwistExcessActionThroughThePinnedBlock4D.continuous_twPlaqSum'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwistExcessActionThroughThePinnedBlock4D.twExpect_eq_tiltedMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwistExcessActionThroughThePinnedBlock4D.abs_periodicVortexExcessAction_sub_le_of_pinnedBlock_osc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwistExcessActionThroughThePinnedBlock4D.abs_periodicVortexExcessAction_le_of_pinnedBlock_osc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwistExcessActionThroughThePinnedBlock4D.abs_deriv_log_periodicTwistRatio_le_of_pinnedBlock_osc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwistExcessActionThroughThePinnedBlock4D.periodicTwistRatio_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwistExcessActionThroughThePinnedBlock4D.periodicTwistRatio_mul_exp_le_and_le_mul_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwistExcessActionThroughThePinnedBlock4D.tiltedPinnedBlock_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwistExcessActionThroughThePinnedBlock4D.tiltedPinnedBlock_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwistExcessActionThroughThePinnedBlock4D.tiltedPinnedBlock_zero_sharpness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwistExcessActionThroughThePinnedBlock4D.periodicVortexExcessAction_eq_centres_mismatch_zero_sharpness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

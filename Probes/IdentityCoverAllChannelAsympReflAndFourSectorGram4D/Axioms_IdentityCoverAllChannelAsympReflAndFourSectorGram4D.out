@@ -1,0 +1,82 @@
+'Aperanton.IdentityCoverAllChannelAsympReflAndFourSectorGram4D.reflStep0' depends on axioms: [propext]
+'Aperanton.IdentityCoverAllChannelAsympReflAndFourSectorGram4D.reflDisp0' depends on axioms: [propext]
+'Aperanton.IdentityCoverAllChannelAsympReflAndFourSectorGram4D.reflClosedLoopPoly0' depends on axioms: [propext]
+'Aperanton.IdentityCoverAllChannelAsympReflAndFourSectorGram4D.pathHolonomy4D_reflLinkConfig0' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.IdentityCoverAllChannelAsympReflAndFourSectorGram4D.closedLoopMonomial_cellRefl0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverAllChannelAsympReflAndFourSectorGram4D.lollipopSteps' depends on axioms: [propext]
+'Aperanton.IdentityCoverAllChannelAsympReflAndFourSectorGram4D.parTransSpatialPlaq' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.IdentityCoverAllChannelAsympReflAndFourSectorGram4D.curvQuadParTrans' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverAllChannelAsympReflAndFourSectorGram4D.curvQuadCovDerivRem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverAllChannelAsympReflAndFourSectorGram4D.latticeCurvQuadRaw_electricMagnetic_cellRefl0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverAllChannelAsympReflAndFourSectorGram4D.su2_curvQuadCovDerivRem_nonzero_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverAllChannelAsympReflAndFourSectorGram4D.siteShiftAvg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverAllChannelAsympReflAndFourSectorGram4D.siteShiftReflRem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverAllChannelAsympReflAndFourSectorGram4D.canonicalReflShift4D' depends on axioms: [propext]
+'Aperanton.IdentityCoverAllChannelAsympReflAndFourSectorGram4D.bare_positiveHalf_reflection_positivity_and_lip_shift_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverAllChannelAsympReflAndFourSectorGram4D.hybridReflRemSlot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverAllChannelAsympReflAndFourSectorGram4D.hrefl_sc_asymp_of_shift_and_rem_shell_decay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverAllChannelAsympReflAndFourSectorGram4D.Layer3BIdentityCoverAllChanReflClusterFreeHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverAllChannelAsympReflAndFourSectorGram4D.Layer3BIdentityCoverAllChanReflClusterFreeAtLatticeLimitHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverAllChannelAsympReflAndFourSectorGram4D.unifiedClusterFree_of_allChanReflClusterFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverAllChannelAsympReflAndFourSectorGram4D.Layer3BIdentityCoverAllChanReflMinimalHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverAllChannelAsympReflAndFourSectorGram4D.Layer3BIdentityCoverAllChanReflMinimalAtLatticeLimitHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverAllChannelAsympReflAndFourSectorGram4D.unifiedMinimal_of_allChanReflMinimal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverAllChannelAsympReflAndFourSectorGram4D.sunChargeConj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverAllChannelAsympReflAndFourSectorGram4D.sunCurvQuadQuadrupoleObs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverAllChannelAsympReflAndFourSectorGram4D.sunPrimaryFourObs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverAllChannelAsympReflAndFourSectorGram4D.sun_allCoupling_fourSector_strict_gram_dominance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverAllChannelAsympReflAndFourSectorGram4D.j2_fourLayer_clayComplete4D_of_simplyConnected_allChanReflClusterFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverAllChannelAsympReflAndFourSectorGram4D.clayComplete4D_of_simplyConnected_allChanReflMinimal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverAllChannelAsympReflAndFourSectorGram4D.sun_clayComplete4D_of_allChanReflMinimal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverAllChannelAsympReflAndFourSectorGram4D.su3_clayComplete4D_of_allChanReflMinimal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,58 @@
+'Aperanton.IdentityCoverShellCovWardLimitAndOPEDefectDischarge4D.combesThomasToPolyConst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverShellCovWardLimitAndOPEDefectDischarge4D.exp_neg_mul_le_combesThomasToPolyConst_div_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverShellCovWardLimitAndOPEDefectDischarge4D.collarWeibullMGF_of_combesThomas_shellDecay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverShellCovWardLimitAndOPEDefectDischarge4D.ballSmallFieldEvent4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverShellCovWardLimitAndOPEDefectDischarge4D.strictlyInsidePlaqs_card_le_and_collar_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverShellCovWardLimitAndOPEDefectDischarge4D.ballSmallFieldEvent4D_evenBox_tail_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverShellCovWardLimitAndOPEDefectDischarge4D.weibullNormDivisor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverShellCovWardLimitAndOPEDefectDischarge4D.weibull_mgf_rescale_to_exp2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverShellCovWardLimitAndOPEDefectDischarge4D.ward_symDiv_tendsto_iff_modulo_localFiniteStepSDOp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverShellCovWardLimitAndOPEDefectDischarge4D.symDiffSchwartz_quadratic_error_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverShellCovWardLimitAndOPEDefectDischarge4D.symDiffSchwartz_stress_ward_decomp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverShellCovWardLimitAndOPEDefectDischarge4D.gball_ope_defect_of_symMidpoint_and_cellLip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverShellCovWardLimitAndOPEDefectDischarge4D.Layer3BIdentityCoverShellWardOPEKernelHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverShellCovWardLimitAndOPEDefectDischarge4D.Layer3BIdentityCoverShellWardOPEKernelAtLatticeLimitHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverShellCovWardLimitAndOPEDefectDischarge4D.minimalWardKernel_of_shellWardOPEKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverShellCovWardLimitAndOPEDefectDischarge4D.minimalWardKernel_iff_shellWardOPEKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverShellCovWardLimitAndOPEDefectDischarge4D.minimalWardKernelAtLatticeLimit_of_shellWardOPEKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverShellCovWardLimitAndOPEDefectDischarge4D.spanningCutSet_clayComplete4D_of_simplyConnected_shellWardOPEKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverShellCovWardLimitAndOPEDefectDischarge4D.su2_and_su3_shellCov_ward_and_ope_concrete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

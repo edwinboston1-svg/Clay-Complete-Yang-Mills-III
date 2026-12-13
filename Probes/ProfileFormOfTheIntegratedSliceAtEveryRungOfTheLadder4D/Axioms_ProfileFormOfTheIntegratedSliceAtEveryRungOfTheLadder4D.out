@@ -1,0 +1,22 @@
+'Aperanton.ProfileFormOfTheIntegratedSliceAtEveryRungOfTheLadder4D.iterStapledBoltzmann4D_shiftConfig' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ProfileFormOfTheIntegratedSliceAtEveryRungOfTheLadder4D.hessKernelW_translation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ProfileFormOfTheIntegratedSliceAtEveryRungOfTheLadder4D.hessFormW_profileField_eq_total_sub_half_increments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ProfileFormOfTheIntegratedSliceAtEveryRungOfTheLadder4D.abs_hessKernelW_total_mul_circleSecondMoment_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ProfileFormOfTheIntegratedSliceAtEveryRungOfTheLadder4D.hessFormW_profileField_ladder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ProfileFormOfTheIntegratedSliceAtEveryRungOfTheLadder4D.abs_hessKernelW_total_ladder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ProfileFormOfTheIntegratedSliceAtEveryRungOfTheLadder4D.hasDerivAt_ray_force_mean_profileField_ladder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

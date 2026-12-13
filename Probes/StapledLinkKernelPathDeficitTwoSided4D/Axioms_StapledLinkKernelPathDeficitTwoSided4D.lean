@@ -1,0 +1,13 @@
+import Aperanton.StapledLinkKernelPathDeficitTwoSided4D
+
+open Aperanton.StapledLinkKernelPathDeficitTwoSided4D
+
+#print axioms stapledPathDeficit
+#print axioms stapledLinkAct_eq_mul_sub_deficit
+#print axioms abs_pathSum_le
+#print axioms stapledPathDeficit_nonneg
+#print axioms stapledPathDeficit_le
+#print axioms exp_neg_mul_deficit_le_stapledLinkKer
+#print axioms stapledLinkKer_le_poly_mul_exp_deficit
+#print axioms half_deficit_sub_le_stapledPathDeficit
+#print axioms stapledLinkKer_le_of_misaligned

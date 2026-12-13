@@ -1,0 +1,13 @@
+'Aperanton.AnnulusMeanSecondMomentBound4D.ymExpect4D_sq_sub_const_eq_ballCondExpect_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnulusMeanSecondMomentBound4D.ymExpect4D_sq_ballCondExpect_sub_const_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnulusMeanSecondMomentBound4D.ymExpect4D_sq_annulusCondCentred_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnulusMeanSecondMomentBound4D.ymExpect4D_sq_annulusCondCentred_le_fieldVar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

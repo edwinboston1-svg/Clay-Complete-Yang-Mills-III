@@ -1,0 +1,9 @@
+import Aperanton.BoxIntegrationByPartsInEveryCoordinateWithFaces4D
+
+open Aperanton.BoxIntegrationByPartsInEveryCoordinateWithFaces4D
+
+#print axioms boxIterIntegral_coord_deriv_eq_faces
+#print axioms boxIterIntegral_coord_weighted_ibp
+#print axioms boxProbExpect_coord_ibp
+#print axioms boxProbExpect_finsetSum
+#print axioms boxProbExpect_dir_ibp

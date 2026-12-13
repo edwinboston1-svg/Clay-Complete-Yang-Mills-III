@@ -1,0 +1,5 @@
+import Aperanton.CorrelatorTargetFreeScheduleGeneralTowerWeld4D
+
+#print axioms Aperanton.CorrelatorTargetFreeScheduleGeneralTowerWeld4D.clayCompleteCorrelator_of_freeSchedule_generalTower_and_ward_ope
+
+-- DECLARATIONS LISTED 1

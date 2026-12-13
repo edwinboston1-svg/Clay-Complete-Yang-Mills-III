@@ -1,0 +1,8 @@
+import Aperanton.PuncturedRegionStoppingTripleBound4D
+
+open Aperanton Aperanton.CompactSimpleGaugeData4D Aperanton.SUNCompactSimpleLieGroup4D
+open Aperanton.PuncturedFreeHoleChartEquipartitionAndFading4D
+open Aperanton.PuncturedRegionStoppingTripleBound4D
+
+#print axioms triple_gluingCost_integral_le_orp2b
+#print axioms stoppingTriple_rate_rem_le_orp2b

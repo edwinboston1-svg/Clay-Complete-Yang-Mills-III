@@ -1,0 +1,31 @@
+'Aperanton.SingleAsymptoticFreedomCorrelatorClayWeld4D.latticeLeadingMatch_of_twoLoopMatch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SingleAsymptoticFreedomCorrelatorClayWeld4D.latticeTwoPointMatch_subseq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SingleAsymptoticFreedomCorrelatorClayWeld4D.FreeScheduleLayer3BDataNoAFHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SingleAsymptoticFreedomCorrelatorClayWeld4D.FreeScheduleLayer3BNoAFAtLatticeLimitHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SingleAsymptoticFreedomCorrelatorClayWeld4D.clayCompleteCorrelator_of_meshContraction_twoLoopMatch_and_layer3B_atLatticeLimit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SingleAsymptoticFreedomCorrelatorClayWeld4D.clayCompleteCorrelator_of_coldSchedule_twoLoopWalls_and_layer3B_atLatticeLimit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SingleAsymptoticFreedomCorrelatorClayWeld4D.CoverFarGeometryTwoLoopLayer2AHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SingleAsymptoticFreedomCorrelatorClayWeld4D.clayCompleteCorrelator_of_coldSchedule_farGeometry_twoLoop_and_layer3B_atLatticeLimit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SingleAsymptoticFreedomCorrelatorClayWeld4D.clayCompleteCorrelator_of_unboundedCold_farGeometry_twoLoop_and_layer3B' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SingleAsymptoticFreedomCorrelatorClayWeld4D.clayCompleteCorrelator_of_step_exit_farGeometry_twoLoop_and_layer3B' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

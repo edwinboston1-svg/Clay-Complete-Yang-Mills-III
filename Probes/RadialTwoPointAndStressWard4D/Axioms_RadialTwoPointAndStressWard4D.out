@@ -1,0 +1,220 @@
+'Aperanton.RadialTwoPointAndStressWard4D.twoPointRadialOfOffDiag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.continuousOn_twoPointRadialOfOffDiag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.tubeKernel_radialRay_eq_ofReal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.tubeKernel_wickVec_eq_twoPointRadial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.hemiOrthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.hemiPartWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.schwinger2_eq_integral_twoPointRadial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.latticeSchwinger2_tendsto_twoPointRadial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.buildShortDistanceAFClause4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.schwartzDirDerivCLM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.schwartzDirDerivCLM_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.schwartzCons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.schwartzCons_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.schwartzCons_seminorm_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.schwartzCons_add_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.schwartzCons_add_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.schwartzCons_smul_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.schwartzCons_smul_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.schwartzCons_zero_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.schwartzCons_zero_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.schwartzConsLeftCLM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.schwartzConsLeftCLM_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.schwartzConsRightCLM' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.schwartzConsRightCLM_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.schwartzStarRevProdRightCLM' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.schwartzStarRevProdLeftCLM' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.schwartzCons_prodOfCpt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.CptProdSchwartzSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.schwartzBoxCutoffN' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.schwartzBoxCutoffN_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.schwartzBoxCutoffN_eq_zero_of_lt_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.tendsto_schwartzBoxCutoffN' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.RiemannBumpIdx' does not depend on any axioms
+'Aperanton.RadialTwoPointAndStressWard4D.riemannBumpGen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.riemannBumpGen_mem_cptProdSchwartzSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.dense_span_riemannBumpGen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.dense_span_schwartzProdOfCpt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.instSeparableSpaceSchwartzSpacetimeN' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.D_borchers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.dense_D_borchers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.mixedState_mem_D_borchers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.vacuum_mem_D_borchers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.dense_span_cptMixedState' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.mixedState_inner_general' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.mixedState_one_eq_channelState' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.mixedState_cons_adjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.BorchersMixWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.evalBorchersMixWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.channelBorchersOp_wellDefined' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.stressBorchersOp_wellDefined' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.D_borchers_induction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.stressBorchersOp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.stressBorchersOp_apply_mixedState' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.stressBorchersOp_mem_D_borchers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.stressBorchersOp_vacuum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.stressBorchersOp_adjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.stressBorchersOp_add_h' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.stressBorchersOp_smul_h' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.continuous_stressBorchersOp_h' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.stressBorchersCLM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.stressMatrixElem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.stressMatrixElem_of_right_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.stressMatrixElem_of_left_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.stressMatrixElem_vacuum_state' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.stressMatrixElem_borchers_general' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.stressMatrixElem_borchers_prod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.ymExpect4D_plaqStress_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.jw1_phi_chan_stress_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.jw1_schwinger_mixed_stress_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.stressBorchersOp_symm_of_wightman' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.stressMatrixElem_and_state_symm_of_borchers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.tendsto_schwartzCompSubConst_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.hasDerivAt_clm_compSubConst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.stressMatrixElem_and_state_conserved_of_borchers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/RadialTwoPointAndStressWard4D/Axioms_RadialTwoPointAndStressWard4D.lean:76:100: warning: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+'Aperanton.RadialTwoPointAndStressWard4D.stressBorchersOp_conserved_of_wightman' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.hasDerivAt_U_full_mixedState' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.P_borchers_wellDefined' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.P_borchers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.P_borchers_apply_mixedState' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.hasDerivAt_U_full_borchers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.hasDerivAt_inner_U_full_borchers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.poincare_momentum_gen_of_weak_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.poincare_momentum_gen_of_strong_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialTwoPointAndStressWard4D.buildConservedContinuumStressTensor4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

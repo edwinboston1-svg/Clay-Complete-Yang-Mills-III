@@ -1,0 +1,91 @@
+'Aperanton.AnnularFreeEnergyMixedDiffAndOneRungFourPointRatio4D.regTreeGaugeIntegral_fourPoint_innerSide_of_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnularFreeEnergyMixedDiffAndOneRungFourPointRatio4D.integrable_stepSet_prod_of_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnularFreeEnergyMixedDiffAndOneRungFourPointRatio4D.stepSetIntegral_union_eq_of_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnularFreeEnergyMixedDiffAndOneRungFourPointRatio4D.stepSetIntegral_fourPoint_union_of_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnularFreeEnergyMixedDiffAndOneRungFourPointRatio4D.stepSetIntegral_fourPoint_of_subset_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnularFreeEnergyMixedDiffAndOneRungFourPointRatio4D.regTwoBlockBuffer4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnularFreeEnergyMixedDiffAndOneRungFourPointRatio4D.disjoint_regTwoBlockBuffer4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnularFreeEnergyMixedDiffAndOneRungFourPointRatio4D.regBufferCleanEvent4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnularFreeEnergyMixedDiffAndOneRungFourPointRatio4D.measurableSet_regBufferCleanEvent4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnularFreeEnergyMixedDiffAndOneRungFourPointRatio4D.regBufferCleanCutoff4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnularFreeEnergyMixedDiffAndOneRungFourPointRatio4D.regBufferCleanLift4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnularFreeEnergyMixedDiffAndOneRungFourPointRatio4D.regBufferCleanCutoff4D_props' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnularFreeEnergyMixedDiffAndOneRungFourPointRatio4D.annulusHoleBlocks4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnularFreeEnergyMixedDiffAndOneRungFourPointRatio4D.annulusOuterTwoBuffer4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnularFreeEnergyMixedDiffAndOneRungFourPointRatio4D.disjoint_annulus_hole_outerBuffer4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnularFreeEnergyMixedDiffAndOneRungFourPointRatio4D.annulusInnerCollarEvent4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnularFreeEnergyMixedDiffAndOneRungFourPointRatio4D.annulusOuterCollarEvent4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnularFreeEnergyMixedDiffAndOneRungFourPointRatio4D.annulusInnerCollarCutoff4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnularFreeEnergyMixedDiffAndOneRungFourPointRatio4D.annulusOuterCollarCutoff4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnularFreeEnergyMixedDiffAndOneRungFourPointRatio4D.annulusInnerCollarLift4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnularFreeEnergyMixedDiffAndOneRungFourPointRatio4D.annulusOuterCollarLift4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnularFreeEnergyMixedDiffAndOneRungFourPointRatio4D.annulusInnerOuterCollarCutoff4D_props' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnularFreeEnergyMixedDiffAndOneRungFourPointRatio4D.annulusInnerPot_congr_hole' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnularFreeEnergyMixedDiffAndOneRungFourPointRatio4D.annulusOuterPot_congr_outside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnularFreeEnergyMixedDiffAndOneRungFourPointRatio4D.annulusExtConst_fourPoint_add_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnularFreeEnergyMixedDiffAndOneRungFourPointRatio4D.annulusComponents_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnularFreeEnergyMixedDiffAndOneRungFourPointRatio4D.concentricBlockAnnulus_general_boxProbExpect_fading_and_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnularFreeEnergyMixedDiffAndOneRungFourPointRatio4D.concentricBlockAnnulus_chartEvent_fourPoint_mixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnularFreeEnergyMixedDiffAndOneRungFourPointRatio4D.concentricBlockBall_buffered_stepSetCondExpect_two_sided' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnularFreeEnergyMixedDiffAndOneRungFourPointRatio4D.concentricBlockAnnulus_buffered_stepSetCondExpect_two_sided' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

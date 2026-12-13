@@ -1,0 +1,8 @@
+import Aperanton.NestedBallIncrementOrthogonality4D
+
+#print axioms Aperanton.NestedBallIncrementOrthogonality4D.ymExpect4D_mul_increment_eq_zero
+#print axioms Aperanton.NestedBallIncrementOrthogonality4D.ymExpect4D_increment_orthogonal
+#print axioms Aperanton.NestedBallIncrementOrthogonality4D.ymExpect4D_sq_ballCondExpect_sub_const
+#print axioms Aperanton.NestedBallIncrementOrthogonality4D.ymExpect4D_sq_ballCondExpect_sub_const_anti
+
+-- DECLARATIONS LISTED 4

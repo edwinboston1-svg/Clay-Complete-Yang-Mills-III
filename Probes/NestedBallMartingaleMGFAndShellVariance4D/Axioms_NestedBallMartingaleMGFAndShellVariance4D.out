@@ -1,0 +1,111 @@
+'Aperanton.NestedBallMartingaleMGFAndShellVariance4D.ballIncrement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallMartingaleMGFAndShellVariance4D.continuous_ballIncrement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallMartingaleMGFAndShellVariance4D.plaqCubeCellField_congr_ballLinkPred' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallMartingaleMGFAndShellVariance4D.ballCondExpect_congr_thinCollar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallMartingaleMGFAndShellVariance4D.ballCondExpect_ballIncrement_fn_congr_outerCollar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallMartingaleMGFAndShellVariance4D.ymExpect4D_eq_indicator_add_compl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallMartingaleMGFAndShellVariance4D.ymExpect4D_indicator_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallMartingaleMGFAndShellVariance4D.ymExpect4D_indicator_mul_ballCondExpect_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallMartingaleMGFAndShellVariance4D.ballCondExpect_exp_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallMartingaleMGFAndShellVariance4D.ballCondExpect_exp_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallMartingaleMGFAndShellVariance4D.ymExpect4D_exp_ballCondExpect_sub_const_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallMartingaleMGFAndShellVariance4D.ymExpect4D_exp_ballCondExpect_sub_const_anti' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallMartingaleMGFAndShellVariance4D.ymExpect4D_exp_abs_ballCondExpect_sub_const_anti' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallMartingaleMGFAndShellVariance4D.ymExpect4D_exp_annulusCondCentred_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallMartingaleMGFAndShellVariance4D.ymExpect4D_exp_abs_annulusCondCentred_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallMartingaleMGFAndShellVariance4D.ballCondExpect_exp_ballIncrement_le_of_bdd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallMartingaleMGFAndShellVariance4D.ballCondExpect_exp_ballIncrement_le_of_bernstein_moments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallMartingaleMGFAndShellVariance4D.ballCondExpect_exp_ballIncrement_le_of_bernstein_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallMartingaleMGFAndShellVariance4D.ballCondExpect_exp_ballIncrement_le_of_poincare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallMartingaleMGFAndShellVariance4D.ymExpect4D_indicator_exp_weighted_ballIncrements_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallMartingaleMGFAndShellVariance4D.ymExpect4D_exp_weighted_ballIncrements_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallMartingaleMGFAndShellVariance4D.ymExpect4D_azuma_hoeffding_ballCondExpect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallMartingaleMGFAndShellVariance4D.ymExpect4D_indicator_exp_annulusCondCentred_of_unit_shells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallMartingaleMGFAndShellVariance4D.dyadicStepsTo' depends on axioms: [propext, Quot.sound]
+'Aperanton.NestedBallMartingaleMGFAndShellVariance4D.cutoff_le_two_pow_dyadicStepsTo' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.NestedBallMartingaleMGFAndShellVariance4D.two_pow_lt_cutoff_of_lt_dyadicStepsTo' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.NestedBallMartingaleMGFAndShellVariance4D.ymExpect4D_indicator_dyadic_shell_mgf_to_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallMartingaleMGFAndShellVariance4D.ymExpect4D_indicator_dyadic_shell_mgf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallMartingaleMGFAndShellVariance4D.ymExpect4D_dyadic_shell_mgf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallMartingaleMGFAndShellVariance4D.two_mul_exp_128_div_255_le_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallMartingaleMGFAndShellVariance4D.ymExpect4D_exp_abs_of_dyadic_shell_events' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallMartingaleMGFAndShellVariance4D.ymExpect4D_allOrderMoments_of_dyadic_shell_events' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallMartingaleMGFAndShellVariance4D.DyadicShellGoodEventMGF4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallMartingaleMGFAndShellVariance4D.dyadicShellGoodEventMGF4D_of_univ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallMartingaleMGFAndShellVariance4D.coldPair_mgf_of_dyadic_shells_above_coupling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallMartingaleMGFAndShellVariance4D.coldPairSpanningCutSetMGFHyp_of_dyadic_shells_above_coupling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallMartingaleMGFAndShellVariance4D.spanningCutSet_hmgf_and_hoffB_of_dyadic_shells_above_coupling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallMartingaleMGFAndShellVariance4D.ballCondExpect_hκ_and_hoffB_of_dyadic_shells_above_coupling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

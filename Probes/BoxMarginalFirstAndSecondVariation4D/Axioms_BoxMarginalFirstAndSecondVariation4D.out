@@ -1,0 +1,22 @@
+'Aperanton.BoxMarginalFirstAndSecondVariation4D.isCompact_boxSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxMarginalFirstAndSecondVariation4D.hasDerivAt_boxIterIntegral_param' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxMarginalFirstAndSecondVariation4D.hasDerivAt_boxPartition_param' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxMarginalFirstAndSecondVariation4D.hasDerivAt_boxMarginalNegLog_param' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxMarginalFirstAndSecondVariation4D.hasDerivAt_boxProbExpect_param' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxMarginalFirstAndSecondVariation4D.boxVariance_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxMarginalFirstAndSecondVariation4D.boxMarginal_second_variation_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

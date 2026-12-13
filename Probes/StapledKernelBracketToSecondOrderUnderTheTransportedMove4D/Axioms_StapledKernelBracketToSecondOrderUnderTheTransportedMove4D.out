@@ -1,0 +1,19 @@
+'Aperanton.StapledKernelBracketToSecondOrderUnderTheTransportedMove4D.exp_le_cosh_add_sinh_div_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelBracketToSecondOrderUnderTheTransportedMove4D.integral_mul_exp_pair_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelBracketToSecondOrderUnderTheTransportedMove4D.stapledLinkKer_bracket_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelBracketToSecondOrderUnderTheTransportedMove4D.stapledBlockKer_bracket_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelBracketToSecondOrderUnderTheTransportedMove4D.stapledLinkAct_transMove_pair_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelBracketToSecondOrderUnderTheTransportedMove4D.stapled_integratedSlice_secondDifference_le_wilson_add_secondOrder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,11 @@
+import Aperanton.PinnedSheetGaugeConstancyAndVanishingStiffness4D
+
+open Aperanton.PinnedSheetGaugeConstancyAndVanishingStiffness4D
+
+#print axioms twoPinPartition4D_reflSeam_shift
+#print axioms pinnedHolonomyZ4D_eq_one
+#print axioms twoPinPartition4D_eq_one_one
+#print axioms su2_pinned_centre_twist_deficit_eq_zero
+#print axioms su2_ymExpect4D_pinned_twist_deficit_eq_zero
+#print axioms su2PinnedMeanCurrent4D_eq_zero
+#print axioms su2PinnedStiffness4D_eq_zero

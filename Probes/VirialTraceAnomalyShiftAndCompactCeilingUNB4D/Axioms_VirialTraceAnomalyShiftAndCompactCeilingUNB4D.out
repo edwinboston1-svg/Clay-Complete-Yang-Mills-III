@@ -1,0 +1,22 @@
+'Aperanton.VirialTraceAnomalyShiftAndCompactCeilingUNB4D.virialTraceShiftDensity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VirialTraceAnomalyShiftAndCompactCeilingUNB4D.virialShearAnisotropyDensity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VirialTraceAnomalyShiftAndCompactCeilingUNB4D.virialTrace_and_shear_decomposition_and_defectSlope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VirialTraceAnomalyShiftAndCompactCeilingUNB4D.virialTraceShift_eq_midpoint_cov_and_vorticity_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VirialTraceAnomalyShiftAndCompactCeilingUNB4D.unboundedCold_iff_compact_ceiling_virialTraceShift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VirialTraceAnomalyShiftAndCompactCeilingUNB4D.unboundedCold_of_compact_ceiling_frequent_virialTraceShift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VirialTraceAnomalyShiftAndCompactCeilingUNB4D.vtac_su2_su3_zero_coupling_checks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

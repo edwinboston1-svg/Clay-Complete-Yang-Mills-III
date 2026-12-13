@@ -1,0 +1,20 @@
+import Aperanton.OneRungReferencePickupCoarseGaugeInvarianceAndLocality4D
+
+open Aperanton.OneRungReferencePickupCoarseGaugeInvarianceAndLocality4D
+
+#print axioms patchLinks_subLinkGauge
+#print axioms subLinkGaugeHomeomorph
+#print axioms measurePreserving_subLinkGauge
+#print axioms integral_patchLinks_gaugeTransform
+#print axioms stepSetCondExpect_gaugeTransform
+#print axioms coarseGaugeOf_blockLiftGauge
+#print axioms canonicalFineField_gaugeTransform
+#print axioms blockStepDensity_eq_regional_mul_exterior
+#print axioms stepSetCondExpect_regNonTree_eq_regionalDensity
+#print axioms regionalStepDensity_congr_collar
+#print axioms stepSetCondExpect_regNonTree_congr_coarse
+#print axioms stepSetCondExpect_regNonTree_congr_exterior
+#print axioms abs_oneRungRefPickup_le
+#print axioms oneRungRefPickup_gaugeTransform
+#print axioms oneRungRefPickup_congr_coarse
+#print axioms nestedBallAnnulus_oneRung_mean_near_refPickup

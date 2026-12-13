@@ -1,0 +1,34 @@
+'Aperanton.SmoothConvexFibreExtensionAndPureUVCollar4D.clampedAngle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SmoothConvexFibreExtensionAndPureUVCollar4D.convexSinSlope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SmoothConvexFibreExtensionAndPureUVCollar4D.convexCosExt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SmoothConvexFibreExtensionAndPureUVCollar4D.convexCosExt_eq_one_sub_cos_of_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SmoothConvexFibreExtensionAndPureUVCollar4D.convexCosExt_bregman_and_midpoint_strong_convexity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SmoothConvexFibreExtensionAndPureUVCollar4D.extendedFibrePotential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SmoothConvexFibreExtensionAndPureUVCollar4D.extendedFibre_agreement_and_midpoint_strong_convexity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SmoothConvexFibreExtensionAndPureUVCollar4D.smallField_indicator_mgf_of_extended_subgaussian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SmoothConvexFibreExtensionAndPureUVCollar4D.cube01AxialDepth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SmoothConvexFibreExtensionAndPureUVCollar4D.cube01_axialTree_max_depth_three_decide' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SmoothConvexFibreExtensionAndPureUVCollar4D.scfe_zero_hyp_pi_div_three_and_depth3_controls' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

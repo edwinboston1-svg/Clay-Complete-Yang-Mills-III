@@ -1,0 +1,16 @@
+import Aperanton.ExteriorMeanJensenOntoAnyLadderLinkSet4D
+
+open Aperanton.ExteriorMeanJensenOntoAnyLadderLinkSet4D
+
+#print axioms continuous_trajCondExpect_joint
+#print axioms iterTowerExpect4D_mul_trajCondExpect_eq
+#print axioms ymExpect4D_weight_mul_exp_exteriorMean_le_iterTowerExpect4D_trajCondExpect
+#print axioms ymExpect4D_weight_mul_exp_abs_exteriorMean_le_iterTowerExpect4D_trajCondExpect
+#print axioms ladderFinestSet
+#print axioms ladderFinestSet_level
+#print axioms finestLinkSet_ladderFinestSet
+#print axioms stepSetCondExpect_congr_set
+#print axioms trajCondExpect_ladderFinestSet_eq_stepSetCondExpect
+#print axioms ladderDouble
+#print axioms trajCondExpect_regNonTree_eq_regTreeGaugeCondExpect
+#print axioms ymExpect4D_weight_mul_exp_exteriorMean_le_iterTowerExpect4D_regTreeGauge

@@ -1,0 +1,22 @@
+'Aperanton.BlockRescalingOfTheMomentumKernelByDegree4D.rescale_homogeneous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockRescalingOfTheMomentumKernelByDegree4D.rescale_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockRescalingOfTheMomentumKernelByDegree4D.normSq4_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockRescalingOfTheMomentumKernelByDegree4D.rescale_normSq4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockRescalingOfTheMomentumKernelByDegree4D.rescale_iterate_quadratic_add_quartic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockRescalingOfTheMomentumKernelByDegree4D.anisotropy_after_rungs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockRescalingOfTheMomentumKernelByDegree4D.spin4Harmonic4D_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

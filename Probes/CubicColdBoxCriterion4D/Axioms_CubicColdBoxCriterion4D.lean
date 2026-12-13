@@ -1,0 +1,26 @@
+import Aperanton.CubicColdBoxCriterion4D
+
+#print axioms Aperanton.CubicColdBoxCriterion4D.bump_box4_step0
+#print axioms Aperanton.CubicColdBoxCriterion4D.bump_box4_step1
+#print axioms Aperanton.CubicColdBoxCriterion4D.bump_box4_step2
+#print axioms Aperanton.CubicColdBoxCriterion4D.bump_box4_step3
+#print axioms Aperanton.CubicColdBoxCriterion4D.cubic_eq_sum_boxDefect
+#print axioms Aperanton.CubicColdBoxCriterion4D.boxDefect_le_cubic
+#print axioms Aperanton.CubicColdBoxCriterion4D.sideOf
+#print axioms Aperanton.CubicColdBoxCriterion4D.instNeZeroSideOf
+#print axioms Aperanton.CubicColdBoxCriterion4D.transverseOf
+#print axioms Aperanton.CubicColdBoxCriterion4D.instNeZeroTransverseOf
+#print axioms Aperanton.CubicColdBoxCriterion4D.logZBox
+#print axioms Aperanton.CubicColdBoxCriterion4D.logZBox_symBox
+#print axioms Aperanton.CubicColdBoxCriterion4D.boxDefect_logZBox_eq_exactAxis0Defect
+#print axioms Aperanton.CubicColdBoxCriterion4D.boxDefect_logZBox_nonneg
+#print axioms Aperanton.CubicColdBoxCriterion4D.swapDefect4D_eq_boxDefect_logZBox
+#print axioms Aperanton.CubicColdBoxCriterion4D.cubicDefect
+#print axioms Aperanton.CubicColdBoxCriterion4D.cubicDefect_eq_logZBox
+#print axioms Aperanton.CubicColdBoxCriterion4D.swapDefect4D_le_cubicDefect
+#print axioms Aperanton.CubicColdBoxCriterion4D.cubicDefect_eq_sum
+#print axioms Aperanton.CubicColdBoxCriterion4D.cubicDefect_nonneg
+#print axioms Aperanton.CubicColdBoxCriterion4D.swapDefect4D_le_of_cubicDefect_le
+#print axioms Aperanton.CubicColdBoxCriterion4D.unboundedCold_of_cubicDefect
+
+-- DECLARATIONS LISTED 22

@@ -1,0 +1,7 @@
+'Aperanton.LastColdStepRemainderFromASecondOrderBound4D.summable_remainder_of_second_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LastColdStepRemainderFromASecondOrderBound4D.clayComplete4D_of_lastCold_twoLadder_matching_second_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,13 @@
+'Aperanton.OneRungMeanOfAProductOfACoreAndAnOuterPickupOnTheCleanBall4D.continuous_blockFibreGroupField_bg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungMeanOfAProductOfACoreAndAnOuterPickupOnTheCleanBall4D.continuous_corePickup_fatCore' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungMeanOfAProductOfACoreAndAnOuterPickupOnTheCleanBall4D.corePickup_chart_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungMeanOfAProductOfACoreAndAnOuterPickupOnTheCleanBall4D.concentricBall_buffered_stepSetCondExpect_prod_allVc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

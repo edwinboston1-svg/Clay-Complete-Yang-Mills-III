@@ -1,0 +1,43 @@
+'Aperanton.IntegratedSliceStiffnessFormAndCubicRemainder4D.linObs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessFormAndCubicRemainder4D.dirBoxFaceTerm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessFormAndCubicRemainder4D.dir_boxProbExpect_centredCube_mul_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessFormAndCubicRemainder4D.dir_boxProbExpect_gaussianBed_anharmonicCov_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessFormAndCubicRemainder4D.dir_boxProbExpect_centredCube_mul_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessFormAndCubicRemainder4D.subgaussian_boxProbExpect_fourthMoment_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessFormAndCubicRemainder4D.linearBlockKernel_third_variation_abs_le_kappa' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessFormAndCubicRemainder4D.latticeMaxwellModeEigenvalue4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessFormAndCubicRemainder4D.schurModeForm4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessFormAndCubicRemainder4D.latticeMaxwellModeEigenvalue4D_sub_normSq_le_quartic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessFormAndCubicRemainder4D.schurModeForm4D_sub_maxwell_and_continuum_le_quartic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessFormAndCubicRemainder4D.iterBlockSchurForm4D_gauge_zero_and_twoSided_curl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessFormAndCubicRemainder4D.regStapledChart_subgaussian_fourthMoment_invBetaSq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessFormAndCubicRemainder4D.twoRung_integratedSlice_contactStiffness_le_on_ymExpect4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

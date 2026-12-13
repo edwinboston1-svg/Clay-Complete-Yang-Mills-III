@@ -1,0 +1,19 @@
+'Aperanton.OneRungWideSliceMeanNearReferencePickupWithRingWeight4D.stepSetCondExpect_near_const_of_inner_on_event' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungWideSliceMeanNearReferencePickupWithRingWeight4D.measurableSet_badCellSection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungWideSliceMeanNearReferencePickupWithRingWeight4D.measurableSet_goodRingEvent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungWideSliceMeanNearReferencePickupWithRingWeight4D.stepSetCondExpect_compl_goodRingEvent_le_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungWideSliceMeanNearReferencePickupWithRingWeight4D.wideSet_stepSetCondExpect_near_of_goodRing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungWideSliceMeanNearReferencePickupWithRingWeight4D.nestedBallAnnulus_wideSlice_mean_near_refPickup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

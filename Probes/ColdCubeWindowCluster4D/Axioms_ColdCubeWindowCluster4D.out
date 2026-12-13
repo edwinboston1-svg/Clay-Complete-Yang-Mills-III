@@ -1,0 +1,13 @@
+'Aperanton.ColdCubeWindowCluster4D.ymExpect4D_window_eq_meanFn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdCubeWindowCluster4D.ymExpect4D_window_pair_eq_pairFn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdCubeWindowCluster4D.coldCube_twoSliceFn_variance_cluster' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdCubeWindowCluster4D.coldCube_window_variance_cluster' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

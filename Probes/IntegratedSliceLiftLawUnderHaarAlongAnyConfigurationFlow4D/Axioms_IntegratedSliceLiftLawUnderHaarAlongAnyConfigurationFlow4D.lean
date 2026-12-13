@@ -1,0 +1,26 @@
+import Aperanton.IntegratedSliceLiftLawUnderHaarAlongAnyConfigurationFlow4D
+
+open Aperanton.IntegratedSliceLiftLawUnderHaarAlongAnyConfigurationFlow4D
+
+#print axioms configRightMul_one
+#print axioms configRightMul_configRightMul
+#print axioms continuous_configRightMul
+#print axioms measurePreserving_configRightMul_linkHaar4D
+#print axioms integral_comp_of_measurePreserving
+#print axioms haarFreeEnergy_comp_of_measurePreserving
+#print axioms haarFibreMean_comp_of_measurePreserving
+#print axioms haarFibreMean_eq_softFibreMean
+#print axioms haarFibreMean_const
+#print axioms haarFibreVar_nonneg
+#print axioms softFibreMean_eq_haarFibreMean
+#print axioms movedAlong_zero
+#print axioms hasDerivAt_of_translate
+#print axioms hasDerivAt_haarFreeEnergy_lift
+#print axioms hasDerivAt_haarFibreMean_jointDerivative_lift
+#print axioms haarFibreMean_jointDerivative_response_le
+#print axioms haarFibreMean_flowDerivative_eq_zero
+#print axioms hasDerivAt_movedAlong_of_flow
+#print axioms configRightMul_add
+#print axioms continuous_wilsonPotential
+#print axioms hasDerivAt_neg_log_ymExpect4D_lift
+#print axioms hasDerivAt_softFibreMean_jointDerivative_lift

@@ -1,0 +1,13 @@
+'Aperanton.RungProxiesFromTheProductOfConditionalMomentsOfTheRungTerms4D.trajCondExpect_exp_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RungProxiesFromTheProductOfConditionalMomentsOfTheRungTerms4D.rungProxiesUVWindow_of_rungMomentProduct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RungProxiesFromTheProductOfConditionalMomentsOfTheRungTerms4D.rungProxiesAlongReadSchedules_of_rungMomentProduct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RungProxiesFromTheProductOfConditionalMomentsOfTheRungTerms4D.clayComplete4D_of_rungMomentProduct_and_named_statements' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

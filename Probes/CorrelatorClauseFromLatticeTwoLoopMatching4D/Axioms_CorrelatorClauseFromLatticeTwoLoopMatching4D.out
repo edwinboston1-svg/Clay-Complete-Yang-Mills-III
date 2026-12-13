@@ -1,0 +1,40 @@
+'Aperanton.CorrelatorClauseFromLatticeTwoLoopMatching4D.LatticeTwoPointMatch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CorrelatorClauseFromLatticeTwoLoopMatching4D.radial_weighted_model_tendsto_of_lattice_siteCorr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CorrelatorClauseFromLatticeTwoLoopMatching4D.twoLoopLog' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CorrelatorClauseFromLatticeTwoLoopMatching4D.twoLoopMatchWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CorrelatorClauseFromLatticeTwoLoopMatching4D.twoLoopMatchWeight_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CorrelatorClauseFromLatticeTwoLoopMatching4D.corrTwoLoopAsymptotic_of_weighted_twoLoop_match' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CorrelatorClauseFromLatticeTwoLoopMatching4D.twoLoopModelCut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CorrelatorClauseFromLatticeTwoLoopMatching4D.twoLoopModelCut_eventuallyEq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CorrelatorClauseFromLatticeTwoLoopMatching4D.one_le_log_inv_scale_min' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CorrelatorClauseFromLatticeTwoLoopMatching4D.continuousOn_twoLoopModelCut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CorrelatorClauseFromLatticeTwoLoopMatching4D.exists_continuous_cut_twoLoopModel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CorrelatorClauseFromLatticeTwoLoopMatching4D.correlatorAFClause_of_offDiag_lattice_twoLoopMatch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CorrelatorClauseFromLatticeTwoLoopMatching4D.lattice_twoLoop_match_scale_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

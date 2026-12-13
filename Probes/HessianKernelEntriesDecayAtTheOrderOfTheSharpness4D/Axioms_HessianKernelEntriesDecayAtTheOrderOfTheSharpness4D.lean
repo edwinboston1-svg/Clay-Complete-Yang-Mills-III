@@ -1,0 +1,5 @@
+import Aperanton.HessianKernelEntriesDecayAtTheOrderOfTheSharpness4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.HessianKernelEntriesDecayAtTheOrderOfTheSharpness4D.hessKernel_abs_le_decay_orderOfSharpness

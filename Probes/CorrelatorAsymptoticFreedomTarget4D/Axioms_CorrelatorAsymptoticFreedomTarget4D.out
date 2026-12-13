@@ -1,0 +1,71 @@
+'Aperanton.CorrelatorAsymptoticFreedomTarget4D.tendsto_log_inv_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CorrelatorAsymptoticFreedomTarget4D.shift_eq_zero_of_twoLoop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CorrelatorAsymptoticFreedomTarget4D.twoLoop_scale_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CorrelatorAsymptoticFreedomTarget4D.twoLoopRatio4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CorrelatorAsymptoticFreedomTarget4D.twoLoopRatio4D_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CorrelatorAsymptoticFreedomTarget4D.oneLoopBetaSlope4D_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CorrelatorAsymptoticFreedomTarget4D.corrBeta4D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CorrelatorAsymptoticFreedomTarget4D.CorrTwoLoopAsymptotic4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CorrelatorAsymptoticFreedomTarget4D.eventually_pos_lt_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CorrelatorAsymptoticFreedomTarget4D.tendsto_log_inv_scale_nhdsGT' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CorrelatorAsymptoticFreedomTarget4D.corrBeta_div_log_tendsto_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CorrelatorAsymptoticFreedomTarget4D.corrTwoLoop_scale_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CorrelatorAsymptoticFreedomTarget4D.corrTwoLoop_double_scale_refused' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CorrelatorAsymptoticFreedomTarget4D.twoLoopModelRadial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CorrelatorAsymptoticFreedomTarget4D.oneLoopModelRadial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CorrelatorAsymptoticFreedomTarget4D.corrTwoLoopAsymptotic_twoLoopModel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CorrelatorAsymptoticFreedomTarget4D.not_corrTwoLoopAsymptotic_oneLoopModel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CorrelatorAsymptoticFreedomTarget4D.CorrelatorAsymptoticFreedomClause4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CorrelatorAsymptoticFreedomTarget4D.CorrelatorAsymptoticFreedomClause4D.ofLatticeTyped' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CorrelatorAsymptoticFreedomTarget4D.ShortDistanceWilsonOPEClauseAt4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CorrelatorAsymptoticFreedomTarget4D.ShortDistanceWilsonOPEClauseAt4D.ofLatticeTyped' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CorrelatorAsymptoticFreedomTarget4D.ClayCompleteCorrelatorYangMills4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CorrelatorAsymptoticFreedomTarget4D.clayCompleteCorrelator_of_latticeTyped' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CorrelatorAsymptoticFreedomTarget4D.clayCompleteCorrelator_gap_and_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

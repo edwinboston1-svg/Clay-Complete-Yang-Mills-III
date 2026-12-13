@@ -1,0 +1,22 @@
+'Aperanton.LatticeLimitTargetCorrelatorRoutes4D.exists_twoLoopRemainder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeLimitTargetCorrelatorRoutes4D.LatticeLimitTargetHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeLimitTargetCorrelatorRoutes4D.clayCompleteCorrelator_of_meshContraction_twoLoopMatch_and_limitContinuation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeLimitTargetCorrelatorRoutes4D.clayCompleteCorrelator_of_coldSchedule_twoLoopWalls_and_latticeLimitTarget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeLimitTargetCorrelatorRoutes4D.clayCompleteCorrelator_of_coldSchedule_farGeometry_twoLoop_and_latticeLimitTarget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeLimitTargetCorrelatorRoutes4D.clayCompleteCorrelator_of_unboundedCold_farGeometry_twoLoop_and_latticeLimitTarget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeLimitTargetCorrelatorRoutes4D.clayCompleteCorrelator_of_step_exit_farGeometry_twoLoop_and_latticeLimitTarget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

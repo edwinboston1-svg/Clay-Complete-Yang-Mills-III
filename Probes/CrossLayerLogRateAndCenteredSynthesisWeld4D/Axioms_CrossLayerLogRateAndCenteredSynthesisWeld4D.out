@@ -1,0 +1,151 @@
+'Aperanton.CrossLayerLogRateAndCenteredSynthesisWeld4D.tendsto_one_add_abs_log_spacing_neg_rpow_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CrossLayerLogRateAndCenteredSynthesisWeld4D/Axioms_CrossLayerLogRateAndCenteredSynthesisWeld4D.lean:3:100: warning: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+'Aperanton.CrossLayerLogRateAndCenteredSynthesisWeld4D.faithful_rescaled_hrot_of_tendsto_o4HaarIso' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CrossLayerLogRateAndCenteredSynthesisWeld4D/Axioms_CrossLayerLogRateAndCenteredSynthesisWeld4D.lean:4:100: warning: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+'Aperanton.CrossLayerLogRateAndCenteredSynthesisWeld4D.faithful_rescaled_hrot_of_log_rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CrossLayerLogRateAndCenteredSynthesisWeld4D/Axioms_CrossLayerLogRateAndCenteredSynthesisWeld4D.lean:5:100: warning: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+'Aperanton.CrossLayerLogRateAndCenteredSynthesisWeld4D.multichannel_so4_covariance_of_log_rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CrossLayerLogRateAndCenteredSynthesisWeld4D/Axioms_CrossLayerLogRateAndCenteredSynthesisWeld4D.lean:6:100: warning: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+'Aperanton.CrossLayerLogRateAndCenteredSynthesisWeld4D.exists_exitSide_of_taperedTypicalBoundary_rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CrossLayerLogRateAndCenteredSynthesisWeld4D/Axioms_CrossLayerLogRateAndCenteredSynthesisWeld4D.lean:7:100: warning: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+'Aperanton.CrossLayerLogRateAndCenteredSynthesisWeld4D.abs_ballCondExpect_le_raw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CrossLayerLogRateAndCenteredSynthesisWeld4D.abs_annulusCondCentred_le_of_goodEvent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CrossLayerLogRateAndCenteredSynthesisWeld4D/Axioms_CrossLayerLogRateAndCenteredSynthesisWeld4D.lean:9:100: warning: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+'Aperanton.CrossLayerLogRateAndCenteredSynthesisWeld4D.faithful_hann_uv_and_hoffB_of_goodEvent_collar_osc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CrossLayerLogRateAndCenteredSynthesisWeld4D/Axioms_CrossLayerLogRateAndCenteredSynthesisWeld4D.lean:10:100: warning: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+'Aperanton.CrossLayerLogRateAndCenteredSynthesisWeld4D.mcGoodEvent_hann_and_shell_of_subexp_mgf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CrossLayerLogRateAndCenteredSynthesisWeld4D/Axioms_CrossLayerLogRateAndCenteredSynthesisWeld4D.lean:11:100: warning: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+'Aperanton.CrossLayerLogRateAndCenteredSynthesisWeld4D.mcGoodEvent_hann_and_shell_of_collar_osc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CrossLayerLogRateAndCenteredSynthesisWeld4D/Axioms_CrossLayerLogRateAndCenteredSynthesisWeld4D.lean:12:100: warning: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+'Aperanton.CrossLayerLogRateAndCenteredSynthesisWeld4D.cllcFluctAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CrossLayerLogRateAndCenteredSynthesisWeld4D.cllc_gibbs_single_escape_drift_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CrossLayerLogRateAndCenteredSynthesisWeld4D/Axioms_CrossLayerLogRateAndCenteredSynthesisWeld4D.lean:14:100: warning: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+'Aperanton.CrossLayerLogRateAndCenteredSynthesisWeld4D.cllc_gibbs_escape_drift_poincare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CrossLayerLogRateAndCenteredSynthesisWeld4D.cllc_gibbs_rare_bad_set_prob_le_of_drift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CrossLayerLogRateAndCenteredSynthesisWeld4D/Axioms_CrossLayerLogRateAndCenteredSynthesisWeld4D.lean:16:100: warning: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+'Aperanton.CrossLayerLogRateAndCenteredSynthesisWeld4D.cllc_gibbs_sum_bad_fluct_le_of_drift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CrossLayerLogRateAndCenteredSynthesisWeld4D/Axioms_CrossLayerLogRateAndCenteredSynthesisWeld4D.lean:17:100: warning: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+'Aperanton.CrossLayerLogRateAndCenteredSynthesisWeld4D.cllc_tapered_frame_averaged_operatorSq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CrossLayerLogRateAndCenteredSynthesisWeld4D/Axioms_CrossLayerLogRateAndCenteredSynthesisWeld4D.lean:18:100: warning: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+'Aperanton.CrossLayerLogRateAndCenteredSynthesisWeld4D.cllc_tapered_typical_boundary_operatorSq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CrossLayerLogRateAndCenteredSynthesisWeld4D/Axioms_CrossLayerLogRateAndCenteredSynthesisWeld4D.lean:19:100: warning: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+'Aperanton.CrossLayerLogRateAndCenteredSynthesisWeld4D.block_projector_escape_drift_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CrossLayerLogRateAndCenteredSynthesisWeld4D.barta_block_dirichlet_ge_of_supported' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CrossLayerLogRateAndCenteredSynthesisWeld4D/Axioms_CrossLayerLogRateAndCenteredSynthesisWeld4D.lean:21:100: warning: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+'Aperanton.CrossLayerLogRateAndCenteredSynthesisWeld4D.first_crossing_from_top_of_bounded_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CrossLayerLogRateAndCenteredSynthesisWeld4D/Axioms_CrossLayerLogRateAndCenteredSynthesisWeld4D.lean:22:100: warning: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+'Aperanton.CrossLayerLogRateAndCenteredSynthesisWeld4D.first_crossing_scale_halving_from_bare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CrossLayerLogRateAndCenteredSynthesisWeld4D/Axioms_CrossLayerLogRateAndCenteredSynthesisWeld4D.lean:23:100: warning: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+'Aperanton.CrossLayerLogRateAndCenteredSynthesisWeld4D.unboundedCold_of_scaleHalving_firstCrossing_and_exitCold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CrossLayerLogRateAndCenteredSynthesisWeld4D/Axioms_CrossLayerLogRateAndCenteredSynthesisWeld4D.lean:24:100: warning: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+'Aperanton.CrossLayerLogRateAndCenteredSynthesisWeld4D.curvQuad_channelState_symmetries_of_pointwise_lattice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CrossLayerLogRateAndCenteredSynthesisWeld4D/Axioms_CrossLayerLogRateAndCenteredSynthesisWeld4D.lean:25:100: warning: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+'Aperanton.CrossLayerLogRateAndCenteredSynthesisWeld4D.layer3B_clayComplete_of_mcFullyCenteredRenorm_and_ward_ope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CrossLayerLogRateAndCenteredSynthesisWeld4D/Axioms_CrossLayerLogRateAndCenteredSynthesisWeld4D.lean:26:100: warning: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+'Aperanton.CrossLayerLogRateAndCenteredSynthesisWeld4D.killingAmplitudeRatio_and_cAFCube_laws' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CrossLayerLogRateAndCenteredSynthesisWeld4D/Axioms_CrossLayerLogRateAndCenteredSynthesisWeld4D.lean:27:100: warning: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+'Aperanton.CrossLayerLogRateAndCenteredSynthesisWeld4D.hasenfratz_quotientSchedule_of_faithfulFormB' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CrossLayerLogRateAndCenteredSynthesisWeld4D/Axioms_CrossLayerLogRateAndCenteredSynthesisWeld4D.lean:28:100: warning: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+'Aperanton.CrossLayerLogRateAndCenteredSynthesisWeld4D.quotient_offDiag_hLat_af_general_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+C:/Users/Edwin Boston/OneDrive/Desktop/III/LEAN/aperanton/Probes/CrossLayerLogRateAndCenteredSynthesisWeld4D/Axioms_CrossLayerLogRateAndCenteredSynthesisWeld4D.lean:29:100: warning: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+LEAN_RC=0

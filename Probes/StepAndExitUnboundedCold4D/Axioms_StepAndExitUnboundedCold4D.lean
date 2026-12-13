@@ -1,0 +1,10 @@
+import Aperanton.StepAndExitUnboundedCold4D
+
+#print axioms Aperanton.StepAndExitUnboundedCold4D.generalRangeExit_first_crossing_noUpperBound
+#print axioms Aperanton.StepAndExitUnboundedCold4D.StepS
+#print axioms Aperanton.StepAndExitUnboundedCold4D.ExitX
+#print axioms Aperanton.StepAndExitUnboundedCold4D.coldBox_and_unboundedCold_of_step_and_exit
+#print axioms Aperanton.StepAndExitUnboundedCold4D.exists_minSide_exitX_of_window_poincare
+#print axioms Aperanton.StepAndExitUnboundedCold4D.unboundedCold_of_step_and_window_poincare
+
+-- DECLARATIONS LISTED 6

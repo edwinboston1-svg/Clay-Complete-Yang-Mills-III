@@ -1,0 +1,10 @@
+'Aperanton.TwoSliceVarianceCluster4D.kerD_avg_one_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoSliceVarianceCluster4D.integral_poly_pairFn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoSliceVarianceCluster4D.integral_poly_meanFn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoSliceVarianceCluster4D.poly_twoSlice_variance_cluster' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoSliceVarianceCluster4D.wilson_twoSlice_variance_cluster' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

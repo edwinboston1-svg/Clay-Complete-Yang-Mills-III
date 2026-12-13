@@ -1,0 +1,10 @@
+import Aperanton.LadderDisjointSetsMarginalWeightRule4D
+
+open Aperanton.LadderDisjointSetsMarginalWeightRule4D
+
+#print axioms trajCondExpectW
+#print axioms trajCondExpectW_iterTrajBoltzmann
+#print axioms unionLinkEquiv
+#print axioms integral_patchTraj_union_eq
+#print axioms trajCondPartition_union_eq
+#print axioms trajCondExpect_union_eq_trajCondExpectW

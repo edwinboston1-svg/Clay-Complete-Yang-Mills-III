@@ -1,0 +1,31 @@
+'Aperanton.NonlinearL3KLineLinkHaarBlockStep4D.coarseBlockOf3Site4D' depends on axioms: [propext, Quot.sound]
+'Aperanton.NonlinearL3KLineLinkHaarBlockStep4D.liftBlockGauge3Site4D' depends on axioms: [propext, Quot.sound]
+'Aperanton.NonlinearL3KLineLinkHaarBlockStep4D.raw3LinkLineProd4D' depends on axioms: [propext, Quot.sound]
+'Aperanton.NonlinearL3KLineLinkHaarBlockStep4D.klineGlobalBlockKer4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonlinearL3KLineLinkHaarBlockStep4D.klineBlockedEffBoltzmann4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonlinearL3KLineLinkHaarBlockStep4D.klineGlobal_markov_partition_and_coarseGaugeInv_linkHaar4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonlinearL3KLineLinkHaarBlockStep4D.klineSmallFieldEvent4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonlinearL3KLineLinkHaarBlockStep4D.klineSmallFieldEffBoltzmann4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonlinearL3KLineLinkHaarBlockStep4D.klineLargeFieldEffBoltzmann4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonlinearL3KLineLinkHaarBlockStep4D.klineSmallLargeSplit_and_couplingFree_tailBound_linkHaar4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonlinearL3KLineLinkHaarBlockStep4D.klineNonlinearSaddleLogRatio_sandwich_linkHaar4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonlinearL3KLineLinkHaarBlockStep4D.klnl_su2_su3_u1_nonlinear_l3_kline_linkHaar_weld_4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,124 @@
+'Aperanton.StiffnessSymbolAtTheSecondOrderIsTwoInvariantsOnACubicTorus4D.exists_far_point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessSymbolAtTheSecondOrderIsTwoInvariantsOnACubicTorus4D.abs_mass_le_side_mul_farAbs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessSymbolAtTheSecondOrderIsTwoInvariantsOnACubicTorus4D.abs_sum_centredCoord_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessSymbolAtTheSecondOrderIsTwoInvariantsOnACubicTorus4D.abs_ownFirstMoment_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessSymbolAtTheSecondOrderIsTwoInvariantsOnACubicTorus4D.kd_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessSymbolAtTheSecondOrderIsTwoInvariantsOnACubicTorus4D.kd_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessSymbolAtTheSecondOrderIsTwoInvariantsOnACubicTorus4D.sum_modelTensor_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessSymbolAtTheSecondOrderIsTwoInvariantsOnACubicTorus4D.abs_sum4_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessSymbolAtTheSecondOrderIsTwoInvariantsOnACubicTorus4D.sum4_abs_weights' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessSymbolAtTheSecondOrderIsTwoInvariantsOnACubicTorus4D.modelTensor_diag_own' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessSymbolAtTheSecondOrderIsTwoInvariantsOnACubicTorus4D.modelTensor_diag_transverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessSymbolAtTheSecondOrderIsTwoInvariantsOnACubicTorus4D.modelTensor_diag_mixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessSymbolAtTheSecondOrderIsTwoInvariantsOnACubicTorus4D.modelTensor_diag_mixed'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessSymbolAtTheSecondOrderIsTwoInvariantsOnACubicTorus4D.modelTensor_diag_third' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessSymbolAtTheSecondOrderIsTwoInvariantsOnACubicTorus4D.modelTensor_off_dirSquare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessSymbolAtTheSecondOrderIsTwoInvariantsOnACubicTorus4D.modelTensor_off_rowSquare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessSymbolAtTheSecondOrderIsTwoInvariantsOnACubicTorus4D.modelTensor_off_thirdSquare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessSymbolAtTheSecondOrderIsTwoInvariantsOnACubicTorus4D.modelTensor_off_plane' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessSymbolAtTheSecondOrderIsTwoInvariantsOnACubicTorus4D.modelTensor_off_plane'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessSymbolAtTheSecondOrderIsTwoInvariantsOnACubicTorus4D.modelTensor_off_dirThird' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessSymbolAtTheSecondOrderIsTwoInvariantsOnACubicTorus4D.modelTensor_off_thirdDir' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessSymbolAtTheSecondOrderIsTwoInvariantsOnACubicTorus4D.modelTensor_off_rowThird' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessSymbolAtTheSecondOrderIsTwoInvariantsOnACubicTorus4D.modelTensor_off_thirdRow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessSymbolAtTheSecondOrderIsTwoInvariantsOnACubicTorus4D.modelTensor_off_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessSymbolAtTheSecondOrderIsTwoInvariantsOnACubicTorus4D.farTotal_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessSymbolAtTheSecondOrderIsTwoInvariantsOnACubicTorus4D.transverse_eq_ref' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessSymbolAtTheSecondOrderIsTwoInvariantsOnACubicTorus4D.third_eq_ref' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessSymbolAtTheSecondOrderIsTwoInvariantsOnACubicTorus4D.abs_mass_le_far' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessSymbolAtTheSecondOrderIsTwoInvariantsOnACubicTorus4D.abs_own_entry_le_far' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessSymbolAtTheSecondOrderIsTwoInvariantsOnACubicTorus4D.abs_ownFirstMoment_le_far' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessSymbolAtTheSecondOrderIsTwoInvariantsOnACubicTorus4D.abs_rowCoordSquare_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessSymbolAtTheSecondOrderIsTwoInvariantsOnACubicTorus4D.abs_rowCoordThird_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessSymbolAtTheSecondOrderIsTwoInvariantsOnACubicTorus4D.abs_ownRow_third_add_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessSymbolAtTheSecondOrderIsTwoInvariantsOnACubicTorus4D.abs_thirdSquare_add_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessSymbolAtTheSecondOrderIsTwoInvariantsOnACubicTorus4D.abs_planeMixed_add_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessSymbolAtTheSecondOrderIsTwoInvariantsOnACubicTorus4D.abs_ownRow_mixed_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessSymbolAtTheSecondOrderIsTwoInvariantsOnACubicTorus4D.abs_diag_entry_sub_modelTensor_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessSymbolAtTheSecondOrderIsTwoInvariantsOnACubicTorus4D.abs_offDiag_entry_sub_modelTensor_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessSymbolAtTheSecondOrderIsTwoInvariantsOnACubicTorus4D.abs_entry_sub_modelTensor_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessSymbolAtTheSecondOrderIsTwoInvariantsOnACubicTorus4D.abs_secondOrderSymbol_sub_twoInvariants_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessSymbolAtTheSecondOrderIsTwoInvariantsOnACubicTorus4D.hessKernel_secondOrderSymbol_twoInvariants_closedForm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

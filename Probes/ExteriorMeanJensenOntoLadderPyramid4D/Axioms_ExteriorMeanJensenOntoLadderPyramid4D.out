@@ -1,0 +1,34 @@
+'Aperanton.ExteriorMeanJensenOntoLadderPyramid4D.continuous_iterTrajBoltzmann_joint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorMeanJensenOntoLadderPyramid4D.continuous_trajTopConfig_joint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorMeanJensenOntoLadderPyramid4D.continuous_pyrCondExpect_joint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorMeanJensenOntoLadderPyramid4D.continuous_iterTowerBoltzmann4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorMeanJensenOntoLadderPyramid4D.iterTowerBoltzmann4D_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorMeanJensenOntoLadderPyramid4D.integrable_iterTowerBoltzmann4D_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorMeanJensenOntoLadderPyramid4D.iterTowerExpect4D_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorMeanJensenOntoLadderPyramid4D.iterTowerExpect4D_add_const_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorMeanJensenOntoLadderPyramid4D.iterTowerExpect4D_topConfig_eq_ymExpect4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorMeanJensenOntoLadderPyramid4D.ymExpect4D_weight_mul_exp_exteriorMean_le_iterTowerExpect4D_pyrCondExpect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorMeanJensenOntoLadderPyramid4D.ymExpect4D_weight_mul_exp_abs_exteriorMean_le_iterTowerExpect4D_pyrCondExpect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

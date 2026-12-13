@@ -1,0 +1,21 @@
+'Aperanton.MomentsOfTheHessianKernelUniformlyInTheTorusBelowThePocketFloor4D.abs_le_decayProfile_add_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheHessianKernelUniformlyInTheTorusBelowThePocketFloor4D.sum_pow_siteInfDist_mul_centredNorm_pow_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheHessianKernelUniformlyInTheTorusBelowThePocketFloor4D.ballMomentWeight_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheHessianKernelUniformlyInTheTorusBelowThePocketFloor4D.sum_ball_centredNorm_pow_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheHessianKernelUniformlyInTheTorusBelowThePocketFloor4D.sum_far_abs_mul_centredNorm_pow_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheHessianKernelUniformlyInTheTorusBelowThePocketFloor4D.strideRadius_mono' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.MomentsOfTheHessianKernelUniformlyInTheTorusBelowThePocketFloor4D.hessKernel_moment_le_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

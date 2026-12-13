@@ -1,0 +1,33 @@
+import Aperanton.StapledKernelUnderTheTransportedCoMovingMove4D
+
+open Aperanton.StapledKernelUnderTheTransportedCoMovingMove4D
+
+#print axioms measurePreserving_skewRightMul_linkHaar4D
+#print axioms transField_blockSite
+#print axioms transMove_apply
+#print axioms transMove_intra
+#print axioms transMove_exitLink
+#print axioms continuous_condStepHol'
+#print axioms continuous_fwdTransPath'
+#print axioms continuous_farTrans
+#print axioms continuous_transField
+#print axioms continuous_transMove
+#print axioms condStepHol_congr_intra
+#print axioms fwdTransPath_congr_intra
+#print axioms transField_congr_intra
+#print axioms fwdTransPath_transMove
+#print axioms measurePreserving_transMove_linkHaar4D
+#print axioms farLoop_self
+#print axioms longTwoStep_transMove
+#print axioms stapledPathHolonomy_transMove
+#print axioms stapledPathHolonomy_transMove_treeOrder
+#print axioms stapledLinkAct_transMove
+#print axioms stapledLinkAct_transMove_sub_abs_le
+#print axioms continuous_stapledLinkAct_mul_right
+#print axioms log_stapledLinkNorm_transMove_sub_abs_le
+#print axioms log_stapledLinkKer_transMove_sub_abs_le
+#print axioms log_stapledBlockKer_eq_sum
+#print axioms log_stapledBlockKer_transMove_sub_abs_le
+#print axioms stapled_integratedSlice_secondDifference_le_wilson_add_kernel
+#print axioms softFibreMean_mono'
+#print axioms stapled_integratedSlice_secondDifference_le_wilson_add_commutators

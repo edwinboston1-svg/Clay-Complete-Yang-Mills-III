@@ -1,0 +1,73 @@
+'Aperanton.PuncturedAnnulusShellRuleAndLatticeFineSliceRungStep4D.puncturedAnnulus4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PuncturedAnnulusShellRuleAndLatticeFineSliceRungStep4D.puncturedShell4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PuncturedAnnulusShellRuleAndLatticeFineSliceRungStep4D.puncturedShellDim4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PuncturedAnnulusShellRuleAndLatticeFineSliceRungStep4D.embedSubRegionChartVec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PuncturedAnnulusShellRuleAndLatticeFineSliceRungStep4D.embedPuncturedShellVec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PuncturedAnnulusShellRuleAndLatticeFineSliceRungStep4D.embedPuncturedToFullBg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PuncturedAnnulusShellRuleAndLatticeFineSliceRungStep4D.embedPuncturedToFullOut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PuncturedAnnulusShellRuleAndLatticeFineSliceRungStep4D.regStapledChartNegLogDensity_punctured_eq_full_embed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PuncturedAnnulusShellRuleAndLatticeFineSliceRungStep4D.puncturedChartEquivFlatDim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PuncturedAnnulusShellRuleAndLatticeFineSliceRungStep4D.puncturedExtConst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PuncturedAnnulusShellRuleAndLatticeFineSliceRungStep4D.puncturedInnerPot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PuncturedAnnulusShellRuleAndLatticeFineSliceRungStep4D.puncturedLayerCoupling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PuncturedAnnulusShellRuleAndLatticeFineSliceRungStep4D.puncturedOuterPot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PuncturedAnnulusShellRuleAndLatticeFineSliceRungStep4D.regStapledChartNegLogDensity_punctured_eq_flatLayered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PuncturedAnnulusShellRuleAndLatticeFineSliceRungStep4D.boxProbExpect_punctured_eq_flatLayered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PuncturedAnnulusShellRuleAndLatticeFineSliceRungStep4D.puncturedLayerCoupling_cleanActive_crossLip_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PuncturedAnnulusShellRuleAndLatticeFineSliceRungStep4D.puncturedOuterPot_twoExteriors_lip_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PuncturedAnnulusShellRuleAndLatticeFineSliceRungStep4D.puncturedBlockAnnulus_boxProbExpect_fading_and_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PuncturedAnnulusShellRuleAndLatticeFineSliceRungStep4D.fiveShellWindow_integratedFineSlice_coarse_expLayerCross' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PuncturedAnnulusShellRuleAndLatticeFineSliceRungStep4D.two_mul_siteInfDist_halfSite4D_le_add_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PuncturedAnnulusShellRuleAndLatticeFineSliceRungStep4D.latticeDoubledShell_fiveWindow_containment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PuncturedAnnulusShellRuleAndLatticeFineSliceRungStep4D.coarseChartGroupField4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PuncturedAnnulusShellRuleAndLatticeFineSliceRungStep4D.stapledLinkKer_negLog_fineCoarse_mixedDiff_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PuncturedAnnulusShellRuleAndLatticeFineSliceRungStep4D.regStapledFineSlice_coarse_expLayerCross' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,7 @@
+import Aperanton.LastColdSlopeFromTheLevelsOfTheBoxTest4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.LastColdSlopeFromTheLevelsOfTheBoxTest4D.curvature_beats_spread_of_band
+#print axioms Aperanton.LastColdSlopeFromTheLevelsOfTheBoxTest4D.concaveOn_log_of_levels
+#print axioms Aperanton.LastColdSlopeFromTheLevelsOfTheBoxTest4D.clayComplete4D_of_lastCold_twoLadder_matching_levels

@@ -1,0 +1,15 @@
+import Aperanton.OneRungFourPointRatioEnlargement4D
+
+open Aperanton.OneRungFourPointRatioEnlargement4D
+
+#print axioms continuous_patchLinks_pair
+#print axioms integral_patchLinks_union_eq
+#print axioms stepSetIntegral
+#print axioms stepSetCondExpect_eq_div
+#print axioms stepSetPartition_eq_stepSetIntegral
+#print axioms continuous_stepSetIntegral
+#print axioms stepSetIntegral_union_eq
+#print axioms stepSetIntegral_fourPoint_union
+#print axioms stepSetPartition_pos
+#print axioms stepSetIntegral_two_sided_of_fourPoint
+#print axioms stepSetCondExpect_two_sided_of_fourPoint

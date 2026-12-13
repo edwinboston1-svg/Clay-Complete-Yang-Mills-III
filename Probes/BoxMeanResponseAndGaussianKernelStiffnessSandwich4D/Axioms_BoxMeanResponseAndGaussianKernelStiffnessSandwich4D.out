@@ -1,0 +1,70 @@
+'Aperanton.BoxMeanResponseAndGaussianKernelStiffnessSandwich4D.continuous_param_slice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxMeanResponseAndGaussianKernelStiffnessSandwich4D.hasDerivAt_boxIterIntegral_param_of_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxMeanResponseAndGaussianKernelStiffnessSandwich4D.hasDerivAt_boxPartition_of_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxMeanResponseAndGaussianKernelStiffnessSandwich4D.hasDerivAt_boxProbExpect_observable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxMeanResponseAndGaussianKernelStiffnessSandwich4D.hasDerivAt_boxMarginalNegLog_of_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxMeanResponseAndGaussianKernelStiffnessSandwich4D.hasDerivAt_boxProbExpect_potentialDeriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxMeanResponseAndGaussianKernelStiffnessSandwich4D.boxMarginal_second_variation_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxMeanResponseAndGaussianKernelStiffnessSandwich4D.kernelLine_sum_expand' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxMeanResponseAndGaussianKernelStiffnessSandwich4D.kernelLinePotential_expand' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxMeanResponseAndGaussianKernelStiffnessSandwich4D.kernelLineForce_expand' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxMeanResponseAndGaussianKernelStiffnessSandwich4D.hasDerivAt_kernelLinePotential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxMeanResponseAndGaussianKernelStiffnessSandwich4D.hasDerivAt_kernelLineForce' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxMeanResponseAndGaussianKernelStiffnessSandwich4D.continuous_kernelLinePotential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxMeanResponseAndGaussianKernelStiffnessSandwich4D.continuous_kernelLineForce' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxMeanResponseAndGaussianKernelStiffnessSandwich4D.kernelLinePotential_midpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxMeanResponseAndGaussianKernelStiffnessSandwich4D.kernelLineForce_lipschitz' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxMeanResponseAndGaussianKernelStiffnessSandwich4D.kernelLine_boxMarginal_first_variation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxMeanResponseAndGaussianKernelStiffnessSandwich4D.kernelLine_boxMarginal_stiffness_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxMeanResponseAndGaussianKernelStiffnessSandwich4D.continuous_quadraticFineWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxMeanResponseAndGaussianKernelStiffnessSandwich4D.quadraticFineWeight_midpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxMeanResponseAndGaussianKernelStiffnessSandwich4D.kernelLinePotential_quadratic_eq_gaussianTwoBlock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxMeanResponseAndGaussianKernelStiffnessSandwich4D.gaussianTwoBlock_line_stiffness_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxMeanResponseAndGaussianKernelStiffnessSandwich4D.hasDerivAt_boxVariance_param' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

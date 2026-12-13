@@ -1,0 +1,52 @@
+'Aperanton.LargerConditionalMomentProductIsTheRungProxiesAndTheSumFormDepthFactor4D.two_le_trajCondExpect_exp_add_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LargerConditionalMomentProductIsTheRungProxiesAndTheSumFormDepthFactor4D.two_pow_mul_iterTowerExpect4D_le_of_prod_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LargerConditionalMomentProductIsTheRungProxiesAndTheSumFormDepthFactor4D.two_pow_mul_bumpMean_le_of_rungMomentProduct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LargerConditionalMomentProductIsTheRungProxiesAndTheSumFormDepthFactor4D.rungProxiesUVWindow_of_rungMomentMaxProduct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LargerConditionalMomentProductIsTheRungProxiesAndTheSumFormDepthFactor4D.rungMomentMaxProductUVWindow_of_rungProxies' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LargerConditionalMomentProductIsTheRungProxiesAndTheSumFormDepthFactor4D.rungMomentMaxProductUVWindow_iff_rungProxies' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LargerConditionalMomentProductIsTheRungProxiesAndTheSumFormDepthFactor4D.rungMomentMaxProductUVWindow_of_rungMomentProduct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LargerConditionalMomentProductIsTheRungProxiesAndTheSumFormDepthFactor4D.rungMomentMaxProductUVWindow_of_rungTerms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LargerConditionalMomentProductIsTheRungProxiesAndTheSumFormDepthFactor4D.rungMomentSignProductsUVWindow_of_rungMomentMaxProduct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LargerConditionalMomentProductIsTheRungProxiesAndTheSumFormDepthFactor4D.largeRadius_pyramid_bounds_of_rungMomentSignProducts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LargerConditionalMomentProductIsTheRungProxiesAndTheSumFormDepthFactor4D.rungMomentMaxProductAlongReadSchedules_iff_rungProxies' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LargerConditionalMomentProductIsTheRungProxiesAndTheSumFormDepthFactor4D.rungMomentMaxProductAlongReadSchedules_of_rungTerms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LargerConditionalMomentProductIsTheRungProxiesAndTheSumFormDepthFactor4D.rungMomentMaxProductAlongReadSchedules_of_rungMomentProduct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LargerConditionalMomentProductIsTheRungProxiesAndTheSumFormDepthFactor4D.rungMomentSignProductsAlongReadSchedules_of_rungMomentMaxProduct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LargerConditionalMomentProductIsTheRungProxiesAndTheSumFormDepthFactor4D.clayComplete4D_of_rungMomentSignProducts_and_named_statements' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LargerConditionalMomentProductIsTheRungProxiesAndTheSumFormDepthFactor4D.clayComplete4D_of_fourClauses_and_rungMomentSignProducts_and_named_statements' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LargerConditionalMomentProductIsTheRungProxiesAndTheSumFormDepthFactor4D.clayComplete4D_of_summableTwoLoopSteps_and_rungMomentSignProducts_and_named_statements' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

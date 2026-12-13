@@ -1,0 +1,31 @@
+'Aperanton.All20FamiliesCentralCoverFreeTowerAndUVWindowWeld4D.covPullbackRawField_kinematic_and_refl0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.All20FamiliesCentralCoverFreeTowerAndUVWindowWeld4D.primary18_covPullback_cellRefl0SymPartner_eq_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.All20FamiliesCentralCoverFreeTowerAndUVWindowWeld4D.hrefl_sc_and_hdiff_refl_of_covPullback_collar13_and_bridges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.All20FamiliesCentralCoverFreeTowerAndUVWindowWeld4D.centralCoverClusterFree_of_freeBaseTower_freePUV_and_kroneckerEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.All20FamiliesCentralCoverFreeTowerAndUVWindowWeld4D.centralCoverClusterFree_of_freeBaseTowerClass_and_16clauses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.All20FamiliesCentralCoverFreeTowerAndUVWindowWeld4D.trivialKer_bridge1_zero_and_spin4k_freeBaseTower_layer3B' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.All20FamiliesCentralCoverFreeTowerAndUVWindowWeld4D.centralCoverClusterFreeAtLatticeLimit_of_freeTowerClass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.All20FamiliesCentralCoverFreeTowerAndUVWindowWeld4D.su2_so3_and_spin8_wall3A_ratios_and_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.All20FamiliesCentralCoverFreeTowerAndUVWindowWeld4D.centralCover_freeTower_clayComplete4D_of_separatedShell_or_combesThomas' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.All20FamiliesCentralCoverFreeTowerAndUVWindowWeld4D.all20_wall3A_and_freeTowerLayer3B_master_weld' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

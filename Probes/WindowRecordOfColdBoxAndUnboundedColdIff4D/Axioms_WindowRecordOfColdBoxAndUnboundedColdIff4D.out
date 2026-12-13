@@ -1,0 +1,22 @@
+'Aperanton.WindowRecordOfColdBoxAndUnboundedColdIff4D.abs_stapledLinkAct_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WindowRecordOfColdBoxAndUnboundedColdIff4D.stapledLinkKer_two_sided' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WindowRecordOfColdBoxAndUnboundedColdIff4D.stapledBlockKer_two_sided' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WindowRecordOfColdBoxAndUnboundedColdIff4D.blockWeight_two_sided' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WindowRecordOfColdBoxAndUnboundedColdIff4D.exists_windowRecord_of_small_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WindowRecordOfColdBoxAndUnboundedColdIff4D.swapDefect4D_two_pow_mul_le_of_cold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WindowRecordOfColdBoxAndUnboundedColdIff4D.unboundedCold_iff_windowRecords' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

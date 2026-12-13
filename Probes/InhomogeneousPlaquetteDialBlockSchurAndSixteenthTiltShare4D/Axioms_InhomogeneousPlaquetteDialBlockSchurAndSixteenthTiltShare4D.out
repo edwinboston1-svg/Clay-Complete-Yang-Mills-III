@@ -1,0 +1,43 @@
+'Aperanton.InhomogeneousPlaquetteDialBlockSchurAndSixteenthTiltShare4D.weightedPlaqCurlForm4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InhomogeneousPlaquetteDialBlockSchurAndSixteenthTiltShare4D.pushCoarsePlaqWeight4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InhomogeneousPlaquetteDialBlockSchurAndSixteenthTiltShare4D.descendCoarsePlaqWeight4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InhomogeneousPlaquetteDialBlockSchurAndSixteenthTiltShare4D.pushCoarsePlaqWeight4D_laws' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InhomogeneousPlaquetteDialBlockSchurAndSixteenthTiltShare4D.weightedPlaqCurlForm4D_trilinearHalfLinkLift4D_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InhomogeneousPlaquetteDialBlockSchurAndSixteenthTiltShare4D.descendCoarsePlaqWeight4D_laws' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InhomogeneousPlaquetteDialBlockSchurAndSixteenthTiltShare4D.descendBlockSchurForm4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InhomogeneousPlaquetteDialBlockSchurAndSixteenthTiltShare4D.inhomBlockSchurForm4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InhomogeneousPlaquetteDialBlockSchurAndSixteenthTiltShare4D.descendCouplerSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InhomogeneousPlaquetteDialBlockSchurAndSixteenthTiltShare4D.inhomBlockSchurForm4D_nonneg_homog_and_gauge_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InhomogeneousPlaquetteDialBlockSchurAndSixteenthTiltShare4D.inhomBlockSchurForm4D_floor_and_decoupled_tilt_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InhomogeneousPlaquetteDialBlockSchurAndSixteenthTiltShare4D.boxMarginalNegLog_midpoint_defect_inhomBaseStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InhomogeneousPlaquetteDialBlockSchurAndSixteenthTiltShare4D.boxFreeEnergy_tilt_diffQuot_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InhomogeneousPlaquetteDialBlockSchurAndSixteenthTiltShare4D.boxProbExpect_sub_le_of_freeEnergy_tilt_diffQuot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

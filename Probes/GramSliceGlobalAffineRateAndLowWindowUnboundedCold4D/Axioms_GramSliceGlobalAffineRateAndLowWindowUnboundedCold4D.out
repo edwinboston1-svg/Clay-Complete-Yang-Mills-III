@@ -1,0 +1,61 @@
+'Aperanton.GramSliceGlobalAffineRateAndLowWindowUnboundedCold4D.one_le_gramTopEig' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceGlobalAffineRateAndLowWindowUnboundedCold4D.gramRayleighDiag_eq_gramFactoredRayleigh' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceGlobalAffineRateAndLowWindowUnboundedCold4D.gramModeDegMean_exp2_moment_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceGlobalAffineRateAndLowWindowUnboundedCold4D.gramModeDegMean_le_truncationFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceGlobalAffineRateAndLowWindowUnboundedCold4D.gramAffineVolConst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceGlobalAffineRateAndLowWindowUnboundedCold4D.gramAffineVolConst_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceGlobalAffineRateAndLowWindowUnboundedCold4D.gramSlice_global_affine_oneSidedRate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceGlobalAffineRateAndLowWindowUnboundedCold4D.gramSlice_degZero_and_su2_su3_affine_beds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceGlobalAffineRateAndLowWindowUnboundedCold4D.irGapCutoff4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceGlobalAffineRateAndLowWindowUnboundedCold4D.irGapCutoff4D_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceGlobalAffineRateAndLowWindowUnboundedCold4D.gramHighModeShiftConst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceGlobalAffineRateAndLowWindowUnboundedCold4D.gramHighModeShiftConst_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceGlobalAffineRateAndLowWindowUnboundedCold4D.GramSliceLowWindowOneSidedRates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceGlobalAffineRateAndLowWindowUnboundedCold4D.gramSliceLowWindowOneSidedRates_of_oneSided' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceGlobalAffineRateAndLowWindowUnboundedCold4D.gramDefectDeriv_le_of_lowWindowOneSided' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceGlobalAffineRateAndLowWindowUnboundedCold4D.LowWindowStretchOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceGlobalAffineRateAndLowWindowUnboundedCold4D.swapDefect4D_step_of_eventually_lowWindowOneSided' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceGlobalAffineRateAndLowWindowUnboundedCold4D.LowWindowOneSidedRatesAtLastColdHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceGlobalAffineRateAndLowWindowUnboundedCold4D.unboundedCold_iff_lowWindowOneSidedRates_at_lastCold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceGlobalAffineRateAndLowWindowUnboundedCold4D.oneColdBox_S2_of_lowWindowOneSidedRates_at_lastCold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

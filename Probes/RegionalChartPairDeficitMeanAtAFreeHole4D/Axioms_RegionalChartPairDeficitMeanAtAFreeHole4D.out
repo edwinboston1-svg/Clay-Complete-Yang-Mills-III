@@ -1,0 +1,43 @@
+'Aperanton.RegionalChartPairDeficitMeanAtAFreeHole4D.haarJacobianChartSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalChartPairDeficitMeanAtAFreeHole4D.haarJacobianChartSum_even' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalChartPairDeficitMeanAtAFreeHole4D.haarJacobianChartSum_reg_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalChartPairDeficitMeanAtAFreeHole4D.log_cosh_lip_and_quad_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalChartPairDeficitMeanAtAFreeHole4D.stapledLinkNorm_shift_cosh_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalChartPairDeficitMeanAtAFreeHole4D.regStapledChartNegLogDensity_smoothCollar_oddSlope_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalChartPairDeficitMeanAtAFreeHole4D.regStapledChartNegLogDensity_action_lip_and_jac_osc_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalChartPairDeficitMeanAtAFreeHole4D.quadraticBox_coord_sq_mean_le_inv_kappa' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalChartPairDeficitMeanAtAFreeHole4D.midConvexBox_minimizer_drift_and_fluct_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalChartPairDeficitMeanAtAFreeHole4D.puncturedBlockAnnulus_lipschitz_pickup_fading_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalChartPairDeficitMeanAtAFreeHole4D.regStapledChart_subRegion_marginal_expect_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalChartPairDeficitMeanAtAFreeHole4D.pairDeficit_regChartLink_le_half_coord_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalChartPairDeficitMeanAtAFreeHole4D.regChart_pairDeficit_mean_le_at_freeHole' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalChartPairDeficitMeanAtAFreeHole4D.regChart_pairDeficit_mean_le_at_freeHole_flatDegenerate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

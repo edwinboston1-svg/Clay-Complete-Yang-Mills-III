@@ -1,0 +1,10 @@
+import Aperanton.LastColdTwoLoopStepsFromOneStepMatchingOfBoxTests4D
+
+set_option autoImplicit false
+
+open Aperanton.LastColdTwoLoopStepsFromOneStepMatchingOfBoxTests4D
+
+#print axioms abs_step_sub_le_of_matching
+#print axioms abs_lastCold_twoLoop_step_le
+#print axioms summable_lastColdError
+#print axioms clayComplete4D_of_lastCold_oneStep_matching

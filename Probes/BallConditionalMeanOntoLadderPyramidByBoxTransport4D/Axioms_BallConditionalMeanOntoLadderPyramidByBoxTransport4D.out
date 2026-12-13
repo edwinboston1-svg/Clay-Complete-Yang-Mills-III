@@ -1,0 +1,48 @@
+'Aperanton.BallConditionalMeanOntoLadderPyramidByBoxTransport4D.zmod_val_natCast_le_self' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.BallConditionalMeanOntoLadderPyramidByBoxTransport4D.torusCoordDist_le_two_mul_half_add_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BallConditionalMeanOntoLadderPyramidByBoxTransport4D.siteInfDist_le_two_mul_halfSite4D_add_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BallConditionalMeanOntoLadderPyramidByBoxTransport4D.siteInfDist_add_one_le_two_pow_mul_coarseProjSite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BallConditionalMeanOntoLadderPyramidByBoxTransport4D.halfSite4D_zero' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.BallConditionalMeanOntoLadderPyramidByBoxTransport4D.coarseProjSite_zero' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.BallConditionalMeanOntoLadderPyramidByBoxTransport4D.scaleBox4D_cube4_eq' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.BallConditionalMeanOntoLadderPyramidByBoxTransport4D.castSite' does not depend on any axioms
+'Aperanton.BallConditionalMeanOntoLadderPyramidByBoxTransport4D.castLink' does not depend on any axioms
+'Aperanton.BallConditionalMeanOntoLadderPyramidByBoxTransport4D.castCfg' does not depend on any axioms
+'Aperanton.BallConditionalMeanOntoLadderPyramidByBoxTransport4D.castSite_zero' depends on axioms: [propext, Quot.sound]
+'Aperanton.BallConditionalMeanOntoLadderPyramidByBoxTransport4D.castLink_fst' does not depend on any axioms
+'Aperanton.BallConditionalMeanOntoLadderPyramidByBoxTransport4D.castCfg_castLink' does not depend on any axioms
+'Aperanton.BallConditionalMeanOntoLadderPyramidByBoxTransport4D.castCfg_symm_castCfg' does not depend on any axioms
+'Aperanton.BallConditionalMeanOntoLadderPyramidByBoxTransport4D.siteInfDist_castSite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BallConditionalMeanOntoLadderPyramidByBoxTransport4D.continuous_castCfg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BallConditionalMeanOntoLadderPyramidByBoxTransport4D.castCfg_agree_of_agree' does not depend on any axioms
+'Aperanton.BallConditionalMeanOntoLadderPyramidByBoxTransport4D.castCfg_symm_agree_of_agree' does not depend on any axioms
+'Aperanton.BallConditionalMeanOntoLadderPyramidByBoxTransport4D.ymExpect4D_castCfg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BallConditionalMeanOntoLadderPyramidByBoxTransport4D.ymExpect4D_weight_mul_exp_ballCondExpect_le_iterTowerExpect4D_pyrCondExpect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BallConditionalMeanOntoLadderPyramidByBoxTransport4D.ymExpect4D_weight_mul_exp_abs_ballCondExpect_le_iterTowerExpect4D_pyrCondExpect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BallConditionalMeanOntoLadderPyramidByBoxTransport4D.ymExpect4D_weight_mul_exp_abs_ballCondExpect_origin_le_iterTowerExpect4D_pyrCondExpect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BallConditionalMeanOntoLadderPyramidByBoxTransport4D.ymExpect4D_annulusCondCentred_mgf_and_compl_of_pyramid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

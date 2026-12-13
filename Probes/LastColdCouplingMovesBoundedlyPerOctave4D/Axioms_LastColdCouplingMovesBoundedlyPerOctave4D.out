@@ -1,0 +1,13 @@
+'Aperanton.LastColdCouplingMovesBoundedlyPerOctave4D.octave_window_of_increments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LastColdCouplingMovesBoundedlyPerOctave4D.inv_octave_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LastColdCouplingMovesBoundedlyPerOctave4D.eventually_increment_bounds_of_lastCold_matching' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LastColdCouplingMovesBoundedlyPerOctave4D.lastCold_octave_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,47 @@
+'Aperanton.OneRungReferencePickupCoarseGaugeInvarianceAndLocality4D.patchLinks_subLinkGauge' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.OneRungReferencePickupCoarseGaugeInvarianceAndLocality4D.subLinkGaugeHomeomorph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungReferencePickupCoarseGaugeInvarianceAndLocality4D.measurePreserving_subLinkGauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungReferencePickupCoarseGaugeInvarianceAndLocality4D.integral_patchLinks_gaugeTransform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungReferencePickupCoarseGaugeInvarianceAndLocality4D.stepSetCondExpect_gaugeTransform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungReferencePickupCoarseGaugeInvarianceAndLocality4D.coarseGaugeOf_blockLiftGauge' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.OneRungReferencePickupCoarseGaugeInvarianceAndLocality4D.canonicalFineField_gaugeTransform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungReferencePickupCoarseGaugeInvarianceAndLocality4D.blockStepDensity_eq_regional_mul_exterior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungReferencePickupCoarseGaugeInvarianceAndLocality4D.stepSetCondExpect_regNonTree_eq_regionalDensity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungReferencePickupCoarseGaugeInvarianceAndLocality4D.regionalStepDensity_congr_collar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungReferencePickupCoarseGaugeInvarianceAndLocality4D.stepSetCondExpect_regNonTree_congr_coarse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungReferencePickupCoarseGaugeInvarianceAndLocality4D.stepSetCondExpect_regNonTree_congr_exterior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungReferencePickupCoarseGaugeInvarianceAndLocality4D.abs_oneRungRefPickup_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungReferencePickupCoarseGaugeInvarianceAndLocality4D.oneRungRefPickup_gaugeTransform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungReferencePickupCoarseGaugeInvarianceAndLocality4D.oneRungRefPickup_congr_coarse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungReferencePickupCoarseGaugeInvarianceAndLocality4D.nestedBallAnnulus_oneRung_mean_near_refPickup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

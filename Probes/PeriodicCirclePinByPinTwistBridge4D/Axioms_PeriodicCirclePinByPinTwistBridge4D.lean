@@ -1,0 +1,10 @@
+import Aperanton.PeriodicCirclePinByPinTwistBridge4D
+
+#print axioms Aperanton.PeriodicCirclePinByPinTwistBridge4D.periodic_twoPi_oscillation_le_half_pi_sq_of_secondDeriv_le
+#print axioms Aperanton.PeriodicCirclePinByPinTwistBridge4D.pinByPin_defect_le_of_negLog_oscillation
+#print axioms Aperanton.PeriodicCirclePinByPinTwistBridge4D.periodic_torus_twistDefect_le_of_pinByPin_goodWall
+#print axioms Aperanton.PeriodicCirclePinByPinTwistBridge4D.su2PauliDot
+#print axioms Aperanton.PeriodicCirclePinByPinTwistBridge4D.su2AxisExp
+#print axioms Aperanton.PeriodicCirclePinByPinTwistBridge4D.su2AxisTwist_at_pi_eq_neg_one_and_periodic
+
+-- DECLARATIONS LISTED 6

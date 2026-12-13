@@ -1,0 +1,17 @@
+import Aperanton.GoodRemainderPocketWeightAndConnectedBadPocketBound4D
+
+open Aperanton.GoodRemainderPocketWeightAndConnectedBadPocketBound4D
+
+#print axioms card_fineSites_of_region_le
+#print axioms card_regActiveCoarseLinks_le
+#print axioms card_plaqTouchesRegion_le
+#print axioms card_linksTouchingRegion_le
+#print axioms card_touchHole_le
+#print axioms pocketConstant_le_pow
+#print axioms removal_inequality_prod_goodRest
+#print axioms removal_inequality_linkSet_goodRest
+#print axioms restFactor_touchPatch_eq_restDensity
+#print axioms touchFactor_holeIntegral_ge
+#print axioms touchSplit_goodRemainder_stepSetIntegral_le
+#print axioms touchSplit_goodRemainder_stepSetCondExpect_le
+#print axioms stepSetCondExpect_exists_connectedBadPocket_le_of_goodRemainder

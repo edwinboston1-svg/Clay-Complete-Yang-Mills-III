@@ -1,0 +1,31 @@
+'Aperanton.CouplingWeightedUR6bAndColoredSlabContraction4D.unboundedCold_of_compact_bounded_linear_slopes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingWeightedUR6bAndColoredSlabContraction4D.unboundedCold_of_continuous_linear_slopes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingWeightedUR6bAndColoredSlabContraction4D.pow_four_mul_exp_neg_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingWeightedUR6bAndColoredSlabContraction4D.unboundedCold_of_localShift_exp_decay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingWeightedUR6bAndColoredSlabContraction4D.chebSlabPoly' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingWeightedUR6bAndColoredSlabContraction4D.chebSlabPoly_cosh_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingWeightedUR6bAndColoredSlabContraction4D.chebSlabPoly_inv_three_halves_pins' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingWeightedUR6bAndColoredSlabContraction4D.holley_stroock_density_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingWeightedUR6bAndColoredSlabContraction4D.holley_stroock_poincare_fin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingWeightedUR6bAndColoredSlabContraction4D.cwcs_candor_fence_4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

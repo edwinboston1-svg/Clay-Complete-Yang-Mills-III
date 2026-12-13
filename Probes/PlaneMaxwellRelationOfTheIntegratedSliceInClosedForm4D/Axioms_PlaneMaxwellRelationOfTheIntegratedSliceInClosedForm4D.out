@@ -1,0 +1,13 @@
+'Aperanton.PlaneMaxwellRelationOfTheIntegratedSliceInClosedForm4D.farAbs_le_of_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaneMaxwellRelationOfTheIntegratedSliceInClosedForm4D.far_layer_dist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaneMaxwellRelationOfTheIntegratedSliceInClosedForm4D.far_layer_shift_dist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaneMaxwellRelationOfTheIntegratedSliceInClosedForm4D.abs_hessKernel_transverse_add_two_mixed_le_closedForm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

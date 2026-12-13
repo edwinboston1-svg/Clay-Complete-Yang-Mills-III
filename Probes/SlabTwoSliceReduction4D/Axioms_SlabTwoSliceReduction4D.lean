@@ -1,0 +1,9 @@
+import Aperanton.SlabTwoSliceReduction4D
+
+#print axioms Aperanton.SlabTwoSliceReduction4D.slab_plaqReads_inside
+#print axioms Aperanton.SlabTwoSliceReduction4D.continuous_slabTwoSliceFn
+#print axioms Aperanton.SlabTwoSliceReduction4D.abs_slabTwoSliceFn_le
+#print axioms Aperanton.SlabTwoSliceReduction4D.regionCondExpect_eq_slabTwoSliceFn
+#print axioms Aperanton.SlabTwoSliceReduction4D.slabTwoSliceFn_gauge_left
+#print axioms Aperanton.SlabTwoSliceReduction4D.slabTwoSliceFn_gauge_right
+#print axioms Aperanton.SlabTwoSliceReduction4D.ymExpect4D_mul_slab_eq

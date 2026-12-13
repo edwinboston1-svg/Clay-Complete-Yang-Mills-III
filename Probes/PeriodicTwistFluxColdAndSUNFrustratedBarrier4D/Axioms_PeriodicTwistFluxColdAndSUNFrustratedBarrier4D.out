@@ -1,0 +1,19 @@
+'Aperanton.PeriodicTwistFluxColdAndSUNFrustratedBarrier4D.su2_cold80_of_neutralCold160_and_fluxSum325' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicTwistFluxColdAndSUNFrustratedBarrier4D.unboundedCold_of_neutralCold_and_fluxSum_tendsto_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicTwistFluxColdAndSUNFrustratedBarrier4D.abs_sub_sin_le_one_sub_cos_of_le_two_pi_div_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicTwistFluxColdAndSUNFrustratedBarrier4D.sun_frustrated_staple_barrier_ge_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicTwistFluxColdAndSUNFrustratedBarrier4D.su3_frustrated_staple_barrier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicTwistFluxColdAndSUNFrustratedBarrier4D.su2_frustrated_staple_zero_foil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

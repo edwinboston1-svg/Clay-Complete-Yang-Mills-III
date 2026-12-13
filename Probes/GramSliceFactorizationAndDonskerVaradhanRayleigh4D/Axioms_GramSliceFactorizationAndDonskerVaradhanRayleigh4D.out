@@ -1,0 +1,103 @@
+'Aperanton.GramSliceFactorizationAndDonskerVaradhanRayleigh4D.sliceModeDeg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceFactorizationAndDonskerVaradhanRayleigh4D.unitSliceLinkProd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceFactorizationAndDonskerVaradhanRayleigh4D.avgUnitSliceLink' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceFactorizationAndDonskerVaradhanRayleigh4D.wPolyDerivGSFD' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceFactorizationAndDonskerVaradhanRayleigh4D.wPolyScore' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceFactorizationAndDonskerVaradhanRayleigh4D.spatSliceScore' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceFactorizationAndDonskerVaradhanRayleigh4D.gramSpatialDeriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceFactorizationAndDonskerVaradhanRayleigh4D.gramDegAntiComm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceFactorizationAndDonskerVaradhanRayleigh4D.gramFactoredDeriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceFactorizationAndDonskerVaradhanRayleigh4D.gramEigVec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceFactorizationAndDonskerVaradhanRayleigh4D.gramModeWaveFn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceFactorizationAndDonskerVaradhanRayleigh4D.gramModeDensity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceFactorizationAndDonskerVaradhanRayleigh4D.gramModeDegMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceFactorizationAndDonskerVaradhanRayleigh4D.gramModeSpatialMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceFactorizationAndDonskerVaradhanRayleigh4D.gramFactoredRayleigh' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceFactorizationAndDonskerVaradhanRayleigh4D.avgSliceFeat_factored_and_hasDerivAt_gramSlice_factored' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceFactorizationAndDonskerVaradhanRayleigh4D.gramModeDensity_prob_and_orthogonality' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceFactorizationAndDonskerVaradhanRayleigh4D.gramFactoredRayleigh_div_gramEig_eq_spatial_add_deg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceFactorizationAndDonskerVaradhanRayleigh4D.densityKL' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceFactorizationAndDonskerVaradhanRayleigh4D.spatGibbsZ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceFactorizationAndDonskerVaradhanRayleigh4D.spatGibbsDensity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceFactorizationAndDonskerVaradhanRayleigh4D.gramModeSpatialKL' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceFactorizationAndDonskerVaradhanRayleigh4D.gibbs_nonneg_and_donsker_varadhan_density' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceFactorizationAndDonskerVaradhanRayleigh4D.gramModeSpatialMean_diff_le_donsker_varadhan' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceFactorizationAndDonskerVaradhanRayleigh4D.subgaussian_donsker_varadhan_sqrt_kl_and_gap_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceFactorizationAndDonskerVaradhanRayleigh4D.gramPosExcited' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceFactorizationAndDonskerVaradhanRayleigh4D.GramSummedFactoredRates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceFactorizationAndDonskerVaradhanRayleigh4D.gramModeDegMean_bounds_and_exact_trace_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceFactorizationAndDonskerVaradhanRayleigh4D.polyAxis0Defect_deriv_le_of_summed_factored_rates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceFactorizationAndDonskerVaradhanRayleigh4D.defectSlope_le_of_eventually_summed_factored_rates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceFactorizationAndDonskerVaradhanRayleigh4D.unboundedCold_of_summed_factored_rayleigh_linear_slopes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceFactorizationAndDonskerVaradhanRayleigh4D.su2_su3_gramFactorization_and_donsker_varadhan_checks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceFactorizationAndDonskerVaradhanRayleigh4D.tiltedGibbsDensity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceFactorizationAndDonskerVaradhanRayleigh4D.twoPoint_donsker_varadhan_sharpness_and_bhanotCreutz_coexistence_foil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

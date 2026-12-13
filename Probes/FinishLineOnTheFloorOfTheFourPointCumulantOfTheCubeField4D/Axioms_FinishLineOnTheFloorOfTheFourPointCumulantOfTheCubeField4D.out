@@ -1,0 +1,13 @@
+'Aperanton.FinishLineOnTheFloorOfTheFourPointCumulantOfTheCubeField4D.hUrs_of_cubeFieldFourPointFloor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineOnTheFloorOfTheFourPointCumulantOfTheCubeField4D.cubeFieldFourPointFloor_of_faithfulUVBoxCumulant4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineOnTheFloorOfTheFourPointCumulantOfTheCubeField4D.cubeFieldFourPointFloor_of_condPlanarSquareBox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineOnTheFloorOfTheFourPointCumulantOfTheCubeField4D.clayComplete4D_of_uvSandwich_fourPointFloor_and_named_statements_along_read_schedules' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

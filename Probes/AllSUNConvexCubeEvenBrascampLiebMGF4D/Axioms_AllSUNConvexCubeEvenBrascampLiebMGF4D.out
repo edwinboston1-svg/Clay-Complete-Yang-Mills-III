@@ -1,0 +1,26 @@
+'Aperanton.AllSUNConvexCubeEvenBrascampLiebMGF4D.negLogSincSq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AllSUNConvexCubeEvenBrascampLiebMGF4D.sunRootHaarNegLogJac' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AllSUNConvexCubeEvenBrascampLiebMGF4D.sun_haar_log_jacobian_concave_on_alcove_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AllSUNConvexCubeEvenBrascampLiebMGF4D.nonabelian_plaquette_bch_hessian_floor_on_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AllSUNConvexCubeEvenBrascampLiebMGF4D.clrRotFwd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.AllSUNConvexCubeEvenBrascampLiebMGF4D.even_cube_rotation_variance_and_mgf_half_constant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AllSUNConvexCubeEvenBrascampLiebMGF4D.cubeIterIntegral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AllSUNConvexCubeEvenBrascampLiebMGF4D.cubeBoltzmannExpect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AllSUNConvexCubeEvenBrascampLiebMGF4D.zero_extension_cube_mgf_discharges_single_shell_hoffB' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,66 @@
+'Aperanton.OneRungNestedSetsClassTower4D.patchLinks_patchLinks' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneRungNestedSetsClassTower4D.stepSetIntegral_patchLinks_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungNestedSetsClassTower4D.stepSetPartition_patchLinks_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungNestedSetsClassTower4D.stepSetCondExpect_patchLinks_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungNestedSetsClassTower4D.stepSetIntegral_congr_set' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungNestedSetsClassTower4D.integrable_stepSet_of_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungNestedSetsClassTower4D.stepSetIntegral_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OneRungNestedSetsClassTower4D.stepSetIntegral_const_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungNestedSetsClassTower4D.stepSetIntegral_of_indep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungNestedSetsClassTower4D.stepSetIntegral_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungNestedSetsClassTower4D.stepSetIntegral_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungNestedSetsClassTower4D.measurable_stepSetIntegral_of_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungNestedSetsClassTower4D.continuous_stepSetPartition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungNestedSetsClassTower4D.stepSetCondExpect_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungNestedSetsClassTower4D.stepSetCondExpect_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungNestedSetsClassTower4D.stepSetCondExpect_const_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungNestedSetsClassTower4D.stepSetCondExpect_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungNestedSetsClassTower4D.abs_stepSetCondExpect_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungNestedSetsClassTower4D.measurable_stepSetCondExpect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungNestedSetsClassTower4D.stepSetCondExpect_tower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungNestedSetsClassTower4D.nested_of_step' does not depend on any axioms
+'Aperanton.OneRungNestedSetsClassTower4D.stepSetClassTower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OneRungNestedSetsClassTower4D.stepSetClassTower_E' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OneRungNestedSetsClassTower4D.stepSetClassTower_globalE' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungNestedSetsClassTower4D.stepSetClassTower_adm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,16 @@
+'Aperanton.RungProxiesFromFibreRangesOfCentredRungTerms4D.trajCondExpect_le_of_fibre_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RungProxiesFromFibreRangesOfCentredRungTerms4D.trajCondExpect_exp_le_of_centred_fibre_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RungProxiesFromFibreRangesOfCentredRungTerms4D.rungProxiesUVWindow_of_rungRanges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RungProxiesFromFibreRangesOfCentredRungTerms4D.rungProxiesAlongReadSchedules_of_rungRanges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RungProxiesFromFibreRangesOfCentredRungTerms4D.clayComplete4D_of_rungRanges_and_named_statements' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

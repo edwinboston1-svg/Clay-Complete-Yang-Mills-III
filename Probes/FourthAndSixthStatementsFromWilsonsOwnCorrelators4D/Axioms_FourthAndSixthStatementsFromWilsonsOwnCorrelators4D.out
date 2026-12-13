@@ -1,0 +1,10 @@
+'Aperanton.FourthAndSixthStatementsFromWilsonsOwnCorrelators4D.condPlanarSquareBox_lastCold_of_coldTwoLoop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthAndSixthStatementsFromWilsonsOwnCorrelators4D.logSubgridTwoLoopCoarse_lastCold_of_coldTwoLoop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthAndSixthStatementsFromWilsonsOwnCorrelators4D.named_statements_of_wilson_statements_along_cold_twoLoop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

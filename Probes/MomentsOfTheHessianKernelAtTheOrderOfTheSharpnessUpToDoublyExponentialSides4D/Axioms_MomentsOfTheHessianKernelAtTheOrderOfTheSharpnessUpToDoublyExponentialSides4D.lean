@@ -1,0 +1,12 @@
+import Aperanton.MomentsOfTheHessianKernelAtTheOrderOfTheSharpnessUpToDoublyExponentialSides4D
+
+open Aperanton.MomentsOfTheHessianKernelAtTheOrderOfTheSharpnessUpToDoublyExponentialSides4D
+
+#print axioms strideRadius_cast_le
+#print axioms ballMomentWeight_le_of_le
+#print axioms hessMomentBoundUniform_le_orderOfSharpness
+#print axioms sum_centredNorm_pow_le_of_sides_le
+#print axioms exp_mul_le_exp_exp
+#print axioms hessKernel_moment_le_orderOfSharpness_of_sides_le_expExp
+#print axioms hessKernel_moment_le_orderOfSharpness_of_sides_le_exp
+#print axioms abs_stiffTensor_hessKernel_le_of_sides_le_expExp

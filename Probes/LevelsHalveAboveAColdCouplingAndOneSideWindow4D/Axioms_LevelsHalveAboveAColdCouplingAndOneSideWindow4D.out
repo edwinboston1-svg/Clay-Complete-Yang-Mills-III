@@ -1,0 +1,22 @@
+'Aperanton.LevelsHalveAboveAColdCouplingAndOneSideWindow4D.cold_next_of_levelsHalve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LevelsHalveAboveAColdCouplingAndOneSideWindow4D.coldGain_of_levelsHalve_at_one_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LevelsHalveAboveAColdCouplingAndOneSideWindow4D.unboundedCold_of_levelsHalve_at_one_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LevelsHalveAboveAColdCouplingAndOneSideWindow4D.coldCoupling_strong_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LevelsHalveAboveAColdCouplingAndOneSideWindow4D.unboundedCold_of_levelsHalve_above_strong_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LevelsHalveAboveAColdCouplingAndOneSideWindow4D.coldGainOn_of_levelsHalve_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LevelsHalveAboveAColdCouplingAndOneSideWindow4D.unboundedCold_of_levelsHalve_window_above_strong_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

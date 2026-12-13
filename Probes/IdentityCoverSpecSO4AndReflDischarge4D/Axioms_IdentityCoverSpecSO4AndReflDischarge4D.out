@@ -1,0 +1,76 @@
+'Aperanton.IdentityCoverSpecSO4AndReflDischarge4D.centredShiftScale_cellRefl0_and_partner_eq_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverSpecSO4AndReflDischarge4D.centredShiftScale_shift_cellRefl0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverSpecSO4AndReflDischarge4D.IsPrimary18Tag4D' does not depend on any axioms
+'Aperanton.IdentityCoverSpecSO4AndReflDischarge4D.idcRawField_and_schwinger_refl_exact_on_primary18' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverSpecSO4AndReflDischarge4D.latticeCurvQuadRaw_electric_and_magnetic_cellRefl0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverSpecSO4AndReflDischarge4D.hrefl_sc_asymp_of_shift_refl_and_shell_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverSpecSO4AndReflDischarge4D.cellRefl0SymPartner_wrong_parity_kills_plaq01' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverSpecSO4AndReflDischarge4D.KroneckerSectorIdx' does not depend on any axioms
+'Aperanton.IdentityCoverSpecSO4AndReflDischarge4D.kroneckerSecDim' depends on axioms: [propext]
+'Aperanton.IdentityCoverSpecSO4AndReflDischarge4D.kroneckerBasisEmbed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverSpecSO4AndReflDischarge4D.kroneckerThetaSign' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverSpecSO4AndReflDischarge4D.kroneckerD_so4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverSpecSO4AndReflDischarge4D.kroneckerM_cso4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverSpecSO4AndReflDischarge4D.tensorSO4MatGauged_rot01_and_so3_theta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverSpecSO4AndReflDischarge4D.differentiable_tensorWickMat_rot01' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverSpecSO4AndReflDischarge4D.kroneckerSectorPackage_laws' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverSpecSO4AndReflDischarge4D.mcGNSChannelState_universal_seminorm_bound_of_p_uv_linear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverSpecSO4AndReflDischarge4D.mcLoopPoly_rescaling_discharges_norm_bounds_of_p_uv_linear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverSpecSO4AndReflDischarge4D.identityCover_weyl_excited_of_reflPair_diff_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverSpecSO4AndReflDischarge4D.dim_filtration_unbounded_of_strictly_diag_dominant_gram' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverSpecSO4AndReflDischarge4D.mcGNSChannelState_vac_orthog_of_hmean0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverSpecSO4AndReflDischarge4D.clusterFree_of_kroneckerSectors_shiftRefl_weyl_and_gram' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverSpecSO4AndReflDischarge4D.Layer3BIdentityCoverSpecSO4ReducedHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverSpecSO4AndReflDischarge4D.Layer3BIdentityCoverSpecSO4ReducedAtLatticeLimitHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverSpecSO4AndReflDischarge4D.specSO4Reduced_of_kroneckerSectors_shiftRefl_and_gram' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverSpecSO4AndReflDischarge4D.layer3B_clayComplete_of_identityCover_specSO4Reduced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverSpecSO4AndReflDischarge4D.spanningCutSet_clayComplete4D_of_simplyConnected_specSO4Reduced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

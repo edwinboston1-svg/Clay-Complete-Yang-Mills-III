@@ -1,0 +1,37 @@
+'Aperanton.PeriodicExcessActionDoublingAndDegenerateHypChecks4D.periodicTwistRatio_zero_and_trivialTwist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicExcessActionDoublingAndDegenerateHypChecks4D.hasDerivAt_twPartition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicExcessActionDoublingAndDegenerateHypChecks4D.hasDerivAt_log_periodicTwistRatio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicExcessActionDoublingAndDegenerateHypChecks4D.log_periodicTwistRatio_twStack_and_double_eq_intervalIntegral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicExcessActionDoublingAndDegenerateHypChecks4D.su2_zeroCoupling_satisfies_dyadicTwistRatioStepLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicExcessActionDoublingAndDegenerateHypChecks4D.su2_positiveWindow_satisfies_dyadicTwistRatioStepLaw_while_u1_refutes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicExcessActionDoublingAndDegenerateHypChecks4D.pedhDefectFreeMap_hot_quarter_nonvacuous_dyadicStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicExcessActionDoublingAndDegenerateHypChecks4D.ballCondExpect_zero_beta_const_and_annulusCondCentred_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicExcessActionDoublingAndDegenerateHypChecks4D.plaqCubeCellField_zero_beta_satisfies_dipole_and_lowEntropy_collar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicExcessActionDoublingAndDegenerateHypChecks4D.riccatiFreeLowEntropy_q_one_extracts_l1_collar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicExcessActionDoublingAndDegenerateHypChecks4D.algebraicCollar_n_zero_forces_M_mom_and_refutes_lt_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicExcessActionDoublingAndDegenerateHypChecks4D.algebraicCollar_zero_beta_satisfied_at_M_mom_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

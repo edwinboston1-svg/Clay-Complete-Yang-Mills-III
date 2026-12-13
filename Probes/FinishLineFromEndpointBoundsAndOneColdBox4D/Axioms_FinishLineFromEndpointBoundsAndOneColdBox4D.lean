@@ -1,0 +1,7 @@
+import Aperanton.FinishLineFromEndpointBoundsAndOneColdBox4D
+
+open Aperanton.FinishLineFromEndpointBoundsAndOneColdBox4D
+
+#print axioms log_mixture_gt_of_ne
+#print axioms clayCompleteFourStructures_of_lastCold_twoLoopLaw_and_hpyr_large
+#print axioms clayComplete4D_of_endpointBounds_oneColdBox_rungTerms_and_named_statements

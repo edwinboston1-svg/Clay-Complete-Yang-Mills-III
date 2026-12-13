@@ -1,0 +1,19 @@
+'Aperanton.FarGeometryOneLemmaHmgfHoffB4D.ballCondExpect_congr_fibre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FarGeometryOneLemmaHmgfHoffB4D.patchBallLinks_eq_of_not_ball' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FarGeometryOneLemmaHmgfHoffB4D.shell_clause_of_stateDependent_increment_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FarGeometryOneLemmaHmgfHoffB4D.riccati_mgf_of_affine_potential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FarGeometryOneLemmaHmgfHoffB4D.FarGeometryIncrementHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FarGeometryOneLemmaHmgfHoffB4D.hmgf_and_hoffB_of_farGeometry_increment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

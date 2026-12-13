@@ -1,0 +1,19 @@
+'Aperanton.FinishLineOnOneColdSequenceWithSummableTwoLoopSteps4D.exists_cold_faithfulTwoLoopSchedule_of_coldSequence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineOnOneColdSequenceWithSummableTwoLoopSteps4D.coldSequence_of_uvSandwich_and_anchor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineOnOneColdSequenceWithSummableTwoLoopSteps4D.coldSequence_of_cold_orbit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineOnOneColdSequenceWithSummableTwoLoopSteps4D.cold_orbit_of_entry_and_oneSided_matching' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineOnOneColdSequenceWithSummableTwoLoopSteps4D.coldSequence_of_entry_and_oneSided_matching' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineOnOneColdSequenceWithSummableTwoLoopSteps4D.clayComplete4D_of_coldSequence_and_named_statements_along_read_schedules' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

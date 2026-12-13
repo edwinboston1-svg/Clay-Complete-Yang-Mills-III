@@ -1,0 +1,50 @@
+'Aperanton.NonTrivialCenterBridgeCollarAndDuhamelMatch4D.isQuotientTag20' does not depend on any axioms
+'Aperanton.NonTrivialCenterBridgeCollarAndDuhamelMatch4D.card_quotientTag20_eq_ten_and_iff_pi1Order_ge_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonTrivialCenterBridgeCollarAndDuhamelMatch4D.nontrivial_centralCover_ker_of_not_simplyConnected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonTrivialCenterBridgeCollarAndDuhamelMatch4D.tenQuotientFamilies_universalCover_monopole_and_tamed_rates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonTrivialCenterBridgeCollarAndDuhamelMatch4D.superAlphaSchedule' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonTrivialCenterBridgeCollarAndDuhamelMatch4D.superAlphaSchedule_beats_all_freeAlpha_and_poly' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonTrivialCenterBridgeCollarAndDuhamelMatch4D.relBoxExtBdryLFSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonTrivialCenterBridgeCollarAndDuhamelMatch4D.evenTorus_hybrid_relBoxCondProbLF_split_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonTrivialCenterBridgeCollarAndDuhamelMatch4D.sheetTamedCoverPlaq_pi_eq_piG_of_ker_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonTrivialCenterBridgeCollarAndDuhamelMatch4D.bridgeIIPlaqActionDiff_smallField_and_quartic_laws' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonTrivialCenterBridgeCollarAndDuhamelMatch4D.duhamelCov_shell_of_goodEvent_and_badTail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonTrivialCenterBridgeCollarAndDuhamelMatch4D.cubeQuarticDefectField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonTrivialCenterBridgeCollarAndDuhamelMatch4D.cubeQuarticDefectField_centering_and_quartic_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonTrivialCenterBridgeCollarAndDuhamelMatch4D.operatorMatch_siteCorr_of_meanDuhamel_and_quarticL2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonTrivialCenterBridgeCollarAndDuhamelMatch4D.nonTrivialCenter_layer3A_of_localized_collar_shell_and_quarticVar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonTrivialCenterBridgeCollarAndDuhamelMatch4D.tenQuotientFamilies_layer3A_localized_synthesis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonTrivialCenterBridgeCollarAndDuhamelMatch4D.su2_so3_wrong_amplitudeRatio_quadratic_noncancel_foil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

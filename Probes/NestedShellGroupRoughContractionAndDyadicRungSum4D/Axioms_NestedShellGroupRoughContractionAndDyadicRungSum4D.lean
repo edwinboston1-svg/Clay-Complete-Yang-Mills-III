@@ -1,0 +1,19 @@
+import Aperanton.NestedShellGroupRoughContractionAndDyadicRungSum4D
+
+open scoped BigOperators
+open Aperanton Aperanton.ClayYangMillsDefs Aperanton.LatticeGaugeModel4D
+open Aperanton.Peristrophe Aperanton.SUNCompactSimpleLieGroup4D
+open Aperanton.NestedShellGroupRoughContractionAndDyadicRungSum4D
+
+#print axioms CondExpectTower
+#print axioms cleanShellGroup_centered_reduction
+#print axioms multiplicativeRoughStep_split_bound
+#print axioms nestedRoughGroups_joint_contraction
+#print axioms disjointRegionGroups_iterTowerExpect4D_jointBad_pow_le
+#print axioms exists_dyadicCutoff_pow_le
+#print axioms dyadicRungFadingTerm
+#print axioms dyadicRungSum_le_quartic
+#print axioms polylogShellCount_achieves_quartic_fading
+#print axioms annulusCondCentred_le_of_radiusR_cleanEvent
+#print axioms annulusCondCentred_le_quartic_on_subEvent
+#print axioms ymExpect4D_spanningCutSet_subexp_mgf_of_quartic_subEvent

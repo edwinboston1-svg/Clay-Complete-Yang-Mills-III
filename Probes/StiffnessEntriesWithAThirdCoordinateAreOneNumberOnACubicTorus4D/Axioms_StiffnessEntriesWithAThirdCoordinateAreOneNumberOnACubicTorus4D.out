@@ -1,0 +1,52 @@
+'Aperanton.StiffnessEntriesWithAThirdCoordinateAreOneNumberOnACubicTorus4D.exists_perm_map_triple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessEntriesWithAThirdCoordinateAreOneNumberOnACubicTorus4D.stiffTensor_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessEntriesWithAThirdCoordinateAreOneNumberOnACubicTorus4D.farAbs_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessEntriesWithAThirdCoordinateAreOneNumberOnACubicTorus4D.farAbs_le_farTotal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessEntriesWithAThirdCoordinateAreOneNumberOnACubicTorus4D.firstMoment_crossKernel_hessKernelW_permLinkConfig' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessEntriesWithAThirdCoordinateAreOneNumberOnACubicTorus4D.firstMoment_crossKernel_hessKernelW_cube_perm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessEntriesWithAThirdCoordinateAreOneNumberOnACubicTorus4D.thirdEntry_eq_of_triples' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessEntriesWithAThirdCoordinateAreOneNumberOnACubicTorus4D.abs_transpose_entry_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessEntriesWithAThirdCoordinateAreOneNumberOnACubicTorus4D.abs_ownRow_add_two_third_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessEntriesWithAThirdCoordinateAreOneNumberOnACubicTorus4D.abs_fourDistinct_entry_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessEntriesWithAThirdCoordinateAreOneNumberOnACubicTorus4D.abs_thirdRow_two_mixed_add_square_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessEntriesWithAThirdCoordinateAreOneNumberOnACubicTorus4D.cubicGaugeNullKernel_hessKernelW' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessEntriesWithAThirdCoordinateAreOneNumberOnACubicTorus4D.cubicGaugeNullKernel_hessKernelW_ladder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessEntriesWithAThirdCoordinateAreOneNumberOnACubicTorus4D.hessKernelW_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessEntriesWithAThirdCoordinateAreOneNumberOnACubicTorus4D.cubicGaugeNullKernel_hessKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessEntriesWithAThirdCoordinateAreOneNumberOnACubicTorus4D.farTotal_hessKernel_le_closedForm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessEntriesWithAThirdCoordinateAreOneNumberOnACubicTorus4D.hessKernel_thirdCoordinate_entries_closedForm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

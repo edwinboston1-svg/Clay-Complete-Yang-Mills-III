@@ -1,0 +1,31 @@
+'Aperanton.FourClausesOfTheMatchingFormAndItsReducedForms4D.fourClauses_of_four_clauses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourClausesOfTheMatchingFormAndItsReducedForms4D.fourClauses_of_monotone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourClausesOfTheMatchingFormAndItsReducedForms4D.fourClauses_of_second_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourClausesOfTheMatchingFormAndItsReducedForms4D.fourClauses_of_logConcave' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourClausesOfTheMatchingFormAndItsReducedForms4D.fourClauses_of_levels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourClausesOfTheMatchingFormAndItsReducedForms4D.fourClauses_of_two_readings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourClausesOfTheMatchingFormAndItsReducedForms4D.clayComplete4D_of_fourClauses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourClausesOfTheMatchingFormAndItsReducedForms4D.unboundedCold_of_fourClauses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourClausesOfTheMatchingFormAndItsReducedForms4D.clayCompleteCorrelator_of_fourClauses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourClausesOfTheMatchingFormAndItsReducedForms4D.clayComplete4D_four_structures_of_fourClauses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

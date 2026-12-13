@@ -1,0 +1,37 @@
+'Aperanton.SemiNormLayeredExteriorFadingAndRegionBlockShellLocality4D.boxProbExpect_variance_le_of_semiNorm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SemiNormLayeredExteriorFadingAndRegionBlockShellLocality4D.boxProbExpect_mean_response_sq_le_of_semiNorm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SemiNormLayeredExteriorFadingAndRegionBlockShellLocality4D.boxProbExpect_mean_response_le_of_family_semiNorm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SemiNormLayeredExteriorFadingAndRegionBlockShellLocality4D.boxFreeEnergy_abs_mixed_difference_le_of_semiNorm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SemiNormLayeredExteriorFadingAndRegionBlockShellLocality4D.midConvexSemiNormOn_boxFreeEnergy_of_layer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SemiNormLayeredExteriorFadingAndRegionBlockShellLocality4D.pathCrossSemiNormLipOn_boxFreeEnergy_of_layer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SemiNormLayeredExteriorFadingAndRegionBlockShellLocality4D.layeredExteriorV_midConvexSemiNorm_and_coupling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SemiNormLayeredExteriorFadingAndRegionBlockShellLocality4D.boxProbExpect_flatLayered_response_with_semiNorm_rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SemiNormLayeredExteriorFadingAndRegionBlockShellLocality4D.twoCoordLayer_isotropic_neg_and_semiNorm_contraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SemiNormLayeredExteriorFadingAndRegionBlockShellLocality4D.fineBlock4D_shiftSite4D_siteInfDist_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SemiNormLayeredExteriorFadingAndRegionBlockShellLocality4D.plaquette4D_links_fineBlock_siteInfDist_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SemiNormLayeredExteriorFadingAndRegionBlockShellLocality4D.stapledBlockPath_links_fineBlock_mem_pair_and_dist_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

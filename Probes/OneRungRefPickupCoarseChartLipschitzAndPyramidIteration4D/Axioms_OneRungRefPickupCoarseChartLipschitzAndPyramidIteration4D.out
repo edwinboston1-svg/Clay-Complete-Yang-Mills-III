@@ -1,0 +1,63 @@
+'Aperanton.OneRungRefPickupCoarseChartLipschitzAndPyramidIteration4D.continuous_stepSetIntegral_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungRefPickupCoarseChartLipschitzAndPyramidIteration4D.continuous_stepSetCondExpect_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungRefPickupCoarseChartLipschitzAndPyramidIteration4D.continuous_canonicalFineField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungRefPickupCoarseChartLipschitzAndPyramidIteration4D.continuous_oneRungRefPickup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungRefPickupCoarseChartLipschitzAndPyramidIteration4D.wideSliceRefPickup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungRefPickupCoarseChartLipschitzAndPyramidIteration4D.wideSliceRefPickup_laws' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungRefPickupCoarseChartLipschitzAndPyramidIteration4D.oneRungRefPickupCarrier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungRefPickupCoarseChartLipschitzAndPyramidIteration4D.wideSliceRefPickupCarrier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungRefPickupCoarseChartLipschitzAndPyramidIteration4D.wideSliceRefPickup_eq_carrier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungRefPickupCoarseChartLipschitzAndPyramidIteration4D.oneRungRefPickup_eq_carrier_and_laws' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungRefPickupCoarseChartLipschitzAndPyramidIteration4D.twoDensity_condExpect_diff_le_of_logRatio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungRefPickupCoarseChartLipschitzAndPyramidIteration4D.oneRungRefPickup_interiorCoarse_diff_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungRefPickupCoarseChartLipschitzAndPyramidIteration4D.unitary_conjSub_mul_eq_one_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungRefPickupCoarseChartLipschitzAndPyramidIteration4D.unitary_plaqDeficit_diff_le_half_sum_mul_diff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungRefPickupCoarseChartLipschitzAndPyramidIteration4D.twoSmoothBackgrounds_plaqDeficit_boxMean_sixteenth_lip_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungRefPickupCoarseChartLipschitzAndPyramidIteration4D.siteInfDist_fineBlock4D_le_half_add_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungRefPickupCoarseChartLipschitzAndPyramidIteration4D.regCollar2_subset_superCoarseFatBall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungRefPickupCoarseChartLipschitzAndPyramidIteration4D.oneRungRefPickupCarrier_superCoarseFatBall_contraction_and_mgf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungRefPickupCoarseChartLipschitzAndPyramidIteration4D.dyadicCushionBudget_fits_exponential_slice' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.OneRungRefPickupCoarseChartLipschitzAndPyramidIteration4D.geom_sixteenth_rung_sum_mul_quartic_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungRefPickupCoarseChartLipschitzAndPyramidIteration4D.multiRung_refPickup_pyramid_annulusCondCentred_mgf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

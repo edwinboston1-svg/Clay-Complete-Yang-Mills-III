@@ -1,0 +1,58 @@
+'Aperanton.OddSeamTwistedStapledStepAndLastColdTransmutation4D.twBoltzmann_oddSeamTwist_shiftConfig' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OddSeamTwistedStapledStepAndLastColdTransmutation4D.twPartition_oddSeamTwist_eq_Zt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OddSeamTwistedStapledStepAndLastColdTransmutation4D.canonicalFineField_stapledPathHolonomy_and_oddSeam_plaquette' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OddSeamTwistedStapledStepAndLastColdTransmutation4D.su2_evenSeam_frustrates_stapledLinkAct_zero_while_oddSeam_aligns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OddSeamTwistedStapledStepAndLastColdTransmutation4D.twCoarseBoltzmann4D_gauge_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OddSeamTwistedStapledStepAndLastColdTransmutation4D.twCoarseBoltzmann4D_singleSite_gauge_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OddSeamTwistedStapledStepAndLastColdTransmutation4D.twCoarseBoltzmann4D_eq_nonTree_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OddSeamTwistedStapledStepAndLastColdTransmutation4D.Zt_eq_integral_twCoarseBoltzmann4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OddSeamTwistedStapledStepAndLastColdTransmutation4D.twCoarseBoltzmann4D_degenerate_checks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OddSeamTwistedStapledStepAndLastColdTransmutation4D.twPolymerRem_bulk_cancels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OddSeamTwistedStapledStepAndLastColdTransmutation4D.log_periodicTwistRatio_double_div_eq_tilted_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OddSeamTwistedStapledStepAndLastColdTransmutation4D.log_periodicTwistRatio_sameCoupling_eq_tilted_add_excessIntegral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OddSeamTwistedStapledStepAndLastColdTransmutation4D.u1AspectTwistRatio_lt_shifted_cube4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OddSeamTwistedStapledStepAndLastColdTransmutation4D.su2_hstep_above_proved_window_of_cold_stapled_tilted_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OddSeamTwistedStapledStepAndLastColdTransmutation4D.fixedBar_68sq_loglog_lt_fifth_and_lt_log_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OddSeamTwistedStapledStepAndLastColdTransmutation4D.hasymp_lastCold_iff_twoSided_cold_and_hot_thresholds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OddSeamTwistedStapledStepAndLastColdTransmutation4D.exists_unique_lambda_and_hasymp_of_forward_twoLoop_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OddSeamTwistedStapledStepAndLastColdTransmutation4D.hasymp_lastCold_and_unboundedCold_of_forward_twoLoop_invSq_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OddSeamTwistedStapledStepAndLastColdTransmutation4D.clayComplete4D_of_lastCold_forward_twoLoop_invSq_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

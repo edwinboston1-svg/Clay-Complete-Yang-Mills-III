@@ -1,0 +1,41 @@
+'Aperanton.GradedKoteckyPreissDobrushinAndScopedExit4D.embedPatchIdx' does not depend on any axioms
+'Aperanton.GradedKoteckyPreissDobrushinAndScopedExit4D.gradedKPPatchPotential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedKoteckyPreissDobrushinAndScopedExit4D.sum_succ_pow_mul_geom_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedKoteckyPreissDobrushinAndScopedExit4D.gradedKPPatchPotential_oscBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedKoteckyPreissDobrushinAndScopedExit4D.gradedPatchPairOsc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedKoteckyPreissDobrushinAndScopedExit4D.gradedKPDobrushinAlpha' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedKoteckyPreissDobrushinAndScopedExit4D.gradedKP_dressedBoltzmann_interdep_and_rangeOne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedKoteckyPreissDobrushinAndScopedExit4D.gradedKP_dressedCutMid_heatBath_poincare_unconditional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedKoteckyPreissDobrushinAndScopedExit4D.gradedKP_dressedSwapDefect_cold_at_logCutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedKoteckyPreissDobrushinAndScopedExit4D.RealizedExitColdAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedKoteckyPreissDobrushinAndScopedExit4D.realizedExit_unboundedCold_noWholeBallPoincare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedKoteckyPreissDobrushinAndScopedExit4D.gradedKPDobrushin_unboundedCold_of_rgEntrance_noPoincare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedKoteckyPreissDobrushinAndScopedExit4D.unstructured_vs_graded_dobrushin_separation_4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GradedKoteckyPreissDobrushinAndScopedExit4D.gkpd_su3_su2_anchor_and_candor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

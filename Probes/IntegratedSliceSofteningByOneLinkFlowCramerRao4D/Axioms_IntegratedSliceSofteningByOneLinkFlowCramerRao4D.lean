@@ -1,0 +1,8 @@
+import Aperanton.IntegratedSliceSofteningByOneLinkFlowCramerRao4D
+
+open Aperanton.IntegratedSliceSofteningByOneLinkFlowCramerRao4D
+
+#print axioms softFibreMean_cauchy_schwarz
+#print axioms softFibreMean_flowDeriv_eq
+#print axioms softFibreMean_flowDeriv_sq_le_var_mul_scoreSq
+#print axioms neg_log_weighted_stapled_second_variation_le_cramerRao

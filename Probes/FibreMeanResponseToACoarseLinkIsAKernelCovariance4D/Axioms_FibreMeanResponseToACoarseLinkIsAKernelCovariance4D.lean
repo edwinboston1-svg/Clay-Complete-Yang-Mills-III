@@ -1,0 +1,7 @@
+import Aperanton.FibreMeanResponseToACoarseLinkIsAKernelCovariance4D
+
+open Aperanton.FibreMeanResponseToACoarseLinkIsAKernelCovariance4D
+
+#print axioms hasDerivAt_softFibreMean_observable
+#print axioms hasDerivAt_softFibreMean_weighted_stapled_observable
+#print axioms abs_softFibreMean_weighted_stapled_response_le

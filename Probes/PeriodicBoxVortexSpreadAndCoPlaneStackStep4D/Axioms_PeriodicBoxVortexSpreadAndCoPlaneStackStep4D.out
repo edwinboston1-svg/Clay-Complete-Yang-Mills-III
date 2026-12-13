@@ -1,0 +1,37 @@
+'Aperanton.PeriodicBoxVortexSpreadAndCoPlaneStackStep4D.u1AspectTwistRatio_stepA_stepB_cancel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicBoxVortexSpreadAndCoPlaneStackStep4D.u1VillainTruncRatio_cube4_double_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicBoxVortexSpreadAndCoPlaneStackStep4D.Zt_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicBoxVortexSpreadAndCoPlaneStackStep4D.Zt_swap01_eq_of_plane01' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicBoxVortexSpreadAndCoPlaneStackStep4D.Zt_coPlane_double_le_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicBoxVortexSpreadAndCoPlaneStackStep4D.periodicStepA_fluxOdds_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicBoxVortexSpreadAndCoPlaneStackStep4D.periodicStepB_twistRatio_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicBoxVortexSpreadAndCoPlaneStackStep4D.periodicCubeDouble_twistRatio_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicBoxVortexSpreadAndCoPlaneStackStep4D.u1_refutes_dyadicTwistRatioStepLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicBoxVortexSpreadAndCoPlaneStackStep4D.su2_cold80_of_dyadicTwistStep_and_neutralCold160' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicBoxVortexSpreadAndCoPlaneStackStep4D.exists_dyadic_twistRatio_above_bar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicBoxVortexSpreadAndCoPlaneStackStep4D.periodicFluxOdds_involution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

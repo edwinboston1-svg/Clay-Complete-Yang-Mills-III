@@ -1,0 +1,77 @@
+'Aperanton.CoupledSchurExitAndDressedHeatBath4D.not_coldAt_schurUVTargetBall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoupledSchurExitAndDressedHeatBath4D.stapledBlockKer_l1_pushforward_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoupledSchurExitAndDressedHeatBath4D.patchGaugeTransform' depends on axioms: [propext, Quot.sound]
+'Aperanton.CoupledSchurExitAndDressedHeatBath4D.IsPatchGaugeInvariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoupledSchurExitAndDressedHeatBath4D.isPatchGaugeInvariant_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoupledSchurExitAndDressedHeatBath4D.patchAt4D_gaugeTransform_eq' depends on axioms: [propext, Quot.sound]
+'Aperanton.CoupledSchurExitAndDressedHeatBath4D.rect1x2Holonomy4D_gaugeTransform_conj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoupledSchurExitAndDressedHeatBath4D.dressedSiteTerm_gaugeInvariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoupledSchurExitAndDressedHeatBath4D.CoupledL1SchurTheory' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoupledSchurExitAndDressedHeatBath4D.InCoupledL1SchurTube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoupledSchurExitAndDressedHeatBath4D.CoupledL1FaithfulTargetBall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoupledSchurExitAndDressedHeatBath4D.CoupledL1SchurUVTargetBall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoupledSchurExitAndDressedHeatBath4D.coupledL1SchurUVTargetBall_two_subset_schurUVTargetBall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoupledSchurExitAndDressedHeatBath4D.coupledL1Tube_defect_close_to_dressed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoupledSchurExitAndDressedHeatBath4D.bareWilson_mem_coupledL1FaithfulTargetBall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoupledSchurExitAndDressedHeatBath4D.bareWilson_mem_coupledL1SchurUVTargetBall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoupledSchurExitAndDressedHeatBath4D.exists_hot_wilsonTheory_notMem_coupledL1FaithfulTargetBall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoupledSchurExitAndDressedHeatBath4D.exists_hot_wilsonTheory_notMem_coupledL1SchurUVTargetBall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoupledSchurExitAndDressedHeatBath4D.dressedAdjC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CoupledSchurExitAndDressedHeatBath4D.dressedAdjC_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoupledSchurExitAndDressedHeatBath4D.rowsum_dressedAdjC_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoupledSchurExitAndDressedHeatBath4D.modCoarseCircleLev' depends on axioms: [propext]
+'Aperanton.CoupledSchurExitAndDressedHeatBath4D.dressedCutMid_lazyHeatBath_cold_of_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoupledSchurExitAndDressedHeatBath4D.coupledL1Ball_cold_of_dressedCutMid_heatBath_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoupledSchurExitAndDressedHeatBath4D.faithfulFormB_of_coupledL1Exit_heatBath_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoupledSchurExitAndDressedHeatBath4D.su2_realLinearSpan_eq_nonneg_smul_su2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoupledSchurExitAndDressedHeatBath4D.su3_trace_re_ge_neg_three_halves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoupledSchurExitAndDressedHeatBath4D.su3_centerFrustrated_staple_doubleWell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

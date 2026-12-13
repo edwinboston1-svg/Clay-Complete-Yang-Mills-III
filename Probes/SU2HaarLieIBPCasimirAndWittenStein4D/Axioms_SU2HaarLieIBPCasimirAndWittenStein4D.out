@@ -1,0 +1,19 @@
+'Aperanton.SU2HaarLieIBPCasimirAndWittenStein4D.measurePreserving_linkRightMul_linkHaar4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SU2HaarLieIBPCasimirAndWittenStein4D.linkHaar4D_oneParam_right_ibp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SU2HaarLieIBPCasimirAndWittenStein4D.su2SpinHalfTrace_casimir_eq_neg_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SU2HaarLieIBPCasimirAndWittenStein4D.probHaar_su2SpinHalf_grad_sq_eq_three_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SU2HaarLieIBPCasimirAndWittenStein4D.su2_wilsonBoltzmann4D_witten_stein_ibp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SU2HaarLieIBPCasimirAndWittenStein4D.su2_pinned_twist_witten_stein_cramer_rao_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

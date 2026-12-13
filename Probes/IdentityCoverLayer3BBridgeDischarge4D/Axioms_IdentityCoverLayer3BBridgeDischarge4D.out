@@ -1,0 +1,22 @@
+'Aperanton.IdentityCoverLayer3BBridgeDischarge4D.sheetTamedCoverPlaq_monoidHom_id' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverLayer3BBridgeDischarge4D.idcRawField_laws' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverLayer3BBridgeDischarge4D.centredShiftScale_idcRawField_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverLayer3BBridgeDischarge4D.tendsto_natCast_mul_twoLoopSpacing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverLayer3BBridgeDischarge4D.layer3B_bundle_of_identityCover_reduced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverLayer3BBridgeDischarge4D.layer3B_atLatticeLimit_of_identityCover_reduced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverLayer3BBridgeDischarge4D.spanningCutSet_clayComplete4D_of_simplyConnected_reduced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

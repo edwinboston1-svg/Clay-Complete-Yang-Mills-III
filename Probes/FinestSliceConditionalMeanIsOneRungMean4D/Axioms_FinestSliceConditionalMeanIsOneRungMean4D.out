@@ -1,0 +1,29 @@
+'Aperanton.FinestSliceConditionalMeanIsOneRungMean4D.patchLinks' does not depend on any axioms
+'Aperanton.FinestSliceConditionalMeanIsOneRungMean4D.patchLinks_of_pos' depends on axioms: [propext]
+'Aperanton.FinestSliceConditionalMeanIsOneRungMean4D.patchLinks_of_neg' depends on axioms: [propext]
+'Aperanton.FinestSliceConditionalMeanIsOneRungMean4D.stepSetCondExpect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinestSliceConditionalMeanIsOneRungMean4D.coarserKerProd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinestSliceConditionalMeanIsOneRungMean4D.coarserKerProd_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinestSliceConditionalMeanIsOneRungMean4D.iterTrajBoltzmann_succ_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinestSliceConditionalMeanIsOneRungMean4D.trajLevelConfig_patchTraj_of_le' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.FinestSliceConditionalMeanIsOneRungMean4D.finestLinkSet' does not depend on any axioms
+'Aperanton.FinestSliceConditionalMeanIsOneRungMean4D.finestLinkEquiv' depends on axioms: [Classical.choice]
+'Aperanton.FinestSliceConditionalMeanIsOneRungMean4D.piCongrLeft_finestLinkEquiv_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinestSliceConditionalMeanIsOneRungMean4D.trajTopConfig_patchTraj_finest' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinestSliceConditionalMeanIsOneRungMean4D.trajCondExpect_finestLevel_eq_stepSetCondExpect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

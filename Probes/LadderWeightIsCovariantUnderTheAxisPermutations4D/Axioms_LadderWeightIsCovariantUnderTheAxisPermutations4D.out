@@ -1,0 +1,23 @@
+'Aperanton.LadderWeightIsCovariantUnderTheAxisPermutations4D.measurePreserving_permLinkConfig' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderWeightIsCovariantUnderTheAxisPermutations4D.stepStapledWeight_permLinkConfig' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderWeightIsCovariantUnderTheAxisPermutations4D.stepStapledWeight_wilsonBoltzmann4D_permLinkConfig' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderWeightIsCovariantUnderTheAxisPermutations4D.scaleBox4D_comp' depends on axioms: [propext, Quot.sound]
+'Aperanton.LadderWeightIsCovariantUnderTheAxisPermutations4D.iterStapledWeight_permCast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderWeightIsCovariantUnderTheAxisPermutations4D.iterStapledBoltzmann4D_succ_permLinkConfig' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderWeightIsCovariantUnderTheAxisPermutations4D.iterStapledBoltzmann4D_succ_cube_permLinkConfig' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderWeightIsCovariantUnderTheAxisPermutations4D.stiffTensor_transverse_cube_eq_ladder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

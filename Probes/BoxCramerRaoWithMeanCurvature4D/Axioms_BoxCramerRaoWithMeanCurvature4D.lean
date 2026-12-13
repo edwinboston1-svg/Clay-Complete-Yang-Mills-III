@@ -1,0 +1,9 @@
+import Aperanton.BoxCramerRaoWithMeanCurvature4D
+
+open Aperanton.BoxCramerRaoWithMeanCurvature4D
+
+#print axioms boxIterIntegral_zero_fun
+#print axioms boxIterIntegral_nonneg_on_box
+#print axioms boxProbExpect_succ_force_sq_le_curvature
+#print axioms boxProbExpect_succ_cramerRao_curvature
+#print axioms boxProbExpect_succ_variance_mul_curvature_ge

@@ -1,0 +1,53 @@
+'Aperanton.PinnedBoundaryHolonomyReflectionPositivity4D.pinSliceSites' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedBoundaryHolonomyReflectionPositivity4D.posHalfPinWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedBoundaryHolonomyReflectionPositivity4D.twoPinPartition4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedBoundaryHolonomyReflectionPositivity4D.pinnedHolonomyZ4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedBoundaryHolonomyReflectionPositivity4D.sliceGauge1' depends on axioms: [propext, Quot.sound]
+'Aperanton.PinnedBoundaryHolonomyReflectionPositivity4D.twoPinPartition4D_eq_pinnedHolonomyZ4D_mul_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedBoundaryHolonomyReflectionPositivity4D.pinnedHolonomyZ4D_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedBoundaryHolonomyReflectionPositivity4D.pinnedHolonomyZ4D_conj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedBoundaryHolonomyReflectionPositivity4D.pinnedHolonomyZ4D_posDef_50_3_b' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedBoundaryHolonomyReflectionPositivity4D.pinnedHolonomyZ4D_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedBoundaryHolonomyReflectionPositivity4D.abs_pinnedHolonomyZ4D_le_one_50_3_c' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedBoundaryHolonomyReflectionPositivity4D.pinnedHolonomyZ4D_beta_pin_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedBoundaryHolonomyReflectionPositivity4D.pinnedHolonomyZ4D_eq_of_blind' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedBoundaryHolonomyReflectionPositivity4D.su2AxisGroup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedBoundaryHolonomyReflectionPositivity4D.su2AxisGroup_endpoints_and_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedBoundaryHolonomyReflectionPositivity4D.su2PinCurrentObs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedBoundaryHolonomyReflectionPositivity4D.su2PinnedMeanCurrent4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedBoundaryHolonomyReflectionPositivity4D.su2_pinned_mean_current_integral_bound_54_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

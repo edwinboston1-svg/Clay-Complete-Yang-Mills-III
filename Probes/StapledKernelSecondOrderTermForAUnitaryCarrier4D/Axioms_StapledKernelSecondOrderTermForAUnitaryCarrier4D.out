@@ -1,0 +1,25 @@
+'Aperanton.StapledKernelSecondOrderTermForAUnitaryCarrier4D.abs_re_trace_mul_le_frobNorm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelSecondOrderTermForAUnitaryCarrier4D.frobNorm_rho_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelSecondOrderTermForAUnitaryCarrier4D.frobNorm_mul_rho' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelSecondOrderTermForAUnitaryCarrier4D.abs_charPlaq_mul_sub_le_frobNorm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelSecondOrderTermForAUnitaryCarrier4D.frobNorm_rho_commutator_sub_one_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelSecondOrderTermForAUnitaryCarrier4D.abs_charPlaq_pair_le_frobNorm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelSecondOrderTermForAUnitaryCarrier4D.charPlaq_mul_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelSecondOrderTermForAUnitaryCarrier4D.stapled_integratedSlice_secondDifference_le_wilson_add_carrierTerm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

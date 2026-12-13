@@ -1,0 +1,12 @@
+'Aperanton.RoughCellSetJointBound4D.roughCells_iff_exists_choice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughCellSetJointBound4D.card_choice_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RoughCellSetJointBound4D.measurableSet_allRough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RoughCellSetJointBound4D.wilsonProb4D_choice_rough_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughCellSetJointBound4D.wilsonProb4D_roughCells_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

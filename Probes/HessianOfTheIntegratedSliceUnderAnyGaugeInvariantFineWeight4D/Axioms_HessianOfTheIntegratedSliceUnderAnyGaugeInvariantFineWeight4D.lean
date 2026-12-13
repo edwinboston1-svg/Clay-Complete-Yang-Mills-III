@@ -1,0 +1,17 @@
+import Aperanton.HessianOfTheIntegratedSliceUnderAnyGaugeInvariantFineWeight4D
+
+set_option autoImplicit false
+
+open Aperanton.HessianOfTheIntegratedSliceUnderAnyGaugeInvariantFineWeight4D
+
+#print axioms ymExpect4D_weight_mul_stapledBlockKer_gaugeTransform4D
+#print axioms ymExpect4D_weight_mul_stapledBlockKer_mul_gradientForce_eq_zero
+#print axioms hessFormW_gradient_left
+#print axioms hasDerivAt_neg_log_ymExpect4D_weight_ray
+#print axioms hasDerivAt_ray_force_mean_weight
+#print axioms hessFormW_eq_sum_hessKernelW
+#print axioms hessKernelW_eq
+#print axioms hessKernelW_gaugeNull
+#print axioms ymExpect4D_zero_weight_mul_stapledBlockKer_eq_stepStapledWeight
+#print axioms hessKernelW_gaugeNull_iterStapledBoltzmann4D
+#print axioms hasDerivAt_ray_force_mean_iterStapledBoltzmann4D

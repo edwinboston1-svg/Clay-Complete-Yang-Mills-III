@@ -1,0 +1,76 @@
+'Aperanton.AxisSwapSymmetryGapAndKlineGradedKPDischarge4D.ymCov4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AxisSwapSymmetryGapAndKlineGradedKPDischarge4D.plane01_4D' depends on axioms: [propext]
+'Aperanton.AxisSwapSymmetryGapAndKlineGradedKPDischarge4D.plane23_4D' depends on axioms: [propext]
+'Aperanton.AxisSwapSymmetryGapAndKlineGradedKPDischarge4D.mkSiteFull4D' depends on axioms: [propext]
+'Aperanton.AxisSwapSymmetryGapAndKlineGradedKPDischarge4D.actPermBoxFull4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AxisSwapSymmetryGapAndKlineGradedKPDischarge4D.transverse23PlaqAvg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AxisSwapSymmetryGapAndKlineGradedKPDischarge4D.timeSlice23Obs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AxisSwapSymmetryGapAndKlineGradedKPDischarge4D.space1Slice23Obs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AxisSwapSymmetryGapAndKlineGradedKPDischarge4D.axisSwap01_slice23_ymCov4D_eq_and_spectral_gap_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AxisSwapSymmetryGapAndKlineGradedKPDischarge4D.localShift_and_defectSlope_eq_three_elec_add_three_mag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AxisSwapSymmetryGapAndKlineGradedKPDischarge4D.freeElectricPlaqSymbol' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AxisSwapSymmetryGapAndKlineGradedKPDischarge4D.freeMagneticPlaqSymbol' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AxisSwapSymmetryGapAndKlineGradedKPDischarge4D.freeSixPlanePlaqSymbol' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AxisSwapSymmetryGapAndKlineGradedKPDischarge4D.electricToronSeamCov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AxisSwapSymmetryGapAndKlineGradedKPDischarge4D.su2MixedPlaqLogCurv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AxisSwapSymmetryGapAndKlineGradedKPDischarge4D.freeSixPlanePlaqSymbol_eq_three_and_anisotropic_elec_mag_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AxisSwapSymmetryGapAndKlineGradedKPDischarge4D.electricToronSeamCov_tZero_refutes_L7_and_integral_recovers_L7' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AxisSwapSymmetryGapAndKlineGradedKPDischarge4D.unboundedCold_of_linear_slopes_above_coldPair_and_su2_logConcave' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AxisSwapSymmetryGapAndKlineGradedKPDischarge4D.klineCanonFluctKer4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AxisSwapSymmetryGapAndKlineGradedKPDischarge4D.klineBalabanEpsilon4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AxisSwapSymmetryGapAndKlineGradedKPDischarge4D.gradedKPSqLogCutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AxisSwapSymmetryGapAndKlineGradedKPDischarge4D.klineCanonFluctKer4D_eliminates_fine_quantifier_and_balabanTail_le_2881' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AxisSwapSymmetryGapAndKlineGradedKPDischarge4D.gradedKP_sqMargin_logCutoff_and_untruncated_tail_absorption' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AxisSwapSymmetryGapAndKlineGradedKPDischarge4D.KlineCoarseSymanzikKPMatchHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AxisSwapSymmetryGapAndKlineGradedKPDischarge4D.klineGradedKPEntrance_and_unboundedCold_of_coarseSymanzikKPMatch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AxisSwapSymmetryGapAndKlineGradedKPDischarge4D.klineZeroWire_antiCheat_requires_fineCold_4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AxisSwapSymmetryGapAndKlineGradedKPDischarge4D.asgk_su2_su3_axisSwap_toron_and_balabanTail_anchor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

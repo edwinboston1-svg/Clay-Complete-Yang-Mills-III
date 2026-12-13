@@ -1,0 +1,70 @@
+'Aperanton.WeitzenbockLatticeGreenTent4D.SiteZ4' does not depend on any axioms
+'Aperanton.WeitzenbockLatticeGreenTent4D.shiftZ4' does not depend on any axioms
+'Aperanton.WeitzenbockLatticeGreenTent4D.unshiftZ4' does not depend on any axioms
+'Aperanton.WeitzenbockLatticeGreenTent4D.shiftZ4_unshiftZ4' depends on axioms: [propext, Quot.sound]
+'Aperanton.WeitzenbockLatticeGreenTent4D.unshiftZ4_shiftZ4' depends on axioms: [propext, Quot.sound]
+'Aperanton.WeitzenbockLatticeGreenTent4D.shiftZ4_comm' depends on axioms: [propext, Quot.sound]
+'Aperanton.WeitzenbockLatticeGreenTent4D.unshiftZ4_comm' depends on axioms: [propext, Quot.sound]
+'Aperanton.WeitzenbockLatticeGreenTent4D.shiftZ4_unshiftZ4_comm' depends on axioms: [propext, Quot.sound]
+'Aperanton.WeitzenbockLatticeGreenTent4D.fwdDiffZ4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeitzenbockLatticeGreenTent4D.bwdDiffZ4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeitzenbockLatticeGreenTent4D.fwdDiffZ4_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeitzenbockLatticeGreenTent4D.bwdDiffZ4_fwdDiffZ4_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeitzenbockLatticeGreenTent4D.lapZ4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeitzenbockLatticeGreenTent4D.lapZ4_eq_sum_secondDiff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeitzenbockLatticeGreenTent4D.fieldStrengthZ4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeitzenbockLatticeGreenTent4D.bianchiDefectZ4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeitzenbockLatticeGreenTent4D.coDerivZ4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeitzenbockLatticeGreenTent4D.bianchi_fieldStrengthZ4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeitzenbockLatticeGreenTent4D.weitzenbock_skewTwoFormZ4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeitzenbockLatticeGreenTent4D.weitzenbock_fieldStrengthZ4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeitzenbockLatticeGreenTent4D.nonharmonic_fieldStrengthZ4_foil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeitzenbockLatticeGreenTent4D.infNormZ4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeitzenbockLatticeGreenTent4D.boxZ4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeitzenbockLatticeGreenTent4D.annulusZ4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeitzenbockLatticeGreenTent4D.mem_boxZ4_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeitzenbockLatticeGreenTent4D.boxZ4_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeitzenbockLatticeGreenTent4D.infNormZ4_shift_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeitzenbockLatticeGreenTent4D.sum_mul_lapZ4_eq_sum_lapZ4_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeitzenbockLatticeGreenTent4D.tentAnnulusWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeitzenbockLatticeGreenTent4D.tentAnnulusWeight_eq_lap_add_grad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeitzenbockLatticeGreenTent4D.tentAnnulusWeight_support_annulus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeitzenbockLatticeGreenTent4D.discrete_green_tent_annulus_representation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeitzenbockLatticeGreenTent4D.quinticStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeitzenbockLatticeGreenTent4D.quinticStep_c2_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeitzenbockLatticeGreenTent4D.tentAnnulusWeight_abs_le_inv_pow4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeitzenbockLatticeGreenTent4D.curl_summation_by_parts_eq_link_functional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeitzenbockLatticeGreenTent4D.centralBinom_sq_mul_succ_le_four_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeitzenbockLatticeGreenTent4D.choose_two_mul_anti' depends on axioms: [propext, Quot.sound]
+'Aperanton.WeitzenbockLatticeGreenTent4D.poisson_inv_sqrt_bridge_ineqs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

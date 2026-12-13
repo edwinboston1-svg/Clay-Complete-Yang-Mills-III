@@ -1,0 +1,7 @@
+'Aperanton.CorrelatorTargetFreeScheduleWeld4D.reconstructWilsonOPEClauseAt4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CorrelatorTargetFreeScheduleWeld4D.clayCompleteCorrelator_of_freeSchedule_centeredRenorm_and_ward_ope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

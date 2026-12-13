@@ -1,0 +1,15 @@
+START 2026-12-12 23:26:01 HEAD 4eade36bbf root lines 1264
+SLOT 23:26:02 HEAD 4eade36bbf
+ROOT LINE 1264 (kept); BUILD START 23:26:03
+B1 try=1 k=2 rc=0 verdict=OK real=0 env=0 other=0 neutral=0 failed=0 free_commit_before=55931MB avail_before=14966MB 23:27:14
+CB_RC=0 23:27:14
+PROBE LEAN_RC=0 asked=28 on_axioms=28 standard=28 on_none=0 errors=0
+COMMIT_RC=0 b894484a13 unify: root 1264, ClayMasterAssembly4D, strengthened in place: THE COLD-WINDOW 
+ LEAN/aperanton/Aperanton/ClayMasterAssembly4D.lean | 234 ++++++++++++++++++++-
+ .../Axioms_ClayMasterAssembly4D.lean               |   7 +
+ .../Axioms_ClayMasterAssembly4D.out                |  19 ++
+ ...1264_ClayMasterAssembly4D_bolstered.verdict.txt |   8 +
+ 4 files changed, 267 insertions(+), 1 deletion(-)
+library after: 0 line(s); root lines 1264
+DONE ClayMasterAssembly4D root 1264 bolstered 23:27:54
+BOLSTER_RC=0 23:27:54

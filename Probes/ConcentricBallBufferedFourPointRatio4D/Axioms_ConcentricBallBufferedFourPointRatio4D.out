@@ -1,0 +1,13 @@
+'Aperanton.ConcentricBallBufferedFourPointRatio4D.bufferValuesOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConcentricBallBufferedFourPointRatio4D.continuous_bufferValuesOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConcentricBallBufferedFourPointRatio4D.bufferValuesOf_extendTreeOne_patchNonTree_regGlueOut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConcentricBallBufferedFourPointRatio4D.concentricBlockBall_buffered_fourPoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

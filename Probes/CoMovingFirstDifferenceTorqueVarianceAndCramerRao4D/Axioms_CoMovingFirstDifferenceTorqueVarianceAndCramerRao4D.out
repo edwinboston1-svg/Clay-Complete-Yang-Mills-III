@@ -1,0 +1,53 @@
+'Aperanton.CoMovingFirstDifferenceTorqueVarianceAndCramerRao4D.neg_log_softFibreMean_exp_neg_le_mean_sub_var' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoMovingFirstDifferenceTorqueVarianceAndCramerRao4D.ymExpect4D_eq_mul_softFibreMean_ratio_of_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoMovingFirstDifferenceTorqueVarianceAndCramerRao4D.neg_log_ymExpect4D_sub_le_mean_sub_var_of_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoMovingFirstDifferenceTorqueVarianceAndCramerRao4D.neg_log_ymExpect4D_secondDifference_le_mean_sub_var_of_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoMovingFirstDifferenceTorqueVarianceAndCramerRao4D.softFibreMean_flowDerivSq_sq_le_var_mul_generatorSq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoMovingFirstDifferenceTorqueVarianceAndCramerRao4D.transFirstDiff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoMovingFirstDifferenceTorqueVarianceAndCramerRao4D.continuous_transFirstDiff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoMovingFirstDifferenceTorqueVarianceAndCramerRao4D.stapled_integratedSlice_secondDifference_le_mean_sub_var_of_transMove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoMovingFirstDifferenceTorqueVarianceAndCramerRao4D.softFibreVar_ge_flowDeriv_sq_div_scoreSq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoMovingFirstDifferenceTorqueVarianceAndCramerRao4D.softFibreVar_transFirstDiff_ge_of_flowData' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoMovingFirstDifferenceTorqueVarianceAndCramerRao4D.frobNorm_rho_commutatorWord_sub_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoMovingFirstDifferenceTorqueVarianceAndCramerRao4D.abs_charPlaq_conj_commutatorWord_mul_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoMovingFirstDifferenceTorqueVarianceAndCramerRao4D.abs_charPlaq_transMove_firstDifference_exitFst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoMovingFirstDifferenceTorqueVarianceAndCramerRao4D.abs_charPlaq_transMove_firstDifference_exitSnd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoMovingFirstDifferenceTorqueVarianceAndCramerRao4D.plaquetteHolonomy4D_transMove_exitFst_of_commute' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoMovingFirstDifferenceTorqueVarianceAndCramerRao4D.plaquetteHolonomy4D_transMove_exitSnd_of_commute' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'probe_unit_turn_exitFst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'probe_commGroup_exitFst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'probe_commGroup_exitSnd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'probe_cumulant_at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

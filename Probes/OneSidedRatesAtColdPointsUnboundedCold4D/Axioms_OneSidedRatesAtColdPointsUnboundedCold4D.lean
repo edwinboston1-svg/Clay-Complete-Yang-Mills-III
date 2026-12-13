@@ -1,0 +1,12 @@
+import Aperanton.OneSidedRatesAtColdPointsUnboundedCold4D
+
+open Aperanton.OneSidedRatesAtColdPointsUnboundedCold4D
+
+#print axioms pathDefect_le_start_of_rates_at_cold
+#print axioms constPathDefect_le_of_cold
+#print axioms rpowDefect_le_of_cold
+#print axioms polyAxis0Defect_moving_le_of_oneSided_at_cold
+#print axioms swapDefect4D_rung_of_oneSided_rates_at_cold
+#print axioms cold_next_of_oneSided_rates_at_cold
+#print axioms cold_of_oneSided_rates_ladder_at_cold
+#print axioms unboundedCold_of_coldPointRates

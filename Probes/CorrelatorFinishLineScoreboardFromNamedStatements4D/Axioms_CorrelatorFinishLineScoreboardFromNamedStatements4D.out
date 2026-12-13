@@ -1,0 +1,10 @@
+'Aperanton.CorrelatorFinishLineScoreboardFromNamedStatements4D.cold_threshold_lt_step_bar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CorrelatorFinishLineScoreboardFromNamedStatements4D.uvWindowSpanningCutSet_of_named_statements' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CorrelatorFinishLineScoreboardFromNamedStatements4D.clayCompleteCorrelator_of_named_statements' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

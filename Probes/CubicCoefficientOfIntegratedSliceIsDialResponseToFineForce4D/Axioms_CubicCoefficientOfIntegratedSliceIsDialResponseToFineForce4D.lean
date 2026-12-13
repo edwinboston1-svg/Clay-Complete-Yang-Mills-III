@@ -1,0 +1,18 @@
+import Aperanton.CubicCoefficientOfIntegratedSliceIsDialResponseToFineForce4D
+
+open Aperanton.CubicCoefficientOfIntegratedSliceIsDialResponseToFineForce4D
+
+#print axioms boxProbExpect_centred_cube
+#print axioms boxProbExpect_centredSq_mul
+#print axioms boxProbExpect_succ_force_mean_eq
+#print axioms boxProbExpect_succ_second_virial_eq
+#print axioms boxProbExpect_succ_centredCube_mul_eq
+#print axioms boxProbExpect_succ_centredCube_mul_sq_le
+#print axioms firstCoord_fibre_centredCube_mul_sharpness_eq
+#print axioms firstCoord_kernel_stiffness_third_variation
+#print axioms firstCoord_kernel_cubic_eq_dial_response
+#print axioms blockKernelForce_id_single_zero
+#print axioms blockKernelForce_eq_fineForce_sub_fibreForce
+#print axioms firstCoord_kernelForce_mean_eq_fineForce_mean
+#print axioms hasDerivAt_firstCoord_fineForce_mean
+#print axioms firstCoord_boxMarginal_first_variation_eq_fineForce_mean

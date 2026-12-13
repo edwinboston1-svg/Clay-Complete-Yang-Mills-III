@@ -1,0 +1,47 @@
+'Aperanton.BallInteriorGaugeAndAnisotropicCubeSubGamma4D.unshiftSite4D' depends on axioms: [propext, Quot.sound]
+'Aperanton.BallInteriorGaugeAndAnisotropicCubeSubGamma4D.ballInteriorVertexPred' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BallInteriorGaugeAndAnisotropicCubeSubGamma4D.instDecidablePredBallInteriorVertex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BallInteriorGaugeAndAnisotropicCubeSubGamma4D.ballAxis0ForestPred' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BallInteriorGaugeAndAnisotropicCubeSubGamma4D.instDecidablePredBallAxis0Forest' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BallInteriorGaugeAndAnisotropicCubeSubGamma4D.ballInteriorForestGauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BallInteriorGaugeAndAnisotropicCubeSubGamma4D.patchNonForestBallLinks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BallInteriorGaugeAndAnisotropicCubeSubGamma4D.patchBallLinks_gaugeTransform_exterior_and_forest_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BallInteriorGaugeAndAnisotropicCubeSubGamma4D.expCubeSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BallInteriorGaugeAndAnisotropicCubeSubGamma4D.probHaar_leftMul_expCube_eq_cubeIterIntegral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BallInteriorGaugeAndAnisotropicCubeSubGamma4D.coordBlockSlice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BallInteriorGaugeAndAnisotropicCubeSubGamma4D.finPi_probHaar_leftMul_expCube_eq_cubeIterIntegral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BallInteriorGaugeAndAnisotropicCubeSubGamma4D.anisotropic_maurey_cube_mgf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BallInteriorGaugeAndAnisotropicCubeSubGamma4D.anisotropic_selfBounding_cube_subgamma_mgf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BallInteriorGaugeAndAnisotropicCubeSubGamma4D.subThreshold_dirichlet_ball_smallField_subgamma_mgf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BallInteriorGaugeAndAnisotropicCubeSubGamma4D.fixedOctave_pyr_subgamma_to_hoffB_weld' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

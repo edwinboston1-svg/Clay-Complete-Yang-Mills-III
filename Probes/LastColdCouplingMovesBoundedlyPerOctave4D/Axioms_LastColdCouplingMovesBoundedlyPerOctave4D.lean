@@ -1,0 +1,8 @@
+import Aperanton.LastColdCouplingMovesBoundedlyPerOctave4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.LastColdCouplingMovesBoundedlyPerOctave4D.octave_window_of_increments
+#print axioms Aperanton.LastColdCouplingMovesBoundedlyPerOctave4D.inv_octave_bounds
+#print axioms Aperanton.LastColdCouplingMovesBoundedlyPerOctave4D.eventually_increment_bounds_of_lastCold_matching
+#print axioms Aperanton.LastColdCouplingMovesBoundedlyPerOctave4D.lastCold_octave_window

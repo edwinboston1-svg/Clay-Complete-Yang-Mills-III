@@ -1,0 +1,35 @@
+'Aperanton.RoughStoppingDomainStrongMarkov4D.linkInUnitCube4D' depends on axioms: [propext, Quot.sound]
+'Aperanton.RoughStoppingDomainStrongMarkov4D.instDecidableLinkInUnitCube4D' depends on axioms: [propext, Quot.sound]
+'Aperanton.RoughStoppingDomainStrongMarkov4D.domIntLinkPred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RoughStoppingDomainStrongMarkov4D.instDecidableDomIntLinkPred' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughStoppingDomainStrongMarkov4D.patchDomLinks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RoughStoppingDomainStrongMarkov4D.domCondExpect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RoughStoppingDomainStrongMarkov4D.isRoughCube4D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RoughStoppingDomainStrongMarkov4D.roughOuterReach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RoughStoppingDomainStrongMarkov4D.roughOuterShell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RoughStoppingDomainStrongMarkov4D.roughStopDom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RoughStoppingDomainStrongMarkov4D.roughSpanGoodEvent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughStoppingDomainStrongMarkov4D.roughStopDom_stopping_and_shell_smallField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughStoppingDomainStrongMarkov4D.ymExpect4D_domCondExpect_tower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughStoppingDomainStrongMarkov4D.ymExpect4D_kPoint_stoppingDom_factorization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughStoppingDomainStrongMarkov4D.stopCondCentred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RoughStoppingDomainStrongMarkov4D.ymExpect4D_kPoint_stoppingDom_le_of_shell_subexp_mgf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughStoppingDomainStrongMarkov4D.faithful_hoffB_of_stoppingDom_subexp_mgf_and_spanTail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RoughStoppingDomainStrongMarkov4D.su2_stoppingDomain_vacuum_constField_and_roughRay_foils' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

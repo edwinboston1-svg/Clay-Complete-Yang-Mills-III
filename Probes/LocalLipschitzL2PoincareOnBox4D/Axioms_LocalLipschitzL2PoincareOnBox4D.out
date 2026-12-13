@@ -1,0 +1,17 @@
+'Aperanton.LocalLipschitzL2PoincareOnBox4D.sqrt_exp_mul_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LocalLipschitzL2PoincareOnBox4D.one_le_boxProbExpect_exp_of_mean_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalLipschitzL2PoincareOnBox4D.two_add_sq_le_boxProbExpect_exp_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalLipschitzL2PoincareOnBox4D.boxProbExpect_exp_sub_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalLipschitzL2PoincareOnBox4D.boxProbExpect_local_maurey_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalLipschitzL2PoincareOnBox4D.boxProbExpect_variance_le_of_local_lipschitz' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,22 @@
+'Aperanton.RegionConditionalExpectation4D.regionCondPartition_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionConditionalExpectation4D.continuous_regionCondExpect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionConditionalExpectation4D.abs_regionCondExpect_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionConditionalExpectation4D.regionCondExpect_congr_exterior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionConditionalExpectation4D.ymExpect4D_mul_regionCondExpect_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionConditionalExpectation4D.regionCondExpect_congr_closure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionConditionalExpectation4D.regionCondExpect_gaugeTransform4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

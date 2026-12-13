@@ -1,0 +1,872 @@
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Jet2.zero_c0' does not depend on any axioms
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Jet2.zero_c1' does not depend on any axioms
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Jet2.zero_c2' does not depend on any axioms
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Jet2.one_c0' does not depend on any axioms
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Jet2.one_c1' does not depend on any axioms
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Jet2.one_c2' does not depend on any axioms
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Jet2.add_c0' does not depend on any axioms
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Jet2.add_c1' does not depend on any axioms
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Jet2.add_c2' does not depend on any axioms
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Jet2.neg_c0' depends on axioms: [propext]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Jet2.neg_c1' depends on axioms: [propext]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Jet2.neg_c2' depends on axioms: [propext]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Jet2.mul_c0' does not depend on any axioms
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Jet2.mul_c1' does not depend on any axioms
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Jet2.mul_c2' does not depend on any axioms
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Jet2.map_c0' depends on axioms: [propext]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Jet2.map_c1' depends on axioms: [propext]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Jet2.map_c2' depends on axioms: [propext]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Jet2.map_mk' depends on axioms: [propext]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Jet2.map_C' depends on axioms: [propext]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Jet2.C_c0' does not depend on any axioms
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Jet2.C_c1' does not depend on any axioms
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Jet2.C_c2' does not depend on any axioms
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Jet2.C_mul' depends on axioms: [propext]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Jet2.sub_c0' depends on axioms: [propext]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Jet2.sub_c1' depends on axioms: [propext]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Jet2.sub_c2' depends on axioms: [propext]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Jet2.sum_c0' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Jet2.sum_c1' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Jet2.sum_c2' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Jet2.list_sum_c0' depends on axioms: [propext]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Jet2.list_sum_c1' depends on axioms: [propext]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Jet2.list_sum_c2' depends on axioms: [propext]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.termEntry_eq' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.nthD_tabFrom' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.tab2_eq' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.code_lt' depends on axioms: [propext]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.dirOf_code' depends on axioms: [propext]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.code_div' depends on axioms: [propext]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.opMat_apply' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.jet_cj_comm' depends on axioms: [propext]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.cos2_map' depends on axioms: [propext]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.jexp_map' depends on axioms: [propext]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.bdSign_map' depends on axioms: [propext]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.termEntry_map' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.opEntry_map' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.opMat_map' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.vecTerms_map' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.ghTerms_map' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.vecOp_map' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.ghOp_map' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.half_logDetJet2_jetMatrix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.oneLoop_logDet_difference_sub_half_logDetJet2_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.trace_map_ringHom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.trace_mul_self_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.logDetJet2_map_of_scaledInverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.blockLift_mul_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.trace_blockLift_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.mul_blockLift_eq_smul_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.numPlain_blockLift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.logDetJet2_map_of_blockScaledInverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.sum_logDetJet2_block' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.sum_logDetJet2_plain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Side4.Z8.zero_a' does not depend on any axioms
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Side4.Z8.zero_b' does not depend on any axioms
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Side4.Z8.zero_c' does not depend on any axioms
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Side4.Z8.zero_d' does not depend on any axioms
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Side4.Z8.one_a' does not depend on any axioms
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Side4.Z8.one_b' does not depend on any axioms
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Side4.Z8.one_c' does not depend on any axioms
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Side4.Z8.one_d' does not depend on any axioms
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Side4.Z8.add_a' does not depend on any axioms
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Side4.Z8.add_b' does not depend on any axioms
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Side4.Z8.add_c' does not depend on any axioms
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Side4.Z8.add_d' does not depend on any axioms
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Side4.Z8.neg_a' does not depend on any axioms
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Side4.Z8.neg_b' does not depend on any axioms
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Side4.Z8.neg_c' does not depend on any axioms
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Side4.Z8.neg_d' does not depend on any axioms
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Side4.Z8.mul_a' does not depend on any axioms
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Side4.Z8.mul_b' does not depend on any axioms
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Side4.Z8.mul_c' does not depend on any axioms
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Side4.Z8.mul_d' does not depend on any axioms
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Side4.Z8.natCast_a' does not depend on any axioms
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Side4.Z8.natCast_b' does not depend on any axioms
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Side4.Z8.natCast_c' does not depend on any axioms
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Side4.Z8.natCast_d' does not depend on any axioms
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Side4.zc_pow_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Side4.zc_pow_eight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Side4.zc_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Side4.zc_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Side4.conj_zc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Side4.phi_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Side4.phi_int' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Side4.conjZ8_apply' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Side4.zetaPow_eq' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Side4.phi_zeta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Side4.phi_phases_e' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Side4.compat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Side4.phi_c3584' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Side4.phi_c3584_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Side4.dT_mul_rT' depends on axioms: [propext]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Side4.gh_check' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Side4.vec_check_charged' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Side4.vec_check_neutral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Side4.ghNum_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Side4.neuNum_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Side4.vecNum_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.oneLoopVecSum_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.oneLoopGhSum_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.oneLoopNeuSum_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.oneLoopBackgroundShift_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.oneLoopBackgroundShift_four_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.oneLoopBackgroundShift_four_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.constHom_c0' depends on axioms: [propext]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.constHom_c1' depends on axioms: [propext]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.constHom_c2' depends on axioms: [propext]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.flipHom_c0' depends on axioms: [propext]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.flipHom_c1' depends on axioms: [propext]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.flipHom_c2' depends on axioms: [propext]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.eta_c0' does not depend on any axioms
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.eta_c1' does not depend on any axioms
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.eta_c2' does not depend on any axioms
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.eta_sq_sq' depends on axioms: [propext]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.eta_mul_eta_sq' depends on axioms: [propext]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.jetMatrix_decomp' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.det_c0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.det_one_add_eta_sq_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.det_one_add_eta_smul_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.det_jet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.jetLog1_det' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.jetLog2_det' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.map_map_c0' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.map_map_c1' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.det_map_ne_zero_of_scaledInverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.trace_inv_mul_map_of_scaledInverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.oneLoopVecSum_eq_sum_jetLog2_det' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.oneLoopGhSum_eq_sum_jetLog2_det' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.oneLoopNeuSum_eq_sum_jetLog2_det' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.oneLoopBackgroundShift_eq_detReading' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Side4.vec_det_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Side4.neu_det_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Side4.gh_det_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Side4.vec_first_charged' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Side4.vec_first_neutral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Side4.gh_first' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Side4.vec_det_c1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Side4.neu_det_c1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Side4.gh_det_c1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.oneLoopDetReading_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.mv_lt' does not depend on any axioms
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.coefAt_cons' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.sum_coefAt_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.sesq_expand' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.list_sum_finset_sum_comm' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.pair_opMat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Phases.Law.e_mul' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Phases.Law.e_two_mul_N' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Phases.Law.e_odd_mul_N' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Phases.Law.e_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Phases.Law.e_two_mul_mod' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Phases.Law.not_e_two_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Phases.Law.sum_e' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.list_range_sum_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Phases.Law.chi_mul' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Phases.Law.sum_chi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Phases.Law.sum_chi_cos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Phases.Law.sum_chi_cos_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Phases.Law.sum_sq_aux' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Phases.Law.sum_cos_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Phases.Law.sum_cos_cos_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Phases.Law.sum_cos_succ_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Phases.Law.cos2_real' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Phases.Law.bdSign_mul_e' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Phases.Law.evL_pw' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Phases.Law.pair_pw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Phases.Law.pair_pw_c0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Phases.Law.pair_pw_c1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Phases.Law.pair_pw_c2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.trace_diagonal_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.trace_diagonal_mul_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.trace_basis_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.trace_basis_mul_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.logDetJet2_of_eigenbasis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.scale_cancel_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.scale_cancel_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.cj_unitPol' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.sum_unitPol' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Phases.Law.sum_chi_fin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Phases.Law.planeUs_mul_planeU' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.planeUs_mul_mul_planeU_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Phases.Law.logDetJet2_opMat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.IsQuad.scalar' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.IsQuad.const' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.IsQuad.one' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.IsQuad.zero' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.IsQuad.add' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.IsQuad.neg' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.IsQuad.sub' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.IsQuad.mul' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.IsQuad.map_cj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.isLin_fst' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.isLin_snd' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.isLin_diff' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.isLin_zero' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.IsQuad.expJet' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.IsQuad.plaqWeight' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.IsQuad.spinWeight' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.symJ_cons' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.symJ_append' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.symK_cons' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.symK_append' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.IsQuad.sym_nil' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.IsQuad.sym_cons' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.IsQuad.sym_append' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.IsQuad.terms_nil' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.IsQuad.terms_cons' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.IsQuad.terms_append' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.IsQuad.terms_ite' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.stU1_isQuad' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.stU2_isQuad' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.stU3_isQuad' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.stU4_isQuad' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.stF12_isQuad' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.stF1_isQuad' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.stF2_isQuad' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.stF34_isQuad' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.stG_isQuad' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.spinTerms_isQuad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.vecTermsCore_isQuad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.vecTerms_isQuad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.ghTerms_isQuad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Phases.Law.vecTerms_feynman' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.ghTerms_feynman' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Phases.Law.vecOp_logDetJet2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Phases.Law.ghOp_logDetJet2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.complexPhases_law' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.complex_e_odd_ne_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.lamOf_complex_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.vecOp_logDetJet2_complex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.ghOp_logDetJet2_complex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.oneLoopBackgroundShift_eq_momentumShift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.oneLoopMomentumShift_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.det_ne_zero_of_eigenbasis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.trace_first_of_eigenbasis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Phases.Law.planeUs_mul_c0_mul_planeU' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Phases.Law.det_opMat_c0_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.succ_mod_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.vtx1_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Phases.Law.trace_first_opMat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.vecOp_det_c0_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.ghOp_det_c0_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.oneLoopBackgroundShift_eq_detReading_of_three_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.vecOp_det_c1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.ghOp_det_c1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.neutral_c1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.neutral_c2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.neutral_vtx1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.neutral_vtx0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.curl12_unitPol_zero' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.curl12_unitPol_one' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.curl12_unitPol_two' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.curl12_unitPol_three' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.neutral_momLog' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.khat_sum_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.momVec_neutral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.khat_reflect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.neuG_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.neuG_reflect_fst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.neuG_reflect_snd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.neuG_reflect_trd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.sum_range_two_mul_of_reflect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.sum_box_of_reflect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.list_sum_map_flatMap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.list_sum_map_filter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.weightedTriples_sum_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.weightedTriples_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.sum4_perm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.sum_neuTerm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.sum_neuG' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.oneLoopNeuSum_even' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.phat_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.phat_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.oneLoopBackgroundShift_eq_charged_add_neutral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.oneLoopNeutralPart_even' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.oneLoopBackgroundShift_even' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.oneLoopChargedPart_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Jet2.mul_recip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Jet2.isUnit_of_c0_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.jetLog2_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.jetLog1_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.det_fromBlocks_jet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.logDetJet2_fromBlocks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.jetLog1_det_fromBlocks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.logDetJet2_reindex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.logDetJet2_of_blocks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.momVec_eq_block_add_schur' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.momGh_eq_block_add_schur' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.vtx1_eq_dn_add_up' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.succ_mod_eq_ite' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.not_succ_succ' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.vtx1_mul_vtx1' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.sum_fin_ite_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.momLog_eq_neighbour' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.Phases.Law.e_odd_succ_mod' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.symK_congr_right' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.symK_congr_left' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.gh_c1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.gh_c1_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.gh_c2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.gh_c2_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.gh_vtx0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.gh_vtxUp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.gh_vtxDn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.gh_momLog' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.vec_c1_10' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.vec_c1_01' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.vec_c2_10' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.vec_c2_01' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.vec_c2_11' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.vec_trace_vtx0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.vec_vtxUp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.vec_vtxDn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.vec_trace_up_dn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.vec_momLog' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.complexPhases_imLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.complex_e_add_cj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.complex_khat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.complex_e_sub_cj_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.complex_p2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.complex_lamOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.lamOf_succ_mod' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.complex_chTad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.chXi_real_aux' depends on axioms: [propext]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.complex_chXi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.complex_chBub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.momVec_charged' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.momGh_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.cs_reflect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.p2R_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.lamR_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.vecR_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.ghR_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.vecR_reflect_fst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.vecR_reflect_snd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.vecR_reflect_trd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.ghR_reflect_fst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.ghR_reflect_snd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.ghR_reflect_trd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.weightedTriples_sum_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.oneLoopVecSum_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.oneLoopGhSum_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.oneLoopChargedPart_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.cs_odd_lt_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.lamR_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.cs_add_two_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.lamR_add_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.sum_range_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.cs_diff_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.sum_inv_lamR_mul_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.sum4_swap_outer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.sum_charged_eq_ward_add_red' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.oneLoopChargedPart_ward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.sn_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.sn_add_two_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.two_sn_mul_sn_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.cs_pred_add_cs_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.inv_lamR_mul_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.xiPrev_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.xiPrev_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.chXiR_add_xiPrev' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.sum_red_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.redSum_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.p2R_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.oneLoopChargedPart_eq_six_terms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.sum_phase_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.sum_ward_complex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.ward_term_re' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.rhoOf_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.wardRho_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.ward_inner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.wardSum_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

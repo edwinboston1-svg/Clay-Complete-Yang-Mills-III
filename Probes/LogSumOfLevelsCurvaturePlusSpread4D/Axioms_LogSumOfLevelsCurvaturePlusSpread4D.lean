@@ -1,0 +1,13 @@
+import Aperanton.LogSumOfLevelsCurvaturePlusSpread4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.LogSumOfLevelsCurvaturePlusSpread4D.levelSum_pos
+#print axioms Aperanton.LogSumOfLevelsCurvaturePlusSpread4D.hasDerivAt_levelSum
+#print axioms Aperanton.LogSumOfLevelsCurvaturePlusSpread4D.hasDerivAt_slopeSum
+#print axioms Aperanton.LogSumOfLevelsCurvaturePlusSpread4D.hasDerivAt_log_levelSum
+#print axioms Aperanton.LogSumOfLevelsCurvaturePlusSpread4D.hasDerivAt_meanSlope
+#print axioms Aperanton.LogSumOfLevelsCurvaturePlusSpread4D.curvature_plus_spread
+#print axioms Aperanton.LogSumOfLevelsCurvaturePlusSpread4D.spread_nonneg
+#print axioms Aperanton.LogSumOfLevelsCurvaturePlusSpread4D.concaveOn_log_levelSum
+#print axioms Aperanton.LogSumOfLevelsCurvaturePlusSpread4D.monotone_levelSum

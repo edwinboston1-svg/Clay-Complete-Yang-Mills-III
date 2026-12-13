@@ -1,0 +1,27 @@
+import Aperanton.BoxMeanResponseAndGaussianKernelStiffnessSandwich4D
+
+open Aperanton.BoxMeanResponseAndGaussianKernelStiffnessSandwich4D
+
+#print axioms continuous_param_slice
+#print axioms hasDerivAt_boxIterIntegral_param_of_continuous
+#print axioms hasDerivAt_boxPartition_of_continuous
+#print axioms hasDerivAt_boxProbExpect_observable
+#print axioms hasDerivAt_boxMarginalNegLog_of_continuous
+#print axioms hasDerivAt_boxProbExpect_potentialDeriv
+#print axioms boxMarginal_second_variation_sandwich
+#print axioms kernelLine_sum_expand
+#print axioms kernelLinePotential_expand
+#print axioms kernelLineForce_expand
+#print axioms hasDerivAt_kernelLinePotential
+#print axioms hasDerivAt_kernelLineForce
+#print axioms continuous_kernelLinePotential
+#print axioms continuous_kernelLineForce
+#print axioms kernelLinePotential_midpoint
+#print axioms kernelLineForce_lipschitz
+#print axioms kernelLine_boxMarginal_first_variation
+#print axioms kernelLine_boxMarginal_stiffness_sandwich
+#print axioms continuous_quadraticFineWeight
+#print axioms quadraticFineWeight_midpoint
+#print axioms kernelLinePotential_quadratic_eq_gaussianTwoBlock
+#print axioms gaussianTwoBlock_line_stiffness_sandwich
+#print axioms hasDerivAt_boxVariance_param

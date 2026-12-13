@@ -1,0 +1,75 @@
+'Aperanton.IdentityCoverFullLayer3BWeldAndWeibullGram4D.HasPolyBoundedRenormMultipliers4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverFullLayer3BWeldAndWeibullGram4D.idcRawField_subExp_of_polyBoundedMultipliers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverFullLayer3BWeldAndWeibullGram4D.annulusCondCentred_abs_le_two_mul_supNorm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverFullLayer3BWeldAndWeibullGram4D.idc_weibull_origin_and_joint_of_uniform_supBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverFullLayer3BWeldAndWeibullGram4D.intrinsicAnnulusWeibullVar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverFullLayer3BWeldAndWeibullGram4D.idc_weibull_origin_and_joint_of_intrinsic_collar_mgf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverFullLayer3BWeldAndWeibullGram4D.sun_identityCover_carrier_and_refusals' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverFullLayer3BWeldAndWeibullGram4D.sun_even_torus_cellRefl0_reflection_positivity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverFullLayer3BWeldAndWeibullGram4D.strictly_diag_dominant_gram_of_diag_floor_and_offDiag_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverFullLayer3BWeldAndWeibullGram4D.dim_filtration_of_diag_floor_and_offDiag_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverFullLayer3BWeldAndWeibullGram4D.sunPrimaryThreeObs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverFullLayer3BWeldAndWeibullGram4D.sun_allCoupling_threeSector_strict_gram_dominance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverFullLayer3BWeldAndWeibullGram4D.IsPrimary18Channel4D' does not depend on any axioms
+'Aperanton.IdentityCoverFullLayer3BWeldAndWeibullGram4D.AllPrimary18Tuple4D' does not depend on any axioms
+'Aperanton.IdentityCoverFullLayer3BWeldAndWeibullGram4D.hrefl_sc_asymp_primary18_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverFullLayer3BWeldAndWeibullGram4D.Layer3BIdentityCoverUnifiedClusterFreeHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverFullLayer3BWeldAndWeibullGram4D.Layer3BIdentityCoverUnifiedClusterFreeAtLatticeLimitHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverFullLayer3BWeldAndWeibullGram4D.clusterFree_of_unifiedClusterFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverFullLayer3BWeldAndWeibullGram4D.layer3BAtLatticeLimit_of_unifiedClusterFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverFullLayer3BWeldAndWeibullGram4D.j2_fourLayer_clayComplete4D_of_simplyConnected_unifiedClusterFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverFullLayer3BWeldAndWeibullGram4D.Layer3BIdentityCoverUnifiedMinimalHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverFullLayer3BWeldAndWeibullGram4D.Layer3BIdentityCoverUnifiedMinimalAtLatticeLimitHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverFullLayer3BWeldAndWeibullGram4D.specSO4Reduced_of_unifiedMinimal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverFullLayer3BWeldAndWeibullGram4D.clayComplete4D_of_simplyConnected_unifiedMinimal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverFullLayer3BWeldAndWeibullGram4D.sun_clayComplete4D_of_unifiedMinimal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverFullLayer3BWeldAndWeibullGram4D.su3_clayComplete4D_of_unifiedMinimal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

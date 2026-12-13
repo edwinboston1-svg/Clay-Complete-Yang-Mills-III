@@ -1,0 +1,32 @@
+'Aperanton.PureUVCurvedFibreBakryEmeryAndWeibull4D.kappaPureUVBE' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PureUVCurvedFibreBakryEmeryAndWeibull4D.kappaPureUVBE_pos_and_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PureUVCurvedFibreBakryEmeryAndWeibull4D.sharp_nonTree_curved_haar_bakryEmery_coercive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PureUVCurvedFibreBakryEmeryAndWeibull4D.su2RotZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PureUVCurvedFibreBakryEmeryAndWeibull4D.su2AntipodeLinkCurve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PureUVCurvedFibreBakryEmeryAndWeibull4D.su2_antipode_plaq_neg_curvature_foil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PureUVCurvedFibreBakryEmeryAndWeibull4D.anderson_1d_truncated_gaussian_mgf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PureUVCurvedFibreBakryEmeryAndWeibull4D.truncated_cube_anderson_subgaussian_mgf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PureUVCurvedFibreBakryEmeryAndWeibull4D.asymmetric_interval_violates_subgaussian_mgf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PureUVCurvedFibreBakryEmeryAndWeibull4D.pureUV_curvedNonTree_weibull_joint_moment_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PureUVCurvedFibreBakryEmeryAndWeibull4D.pureUV_gd2_peierls_kpThreshold_204' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

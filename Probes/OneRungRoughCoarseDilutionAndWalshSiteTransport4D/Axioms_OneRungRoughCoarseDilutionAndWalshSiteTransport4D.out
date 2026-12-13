@@ -1,0 +1,60 @@
+'Aperanton.OneRungRoughCoarseDilutionAndWalshSiteTransport4D.su2_minusOne_quarterAngle_fourSquares_deficit_lt_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungRoughCoarseDilutionAndWalshSiteTransport4D.blockFineDeficitSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungRoughCoarseDilutionAndWalshSiteTransport4D.coarseCollar1DeficitSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungRoughCoarseDilutionAndWalshSiteTransport4D.plaqTouchesBlockSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungRoughCoarseDilutionAndWalshSiteTransport4D.canonicalFineField_plaqTouchesBlock_deficitSum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungRoughCoarseDilutionAndWalshSiteTransport4D.oneRung_roughCoarse_dilution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungRoughCoarseDilutionAndWalshSiteTransport4D.multiRung_roughCoarse_dilution_to_threshold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungRoughCoarseDilutionAndWalshSiteTransport4D.walshBit' depends on axioms: [propext]
+'Aperanton.OneRungRoughCoarseDilutionAndWalshSiteTransport4D.walshCoordNat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungRoughCoarseDilutionAndWalshSiteTransport4D.walshSite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungRoughCoarseDilutionAndWalshSiteTransport4D.blockSignChar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungRoughCoarseDilutionAndWalshSiteTransport4D.walshBit_signChar_sum_le_eight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungRoughCoarseDilutionAndWalshSiteTransport4D.abel_summation_walsh_invBeta_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungRoughCoarseDilutionAndWalshSiteTransport4D.alignedZeroSite_signChar_sum_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungRoughCoarseDilutionAndWalshSiteTransport4D.twoLevelWalshBit' depends on axioms: [propext]
+'Aperanton.OneRungRoughCoarseDilutionAndWalshSiteTransport4D.twoLevelPairSignChar_sum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungRoughCoarseDilutionAndWalshSiteTransport4D.anySite_multiRung_pyramid_origin_annulusCondCentred_mgf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungRoughCoarseDilutionAndWalshSiteTransport4D.WalshRungTermsUVWindowHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungRoughCoarseDilutionAndWalshSiteTransport4D.WalshRungTermsAlongReadSchedulesHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungRoughCoarseDilutionAndWalshSiteTransport4D.clayCompleteFourStructures_of_walshRungTerms_and_named_statements' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungRoughCoarseDilutionAndWalshSiteTransport4D.clayComplete4D_of_endpointBounds_oneColdBox_walshRungTerms_and_named_statements' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

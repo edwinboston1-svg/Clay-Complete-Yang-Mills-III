@@ -1,0 +1,22 @@
+'Aperanton.CrossingFormsPrimitiveLayer3BCorrelatorClayWeld4D.latticeLimitTarget_of_primitive_or_spectralAtLatticeLimit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CrossingFormsPrimitiveLayer3BCorrelatorClayWeld4D.clayCompleteCorrelator_of_unboundedCold_farGeometry_twoLoop_and_primitive_or_spectral_layer3B' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CrossingFormsPrimitiveLayer3BCorrelatorClayWeld4D.clayCompleteCorrelator_of_profileStep_farGeometry_twoLoop_and_primitive_or_spectral_layer3B' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CrossingFormsPrimitiveLayer3BCorrelatorClayWeld4D.clayCompleteCorrelator_of_windowRecords_farGeometry_twoLoop_and_primitive_or_spectral_layer3B' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CrossingFormsPrimitiveLayer3BCorrelatorClayWeld4D.clayCompleteCorrelator_of_traceShift_farGeometry_twoLoop_and_primitive_or_spectral_layer3B' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CrossingFormsPrimitiveLayer3BCorrelatorClayWeld4D.clayCompleteCorrelator_of_defectStep_farGeometry_twoLoop_and_primitive_or_spectral_layer3B' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CrossingFormsPrimitiveLayer3BCorrelatorClayWeld4D.primitive_or_spectral_of_kernel_or_spectralAtLatticeLimit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

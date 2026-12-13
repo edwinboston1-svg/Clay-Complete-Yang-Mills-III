@@ -1,0 +1,11 @@
+import Aperanton.FinishLineFourStructuresFromStatementsAlongReadSchedules4D
+
+open Aperanton.FinishLineFourStructuresFromStatementsAlongReadSchedules4D
+
+#print axioms not_condPlanarSquareBox_at_every_divergent_schedule
+#print axioms not_logSubgridTwoLoopCoarse_at_every_divergent_schedule
+#print axioms ColdReadSchedule
+#print axioms coldReadSchedule_of_cold_twoLoop
+#print axioms coldReadSchedule_lastCold
+#print axioms coldReadSchedule_cold_dyadic_boxes
+#print axioms clayComplete4D_of_uvSandwich_and_named_statements_along_read_schedules

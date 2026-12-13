@@ -1,0 +1,121 @@
+'Aperanton.LocalBlockRegionCondChartConvexityAndTrajPyramidBridge4D.towerToTrajHomeomorph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalBlockRegionCondChartConvexityAndTrajPyramidBridge4D.measurePreserving_towerToTrajHomeomorph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalBlockRegionCondChartConvexityAndTrajPyramidBridge4D.towerToTrajHomeomorph_bot_top_and_boltzmann_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalBlockRegionCondChartConvexityAndTrajPyramidBridge4D.iterTowerExpect4D_eq_coarse_iterTrajExpect_and_pyrCondExpect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalBlockRegionCondChartConvexityAndTrajPyramidBridge4D.fineBlock4D' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.LocalBlockRegionCondChartConvexityAndTrajPyramidBridge4D.fineBlock4D_blockSite4D' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.LocalBlockRegionCondChartConvexityAndTrajPyramidBridge4D.fineBlock4D_eq_halfSite4D' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.LocalBlockRegionCondChartConvexityAndTrajPyramidBridge4D.regCollarBlocks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalBlockRegionCondChartConvexityAndTrajPyramidBridge4D.subset_regCollarBlocks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalBlockRegionCondChartConvexityAndTrajPyramidBridge4D.regActiveCoarseLinks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalBlockRegionCondChartConvexityAndTrajPyramidBridge4D.NonTreeIn4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalBlockRegionCondChartConvexityAndTrajPyramidBridge4D.NonTreeOut4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalBlockRegionCondChartConvexityAndTrajPyramidBridge4D.nonTreeInHaar4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalBlockRegionCondChartConvexityAndTrajPyramidBridge4D.nonTreeOutHaar4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalBlockRegionCondChartConvexityAndTrajPyramidBridge4D.patchNonTree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalBlockRegionCondChartConvexityAndTrajPyramidBridge4D.regBlockFibreDim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalBlockRegionCondChartConvexityAndTrajPyramidBridge4D.card_nonTreeIn4D_eq_fortyNine_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalBlockRegionCondChartConvexityAndTrajPyramidBridge4D.regNonTreeIndexEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalBlockRegionCondChartConvexityAndTrajPyramidBridge4D.embedRegChartVec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalBlockRegionCondChartConvexityAndTrajPyramidBridge4D.coordBlockSlice_embedRegChartVec_in' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalBlockRegionCondChartConvexityAndTrajPyramidBridge4D.coordBlockSlice_embedRegChartVec_out' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalBlockRegionCondChartConvexityAndTrajPyramidBridge4D.embedRegChartVec_laws' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalBlockRegionCondChartConvexityAndTrajPyramidBridge4D.regNonTreeChartEvent4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalBlockRegionCondChartConvexityAndTrajPyramidBridge4D.regStapledChartNegLogDensity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalBlockRegionCondChartConvexityAndTrajPyramidBridge4D.regNonTreeChartEvent4D_univ_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalBlockRegionCondChartConvexityAndTrajPyramidBridge4D.condFluctExpect_regChartEvent_eq_nonTreeOut_boxProbExpect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalBlockRegionCondChartConvexityAndTrajPyramidBridge4D.regStapledChartNegLogDensity_collar_midpoint_strong_convex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalBlockRegionCondChartConvexityAndTrajPyramidBridge4D.regStapledChartNegLogDensity_empty_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalBlockRegionCondChartConvexityAndTrajPyramidBridge4D.regCondDipoleCenter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalBlockRegionCondChartConvexityAndTrajPyramidBridge4D.continuous_regCondDipoleCenter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalBlockRegionCondChartConvexityAndTrajPyramidBridge4D.condFluctExpect_regChartEvent_plaqDipole_subgaussian_mgf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalBlockRegionCondChartConvexityAndTrajPyramidBridge4D.cellBadStepEvent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalBlockRegionCondChartConvexityAndTrajPyramidBridge4D.measurableSet_cellBadStepEvent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalBlockRegionCondChartConvexityAndTrajPyramidBridge4D.perCell_badStepEvent_prob_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalBlockRegionCondChartConvexityAndTrajPyramidBridge4D.regExteriorCollarSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalBlockRegionCondChartConvexityAndTrajPyramidBridge4D.regPatchedCollarEvent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalBlockRegionCondChartConvexityAndTrajPyramidBridge4D.polymerBufferComplement_satisfies_collar_hyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalBlockRegionCondChartConvexityAndTrajPyramidBridge4D.measurableSet_regExteriorCollarSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalBlockRegionCondChartConvexityAndTrajPyramidBridge4D.measurableSet_regPatchedCollarEvent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalBlockRegionCondChartConvexityAndTrajPyramidBridge4D.iterTowerExpect4D_localCollarGoodEvent_compl_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalBlockRegionCondChartConvexityAndTrajPyramidBridge4D.iterTowerExpect4D_fullMeasure_localCollar_dipole_mgf_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

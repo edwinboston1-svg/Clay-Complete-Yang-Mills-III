@@ -1,0 +1,46 @@
+'Aperanton.IdentityCoverLatticeWardAnomalyAndShortDistDischarge4D.latWardCloverDefect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverLatticeWardAnomalyAndShortDistDischarge4D.latRenormSymDivStress_iso_aniso_trace_decomp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverLatticeWardAnomalyAndShortDistDischarge4D.latRenormSymDivStress_schwinger_contact_and_offDiag_clover_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverLatticeWardAnomalyAndShortDistDischarge4D.ward_symDiv_of_cloverDefect_origin_L2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverLatticeWardAnomalyAndShortDistDischarge4D.movingOctaveBetaLogConst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverLatticeWardAnomalyAndShortDistDischarge4D.movingOctave_powerLog_scaling_and_beta_poly_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverLatticeWardAnomalyAndShortDistDischarge4D.shortDist_twoPoint_and_wilsonC_of_fixedOctave_smallField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverLatticeWardAnomalyAndShortDistDischarge4D.symMidpointPairExpect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverLatticeWardAnomalyAndShortDistDischarge4D.symMidpoint_diag_exact_even_and_oddTaylor_ope_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverLatticeWardAnomalyAndShortDistDischarge4D.Layer3BIdentityCoverAnomalyAndOPEKernelHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverLatticeWardAnomalyAndShortDistDischarge4D.Layer3BIdentityCoverAnomalyAndOPEKernelAtLatticeLimitHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverLatticeWardAnomalyAndShortDistDischarge4D.shellWardOPEKernel_of_anomalyAndOPEKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverLatticeWardAnomalyAndShortDistDischarge4D.anomalyAndOPEKernelAtLatticeLimit_imp_shellWardOPEKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverLatticeWardAnomalyAndShortDistDischarge4D.spanningCutSet_clayComplete4D_of_simplyConnected_anomalyAndOPEKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverLatticeWardAnomalyAndShortDistDischarge4D.su2_and_su3_ward_clover_and_shortDist_concrete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

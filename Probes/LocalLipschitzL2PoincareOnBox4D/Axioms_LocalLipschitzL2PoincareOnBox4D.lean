@@ -1,0 +1,10 @@
+import Aperanton.LocalLipschitzL2PoincareOnBox4D
+
+open Aperanton.LocalLipschitzL2PoincareOnBox4D
+
+#print axioms sqrt_exp_mul_exp
+#print axioms one_le_boxProbExpect_exp_of_mean_zero
+#print axioms two_add_sq_le_boxProbExpect_exp_add
+#print axioms boxProbExpect_exp_sub_ge
+#print axioms boxProbExpect_local_maurey_product
+#print axioms boxProbExpect_variance_le_of_local_lipschitz

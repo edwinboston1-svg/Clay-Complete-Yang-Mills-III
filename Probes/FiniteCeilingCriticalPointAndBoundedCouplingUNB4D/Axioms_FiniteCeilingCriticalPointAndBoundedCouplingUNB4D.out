@@ -1,0 +1,22 @@
+'Aperanton.FiniteCeilingCriticalPointAndBoundedCouplingUNB4D.sublevel_le_lastColdOf_double' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteCeilingCriticalPointAndBoundedCouplingUNB4D.one_div_seventy_five_le_at_lastColdOf_double' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteCeilingCriticalPointAndBoundedCouplingUNB4D.lastColdOf_lt_double' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteCeilingCriticalPointAndBoundedCouplingUNB4D.exists_sublevel_slope_gt_inv_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteCeilingCriticalPointAndBoundedCouplingUNB4D.sharp_critical_coupling_of_not_unboundedCold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteCeilingCriticalPointAndBoundedCouplingUNB4D.unboundedCold_iff_compact_ceiling_divergent_slopes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteCeilingCriticalPointAndBoundedCouplingUNB4D.unboundedCold_of_continuous_envelope_linear_slopes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

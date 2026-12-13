@@ -1,0 +1,13 @@
+import Aperanton.OneRungMarkovStepAndKernelRatioContraction4D
+
+open Aperanton.OneRungMarkovStepAndKernelRatioContraction4D
+
+#print axioms iterTrajBoltzmann_patch_levelAbove_factor
+#print axioms levelBlock_finest_eq
+#print axioms levelBlock_eq_of_levelConfig_eq
+#print axioms levelBlock_oscLe_of_kernel_ratio
+#print axioms stapledBlockKer_ratio_ge
+#print axioms levelBlock_oscLe_of_sharpness
+#print axioms levelBlock_finset_sum
+#print axioms levelBlock_oscLe_sum_children_of_kernel_ratio
+#print axioms softRung_of_small_sharpness

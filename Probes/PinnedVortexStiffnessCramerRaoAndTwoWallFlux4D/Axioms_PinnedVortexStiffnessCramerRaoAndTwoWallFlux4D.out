@@ -1,0 +1,61 @@
+'Aperanton.PinnedVortexStiffnessCramerRaoAndTwoWallFlux4D.pathPartition4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedVortexStiffnessCramerRaoAndTwoWallFlux4D.pathExpect4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedVortexStiffnessCramerRaoAndTwoWallFlux4D.pathPartition4D_and_expect_at_wilson' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedVortexStiffnessCramerRaoAndTwoWallFlux4D.pinned_mean_current_integral_bound_54_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedVortexStiffnessCramerRaoAndTwoWallFlux4D.wilson_stiffness_contact_minus_var_and_cramerRao_50_10_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedVortexStiffnessCramerRaoAndTwoWallFlux4D.ymExpect4D_conjLinkConfig_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedVortexStiffnessCramerRaoAndTwoWallFlux4D.su2JSwap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedVortexStiffnessCramerRaoAndTwoWallFlux4D.su2NonAbelianCommObs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedVortexStiffnessCramerRaoAndTwoWallFlux4D.su2_nonAbelianCommObs_mean_zero_and_abelian_foil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedVortexStiffnessCramerRaoAndTwoWallFlux4D.halfIntWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedVortexStiffnessCramerRaoAndTwoWallFlux4D.posIntWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedVortexStiffnessCramerRaoAndTwoWallFlux4D.casimirStiffness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedVortexStiffnessCramerRaoAndTwoWallFlux4D.centerTwistCharRatio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedVortexStiffnessCramerRaoAndTwoWallFlux4D.su2_spin_stiffness_sharp_52_2_and_so3_foil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedVortexStiffnessCramerRaoAndTwoWallFlux4D.twoWallSectorMatrix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedVortexStiffnessCramerRaoAndTwoWallFlux4D.twoWall_slab_sector_pow_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedVortexStiffnessCramerRaoAndTwoWallFlux4D.HasTwoWallSlabFactorization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedVortexStiffnessCramerRaoAndTwoWallFlux4D.twoWall_lattice_fluxSum_pow_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedVortexStiffnessCramerRaoAndTwoWallFlux4D.tendsto_fluxSum_zero_of_twoWall_slabs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedVortexStiffnessCramerRaoAndTwoWallFlux4D.su2_twoWall_twelveSlabs_unboundedCold_of_neutralCold160' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

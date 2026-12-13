@@ -1,0 +1,6 @@
+import Aperanton.ColdCubeWindowCluster4D
+
+#print axioms Aperanton.ColdCubeWindowCluster4D.ymExpect4D_window_eq_meanFn
+#print axioms Aperanton.ColdCubeWindowCluster4D.ymExpect4D_window_pair_eq_pairFn
+#print axioms Aperanton.ColdCubeWindowCluster4D.coldCube_twoSliceFn_variance_cluster
+#print axioms Aperanton.ColdCubeWindowCluster4D.coldCube_window_variance_cluster

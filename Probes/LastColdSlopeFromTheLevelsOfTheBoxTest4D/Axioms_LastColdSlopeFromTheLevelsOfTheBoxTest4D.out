@@ -1,0 +1,10 @@
+'Aperanton.LastColdSlopeFromTheLevelsOfTheBoxTest4D.curvature_beats_spread_of_band' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LastColdSlopeFromTheLevelsOfTheBoxTest4D.concaveOn_log_of_levels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LastColdSlopeFromTheLevelsOfTheBoxTest4D.clayComplete4D_of_lastCold_twoLadder_matching_levels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,14 @@
+'Aperanton.MultiChannelMeshContraction4D.exists_mcChain_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiChannelMeshContraction4D.mc_meshContraction_of_cold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiChannelMeshContraction4D.growth_of_subExp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.MultiChannelMeshContraction4D.growth_of_subExp_twoLoop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiChannelMeshContraction4D.mc_meshContraction_twoLoop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

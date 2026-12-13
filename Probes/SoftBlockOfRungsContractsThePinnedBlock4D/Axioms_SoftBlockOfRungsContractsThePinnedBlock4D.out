@@ -1,0 +1,85 @@
+'Aperanton.SoftBlockOfRungsContractsThePinnedBlock4D.linkFactor_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SoftBlockOfRungsContractsThePinnedBlock4D.iterTrajBoltzmann_eq_bot_low_up' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SoftBlockOfRungsContractsThePinnedBlock4D.iterTrajBoltzmann_patch_low_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SoftBlockOfRungsContractsThePinnedBlock4D.card_filter_fineBlock_pair_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SoftBlockOfRungsContractsThePinnedBlock4D.card_filter_link_reading_block_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SoftBlockOfRungsContractsThePinnedBlock4D.card_lowPlaq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SoftBlockOfRungsContractsThePinnedBlock4D.card_readers_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SoftBlockOfRungsContractsThePinnedBlock4D.lowWeight_factorWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SoftBlockOfRungsContractsThePinnedBlock4D.card_lowPlaqFamily_containing_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SoftBlockOfRungsContractsThePinnedBlock4D.rangeOne_lowPlaqFamily' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SoftBlockOfRungsContractsThePinnedBlock4D.lowTilt_update_of_not_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SoftBlockOfRungsContractsThePinnedBlock4D.softAlpha_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SoftBlockOfRungsContractsThePinnedBlock4D.softAlpha_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SoftBlockOfRungsContractsThePinnedBlock4D.lowLik_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SoftBlockOfRungsContractsThePinnedBlock4D.lowLik_flat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SoftBlockOfRungsContractsThePinnedBlock4D.iterTrajBoltzmann_eq_mul_botRatio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SoftBlockOfRungsContractsThePinnedBlock4D.lowRho_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SoftBlockOfRungsContractsThePinnedBlock4D.lowRho_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SoftBlockOfRungsContractsThePinnedBlock4D.lowRho_flat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SoftBlockOfRungsContractsThePinnedBlock4D.softBlock_pinnedBlock_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SoftBlockOfRungsContractsThePinnedBlock4D.levelBlock_zero_oscLe_of_softBlock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SoftBlockOfRungsContractsThePinnedBlock4D.softBlock_cells_oscLe' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SoftBlockOfRungsContractsThePinnedBlock4D.levelBlock_oscLe_of_rungs_above' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SoftBlockOfRungsContractsThePinnedBlock4D.prod_Ico_two_regimes_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SoftBlockOfRungsContractsThePinnedBlock4D.levelBlock_oscLe_of_softBlock_and_stiff_rungs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SoftBlockOfRungsContractsThePinnedBlock4D.baseCellsOsc_of_softBlockRungs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SoftBlockOfRungsContractsThePinnedBlock4D.baseCellsOsc_of_threeRegimeRungs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SoftBlockOfRungsContractsThePinnedBlock4D.unboundedCold_of_baseCells_osc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

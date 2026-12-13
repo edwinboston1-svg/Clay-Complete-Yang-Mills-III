@@ -1,0 +1,12 @@
+'Aperanton.SlabTwoSliceReduction4D.slab_plaqReads_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SlabTwoSliceReduction4D.continuous_slabTwoSliceFn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SlabTwoSliceReduction4D.abs_slabTwoSliceFn_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SlabTwoSliceReduction4D.regionCondExpect_eq_slabTwoSliceFn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlabTwoSliceReduction4D.slabTwoSliceFn_gauge_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SlabTwoSliceReduction4D.slabTwoSliceFn_gauge_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlabTwoSliceReduction4D.ymExpect4D_mul_slab_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

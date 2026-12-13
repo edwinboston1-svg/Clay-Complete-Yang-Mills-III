@@ -1,0 +1,25 @@
+'Aperanton.WeibullJointMGFAndCrossoverLipschitz4D.pow_le_self_pow_mul_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeibullJointMGFAndCrossoverLipschitz4D.prod_pow_le_prod_self_pow_mul_exp_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeibullJointMGFAndCrossoverLipschitz4D.joint_weibull_mgf_product_moment_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeibullJointMGFAndCrossoverLipschitz4D.higherPower_linearMGF_exponent_unbounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeibullJointMGFAndCrossoverLipschitz4D.stein_bel_cauchySchwarz_stiffness_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeibullJointMGFAndCrossoverLipschitz4D.dchb_uv_stiffness_drop_of_gd2_quadDeficit_and_chebBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeibullJointMGFAndCrossoverLipschitz4D.uniform_step_drop_of_uv_and_lipschitzGrid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeibullJointMGFAndCrossoverLipschitz4D.unboundedCold_crossing_of_uvStep_and_lipschitzGrid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

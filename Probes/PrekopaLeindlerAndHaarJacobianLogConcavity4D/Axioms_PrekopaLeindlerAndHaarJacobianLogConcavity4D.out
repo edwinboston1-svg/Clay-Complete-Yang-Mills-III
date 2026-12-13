@@ -1,0 +1,38 @@
+'Aperanton.PrekopaLeindlerAndHaarJacobianLogConcavity4D.clampIcc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PrekopaLeindlerAndHaarJacobianLogConcavity4D.prekopa_leindler_interval_pos_midpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PrekopaLeindlerAndHaarJacobianLogConcavity4D.boxIterIntegral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PrekopaLeindlerAndHaarJacobianLogConcavity4D.prekopa_leindler_box_pos_midpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PrekopaLeindlerAndHaarJacobianLogConcavity4D.boxProbExpect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PrekopaLeindlerAndHaarJacobianLogConcavity4D.maurey_box_strong_midpoint_convex_subgaussian_mgf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PrekopaLeindlerAndHaarJacobianLogConcavity4D.su2NegLogSinc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PrekopaLeindlerAndHaarJacobianLogConcavity4D.su2NegLogSinc_strictMono_and_midpoint_convex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PrekopaLeindlerAndHaarJacobianLogConcavity4D.euclidNorm3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PrekopaLeindlerAndHaarJacobianLogConcavity4D.su2HaarNegLogJac_midpoint_convex_alcove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PrekopaLeindlerAndHaarJacobianLogConcavity4D.hypercube4AxialPlaqCount' depends on axioms: [propext]
+'Aperanton.PrekopaLeindlerAndHaarJacobianLogConcavity4D.hypercube4_axialTree_depth_le_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PrekopaLeindlerAndHaarJacobianLogConcavity4D.unitary_three_plaq_prod_frob_sq_le_36' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

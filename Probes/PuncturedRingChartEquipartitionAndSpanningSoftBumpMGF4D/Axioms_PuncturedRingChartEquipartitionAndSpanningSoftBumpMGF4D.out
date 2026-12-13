@@ -1,0 +1,43 @@
+'Aperanton.PuncturedRingChartEquipartitionAndSpanningSoftBumpMGF4D.prsbSiteRoughRamp4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PuncturedRingChartEquipartitionAndSpanningSoftBumpMGF4D.prsbBottleneckReachDP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PuncturedRingChartEquipartitionAndSpanningSoftBumpMGF4D.prsbBottleneckSpanBump4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PuncturedRingChartEquipartitionAndSpanningSoftBumpMGF4D.prsbBottleneckSpanBump4D_congr_outside_radius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PuncturedRingChartEquipartitionAndSpanningSoftBumpMGF4D.prsbBottleneckSpanBump4D_laws_and_one_on_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PuncturedRingChartEquipartitionAndSpanningSoftBumpMGF4D.ballCondExpect_one_sub_prsbBottleneck_eq_zero_on_spanningCutSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PuncturedRingChartEquipartitionAndSpanningSoftBumpMGF4D.spanningCutSet_outer_subset_softGoodExterior_prsbBottleneck' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PuncturedRingChartEquipartitionAndSpanningSoftBumpMGF4D.uvWindowGoodEvent_of_root892_pyramid_and_named_statements' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PuncturedRingChartEquipartitionAndSpanningSoftBumpMGF4D.clayCompleteCorrelator_of_root892_pyramid_and_named_statements' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PuncturedRingChartEquipartitionAndSpanningSoftBumpMGF4D.uvWindow_pyramid_height_le_sub_octave' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PuncturedRingChartEquipartitionAndSpanningSoftBumpMGF4D.chartBox_coord_mean_and_secondMoment_le_of_almostEven' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PuncturedRingChartEquipartitionAndSpanningSoftBumpMGF4D.chartBox_curvedRef_perLink_pairDeficit_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PuncturedRingChartEquipartitionAndSpanningSoftBumpMGF4D.restDensity_perLink_le_of_chartEvent_and_collarShare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PuncturedRingChartEquipartitionAndSpanningSoftBumpMGF4D.lps4_theta_one_budget_and_q0_exp_decay_of_invBeta_perLink' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

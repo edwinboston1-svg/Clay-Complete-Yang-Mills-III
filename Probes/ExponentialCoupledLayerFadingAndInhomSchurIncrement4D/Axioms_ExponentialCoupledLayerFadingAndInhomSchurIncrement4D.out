@@ -1,0 +1,71 @@
+'Aperanton.ExponentialCoupledLayerFadingAndInhomSchurIncrement4D.flatLayerProj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialCoupledLayerFadingAndInhomSchurIncrement4D.flatLayerSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialCoupledLayerFadingAndInhomSchurIncrement4D.ExpLayerCrossLipOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialCoupledLayerFadingAndInhomSchurIncrement4D.ExpLayerForceLipOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialCoupledLayerFadingAndInhomSchurIncrement4D.flatRangeSplitEquiv' depends on axioms: [propext]
+'Aperanton.ExponentialCoupledLayerFadingAndInhomSchurIncrement4D.outerBlockMarginalNegLog' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialCoupledLayerFadingAndInhomSchurIncrement4D.expLayerForce_block_lip_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialCoupledLayerFadingAndInhomSchurIncrement4D.expLayerCross_block_mixed_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialCoupledLayerFadingAndInhomSchurIncrement4D.outerBlockMarginal_midConvex_and_expLayerCross' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialCoupledLayerFadingAndInhomSchurIncrement4D.boxProbExpect_param_total_variance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialCoupledLayerFadingAndInhomSchurIncrement4D.twoBlock_nonMarkov_variance_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialCoupledLayerFadingAndInhomSchurIncrement4D.expLayerMacroStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialCoupledLayerFadingAndInhomSchurIncrement4D.expLayerMacroStep_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialCoupledLayerFadingAndInhomSchurIncrement4D.macroBlock_expLayerForce_halving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialCoupledLayerFadingAndInhomSchurIncrement4D.expCoupledFlatBox_twoExteriors_lipschitzPickup_fading' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialCoupledLayerFadingAndInhomSchurIncrement4D.integratedFineSlice_coarse_expLayerCross' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialCoupledLayerFadingAndInhomSchurIncrement4D.DescendTraj4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialCoupledLayerFadingAndInhomSchurIncrement4D.trajTopField4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialCoupledLayerFadingAndInhomSchurIncrement4D.trajLevelField4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialCoupledLayerFadingAndInhomSchurIncrement4D.trajCouplerCost4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialCoupledLayerFadingAndInhomSchurIncrement4D.descendBlockSchurForm4D_eq_ciInf_traj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialCoupledLayerFadingAndInhomSchurIncrement4D.inhomBlockSchurForm4D_concave' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialCoupledLayerFadingAndInhomSchurIncrement4D.inhomBlockSchurForm4D_increment_twoSided_envelope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialCoupledLayerFadingAndInhomSchurIncrement4D.inhomBlockSchurForm4D_increment_of_localCurl_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

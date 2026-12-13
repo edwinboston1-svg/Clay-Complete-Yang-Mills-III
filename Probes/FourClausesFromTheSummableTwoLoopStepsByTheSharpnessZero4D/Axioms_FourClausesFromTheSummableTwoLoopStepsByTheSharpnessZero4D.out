@@ -1,0 +1,25 @@
+'Aperanton.FourClausesFromTheSummableTwoLoopStepsByTheSharpnessZero4D.blockTheory_zero_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourClausesFromTheSummableTwoLoopStepsByTheSharpnessZero4D.blockTheory_zero_full' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourClausesFromTheSummableTwoLoopStepsByTheSharpnessZero4D.blockAlong_replicate_zero_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourClausesFromTheSummableTwoLoopStepsByTheSharpnessZero4D.pairDefect_of_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourClausesFromTheSummableTwoLoopStepsByTheSharpnessZero4D.twoLadderBaseData_zero_sharpness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourClausesFromTheSummableTwoLoopStepsByTheSharpnessZero4D.twoLadderBaseData_lastCold_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourClausesFromTheSummableTwoLoopStepsByTheSharpnessZero4D.twoLoopLaw_of_summableTwoLoopSteps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourClausesFromTheSummableTwoLoopStepsByTheSharpnessZero4D.fourClauses_of_summableTwoLoopSteps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,6 @@
+import Aperanton.LastColdWindowFromTheMonotoneBoxTest4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.LastColdWindowFromTheMonotoneBoxTest4D.abs_sub_le_of_monotoneOn_of_slope
+#print axioms Aperanton.LastColdWindowFromTheMonotoneBoxTest4D.clayComplete4D_of_lastCold_twoLadder_matching_monotone

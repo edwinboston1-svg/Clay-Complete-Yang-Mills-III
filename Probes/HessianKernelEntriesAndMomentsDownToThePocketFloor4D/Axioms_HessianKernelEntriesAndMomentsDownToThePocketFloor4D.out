@@ -1,0 +1,16 @@
+'Aperanton.HessianKernelEntriesAndMomentsDownToThePocketFloor4D.hessKernel_abs_le_of_far_oneBall_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianKernelEntriesAndMomentsDownToThePocketFloor4D.hessKernel_abs_le_decay_downTo_pocketFloor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianKernelEntriesAndMomentsDownToThePocketFloor4D.hessKernel_abs_le_pocketFloor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianKernelEntriesAndMomentsDownToThePocketFloor4D.hessKernel_moment_le_pocketFloor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianKernelEntriesAndMomentsDownToThePocketFloor4D.abs_stiffTensor_hessKernel_le_pocketFloor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,9 @@
+import Aperanton.LastColdGrowthAndIncrementsFromTheTwoLadderMatching4D
+
+set_option autoImplicit false
+
+open Aperanton.LastColdGrowthAndIncrementsFromTheTwoLadderMatching4D
+
+#print axioms linear_growth_of_increments
+#print axioms increment_bounds_of_step
+#print axioms clayComplete4D_of_lastCold_twoLadder_matching_self_growing

@@ -1,0 +1,71 @@
+'Aperanton.StapledKernelUnderTheCoMovingMoveOfTheExitLinks4D.exitLink_eq_blockSite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelUnderTheCoMovingMoveOfTheExitLinks4D.exitMove_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelUnderTheCoMovingMoveOfTheExitLinks4D.exitMove_intra' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelUnderTheCoMovingMoveOfTheExitLinks4D.exitMove_exitLink' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelUnderTheCoMovingMoveOfTheExitLinks4D.continuous_exitMove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelUnderTheCoMovingMoveOfTheExitLinks4D.measurePreserving_exitMove_linkHaar4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelUnderTheCoMovingMoveOfTheExitLinks4D.condStepHol_exitMove_blockSite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelUnderTheCoMovingMoveOfTheExitLinks4D.fwdTransPath_exitMove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelUnderTheCoMovingMoveOfTheExitLinks4D.longTwoStep_exitMove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelUnderTheCoMovingMoveOfTheExitLinks4D.stapledPathHolonomy_exitMove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelUnderTheCoMovingMoveOfTheExitLinks4D.stapledLinkAct_exitMove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelUnderTheCoMovingMoveOfTheExitLinks4D.stapledLinkAct_exitMove_comoving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelUnderTheCoMovingMoveOfTheExitLinks4D.stapledLinkNorm_exitMove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelUnderTheCoMovingMoveOfTheExitLinks4D.stapledBlockKer_exitMove_comoving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelUnderTheCoMovingMoveOfTheExitLinks4D.stapledBlockKer_exitMove_comoving_of_central' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelUnderTheCoMovingMoveOfTheExitLinks4D.stapledBlockKer_exitMove_comoving_of_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelUnderTheCoMovingMoveOfTheExitLinks4D.mul_update_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelUnderTheCoMovingMoveOfTheExitLinks4D.update_one_central' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelUnderTheCoMovingMoveOfTheExitLinks4D.stapledBlockKer_exitMove_comoving_single' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelUnderTheCoMovingMoveOfTheExitLinks4D.ymExpect4D_stapledBlockKer_comoved_of_central' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelUnderTheCoMovingMoveOfTheExitLinks4D.ymExpect4D_stapledBlockKer_comoved_ratio_of_central' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelUnderTheCoMovingMoveOfTheExitLinks4D.central_inv' depends on axioms: [propext]
+'Aperanton.StapledKernelUnderTheCoMovingMoveOfTheExitLinks4D.stapled_integratedSlice_secondDifference_le_wilson_of_central' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelUnderTheCoMovingMoveOfTheExitLinks4D.stapled_integratedSlice_secondDifference_le_wilson_of_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,20 @@
+'Aperanton.NestedBallConditionalTowerLaw4D.ballLinkPred_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NestedBallConditionalTowerLaw4D.ballCondExpect_congr_exterior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallConditionalTowerLaw4D.eq_zero_of_ymExpect4D_sq_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallConditionalTowerLaw4D.ballCondExpect_tower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallConditionalTowerLaw4D.ballCondExpect_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallConditionalTowerLaw4D.ballCondExpect_increment_condMean_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallConditionalTowerLaw4D.ymExpect4D_ballCondExpect_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

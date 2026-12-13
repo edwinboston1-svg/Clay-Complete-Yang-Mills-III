@@ -1,0 +1,11 @@
+import Aperanton.HessianKernelOfTheIntegratedSliceDecaysAcrossStrideGroups4D
+
+set_option autoImplicit false
+
+open Aperanton.HessianKernelOfTheIntegratedSliceDecaysAcrossStrideGroups4D
+
+#print axioms stepSetIntegral_true_eq
+#print axioms stepSetCondExpect_true_eq_softFibreMean
+#print axioms softFibreMean_matrixRange_eq_oneRung
+#print axioms hessKernel_offDiag_eq_oneRung
+#print axioms hessKernel_strideGroups_decay

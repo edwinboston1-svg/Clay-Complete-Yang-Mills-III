@@ -1,0 +1,10 @@
+'Aperanton.AnnulusMeanIncrementDecomposition4D.ymExpect4D_sq_add_orthogonal_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnulusMeanIncrementDecomposition4D.annulusCondCentred_eq_outer_add_weighted_increments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnulusMeanIncrementDecomposition4D.ymExpect4D_sq_annulusCondCentred' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

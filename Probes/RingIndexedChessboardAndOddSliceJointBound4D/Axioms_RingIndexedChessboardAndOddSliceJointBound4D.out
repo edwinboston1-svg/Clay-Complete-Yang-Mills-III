@@ -1,0 +1,20 @@
+'Aperanton.RingIndexedChessboardAndOddSliceJointBound4D.ringArrangement_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RingIndexedChessboardAndOddSliceJointBound4D.ringArrangement_rp_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RingIndexedChessboardAndOddSliceJointBound4D.ringArrangement_rp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RingIndexedChessboardAndOddSliceJointBound4D.ymExpect4D_multi_ring_chess_axis0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RingIndexedChessboardAndOddSliceJointBound4D.oddPos_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RingIndexedChessboardAndOddSliceJointBound4D.oddPos_add' depends on axioms: [propext, Quot.sound]
+'Aperanton.RingIndexedChessboardAndOddSliceJointBound4D.ymExpect4D_multi_odd_slice_chess_axis0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

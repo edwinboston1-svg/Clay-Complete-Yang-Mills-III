@@ -1,0 +1,47 @@
+'Aperanton.LadderLinkSetConditionalMeanAndTowerRule4D.patchTraj' does not depend on any axioms
+'Aperanton.LadderLinkSetConditionalMeanAndTowerRule4D.patchTraj_of_pos' depends on axioms: [propext]
+'Aperanton.LadderLinkSetConditionalMeanAndTowerRule4D.patchTraj_of_neg' depends on axioms: [propext]
+'Aperanton.LadderLinkSetConditionalMeanAndTowerRule4D.patchTraj_congr_off' depends on axioms: [propext, Quot.sound]
+'Aperanton.LadderLinkSetConditionalMeanAndTowerRule4D.continuous_patchTraj_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderLinkSetConditionalMeanAndTowerRule4D.trajSetHaar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderLinkSetConditionalMeanAndTowerRule4D.trajCondPartition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderLinkSetConditionalMeanAndTowerRule4D.trajCondExpect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderLinkSetConditionalMeanAndTowerRule4D.trajCondPartition_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderLinkSetConditionalMeanAndTowerRule4D.continuous_trajCondExpect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderLinkSetConditionalMeanAndTowerRule4D.trajCondExpect_congr_off' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderLinkSetConditionalMeanAndTowerRule4D.trajCondExpect_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderLinkSetConditionalMeanAndTowerRule4D.iterTrajExpect_mul_trajCondExpect_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderLinkSetConditionalMeanAndTowerRule4D.eq_zero_of_iterTrajExpect_sq_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderLinkSetConditionalMeanAndTowerRule4D.trajCondExpect_tower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderLinkSetConditionalMeanAndTowerRule4D.pyrCondExpect_eq_trajCondExpect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderLinkSetConditionalMeanAndTowerRule4D.pyrSlicePred' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderLinkSetConditionalMeanAndTowerRule4D.pyrCondExpect_eq_trajCondExpect_slice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

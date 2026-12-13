@@ -1,0 +1,53 @@
+'Aperanton.OuterShellCondMeanExponentialMomentAndCoarseFieldResponse4D.flatSplitOutEquiv' does not depend on any axioms
+'Aperanton.OuterShellCondMeanExponentialMomentAndCoarseFieldResponse4D.flatSplitOutVec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OuterShellCondMeanExponentialMomentAndCoarseFieldResponse4D.flatSplitOutVec_head_and_layeredDensity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OuterShellCondMeanExponentialMomentAndCoarseFieldResponse4D.boxIterIntegral_flatSplitOut_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OuterShellCondMeanExponentialMomentAndCoarseFieldResponse4D.outerShellMarginalNegLog' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OuterShellCondMeanExponentialMomentAndCoarseFieldResponse4D.outerShellCondMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OuterShellCondMeanExponentialMomentAndCoarseFieldResponse4D.outerShellCondMean_midConvex_and_expect_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OuterShellCondMeanExponentialMomentAndCoarseFieldResponse4D.outerShellCondMean_lipschitz_and_subgaussian_sq_mgf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OuterShellCondMeanExponentialMomentAndCoarseFieldResponse4D.annulusOuterPot_single_lip_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OuterShellCondMeanExponentialMomentAndCoarseFieldResponse4D.concentricBlockBall_twoCoarse_twoExteriors_lipschitzPickup_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OuterShellCondMeanExponentialMomentAndCoarseFieldResponse4D.concentricBlockBall_outerShellCondMean_mgf_and_betaFree_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OuterShellCondMeanExponentialMomentAndCoarseFieldResponse4D.unitary_plaqDeficit_eq_half_frobNorm_sub_one_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OuterShellCondMeanExponentialMomentAndCoarseFieldResponse4D.frobNorm_sub_frobNorm_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OuterShellCondMeanExponentialMomentAndCoarseFieldResponse4D.centreBlock_plaquette_lipschitz_and_deficit_sq_mgf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OuterShellCondMeanExponentialMomentAndCoarseFieldResponse4D.strideShellGroup4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OuterShellCondMeanExponentialMomentAndCoarseFieldResponse4D.strideShellGroup4D_collar3_lt_next_hole' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OuterShellCondMeanExponentialMomentAndCoarseFieldResponse4D.pairwiseDisjoint_regCollar3_strideShellGroup4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OuterShellCondMeanExponentialMomentAndCoarseFieldResponse4D.strideShellGroups_iterTowerExpect4D_jointBad_pow_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

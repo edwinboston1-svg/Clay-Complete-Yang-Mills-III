@@ -1,0 +1,11 @@
+import Aperanton.RingIndexedChessboardAndOddSliceJointBound4D
+
+open Aperanton.RingIndexedChessboardAndOddSliceJointBound4D
+
+#print axioms ringArrangement_shift
+#print axioms ringArrangement_rp_zero
+#print axioms ringArrangement_rp
+#print axioms ymExpect4D_multi_ring_chess_axis0
+#print axioms oddPos_neg
+#print axioms oddPos_add
+#print axioms ymExpect4D_multi_odd_slice_chess_axis0

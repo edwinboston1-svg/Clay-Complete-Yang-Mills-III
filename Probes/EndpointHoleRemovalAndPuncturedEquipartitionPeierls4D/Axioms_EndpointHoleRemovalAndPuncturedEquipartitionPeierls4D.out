@@ -1,0 +1,94 @@
+'Aperanton.EndpointHoleRemovalAndPuncturedEquipartitionPeierls4D.continuous_condStepHol' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndpointHoleRemovalAndPuncturedEquipartitionPeierls4D.continuous_fwdTransPath' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndpointHoleRemovalAndPuncturedEquipartitionPeierls4D.continuous_stapledPathHolonomy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndpointHoleRemovalAndPuncturedEquipartitionPeierls4D.continuous_stapledPathDeficit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndpointHoleRemovalAndPuncturedEquipartitionPeierls4D.continuous_stapledLinkKer_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndpointHoleRemovalAndPuncturedEquipartitionPeierls4D.continuous_regionalCost_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndpointHoleRemovalAndPuncturedEquipartitionPeierls4D.endpointHolePred' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndpointHoleRemovalAndPuncturedEquipartitionPeierls4D.card_endpointHole_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndpointHoleRemovalAndPuncturedEquipartitionPeierls4D.plaqVertexTouches' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndpointHoleRemovalAndPuncturedEquipartitionPeierls4D.plaqTouchesFinset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndpointHoleRemovalAndPuncturedEquipartitionPeierls4D.card_plaqTouchesFinset_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndpointHoleRemovalAndPuncturedEquipartitionPeierls4D.card_regActiveCoarseLinks_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndpointHoleRemovalAndPuncturedEquipartitionPeierls4D.cellPlaqFinset_subset_plaqTouchesFinset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndpointHoleRemovalAndPuncturedEquipartitionPeierls4D.plaquetteHolonomy4D_congr_off_endpointHole' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndpointHoleRemovalAndPuncturedEquipartitionPeierls4D.stapledLinkKer_congr_off_endpointHole' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndpointHoleRemovalAndPuncturedEquipartitionPeierls4D.removal_inequality_prod_on_goodRest' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndpointHoleRemovalAndPuncturedEquipartitionPeierls4D.removal_inequality_linkSet_on_goodRest' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndpointHoleRemovalAndPuncturedEquipartitionPeierls4D.holeTouchDensity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndpointHoleRemovalAndPuncturedEquipartitionPeierls4D.holeRestDensity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndpointHoleRemovalAndPuncturedEquipartitionPeierls4D.holeTouchCost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndpointHoleRemovalAndPuncturedEquipartitionPeierls4D.holeTouchCost_le_regionalCost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndpointHoleRemovalAndPuncturedEquipartitionPeierls4D.blockStepDensity_eq_holeTouch_mul_holeRest' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndpointHoleRemovalAndPuncturedEquipartitionPeierls4D.holeRestDensity_congr_off_endpointHole' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndpointHoleRemovalAndPuncturedEquipartitionPeierls4D.holeTouchDensity_le_on_badCellSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndpointHoleRemovalAndPuncturedEquipartitionPeierls4D.holeTouchDensity_ge_on_fillingBall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndpointHoleRemovalAndPuncturedEquipartitionPeierls4D.endpointHole_badCellSet_stepSetCondExpect_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndpointHoleRemovalAndPuncturedEquipartitionPeierls4D.chartBox_coord_mean_displacement_and_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndpointHoleRemovalAndPuncturedEquipartitionPeierls4D.chartBox_pairDeficit_equipartition_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndpointHoleRemovalAndPuncturedEquipartitionPeierls4D.chartBox_regionalCost_canonicalPatch_equipartition_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndpointHoleRemovalAndPuncturedEquipartitionPeierls4D.pocketAnimalSum_geom_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndpointHoleRemovalAndPuncturedEquipartitionPeierls4D.goodRemainder_step_of_pocketPeierls' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

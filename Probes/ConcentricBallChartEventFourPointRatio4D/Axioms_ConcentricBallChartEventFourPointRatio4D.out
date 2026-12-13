@@ -1,0 +1,4 @@
+'Aperanton.ConcentricBallChartEventFourPointRatio4D.concentricBlockBall_chartEvent_fourPoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,13 @@
+'Aperanton.NestedBallIncrementOrthogonality4D.ymExpect4D_mul_increment_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallIncrementOrthogonality4D.ymExpect4D_increment_orthogonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallIncrementOrthogonality4D.ymExpect4D_sq_ballCondExpect_sub_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallIncrementOrthogonality4D.ymExpect4D_sq_ballCondExpect_sub_const_anti' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

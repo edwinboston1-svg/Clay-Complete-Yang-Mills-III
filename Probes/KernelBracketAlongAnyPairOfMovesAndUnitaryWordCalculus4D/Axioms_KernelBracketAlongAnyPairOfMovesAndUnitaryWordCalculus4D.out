@@ -1,0 +1,31 @@
+'Aperanton.KernelBracketAlongAnyPairOfMovesAndUnitaryWordCalculus4D.stapledLinkKer_pairBracket_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelBracketAlongAnyPairOfMovesAndUnitaryWordCalculus4D.stapledBlockKer_pairBracket_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelBracketAlongAnyPairOfMovesAndUnitaryWordCalculus4D.stapled_integratedSlice_secondDifference_le_of_pairOfMoves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelBracketAlongAnyPairOfMovesAndUnitaryWordCalculus4D.frobNorm_rho_mul_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelBracketAlongAnyPairOfMovesAndUnitaryWordCalculus4D.frobNorm_rho_mul_pair_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelBracketAlongAnyPairOfMovesAndUnitaryWordCalculus4D.frobNorm_rho_inv_sub_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelBracketAlongAnyPairOfMovesAndUnitaryWordCalculus4D.frobNorm_rho_add_inv_sub_two_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelBracketAlongAnyPairOfMovesAndUnitaryWordCalculus4D.frobNorm_rho_mul_right_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelBracketAlongAnyPairOfMovesAndUnitaryWordCalculus4D.frobNorm_rho_mul_right_pair_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelBracketAlongAnyPairOfMovesAndUnitaryWordCalculus4D.abs_charPlaq_pair_sub_le_frobNorm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

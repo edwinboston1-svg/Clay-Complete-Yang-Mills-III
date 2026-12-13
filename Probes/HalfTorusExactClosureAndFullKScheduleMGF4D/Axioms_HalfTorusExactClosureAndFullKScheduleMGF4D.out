@@ -1,0 +1,33 @@
+'Aperanton.HalfTorusExactClosureAndFullKScheduleMGF4D.torusCoordDist_le_half_side' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.HalfTorusExactClosureAndFullKScheduleMGF4D.torusCoordDist_antipode_eq_half_side' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.HalfTorusExactClosureAndFullKScheduleMGF4D.torusInfDist_le_half_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HalfTorusExactClosureAndFullKScheduleMGF4D.ballCondExpect_eq_ymExpect4D_of_half_side_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HalfTorusExactClosureAndFullKScheduleMGF4D.ballCondExpect_plaqCube_sub_fieldMean_eq_zero_of_half_side_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HalfTorusExactClosureAndFullKScheduleMGF4D.torusSixteenthCutoff' depends on axioms: [propext]
+'Aperanton.HalfTorusExactClosureAndFullKScheduleMGF4D.torusSixteenthCutoff_eight_fit_of_tendsto_atTop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HalfTorusExactClosureAndFullKScheduleMGF4D.torusSixteenthCutoff_badTail_eventually_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HalfTorusExactClosureAndFullKScheduleMGF4D.dyadicTopSixteenth' depends on axioms: [propext, Quot.sound]
+'Aperanton.HalfTorusExactClosureAndFullKScheduleMGF4D.dyadicTop_in_sixteenth_to_eighth' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.HalfTorusExactClosureAndFullKScheduleMGF4D.ymExpect4D_indicator_riccati_to_half_torus_zero_rem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HalfTorusExactClosureAndFullKScheduleMGF4D.halfTorusHoffBConst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HalfTorusExactClosureAndFullKScheduleMGF4D.spanningCutSet_hmgf_and_hoffB_allK_zeroCollarHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

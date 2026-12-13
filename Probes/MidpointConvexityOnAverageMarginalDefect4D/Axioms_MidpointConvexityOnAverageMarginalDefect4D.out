@@ -1,0 +1,10 @@
+'Aperanton.MidpointConvexityOnAverageMarginalDefect4D.boxIterIntegral_add_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MidpointConvexityOnAverageMarginalDefect4D.log_boxIterIntegral_exp_neg_le_of_envelope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MidpointConvexityOnAverageMarginalDefect4D.boxMarginalNegLog_midpoint_defect_ge_on_average' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

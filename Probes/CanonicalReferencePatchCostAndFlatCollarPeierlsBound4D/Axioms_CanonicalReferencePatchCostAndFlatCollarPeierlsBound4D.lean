@@ -1,0 +1,20 @@
+import Aperanton.CanonicalReferencePatchCostAndFlatCollarPeierlsBound4D
+
+open Aperanton.CanonicalReferencePatchCostAndFlatCollarPeierlsBound4D
+
+#print axioms regCollarBlocks_mono
+#print axioms mem_regCollarBlocks_of_shift
+#print axioms regActive_endpoints_mem_collar
+#print axioms regionalCost_gaugeTransform
+#print axioms regionalCost_congr_collar
+#print axioms canonicalFineField_plaquetteDeficit_le
+#print axioms canonicalFineField_stapledPathDeficit_eq_zero
+#print axioms regionalCost_canonicalFineField_le
+#print axioms gaugeTransform4D_patchLinks_canonicalRefPatch
+#print axioms regionalCost_canonicalRefPatch_le
+#print axioms intraBlockTreeGauge_blockSite4D_eq
+#print axioms treeGauge_nonTree_near_canonical_of_cell
+#print axioms flatCollar_of_goodCells
+#print axioms treeGaugeFixedNonTree_patchLinks_of_notMem
+#print axioms simple_badCellSet_stepSetCondExpect_le_of_flatCollar
+#print axioms simple_badCellSet_stepSetCondExpect_le_of_goodCollar

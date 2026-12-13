@@ -1,0 +1,10 @@
+import Aperanton.MassCoefficientOfTheHessianFormIsAtMostTheFarLayerSum4D
+
+set_option autoImplicit false
+
+open Aperanton.MassCoefficientOfTheHessianFormIsAtMostTheFarLayerSum4D
+
+#print axioms abs_sum_dirKernel_le_side_mul_layer_abs
+#print axioms abs_sum_dirKernel_le_of_layer_bound
+#print axioms abs_hessKernel_total_le_of_far_layer
+#print axioms abs_hessForm_profileField_add_half_increments_le

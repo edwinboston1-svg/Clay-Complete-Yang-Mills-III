@@ -1,0 +1,49 @@
+'Aperanton.OneSidedRayleighRatesUnboundedCold4D.oneSided_weighted_defect_slope_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneSidedRayleighRatesUnboundedCold4D.rayleigh_defect_deriv_le_of_oneSided' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneSidedRayleighRatesUnboundedCold4D.GramSliceOneSidedRates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneSidedRayleighRatesUnboundedCold4D.gramSliceOneSidedRates_of_rayleighRates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneSidedRayleighRatesUnboundedCold4D.gramDefectDeriv_le_of_oneSided' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneSidedRayleighRatesUnboundedCold4D.polyAxis0Defect_interval_stretch_of_oneSided' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneSidedRayleighRatesUnboundedCold4D.exactAxis0Defect_of_eventually_oneSided_stretch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneSidedRayleighRatesUnboundedCold4D.swapDefect4D_step_of_eventually_oneSided_stretch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneSidedRayleighRatesUnboundedCold4D.OneSidedStretchOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneSidedRayleighRatesUnboundedCold4D.OneSidedRatesAtLastColdHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneSidedRayleighRatesUnboundedCold4D.oneSidedStretchOn_of_rayleighStretchOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneSidedRayleighRatesUnboundedCold4D.oneSidedRatesAtLastColdHyp_of_rayleighRates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneSidedRayleighRatesUnboundedCold4D.unboundedCold_of_oneSidedRates_at_lastCold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneSidedRayleighRatesUnboundedCold4D.unboundedCold_iff_oneSidedRates_at_lastCold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneSidedRayleighRatesUnboundedCold4D.gramSliceOneSidedRates_of_generatorForm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneSidedRayleighRatesUnboundedCold4D.clayCompleteCorrelator_of_oneSidedRates_farGeometry_twoLoop_and_primitive_or_spectral_layer3B' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

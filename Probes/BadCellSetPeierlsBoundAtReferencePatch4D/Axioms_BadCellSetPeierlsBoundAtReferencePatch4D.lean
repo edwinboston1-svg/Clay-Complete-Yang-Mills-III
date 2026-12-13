@@ -1,0 +1,17 @@
+import Aperanton.BadCellSetPeierlsBoundAtReferencePatch4D
+
+open Aperanton.BadCellSetPeierlsBoundAtReferencePatch4D
+
+#print axioms pairDeficit_triangle_weighted
+#print axioms pairDeficit_mul4_le
+#print axioms pairDeficit_plaquetteHolonomy4D_le
+#print axioms pairDeficit_stapledPathHolonomy_le
+#print axioms plaquetteDeficit_le_of_linkwise
+#print axioms stapledPathDeficit_le_of_linkwise
+#print axioms regionalCost_le_of_linkwise
+#print axioms stapledPathHolonomy_cellLocal_corner_deficit_le
+#print axioms stapledPathDeficit_corner_le
+#print axioms cellSum_le_of_cellwise
+#print axioms badCellSet_gain_le
+#print axioms regional_badCellSet_stepSetCondExpect_le
+#print axioms simple_badCellSet_stepSetCondExpect_le

@@ -1,0 +1,45 @@
+import Aperanton.EndpointHoleRemovalAndPuncturedEquipartitionPeierls4D
+
+open Finset
+open scoped BigOperators
+open Aperanton Aperanton.ClayYangMillsDefs Aperanton.LatticeGaugeModel4D Aperanton.Peristrophe
+open Aperanton.CompactSimpleGaugeData4D Aperanton.SimpleLieMatrixReduction4D
+open Aperanton.SUNCompactSimpleLieGroup4D Aperanton.CovariantStapledBlockGauge4D
+open Aperanton.PrekopaLeindlerAndHaarJacobianLogConcavity4D
+open Aperanton.MidpointConvexFibreSharpVarianceAndMeanResponse4D
+open Aperanton.LayerSchurModulusAndExteriorFadingRate4D
+open Aperanton.RegionalBlockStepDensityRatioAndConditionalWeight4D
+open Aperanton.LocalBlockRegionCondChartConvexityAndTrajPyramidBridge4D
+open Aperanton.EndpointHoleRemovalAndPuncturedEquipartitionPeierls4D
+
+#print axioms continuous_condStepHol
+#print axioms continuous_fwdTransPath
+#print axioms continuous_stapledPathHolonomy
+#print axioms continuous_stapledPathDeficit
+#print axioms continuous_stapledLinkKer_left
+#print axioms continuous_regionalCost_right
+#print axioms endpointHolePred
+#print axioms card_endpointHole_le
+#print axioms plaqVertexTouches
+#print axioms plaqTouchesFinset
+#print axioms card_plaqTouchesFinset_le
+#print axioms card_regActiveCoarseLinks_le
+#print axioms cellPlaqFinset_subset_plaqTouchesFinset
+#print axioms plaquetteHolonomy4D_congr_off_endpointHole
+#print axioms stapledLinkKer_congr_off_endpointHole
+#print axioms removal_inequality_prod_on_goodRest
+#print axioms removal_inequality_linkSet_on_goodRest
+#print axioms holeTouchDensity
+#print axioms holeRestDensity
+#print axioms holeTouchCost
+#print axioms holeTouchCost_le_regionalCost
+#print axioms blockStepDensity_eq_holeTouch_mul_holeRest
+#print axioms holeRestDensity_congr_off_endpointHole
+#print axioms holeTouchDensity_le_on_badCellSet
+#print axioms holeTouchDensity_ge_on_fillingBall
+#print axioms endpointHole_badCellSet_stepSetCondExpect_le
+#print axioms chartBox_coord_mean_displacement_and_sq_le
+#print axioms chartBox_pairDeficit_equipartition_le
+#print axioms chartBox_regionalCost_canonicalPatch_equipartition_le
+#print axioms pocketAnimalSum_geom_le
+#print axioms goodRemainder_step_of_pocketPeierls

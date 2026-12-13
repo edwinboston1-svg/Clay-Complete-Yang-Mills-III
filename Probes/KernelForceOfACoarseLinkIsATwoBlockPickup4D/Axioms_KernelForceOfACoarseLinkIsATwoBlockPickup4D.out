@@ -1,0 +1,47 @@
+'Aperanton.KernelForceOfACoarseLinkIsATwoBlockPickup4D.chartField_link_frobNorm_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelForceOfACoarseLinkIsATwoBlockPickup4D.frobNorm_unitary_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelForceOfACoarseLinkIsATwoBlockPickup4D.frobNorm_mul_unitary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelForceOfACoarseLinkIsATwoBlockPickup4D.frobNorm_range_mul_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelForceOfACoarseLinkIsATwoBlockPickup4D.frobNorm_range_inv_sub_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelForceOfACoarseLinkIsATwoBlockPickup4D.frobNorm_condStepHol_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelForceOfACoarseLinkIsATwoBlockPickup4D.frobNorm_fwdTransPath_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelForceOfACoarseLinkIsATwoBlockPickup4D.frobNorm_longTwoStep_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelForceOfACoarseLinkIsATwoBlockPickup4D.frobNorm_stapledPathHolonomy_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelForceOfACoarseLinkIsATwoBlockPickup4D.abs_trPair_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelForceOfACoarseLinkIsATwoBlockPickup4D.abs_stapledLinkAct_trPair_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelForceOfACoarseLinkIsATwoBlockPickup4D.kernelForce_fatCore_chart_lipschitz' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelForceOfACoarseLinkIsATwoBlockPickup4D.stapledLinkAct_congr_of_twoBlocks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelForceOfACoarseLinkIsATwoBlockPickup4D.stapledLinkAct_carrierOnto_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelForceOfACoarseLinkIsATwoBlockPickup4D.kernelForce_cov_decay_all_outsides' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'probe_same_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

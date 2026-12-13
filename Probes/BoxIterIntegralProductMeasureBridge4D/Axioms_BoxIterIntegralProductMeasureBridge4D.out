@@ -1,0 +1,16 @@
+'Aperanton.BoxIterIntegralProductMeasureBridge4D.cons_mem_boxSet_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxIterIntegralProductMeasureBridge4D.piFinSuccAbove_zero_symm_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxIterIntegralProductMeasureBridge4D.continuous_cons_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxIterIntegralProductMeasureBridge4D.continuous_cons_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxIterIntegralProductMeasureBridge4D.boxIterIntegral_eq_setIntegral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

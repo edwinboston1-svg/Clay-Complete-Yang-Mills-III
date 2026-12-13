@@ -1,0 +1,9 @@
+import Aperanton.LastColdOneStepMatchingAtTheExactBar4D
+
+set_option autoImplicit false
+
+open Aperanton.LastColdOneStepMatchingAtTheExactBar4D
+
+#print axioms swapDefect4D_dyadicLastCold_eq_bar
+#print axioms eventually_floor_of_linear_growth
+#print axioms clayComplete4D_of_lastCold_oneStep_matching_at_the_bar

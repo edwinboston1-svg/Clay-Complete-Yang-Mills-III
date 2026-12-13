@@ -1,0 +1,9 @@
+import Aperanton.PocketGoodRemainderFromMeanOfLeastGluingCost4D
+
+open Aperanton.PocketGoodRemainderFromMeanOfLeastGluingCost4D
+
+#print axioms continuous_restDensity
+#print axioms restDensity_pos
+#print axioms goodRemainder_of_meanBound
+#print axioms pocketGoodRemainderMeanGluingCostHyp_of_meanLeastGluingCost
+#print axioms stepSetCondExpect_exists_connectedBadPocket_le_of_meanLeastGluingCost

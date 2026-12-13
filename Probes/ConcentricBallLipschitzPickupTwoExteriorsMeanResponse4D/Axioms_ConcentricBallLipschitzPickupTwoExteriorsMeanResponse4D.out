@@ -1,0 +1,13 @@
+'Aperanton.ConcentricBallLipschitzPickupTwoExteriorsMeanResponse4D.boxProbExpect_lipschitz_pickup_behind_chain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConcentricBallLipschitzPickupTwoExteriorsMeanResponse4D.boxProbExpect_flatLayered_lipschitz_pickup_two_exteriors_of_full_flat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConcentricBallLipschitzPickupTwoExteriorsMeanResponse4D.concentricBlockBall_boxProbExpect_lipschitzPickup_twoExteriors_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConcentricBallLipschitzPickupTwoExteriorsMeanResponse4D.chainSlopeConst_div_kappa_le_betaFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

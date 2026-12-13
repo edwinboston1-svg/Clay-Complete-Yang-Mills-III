@@ -1,0 +1,9 @@
+import Aperanton.PocketRemovalInequalityByFreeMeanOfGluingCost4D
+
+open Aperanton.PocketRemovalInequalityByFreeMeanOfGluingCost4D
+
+#print axioms exp_neg_mul_integral_le_integral_mul_exp_neg
+#print axioms removal_inequality_prod
+#print axioms removal_ratio_prod
+#print axioms removal_inequality_pi
+#print axioms removal_inequality_linkSet

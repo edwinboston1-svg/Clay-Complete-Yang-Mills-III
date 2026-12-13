@@ -1,0 +1,29 @@
+'Aperanton.ExteriorMeanJensenOntoAnyLadderLinkSet4D.continuous_trajCondExpect_joint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorMeanJensenOntoAnyLadderLinkSet4D.iterTowerExpect4D_mul_trajCondExpect_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorMeanJensenOntoAnyLadderLinkSet4D.ymExpect4D_weight_mul_exp_exteriorMean_le_iterTowerExpect4D_trajCondExpect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorMeanJensenOntoAnyLadderLinkSet4D.ymExpect4D_weight_mul_exp_abs_exteriorMean_le_iterTowerExpect4D_trajCondExpect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorMeanJensenOntoAnyLadderLinkSet4D.ladderFinestSet' does not depend on any axioms
+'Aperanton.ExteriorMeanJensenOntoAnyLadderLinkSet4D.ladderFinestSet_level' does not depend on any axioms
+'Aperanton.ExteriorMeanJensenOntoAnyLadderLinkSet4D.finestLinkSet_ladderFinestSet' does not depend on any axioms
+'Aperanton.ExteriorMeanJensenOntoAnyLadderLinkSet4D.stepSetCondExpect_congr_set' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorMeanJensenOntoAnyLadderLinkSet4D.trajCondExpect_ladderFinestSet_eq_stepSetCondExpect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorMeanJensenOntoAnyLadderLinkSet4D.ladderDouble' does not depend on any axioms
+'Aperanton.ExteriorMeanJensenOntoAnyLadderLinkSet4D.trajCondExpect_regNonTree_eq_regTreeGaugeCondExpect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorMeanJensenOntoAnyLadderLinkSet4D.ymExpect4D_weight_mul_exp_exteriorMean_le_iterTowerExpect4D_regTreeGauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

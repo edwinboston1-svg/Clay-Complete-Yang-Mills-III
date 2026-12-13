@@ -1,0 +1,23 @@
+import Aperanton.PocketMeanLeastGluingCostFromPerLinkMeanDistance4D
+
+open Aperanton.PocketMeanLeastGluingCostFromPerLinkMeanDistance4D
+
+#print axioms plaquetteDeficit_le_of_fourLinkSum
+#print axioms stapledPathDeficit_le_of_readSum
+#print axioms touchCost_le_of_termwise
+#print axioms readByRegion_of_mem_plaqFourLinks
+#print axioms readByRegion_of_mem_coarseLinkReads
+#print axioms refLinkDeficit_nonneg
+#print axioms continuous_refLinkDeficit
+#print axioms termDistance_nonneg
+#print axioms continuous_termDistance
+#print axioms gluingCost_le_of_termDistance
+#print axioms card_plaqFourLinks_le
+#print axioms card_coarseLinkReads_le
+#print axioms integral_mul_finsetSum_le_card
+#print axioms integral_mul_doubleSum_le
+#print axioms integrable_of_continuous_pi
+#print axioms integral_restDensity_mul_termDistance_le
+#print axioms meanLeastGluingCost_of_perLinkMeanDistance
+#print axioms pocketMeanLeastGluingCostHyp_of_perLinkMeanDistance
+#print axioms stepSetCondExpect_exists_connectedBadPocket_le_of_perLinkMeanDistance

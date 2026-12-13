@@ -1,0 +1,37 @@
+'Aperanton.CasimirFactorOfTheOneLoopDeterminantDifference4D.quadFormMat_kronecker_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CasimirFactorOfTheOneLoopDeterminantDifference4D.coercive_kronecker_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CasimirFactorOfTheOneLoopDeterminantDifference4D.isHermitian_kronecker_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CasimirFactorOfTheOneLoopDeterminantDifference4D.isHermitian_skew_kronecker_skew' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CasimirFactorOfTheOneLoopDeterminantDifference4D.isHermitian_mul_self_of_skew' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CasimirFactorOfTheOneLoopDeterminantDifference4D.isHermitian_kronecker_sq_skew' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CasimirFactorOfTheOneLoopDeterminantDifference4D.trace_inv_kronecker_one_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CasimirFactorOfTheOneLoopDeterminantDifference4D.trace_sq_inv_kronecker_one_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CasimirFactorOfTheOneLoopDeterminantDifference4D.trace_eq_zero_of_skew' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CasimirFactorOfTheOneLoopDeterminantDifference4D.trace_mul_self_of_skew' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CasimirFactorOfTheOneLoopDeterminantDifference4D.oneLoop_logDet_difference_sub_casimir_mul_scalar_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CasimirFactorOfTheOneLoopDeterminantDifference4D.trace_sq_factor_skew_nonpos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

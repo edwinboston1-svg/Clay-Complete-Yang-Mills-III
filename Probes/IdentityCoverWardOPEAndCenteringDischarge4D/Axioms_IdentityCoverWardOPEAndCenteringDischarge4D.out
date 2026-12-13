@@ -1,0 +1,88 @@
+'Aperanton.IdentityCoverWardOPEAndCenteringDischarge4D.riemSymCurvZ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverWardOPEAndCenteringDischarge4D.riemSymCurvMix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverWardOPEAndCenteringDischarge4D.riemSymCurvZ_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverWardOPEAndCenteringDischarge4D.riemSymCurvZ_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverWardOPEAndCenteringDischarge4D.riemSymCurvZ_eq_of_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverWardOPEAndCenteringDischarge4D.riemSymCurvMix_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverWardOPEAndCenteringDischarge4D.riemSymCurvMix_eq_of_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverWardOPEAndCenteringDischarge4D.riemSymRenormTower4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverWardOPEAndCenteringDischarge4D.riemLoopCenteredRenormTower4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverWardOPEAndCenteringDischarge4D.rescaledCubeField_cont_and_mean_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverWardOPEAndCenteringDischarge4D.riemLoopCenteredRenormTower4D_laws' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverWardOPEAndCenteringDischarge4D.siteZeroSupNorm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverWardOPEAndCenteringDischarge4D.siteZeroSupNorm_laws' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverWardOPEAndCenteringDischarge4D.idcRawField_scalar0pp_subExp_unconditional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverWardOPEAndCenteringDischarge4D.dajw_puv_joint_weibull_mgf_of_collarUniform_origin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverWardOPEAndCenteringDischarge4D.idc_joint_weibull_mgf_of_collarUniform_origin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverWardOPEAndCenteringDischarge4D.idc_scalar0pp_unconditional_annulus_mgf_coupling_radii' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverWardOPEAndCenteringDischarge4D.ymExpect4D_localPrefactor_linkDisjoint_schwingerDyson_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverWardOPEAndCenteringDischarge4D.localFiniteStepSDOp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverWardOPEAndCenteringDischarge4D.offDiag_mixedSiteCorr_localPrefactorSD_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverWardOPEAndCenteringDischarge4D.idc_hward_m0_zero_and_localSD_reduction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverWardOPEAndCenteringDischarge4D.idc_offDiag_schwinger_anomDiff_iff_of_localSD' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverWardOPEAndCenteringDischarge4D.ymExpect4D_ext_mul_centred_prod_eq_annulusCondCentred_prod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverWardOPEAndCenteringDischarge4D.idc_hsite_ope_of_zeroSpectator_ballCondOPEDefect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverWardOPEAndCenteringDischarge4D.Layer3BIdentityCoverWardOPEReducedHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverWardOPEAndCenteringDischarge4D.Layer3BIdentityCoverWardOPEReducedAtLatticeLimitHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverWardOPEAndCenteringDischarge4D.clusterFree_of_wardOPEReduced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverWardOPEAndCenteringDischarge4D.clusterFreeAtLatticeLimit_of_wardOPEReduced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverWardOPEAndCenteringDischarge4D.spanningCutSet_clayComplete4D_of_simplyConnected_wardOPEReduced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

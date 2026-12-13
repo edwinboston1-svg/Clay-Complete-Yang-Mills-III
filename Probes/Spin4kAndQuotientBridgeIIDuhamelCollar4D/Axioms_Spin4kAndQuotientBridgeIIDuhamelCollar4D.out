@@ -1,0 +1,117 @@
+'Aperanton.Spin4kAndQuotientBridgeIIDuhamelCollar4D.pureRepChangePlaqDiff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Spin4kAndQuotientBridgeIIDuhamelCollar4D.pureRepChangeSupBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Spin4kAndQuotientBridgeIIDuhamelCollar4D.identityKerFin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Spin4kAndQuotientBridgeIIDuhamelCollar4D.carrierOntoCont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Spin4kAndQuotientBridgeIIDuhamelCollar4D.carrierOntoSurj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Spin4kAndQuotientBridgeIIDuhamelCollar4D.carrierOntoKerFin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Spin4kAndQuotientBridgeIIDuhamelCollar4D.identityHasenfratzShift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Spin4kAndQuotientBridgeIIDuhamelCollar4D.trivialKer_bridgeI_monopole_coset_vanish_and_pureRepDiff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Spin4kAndQuotientBridgeIIDuhamelCollar4D.PureRepChangeBridgeIIHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Spin4kAndQuotientBridgeIIDuhamelCollar4D.minimalLayer3A_implies_pureRepChangeBridgeII' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Spin4kAndQuotientBridgeIIDuhamelCollar4D.hlayer3A_transfer_of_pureRepChangeBridgeII' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Spin4kAndQuotientBridgeIIDuhamelCollar4D.spin4k_pureRepChangeBridgeII_and_layer3A_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Spin4kAndQuotientBridgeIIDuhamelCollar4D.originPlaq4D' depends on axioms: [propext, Quot.sound]
+'Aperanton.Spin4kAndQuotientBridgeIIDuhamelCollar4D.singlePlaqQuarticDefect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Spin4kAndQuotientBridgeIIDuhamelCollar4D.plaqQuarticDefectVar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Spin4kAndQuotientBridgeIIDuhamelCollar4D.cubeQuarticDefect_var_le_singlePlaqQuarticDefectVar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Spin4kAndQuotientBridgeIIDuhamelCollar4D.duhamelBridgePlaq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Spin4kAndQuotientBridgeIIDuhamelCollar4D.duhamelActionExpect_wilson_eq_ymExpect4D_duhamelBridgePlaq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Spin4kAndQuotientBridgeIIDuhamelCollar4D.plaqEdgeLink4D' depends on axioms: [propext, Quot.sound]
+'Aperanton.Spin4kAndQuotientBridgeIIDuhamelCollar4D.ballInteriorPlaqPred' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Spin4kAndQuotientBridgeIIDuhamelCollar4D.ballCollarPlaqPred' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Spin4kAndQuotientBridgeIIDuhamelCollar4D.ballCollarPlaqFinset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Spin4kAndQuotientBridgeIIDuhamelCollar4D.ballBulkAction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Spin4kAndQuotientBridgeIIDuhamelCollar4D.ballCollarAction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Spin4kAndQuotientBridgeIIDuhamelCollar4D.ballCollarPlaqFinset_shell_and_card_le_768_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Spin4kAndQuotientBridgeIIDuhamelCollar4D.plaq_holonomy_local_in_ballLinkPred' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Spin4kAndQuotientBridgeIIDuhamelCollar4D.ballCondExpect_sub_eq_intervalIntegral_collarPlaqCov_and_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Spin4kAndQuotientBridgeIIDuhamelCollar4D.shiftedSpanningCutSetGoodEvent4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Spin4kAndQuotientBridgeIIDuhamelCollar4D.shiftedSpanningCutSet_exterior_and_bridgeII_duhamel_collar_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Spin4kAndQuotientBridgeIIDuhamelCollar4D.prod_plaqCubeCellField_exterior_of_plaqMinSiteDist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Spin4kAndQuotientBridgeIIDuhamelCollar4D.CollarDuhamelLayer3AHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Spin4kAndQuotientBridgeIIDuhamelCollar4D.minimalLayer3A_of_collarDuhamel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Spin4kAndQuotientBridgeIIDuhamelCollar4D.hlayer3A_transfer_of_collarDuhamel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Spin4kAndQuotientBridgeIIDuhamelCollar4D.spanningCutSet_fourLayer_clayComplete4D_of_collarDuhamel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Spin4kAndQuotientBridgeIIDuhamelCollar4D.centralCover_clusterFree_clayComplete4D_of_collarDuhamel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Spin4kAndQuotientBridgeIIDuhamelCollar4D.PureSpin4kCollarDuhamelHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Spin4kAndQuotientBridgeIIDuhamelCollar4D.all20_collarDuhamel_layer3A_master_weld' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Spin4kAndQuotientBridgeIIDuhamelCollar4D.spin8_bridgeII_collarDuhamel_and_clayComplete4D_weld' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Spin4kAndQuotientBridgeIIDuhamelCollar4D.sun2ToSO3GroupKerFin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Spin4kAndQuotientBridgeIIDuhamelCollar4D.su2_so3_collarDuhamel_and_clayComplete4D_weld' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

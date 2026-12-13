@@ -1,0 +1,16 @@
+'Aperanton.LayerChainConditionalMeanVarianceDecay4D.condMeanV' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LayerChainConditionalMeanVarianceDecay4D.continuous_condMeanV' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LayerChainConditionalMeanVarianceDecay4D.abs_condMeanV_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LayerChainConditionalMeanVarianceDecay4D.ChainConvex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LayerChainConditionalMeanVarianceDecay4D.condMeanV_variance_decay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

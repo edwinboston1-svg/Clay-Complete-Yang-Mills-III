@@ -1,0 +1,16 @@
+'Aperanton.FourStructuresOfEveryReducedMatchingFormFromTheNamedStatements4D.clayComplete4D_four_structures_with_gap_of_lastCold_twoLadder_matching_monotone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStructuresOfEveryReducedMatchingFormFromTheNamedStatements4D.clayComplete4D_four_structures_with_gap_of_lastCold_twoLadder_matching_second_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStructuresOfEveryReducedMatchingFormFromTheNamedStatements4D.clayComplete4D_four_structures_with_gap_of_lastCold_twoLadder_matching_logConcave' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStructuresOfEveryReducedMatchingFormFromTheNamedStatements4D.clayComplete4D_four_structures_with_gap_of_lastCold_twoLadder_matching_levels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStructuresOfEveryReducedMatchingFormFromTheNamedStatements4D.clayComplete4D_four_structures_with_gap_of_lastCold_twoLadder_matching_two_readings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

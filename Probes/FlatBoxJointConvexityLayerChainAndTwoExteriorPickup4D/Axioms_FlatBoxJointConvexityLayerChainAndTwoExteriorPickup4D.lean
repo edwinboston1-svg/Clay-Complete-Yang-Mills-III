@@ -1,0 +1,19 @@
+import Aperanton.FlatBoxJointConvexityLayerChainAndTwoExteriorPickup4D
+
+open Aperanton.FlatBoxJointConvexityLayerChainAndTwoExteriorPickup4D
+
+#print axioms append_mem_box
+#print axioms append_midpoint
+#print axioms sum_sq_append
+#print axioms midConvexOn_convexCombo
+#print axioms FlatChainConvex
+#print axioms flatChainConvex_succ_append
+#print axioms flatChainConvex_slice
+#print axioms midConvexOn_of_flatChainConvex
+#print axioms flatChainConvex_head_marginal
+#print axioms chainConvex_of_flatChainConvex
+#print axioms flatLayeredDensity_linPath_eq
+#print axioms flatChainConvex_linPath_of_ends
+#print axioms boxProbExpect_flatLayered_bounded_pickup_of_flat_ends
+#print axioms boxProbExpect_flatLayered_bounded_pickup_two_exteriors
+#print axioms boxProbExpect_flatLayered_bounded_pickup_two_exteriors_of_full_flat

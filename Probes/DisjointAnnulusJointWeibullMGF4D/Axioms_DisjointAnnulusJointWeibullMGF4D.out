@@ -1,0 +1,20 @@
+'Aperanton.DisjointAnnulusJointWeibullMGF4D.iInter_indicator_exp_sum_eq_prod_indicator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DisjointAnnulusJointWeibullMGF4D.compl_iInter_indicator_one_le_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DisjointAnnulusJointWeibullMGF4D.ymExpect4D_mul_ballCondExpect_le_measurable_bdd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DisjointAnnulusJointWeibullMGF4D.ymExpect4D_disjoint_balls_measurable_bdd_prod_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DisjointAnnulusJointWeibullMGF4D.annulusCondCentred_congr_ball_two_mul_add_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DisjointAnnulusJointWeibullMGF4D.dajw_multichannel_joint_weibull_mgf_of_collarUniform_origin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DisjointAnnulusJointWeibullMGF4D.dajw_candor_fence_4D' depends on axioms: [propext, Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,73 @@
+'Aperanton.MovingOctaveAsymptoticFreedomAndTreeCumulant4D.movingOctaveSel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MovingOctaveAsymptoticFreedomAndTreeCumulant4D.movingOctaveRadiusCap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MovingOctaveAsymptoticFreedomAndTreeCumulant4D.movingOctaveSel_spacing_and_log_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MovingOctaveAsymptoticFreedomAndTreeCumulant4D.movingOctaveSel_log_ratio_tendsto_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MovingOctaveAsymptoticFreedomAndTreeCumulant4D.movingOctaveSel_twoLoopBeta_squeeze_and_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MovingOctaveAsymptoticFreedomAndTreeCumulant4D.movingOctaveSel_twoPointRadialAF_coupling_weld' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MovingOctaveAsymptoticFreedomAndTreeCumulant4D.treeVertexKer4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MovingOctaveAsymptoticFreedomAndTreeCumulant4D.treeVertexBallInt4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MovingOctaveAsymptoticFreedomAndTreeCumulant4D.treeVertexLatSum4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MovingOctaveAsymptoticFreedomAndTreeCumulant4D.latHalfBox4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MovingOctaveAsymptoticFreedomAndTreeCumulant4D.treeVertexBallInt4D_and_latSum4D_upper_of_offDiagShell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MovingOctaveAsymptoticFreedomAndTreeCumulant4D.treeVertexBallInt4D_and_latSum4D_lower_and_squareConfig4D_pinch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MovingOctaveAsymptoticFreedomAndTreeCumulant4D.treeVertexBallInt4D_zero_diverges_as_inv_a_pow4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MovingOctaveAsymptoticFreedomAndTreeCumulant4D.treeVertex_and_hUrsell4_lb_pointwise_box_weld' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MovingOctaveAsymptoticFreedomAndTreeCumulant4D.ymConnCumulant4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MovingOctaveAsymptoticFreedomAndTreeCumulant4D.connSiteCumulant4_signedPerm4_shift_perm_and_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MovingOctaveAsymptoticFreedomAndTreeCumulant4D.su2_connSiteCumulant4_signedPerm4_shift_perm_and_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MovingOctaveAsymptoticFreedomAndTreeCumulant4D.ymExpect4D_zero_disjoint_link_cumulant4_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MovingOctaveAsymptoticFreedomAndTreeCumulant4D.su2_zero_coupling_posNeg_cube_cumulant4_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MovingOctaveAsymptoticFreedomAndTreeCumulant4D.su2_zero_coupling_overlapping_cumulant4_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MovingOctaveAsymptoticFreedomAndTreeCumulant4D.ymConnCumulant4_refl_quadruple_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MovingOctaveAsymptoticFreedomAndTreeCumulant4D.su2_ymConnCumulant4_refl_quadruple_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MovingOctaveAsymptoticFreedomAndTreeCumulant4D.su2_connSiteCumulant4_cellRefl0_quadruple_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MovingOctaveAsymptoticFreedomAndTreeCumulant4D.su2_refl_negHalf_foil_and_ising_sharpness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

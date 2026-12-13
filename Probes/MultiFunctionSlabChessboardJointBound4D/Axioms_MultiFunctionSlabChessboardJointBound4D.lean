@@ -1,0 +1,15 @@
+import Aperanton.MultiFunctionSlabChessboardJointBound4D
+
+open Aperanton.MultiFunctionSlabChessboardJointBound4D
+
+#print axioms neg_sub_one_val
+#print axioms keepRefl_const_of_run
+#print axioms keepRefl_run_double
+#print axioms arrangement_le_one_of_reflection_positive
+#print axioms arrangement_le_prod_of_reflection_positive
+#print axioms prod_split_halves
+#print axioms slabArrangement_shift
+#print axioms slabArrangement_rp_zero
+#print axioms slabArrangement_rp
+#print axioms ymExpect4D_multi_slab_chess_axis0
+#print axioms ymExpect4D_slab_set_joint_le

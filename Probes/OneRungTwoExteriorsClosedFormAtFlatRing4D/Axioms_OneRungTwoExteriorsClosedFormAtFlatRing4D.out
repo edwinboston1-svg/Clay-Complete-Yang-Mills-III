@@ -1,0 +1,40 @@
+'Aperanton.OneRungTwoExteriorsClosedFormAtFlatRing4D.ReadsTreeGaugeOn.mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungTwoExteriorsClosedFormAtFlatRing4D.ReadsTreeGaugeOn.mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungTwoExteriorsClosedFormAtFlatRing4D.readsTreeGaugeOn_roughRangeProd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungTwoExteriorsClosedFormAtFlatRing4D.twoSided_weaken' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungTwoExteriorsClosedFormAtFlatRing4D.roughRangeProd_measurable_and_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungTwoExteriorsClosedFormAtFlatRing4D.roughGroupWeight_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungTwoExteriorsClosedFormAtFlatRing4D.readsTreeGaugeOn_centrePickup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungTwoExteriorsClosedFormAtFlatRing4D.readsTreeGaugeOn_cleanBallGroupCutoff4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungTwoExteriorsClosedFormAtFlatRing4D.ball_subset_nestedRegion_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungTwoExteriorsClosedFormAtFlatRing4D.ballBuffer_subset_nestedRegion_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungTwoExteriorsClosedFormAtFlatRing4D.regCollar3_ball_subset_nestedRegion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungTwoExteriorsClosedFormAtFlatRing4D.regCollar3_strideGroup_subset_nestedRegion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungTwoExteriorsClosedFormAtFlatRing4D.nestedBallAnnulus_oneRung_twoExteriors_closedForm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

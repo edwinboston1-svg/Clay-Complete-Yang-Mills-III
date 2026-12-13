@@ -1,0 +1,10 @@
+'Aperanton.LastColdOneStepMatchingAtTheExactBar4D.swapDefect4D_dyadicLastCold_eq_bar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LastColdOneStepMatchingAtTheExactBar4D.eventually_floor_of_linear_growth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LastColdOneStepMatchingAtTheExactBar4D.clayComplete4D_of_lastCold_oneStep_matching_at_the_bar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,69 @@
+'Aperanton.WardIdentityOfTheIntegratedSliceLayerTurnsAndFibreCovariance4D.linkKerRatio_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WardIdentityOfTheIntegratedSliceLayerTurnsAndFibreCovariance4D.stapledBlockKer_eq_mul_prod_linkKerRatio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WardIdentityOfTheIntegratedSliceLayerTurnsAndFibreCovariance4D.stapledBlockKer_eq_unit_mul_unitKerRatio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WardIdentityOfTheIntegratedSliceLayerTurnsAndFibreCovariance4D.softFibreMean_unitKerRatio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WardIdentityOfTheIntegratedSliceLayerTurnsAndFibreCovariance4D.integratedSliceRise_eq_neg_log_softFibreMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WardIdentityOfTheIntegratedSliceLayerTurnsAndFibreCovariance4D.ymExpect4D_stapledBlockKer_gaugeTransform4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WardIdentityOfTheIntegratedSliceLayerTurnsAndFibreCovariance4D.softFibreMean_prod_linkKerRatio_gaugeTransform4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WardIdentityOfTheIntegratedSliceLayerTurnsAndFibreCovariance4D.integratedSliceRise_gaugeTransform4D_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WardIdentityOfTheIntegratedSliceLayerTurnsAndFibreCovariance4D.gaugeTransform4D_oneParamGauge_oneParamField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WardIdentityOfTheIntegratedSliceLayerTurnsAndFibreCovariance4D.ymExpect4D_stapledBlockKer_oneParamField_sub_gradient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WardIdentityOfTheIntegratedSliceLayerTurnsAndFibreCovariance4D.gaugeTransform4D_layerGauge_one' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.WardIdentityOfTheIntegratedSliceLayerTurnsAndFibreCovariance4D.integratedSliceRise_layerTurnField_of_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WardIdentityOfTheIntegratedSliceLayerTurnsAndFibreCovariance4D.twoLayerGauge_mul_inv_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WardIdentityOfTheIntegratedSliceLayerTurnsAndFibreCovariance4D.integratedSliceRise_twoLayerTurn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WardIdentityOfTheIntegratedSliceLayerTurnsAndFibreCovariance4D.unitKerRatio_twoLayerTurn_eq_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WardIdentityOfTheIntegratedSliceLayerTurnsAndFibreCovariance4D.softFibreMean_twoLayer_unitKerRatio_mul_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WardIdentityOfTheIntegratedSliceLayerTurnsAndFibreCovariance4D.layerTurns_rise_add_eq_neg_log_one_sub_fibreCov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WardIdentityOfTheIntegratedSliceLayerTurnsAndFibreCovariance4D.abs_layerTurns_rise_add_le_of_abs_fibreCov_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WardIdentityOfTheIntegratedSliceLayerTurnsAndFibreCovariance4D.prod_layerGauge_turn_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WardIdentityOfTheIntegratedSliceLayerTurnsAndFibreCovariance4D.prod_oneLayerTurn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WardIdentityOfTheIntegratedSliceLayerTurnsAndFibreCovariance4D.not_exists_gauge_oneLayerTurn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'probe_twoLayerTurn_values' depends on axioms: [propext, Quot.sound]
+'probe_twoLayerGauge_values' depends on axioms: [propext, Quot.sound]
+'probe_gauge_identity_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'probe_one_layer_is_not_a_gauge_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'probe_layer_gauge_on_the_box_of_side_two' depends on axioms: [propext, Quot.sound]
+'probe_oneParam_gauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

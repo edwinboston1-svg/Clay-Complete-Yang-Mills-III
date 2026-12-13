@@ -1,0 +1,10 @@
+import Aperanton.MarginalFreeEnergySandwichAndMixedDifferenceBound4D
+
+open Aperanton.MarginalFreeEnergySandwichAndMixedDifferenceBound4D
+
+#print axioms boxProbExpect_exp_neg_ge
+#print axioms boxFreeEnergy_sub_le
+#print axioms le_boxFreeEnergy_sub
+#print axioms boxFreeEnergy_mixed_step_le
+#print axioms boxFreeEnergy_mixed_difference_le
+#print axioms boxFreeEnergy_abs_mixed_difference_le

@@ -1,0 +1,8 @@
+import Aperanton.IntegratedSliceSecondDifferenceSofteningAlongAnyLift4D
+
+open Aperanton.IntegratedSliceSecondDifferenceSofteningAlongAnyLift4D
+
+#print axioms haarFreeEnergy_secondDifference_le_of_lift
+#print axioms neg_log_ymExpect4D_eq_haarFreeEnergy
+#print axioms neg_log_ymExpect4D_secondDifference_le_of_lift
+#print axioms stapled_integratedSlice_secondDifference_le_kernel

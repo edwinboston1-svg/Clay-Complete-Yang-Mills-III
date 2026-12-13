@@ -1,0 +1,31 @@
+'Aperanton.MasterMinimalCoreContinuumGap4D.groundedYangMills4D_of_unboundedCold_selfNorm_minimal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MasterMinimalCoreContinuumGap4D.hv_floor_reconciliation_canonical_vs_selfNorm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MasterMinimalCoreContinuumGap4D.groundedYangMills4D_of_twoLoop_minimal_four_walls' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MasterMinimalCoreContinuumGap4D.unique_fullSequence_groundedYangMills4D_of_symanzik_minimal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MasterMinimalCoreContinuumGap4D.massGapChain_interfaceICrit_discharged_for_all_simple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MasterMinimalCoreContinuumGap4D.master_minimalCore_clayCompleteYangMills4D_of_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MasterMinimalCoreContinuumGap4D.clayYangMillsUniformCarrier_and_statement_of_minimalCore' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MasterMinimalCoreContinuumGap4D.mmcg_zeroHyp_interfaceICrit_and_cAF_anchors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MasterMinimalCoreContinuumGap4D.mmcg_zeroHyp_nonvacuity_controls' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MasterMinimalCoreContinuumGap4D.mmcg_zeroHyp_abelian_exclusion_vs_simple_faithful' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

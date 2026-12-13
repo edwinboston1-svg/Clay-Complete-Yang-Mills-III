@@ -1,0 +1,15 @@
+'Aperanton.StepAndExitUnboundedCold4D.generalRangeExit_first_crossing_noUpperBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepAndExitUnboundedCold4D.StepS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StepAndExitUnboundedCold4D.ExitX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StepAndExitUnboundedCold4D.coldBox_and_unboundedCold_of_step_and_exit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepAndExitUnboundedCold4D.exists_minSide_exitX_of_window_poincare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepAndExitUnboundedCold4D.unboundedCold_of_step_and_window_poincare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

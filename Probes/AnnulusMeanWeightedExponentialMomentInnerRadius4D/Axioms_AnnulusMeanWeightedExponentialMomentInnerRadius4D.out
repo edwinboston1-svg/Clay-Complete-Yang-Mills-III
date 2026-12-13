@@ -1,0 +1,40 @@
+'Aperanton.AnnulusMeanWeightedExponentialMomentInnerRadius4D.exp_abs_annulusCondCentred_le_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnulusMeanWeightedExponentialMomentInnerRadius4D.ymExpect4D_weight_mul_exp_abs_annulusCondCentred_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnulusMeanWeightedExponentialMomentInnerRadius4D.ymExpect4D_exp_abs_annulusCondCentred_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnulusMeanWeightedExponentialMomentInnerRadius4D.ballCondExpect_nonneg_of_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnulusMeanWeightedExponentialMomentInnerRadius4D.ballCondExpect_add_const_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnulusMeanWeightedExponentialMomentInnerRadius4D.exp_abs_ballCondExpect_sub_le_of_softCompl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnulusMeanWeightedExponentialMomentInnerRadius4D.ymExpect4D_indicator_exp_abs_ballCondExpect_sub_le_of_softCompl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnulusMeanWeightedExponentialMomentInnerRadius4D.ymExpect4D_indicator_exp_abs_annulusCondCentred_le_of_softCompl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnulusMeanWeightedExponentialMomentInnerRadius4D.isClosed_softGoodExteriorEvent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnulusMeanWeightedExponentialMomentInnerRadius4D.measurableSet_softGoodExteriorEvent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnulusMeanWeightedExponentialMomentInnerRadius4D.ymExpect4D_indicator_compl_softGoodExteriorEvent_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnulusMeanWeightedExponentialMomentInnerRadius4D.ymExpect4D_softWeight_mul_le_indicator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnulusMeanWeightedExponentialMomentInnerRadius4D.ymExpect4D_annulusCondCentred_mgf_and_compl_of_softSingleBall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

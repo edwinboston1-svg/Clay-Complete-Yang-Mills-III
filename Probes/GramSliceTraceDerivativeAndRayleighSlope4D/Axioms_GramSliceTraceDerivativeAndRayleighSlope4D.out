@@ -1,0 +1,112 @@
+'Aperanton.GramSliceTraceDerivativeAndRayleighSlope4D.matrixPowDeriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceTraceDerivativeAndRayleighSlope4D.rayleighDiag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceTraceDerivativeAndRayleighSlope4D.hasDerivAt_matrix_pow_trace_eq_nsmul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceTraceDerivativeAndRayleighSlope4D.hermitian_pow_mul_trace_eq_sum_rayleigh' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceTraceDerivativeAndRayleighSlope4D.excitedPosModes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceTraceDerivativeAndRayleighSlope4D.excitedNormSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceTraceDerivativeAndRayleighSlope4D.tracePowDefect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceTraceDerivativeAndRayleighSlope4D.rayleighDefectDeriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceTraceDerivativeAndRayleighSlope4D.hasDerivAt_log_trace_pow_and_vacuum_cancel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceTraceDerivativeAndRayleighSlope4D.renyiHalf_weighted_log_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceTraceDerivativeAndRayleighSlope4D.rayleigh_renyiHalf_defect_deriv_le_of_summed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceTraceDerivativeAndRayleighSlope4D.rayleigh_renyiHalf_defect_deriv_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceTraceDerivativeAndRayleighSlope4D.wPolyDeriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceTraceDerivativeAndRayleighSlope4D.spatWeight3DDeriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceTraceDerivativeAndRayleighSlope4D.halfSpat3DDeriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceTraceDerivativeAndRayleighSlope4D.polyModeFnDeriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceTraceDerivativeAndRayleighSlope4D.rawSliceFeatDeriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceTraceDerivativeAndRayleighSlope4D.avgSliceFeatDeriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceTraceDerivativeAndRayleighSlope4D.gramSliceDeriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceTraceDerivativeAndRayleighSlope4D.hasDerivAt_gramSlice_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceTraceDerivativeAndRayleighSlope4D.gramRayleighDiag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceTraceDerivativeAndRayleighSlope4D.gramExcitedPosModes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceTraceDerivativeAndRayleighSlope4D.gramDefectDeriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceTraceDerivativeAndRayleighSlope4D.GramSliceRayleighRates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceTraceDerivativeAndRayleighSlope4D.gramSlice_hasDerivAt_polyAxis0Defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceTraceDerivativeAndRayleighSlope4D.polyAxis0Defect_interval_stretch_of_rayleigh' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceTraceDerivativeAndRayleighSlope4D.exactAxis0Defect_of_eventually_rayleigh_stretch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceTraceDerivativeAndRayleighSlope4D.swapDefect4D_rung_of_eventually_rayleigh_stretch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceTraceDerivativeAndRayleighSlope4D.crossing2x2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceTraceDerivativeAndRayleighSlope4D.crossing2x2Deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceTraceDerivativeAndRayleighSlope4D.crossing2x2_isHermitian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceTraceDerivativeAndRayleighSlope4D.crossing3x3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceTraceDerivativeAndRayleighSlope4D.crossing3x3Deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceTraceDerivativeAndRayleighSlope4D.crossing3x3_isHermitian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceTraceDerivativeAndRayleighSlope4D.crossing2x2_top_not_diff_and_smooth_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceTraceDerivativeAndRayleighSlope4D.crossing3x3_excited_crossing_rayleigh_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramSliceTraceDerivativeAndRayleighSlope4D.su2_su3_gramSlice_concrete_checks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

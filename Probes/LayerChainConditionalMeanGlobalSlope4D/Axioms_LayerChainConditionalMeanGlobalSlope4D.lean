@@ -1,0 +1,13 @@
+import Aperanton.LayerChainConditionalMeanGlobalSlope4D
+
+open Aperanton.LayerChainConditionalMeanGlobalSlope4D
+
+#print axioms le_of_forall_nat_le_add_div
+#print axioms abs_sub_le_of_local_quadratic
+#print axioms chainConvex_continuous
+#print axioms chainConvex_midConvexOn
+#print axioms chainSlopeConst
+#print axioms chainSlopeConst_nonneg
+#print axioms sqrt_mul_le_chainSlopeConst
+#print axioms condMeanV_succ_lipschitz
+#print axioms condMeanV_succ_subgaussian_mgf

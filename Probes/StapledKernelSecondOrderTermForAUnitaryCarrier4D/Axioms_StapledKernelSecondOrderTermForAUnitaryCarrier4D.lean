@@ -1,0 +1,12 @@
+import Aperanton.StapledKernelSecondOrderTermForAUnitaryCarrier4D
+
+open Aperanton.StapledKernelSecondOrderTermForAUnitaryCarrier4D
+
+#print axioms abs_re_trace_mul_le_frobNorm
+#print axioms frobNorm_rho_eq
+#print axioms frobNorm_mul_rho
+#print axioms abs_charPlaq_mul_sub_le_frobNorm
+#print axioms frobNorm_rho_commutator_sub_one_le
+#print axioms abs_charPlaq_pair_le_frobNorm
+#print axioms charPlaq_mul_comm
+#print axioms stapled_integratedSlice_secondDifference_le_wilson_add_carrierTerm

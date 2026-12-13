@@ -1,0 +1,8 @@
+import Aperanton.LastColdOneStepMatchingFromTheTwoLadderComparison4D
+
+set_option autoImplicit false
+
+open Aperanton.LastColdOneStepMatchingFromTheTwoLadderComparison4D
+
+#print axioms abs_swapDefect4D_oneStep_le_of_twoLadderBaseData
+#print axioms clayComplete4D_of_lastCold_twoLadder_matching

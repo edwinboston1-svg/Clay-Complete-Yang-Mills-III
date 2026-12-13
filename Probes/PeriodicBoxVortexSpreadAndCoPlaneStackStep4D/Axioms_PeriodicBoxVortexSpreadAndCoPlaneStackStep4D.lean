@@ -1,0 +1,16 @@
+import Aperanton.PeriodicBoxVortexSpreadAndCoPlaneStackStep4D
+
+open Aperanton Aperanton.PeriodicBoxVortexSpreadAndCoPlaneStackStep4D
+
+#print axioms u1AspectTwistRatio_stepA_stepB_cancel
+#print axioms u1VillainTruncRatio_cube4_double_invariant
+#print axioms PeriodicBoxVortexSpreadAndCoPlaneStackStep4D.Zt_pos
+#print axioms Zt_swap01_eq_of_plane01
+#print axioms Zt_coPlane_double_le_sq
+#print axioms periodicStepA_fluxOdds_eq
+#print axioms periodicStepB_twistRatio_eq
+#print axioms periodicCubeDouble_twistRatio_eq
+#print axioms u1_refutes_dyadicTwistRatioStepLaw
+#print axioms su2_cold80_of_dyadicTwistStep_and_neutralCold160
+#print axioms exists_dyadic_twistRatio_above_bar
+#print axioms periodicFluxOdds_involution

@@ -1,0 +1,25 @@
+'Aperanton.MultiscaleSchurFormRecursionAndCurvedTrilinearStageStep4D.blockSchurStepForm4D_nonneg_homog_and_gauge_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleSchurFormRecursionAndCurvedTrilinearStageStep4D.iterBlockSchurForm4D_nonneg_gauge_inv_and_upper_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleSchurFormRecursionAndCurvedTrilinearStageStep4D.blockSchurStepForm4D_base_two_sided_curl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleSchurFormRecursionAndCurvedTrilinearStageStep4D.boxMarginalNegLog_midpoint_defect_blockSchurStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleSchurFormRecursionAndCurvedTrilinearStageStep4D.boxMarginalNegLog_iterated_zeroLoss_formSchur' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleSchurFormRecursionAndCurvedTrilinearStageStep4D.covariantTrilinearShiftDensity_midpoint_on_average_additive_loss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleSchurFormRecursionAndCurvedTrilinearStageStep4D.ladderStiffness_additive_recursion_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleSchurFormRecursionAndCurvedTrilinearStageStep4D.wilsonChart_trilinearLift_squareMismatch_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

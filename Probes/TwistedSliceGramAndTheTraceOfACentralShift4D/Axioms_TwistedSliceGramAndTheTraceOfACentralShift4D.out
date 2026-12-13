@@ -1,0 +1,24 @@
+'Aperanton.TwistedSliceGramAndTheTraceOfACentralShift4D.stepShift_zero' depends on axioms: [propext, Quot.sound]
+'Aperanton.TwistedSliceGramAndTheTraceOfACentralShift4D.stepShift_of_ne' depends on axioms: [propext, Quot.sound]
+'Aperanton.TwistedSliceGramAndTheTraceOfACentralShift4D.halfSpat3D_stepShift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwistedSliceGramAndTheTraceOfACentralShift4D.continuous_stepShift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwistedSliceGramAndTheTraceOfACentralShift4D.stepGram_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwistedSliceGramAndTheTraceOfACentralShift4D.stepGram_of_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwistedSliceGramAndTheTraceOfACentralShift4D.twPolyBoltzmann_sliceSplit_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwistedSliceGramAndTheTraceOfACentralShift4D.integral_timelike_twPolyBoltzmann_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwistedSliceGramAndTheTraceOfACentralShift4D.twPolyPartition_eq_trace_twGram' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

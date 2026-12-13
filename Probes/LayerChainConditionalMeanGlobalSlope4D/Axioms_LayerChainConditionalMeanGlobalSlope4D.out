@@ -1,0 +1,28 @@
+'Aperanton.LayerChainConditionalMeanGlobalSlope4D.le_of_forall_nat_le_add_div' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LayerChainConditionalMeanGlobalSlope4D.abs_sub_le_of_local_quadratic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LayerChainConditionalMeanGlobalSlope4D.chainConvex_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LayerChainConditionalMeanGlobalSlope4D.chainConvex_midConvexOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LayerChainConditionalMeanGlobalSlope4D.chainSlopeConst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LayerChainConditionalMeanGlobalSlope4D.chainSlopeConst_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LayerChainConditionalMeanGlobalSlope4D.sqrt_mul_le_chainSlopeConst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LayerChainConditionalMeanGlobalSlope4D.condMeanV_succ_lipschitz' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LayerChainConditionalMeanGlobalSlope4D.condMeanV_succ_subgaussian_mgf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

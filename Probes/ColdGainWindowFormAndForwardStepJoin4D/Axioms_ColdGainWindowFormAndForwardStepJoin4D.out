@@ -1,0 +1,45 @@
+'Aperanton.ColdGainWindowFormAndForwardStepJoin4D.ColdGainOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ColdGainWindowFormAndForwardStepJoin4D.coldGainOn_of_coldGain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdGainWindowFormAndForwardStepJoin4D.WindowForwardStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdGainWindowFormAndForwardStepJoin4D.coldGainOn_of_windowForwardStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdGainWindowFormAndForwardStepJoin4D.unboundedCold_of_coldGainOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdGainWindowFormAndForwardStepJoin4D.coldGainOn_of_unboundedCold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdGainWindowFormAndForwardStepJoin4D.unboundedCold_iff_coldGainOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdGainWindowFormAndForwardStepJoin4D.unboundedCold_of_windowForwardStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdGainWindowFormAndForwardStepJoin4D.carrier_unboundedCold_of_windowForwardStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdGainWindowFormAndForwardStepJoin4D.pointHot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ColdGainWindowFormAndForwardStepJoin4D.coldCoupling_pointHot_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdGainWindowFormAndForwardStepJoin4D.pointHot_separates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdGainWindowFormAndForwardStepJoin4D.coldGain_of_rung_at_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdGainWindowFormAndForwardStepJoin4D.coldGain_of_additive_loss_at_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdGainWindowFormAndForwardStepJoin4D.depth_four_loss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdGainWindowFormAndForwardStepJoin4D.mem_coldCouplings_iff_coldCoupling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

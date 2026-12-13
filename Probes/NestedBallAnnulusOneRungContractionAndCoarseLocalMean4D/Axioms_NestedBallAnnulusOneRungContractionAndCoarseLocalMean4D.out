@@ -1,0 +1,51 @@
+'Aperanton.NestedBallAnnulusOneRungContractionAndCoarseLocalMean4D.cubeShiftSite_blockSite4D_zeroParity' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.NestedBallAnnulusOneRungContractionAndCoarseLocalMean4D.plaqCubeCellCarrier4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallAnnulusOneRungContractionAndCoarseLocalMean4D.plaqCubeCellCarrier4D_carrierOnto_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallAnnulusOneRungContractionAndCoarseLocalMean4D.plaqCubeCellCarrier4D_laws' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallAnnulusOneRungContractionAndCoarseLocalMean4D.stepSetIntegral_bilinear_of_subset_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallAnnulusOneRungContractionAndCoarseLocalMean4D.cleanBallGroupCutoff4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallAnnulusOneRungContractionAndCoarseLocalMean4D.cleanBallRefCenter4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallAnnulusOneRungContractionAndCoarseLocalMean4D.cleanBallRefCenter4D_locality_and_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallAnnulusOneRungContractionAndCoarseLocalMean4D.concentricBlockBall_buffered_stepSetCondExpect_centred_allVc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallAnnulusOneRungContractionAndCoarseLocalMean4D.nestedBallAnnulusBlockRegion4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallAnnulusOneRungContractionAndCoarseLocalMean4D.nestedBallAnnulusLinkSlice4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallAnnulusOneRungContractionAndCoarseLocalMean4D.nestedBallAnnulusLinkSlice4D_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallAnnulusOneRungContractionAndCoarseLocalMean4D.strideAnnulusGroupCutoff4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallAnnulusOneRungContractionAndCoarseLocalMean4D.strideAnnulusGroup_stepSetCondExpect_two_sided' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallAnnulusOneRungContractionAndCoarseLocalMean4D.jointRoughGroupProd4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallAnnulusOneRungContractionAndCoarseLocalMean4D.nestedBallAnnulus_oneRung_centred_contraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallAnnulusOneRungContractionAndCoarseLocalMean4D.plaqCubeCellField_oneRung_centred_contraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

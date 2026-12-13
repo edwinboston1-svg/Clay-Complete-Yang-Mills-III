@@ -1,0 +1,16 @@
+import Aperanton.PocketMeanLeastGluingCostFromMeanLinkDistance4D
+
+open Aperanton.PocketMeanLeastGluingCostFromMeanLinkDistance4D
+
+#print axioms plaquetteHolonomy4D_congr_fourLinks
+#print axioms stapledPathDeficit_congr_ends
+#print axioms touchCost_congr_on_reads
+#print axioms touchCost_nonneg
+#print axioms touchCost_le_of_linkwise_on_reads
+#print axioms gluingCost_le_of_reference
+#print axioms linkDistance_nonneg
+#print axioms continuous_linkDistance
+#print axioms gluingCost_le_of_linkDistance
+#print axioms meanLeastGluingCost_of_meanLinkDistance
+#print axioms pocketMeanLeastGluingCostHyp_of_meanLinkDistance
+#print axioms stepSetCondExpect_exists_connectedBadPocket_le_of_meanLinkDistance

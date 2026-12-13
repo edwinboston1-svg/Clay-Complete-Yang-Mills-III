@@ -1,0 +1,14 @@
+/-
+Axioms of the module SublevelSlopeOnFrequentSides4D (the Clay-synthesis page, section 9AP). 2026-11-30.
+-/
+import Aperanton.SublevelSlopeOnFrequentSides4D
+
+#print axioms Aperanton.SublevelSlopeOnFrequentSides4D.tendsto_sum_indicator_const_of_infinite
+#print axioms Aperanton.SublevelSlopeOnFrequentSides4D.lastColdOf_le_double
+#print axioms Aperanton.SublevelSlopeOnFrequentSides4D.lastColdOf_dyadic_ge_on
+#print axioms Aperanton.SublevelSlopeOnFrequentSides4D.lastColdOf_dyadic_tendsto_of_slopes_on
+#print axioms Aperanton.SublevelSlopeOnFrequentSides4D.lastColdOf_dyadic_tendsto_of_slope_frequently
+#print axioms Aperanton.SublevelSlopeOnFrequentSides4D.unboundedCold_of_slopes_on
+#print axioms Aperanton.SublevelSlopeOnFrequentSides4D.unboundedCold_of_slope_frequently
+#print axioms Aperanton.SublevelSlopeOnFrequentSides4D.eventually_slope_gt_of_not_unboundedCold
+#print axioms Aperanton.SublevelSlopeOnFrequentSides4D.unboundedCold_of_linear_slopes_of_series

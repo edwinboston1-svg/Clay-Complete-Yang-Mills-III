@@ -1,0 +1,46 @@
+'Aperanton.ExponentialMomentsOfNestedMeansFromIncrementBounds4D.expMul_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialMomentsOfNestedMeansFromIncrementBounds4D.expMul_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialMomentsOfNestedMeansFromIncrementBounds4D.nestedCondMeans_id' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialMomentsOfNestedMeansFromIncrementBounds4D.NestedCondMeans.mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialMomentsOfNestedMeansFromIncrementBounds4D.exp_mul_le_cosh_add_sinh_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialMomentsOfNestedMeansFromIncrementBounds4D.exp_le_one_add_add_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialMomentsOfNestedMeansFromIncrementBounds4D.condHoeffding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialMomentsOfNestedMeansFromIncrementBounds4D.condVariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialMomentsOfNestedMeansFromIncrementBounds4D.mean_increment_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialMomentsOfNestedMeansFromIncrementBounds4D.exp_moment_chain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialMomentsOfNestedMeansFromIncrementBounds4D.azuma_hoeffding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialMomentsOfNestedMeansFromIncrementBounds4D.exp_moment_of_condVariances' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialMomentsOfNestedMeansFromIncrementBounds4D.sum_range_le_geometric' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialMomentsOfNestedMeansFromIncrementBounds4D.exp_moment_of_geometric_condVariances' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialMomentsOfNestedMeansFromIncrementBounds4D.exp_abs_moment_of_geometric_condVariances' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

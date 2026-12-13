@@ -1,0 +1,26 @@
+'Aperanton.MultiChannelChainWindow4D.reflLinkConfig0_gaugeTransform4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiChannelChainWindow4D.cellRefl0SymPartner_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiChannelChainWindow4D.cellRefl0SymPartner_cellRefl0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiChannelChainWindow4D.cellRefl0SymPartner_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiChannelChainWindow4D.cellRefl0SymPartner_shift0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiChannelChainWindow4D.abs_cellRefl0SymPartner_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiChannelChainWindow4D.continuous_cellRefl0SymPartner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiChannelChainWindow4D.abs_mcChainPoly_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.MultiChannelChainWindow4D.mcChainPoly_gauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.MultiChannelChainWindow4D.mcChainPoly_reads_slab' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.MultiChannelChainWindow4D.mc_rung' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

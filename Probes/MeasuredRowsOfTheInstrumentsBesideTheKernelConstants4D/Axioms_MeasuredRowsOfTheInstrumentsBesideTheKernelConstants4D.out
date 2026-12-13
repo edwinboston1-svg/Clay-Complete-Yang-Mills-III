@@ -1,0 +1,307 @@
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.sourceRecords_length' does not depend on any axioms
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.su2OneLoopStep_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.su2OneLoopStep_gt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.olNeu_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.olTotal_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.olTotal_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.olRichardson_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.olFeynman_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.olSide_even' depends on axioms: [propext]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.oneLoopReading_olSide' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.abs_oneLoopReading_four_sub_kernel_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.abs_olRichardson_four_sub_kernel_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.neutral_reading_eq_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.oneLoopReading_double_4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.abs_oneLoopReading_double_4_add_step_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.oneLoopReading_double_6' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.abs_oneLoopReading_double_6_add_step_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.oneLoopReading_double_8' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.abs_oneLoopReading_double_8_add_step_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.oneLoopReading_double_10' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.abs_oneLoopReading_double_10_add_step_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.oneLoopReading_double_12' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.abs_oneLoopReading_double_12_add_step_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.oneLoopReading_double_16' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.abs_oneLoopReading_double_16_add_step_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.oneLoopReading_double_20' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.abs_oneLoopReading_double_20_add_step_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.oneLoopReading_double_24' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.abs_oneLoopReading_double_24_add_step_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.oneLoopReading_double_32' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.abs_oneLoopReading_double_32_add_step_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.oneLoopReading_double_48' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.abs_oneLoopReading_double_48_add_step_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.oneLoopReading_double_64' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.abs_oneLoopReading_double_64_add_step_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.s5Cells_length' does not depend on any axioms
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.s5Gain_0_6' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.two_step_lt_s5Gain_0_6' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.s5Gain_0_7' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.two_step_lt_s5Gain_0_7' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.s5Gain_1_5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.two_step_lt_s5Gain_1_5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.s5Gain_2_5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.two_step_lt_s5Gain_2_5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.s5Gain_3_5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.two_step_lt_s5Gain_3_5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.s5Gain_4_5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.two_step_lt_s5Gain_4_5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.s5Slope_0_6' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.s5Slope_0_7' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.s5Slope_0_8' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.s5Slope_0_10' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.s5Slope_ratio_0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.s5Slope_1_5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.s5Slope_1_6' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.s5Slope_1_7' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.s5Slope_1_8' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.s5Slope_1_10' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.s5Slope_ratio_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.s5Slope_2_5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.s5Slope_2_6' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.s5Slope_2_7' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.s5Slope_2_8' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.s5Slope_2_10' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.s5Slope_ratio_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.s5Slope_3_5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.s5Slope_3_6' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.s5Slope_3_7' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.s5Slope_3_8' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.s5Slope_3_10' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.s5Slope_ratio_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.sigMeasured_near_twoLoop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.sigScan_near_twoLoop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.pairDrop_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.two_step_lt_pairDrop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.ownSigma_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.samplerKatZero_missed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.uOne_flat_0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.uOne_flat_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.ownDrop_6' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.ownDrop_6_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.two_step_lt_ownDrop_6' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.ownDrop_9' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.ownDrop_9_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.two_step_lt_ownDrop_9' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.ownDrop_12' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.ownDrop_12_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.two_step_lt_ownDrop_12' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.ownDrop_15' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.ownDrop_15_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.two_step_lt_ownDrop_15' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.abs_ownB_7_sub_table_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.abs_ownB_8_sub_table_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.abs_ownB_10_sub_table_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.abs_ownB_11_sub_table_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.five_grows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.s4_scale_falls' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.pkLargest_suTwo_flat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.pkLargest_circle_grows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.lv_one_crossing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.lv_rises_with_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.lvTwoShift_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.lvTwoPerDoubling_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D.step_lt_lvTwoPerDoubling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

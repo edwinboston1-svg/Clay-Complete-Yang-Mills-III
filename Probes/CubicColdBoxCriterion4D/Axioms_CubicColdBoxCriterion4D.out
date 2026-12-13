@@ -1,0 +1,33 @@
+'Aperanton.CubicColdBoxCriterion4D.bump_box4_step0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CubicColdBoxCriterion4D.bump_box4_step1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CubicColdBoxCriterion4D.bump_box4_step2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CubicColdBoxCriterion4D.bump_box4_step3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CubicColdBoxCriterion4D.cubic_eq_sum_boxDefect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CubicColdBoxCriterion4D.boxDefect_le_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CubicColdBoxCriterion4D.sideOf' depends on axioms: [propext]
+'Aperanton.CubicColdBoxCriterion4D.instNeZeroSideOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CubicColdBoxCriterion4D.transverseOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CubicColdBoxCriterion4D.instNeZeroTransverseOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CubicColdBoxCriterion4D.logZBox' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CubicColdBoxCriterion4D.logZBox_symBox' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CubicColdBoxCriterion4D.boxDefect_logZBox_eq_exactAxis0Defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubicColdBoxCriterion4D.boxDefect_logZBox_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CubicColdBoxCriterion4D.swapDefect4D_eq_boxDefect_logZBox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubicColdBoxCriterion4D.cubicDefect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CubicColdBoxCriterion4D.cubicDefect_eq_logZBox' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CubicColdBoxCriterion4D.swapDefect4D_le_cubicDefect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubicColdBoxCriterion4D.cubicDefect_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CubicColdBoxCriterion4D.cubicDefect_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CubicColdBoxCriterion4D.swapDefect4D_le_of_cubicDefect_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubicColdBoxCriterion4D.unboundedCold_of_cubicDefect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

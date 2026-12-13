@@ -1,0 +1,43 @@
+'Aperanton.LadderConditionalMeansAreNestedAndRungTermsHaveExponentialMoments4D.integrable_trajCond_integrand' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderConditionalMeansAreNestedAndRungTermsHaveExponentialMoments4D.trajCondExpect_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderConditionalMeansAreNestedAndRungTermsHaveExponentialMoments4D.trajCondExpect_const_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderConditionalMeansAreNestedAndRungTermsHaveExponentialMoments4D.trajCondExpect_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderConditionalMeansAreNestedAndRungTermsHaveExponentialMoments4D.trajCondExpect_of_patch_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderConditionalMeansAreNestedAndRungTermsHaveExponentialMoments4D.trajCondExpect_mul_of_patch_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderConditionalMeansAreNestedAndRungTermsHaveExponentialMoments4D.patch_invariant_of_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderConditionalMeansAreNestedAndRungTermsHaveExponentialMoments4D.trajCondExpect_of_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderConditionalMeansAreNestedAndRungTermsHaveExponentialMoments4D.nestedCondMeans_ladderMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderConditionalMeansAreNestedAndRungTermsHaveExponentialMoments4D.ladder_azuma_hoeffding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderConditionalMeansAreNestedAndRungTermsHaveExponentialMoments4D.ladder_exp_moment_of_condVariances' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderConditionalMeansAreNestedAndRungTermsHaveExponentialMoments4D.ladder_exp_moment_of_geometric_condVariances' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderConditionalMeansAreNestedAndRungTermsHaveExponentialMoments4D.ladder_exp_abs_moment_of_geometric_condVariances' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderConditionalMeansAreNestedAndRungTermsHaveExponentialMoments4D.trajCondExpect_exp_le_of_bounded_rungTerms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

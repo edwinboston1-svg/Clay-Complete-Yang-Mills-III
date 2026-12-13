@@ -1,0 +1,7 @@
+'Aperanton.ClayCompleteWeldFromSummableTwoLoopStepsOfTheLastColdSchedule4D.unboundedCold_and_transmutation_of_lastCold_summable_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClayCompleteWeldFromSummableTwoLoopStepsOfTheLastColdSchedule4D.clayComplete4D_of_lastCold_forward_twoLoop_summable_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,22 @@
+'Aperanton.HessianFormIsCovariantUnderTheAxisPermutations4D.forceSum_permLinkConfig' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianFormIsCovariantUnderTheAxisPermutations4D.softFibreMean_permLinkConfig' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianFormIsCovariantUnderTheAxisPermutations4D.softFibreMean_unitKernel_permLinkConfig' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianFormIsCovariantUnderTheAxisPermutations4D.hessFormW_permLinkConfig' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianFormIsCovariantUnderTheAxisPermutations4D.hessKernelW_permLinkConfig' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianFormIsCovariantUnderTheAxisPermutations4D.crossKernel_hessKernelW_permLinkConfig' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianFormIsCovariantUnderTheAxisPermutations4D.stiffTensor_crossKernel_hessKernelW_permLinkConfig' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

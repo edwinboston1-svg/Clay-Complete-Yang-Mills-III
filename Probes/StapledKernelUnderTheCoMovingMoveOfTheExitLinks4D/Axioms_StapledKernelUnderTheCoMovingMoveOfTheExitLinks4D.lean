@@ -1,0 +1,28 @@
+import Aperanton.StapledKernelUnderTheCoMovingMoveOfTheExitLinks4D
+
+open Aperanton.StapledKernelUnderTheCoMovingMoveOfTheExitLinks4D
+
+#print axioms exitLink_eq_blockSite
+#print axioms exitMove_apply
+#print axioms exitMove_intra
+#print axioms exitMove_exitLink
+#print axioms continuous_exitMove
+#print axioms measurePreserving_exitMove_linkHaar4D
+#print axioms condStepHol_exitMove_blockSite
+#print axioms fwdTransPath_exitMove
+#print axioms longTwoStep_exitMove
+#print axioms stapledPathHolonomy_exitMove
+#print axioms stapledLinkAct_exitMove
+#print axioms stapledLinkAct_exitMove_comoving
+#print axioms stapledLinkNorm_exitMove
+#print axioms stapledBlockKer_exitMove_comoving
+#print axioms stapledBlockKer_exitMove_comoving_of_central
+#print axioms stapledBlockKer_exitMove_comoving_of_comm
+#print axioms mul_update_one
+#print axioms update_one_central
+#print axioms stapledBlockKer_exitMove_comoving_single
+#print axioms ymExpect4D_stapledBlockKer_comoved_of_central
+#print axioms ymExpect4D_stapledBlockKer_comoved_ratio_of_central
+#print axioms central_inv
+#print axioms stapled_integratedSlice_secondDifference_le_wilson_of_central
+#print axioms stapled_integratedSlice_secondDifference_le_wilson_of_comm

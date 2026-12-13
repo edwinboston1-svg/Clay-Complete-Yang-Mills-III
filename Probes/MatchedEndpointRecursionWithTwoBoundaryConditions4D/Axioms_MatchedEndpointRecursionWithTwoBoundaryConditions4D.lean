@@ -1,0 +1,9 @@
+import Aperanton.MatchedEndpointRecursionWithTwoBoundaryConditions4D
+
+set_option autoImplicit false
+
+open Aperanton.MatchedEndpointRecursionWithTwoBoundaryConditions4D
+
+#print axioms shape_bound_of_coupling_bound
+#print axioms coupling_bound_of_shape_bound
+#print axioms matched_endpoint_bound

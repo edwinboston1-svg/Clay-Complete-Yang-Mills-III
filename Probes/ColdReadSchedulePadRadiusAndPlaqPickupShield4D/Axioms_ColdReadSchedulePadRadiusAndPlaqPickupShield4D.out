@@ -1,0 +1,61 @@
+'Aperanton.ColdReadSchedulePadRadiusAndPlaqPickupShield4D.walshBit_zero_eq_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdReadSchedulePadRadiusAndPlaqPickupShield4D.even_walshCoordNat_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdReadSchedulePadRadiusAndPlaqPickupShield4D.walshCoordNat_succ_mod_two_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdReadSchedulePadRadiusAndPlaqPickupShield4D.walshSite_succ_eq_blockSite4D_zeroParity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdReadSchedulePadRadiusAndPlaqPickupShield4D.walshSite_succ_eq_dblSite4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdReadSchedulePadRadiusAndPlaqPickupShield4D.plaqCubeCellCarrier4D_walshSite_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdReadSchedulePadRadiusAndPlaqPickupShield4D.oddCornerFoilSite4D' depends on axioms: [propext, Quot.sound]
+'Aperanton.ColdReadSchedulePadRadiusAndPlaqPickupShield4D.oddCornerFoilOutLink4D' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ColdReadSchedulePadRadiusAndPlaqPickupShield4D.plaqCubeCellField_oddCorner_not_coreBlock_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdReadSchedulePadRadiusAndPlaqPickupShield4D.plaqCubeCellField_oddCorner_not_coreBlock_local_lie' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdReadSchedulePadRadiusAndPlaqPickupShield4D.faithfulTwoLoopBetaSchedule_linear_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdReadSchedulePadRadiusAndPlaqPickupShield4D.faithfulTwoLoopBetaSchedule_eventually_linear_band' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdReadSchedulePadRadiusAndPlaqPickupShield4D.singleBall_padRadius_exceeds_linearCap_at_topRung' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdReadSchedulePadRadiusAndPlaqPickupShield4D.asymptotic_lastColdSchedule_eventually_linear_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdReadSchedulePadRadiusAndPlaqPickupShield4D.bounded_schedule_fails_linear_floor_foil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdReadSchedulePadRadiusAndPlaqPickupShield4D.stepSetCondExpect_plaqCubeCell_capped_shield_all_outsides' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdReadSchedulePadRadiusAndPlaqPickupShield4D.stepSetCondExpect_plaqCubeCell_strideGroups_shield_all_outsides' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdReadSchedulePadRadiusAndPlaqPickupShield4D.allRung_twoCase_plaqCubeCell_shield_le_inv32_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdReadSchedulePadRadiusAndPlaqPickupShield4D.allRung_twoCase_shield_fits_dyadicBaseRadius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdReadSchedulePadRadiusAndPlaqPickupShield4D.pyrCondExpect_walshSite_twoCase_plaqCubeCell_shield' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdReadSchedulePadRadiusAndPlaqPickupShield4D.linearChartCap_of_pow_five_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

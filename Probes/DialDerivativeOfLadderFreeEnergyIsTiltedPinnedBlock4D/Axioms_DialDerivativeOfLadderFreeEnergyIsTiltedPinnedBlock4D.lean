@@ -1,0 +1,15 @@
+import Aperanton.DialDerivativeOfLadderFreeEnergyIsTiltedPinnedBlock4D
+
+open Aperanton.DialDerivativeOfLadderFreeEnergyIsTiltedPinnedBlock4D
+
+#print axioms hasDerivAt_pinnedBlock_exp_dial
+#print axioms hasDerivAt_log_pinnedBlock_exp_dial
+#print axioms hasDerivAt_log_pinnedBlock_exp_dial_zero
+#print axioms dialledCoarseWeight_eq
+#print axioms dialledCoarseWeight_pos
+#print axioms hasDerivAt_log_dialledCoarseWeight
+#print axioms hasDerivAt_log_dialledCoarseWeight_zero
+#print axioms levelBlock_eq_trajCondExpect_succ
+#print axioms levelBlock_oscLe_succ
+#print axioms levelBlock_zero_oscLe_of_level
+#print axioms pinnedBlock_oscLe_of_level

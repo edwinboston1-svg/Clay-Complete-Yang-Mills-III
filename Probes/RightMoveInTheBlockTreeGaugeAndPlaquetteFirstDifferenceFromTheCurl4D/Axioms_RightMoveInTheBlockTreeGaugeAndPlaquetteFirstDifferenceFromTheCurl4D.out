@@ -1,0 +1,121 @@
+'Aperanton.RightMoveInTheBlockTreeGaugeAndPlaquetteFirstDifferenceFromTheCurl4D.endConj' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.RightMoveInTheBlockTreeGaugeAndPlaquetteFirstDifferenceFromTheCurl4D.endConj_apply' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.RightMoveInTheBlockTreeGaugeAndPlaquetteFirstDifferenceFromTheCurl4D.endConj_of_eq_one' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.RightMoveInTheBlockTreeGaugeAndPlaquetteFirstDifferenceFromTheCurl4D.endConj_eq_self_of_commute' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.RightMoveInTheBlockTreeGaugeAndPlaquetteFirstDifferenceFromTheCurl4D.configRightMul_gaugeTransform4D' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.RightMoveInTheBlockTreeGaugeAndPlaquetteFirstDifferenceFromTheCurl4D.wilsonAction4D_configRightMul_gaugeTransform4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RightMoveInTheBlockTreeGaugeAndPlaquetteFirstDifferenceFromTheCurl4D.treeGaugeConfig' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.RightMoveInTheBlockTreeGaugeAndPlaquetteFirstDifferenceFromTheCurl4D.treeGaugeConfig_eq_one_of_mem_treeLinkFinset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RightMoveInTheBlockTreeGaugeAndPlaquetteFirstDifferenceFromTheCurl4D.treeRightField' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.RightMoveInTheBlockTreeGaugeAndPlaquetteFirstDifferenceFromTheCurl4D.treeRightMove' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.RightMoveInTheBlockTreeGaugeAndPlaquetteFirstDifferenceFromTheCurl4D.gaugeTransform4D_treeRightMove' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.RightMoveInTheBlockTreeGaugeAndPlaquetteFirstDifferenceFromTheCurl4D.continuous_intraBlockTreeGauge_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RightMoveInTheBlockTreeGaugeAndPlaquetteFirstDifferenceFromTheCurl4D.continuous_treeGaugeConfig' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RightMoveInTheBlockTreeGaugeAndPlaquetteFirstDifferenceFromTheCurl4D.continuous_treeRightField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RightMoveInTheBlockTreeGaugeAndPlaquetteFirstDifferenceFromTheCurl4D.continuous_treeRightMove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RightMoveInTheBlockTreeGaugeAndPlaquetteFirstDifferenceFromTheCurl4D.measurePreserving_treeRightMove_linkHaar4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RightMoveInTheBlockTreeGaugeAndPlaquetteFirstDifferenceFromTheCurl4D.stapledLinkAct_gaugeTransform4D_of_coarseGauge_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RightMoveInTheBlockTreeGaugeAndPlaquetteFirstDifferenceFromTheCurl4D.stapledLinkAct_treeGaugeConfig' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RightMoveInTheBlockTreeGaugeAndPlaquetteFirstDifferenceFromTheCurl4D.stapledLinkAct_treeRightMove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RightMoveInTheBlockTreeGaugeAndPlaquetteFirstDifferenceFromTheCurl4D.wilsonAction4D_treeGaugeConfig' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RightMoveInTheBlockTreeGaugeAndPlaquetteFirstDifferenceFromTheCurl4D.wilsonAction4D_treeRightMove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RightMoveInTheBlockTreeGaugeAndPlaquetteFirstDifferenceFromTheCurl4D.MixClose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RightMoveInTheBlockTreeGaugeAndPlaquetteFirstDifferenceFromTheCurl4D.mixClose_mul_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RightMoveInTheBlockTreeGaugeAndPlaquetteFirstDifferenceFromTheCurl4D.mixClose_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RightMoveInTheBlockTreeGaugeAndPlaquetteFirstDifferenceFromTheCurl4D.mixClose_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RightMoveInTheBlockTreeGaugeAndPlaquetteFirstDifferenceFromTheCurl4D.mixClose_plaquetteHolonomy4D_rightMove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RightMoveInTheBlockTreeGaugeAndPlaquetteFirstDifferenceFromTheCurl4D.frobNorm_plaquette_rightMove_firstDifference_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RightMoveInTheBlockTreeGaugeAndPlaquetteFirstDifferenceFromTheCurl4D.PairMixClose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RightMoveInTheBlockTreeGaugeAndPlaquetteFirstDifferenceFromTheCurl4D.frobNorm_add_eight_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RightMoveInTheBlockTreeGaugeAndPlaquetteFirstDifferenceFromTheCurl4D.pairMixClose_mul_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RightMoveInTheBlockTreeGaugeAndPlaquetteFirstDifferenceFromTheCurl4D.pairMixClose_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RightMoveInTheBlockTreeGaugeAndPlaquetteFirstDifferenceFromTheCurl4D.pairMixClose_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RightMoveInTheBlockTreeGaugeAndPlaquetteFirstDifferenceFromTheCurl4D.pairMixClose_plaquetteHolonomy4D_rightMove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RightMoveInTheBlockTreeGaugeAndPlaquetteFirstDifferenceFromTheCurl4D.plaqMixedMatrix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RightMoveInTheBlockTreeGaugeAndPlaquetteFirstDifferenceFromTheCurl4D.frobNorm_plaqMixedMatrix_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RightMoveInTheBlockTreeGaugeAndPlaquetteFirstDifferenceFromTheCurl4D.frobNorm_plaqMixedMatrix_pair_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RightMoveInTheBlockTreeGaugeAndPlaquetteFirstDifferenceFromTheCurl4D.abs_re_trace_plaqMixedMatrix_pair_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RightMoveInTheBlockTreeGaugeAndPlaquetteFirstDifferenceFromTheCurl4D.charPlaq_plaquette_rightMove_secondDifference_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RightMoveInTheBlockTreeGaugeAndPlaquetteFirstDifferenceFromTheCurl4D.wilsonAction4D_rightMove_secondDifference_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RightMoveInTheBlockTreeGaugeAndPlaquetteFirstDifferenceFromTheCurl4D.stapled_integratedSlice_secondDifference_le_of_treeRightMove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RightMoveInTheBlockTreeGaugeAndPlaquetteFirstDifferenceFromTheCurl4D.frobNorm_rho_conj_sub_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RightMoveInTheBlockTreeGaugeAndPlaquetteFirstDifferenceFromTheCurl4D.frobNorm_rho_plaquette_treeGaugeConfig_sub_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'probe_comm_rightMove_gauge' depends on axioms: [propext, Quot.sound]
+'probe_s3_endConj_moves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'probe_plaqMixedMatrix_unit_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

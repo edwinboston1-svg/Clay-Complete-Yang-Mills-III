@@ -1,0 +1,28 @@
+'Aperanton.IdentityCoverSpecSO4LatticeLimitCorrelatorWeld4D.clayCompleteCorrelator_of_rescaledLoop_tensor_system_and_ward_ope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverSpecSO4LatticeLimitCorrelatorWeld4D.clayCompleteCorrelator_of_identityCover_specSO4Reduced_at_latticeLimit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverSpecSO4LatticeLimitCorrelatorWeld4D.specSO4Reduced_of_continuumSO4Master' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverSpecSO4LatticeLimitCorrelatorWeld4D.clayCompleteCorrelator_of_identityCover_continuumSO4Master_at_latticeLimit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverSpecSO4LatticeLimitCorrelatorWeld4D.SpectralLayer3BAtScheduleLimitHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverSpecSO4LatticeLimitCorrelatorWeld4D.SpectralLayer3BAtLatticeLimitHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverSpecSO4LatticeLimitCorrelatorWeld4D.latticeLimitTarget_of_spectralAtLatticeLimit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverSpecSO4LatticeLimitCorrelatorWeld4D.clayCompleteCorrelator_of_unboundedCold_farGeometry_twoLoop_and_spectral_layer3B' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverSpecSO4LatticeLimitCorrelatorWeld4D.clayCompleteCorrelator_of_step_exit_farGeometry_twoLoop_and_spectral_layer3B' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

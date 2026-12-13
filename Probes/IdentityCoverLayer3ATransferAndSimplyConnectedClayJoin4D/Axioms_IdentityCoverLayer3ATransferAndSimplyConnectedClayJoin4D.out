@@ -1,0 +1,7 @@
+'Aperanton.IdentityCoverLayer3ATransferAndSimplyConnectedClayJoin4D.layer3A_transfer_of_same_plaq_and_killing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverLayer3ATransferAndSimplyConnectedClayJoin4D.spanningCutSet_clayComplete4D_of_simplyConnected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

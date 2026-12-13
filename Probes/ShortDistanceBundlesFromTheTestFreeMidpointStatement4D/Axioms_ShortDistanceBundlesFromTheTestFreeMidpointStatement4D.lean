@@ -1,0 +1,5 @@
+import Aperanton.ShortDistanceBundlesFromTheTestFreeMidpointStatement4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.ShortDistanceBundlesFromTheTestFreeMidpointStatement4D.threeBundles_of_testFreeMidpoint_and_named_statements

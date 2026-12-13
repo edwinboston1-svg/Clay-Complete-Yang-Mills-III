@@ -1,0 +1,11 @@
+import Aperanton.StapledLinkKernelUniformSupBound4D
+
+open Aperanton.StapledLinkKernelUniformSupBound4D
+
+#print axioms abs_charPlaq_mul_sub_le
+#print axioms stapledLinkAct_mul_ge_of_ball
+#print axioms stapledLinkNorm_ge_of_ball
+#print axioms stapledLinkKer_le_of_ball
+#print axioms stapledLinkKer_le_poly
+#print axioms stapledLinkKer_le_poly_const
+#print axioms simple_stapledLinkKer_le_poly

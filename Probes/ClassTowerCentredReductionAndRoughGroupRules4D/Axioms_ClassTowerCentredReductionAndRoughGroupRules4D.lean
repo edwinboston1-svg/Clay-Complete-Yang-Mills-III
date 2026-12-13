@@ -1,0 +1,17 @@
+import Aperanton.ClassTowerCentredReductionAndRoughGroupRules4D
+
+open Aperanton.ClassTowerCentredReductionAndRoughGroupRules4D
+
+#print axioms ofCondExpectTower
+#print axioms ClassCondExpectTower.adm_smul
+#print axioms ClassCondExpectTower.adm_sub
+#print axioms ClassCondExpectTower.E_sub
+#print axioms ClassCondExpectTower.globalE_sub
+#print axioms ClassCondExpectTower.abs_E_le
+#print axioms ClassCondExpectTower.abs_globalE_le
+#print axioms ClassCondExpectTower.E_nonneg
+#print axioms ClassCondExpectTower.E_le_one
+#print axioms abs_E_centred_le_of_two_sided
+#print axioms cleanGroup_centered_reduction_on_class
+#print axioms multiplicativeRoughStep_split_bound_on_class
+#print axioms nestedRoughGroups_joint_contraction_on_class

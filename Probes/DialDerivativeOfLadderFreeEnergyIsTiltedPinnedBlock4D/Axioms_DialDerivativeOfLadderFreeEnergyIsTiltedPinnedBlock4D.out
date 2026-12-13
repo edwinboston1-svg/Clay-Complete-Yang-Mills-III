@@ -1,0 +1,34 @@
+'Aperanton.DialDerivativeOfLadderFreeEnergyIsTiltedPinnedBlock4D.hasDerivAt_pinnedBlock_exp_dial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DialDerivativeOfLadderFreeEnergyIsTiltedPinnedBlock4D.hasDerivAt_log_pinnedBlock_exp_dial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DialDerivativeOfLadderFreeEnergyIsTiltedPinnedBlock4D.hasDerivAt_log_pinnedBlock_exp_dial_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DialDerivativeOfLadderFreeEnergyIsTiltedPinnedBlock4D.dialledCoarseWeight_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DialDerivativeOfLadderFreeEnergyIsTiltedPinnedBlock4D.dialledCoarseWeight_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DialDerivativeOfLadderFreeEnergyIsTiltedPinnedBlock4D.hasDerivAt_log_dialledCoarseWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DialDerivativeOfLadderFreeEnergyIsTiltedPinnedBlock4D.hasDerivAt_log_dialledCoarseWeight_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DialDerivativeOfLadderFreeEnergyIsTiltedPinnedBlock4D.levelBlock_eq_trajCondExpect_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DialDerivativeOfLadderFreeEnergyIsTiltedPinnedBlock4D.levelBlock_oscLe_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DialDerivativeOfLadderFreeEnergyIsTiltedPinnedBlock4D.levelBlock_zero_oscLe_of_level' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DialDerivativeOfLadderFreeEnergyIsTiltedPinnedBlock4D.pinnedBlock_oscLe_of_level' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

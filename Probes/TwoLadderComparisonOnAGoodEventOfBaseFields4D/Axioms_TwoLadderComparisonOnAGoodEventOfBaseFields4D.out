@@ -1,0 +1,13 @@
+'Aperanton.TwoLadderComparisonOnAGoodEventOfBaseFields4D.abs_log_integral_sub_le_of_logRatio_on' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLadderComparisonOnAGoodEventOfBaseFields4D.abs_log_linkHaar_integral_sub_le_on' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLadderComparisonOnAGoodEventOfBaseFields4D.abs_pairDefect_sub_le_on' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLadderComparisonOnAGoodEventOfBaseFields4D.twoLadder_swapDefect4D_diff_le_on' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

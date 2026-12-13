@@ -1,0 +1,13 @@
+'Aperanton.FarGeometryCorrelatorClayWeld4D.CoverFarGeometryLayer2AHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FarGeometryCorrelatorClayWeld4D.coverSpanningCutSetLayer2AHyp_of_farGeometry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FarGeometryCorrelatorClayWeld4D.clayCompleteCorrelator_of_unboundedCold_farGeometry_and_layer3B_atLatticeLimit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FarGeometryCorrelatorClayWeld4D.clayCompleteCorrelator_of_step_exit_farGeometry_and_layer3B_atLatticeLimit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

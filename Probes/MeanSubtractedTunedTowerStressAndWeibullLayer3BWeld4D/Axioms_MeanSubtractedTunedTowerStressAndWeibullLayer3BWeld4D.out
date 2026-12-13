@@ -1,0 +1,39 @@
+'Aperanton.MeanSubtractedTunedTowerStressAndWeibullLayer3BWeld4D.ymExpect4D_orientedPlaq_eq_plaqItemMean4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanSubtractedTunedTowerStressAndWeibullLayer3BWeld4D.plaqItemMean4D_actCellPlaqItem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanSubtractedTunedTowerStressAndWeibullLayer3BWeld4D.wickProperSubList_tunedValid_and_combo_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanSubtractedTunedTowerStressAndWeibullLayer3BWeld4D.meanSubtractedTunedTower4D_classLaws_and_cellRefl0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanSubtractedTunedTowerStressAndWeibullLayer3BWeld4D.curvBilinear_charPlaq_trace_and_deficit_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanSubtractedTunedTowerStressAndWeibullLayer3BWeld4D.abs_plaqDual_and_plaqStress_le_plaqCubeDeficit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanSubtractedTunedTowerStressAndWeibullLayer3BWeld4D.sun_stress_moment_dichotomy_unscaled_vs_tuned' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanSubtractedTunedTowerStressAndWeibullLayer3BWeld4D.multinomial_factorial_le_pow_mul_factorial_pow' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.MeanSubtractedTunedTowerStressAndWeibullLayer3BWeld4D.subtractedPlaqCombo_moments_and_annulus_subWeibull_mgf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanSubtractedTunedTowerStressAndWeibullLayer3BWeld4D.sun_subtractedPlaqCombo_subWeibull_mgf_evenBox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanSubtractedTunedTowerStressAndWeibullLayer3BWeld4D.subtractedPlaqCombo_zero_beta_mgf_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanSubtractedTunedTowerStressAndWeibullLayer3BWeld4D.primitiveAtLatticeLimit_of_freeBaseTowerClass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanSubtractedTunedTowerStressAndWeibullLayer3BWeld4D.clayCompleteCorrelator_of_defectStep_uvWindowCutSet_and_freeBaseTower3B' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

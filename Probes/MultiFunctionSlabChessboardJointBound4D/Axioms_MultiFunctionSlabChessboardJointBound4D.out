@@ -1,0 +1,30 @@
+'Aperanton.MultiFunctionSlabChessboardJointBound4D.neg_sub_one_val' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiFunctionSlabChessboardJointBound4D.keepRefl_const_of_run' depends on axioms: [propext, Quot.sound]
+'Aperanton.MultiFunctionSlabChessboardJointBound4D.keepRefl_run_double' depends on axioms: [propext, Quot.sound]
+'Aperanton.MultiFunctionSlabChessboardJointBound4D.arrangement_le_one_of_reflection_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiFunctionSlabChessboardJointBound4D.arrangement_le_prod_of_reflection_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiFunctionSlabChessboardJointBound4D.prod_split_halves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiFunctionSlabChessboardJointBound4D.slabArrangement_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiFunctionSlabChessboardJointBound4D.slabArrangement_rp_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiFunctionSlabChessboardJointBound4D.slabArrangement_rp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiFunctionSlabChessboardJointBound4D.ymExpect4D_multi_slab_chess_axis0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiFunctionSlabChessboardJointBound4D.ymExpect4D_slab_set_joint_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,67 @@
+'Aperanton.ComplexCouplingStripTwoConstants4D.wilsonPartition4DComplex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComplexCouplingStripTwoConstants4D.wilsonPartition4DComplex_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComplexCouplingStripTwoConstants4D.wilsonPartition4DComplex_ofReal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComplexCouplingStripTwoConstants4D.norm_wilsonPartition4DComplex_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComplexCouplingStripTwoConstants4D.differentiable_wilsonPartition4DComplex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComplexCouplingStripTwoConstants4D.ZeroFreeLogPairOnBall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComplexCouplingStripTwoConstants4D.ZeroFreeLogPairOnBall.complexDefect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComplexCouplingStripTwoConstants4D.ZeroFreeLogPairOnBall.complexDefect_ofReal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComplexCouplingStripTwoConstants4D.borelCaratheodory_complexDefect_ball' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComplexCouplingStripTwoConstants4D.hadamard_verticalStrip_twoConstants_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComplexCouplingStripTwoConstants4D.swapDefect4D_cold_of_hadamard_excitedTrace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComplexCouplingStripTwoConstants4D.stripQuad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ComplexCouplingStripTwoConstants4D.stripMobius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ComplexCouplingStripTwoConstants4D.slitDiscMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ComplexCouplingStripTwoConstants4D.stripQuad_re_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComplexCouplingStripTwoConstants4D.stripQuad_add_one_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComplexCouplingStripTwoConstants4D.norm_stripMobius_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComplexCouplingStripTwoConstants4D.slitDiscMap_mem_closedBall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComplexCouplingStripTwoConstants4D.slitDiscMap_leftEdge_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComplexCouplingStripTwoConstants4D.slitDiscMap_real_hit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComplexCouplingStripTwoConstants4D.diffContOnCl_slitDiscMap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComplexCouplingStripTwoConstants4D.complexDefect_slitDisc_twoConstants' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComplexCouplingStripTwoConstants4D.tendsto_doublyExp_mul_exp_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComplexCouplingStripTwoConstants4D.unboundedCold_of_frequent_zeroFree_discs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

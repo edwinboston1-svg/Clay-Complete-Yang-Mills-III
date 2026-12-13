@@ -1,0 +1,15 @@
+import Aperanton.SoftBlockClosedFormAndMismatchCarriesTheSlope4D
+
+open Aperanton.SoftBlockClosedFormAndMismatchCarriesTheSlope4D
+
+#print axioms card_link4D_scaleBox4D
+#print axioms sum_lowLink_level
+#print axioms softTopCount_eq
+#print axioms softBotOsc_eq
+#print axioms softErr_eq
+#print axioms one_sub_ratio_sq_sq_le
+#print axioms one_sub_softLam_sq_le
+#print axioms softBlock_factor_le
+#print axioms softBlock_factor_le_one
+#print axioms abs_centres_mismatch_le_abs_defectSlope_add_osc
+#print axioms abs_pinnedBlock_mismatch_le_abs_defectSlope_add_osc

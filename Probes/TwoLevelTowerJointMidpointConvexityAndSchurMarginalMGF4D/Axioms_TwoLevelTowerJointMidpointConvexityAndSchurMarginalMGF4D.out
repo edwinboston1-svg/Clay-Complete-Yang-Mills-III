@@ -1,0 +1,43 @@
+'Aperanton.TwoLevelTowerJointMidpointConvexityAndSchurMarginalMGF4D.midpointCoercive_boxMarginal_of_joint_penalty_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLevelTowerJointMidpointConvexityAndSchurMarginalMGF4D.midpointCoercive_boxMarginal_recovers_lsmc3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLevelTowerJointMidpointConvexityAndSchurMarginalMGF4D.coarseBox_subgaussian_mgf_of_midpointCoercive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLevelTowerJointMidpointConvexityAndSchurMarginalMGF4D.unitary_re_trace_sub_eq_and_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLevelTowerJointMidpointConvexityAndSchurMarginalMGF4D.wilsonAction4D_canonicalCoarseBg_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLevelTowerJointMidpointConvexityAndSchurMarginalMGF4D.wilsonChartNegAction_firstDiff_force_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLevelTowerJointMidpointConvexityAndSchurMarginalMGF4D.wilsonChartNegAction_midpointCoercive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLevelTowerJointMidpointConvexityAndSchurMarginalMGF4D.twoLevelCanonicalChartMap_zero_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLevelTowerJointMidpointConvexityAndSchurMarginalMGF4D.twoLevelCanonicalChartMap_groupField_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLevelTowerJointMidpointConvexityAndSchurMarginalMGF4D.bchLogVec_midpoint_and_diff_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLevelTowerJointMidpointConvexityAndSchurMarginalMGF4D.twoLevelCanonicalChartMap_midpoint_and_y_diff_l1_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLevelTowerJointMidpointConvexityAndSchurMarginalMGF4D.twoLevel_linear_plaq_stapled_coercive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLevelTowerJointMidpointConvexityAndSchurMarginalMGF4D.kappaTwoLevelCoarse_pos_and_zero_foil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLevelTowerJointMidpointConvexityAndSchurMarginalMGF4D.twoLevelSoftBlockLadder_midpointCoercive_and_marginal_mgf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

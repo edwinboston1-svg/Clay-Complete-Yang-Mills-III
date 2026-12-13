@@ -1,0 +1,34 @@
+'Aperanton.HessianOfTheIntegratedSliceUnderAnyGaugeInvariantFineWeight4D.ymExpect4D_weight_mul_stapledBlockKer_gaugeTransform4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceUnderAnyGaugeInvariantFineWeight4D.ymExpect4D_weight_mul_stapledBlockKer_mul_gradientForce_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceUnderAnyGaugeInvariantFineWeight4D.hessFormW_gradient_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceUnderAnyGaugeInvariantFineWeight4D.hasDerivAt_neg_log_ymExpect4D_weight_ray' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceUnderAnyGaugeInvariantFineWeight4D.hasDerivAt_ray_force_mean_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceUnderAnyGaugeInvariantFineWeight4D.hessFormW_eq_sum_hessKernelW' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceUnderAnyGaugeInvariantFineWeight4D.hessKernelW_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceUnderAnyGaugeInvariantFineWeight4D.hessKernelW_gaugeNull' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceUnderAnyGaugeInvariantFineWeight4D.ymExpect4D_zero_weight_mul_stapledBlockKer_eq_stepStapledWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceUnderAnyGaugeInvariantFineWeight4D.hessKernelW_gaugeNull_iterStapledBoltzmann4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceUnderAnyGaugeInvariantFineWeight4D.hasDerivAt_ray_force_mean_iterStapledBoltzmann4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

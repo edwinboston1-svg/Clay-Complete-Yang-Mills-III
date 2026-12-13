@@ -1,0 +1,13 @@
+'Aperanton.FibreMeanSecondResponseToACoarseLinkIsAThirdCumulant4D.hasDerivAt_softFibreMean_moving_observable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FibreMeanSecondResponseToACoarseLinkIsAThirdCumulant4D.hasDerivAt_softFibreMean_response' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FibreMeanSecondResponseToACoarseLinkIsAThirdCumulant4D.curveFibreWeight_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FibreMeanSecondResponseToACoarseLinkIsAThirdCumulant4D.hasDerivAt_softFibreMean_weighted_stapled_response' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

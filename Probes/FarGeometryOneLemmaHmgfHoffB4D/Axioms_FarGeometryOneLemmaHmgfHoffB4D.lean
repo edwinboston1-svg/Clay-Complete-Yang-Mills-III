@@ -1,0 +1,10 @@
+import Aperanton.FarGeometryOneLemmaHmgfHoffB4D
+
+#print axioms Aperanton.FarGeometryOneLemmaHmgfHoffB4D.ballCondExpect_congr_fibre
+#print axioms Aperanton.FarGeometryOneLemmaHmgfHoffB4D.patchBallLinks_eq_of_not_ball
+#print axioms Aperanton.FarGeometryOneLemmaHmgfHoffB4D.shell_clause_of_stateDependent_increment_bound
+#print axioms Aperanton.FarGeometryOneLemmaHmgfHoffB4D.riccati_mgf_of_affine_potential
+#print axioms Aperanton.FarGeometryOneLemmaHmgfHoffB4D.FarGeometryIncrementHyp
+#print axioms Aperanton.FarGeometryOneLemmaHmgfHoffB4D.hmgf_and_hoffB_of_farGeometry_increment
+
+-- DECLARATIONS LISTED 6

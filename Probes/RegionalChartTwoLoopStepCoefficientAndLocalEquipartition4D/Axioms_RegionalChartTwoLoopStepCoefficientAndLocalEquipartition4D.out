@@ -1,0 +1,43 @@
+'Aperanton.RegionalChartTwoLoopStepCoefficientAndLocalEquipartition4D.hmatch_uvWindow_at_cAFCube_of_spanningCutSet_logSubgrid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalChartTwoLoopStepCoefficientAndLocalEquipartition4D.uvWindowSpanningCutSet_and_J0_of_S6_and_clauses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalChartTwoLoopStepCoefficientAndLocalEquipartition4D.boxProbExpect_coord_virial_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalChartTwoLoopStepCoefficientAndLocalEquipartition4D.boxProbExpect_weighted_virial_le_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalChartTwoLoopStepCoefficientAndLocalEquipartition4D.exists_isMinOn_boxSet_coord_variational_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalChartTwoLoopStepCoefficientAndLocalEquipartition4D.banded_weighted_quadratic_coercive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalChartTwoLoopStepCoefficientAndLocalEquipartition4D.weighted_virial_second_moment_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalChartTwoLoopStepCoefficientAndLocalEquipartition4D.torus4D_exp_siteInfDist_sum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalChartTwoLoopStepCoefficientAndLocalEquipartition4D.midConvex_chart_plaqDeficit_equipartition_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalChartTwoLoopStepCoefficientAndLocalEquipartition4D.boxProbExpect_even_odd_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalChartTwoLoopStepCoefficientAndLocalEquipartition4D.boxProbExpect_parity_twoLoop_logRatio_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalChartTwoLoopStepCoefficientAndLocalEquipartition4D.hasenfratzStepInvariant_cauchy_and_limit_of_twoLoopSandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalChartTwoLoopStepCoefficientAndLocalEquipartition4D.twoLoopMatchWeight_stepCoupling_tendsto_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalChartTwoLoopStepCoefficientAndLocalEquipartition4D.twoLoopMatchWeight_wrongRatio_diverges_foil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

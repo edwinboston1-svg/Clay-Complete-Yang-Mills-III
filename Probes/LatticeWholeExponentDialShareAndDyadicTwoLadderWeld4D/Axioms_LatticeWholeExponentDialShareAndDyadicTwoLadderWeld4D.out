@@ -1,0 +1,54 @@
+'Aperanton.LatticeWholeExponentDialShareAndDyadicTwoLadderWeld4D.wholeDialledOneRungWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeWholeExponentDialShareAndDyadicTwoLadderWeld4D.wholeDialledOneRungWeight_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeWholeExponentDialShareAndDyadicTwoLadderWeld4D.neg_log_wholeDialledOneRungWeight_eq_haarFreeEnergy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeWholeExponentDialShareAndDyadicTwoLadderWeld4D.hasDerivAt_log_wholeDialledOneRungWeight_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeWholeExponentDialShareAndDyadicTwoLadderWeld4D.hasDerivAt_secondDiff_neg_log_dialledCoarseWeight_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeWholeExponentDialShareAndDyadicTwoLadderWeld4D.wholeDialled_secondDifference_le_of_coMovingLift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeWholeExponentDialShareAndDyadicTwoLadderWeld4D.sixteen_subSquares_quarterAngle_symanzik_share' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeWholeExponentDialShareAndDyadicTwoLadderWeld4D.expMean_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeWholeExponentDialShareAndDyadicTwoLadderWeld4D.expMean_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeWholeExponentDialShareAndDyadicTwoLadderWeld4D.expMean_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeWholeExponentDialShareAndDyadicTwoLadderWeld4D.logPairDefect_sub_abs_le_of_bulkCancelled_osc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeWholeExponentDialShareAndDyadicTwoLadderWeld4D.twoLadder_swapDefect4D_diff_le_of_baseLogRatio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeWholeExponentDialShareAndDyadicTwoLadderWeld4D.twoLadder_swapDefect4D_endpoints_of_baseTilt_and_rem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeWholeExponentDialShareAndDyadicTwoLadderWeld4D.odd_side_no_positive_rung_ladder' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.LatticeWholeExponentDialShareAndDyadicTwoLadderWeld4D.DyadicLadderEndpointBoundsAboveHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeWholeExponentDialShareAndDyadicTwoLadderWeld4D.dyadicLadderEndpoints_of_allSides_hend' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeWholeExponentDialShareAndDyadicTwoLadderWeld4D.clayComplete4D_of_dyadicLadderEndpoints_anchor_and_rungTerms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeWholeExponentDialShareAndDyadicTwoLadderWeld4D.clayComplete4D_of_dyadicLadderEndpoints_strictColdBox_and_rungTerms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

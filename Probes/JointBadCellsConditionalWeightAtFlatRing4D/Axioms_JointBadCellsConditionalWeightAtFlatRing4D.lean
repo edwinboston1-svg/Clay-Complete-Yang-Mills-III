@@ -1,0 +1,16 @@
+import Aperanton.JointBadCellsConditionalWeightAtFlatRing4D
+
+open Aperanton.JointBadCellsConditionalWeightAtFlatRing4D
+
+#print axioms indicator_one_mem_Icc
+#print axioms stepSetCondExpect_finset_sum
+#print axioms stepSetCondExpect_indicator_le_sum
+#print axioms flatCollarPeierlsBound_eq_mul_exp
+#print axioms one_le_flatCollarPeierlsBound_zero
+#print axioms simple_badCellSet_stepSetCondExpect_le_flatCollarPeierlsBound
+#print axioms simple_jointBadCells_stepSetCondExpect_le
+#print axioms simple_jointRough_stepSetCondExpect_prod_le
+#print axioms prod_card_mul_flatCollarPeierlsBound_le_pow
+#print axioms simple_jointRough_stepSetCondExpect_prod_le_pow
+#print axioms treeGaugeFixedNonTree_canonicalFineField
+#print axioms pairDeficit_canonicalCoarseBg_treeGauge_canonicalFineField

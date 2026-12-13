@@ -1,0 +1,14 @@
+import Aperanton.KernelBracketAlongAnyPairOfMovesAndUnitaryWordCalculus4D
+
+open Aperanton.KernelBracketAlongAnyPairOfMovesAndUnitaryWordCalculus4D
+
+#print axioms stapledLinkKer_pairBracket_le
+#print axioms stapledBlockKer_pairBracket_le
+#print axioms stapled_integratedSlice_secondDifference_le_of_pairOfMoves
+#print axioms frobNorm_rho_mul_sub_le
+#print axioms frobNorm_rho_mul_pair_le
+#print axioms frobNorm_rho_inv_sub_one
+#print axioms frobNorm_rho_add_inv_sub_two_le
+#print axioms frobNorm_rho_mul_right_sub
+#print axioms frobNorm_rho_mul_right_pair_le
+#print axioms abs_charPlaq_pair_sub_le_frobNorm

@@ -1,0 +1,52 @@
+'Aperanton.IteratedDressedDescentAndPostBulkWindowUNB4D.so3AdjointPlaq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IteratedDressedDescentAndPostBulkWindowUNB4D.su2CenterNegOne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IteratedDressedDescentAndPostBulkWindowUNB4D.sunCenterElem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IteratedDressedDescentAndPostBulkWindowUNB4D.su2_postBulk_negTrace_exp_le_and_so3_blind_foil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IteratedDressedDescentAndPostBulkWindowUNB4D.sun_postBulk_centerCore_and_antipodal_exp_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IteratedDressedDescentAndPostBulkWindowUNB4D.klineDressedBlockedEffBoltzmann4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IteratedDressedDescentAndPostBulkWindowUNB4D.singleStep_ratio3_oneLoop_violates_gradedKPDobrushin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IteratedDressedDescentAndPostBulkWindowUNB4D.klineDressedStep_partition_and_swapDefect_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IteratedDressedDescentAndPostBulkWindowUNB4D.fiveDimClassicalIterCoupling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IteratedDressedDescentAndPostBulkWindowUNB4D.af_linear_descent_invSq_sum_le_and_u1_5d_foils' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IteratedDressedDescentAndPostBulkWindowUNB4D.ratio3WrappingPolymerCutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IteratedDressedDescentAndPostBulkWindowUNB4D.ratio3_wrapping_polymer_superexp_sum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IteratedDressedDescentAndPostBulkWindowUNB4D.KlineIteratedDressedDescentSystem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IteratedDressedDescentAndPostBulkWindowUNB4D.CompactPostBulkDressedColdHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IteratedDressedDescentAndPostBulkWindowUNB4D.unboundedCold_of_iteratedDressedDescent_and_postBulkWindow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IteratedDressedDescentAndPostBulkWindowUNB4D.unboundedCold_iff_postBulk_compact_window_divergent_slopes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IteratedDressedDescentAndPostBulkWindowUNB4D.iddp_su2_su3_postBulk_foils_and_descent_anchor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

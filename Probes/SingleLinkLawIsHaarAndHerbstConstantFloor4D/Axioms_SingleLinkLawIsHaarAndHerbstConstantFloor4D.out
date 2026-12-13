@@ -1,0 +1,28 @@
+'Aperanton.SingleLinkLawIsHaarAndHerbstConstantFloor4D.weighted_link_right_translate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SingleLinkLawIsHaarAndHerbstConstantFloor4D.weighted_link_marginal_eq_haar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SingleLinkLawIsHaarAndHerbstConstantFloor4D.ymExpect4D_link_eq_haar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SingleLinkLawIsHaarAndHerbstConstantFloor4D.two_add_sq_le_exp_add_exp_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SingleLinkLawIsHaarAndHerbstConstantFloor4D.sq_integral_le_of_mgf_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SingleLinkLawIsHaarAndHerbstConstantFloor4D.herbst_constant_ge_haar_sq_of_single_link' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SingleLinkLawIsHaarAndHerbstConstantFloor4D.su2ConvexWilson_herbst_premise_single_link_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SingleLinkLawIsHaarAndHerbstConstantFloor4D.su2ConvexWilson_herbst_premise_false_of_small_constant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SingleLinkLawIsHaarAndHerbstConstantFloor4D.su2ConvexWilson_herbst_premise_false_for_trace_of_one_link' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

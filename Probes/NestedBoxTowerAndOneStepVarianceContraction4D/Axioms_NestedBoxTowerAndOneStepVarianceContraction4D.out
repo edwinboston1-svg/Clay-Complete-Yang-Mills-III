@@ -1,0 +1,25 @@
+'Aperanton.NestedBoxTowerAndOneStepVarianceContraction4D.boxIterIntegral_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBoxTowerAndOneStepVarianceContraction4D.exp_neg_boxFreeEnergy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBoxTowerAndOneStepVarianceContraction4D.continuous_condMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBoxTowerAndOneStepVarianceContraction4D.continuous_fibreFreeEnergy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBoxTowerAndOneStepVarianceContraction4D.boxIterIntegral_tower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBoxTowerAndOneStepVarianceContraction4D.boxProbExpect_tower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBoxTowerAndOneStepVarianceContraction4D.boxProbExpect_total_variance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBoxTowerAndOneStepVarianceContraction4D.condMean_variance_contraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

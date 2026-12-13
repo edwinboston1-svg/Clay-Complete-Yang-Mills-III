@@ -1,0 +1,7 @@
+import Aperanton.MidpointBrascampLiebMarginalDefect4D
+
+open Aperanton.MidpointBrascampLiebMarginalDefect4D
+
+#print axioms boxMarginalNegLog_midpoint_defect_ge
+#print axioms boxMarginalNegLog_strong_midpoint_convex_of_fibre_and_cross
+#print axioms gaussianTwoBlock_one_marginal_parallelSum_of_fibre_and_cross

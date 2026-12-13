@@ -1,0 +1,9 @@
+import Aperanton.BlockStepDensityRatioAndCrudeConditionalWeight4D
+
+open Aperanton.BlockStepDensityRatioAndCrudeConditionalWeight4D
+
+#print axioms blockStepDensity_le_of_two_fields
+#print axioms stepSetIntegral_indicator_mul_measure_le
+#print axioms stepSetCondExpect_indicator_mul_measure_le
+#print axioms pi_ball_mass_ge
+#print axioms stepSetCondExpect_indicator_le_of_ball

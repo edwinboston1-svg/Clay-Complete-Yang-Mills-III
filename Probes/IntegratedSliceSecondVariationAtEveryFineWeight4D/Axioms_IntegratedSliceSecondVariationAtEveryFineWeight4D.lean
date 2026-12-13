@@ -1,0 +1,15 @@
+import Aperanton.IntegratedSliceSecondVariationAtEveryFineWeight4D
+
+open Aperanton.IntegratedSliceSecondVariationAtEveryFineWeight4D
+
+#print axioms ymExpect4D_zero_eq_integral
+#print axioms weighted_stapledBlockKer_coarseCurve
+#print axioms hasDerivAt_log_weighted_stapled_oneParam
+#print axioms hasDerivAt_weighted_stapled_first_variation_oneParam
+#print axioms neg_log_weighted_stapled_second_variation_le
+#print axioms continuous_firstRungWeight
+#print axioms firstRungWeight_pos
+#print axioms twoRungCoarseWeight_eq_ymExpect4D
+#print axioms twoRungCoarseWeight_pos
+#print axioms hasDerivAt_log_twoRungCoarseWeight_oneParam
+#print axioms neg_log_twoRungCoarseWeight_second_variation_le

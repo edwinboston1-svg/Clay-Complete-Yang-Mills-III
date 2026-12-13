@@ -1,0 +1,4 @@
+'Aperanton.CorrelatorTargetFreeScheduleGeneralTowerWeld4D.clayCompleteCorrelator_of_freeSchedule_generalTower_and_ward_ope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

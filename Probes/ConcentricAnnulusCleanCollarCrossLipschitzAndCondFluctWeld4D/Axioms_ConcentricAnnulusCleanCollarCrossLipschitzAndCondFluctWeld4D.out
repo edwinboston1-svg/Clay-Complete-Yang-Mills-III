@@ -1,0 +1,46 @@
+'Aperanton.ConcentricAnnulusCleanCollarCrossLipschitzAndCondFluctWeld4D.cleanCollarChartRadius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConcentricAnnulusCleanCollarCrossLipschitzAndCondFluctWeld4D.cleanCollarChartRadius_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConcentricAnnulusCleanCollarCrossLipschitzAndCondFluctWeld4D.cleanCollarPathRadius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConcentricAnnulusCleanCollarCrossLipschitzAndCondFluctWeld4D.cleanStapledKerCrossConst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConcentricAnnulusCleanCollarCrossLipschitzAndCondFluctWeld4D.cleanStapledKerCrossConst_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConcentricAnnulusCleanCollarCrossLipschitzAndCondFluctWeld4D.stapledLinkKer_negLog_cleanCollar_mixedDiff_linear_a' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConcentricAnnulusCleanCollarCrossLipschitzAndCondFluctWeld4D.frustratedTwoPoint_logMean_mixedDiff_quadratic_bed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConcentricAnnulusCleanCollarCrossLipschitzAndCondFluctWeld4D.annulusCleanCrossConst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConcentricAnnulusCleanCollarCrossLipschitzAndCondFluctWeld4D.annulusCleanContractionRatio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConcentricAnnulusCleanCollarCrossLipschitzAndCondFluctWeld4D.annulusCleanContractionRatio_beta_independent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConcentricAnnulusCleanCollarCrossLipschitzAndCondFluctWeld4D.annulusLayerCoupling_cleanCollar_crossLip_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConcentricAnnulusCleanCollarCrossLipschitzAndCondFluctWeld4D.annulusOuterPot_twoExteriors_lip_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConcentricAnnulusCleanCollarCrossLipschitzAndCondFluctWeld4D.annulusInnerPot_indep_of_W_out_at_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConcentricAnnulusCleanCollarCrossLipschitzAndCondFluctWeld4D.concentricBlockAnnulus_boxProbExpect_fading_and_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConcentricAnnulusCleanCollarCrossLipschitzAndCondFluctWeld4D.concentricBlockAnnulus_condFluctExpect_cleanCollar_weld' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,34 @@
+'Aperanton.DyadicRadixFourStructuresPyramidWeldAndFixedEtaPocket4D.dyadicFloorLog2' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.DyadicRadixFourStructuresPyramidWeldAndFixedEtaPocket4D.dyadicFloorLog2_pow_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicRadixFourStructuresPyramidWeldAndFixedEtaPocket4D.dyadicRadixPyrHeight' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.DyadicRadixFourStructuresPyramidWeldAndFixedEtaPocket4D.dyadicRadixCoarseRadius' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.DyadicRadixFourStructuresPyramidWeldAndFixedEtaPocket4D.dyadicRadix_pyramid_bounds_and_scaleBox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicRadixFourStructuresPyramidWeldAndFixedEtaPocket4D.geom_sixteenth_rung_sum_mul_quartic_le_allIntegers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicRadixFourStructuresPyramidWeldAndFixedEtaPocket4D.allRadius_multiRung_pyramid_annulusCondCentred_mgf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicRadixFourStructuresPyramidWeldAndFixedEtaPocket4D.coverSubExpMGFLayer2A_of_root965_hpyr_large_and_named_statements' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicRadixFourStructuresPyramidWeldAndFixedEtaPocket4D.clayCompleteFourStructures_of_root965_hpyr_large_along_read_schedules' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicRadixFourStructuresPyramidWeldAndFixedEtaPocket4D.lps4_fixedEta_linearBudget_and_exp_decay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicRadixFourStructuresPyramidWeldAndFixedEtaPocket4D.intraBlock_and_interface_pairDeficit_le_of_not_cellBadStepEvent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicRadixFourStructuresPyramidWeldAndFixedEtaPocket4D.pocketPerLinkMeanDistanceAtSize_of_singleCellBad_restDensity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

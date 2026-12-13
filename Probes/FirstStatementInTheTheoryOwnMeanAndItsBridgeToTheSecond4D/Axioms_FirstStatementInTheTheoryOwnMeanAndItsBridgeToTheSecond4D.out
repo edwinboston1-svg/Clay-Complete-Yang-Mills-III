@@ -1,0 +1,16 @@
+'Aperanton.FirstStatementInTheTheoryOwnMeanAndItsBridgeToTheSecond4D.meanMatching_lastCold_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstStatementInTheTheoryOwnMeanAndItsBridgeToTheSecond4D.firstStatementInTheMean_iff_summableTwoLoopSteps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstStatementInTheTheoryOwnMeanAndItsBridgeToTheSecond4D.fourClauses_iff_firstStatementInTheMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstStatementInTheTheoryOwnMeanAndItsBridgeToTheSecond4D.secondStatementInTheMean_of_firstStatementInTheMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstStatementInTheTheoryOwnMeanAndItsBridgeToTheSecond4D.firstStatementInTheMean_of_sandwich_and_secondStatementInTheMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

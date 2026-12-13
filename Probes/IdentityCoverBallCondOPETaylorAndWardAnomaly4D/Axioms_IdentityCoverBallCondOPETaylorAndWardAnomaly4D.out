@@ -1,0 +1,79 @@
+'Aperanton.IdentityCoverBallCondOPETaylorAndWardAnomaly4D.deg4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverBallCondOPETaylorAndWardAnomaly4D.monom4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverBallCondOPETaylorAndWardAnomaly4D.monom4D_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverBallCondOPETaylorAndWardAnomaly4D.monom4D_neg_of_odd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverBallCondOPETaylorAndWardAnomaly4D.monom4D_neg_of_even' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverBallCondOPETaylorAndWardAnomaly4D.monom4D_neg_and_symShell_odd_vanish' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverBallCondOPETaylorAndWardAnomaly4D.ballCondExpect_diagPair_even_and_oddShell_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverBallCondOPETaylorAndWardAnomaly4D.even_kernel_odd_taylor_drop_preserves_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverBallCondOPETaylorAndWardAnomaly4D.mcboBallCondOPEDefect_of_evenTaylor_and_wilsonMatch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverBallCondOPETaylorAndWardAnomaly4D.spectatorLinkContactOp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverBallCondOPETaylorAndWardAnomaly4D.ymExpect4D_multipoint_sd_plus_spectatorContact_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverBallCondOPETaylorAndWardAnomaly4D.spectatorLinkContactOp_eq_zero_of_offDiag_sep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverBallCondOPETaylorAndWardAnomaly4D.ymExpect4D_cauchy_schwarz_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverBallCondOPETaylorAndWardAnomaly4D.idc_ward_anomaly_jacobian_cancellation_m_ge_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverBallCondOPETaylorAndWardAnomaly4D.norm_unitary_entry_and_char_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverBallCondOPETaylorAndWardAnomaly4D.raw_observables_uniform_sup_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverBallCondOPETaylorAndWardAnomaly4D.towerRawEnvelope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverBallCondOPETaylorAndWardAnomaly4D.siteZeroSupNorm_idcRawField_le_towerRawEnvelope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverBallCondOPETaylorAndWardAnomaly4D.towerCoeffNorm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverBallCondOPETaylorAndWardAnomaly4D.IsPolyRenormTower4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverBallCondOPETaylorAndWardAnomaly4D.idc_nonScalar_hB_sub_of_loopSup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverBallCondOPETaylorAndWardAnomaly4D.Layer3BIdentityCoverMinimalCoreHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverBallCondOPETaylorAndWardAnomaly4D.Layer3BIdentityCoverMinimalCoreAtLatticeLimitHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverBallCondOPETaylorAndWardAnomaly4D.wardOPEReduced_of_minimalCore' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverBallCondOPETaylorAndWardAnomaly4D.wardOPEReducedAtLatticeLimit_of_minimalCore' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverBallCondOPETaylorAndWardAnomaly4D.spanningCutSet_clayComplete4D_of_simplyConnected_minimalCore' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

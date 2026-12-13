@@ -1,0 +1,13 @@
+'Aperanton.TreeCotreeGibbsBogoliubovPartitionBound4D.one_sub_pow_le_nat_mul_one_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TreeCotreeGibbsBogoliubovPartitionBound4D.gibbs_bogoliubov_partition_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TreeCotreeGibbsBogoliubovPartitionBound4D.cotree_vmf_six_beta_exact_cancellation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TreeCotreeGibbsBogoliubovPartitionBound4D.antitone_expect_le_neg_log_partition_div' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

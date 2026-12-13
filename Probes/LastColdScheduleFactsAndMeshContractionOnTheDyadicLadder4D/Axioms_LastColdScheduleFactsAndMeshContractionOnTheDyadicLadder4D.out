@@ -1,0 +1,13 @@
+'Aperanton.LastColdScheduleFactsAndMeshContractionOnTheDyadicLadder4D.lastColdSchedule_facts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LastColdScheduleFactsAndMeshContractionOnTheDyadicLadder4D.mc_meshContraction_dyadicLastCold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LastColdScheduleFactsAndMeshContractionOnTheDyadicLadder4D.lastColdSchedule_facts_and_tendsto_of_uv_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LastColdScheduleFactsAndMeshContractionOnTheDyadicLadder4D.lastColdSchedule_facts_and_tendsto_of_fourClauses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

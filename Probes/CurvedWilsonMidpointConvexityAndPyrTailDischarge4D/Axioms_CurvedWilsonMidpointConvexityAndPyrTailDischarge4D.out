@@ -1,0 +1,84 @@
+'Aperanton.CurvedWilsonMidpointConvexityAndPyrTailDischarge4D.negLog_haarExpJacobian_midpoint_convex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedWilsonMidpointConvexityAndPyrTailDischarge4D.dynBallLinkCount' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedWilsonMidpointConvexityAndPyrTailDischarge4D.ballForestPoincareConst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedWilsonMidpointConvexityAndPyrTailDischarge4D.cubeVecToLieField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedWilsonMidpointConvexityAndPyrTailDischarge4D.cubeVecToGroupField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedWilsonMidpointConvexityAndPyrTailDischarge4D.flatMaxwellQuadForm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedWilsonMidpointConvexityAndPyrTailDischarge4D.curvedBallCubeNegLogDensity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedWilsonMidpointConvexityAndPyrTailDischarge4D.forestBall_poincare_and_curved_wilson_cube_midpoint_convex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedWilsonMidpointConvexityAndPyrTailDischarge4D.ballForestGaugeSlice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedWilsonMidpointConvexityAndPyrTailDischarge4D.ballForestExpCubeEvent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedWilsonMidpointConvexityAndPyrTailDischarge4D.dirichlet_ball_smallField_subgamma_mgf_unconditional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedWilsonMidpointConvexityAndPyrTailDischarge4D.all20_dirichlet_ball_smallField_subgamma_mgf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedWilsonMidpointConvexityAndPyrTailDischarge4D.translatedCubeVecToGroupField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedWilsonMidpointConvexityAndPyrTailDischarge4D.translatedCurvedBallCubeNegLogDensity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedWilsonMidpointConvexityAndPyrTailDischarge4D.translatedNonForestExpCubeEvent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedWilsonMidpointConvexityAndPyrTailDischarge4D.nonForest_translatedCube_gaugeFixed_subgamma_mgf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedWilsonMidpointConvexityAndPyrTailDischarge4D.pyr_collar_freeSeam_and_stopping_hoffB_master_weld' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedWilsonMidpointConvexityAndPyrTailDischarge4D.all20_cwmp_pyr_and_freeSeam_hoffB_weld' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedWilsonMidpointConvexityAndPyrTailDischarge4D.twoLayerCollarLinkPred' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedWilsonMidpointConvexityAndPyrTailDischarge4D.instDecidablePredTwoLayerCollarLink' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedWilsonMidpointConvexityAndPyrTailDischarge4D.twoLayerCollarPlaqs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedWilsonMidpointConvexityAndPyrTailDischarge4D.axialPerpPlane4D' depends on axioms: [propext]
+'Aperanton.CurvedWilsonMidpointConvexityAndPyrTailDischarge4D.axialCollarSite4D' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.CurvedWilsonMidpointConvexityAndPyrTailDischarge4D.axialCollarPlaq4D' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.CurvedWilsonMidpointConvexityAndPyrTailDischarge4D.twoLayerCollarDeficit4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedWilsonMidpointConvexityAndPyrTailDischarge4D.twoLayerCollarGoodEvent4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedWilsonMidpointConvexityAndPyrTailDischarge4D.sameCollarRiccatiPot4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedWilsonMidpointConvexityAndPyrTailDischarge4D.sameCollar_twoLayer_riccati_locality_and_cascade' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedWilsonMidpointConvexityAndPyrTailDischarge4D.su2_su3_cwmp_concrete_and_largeAngle_cosine_foil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

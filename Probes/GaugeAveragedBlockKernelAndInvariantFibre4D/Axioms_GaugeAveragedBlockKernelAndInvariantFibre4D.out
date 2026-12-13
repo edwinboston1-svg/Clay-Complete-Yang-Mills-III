@@ -1,0 +1,22 @@
+'Aperanton.GaugeAveragedBlockKernelAndInvariantFibre4D.continuous_gaugeTransform4D_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeAveragedBlockKernelAndInvariantFibre4D.gaugeAveraged_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeAveragedBlockKernelAndInvariantFibre4D.integral_gaugeAveraged_mul_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeAveragedBlockKernelAndInvariantFibre4D.gaugeAveraged_gaugeTransform4D_of_left_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeAveragedBlockKernelAndInvariantFibre4D.condFluctExpect_eq_gaugeAveraged_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeAveragedBlockKernelAndInvariantFibre4D.siteHaar4D_left_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeAveragedBlockKernelAndInvariantFibre4D.condFluctExpect_eq_haarAveraged_kernel_and_fibre_gauge_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

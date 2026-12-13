@@ -1,0 +1,16 @@
+'Aperanton.BoxCramerRaoWithMeanCurvature4D.boxIterIntegral_zero_fun' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxCramerRaoWithMeanCurvature4D.boxIterIntegral_nonneg_on_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxCramerRaoWithMeanCurvature4D.boxProbExpect_succ_force_sq_le_curvature' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxCramerRaoWithMeanCurvature4D.boxProbExpect_succ_cramerRao_curvature' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxCramerRaoWithMeanCurvature4D.boxProbExpect_succ_variance_mul_curvature_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

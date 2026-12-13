@@ -1,0 +1,65 @@
+'Aperanton.TwoLoopScheduleColdnessAndSlopeBridge4D.faithfulTwoLoopStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLoopScheduleColdnessAndSlopeBridge4D.faithfulTwoLoopStep_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLoopScheduleColdnessAndSlopeBridge4D.tendsto_faithfulTwoLoopStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLoopScheduleColdnessAndSlopeBridge4D.eventually_faithfulTwoLoopStep_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLoopScheduleColdnessAndSlopeBridge4D.dyadicConfBase_shift' depends on axioms: [propext]
+'Aperanton.TwoLoopScheduleColdnessAndSlopeBridge4D.faithfulTwoLoopBetaSchedule_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLoopScheduleColdnessAndSlopeBridge4D.faithfulTransmutedLambdaYM_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLoopScheduleColdnessAndSlopeBridge4D.clayComplete4D_of_eventuallyCold_twoLoop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLoopScheduleColdnessAndSlopeBridge4D.faithfulTwoLoopSchedule_of_twoLoopAsymptotic_cold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLoopScheduleColdnessAndSlopeBridge4D.clayComplete4D_of_coldTwoLoopAsymptotic_schedule' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLoopScheduleColdnessAndSlopeBridge4D.clayComplete4D_of_lastCold_twoLoopAsymptotics' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLoopScheduleColdnessAndSlopeBridge4D.sublevel_stretch_Icc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLoopScheduleColdnessAndSlopeBridge4D.hcold_sc_of_sublevel_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLoopScheduleColdnessAndSlopeBridge4D.clayComplete4D_of_sublevel_slope_twoLoop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLoopScheduleColdnessAndSlopeBridge4D.loglog_stretch_Icc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLoopScheduleColdnessAndSlopeBridge4D.exists_dyadic_boost_to_bar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLoopScheduleColdnessAndSlopeBridge4D.hcold_sc_of_twoBar_logSlope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLoopScheduleColdnessAndSlopeBridge4D.clayComplete4D_of_twoBar_logSlope_twoLoop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLoopScheduleColdnessAndSlopeBridge4D.DownwardColdFromLastCold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLoopScheduleColdnessAndSlopeBridge4D.lastColdOf_ge_faithfulTwoLoopSchedule_of_gain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLoopScheduleColdnessAndSlopeBridge4D.lastColdOf_ge_faithfulTwoLoopSchedule_of_sublevel_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLoopScheduleColdnessAndSlopeBridge4D.hcold_sc_of_lastColdOf_gain_and_downwardCold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

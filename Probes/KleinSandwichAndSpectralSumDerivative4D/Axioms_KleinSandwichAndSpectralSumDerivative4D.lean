@@ -1,0 +1,7 @@
+import Aperanton.KleinSandwichAndSpectralSumDerivative4D
+
+#print axioms Aperanton.KleinSandwichAndSpectralSumDerivative4D.overlapSq_row_sum
+#print axioms Aperanton.KleinSandwichAndSpectralSumDerivative4D.overlapSq_col_sum
+#print axioms Aperanton.KleinSandwichAndSpectralSumDerivative4D.rayleighDiag_eq_sum_overlap
+#print axioms Aperanton.KleinSandwichAndSpectralSumDerivative4D.klein_two_sided
+#print axioms Aperanton.KleinSandwichAndSpectralSumDerivative4D.hasDerivAt_spectralSum_param

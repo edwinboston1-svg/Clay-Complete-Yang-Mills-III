@@ -1,0 +1,28 @@
+'Aperanton.OneRungShieldWithPocketsAtEveryOutside4D.flatLayered_zeroShell_fading_zero_bed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungShieldWithPocketsAtEveryOutside4D.puncturedAlternatingShells_zero_fading_bed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungShieldWithPocketsAtEveryOutside4D.rho_one_chart_response_pos_bed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungShieldWithPocketsAtEveryOutside4D.oneRungRefPickup_interiorCoarse_diff_le_of_chartEvent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungShieldWithPocketsAtEveryOutside4D.wideSliceRefPickup_interiorCoarse_diff_le_of_chartEvent_with_pockets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungShieldWithPocketsAtEveryOutside4D.strideGroups_jointRough_allOutsides_freeOfSlice_le_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungShieldWithPocketsAtEveryOutside4D.oneRung_fatBall_shield_all_outsides' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungShieldWithPocketsAtEveryOutside4D.oneRung_strideGroups_shield_all_outsides' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungShieldWithPocketsAtEveryOutside4D.oneRung_mean_near_refPickup_all_outsides' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,28 @@
+'Aperanton.SU2PinnedCharacterPositivityAndCasimirStiffness4D.pinnedHolonomyZ4D_eq_wilsonPartition_mul_ymExpect4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SU2PinnedCharacterPositivityAndCasimirStiffness4D.pinnedCharWeight_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SU2PinnedCharacterPositivityAndCasimirStiffness4D.su2PinnedSpinWeight_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SU2PinnedCharacterPositivityAndCasimirStiffness4D.su2_truncSpinDist_stiffness_sharp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SU2PinnedCharacterPositivityAndCasimirStiffness4D.su2PinnedHolonomyZ_axis_indep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SU2PinnedCharacterPositivityAndCasimirStiffness4D.su2_pinned_chord_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SU2PinnedCharacterPositivityAndCasimirStiffness4D.hasDerivAt_su2PinnedMeanCurrent_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SU2PinnedCharacterPositivityAndCasimirStiffness4D.su2_pinned_casimir_stiffness_bound_50_3_d' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SU2PinnedCharacterPositivityAndCasimirStiffness4D.su2_ymExpect4D_pinned_twist_le_two_stiffness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

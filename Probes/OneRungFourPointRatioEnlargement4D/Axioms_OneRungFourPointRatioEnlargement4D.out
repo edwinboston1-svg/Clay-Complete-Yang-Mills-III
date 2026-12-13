@@ -1,0 +1,34 @@
+'Aperanton.OneRungFourPointRatioEnlargement4D.continuous_patchLinks_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungFourPointRatioEnlargement4D.integral_patchLinks_union_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungFourPointRatioEnlargement4D.stepSetIntegral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungFourPointRatioEnlargement4D.stepSetCondExpect_eq_div' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungFourPointRatioEnlargement4D.stepSetPartition_eq_stepSetIntegral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungFourPointRatioEnlargement4D.continuous_stepSetIntegral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungFourPointRatioEnlargement4D.stepSetIntegral_union_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungFourPointRatioEnlargement4D.stepSetIntegral_fourPoint_union' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungFourPointRatioEnlargement4D.stepSetPartition_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungFourPointRatioEnlargement4D.stepSetIntegral_two_sided_of_fourPoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungFourPointRatioEnlargement4D.stepSetCondExpect_two_sided_of_fourPoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

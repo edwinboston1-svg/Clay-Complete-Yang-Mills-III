@@ -1,0 +1,28 @@
+'Aperanton.WilsonActionUnderTheCoMovingMoveAtCentralTurns4D.canonicalFineField_mem_center' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonActionUnderTheCoMovingMoveAtCentralTurns4D.plaquetteHolonomy4D_exitMove_of_central' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonActionUnderTheCoMovingMoveAtCentralTurns4D.plaquetteHolonomy4D_canonicalFineField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonActionUnderTheCoMovingMoveAtCentralTurns4D.wilsonAction4D_exitMove_of_central' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonActionUnderTheCoMovingMoveAtCentralTurns4D.sum_plaquette_eq_sum_blockSite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonActionUnderTheCoMovingMoveAtCentralTurns4D.wilsonAction4D_exitMove_of_central_blocks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonActionUnderTheCoMovingMoveAtCentralTurns4D.wilsonAction4D_exitMove_secondDifference_of_central' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonActionUnderTheCoMovingMoveAtCentralTurns4D.stapled_integratedSlice_secondDifference_le_corners_of_central' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonActionUnderTheCoMovingMoveAtCentralTurns4D.stapled_integratedSlice_secondDifference_le_corners_of_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

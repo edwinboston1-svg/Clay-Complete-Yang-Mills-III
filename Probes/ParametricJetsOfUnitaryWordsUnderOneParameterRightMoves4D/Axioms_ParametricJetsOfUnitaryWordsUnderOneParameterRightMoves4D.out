@@ -1,0 +1,94 @@
+'Aperanton.ParametricJetsOfUnitaryWordsUnderOneParameterRightMoves4D.pScalarJet_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParametricJetsOfUnitaryWordsUnderOneParameterRightMoves4D.PScalarJet.add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParametricJetsOfUnitaryWordsUnderOneParameterRightMoves4D.PScalarJet.const_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParametricJetsOfUnitaryWordsUnderOneParameterRightMoves4D.PScalarJet.neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParametricJetsOfUnitaryWordsUnderOneParameterRightMoves4D.PScalarJet.mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParametricJetsOfUnitaryWordsUnderOneParameterRightMoves4D.PScalarJet.comp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParametricJetsOfUnitaryWordsUnderOneParameterRightMoves4D.PScalarJet.sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParametricJetsOfUnitaryWordsUnderOneParameterRightMoves4D.PScalarJet.log_integral_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParametricJetsOfUnitaryWordsUnderOneParameterRightMoves4D.hasDerivAt_mul_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParametricJetsOfUnitaryWordsUnderOneParameterRightMoves4D.continuous_mul_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParametricJetsOfUnitaryWordsUnderOneParameterRightMoves4D.hasDerivAt_re_trace_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParametricJetsOfUnitaryWordsUnderOneParameterRightMoves4D.continuous_re_trace_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParametricJetsOfUnitaryWordsUnderOneParameterRightMoves4D.hasDerivAt_exp_mul_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParametricJetsOfUnitaryWordsUnderOneParameterRightMoves4D.pJet_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParametricJetsOfUnitaryWordsUnderOneParameterRightMoves4D.PJet.mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParametricJetsOfUnitaryWordsUnderOneParameterRightMoves4D.PJet.comp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParametricJetsOfUnitaryWordsUnderOneParameterRightMoves4D.PJet.mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParametricJetsOfUnitaryWordsUnderOneParameterRightMoves4D.PJet.inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParametricJetsOfUnitaryWordsUnderOneParameterRightMoves4D.pJet_oneParam' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParametricJetsOfUnitaryWordsUnderOneParameterRightMoves4D.PJet.pScalarJet_charPlaq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParametricJetsOfUnitaryWordsUnderOneParameterRightMoves4D.pJet_link' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParametricJetsOfUnitaryWordsUnderOneParameterRightMoves4D.pJet_condStepHol' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParametricJetsOfUnitaryWordsUnderOneParameterRightMoves4D.pJet_fwdTransPath' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParametricJetsOfUnitaryWordsUnderOneParameterRightMoves4D.pJet_stapledPathHolonomy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParametricJetsOfUnitaryWordsUnderOneParameterRightMoves4D.pJet_stapledWord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParametricJetsOfUnitaryWordsUnderOneParameterRightMoves4D.pJet_stapledWord_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParametricJetsOfUnitaryWordsUnderOneParameterRightMoves4D.pJet_plaquetteHolonomy4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParametricJetsOfUnitaryWordsUnderOneParameterRightMoves4D.pScalarJet_wilsonAction4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParametricJetsOfUnitaryWordsUnderOneParameterRightMoves4D.pScalarJet_stapledLinkAct_moving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParametricJetsOfUnitaryWordsUnderOneParameterRightMoves4D.pScalarJet_stapledLinkAct_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParametricJetsOfUnitaryWordsUnderOneParameterRightMoves4D.pScalarJet_log_stapledLinkNorm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,7 @@
+'Aperanton.ColdPointRatesFromColdAnchorUnboundedCold4D.unboundedCold_of_coldPointRates_from' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdPointRatesFromColdAnchorUnboundedCold4D.su2_unboundedCold_of_coldPointRates_above_proved_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

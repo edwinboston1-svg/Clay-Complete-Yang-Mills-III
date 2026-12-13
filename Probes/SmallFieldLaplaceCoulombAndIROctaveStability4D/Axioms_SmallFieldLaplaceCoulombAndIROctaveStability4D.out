@@ -1,0 +1,56 @@
+'Aperanton.SmallFieldLaplaceCoulombAndIROctaveStability4D.faithfulLieExp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SmallFieldLaplaceCoulombAndIROctaveStability4D.faithfulExpConfig' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SmallFieldLaplaceCoulombAndIROctaveStability4D.quadCubeCurvField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SmallFieldLaplaceCoulombAndIROctaveStability4D.globalPlaqSmallFieldEvent_frobNorm_iff_and_action_deficit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SmallFieldLaplaceCoulombAndIROctaveStability4D.faithfulExpConfig_smallField_and_wilsonAction4D_quadratic_expansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SmallFieldLaplaceCoulombAndIROctaveStability4D.scaled_sqrtBeta_action_and_curvedHaar_linkProd_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SmallFieldLaplaceCoulombAndIROctaveStability4D.gaussianCurvWickSiteCorr4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SmallFieldLaplaceCoulombAndIROctaveStability4D.fixedOctave_physicalBox_and_torusImage_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SmallFieldLaplaceCoulombAndIROctaveStability4D.gaussianCurvWick_cAFCube_identity_and_perturb_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SmallFieldLaplaceCoulombAndIROctaveStability4D.hsmallField_laplace_of_gaussianWick_and_quartic_pinch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SmallFieldLaplaceCoulombAndIROctaveStability4D.irOctaveSteps' does not depend on any axioms
+'Aperanton.SmallFieldLaplaceCoulombAndIROctaveStability4D.dyadic_uvCoarseSide_eq_scaleBox4D_fixedOctaveSide' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SmallFieldLaplaceCoulombAndIROctaveStability4D.iterStapled_total_cov_and_shell_bound_cube4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SmallFieldLaplaceCoulombAndIROctaveStability4D.dyadic_octave_geom_telescoping' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SmallFieldLaplaceCoulombAndIROctaveStability4D.hrg_ir_of_dyadic_octave_step_decay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SmallFieldLaplaceCoulombAndIROctaveStability4D.sflc_master_hLat_af_sc_and_hv_floor_weld' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SmallFieldLaplaceCoulombAndIROctaveStability4D.su2CubicPlaqCfg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SmallFieldLaplaceCoulombAndIROctaveStability4D.su2_smallField_quadratic_action_and_cAFCube_wick' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SmallFieldLaplaceCoulombAndIROctaveStability4D.su2_cubic_nonAbelian_and_critical_ratio_foils' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

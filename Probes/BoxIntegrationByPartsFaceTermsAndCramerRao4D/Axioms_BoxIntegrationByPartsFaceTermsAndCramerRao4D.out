@@ -1,0 +1,19 @@
+'Aperanton.BoxIntegrationByPartsFaceTermsAndCramerRao4D.boxIterIntegral_succ_deriv_eq_faces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxIntegrationByPartsFaceTermsAndCramerRao4D.boxIterIntegral_succ_weighted_ibp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxIntegrationByPartsFaceTermsAndCramerRao4D.boxProbExpect_succ_ibp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxIntegrationByPartsFaceTermsAndCramerRao4D.boxProbExpect_succ_ibp_of_zero_faces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxIntegrationByPartsFaceTermsAndCramerRao4D.boxProbExpect_succ_virial_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxIntegrationByPartsFaceTermsAndCramerRao4D.boxProbExpect_succ_cramerRao' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

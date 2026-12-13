@@ -1,0 +1,7 @@
+import Aperanton.AnnulusMeanSecondMomentAverage4D
+
+#print axioms Aperanton.AnnulusMeanSecondMomentAverage4D.annulusAverageWeights_sum_eq_one
+#print axioms Aperanton.AnnulusMeanSecondMomentAverage4D.ymExpect4D_sq_annulusCondCentred_eq_average
+#print axioms Aperanton.AnnulusMeanSecondMomentAverage4D.ymExpect4D_sq_annulusCondCentred_ge
+
+-- DECLARATIONS LISTED 3

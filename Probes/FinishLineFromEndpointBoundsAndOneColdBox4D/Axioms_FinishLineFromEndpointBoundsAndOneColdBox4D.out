@@ -1,0 +1,10 @@
+'Aperanton.FinishLineFromEndpointBoundsAndOneColdBox4D.log_mixture_gt_of_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineFromEndpointBoundsAndOneColdBox4D.clayCompleteFourStructures_of_lastCold_twoLoopLaw_and_hpyr_large' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineFromEndpointBoundsAndOneColdBox4D.clayComplete4D_of_endpointBounds_oneColdBox_rungTerms_and_named_statements' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

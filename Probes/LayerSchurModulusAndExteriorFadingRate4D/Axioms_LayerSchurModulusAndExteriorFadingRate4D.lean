@@ -1,0 +1,9 @@
+import Aperanton.LayerSchurModulusAndExteriorFadingRate4D
+
+open Aperanton.LayerSchurModulusAndExteriorFadingRate4D
+
+#print axioms MidConvexOn.add
+#print axioms MidConvexOn.mono
+#print axioms midConvexOn_boxFreeEnergy_of_layer
+#print axioms layeredExterior_midConvexOn_and_coupling
+#print axioms boxProbExpect_response_behind_layers_with_rate

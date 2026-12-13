@@ -1,0 +1,40 @@
+'Aperanton.CoarseFieldQuadraticResponseAndPyramidRungAssembly4D.localCarrierLogRadius_props' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseFieldQuadraticResponseAndPyramidRungAssembly4D.card_boxPlaqs4D_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseFieldQuadraticResponseAndPyramidRungAssembly4D.gaugeUnfixed_ball_curvedChartExtraction4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseFieldQuadraticResponseAndPyramidRungAssembly4D.gaugeUnfixed_curvedTrilinearSmoothField4D_ball_deficits_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseFieldQuadraticResponseAndPyramidRungAssembly4D.unitary_plaqDeficit_mul_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseFieldQuadraticResponseAndPyramidRungAssembly4D.unitary_plaqDeficit_mul_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseFieldQuadraticResponseAndPyramidRungAssembly4D.boxIterIntegral_neg_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseFieldQuadraticResponseAndPyramidRungAssembly4D.boxProbExpect_odd_eq_zero_of_even' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseFieldQuadraticResponseAndPyramidRungAssembly4D.boxProbExpect_oddLinear_le_of_almostEven' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseFieldQuadraticResponseAndPyramidRungAssembly4D.chartBox_shiftedPlaqDeficit_quadratic_response_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseFieldQuadraticResponseAndPyramidRungAssembly4D.continuousExteriorPlaqBump4D_laws' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseFieldQuadraticResponseAndPyramidRungAssembly4D.pyramidRungTelescope_annulusCondCentred_uvWindow_mgf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseFieldQuadraticResponseAndPyramidRungAssembly4D.quarticScale_mul_sixteenthPow_bounded_vs_fourthPow_unbounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

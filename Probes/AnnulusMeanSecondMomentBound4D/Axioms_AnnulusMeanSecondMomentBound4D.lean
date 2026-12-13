@@ -1,0 +1,8 @@
+import Aperanton.AnnulusMeanSecondMomentBound4D
+
+#print axioms Aperanton.AnnulusMeanSecondMomentBound4D.ymExpect4D_sq_sub_const_eq_ballCondExpect_split
+#print axioms Aperanton.AnnulusMeanSecondMomentBound4D.ymExpect4D_sq_ballCondExpect_sub_const_le
+#print axioms Aperanton.AnnulusMeanSecondMomentBound4D.ymExpect4D_sq_annulusCondCentred_le
+#print axioms Aperanton.AnnulusMeanSecondMomentBound4D.ymExpect4D_sq_annulusCondCentred_le_fieldVar
+
+-- DECLARATIONS LISTED 4

@@ -1,0 +1,22 @@
+'Aperanton.MeanMatrixOfTheLinkMeasureIsAMultipleOfTheUnit4D.rho_mul_weightMatrix_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanMatrixOfTheLinkMeasureIsAMultipleOfTheUnit4D.exists_weightMatrix_eq_smul_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanMatrixOfTheLinkMeasureIsAMultipleOfTheUnit4D.exists_integral_trace_mul_rho_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanMatrixOfTheLinkMeasureIsAMultipleOfTheUnit4D.exists_integral_re_trace_mul_rho_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanMatrixOfTheLinkMeasureIsAMultipleOfTheUnit4D.card_mul_neg_integral_re_trace_sq_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanMatrixOfTheLinkMeasureIsAMultipleOfTheUnit4D.card_mul_ward_second_moment_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanMatrixOfTheLinkMeasureIsAMultipleOfTheUnit4D.card_mul_ward_linkTiltMean_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

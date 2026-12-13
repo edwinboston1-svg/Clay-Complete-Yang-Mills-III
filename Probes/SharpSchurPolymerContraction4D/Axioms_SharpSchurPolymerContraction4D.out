@@ -1,0 +1,32 @@
+'Aperanton.SharpSchurPolymerContraction4D.stapledAvgMat_eq_cellStapledMat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SharpSchurPolymerContraction4D.schurCoarseMat_eq_sharpSchurCoarseMat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SharpSchurPolymerContraction4D.sharpSchurSaddleSupConst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SharpSchurPolymerContraction4D.schurSaddle_sharp_sup_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SharpSchurPolymerContraction4D.sharpSchurSaddleSupConst_aBlockUV_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SharpSchurPolymerContraction4D.sharpReblockPatchRadius' does not depend on any axioms
+'Aperanton.SharpSchurPolymerContraction4D.sharpNonTree_reblock_banach_half_contract' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SharpSchurPolymerContraction4D.sharpGaussianSchurBanachConst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SharpSchurPolymerContraction4D.gaussianSchur_sharp_pinned_banach_and_wrap_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SharpSchurPolymerContraction4D.simplyConnected_faithful_cubic_and_schurBall_weld' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SharpSchurPolymerContraction4D.sun_simplyConnected_cubic_and_schurBall_vs_so3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

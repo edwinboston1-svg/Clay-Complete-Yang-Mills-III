@@ -1,0 +1,45 @@
+'Aperanton.GroupCutoffOneOnGoodCollarAndStrideGroupsJointRoughWeight4D.nonTreeBgToGroupField_congr_link' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GroupCutoffOneOnGoodCollarAndStrideGroupsJointRoughWeight4D.plaquetteHolonomy4D_congr_links' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.GroupCutoffOneOnGoodCollarAndStrideGroupsJointRoughWeight4D.fineBlock4D_shift_mem_regCollarBlocks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GroupCutoffOneOnGoodCollarAndStrideGroupsJointRoughWeight4D.collarConditions_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GroupCutoffOneOnGoodCollarAndStrideGroupsJointRoughWeight4D.regBufferCleanLift4D_eq_one_of_exteriorCollar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GroupCutoffOneOnGoodCollarAndStrideGroupsJointRoughWeight4D.cleanBallGroupCutoff4D_eq_one_of_goodCells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GroupCutoffOneOnGoodCollarAndStrideGroupsJointRoughWeight4D.annulusCollarLifts_eq_one_of_exteriorCollar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GroupCutoffOneOnGoodCollarAndStrideGroupsJointRoughWeight4D.strideAnnulusGroupCutoff4D_eq_one_of_goodCells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GroupCutoffOneOnGoodCollarAndStrideGroupsJointRoughWeight4D.cleanBallGroupCutoff4D_measurable_and_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GroupCutoffOneOnGoodCollarAndStrideGroupsJointRoughWeight4D.strideAnnulusGroupCutoff4D_measurable_and_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GroupCutoffOneOnGoodCollarAndStrideGroupsJointRoughWeight4D.cutoffFamily_roughRangeProd_stepSetCondExpect_le_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GroupCutoffOneOnGoodCollarAndStrideGroupsJointRoughWeight4D.cutoffFamily_centreAndRange_stepSetCondExpect_le_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GroupCutoffOneOnGoodCollarAndStrideGroupsJointRoughWeight4D.strideShellGroup4D_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GroupCutoffOneOnGoodCollarAndStrideGroupsJointRoughWeight4D.strideGroups_roughRangeProd_stepSetCondExpect_le_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GroupCutoffOneOnGoodCollarAndStrideGroupsJointRoughWeight4D.ballAndStrideGroups_jointRough_stepSetCondExpect_le_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

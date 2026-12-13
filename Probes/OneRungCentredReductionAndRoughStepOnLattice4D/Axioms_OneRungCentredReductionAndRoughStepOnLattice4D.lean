@@ -1,0 +1,8 @@
+import Aperanton.OneRungCentredReductionAndRoughStepOnLattice4D
+
+open Aperanton.OneRungCentredReductionAndRoughStepOnLattice4D
+
+#print axioms abs_stepSetCondExpect_le_of_abs_le
+#print axioms abs_le_of_centred_residual
+#print axioms concentricBlockBall_oneRung_centred_reduction
+#print axioms concentricBlockAnnulus_oneRung_roughStep_split

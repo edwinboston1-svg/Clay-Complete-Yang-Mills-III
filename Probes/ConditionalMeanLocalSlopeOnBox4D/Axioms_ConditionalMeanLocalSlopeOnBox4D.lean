@@ -1,0 +1,9 @@
+import Aperanton.ConditionalMeanLocalSlopeOnBox4D
+
+open Aperanton.ConditionalMeanLocalSlopeOnBox4D
+
+#print axioms boxProbExpect_mean_response_sq_le_variance
+#print axioms sqrt_sum_sq_sub_le_diam
+#print axioms condMeanSlopeConst
+#print axioms exp_sub_one_le_mul_exp
+#print axioms condMean_local_slope

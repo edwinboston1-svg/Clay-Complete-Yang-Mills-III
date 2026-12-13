@@ -1,0 +1,8 @@
+import Aperanton.FibreMeanSecondResponseToACoarseLinkIsAThirdCumulant4D
+
+open Aperanton.FibreMeanSecondResponseToACoarseLinkIsAThirdCumulant4D
+
+#print axioms hasDerivAt_softFibreMean_moving_observable
+#print axioms hasDerivAt_softFibreMean_response
+#print axioms curveFibreWeight_eq
+#print axioms hasDerivAt_softFibreMean_weighted_stapled_response

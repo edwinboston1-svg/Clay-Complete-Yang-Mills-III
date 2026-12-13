@@ -1,0 +1,16 @@
+'Aperanton.RegionalBlockStepDensityRatioAndConditionalWeight4D.regCollarPlaquettes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalBlockStepDensityRatioAndConditionalWeight4D.plaquetteHolonomy4D_congr_off_region' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalBlockStepDensityRatioAndConditionalWeight4D.stapledLinkKer_congr_off_region' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalBlockStepDensityRatioAndConditionalWeight4D.regional_blockStepDensity_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalBlockStepDensityRatioAndConditionalWeight4D.regional_stepSetCondExpect_indicator_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

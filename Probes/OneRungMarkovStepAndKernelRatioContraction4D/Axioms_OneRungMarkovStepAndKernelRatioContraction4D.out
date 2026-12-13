@@ -1,0 +1,28 @@
+'Aperanton.OneRungMarkovStepAndKernelRatioContraction4D.iterTrajBoltzmann_patch_levelAbove_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungMarkovStepAndKernelRatioContraction4D.levelBlock_finest_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungMarkovStepAndKernelRatioContraction4D.levelBlock_eq_of_levelConfig_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungMarkovStepAndKernelRatioContraction4D.levelBlock_oscLe_of_kernel_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungMarkovStepAndKernelRatioContraction4D.stapledBlockKer_ratio_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungMarkovStepAndKernelRatioContraction4D.levelBlock_oscLe_of_sharpness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungMarkovStepAndKernelRatioContraction4D.levelBlock_finset_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungMarkovStepAndKernelRatioContraction4D.levelBlock_oscLe_sum_children_of_kernel_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungMarkovStepAndKernelRatioContraction4D.softRung_of_small_sharpness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

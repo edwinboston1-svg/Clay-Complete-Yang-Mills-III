@@ -1,0 +1,67 @@
+'Aperanton.ConcentricAnnulusMarkovShellDecompositionAndCrossLipschitz4D.fineBlock4D_shiftSite4D_eq_or_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConcentricAnnulusMarkovShellDecompositionAndCrossLipschitz4D.siteInfDist_three_shift_twoShell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConcentricAnnulusMarkovShellDecompositionAndCrossLipschitz4D.plaquetteMaxShellDist_le_min_add_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConcentricAnnulusMarkovShellDecompositionAndCrossLipschitz4D.coarseLinkMaxShellDist_le_min_add_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConcentricAnnulusMarkovShellDecompositionAndCrossLipschitz4D.stapledPathHolonomy_congr_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConcentricAnnulusMarkovShellDecompositionAndCrossLipschitz4D.stapledLinkKer_congr_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConcentricAnnulusMarkovShellDecompositionAndCrossLipschitz4D.concentricBlockAnnulus_zero_eq_ball' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConcentricAnnulusMarkovShellDecompositionAndCrossLipschitz4D.annulusBlockShell_zero_n_eq_singleton' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConcentricAnnulusMarkovShellDecompositionAndCrossLipschitz4D.concentricBlockAnnulus_biUnion_disjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConcentricAnnulusMarkovShellDecompositionAndCrossLipschitz4D.regBlockFibreDim_annulus_eq_flatDim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConcentricAnnulusMarkovShellDecompositionAndCrossLipschitz4D.annulusCoordPairEquiv4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConcentricAnnulusMarkovShellDecompositionAndCrossLipschitz4D.annulusChartEquivFlatDim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConcentricAnnulusMarkovShellDecompositionAndCrossLipschitz4D.regStapledChartNegLogDensity_annulus_eq_flatLayered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConcentricAnnulusMarkovShellDecompositionAndCrossLipschitz4D.boxProbExpect_annulus_eq_flatLayered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConcentricAnnulusMarkovShellDecompositionAndCrossLipschitz4D.midConvexOn_append_right_slice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConcentricAnnulusMarkovShellDecompositionAndCrossLipschitz4D.midConvexOn_convex_comb' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConcentricAnnulusMarkovShellDecompositionAndCrossLipschitz4D.midConvexOn_outerSubAnnulus_slice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConcentricAnnulusMarkovShellDecompositionAndCrossLipschitz4D.convex_interp_step_sum_le_two_mul_linear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConcentricAnnulusMarkovShellDecompositionAndCrossLipschitz4D.frobNorm_mixedDiff_unitary_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConcentricAnnulusMarkovShellDecompositionAndCrossLipschitz4D.frobNorm_mixedDiff_unitary_prod4_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConcentricAnnulusMarkovShellDecompositionAndCrossLipschitz4D.abs_mixedDiff_log_probIntegral_exp_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConcentricAnnulusMarkovShellDecompositionAndCrossLipschitz4D.annulusLayerWilsonPart_crossLip_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

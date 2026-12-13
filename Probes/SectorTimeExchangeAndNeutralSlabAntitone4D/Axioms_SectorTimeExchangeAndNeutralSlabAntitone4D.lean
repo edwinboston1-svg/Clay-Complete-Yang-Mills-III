@@ -1,0 +1,12 @@
+/-
+Axioms of the module SectorTimeExchangeAndNeutralSlabAntitone4D
+(the Clay-synthesis page, section 9AG). 2026-11-29.
+-/
+import Aperanton.SectorTimeExchangeAndNeutralSlabAntitone4D
+
+#print axioms Aperanton.SectorTimeExchangeAndNeutralSlabAntitone4D.trace_diagonal_mul_pow_exchange
+#print axioms Aperanton.SectorTimeExchangeAndNeutralSlabAntitone4D.polySector_exchange
+#print axioms Aperanton.SectorTimeExchangeAndNeutralSlabAntitone4D.sector_exchange
+#print axioms Aperanton.SectorTimeExchangeAndNeutralSlabAntitone4D.slabNeutralDefect_antitone
+#print axioms Aperanton.SectorTimeExchangeAndNeutralSlabAntitone4D.su2NeutralDefect_eq_slab
+#print axioms Aperanton.SectorTimeExchangeAndNeutralSlabAntitone4D.su2_slabNeutralDefect_le

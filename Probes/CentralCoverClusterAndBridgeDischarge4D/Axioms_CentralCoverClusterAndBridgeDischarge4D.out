@@ -1,0 +1,73 @@
+'Aperanton.CentralCoverClusterAndBridgeDischarge4D.abs_centredShiftScale_le_abs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentralCoverClusterAndBridgeDischarge4D.covCentredField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentralCoverClusterAndBridgeDischarge4D.covPartnerField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentralCoverClusterAndBridgeDischarge4D.covPartnerField_laws' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentralCoverClusterAndBridgeDischarge4D.Layer3BCentralCoverClusterFreeHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentralCoverClusterAndBridgeDischarge4D.Layer3BCentralCoverClusterFreeAtLatticeLimitHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentralCoverClusterAndBridgeDischarge4D.layer3B_of_centralCover_clusterFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentralCoverClusterAndBridgeDischarge4D.layer3BAtLatticeLimit_of_centralCover_clusterFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentralCoverClusterAndBridgeDischarge4D.centralCover_clusterFree_of_identityCover_clusterFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentralCoverClusterAndBridgeDischarge4D.spanningCutSet_fourLayer_clayComplete4D_of_centralCover_clusterFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentralCoverClusterAndBridgeDischarge4D.universalCover_fourLayer_clayComplete4D_of_clusterFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentralCoverClusterAndBridgeDischarge4D.allSimple_spanningCutSet_clayStatements4D_of_centralCover_clusterFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentralCoverClusterAndBridgeDischarge4D.subExpMGF_fourLayer_clayComplete4D_of_centralCover_clusterFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentralCoverClusterAndBridgeDischarge4D.univCover_exists_for_allSimple_and_twentyFamilies' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentralCoverClusterAndBridgeDischarge4D.covPullbackTamedField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentralCoverClusterAndBridgeDischarge4D.covPullbackTamedField_laws_and_simplyConnected_bridgeI_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentralCoverClusterAndBridgeDischarge4D.covPullbackRawField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentralCoverClusterAndBridgeDischarge4D.covPullbackRawField_laws' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentralCoverClusterAndBridgeDischarge4D.hdiff_refl_of_bridges_and_quotient_partner_asymp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentralCoverClusterAndBridgeDischarge4D.s_tamed_piG_disjoint_prod_quotient_sub_sheetTamed_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentralCoverClusterAndBridgeDischarge4D.ymExpect4D_cauchy_schwarz_and_relBox_spectator_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentralCoverClusterAndBridgeDischarge4D.hbridge2_of_plaqDistShell_duhamelCov_and_opMatch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentralCoverClusterAndBridgeDischarge4D.hlayer3A_transfer_of_qccd_twoBridge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentralCoverClusterAndBridgeDischarge4D.hlayer3A_transfer_of_faithful_pullback_unconditional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

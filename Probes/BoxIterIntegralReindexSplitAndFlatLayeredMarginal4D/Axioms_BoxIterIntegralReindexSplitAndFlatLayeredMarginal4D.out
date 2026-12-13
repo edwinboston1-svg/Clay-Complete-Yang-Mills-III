@@ -1,0 +1,34 @@
+'Aperanton.BoxIterIntegralReindexSplitAndFlatLayeredMarginal4D.setIntegral_boxSetOn_reindex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxIterIntegralReindexSplitAndFlatLayeredMarginal4D.setIntegral_boxSetOn_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxIterIntegralReindexSplitAndFlatLayeredMarginal4D.boxIterIntegral_reindex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxIterIntegralReindexSplitAndFlatLayeredMarginal4D.boxProbExpect_reindex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxIterIntegralReindexSplitAndFlatLayeredMarginal4D.boxFreeEnergy_reindex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxIterIntegralReindexSplitAndFlatLayeredMarginal4D.boxIterIntegral_const_mul'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxIterIntegralReindexSplitAndFlatLayeredMarginal4D.boxIterIntegral_append_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxIterIntegralReindexSplitAndFlatLayeredMarginal4D.continuous_layeredExteriorV' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxIterIntegralReindexSplitAndFlatLayeredMarginal4D.continuous_flatLayeredDensity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxIterIntegralReindexSplitAndFlatLayeredMarginal4D.boxIterIntegral_flatLayered_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxIterIntegralReindexSplitAndFlatLayeredMarginal4D.boxProbExpect_flatLayered_head_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

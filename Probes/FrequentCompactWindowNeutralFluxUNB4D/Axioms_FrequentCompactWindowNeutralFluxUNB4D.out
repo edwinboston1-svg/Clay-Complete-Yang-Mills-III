@@ -1,0 +1,34 @@
+'Aperanton.FrequentCompactWindowNeutralFluxUNB4D.monotone_lastColdOf_dyadic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FrequentCompactWindowNeutralFluxUNB4D.exists_pos_strict_upper_of_not_unboundedCold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FrequentCompactWindowNeutralFluxUNB4D.unboundedCold_of_compact_ceiling_divergent_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FrequentCompactWindowNeutralFluxUNB4D.unboundedCold_iff_frequent_compact_ceiling_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FrequentCompactWindowNeutralFluxUNB4D.neutralStepDefect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FrequentCompactWindowNeutralFluxUNB4D.swapDefect4D_le_neutralStepDefect_add_two_fluxSum_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FrequentCompactWindowNeutralFluxUNB4D.lastColdOf_step_of_target_neutral_and_flux' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FrequentCompactWindowNeutralFluxUNB4D.unboundedCold_of_compact_ceiling_neutral_and_flux_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FrequentCompactWindowNeutralFluxUNB4D.su2_unboundedCold_of_compact_ceiling_neutral_and_flux_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FrequentCompactWindowNeutralFluxUNB4D.Zt_beta_zero_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FrequentCompactWindowNeutralFluxUNB4D.fluxSum_and_neutralStepDefect_beta_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

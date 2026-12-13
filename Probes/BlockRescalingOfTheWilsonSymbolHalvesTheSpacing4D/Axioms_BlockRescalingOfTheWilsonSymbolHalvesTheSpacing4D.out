@@ -1,0 +1,22 @@
+'Aperanton.BlockRescalingOfTheWilsonSymbolHalvesTheSpacing4D.rescale_latLaplacian4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockRescalingOfTheWilsonSymbolHalvesTheSpacing4D.rescale_iterate_latLaplacian4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockRescalingOfTheWilsonSymbolHalvesTheSpacing4D.spacing_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockRescalingOfTheWilsonSymbolHalvesTheSpacing4D.spacing_pow_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockRescalingOfTheWilsonSymbolHalvesTheSpacing4D.wilsonSymbol_after_rungs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockRescalingOfTheWilsonSymbolHalvesTheSpacing4D.wilsonSymbol_anisotropy_after_rungs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockRescalingOfTheWilsonSymbolHalvesTheSpacing4D.wilsonSymbol_tendsto_normSq4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,7 @@
+import Aperanton.AnnulusMeanIncrementDecomposition4D
+
+#print axioms Aperanton.AnnulusMeanIncrementDecomposition4D.ymExpect4D_sq_add_orthogonal_sum
+#print axioms Aperanton.AnnulusMeanIncrementDecomposition4D.annulusCondCentred_eq_outer_add_weighted_increments
+#print axioms Aperanton.AnnulusMeanIncrementDecomposition4D.ymExpect4D_sq_annulusCondCentred
+
+-- DECLARATIONS LISTED 3

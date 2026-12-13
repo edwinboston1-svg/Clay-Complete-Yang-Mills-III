@@ -1,0 +1,10 @@
+import Aperanton.BoxIntegrationByPartsFaceTermsAndCramerRao4D
+
+open Aperanton.BoxIntegrationByPartsFaceTermsAndCramerRao4D
+
+#print axioms boxIterIntegral_succ_deriv_eq_faces
+#print axioms boxIterIntegral_succ_weighted_ibp
+#print axioms boxProbExpect_succ_ibp
+#print axioms boxProbExpect_succ_ibp_of_zero_faces
+#print axioms boxProbExpect_succ_virial_eq
+#print axioms boxProbExpect_succ_cramerRao

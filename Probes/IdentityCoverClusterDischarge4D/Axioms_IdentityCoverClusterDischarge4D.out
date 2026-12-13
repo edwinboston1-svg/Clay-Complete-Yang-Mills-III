@@ -1,0 +1,29 @@
+'Aperanton.IdentityCoverClusterDischarge4D.shift0_of_shiftConfig' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverClusterDischarge4D.abs_le_of_site_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverClusterDischarge4D.abs_centredShiftScale_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverClusterDischarge4D.idcRawField_gauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.IdentityCoverClusterDischarge4D.idcPartnerField_laws' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverClusterDischarge4D.reduced_of_clusterFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverClusterDischarge4D.reducedAtLatticeLimit_of_clusterFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverClusterDischarge4D.clusterFree_of_reduced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverClusterDischarge4D.clusterFreeAtLatticeLimit_of_reduced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverClusterDischarge4D.spanningCutSet_clayComplete4D_of_simplyConnected_clusterFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

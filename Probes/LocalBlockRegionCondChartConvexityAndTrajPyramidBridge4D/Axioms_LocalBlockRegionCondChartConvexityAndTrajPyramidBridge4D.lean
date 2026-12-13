@@ -1,0 +1,59 @@
+import Aperanton.LocalBlockRegionCondChartConvexityAndTrajPyramidBridge4D
+
+open Set Topology MeasureTheory Finset
+open Aperanton Aperanton.ClayYangMillsDefs Aperanton.LatticeGaugeModel4D Aperanton.Peristrophe
+open Aperanton.CompactSimpleGaugeData4D Aperanton.SimpleLieMatrixReduction4D
+open Aperanton.SimpleLieKillingCasimir4D Aperanton.LieExpHaarJacobian4D
+open Aperanton.SUNCompactSimpleLieGroup4D Aperanton.HotOrbitAndSoftBlock4D
+open Aperanton.CovariantStapledBlockGauge4D Aperanton.SharpNonTreeCombesThomas4D
+open Aperanton.WeitzenbockLatticeGreenTent4D
+open Aperanton.UVMultiscalePolymerDescent4D
+open Aperanton.UVCurvedFibreAndCoarseCumulant4D
+open Aperanton.SingleBlockFibreCurvedMidpointAndUnconditionalTentDipoleMGF4D
+open Aperanton.SingleBlockStepChartConditionalLawAndZeroSharpnessBed4D
+open Aperanton.ToronSmallPlaquetteCurvedStapledMidpointAndYmDipoleMGF4D
+open Aperanton.MultiscaleIteratedStapledTowerAndChartSubGaussianComposition4D
+open Aperanton.CanonicalCoarseChartCoverAndPeierlsWireLargeFieldMGF4D
+open Aperanton.LocalBlockRegionCondChartConvexityAndTrajPyramidBridge4D
+
+#print axioms towerToTrajHomeomorph
+#print axioms measurePreserving_towerToTrajHomeomorph
+#print axioms towerToTrajHomeomorph_bot_top_and_boltzmann_eq
+#print axioms iterTowerExpect4D_eq_coarse_iterTrajExpect_and_pyrCondExpect
+#print axioms fineBlock4D
+#print axioms fineBlock4D_blockSite4D
+#print axioms fineBlock4D_eq_halfSite4D
+#print axioms regCollarBlocks
+#print axioms subset_regCollarBlocks
+#print axioms regActiveCoarseLinks
+#print axioms NonTreeIn4D
+#print axioms NonTreeOut4D
+#print axioms nonTreeInHaar4D
+#print axioms nonTreeOutHaar4D
+#print axioms patchNonTree
+#print axioms regBlockFibreDim
+#print axioms card_nonTreeIn4D_eq_fortyNine_mul
+#print axioms regNonTreeIndexEquiv
+#print axioms embedRegChartVec
+#print axioms coordBlockSlice_embedRegChartVec_in
+#print axioms coordBlockSlice_embedRegChartVec_out
+#print axioms embedRegChartVec_laws
+#print axioms regNonTreeChartEvent4D
+#print axioms regStapledChartNegLogDensity
+#print axioms regNonTreeChartEvent4D_univ_eq
+#print axioms condFluctExpect_regChartEvent_eq_nonTreeOut_boxProbExpect
+#print axioms regStapledChartNegLogDensity_collar_midpoint_strong_convex
+#print axioms regStapledChartNegLogDensity_empty_const
+#print axioms regCondDipoleCenter
+#print axioms continuous_regCondDipoleCenter
+#print axioms condFluctExpect_regChartEvent_plaqDipole_subgaussian_mgf
+#print axioms cellBadStepEvent
+#print axioms measurableSet_cellBadStepEvent
+#print axioms perCell_badStepEvent_prob_le
+#print axioms regExteriorCollarSet
+#print axioms regPatchedCollarEvent
+#print axioms polymerBufferComplement_satisfies_collar_hyp
+#print axioms measurableSet_regExteriorCollarSet
+#print axioms measurableSet_regPatchedCollarEvent
+#print axioms iterTowerExpect4D_localCollarGoodEvent_compl_le
+#print axioms iterTowerExpect4D_fullMeasure_localCollar_dipole_mgf_bound

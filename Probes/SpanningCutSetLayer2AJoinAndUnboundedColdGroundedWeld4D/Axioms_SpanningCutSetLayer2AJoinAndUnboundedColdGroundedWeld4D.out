@@ -1,0 +1,43 @@
+'Aperanton.SpanningCutSetLayer2AJoinAndUnboundedColdGroundedWeld4D.CoverSpanningCutSetLayer2AHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpanningCutSetLayer2AJoinAndUnboundedColdGroundedWeld4D.coverSubExpMGFLayer2AHyp_of_spanningCutSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpanningCutSetLayer2AJoinAndUnboundedColdGroundedWeld4D.spanningCutSet_fourLayer_clayComplete4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpanningCutSetLayer2AJoinAndUnboundedColdGroundedWeld4D.dyadicLastColdSchedule' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpanningCutSetLayer2AJoinAndUnboundedColdGroundedWeld4D.dyadicLastColdSchedule_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpanningCutSetLayer2AJoinAndUnboundedColdGroundedWeld4D.dyadicLastColdSchedule_cold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpanningCutSetLayer2AJoinAndUnboundedColdGroundedWeld4D.unboundedCold_iff_tendsto_dyadicLastColdSchedule' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpanningCutSetLayer2AJoinAndUnboundedColdGroundedWeld4D.unboundedCold_of_cold_along_tendsto_atTop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpanningCutSetLayer2AJoinAndUnboundedColdGroundedWeld4D.unboundedCold_of_faithfulTwoLoop_cold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpanningCutSetLayer2AJoinAndUnboundedColdGroundedWeld4D.groundedYangMills4D_of_coldSchedule_minimal_four_walls' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpanningCutSetLayer2AJoinAndUnboundedColdGroundedWeld4D.groundedYangMills4D_of_coldSchedule_and_spanningCutSet_layer2A' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpanningCutSetLayer2AJoinAndUnboundedColdGroundedWeld4D.groundedYangMills4D_of_unboundedCold_and_spanningCutSet_layer2A' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpanningCutSetLayer2AJoinAndUnboundedColdGroundedWeld4D.groundedYangMills4D_of_twoLoop_cold_and_spanningCutSet_layer2A' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpanningCutSetLayer2AJoinAndUnboundedColdGroundedWeld4D.groundedYangMills4D_of_fluxSeq_and_spanningCutSet_layer2A' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

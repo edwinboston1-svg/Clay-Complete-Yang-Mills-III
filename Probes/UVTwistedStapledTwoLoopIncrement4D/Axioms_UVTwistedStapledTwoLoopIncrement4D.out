@@ -1,0 +1,28 @@
+'Aperanton.UVTwistedStapledTwoLoopIncrement4D.canonicalFineField_oddSeam_twPlaqDeficit_eq_four_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVTwistedStapledTwoLoopIncrement4D.nonTree_trilinear_schur_reduces_four_to_one_and_cancels_haarJacobian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVTwistedStapledTwoLoopIncrement4D.caswellJonesDyadicIncrement_pos_and_abelian_foil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVTwistedStapledTwoLoopIncrement4D.log_periodicTwistRatio_twoLoop_matched_and_shifted_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVTwistedStapledTwoLoopIncrement4D.swapDefect4D_coarse_le_of_stapledReverseBoundAtCold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVTwistedStapledTwoLoopIncrement4D.lastColdOf_double_twoLoop_sandwich_of_coldTilts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVTwistedStapledTwoLoopIncrement4D.faithfulTwoLoop_and_dyadicLastCold_tendsto_atTop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVTwistedStapledTwoLoopIncrement4D.hstep_invSq_tendsto_and_transmutation_of_uv_coldTilt_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVTwistedStapledTwoLoopIncrement4D.clayComplete4D_of_uv_coldTilt_twoLoop_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

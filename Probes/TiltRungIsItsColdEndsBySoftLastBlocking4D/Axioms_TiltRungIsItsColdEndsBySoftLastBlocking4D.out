@@ -1,0 +1,19 @@
+'Aperanton.TiltRungIsItsColdEndsBySoftLastBlocking4D.stapledBlockKer_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltRungIsItsColdEndsBySoftLastBlocking4D.blockAlong_zero_wilson_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltRungIsItsColdEndsBySoftLastBlocking4D.pairTiltSlopeAt_of_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltRungIsItsColdEndsBySoftLastBlocking4D.tiltRung_of_strictly_cold_common_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltRungIsItsColdEndsBySoftLastBlocking4D.tiltRung_iff_cold_ends' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltRungIsItsColdEndsBySoftLastBlocking4D.tiltRungs_iff_cold_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

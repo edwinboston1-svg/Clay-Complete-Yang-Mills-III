@@ -1,0 +1,10 @@
+import Aperanton.TiltRungIsItsColdEndsBySoftLastBlocking4D
+
+open Aperanton.TiltRungIsItsColdEndsBySoftLastBlocking4D
+
+#print axioms stapledBlockKer_zero
+#print axioms blockAlong_zero_wilson_half
+#print axioms pairTiltSlopeAt_of_const
+#print axioms tiltRung_of_strictly_cold_common_side
+#print axioms tiltRung_iff_cold_ends
+#print axioms tiltRungs_iff_cold_steps

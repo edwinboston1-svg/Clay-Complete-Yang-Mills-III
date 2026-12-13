@@ -1,0 +1,16 @@
+'Aperanton.HessianKernelOfTheIntegratedSliceDecaysAcrossStrideGroups4D.stepSetIntegral_true_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianKernelOfTheIntegratedSliceDecaysAcrossStrideGroups4D.stepSetCondExpect_true_eq_softFibreMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianKernelOfTheIntegratedSliceDecaysAcrossStrideGroups4D.softFibreMean_matrixRange_eq_oneRung' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianKernelOfTheIntegratedSliceDecaysAcrossStrideGroups4D.hessKernel_offDiag_eq_oneRung' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianKernelOfTheIntegratedSliceDecaysAcrossStrideGroups4D.hessKernel_strideGroups_decay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,9 @@
+import Aperanton.MultiChannelLatticeChainForm4D
+
+#print axioms Aperanton.MultiChannelLatticeChainForm4D.mixedSchwinger_prod_eq_expect
+#print axioms Aperanton.MultiChannelLatticeChainForm4D.smeared_timeRefl_signed
+#print axioms Aperanton.MultiChannelLatticeChainForm4D.mcPairVal_latMixS_re
+#print axioms Aperanton.MultiChannelLatticeChainForm4D.mcKern_latMixS
+#print axioms Aperanton.MultiChannelLatticeChainForm4D.mcForm_latMixS
+#print axioms Aperanton.MultiChannelLatticeChainForm4D.mcForm_latMixS_vac
+#print axioms Aperanton.MultiChannelLatticeChainForm4D.mcForm_latMixS_shift

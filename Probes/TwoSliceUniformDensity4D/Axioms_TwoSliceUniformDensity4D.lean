@@ -1,0 +1,6 @@
+import Aperanton.TwoSliceUniformDensity4D
+
+#print axioms Aperanton.TwoSliceUniformDensity4D.tensorSubalgebra_separatesPoints
+#print axioms Aperanton.TwoSliceUniformDensity4D.exists_isTensorSum_near
+#print axioms Aperanton.TwoSliceUniformDensity4D.exists_tensorSum_near
+#print axioms Aperanton.TwoSliceUniformDensity4D.wilson_twoSliceFn_variance_cluster

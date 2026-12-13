@@ -1,0 +1,8 @@
+import Aperanton.HessianKernelStrideGroupDecayInClosedForm4D
+
+set_option autoImplicit false
+
+open Aperanton.HessianKernelStrideGroupDecayInClosedForm4D
+
+#print axioms hessKernel_strideGroups_decay_closedForm
+#print axioms abs_hessKernel_total_le_of_far_layer_strideGroups

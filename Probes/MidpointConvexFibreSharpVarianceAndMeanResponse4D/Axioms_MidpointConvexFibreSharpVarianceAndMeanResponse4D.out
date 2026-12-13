@@ -1,0 +1,58 @@
+'Aperanton.MidpointConvexFibreSharpVarianceAndMeanResponse4D.two_add_sq_le_exp_add_exp_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MidpointConvexFibreSharpVarianceAndMeanResponse4D.exp_sub_one_le_div' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MidpointConvexFibreSharpVarianceAndMeanResponse4D.le_of_one_add_sq_mul_le_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MidpointConvexFibreSharpVarianceAndMeanResponse4D.response_algebra' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MidpointConvexFibreSharpVarianceAndMeanResponse4D.mul_one_sub_le_of_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MidpointConvexFibreSharpVarianceAndMeanResponse4D.boxPartition_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MidpointConvexFibreSharpVarianceAndMeanResponse4D.boxProbExpect_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MidpointConvexFibreSharpVarianceAndMeanResponse4D.boxProbExpect_const_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MidpointConvexFibreSharpVarianceAndMeanResponse4D.boxProbExpect_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MidpointConvexFibreSharpVarianceAndMeanResponse4D.boxProbExpect_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MidpointConvexFibreSharpVarianceAndMeanResponse4D.boxProbExpect_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MidpointConvexFibreSharpVarianceAndMeanResponse4D.boxProbExpect_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MidpointConvexFibreSharpVarianceAndMeanResponse4D.boxProbExpect_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MidpointConvexFibreSharpVarianceAndMeanResponse4D.boxProbExpect_centered_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MidpointConvexFibreSharpVarianceAndMeanResponse4D.boxProbExpect_mul_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MidpointConvexFibreSharpVarianceAndMeanResponse4D.boxProbExpect_tilt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MidpointConvexFibreSharpVarianceAndMeanResponse4D.boxProbExpect_variance_le_of_midpoint_convex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MidpointConvexFibreSharpVarianceAndMeanResponse4D.boxProbExpect_mean_response_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MidpointConvexFibreSharpVarianceAndMeanResponse4D.boxProbExpect_mean_response_le_of_family' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,10 @@
+import Aperanton.NormalizationOfTwoPositiveDensitiesOnACommonSet4D
+
+set_option autoImplicit false
+
+open Aperanton.NormalizationOfTwoPositiveDensitiesOnACommonSet4D
+
+#print axioms exp_neg_mul_le_partition
+#print axioms partition_le_exp_mul
+#print axioms neg_two_mul_le_log_one_sub
+#print axioms abs_log_partition_div_le

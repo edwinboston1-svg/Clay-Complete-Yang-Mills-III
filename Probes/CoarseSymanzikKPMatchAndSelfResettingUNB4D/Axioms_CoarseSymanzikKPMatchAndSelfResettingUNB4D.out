@@ -1,0 +1,46 @@
+'Aperanton.CoarseSymanzikKPMatchAndSelfResettingUNB4D.combineCubeCumulantAndPeierls' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseSymanzikKPMatchAndSelfResettingUNB4D.cskp_duhamel_singleCube_translation_cancel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseSymanzikKPMatchAndSelfResettingUNB4D.IsAdmissibleGradedKPHalfSide' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseSymanzikKPMatchAndSelfResettingUNB4D.cskpCombRho' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseSymanzikKPMatchAndSelfResettingUNB4D.KlineCoarseSymanzikKPMatchSideAfterHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseSymanzikKPMatchAndSelfResettingUNB4D.cold_of_coarseSymanzikKPMatch_data_and_sideAfter_unb' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseSymanzikKPMatchAndSelfResettingUNB4D.KlineLocalCubeVarianceAndPeierlsSideAfterHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseSymanzikKPMatchAndSelfResettingUNB4D.klineCoarseSymanzikKPMatch_sideAfter_of_localCubeVarianceAndPeierls' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseSymanzikKPMatchAndSelfResettingUNB4D.selfResetting_singleStep_bar_and_harmonic_contrast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseSymanzikKPMatchAndSelfResettingUNB4D.SelfResettingStepUNBSystem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseSymanzikKPMatchAndSelfResettingUNB4D.unboundedCold_of_selfResettingStep_without_summability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseSymanzikKPMatchAndSelfResettingUNB4D.CoverLayer3ATransferCleanHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseSymanzikKPMatchAndSelfResettingUNB4D.TwoLoopStride5SelfResettingColdHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseSymanzikKPMatchAndSelfResettingUNB4D.grounded_and_clayComplete_of_localCubePeierls_or_selfResetting' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseSymanzikKPMatchAndSelfResettingUNB4D.cskp_su2_su3_duhamel_selfResetting_and_harmonic_anchor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

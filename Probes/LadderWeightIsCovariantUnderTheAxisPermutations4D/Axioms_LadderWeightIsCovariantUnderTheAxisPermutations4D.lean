@@ -1,0 +1,14 @@
+import Aperanton.LadderWeightIsCovariantUnderTheAxisPermutations4D
+
+set_option autoImplicit false
+
+open Aperanton.LadderWeightIsCovariantUnderTheAxisPermutations4D
+
+#print axioms measurePreserving_permLinkConfig
+#print axioms stepStapledWeight_permLinkConfig
+#print axioms stepStapledWeight_wilsonBoltzmann4D_permLinkConfig
+#print axioms scaleBox4D_comp
+#print axioms iterStapledWeight_permCast
+#print axioms iterStapledBoltzmann4D_succ_permLinkConfig
+#print axioms iterStapledBoltzmann4D_succ_cube_permLinkConfig
+#print axioms stiffTensor_transverse_cube_eq_ladder

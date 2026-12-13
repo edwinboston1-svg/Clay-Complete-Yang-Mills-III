@@ -1,0 +1,10 @@
+'Aperanton.MatchedEndpointRecursionWithTwoBoundaryConditions4D.shape_bound_of_coupling_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MatchedEndpointRecursionWithTwoBoundaryConditions4D.coupling_bound_of_shape_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MatchedEndpointRecursionWithTwoBoundaryConditions4D.matched_endpoint_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

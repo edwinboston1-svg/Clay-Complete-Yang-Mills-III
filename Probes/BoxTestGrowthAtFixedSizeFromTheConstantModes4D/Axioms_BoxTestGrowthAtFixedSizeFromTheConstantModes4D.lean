@@ -1,0 +1,8 @@
+import Aperanton.BoxTestGrowthAtFixedSizeFromTheConstantModes4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.BoxTestGrowthAtFixedSizeFromTheConstantModes4D.boxTest_sub_log_tendsto
+#print axioms Aperanton.BoxTestGrowthAtFixedSizeFromTheConstantModes4D.boxTest_tendsto_atTop
+#print axioms Aperanton.BoxTestGrowthAtFixedSizeFromTheConstantModes4D.exp_boxTest_div_rpow_tendsto
+#print axioms Aperanton.BoxTestGrowthAtFixedSizeFromTheConstantModes4D.exp_boxTest_div_sqrt_tendsto

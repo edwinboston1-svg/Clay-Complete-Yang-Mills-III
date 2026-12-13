@@ -1,0 +1,6 @@
+import Aperanton.LastColdOneStepSignFromTheWindow4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.LastColdOneStepSignFromTheWindow4D.nonneg_of_window_of_monotone
+#print axioms Aperanton.LastColdOneStepSignFromTheWindow4D.clayComplete4D_of_lastCold_twoLadder_matching_four_clauses

@@ -1,0 +1,64 @@
+'Aperanton.IntegratedSliceLiftLawUnderHaarAlongAnyConfigurationFlow4D.configRightMul_one' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.IntegratedSliceLiftLawUnderHaarAlongAnyConfigurationFlow4D.configRightMul_configRightMul' depends on axioms: [Quot.sound]
+'Aperanton.IntegratedSliceLiftLawUnderHaarAlongAnyConfigurationFlow4D.continuous_configRightMul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceLiftLawUnderHaarAlongAnyConfigurationFlow4D.measurePreserving_configRightMul_linkHaar4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceLiftLawUnderHaarAlongAnyConfigurationFlow4D.integral_comp_of_measurePreserving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceLiftLawUnderHaarAlongAnyConfigurationFlow4D.haarFreeEnergy_comp_of_measurePreserving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceLiftLawUnderHaarAlongAnyConfigurationFlow4D.haarFibreMean_comp_of_measurePreserving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceLiftLawUnderHaarAlongAnyConfigurationFlow4D.haarFibreMean_eq_softFibreMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceLiftLawUnderHaarAlongAnyConfigurationFlow4D.haarFibreMean_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceLiftLawUnderHaarAlongAnyConfigurationFlow4D.haarFibreVar_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceLiftLawUnderHaarAlongAnyConfigurationFlow4D.softFibreMean_eq_haarFibreMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceLiftLawUnderHaarAlongAnyConfigurationFlow4D.movedAlong_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceLiftLawUnderHaarAlongAnyConfigurationFlow4D.hasDerivAt_of_translate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceLiftLawUnderHaarAlongAnyConfigurationFlow4D.hasDerivAt_haarFreeEnergy_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceLiftLawUnderHaarAlongAnyConfigurationFlow4D.hasDerivAt_haarFibreMean_jointDerivative_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceLiftLawUnderHaarAlongAnyConfigurationFlow4D.haarFibreMean_jointDerivative_response_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceLiftLawUnderHaarAlongAnyConfigurationFlow4D.haarFibreMean_flowDerivative_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceLiftLawUnderHaarAlongAnyConfigurationFlow4D.hasDerivAt_movedAlong_of_flow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceLiftLawUnderHaarAlongAnyConfigurationFlow4D.configRightMul_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceLiftLawUnderHaarAlongAnyConfigurationFlow4D.continuous_wilsonPotential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceLiftLawUnderHaarAlongAnyConfigurationFlow4D.hasDerivAt_neg_log_ymExpect4D_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceLiftLawUnderHaarAlongAnyConfigurationFlow4D.hasDerivAt_softFibreMean_jointDerivative_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

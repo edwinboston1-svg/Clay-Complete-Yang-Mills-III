@@ -1,0 +1,13 @@
+import Aperanton.LipschitzSquareExponentialMomentUnderMidpointConvexDensity4D
+
+open Aperanton.LipschitzSquareExponentialMomentUnderMidpointConvexDensity4D
+
+#print axioms sq_tilt_le_of_lipschitz
+#print axioms le_of_sq_le_sq_of_nonneg
+#print axioms boxProbExpect_exp_sq_mul_exp_neg_sq_le_one
+#print axioms boxProbExpect_exp_sq_le_exp_mul_secondMoment
+#print axioms boxProbExpect_exp_sq_le_exp_two_mul_secondMoment
+#print axioms boxProbExpect_exp_centered_sq_le
+#print axioms boxProbExpect_exp_abs_sq_sub_secondMoment_le
+#print axioms condMeanV_succ_exp_centered_sq_le
+#print axioms condMeanV_succ_exp_abs_sq_sub_secondMoment_le

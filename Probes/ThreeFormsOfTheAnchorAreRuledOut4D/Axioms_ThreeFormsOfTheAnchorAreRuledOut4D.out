@@ -1,0 +1,2 @@
+'Aperanton.ThreeFormsOfTheAnchorAreRuledOut4D.refutation' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

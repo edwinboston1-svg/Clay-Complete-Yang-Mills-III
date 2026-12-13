@@ -1,0 +1,7 @@
+'Aperanton.CompleteTheoryClausesFromTheTwoLayersOnAColdTwoLoopSchedule4D.completeTheory_clauses_of_twoLayers_on_cold_twoLoop_schedule' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompleteTheoryClausesFromTheTwoLayersOnAColdTwoLoopSchedule4D.completeTheory_of_twoLayers_on_cold_twoLoop_schedule' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,27 @@
+'Aperanton.FourByFourSymbolOfTheHessianFormOnPlaneWaveLinkFieldsAndItsTransversality4D.shiftSite4D_eq_add_unitSite' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.FourByFourSymbolOfTheHessianFormOnPlaneWaveLinkFieldsAndItsTransversality4D.sum_sum_pair_eq_sum_crossKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourByFourSymbolOfTheHessianFormOnPlaneWaveLinkFieldsAndItsTransversality4D.sum_mul_shift_cosSinPair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourByFourSymbolOfTheHessianFormOnPlaneWaveLinkFieldsAndItsTransversality4D.linkForm_waveLinkField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourByFourSymbolOfTheHessianFormOnPlaneWaveLinkFieldsAndItsTransversality4D.transversality_cosSinPair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourByFourSymbolOfTheHessianFormOnPlaneWaveLinkFieldsAndItsTransversality4D.hessFormW_waveLinkField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourByFourSymbolOfTheHessianFormOnPlaneWaveLinkFieldsAndItsTransversality4D.hessKernelW_transversality' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourByFourSymbolOfTheHessianFormOnPlaneWaveLinkFieldsAndItsTransversality4D.hessFormW_waveLinkField_ladder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourByFourSymbolOfTheHessianFormOnPlaneWaveLinkFieldsAndItsTransversality4D.hessKernelW_transversality_ladder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

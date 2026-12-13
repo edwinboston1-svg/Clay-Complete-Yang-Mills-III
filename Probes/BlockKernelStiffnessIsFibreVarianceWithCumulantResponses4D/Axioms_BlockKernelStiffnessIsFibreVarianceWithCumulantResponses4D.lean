@@ -1,0 +1,19 @@
+import Aperanton.BlockKernelStiffnessIsFibreVarianceWithCumulantResponses4D
+
+open Aperanton.BlockKernelStiffnessIsFibreVarianceWithCumulantResponses4D
+
+#print axioms boxProbExpect_affine
+#print axioms boxProbExpect_mul_affine
+#print axioms boxCovariance_affine_right
+#print axioms boxVariance_affine
+#print axioms continuous_blockVariable
+#print axioms blockKernelForce_affine
+#print axioms hasDerivAt_blockKernelPotential
+#print axioms hasDerivAt_blockKernelForce
+#print axioms continuous_blockKernelPotential
+#print axioms continuous_blockKernelForce
+#print axioms blockKernel_boxMarginal_first_variation
+#print axioms blockKernel_boxMarginal_second_variation
+#print axioms blockKernel_stiffness_third_variation
+#print axioms dial_stiffness_response
+#print axioms blockKernel_stiffness_sandwich

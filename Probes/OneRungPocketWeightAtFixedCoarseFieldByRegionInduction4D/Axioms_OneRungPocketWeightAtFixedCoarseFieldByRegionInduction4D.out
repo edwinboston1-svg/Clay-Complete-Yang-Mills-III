@@ -1,0 +1,10 @@
+'Aperanton.OneRungPocketWeightAtFixedCoarseFieldByRegionInduction4D.deletedRegion_connectedBadPocket_induction_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungPocketWeightAtFixedCoarseFieldByRegionInduction4D.pocketPerLinkMeanDistanceAtSizeHyp_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungPocketWeightAtFixedCoarseFieldByRegionInduction4D.oneRung_connectedBadPocket_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,49 @@
+'Aperanton.RegionBlockShellFlatReindexAndUVWindowOnlyClayWeld4D.concentricBlockShell_n_eq_singleton' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionBlockShellFlatReindexAndUVWindowOnlyClayWeld4D.concentricBlockBall_biUnion_disjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionBlockShellFlatReindexAndUVWindowOnlyClayWeld4D.regBlockFibreDim_concentricBall_eq_flatDim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionBlockShellFlatReindexAndUVWindowOnlyClayWeld4D.regCoordPairEquiv4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionBlockShellFlatReindexAndUVWindowOnlyClayWeld4D.concentricBallChartEquivFlatDim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionBlockShellFlatReindexAndUVWindowOnlyClayWeld4D.flatHead_concentricBallChartEquiv_reads_originShell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionBlockShellFlatReindexAndUVWindowOnlyClayWeld4D.boxProbExpect_concentricBall_eq_flatDim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionBlockShellFlatReindexAndUVWindowOnlyClayWeld4D.concentricShell_adj_or_outerBoundary_of_dist_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionBlockShellFlatReindexAndUVWindowOnlyClayWeld4D.regActiveCoarseLinks_concentricBall_shell_locality' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionBlockShellFlatReindexAndUVWindowOnlyClayWeld4D.iterTrilinearLift4D_plaqCurl_sup_and_sq_sixteen_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionBlockShellFlatReindexAndUVWindowOnlyClayWeld4D.iterTrilinearLift4D_plaqCurl_sum_sq_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionBlockShellFlatReindexAndUVWindowOnlyClayWeld4D.sixteen_inv_pow_le_radius_inv_pow4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionBlockShellFlatReindexAndUVWindowOnlyClayWeld4D.uvWindowGoodEvent_of_uvWindowSpanningCutSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionBlockShellFlatReindexAndUVWindowOnlyClayWeld4D.clayCompleteCorrelator_of_coldSchedule_uvWindowGoodEvent_and_latticeLimitTarget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionBlockShellFlatReindexAndUVWindowOnlyClayWeld4D.clayCompleteCorrelator_of_defectStep_uvWindowCutSet_and_layer3B' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionBlockShellFlatReindexAndUVWindowOnlyClayWeld4D.uvWindowMGF_zero_beta_satisfied' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,25 @@
+'Aperanton.OutrightZeroPremiseKinds12356AndHypercubicSectorTower4D.outright_zeroPremise_kind5_signs_and_all22_kind6_sectorLaws' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OutrightZeroPremiseKinds12356AndHypercubicSectorTower4D.pempty_higher_refutes_toBasis_clause25_on_su2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OutrightZeroPremiseKinds12356AndHypercubicSectorTower4D.canonicalReflWired_plaq01_breaks_perm12_on_su2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OutrightZeroPremiseKinds12356AndHypercubicSectorTower4D.hypercubicReflWiredTower4D_signedPerm384_and_outright_kinds123' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OutrightZeroPremiseKinds12356AndHypercubicSectorTower4D.outright_zeroPremise_kind5_clause16_on_zeroShift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OutrightZeroPremiseKinds12356AndHypercubicSectorTower4D.su2_curvQuad0123_finiteRung_reflPartner_ne_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OutrightZeroPremiseKinds12356AndHypercubicSectorTower4D.hrefl_sc_asymp_all46_of_fullMeasureCollar_clause13' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OutrightZeroPremiseKinds12356AndHypercubicSectorTower4D.layer3BClusterFree_of_remaining13DynamicClauses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,10 @@
+import Aperanton.OneSidedRatesWindowNoBudgetUnboundedCold4D
+
+open Aperanton.OneSidedRatesWindowNoBudgetUnboundedCold4D
+
+#print axioms cold_next_of_oneSided_rates
+#print axioms gramSliceOneSidedRates_mono
+#print axioms coldGainOn_of_oneSidedRatesWindow
+#print axioms unboundedCold_of_oneSidedRatesWindow_above_strong_window
+#print axioms
+  clayCompleteCorrelator_of_ratesWindow_farGeometry_twoLoop_and_primitive_or_spectral_layer3B

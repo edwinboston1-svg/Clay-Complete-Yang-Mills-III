@@ -1,0 +1,37 @@
+'Aperanton.NestedShellGroupRoughContractionAndDyadicRungSum4D.CondExpectTower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedShellGroupRoughContractionAndDyadicRungSum4D.cleanShellGroup_centered_reduction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedShellGroupRoughContractionAndDyadicRungSum4D.multiplicativeRoughStep_split_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedShellGroupRoughContractionAndDyadicRungSum4D.nestedRoughGroups_joint_contraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedShellGroupRoughContractionAndDyadicRungSum4D.disjointRegionGroups_iterTowerExpect4D_jointBad_pow_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedShellGroupRoughContractionAndDyadicRungSum4D.exists_dyadicCutoff_pow_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedShellGroupRoughContractionAndDyadicRungSum4D.dyadicRungFadingTerm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedShellGroupRoughContractionAndDyadicRungSum4D.dyadicRungSum_le_quartic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedShellGroupRoughContractionAndDyadicRungSum4D.polylogShellCount_achieves_quartic_fading' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedShellGroupRoughContractionAndDyadicRungSum4D.annulusCondCentred_le_of_radiusR_cleanEvent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedShellGroupRoughContractionAndDyadicRungSum4D.annulusCondCentred_le_quartic_on_subEvent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedShellGroupRoughContractionAndDyadicRungSum4D.ymExpect4D_spanningCutSet_subexp_mgf_of_quartic_subEvent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,19 @@
+'Aperanton.PlaquetteSetJointLargeFieldBound4D.prod_zmod_val_eq_prod_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteSetJointLargeFieldBound4D.orbitProd_eq_evenOrbitProd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteSetJointLargeFieldBound4D.ymExpect4D_evenOrbitProd_exp_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteSetJointLargeFieldBound4D.ymExpect4D_orbit_set_exp_deficit_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteSetJointLargeFieldBound4D.orbit_plaquetteSet_largeField_of_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteSetJointLargeFieldBound4D.orbit_plaquetteSet_largeField_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

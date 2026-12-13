@@ -1,0 +1,72 @@
+'Aperanton.ReflectionPlaneGaussianDominationAndBianchi4D.gaussProbMeasure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionPlaneGaussianDominationAndBianchi4D.instIsProbabilityMeasureGaussProb' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionPlaneGaussianDominationAndBianchi4D.reflectionPlane_shift_partition_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionPlaneGaussianDominationAndBianchi4D.reflectionPlane_gaussian_domination_joint_mgf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionPlaneGaussianDominationAndBianchi4D.reflectionPlane_vector_gaussian_domination_4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionPlaneGaussianDominationAndBianchi4D.bisectReflSite4D' depends on axioms: [propext, Quot.sound]
+'Aperanton.ReflectionPlaneGaussianDominationAndBianchi4D.isPosLink4D' depends on axioms: [propext]
+'Aperanton.ReflectionPlaneGaussianDominationAndBianchi4D.decIsPosLink4D' depends on axioms: [propext]
+'Aperanton.ReflectionPlaneGaussianDominationAndBianchi4D.isCrossPlaqPi4D' depends on axioms: [propext]
+'Aperanton.ReflectionPlaneGaussianDominationAndBianchi4D.isCrossPlaqPiPrime4D' depends on axioms: [propext]
+'Aperanton.ReflectionPlaneGaussianDominationAndBianchi4D.decIsCrossPlaqPi4D' depends on axioms: [propext]
+'Aperanton.ReflectionPlaneGaussianDominationAndBianchi4D.decIsCrossPlaqPiPrime4D' depends on axioms: [propext]
+'Aperanton.ReflectionPlaneGaussianDominationAndBianchi4D.bisectReflConf4D' depends on axioms: [propext, Quot.sound]
+'Aperanton.ReflectionPlaneGaussianDominationAndBianchi4D.su2QuatEmbed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionPlaneGaussianDominationAndBianchi4D.su2_gaussian_domination_layer_mgf_4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionPlaneGaussianDominationAndBianchi4D.su2_plaquette_deficit_mean_le_two_4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionPlaneGaussianDominationAndBianchi4D.su2_layer_joint_peierls_tail_4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionPlaneGaussianDominationAndBianchi4D.su2_plaquette_moment_bound_4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionPlaneGaussianDominationAndBianchi4D.circlePlaq4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionPlaneGaussianDominationAndBianchi4D.u1_and_sun_gaussian_domination_layer_mgf_4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionPlaneGaussianDominationAndBianchi4D.mkOrderedPlaq4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionPlaneGaussianDominationAndBianchi4D.cubeOtherFaces4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionPlaneGaussianDominationAndBianchi4D.su2_cube_bianchi_sqrt_deficit_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionPlaneGaussianDominationAndBianchi4D.su2_exp_plaquette_deficit_le_exp50_4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionPlaneGaussianDominationAndBianchi4D.su2_plaquette_largeField_exp50_4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionPlaneGaussianDominationAndBianchi4D.sun_exp_plaquette_deficit_le_exp25nsq_4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionPlaneGaussianDominationAndBianchi4D.su2LinkStaple4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionPlaneGaussianDominationAndBianchi4D.su2_link_staple_ibp_identity_4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionPlaneGaussianDominationAndBianchi4D.su2_plaquette_deficit_two_sided_window_4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

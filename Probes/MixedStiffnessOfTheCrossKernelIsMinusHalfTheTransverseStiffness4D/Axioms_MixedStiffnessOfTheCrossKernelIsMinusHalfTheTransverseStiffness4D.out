@@ -1,0 +1,71 @@
+'Aperanton.MixedStiffnessOfTheCrossKernelIsMinusHalfTheTransverseStiffness4D.side_mul_longitudinalStiffness_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedStiffnessOfTheCrossKernelIsMinusHalfTheTransverseStiffness4D.abs_centredCoord_le_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedStiffnessOfTheCrossKernelIsMinusHalfTheTransverseStiffness4D.sum_centredCoord_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedStiffnessOfTheCrossKernelIsMinusHalfTheTransverseStiffness4D.abs_longitudinalStiffness_le_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedStiffnessOfTheCrossKernelIsMinusHalfTheTransverseStiffness4D.shift_coord_same' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.MixedStiffnessOfTheCrossKernelIsMinusHalfTheTransverseStiffness4D.shift_coord_ne' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.MixedStiffnessOfTheCrossKernelIsMinusHalfTheTransverseStiffness4D.gaugeNull_row_dir_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedStiffnessOfTheCrossKernelIsMinusHalfTheTransverseStiffness4D.gaugeNull_two_coord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedStiffnessOfTheCrossKernelIsMinusHalfTheTransverseStiffness4D.centredCoord_succ_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedStiffnessOfTheCrossKernelIsMinusHalfTheTransverseStiffness4D.centredCoord_neg_exists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedStiffnessOfTheCrossKernelIsMinusHalfTheTransverseStiffness4D.abs_wrapDef_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedStiffnessOfTheCrossKernelIsMinusHalfTheTransverseStiffness4D.wrapDef_eq_zero_of_not_far' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedStiffnessOfTheCrossKernelIsMinusHalfTheTransverseStiffness4D.abs_antiDef_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedStiffnessOfTheCrossKernelIsMinusHalfTheTransverseStiffness4D.antiDef_eq_zero_of_not_far' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedStiffnessOfTheCrossKernelIsMinusHalfTheTransverseStiffness4D.plane_secondMoment_relation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedStiffnessOfTheCrossKernelIsMinusHalfTheTransverseStiffness4D.dirKernel_neg_of_symm_translation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedStiffnessOfTheCrossKernelIsMinusHalfTheTransverseStiffness4D.sum_even_mul_centredCoord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedStiffnessOfTheCrossKernelIsMinusHalfTheTransverseStiffness4D.transverse_add_two_mixed_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedStiffnessOfTheCrossKernelIsMinusHalfTheTransverseStiffness4D.abs_sum_mul_farWeight_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedStiffnessOfTheCrossKernelIsMinusHalfTheTransverseStiffness4D.abs_transverse_add_two_mixed_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedStiffnessOfTheCrossKernelIsMinusHalfTheTransverseStiffness4D.hessKernel_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedStiffnessOfTheCrossKernelIsMinusHalfTheTransverseStiffness4D.dirKernel_hessKernel_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedStiffnessOfTheCrossKernelIsMinusHalfTheTransverseStiffness4D.abs_hessKernel_transverse_add_two_mixed_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedStiffnessOfTheCrossKernelIsMinusHalfTheTransverseStiffness4D.side_mul_hessKernel_longitudinalStiffness_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

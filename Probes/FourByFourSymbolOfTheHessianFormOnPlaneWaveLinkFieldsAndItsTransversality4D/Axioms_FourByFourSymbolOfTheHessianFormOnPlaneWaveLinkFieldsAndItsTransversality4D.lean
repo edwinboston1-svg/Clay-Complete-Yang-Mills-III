@@ -1,0 +1,15 @@
+import Aperanton.FourByFourSymbolOfTheHessianFormOnPlaneWaveLinkFieldsAndItsTransversality4D
+
+set_option autoImplicit false
+
+open Aperanton.FourByFourSymbolOfTheHessianFormOnPlaneWaveLinkFieldsAndItsTransversality4D
+
+#print axioms shiftSite4D_eq_add_unitSite
+#print axioms sum_sum_pair_eq_sum_crossKernel
+#print axioms sum_mul_shift_cosSinPair
+#print axioms linkForm_waveLinkField
+#print axioms transversality_cosSinPair
+#print axioms hessFormW_waveLinkField
+#print axioms hessKernelW_transversality
+#print axioms hessFormW_waveLinkField_ladder
+#print axioms hessKernelW_transversality_ladder

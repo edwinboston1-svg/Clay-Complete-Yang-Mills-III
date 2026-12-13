@@ -1,0 +1,6 @@
+import Aperanton.CorrelatorTargetFreeScheduleWeld4D
+
+#print axioms Aperanton.CorrelatorTargetFreeScheduleWeld4D.reconstructWilsonOPEClauseAt4D
+#print axioms Aperanton.CorrelatorTargetFreeScheduleWeld4D.clayCompleteCorrelator_of_freeSchedule_centeredRenorm_and_ward_ope
+
+-- DECLARATIONS LISTED 2

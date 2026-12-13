@@ -1,0 +1,7 @@
+import Aperanton.IntegratedSliceStiffnessAtMostTheKernelContact4D
+
+open Aperanton.IntegratedSliceStiffnessAtMostTheKernelContact4D
+
+#print axioms abs_softFibreMean_le
+#print axioms neg_log_coarse_stapled_second_variation_le
+#print axioms neg_log_coarse_stapled_second_variation_le_zero_sharpness

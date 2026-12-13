@@ -1,0 +1,50 @@
+'Aperanton.NeutralDefectLevelSplitAndLandauSlope4D.twPlaqSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NeutralDefectLevelSplitAndLandauSlope4D.neutralDefect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NeutralDefectLevelSplitAndLandauSlope4D.sectorMeanAction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NeutralDefectLevelSplitAndLandauSlope4D.sectorSpecificHeat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NeutralDefectLevelSplitAndLandauSlope4D.neutralSlope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NeutralDefectLevelSplitAndLandauSlope4D.neutralCurvature' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NeutralDefectLevelSplitAndLandauSlope4D.fluxSum_boxFull_le_exp_neutralDefect_mul_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NeutralDefectLevelSplitAndLandauSlope4D.neutralDefect_le_swapDefect4D_of_le_log_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NeutralDefectLevelSplitAndLandauSlope4D.swapDefect4D_le_neutralDefect_add_two_fluxSum_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NeutralDefectLevelSplitAndLandauSlope4D.hasDerivAt_log_sector_zero_and_meanAction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NeutralDefectLevelSplitAndLandauSlope4D.hasDerivAt_neutralDefect_and_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NeutralDefectLevelSplitAndLandauSlope4D.sectorSpecificHeat_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NeutralDefectLevelSplitAndLandauSlope4D.neutralCurvature_le_two_mul_fortyeight_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NeutralDefectLevelSplitAndLandauSlope4D.neutralSlope_le_of_curvature_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NeutralDefectLevelSplitAndLandauSlope4D.neutralSlope_le_sqrt_neutralDefect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NeutralDefectLevelSplitAndLandauSlope4D.lastColdOf_double_of_neutralSlope_and_const_flux' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NeutralDefectLevelSplitAndLandauSlope4D.unboundedCold_of_neutralSlope_and_const_flux' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

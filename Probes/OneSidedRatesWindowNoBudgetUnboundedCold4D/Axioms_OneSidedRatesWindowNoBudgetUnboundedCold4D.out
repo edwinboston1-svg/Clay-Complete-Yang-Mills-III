@@ -1,0 +1,16 @@
+'Aperanton.OneSidedRatesWindowNoBudgetUnboundedCold4D.cold_next_of_oneSided_rates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneSidedRatesWindowNoBudgetUnboundedCold4D.gramSliceOneSidedRates_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneSidedRatesWindowNoBudgetUnboundedCold4D.coldGainOn_of_oneSidedRatesWindow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneSidedRatesWindowNoBudgetUnboundedCold4D.unboundedCold_of_oneSidedRatesWindow_above_strong_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneSidedRatesWindowNoBudgetUnboundedCold4D.clayCompleteCorrelator_of_ratesWindow_farGeometry_twoLoop_and_primitive_or_spectral_layer3B' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

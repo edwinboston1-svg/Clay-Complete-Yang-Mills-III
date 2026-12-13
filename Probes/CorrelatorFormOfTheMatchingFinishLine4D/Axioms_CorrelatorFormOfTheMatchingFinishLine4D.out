@@ -1,0 +1,16 @@
+'Aperanton.CorrelatorFormOfTheMatchingFinishLine4D.linear_growth_of_lastCold_twoLadder_matching_four_clauses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CorrelatorFormOfTheMatchingFinishLine4D.tendsto_lastCold_of_twoLadder_matching_four_clauses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CorrelatorFormOfTheMatchingFinishLine4D.unboundedCold_of_lastCold_twoLadder_matching_four_clauses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CorrelatorFormOfTheMatchingFinishLine4D.clayCompleteCorrelator_of_lastCold_twoLadder_matching_four_clauses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CorrelatorFormOfTheMatchingFinishLine4D.clayComplete4D_four_structures_of_lastCold_twoLadder_matching_four_clauses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

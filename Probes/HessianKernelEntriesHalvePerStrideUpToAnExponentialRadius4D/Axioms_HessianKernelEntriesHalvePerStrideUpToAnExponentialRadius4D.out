@@ -1,0 +1,7 @@
+'Aperanton.HessianKernelEntriesHalvePerStrideUpToAnExponentialRadius4D.card_regCollar3_strideGroup_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianKernelEntriesHalvePerStrideUpToAnExponentialRadius4D.hessKernel_abs_le_half_pow_of_strides' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

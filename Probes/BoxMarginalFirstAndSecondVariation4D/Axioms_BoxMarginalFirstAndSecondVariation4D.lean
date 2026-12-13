@@ -1,0 +1,11 @@
+import Aperanton.BoxMarginalFirstAndSecondVariation4D
+
+open Aperanton.BoxMarginalFirstAndSecondVariation4D
+
+#print axioms isCompact_boxSet
+#print axioms hasDerivAt_boxIterIntegral_param
+#print axioms hasDerivAt_boxPartition_param
+#print axioms hasDerivAt_boxMarginalNegLog_param
+#print axioms hasDerivAt_boxProbExpect_param
+#print axioms boxVariance_nonneg
+#print axioms boxMarginal_second_variation_le

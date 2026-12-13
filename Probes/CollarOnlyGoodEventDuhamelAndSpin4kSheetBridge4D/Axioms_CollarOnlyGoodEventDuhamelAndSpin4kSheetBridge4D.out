@@ -1,0 +1,78 @@
+'Aperanton.CollarOnlyGoodEventDuhamelAndSpin4kSheetBridge4D.semiSpin4kCarrierHom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CollarOnlyGoodEventDuhamelAndSpin4kSheetBridge4D.semiSpin4kCover_ker_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CollarOnlyGoodEventDuhamelAndSpin4kSheetBridge4D.semiSpin4kCarrierHom_props' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CollarOnlyGoodEventDuhamelAndSpin4kSheetBridge4D.SheetTamedSpin4kCollarOnlyHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CollarOnlyGoodEventDuhamelAndSpin4kSheetBridge4D.spin4k_to_semiSpin4k_exact_invariants_and_siteCorr_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CollarOnlyGoodEventDuhamelAndSpin4kSheetBridge4D.spin4k_sheetTamed_badEvent_unconditional_and_layer3A_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CollarOnlyGoodEventDuhamelAndSpin4kSheetBridge4D.cogsNearRadius' does not depend on any axioms
+'Aperanton.CollarOnlyGoodEventDuhamelAndSpin4kSheetBridge4D.bridgeIIPlaqActionDiff_vacuum_decomp_and_smallField_coercivity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CollarOnlyGoodEventDuhamelAndSpin4kSheetBridge4D.bridgeIIPlaqActionDiff_duhamel_var_evenBox_bound_and_tendsto_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CollarOnlyGoodEventDuhamelAndSpin4kSheetBridge4D.boundedObs_nearZone_duhamelCov_tendsto_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CollarOnlyGoodEventDuhamelAndSpin4kSheetBridge4D.twoPoint_siteCorr_centering_shift_eq_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CollarOnlyGoodEventDuhamelAndSpin4kSheetBridge4D.cogsDyadicRadius' depends on axioms: [propext]
+'Aperanton.CollarOnlyGoodEventDuhamelAndSpin4kSheetBridge4D.SeparatedShellCollarBridgeIIHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CollarOnlyGoodEventDuhamelAndSpin4kSheetBridge4D.GrowingNearRadiusCollarBridgeIIHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CollarOnlyGoodEventDuhamelAndSpin4kSheetBridge4D.growingNearRadiusCollar_of_separatedShell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CollarOnlyGoodEventDuhamelAndSpin4kSheetBridge4D.hlayer3A_transfer_of_growingNearRadiusCollar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CollarOnlyGoodEventDuhamelAndSpin4kSheetBridge4D.hlayer3A_transfer_of_separatedShellCollar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CollarOnlyGoodEventDuhamelAndSpin4kSheetBridge4D.CombesThomasGoodEventCollarHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CollarOnlyGoodEventDuhamelAndSpin4kSheetBridge4D.growingNearRadiusCollar_of_combesThomas' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CollarOnlyGoodEventDuhamelAndSpin4kSheetBridge4D.hlayer3A_transfer_of_combesThomasGoodEventCollar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CollarOnlyGoodEventDuhamelAndSpin4kSheetBridge4D.SeparatedShellSpin4kCollarHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CollarOnlyGoodEventDuhamelAndSpin4kSheetBridge4D.hlayer3A_transfer_of_separatedShellSpin4k' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CollarOnlyGoodEventDuhamelAndSpin4kSheetBridge4D.centralCover_clusterFree_clayComplete4D_of_separatedShellCollar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CollarOnlyGoodEventDuhamelAndSpin4kSheetBridge4D.centralCover_clusterFree_clayComplete4D_of_combesThomasGoodEventCollar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CollarOnlyGoodEventDuhamelAndSpin4kSheetBridge4D.all20_separatedShell_and_combesThomas_layer3A_master_weld' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CollarOnlyGoodEventDuhamelAndSpin4kSheetBridge4D.spin8_semiSpin8_sheetTamed_and_separatedShell_weld' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CollarOnlyGoodEventDuhamelAndSpin4kSheetBridge4D.su2_so3_su3_e6Ad_separatedShell_and_actionDiffVar_checks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

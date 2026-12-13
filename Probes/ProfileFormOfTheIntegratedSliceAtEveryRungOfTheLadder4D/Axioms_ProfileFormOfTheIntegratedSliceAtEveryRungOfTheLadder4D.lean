@@ -1,0 +1,13 @@
+import Aperanton.ProfileFormOfTheIntegratedSliceAtEveryRungOfTheLadder4D
+
+set_option autoImplicit false
+
+open Aperanton.ProfileFormOfTheIntegratedSliceAtEveryRungOfTheLadder4D
+
+#print axioms iterStapledBoltzmann4D_shiftConfig
+#print axioms hessKernelW_translation
+#print axioms hessFormW_profileField_eq_total_sub_half_increments
+#print axioms abs_hessKernelW_total_mul_circleSecondMoment_le
+#print axioms hessFormW_profileField_ladder
+#print axioms abs_hessKernelW_total_ladder
+#print axioms hasDerivAt_ray_force_mean_profileField_ladder

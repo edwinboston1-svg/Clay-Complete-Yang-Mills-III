@@ -1,0 +1,37 @@
+'Aperanton.JointBadCellsConditionalWeightAtFlatRing4D.indicator_one_mem_Icc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.JointBadCellsConditionalWeightAtFlatRing4D.stepSetCondExpect_finset_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.JointBadCellsConditionalWeightAtFlatRing4D.stepSetCondExpect_indicator_le_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.JointBadCellsConditionalWeightAtFlatRing4D.flatCollarPeierlsBound_eq_mul_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.JointBadCellsConditionalWeightAtFlatRing4D.one_le_flatCollarPeierlsBound_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.JointBadCellsConditionalWeightAtFlatRing4D.simple_badCellSet_stepSetCondExpect_le_flatCollarPeierlsBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.JointBadCellsConditionalWeightAtFlatRing4D.simple_jointBadCells_stepSetCondExpect_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.JointBadCellsConditionalWeightAtFlatRing4D.simple_jointRough_stepSetCondExpect_prod_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.JointBadCellsConditionalWeightAtFlatRing4D.prod_card_mul_flatCollarPeierlsBound_le_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.JointBadCellsConditionalWeightAtFlatRing4D.simple_jointRough_stepSetCondExpect_prod_le_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.JointBadCellsConditionalWeightAtFlatRing4D.treeGaugeFixedNonTree_canonicalFineField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.JointBadCellsConditionalWeightAtFlatRing4D.pairDeficit_canonicalCoarseBg_treeGauge_canonicalFineField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

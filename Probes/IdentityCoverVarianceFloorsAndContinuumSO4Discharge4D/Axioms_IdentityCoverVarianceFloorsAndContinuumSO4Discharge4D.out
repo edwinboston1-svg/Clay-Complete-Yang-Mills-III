@@ -1,0 +1,52 @@
+'Aperanton.IdentityCoverVarianceFloorsAndContinuumSO4Discharge4D.ivfsWeylCurvDiff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverVarianceFloorsAndContinuumSO4Discharge4D.ivfsBareFloorObs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverVarianceFloorsAndContinuumSO4Discharge4D.ivfsBareFloorBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverVarianceFloorsAndContinuumSO4Discharge4D.canonicalReflWired_threeFloor_obs_and_zero_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverVarianceFloorsAndContinuumSO4Discharge4D.reflPair_floor_of_smallField_plaq_twoPoint_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverVarianceFloorsAndContinuumSO4Discharge4D.exp_rpow_inv_nat_le_geom_add_pow_div_factorial_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverVarianceFloorsAndContinuumSO4Discharge4D.hintr_mgf_of_collar_subWeibull_integer_moments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverVarianceFloorsAndContinuumSO4Discharge4D.sun_fourSector_gram_and_filtration_weld' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverVarianceFloorsAndContinuumSO4Discharge4D.gaussianCurvWick_cbpb_o4_invariant_and_symanzik_o_a_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverVarianceFloorsAndContinuumSO4Discharge4D.hrot_sc_mc_of_so4_tree_kernel_symanzik_o_a_sq_and_loop_rem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverVarianceFloorsAndContinuumSO4Discharge4D.Layer3BIdentityCoverSO4AndUVFloorReducedHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverVarianceFloorsAndContinuumSO4Discharge4D.Layer3BIdentityCoverSO4AndUVFloorReducedAtLatticeLimitHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverVarianceFloorsAndContinuumSO4Discharge4D.nonPrimaryReflReduced_of_so4AndUVFloorReduced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverVarianceFloorsAndContinuumSO4Discharge4D.clayComplete4D_of_simplyConnected_so4AndUVFloorReduced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverVarianceFloorsAndContinuumSO4Discharge4D.sun_clayComplete4D_of_so4AndUVFloorReduced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverVarianceFloorsAndContinuumSO4Discharge4D.su3_clayComplete4D_of_so4AndUVFloorReduced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverVarianceFloorsAndContinuumSO4Discharge4D.sun_su2_su3_varianceFloors_fourSectorGram_and_cAFCube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

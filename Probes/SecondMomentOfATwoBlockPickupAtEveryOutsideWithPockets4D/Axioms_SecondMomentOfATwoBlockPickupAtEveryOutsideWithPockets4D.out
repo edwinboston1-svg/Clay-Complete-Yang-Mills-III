@@ -1,0 +1,19 @@
+'Aperanton.SecondMomentOfATwoBlockPickupAtEveryOutsideWithPockets4D.sum_comp_injective_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMomentOfATwoBlockPickupAtEveryOutsideWithPockets4D.boxProbExpect_sq_sub_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMomentOfATwoBlockPickupAtEveryOutsideWithPockets4D.concentricFatBall_cleanExterior_boxVariance_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMomentOfATwoBlockPickupAtEveryOutsideWithPockets4D.concentricFatBall_stepSetIntegral_centredSq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMomentOfATwoBlockPickupAtEveryOutsideWithPockets4D.concentricTwoBlockCore_buffered_stepSetCondExpect_centredSq_allVc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMomentOfATwoBlockPickupAtEveryOutsideWithPockets4D.oneRung_twoBlockCore_secondMoment_all_outsides' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,25 @@
+'Aperanton.HessianFormOnCosineLinkWavesIsTwoInvariantsAtTheSecondOrder4D.abs_sum2_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianFormOnCosineLinkWavesIsTwoInvariantsAtTheSecondOrder4D.sum2_abs_weights' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianFormOnCosineLinkWavesIsTwoInvariantsAtTheSecondOrder4D.linkForm_cosLinkWave' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianFormOnCosineLinkWavesIsTwoInvariantsAtTheSecondOrder4D.abs_cosSymbol_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianFormOnCosineLinkWavesIsTwoInvariantsAtTheSecondOrder4D.abs_linkForm_cosLinkWave_sub_twoInvariants_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianFormOnCosineLinkWavesIsTwoInvariantsAtTheSecondOrder4D.farTotal_le_of_far_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianFormOnCosineLinkWavesIsTwoInvariantsAtTheSecondOrder4D.hessKernel_crossMoment_le_of_ball' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianFormOnCosineLinkWavesIsTwoInvariantsAtTheSecondOrder4D.abs_hessForm_cosLinkWave_sub_twoInvariants_le_closedForm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

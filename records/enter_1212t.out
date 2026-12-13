@@ -1,0 +1,16 @@
+START 2026-12-12 23:07:54 HEAD e05b4e1d0f root lines 1263
+SLOT 23:07:54 HEAD e05b4e1d0f
+ROOT LINE 1264; BUILD START 23:07:55
+B1 try=1 k=2 rc=0 verdict=OK real=0 env=0 other=0 neutral=0 failed=0 free_commit_before=57589MB avail_before=16457MB 23:11:37
+CB_RC=0 23:11:37
+PROBE LEAN_RC=0 statements=21 standard=21 errors=0 warnings=0
+COMMIT_RC=0 4eade36bbf unify: root 1264, ClayMasterAssembly4D: THE ASSEMBLY OF THE TARGET IN ONE MODUL
+ LEAN/aperanton/Aperanton.lean                      |   1 +
+ LEAN/aperanton/Aperanton/ClayMasterAssembly4D.lean | 567 +++++++++++++++++++++
+ .../Axioms_ClayMasterAssembly4D.lean               |  25 +
+ .../Axioms_ClayMasterAssembly4D.out                |  54 ++
+ ...build_root1264_ClayMasterAssembly4D.verdict.txt |   8 +
+ 5 files changed, 655 insertions(+)
+library after: 0 line(s); root lines 1264
+DONE ClayMasterAssembly4D root 1264 23:12:08
+ENTER_RC=0 23:12:08

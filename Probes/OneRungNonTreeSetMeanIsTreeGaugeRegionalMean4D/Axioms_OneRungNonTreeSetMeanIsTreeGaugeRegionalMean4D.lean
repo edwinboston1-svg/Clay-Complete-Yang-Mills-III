@@ -1,0 +1,16 @@
+import Aperanton.OneRungNonTreeSetMeanIsTreeGaugeRegionalMean4D
+
+open Aperanton.OneRungNonTreeSetMeanIsTreeGaugeRegionalMean4D
+
+#print axioms regNonTreeLinkSet
+#print axioms regNonTreeIdxEquiv
+#print axioms regOutProj
+#print axioms regTreeGaugeInEquiv
+#print axioms regTreeGaugeInEquiv_apply
+#print axioms measurePreserving_regTreeGaugeInEquiv
+#print axioms treeGaugeFixedNonTree_patchLinks_regNonTree
+#print axioms integral_patchLinks_regNonTree_eq_treeGauge
+#print axioms regTreeGaugePartition
+#print axioms regTreeGaugeCondExpect
+#print axioms stepSetPartition_regNonTree_eq_treeGauge
+#print axioms stepSetCondExpect_regNonTree_eq_treeGauge

@@ -1,0 +1,7 @@
+'Aperanton.GroundedTheoryWithTheGapOfTheColdBoxFromTheCoverSchedule4D.quotient_unpacked_continuum_tuple_of_general_cover_schedule_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GroundedTheoryWithTheGapOfTheColdBoxFromTheCoverSchedule4D.quotient_unpacked_continuum_tuple_of_cover_hoffB_and_siteCorr_diff_general_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

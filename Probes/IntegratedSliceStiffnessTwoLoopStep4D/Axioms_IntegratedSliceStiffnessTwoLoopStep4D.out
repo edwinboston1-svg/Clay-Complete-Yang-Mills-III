@@ -1,0 +1,25 @@
+'Aperanton.IntegratedSliceStiffnessTwoLoopStep4D.caswellJones_34_div_3_over_two_11_div_3_sq_eq_51_div_121' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessTwoLoopStep4D.continuum4DShell_twoLoop_coeff_eq_51_div_121_mul_c1_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessTwoLoopStep4D.boxParity_backgroundSubtracted_freeEnergy_twoLoop_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessTwoLoopStep4D.downwardStepInvariantWithArtifacts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessTwoLoopStep4D.downwardStiffnessStep_envelope_and_invariant_drift_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessTwoLoopStep4D.twoLadder_sharedBase_stiffness_diff_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessTwoLoopStep4D.stepInvariant_and_twoPointMatch_uniquely_force_51_div_121' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessTwoLoopStep4D.twoLoopIncrement_matches_periodicTwistRatio_on_ymExpect4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,37 @@
+'Aperanton.UVPlanarSquareGoodEventUrsellFloor4D.ymExpect4D_goodEvent_excision_cov2_and_cumulant4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVPlanarSquareGoodEventUrsellFloor4D.spanningCutSet_rescaled_cumulant4_excision_tendsto_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVPlanarSquareGoodEventUrsellFloor4D.faithfulUVBoxCumulant4_of_spanningCutSet_condBox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVPlanarSquareGoodEventUrsellFloor4D.hUrs_uvWindow_of_spanningCutSet_condBox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVPlanarSquareGoodEventUrsellFloor4D.dyadic_step_cancels_canonicalCubeScale_pow4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVPlanarSquareGoodEventUrsellFloor4D.nonAbelian_physicalOctave_vs_abelian_bare_coupling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVPlanarSquareGoodEventUrsellFloor4D.plaqCubeCellField_congr_unitCubeVerts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVPlanarSquareGoodEventUrsellFloor4D.ymExpect4D_zero_disjoint_link_mul_4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVPlanarSquareGoodEventUrsellFloor4D.ymExpect4D_zero_isolated_first_cumulant4_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVPlanarSquareGoodEventUrsellFloor4D.zero_beta_ursellCumulant4_eventually_zero_all_quadruples' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVPlanarSquareGoodEventUrsellFloor4D.zero_beta_refutes_uvWindow_twoLoopLayer2A' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVPlanarSquareGoodEventUrsellFloor4D.su2_planarSquare_constants_and_goodEvent_anchor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

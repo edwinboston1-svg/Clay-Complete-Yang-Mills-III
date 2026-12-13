@@ -1,0 +1,51 @@
+'Aperanton.RegionalFourPointInnerSideStep4D.patchNonTree_of_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalFourPointInnerSideStep4D.patchNonTree_of_notMem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalFourPointInnerSideStep4D.continuous_patchNonTree_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalFourPointInnerSideStep4D.continuous_extendTreeOne_field' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalFourPointInnerSideStep4D.regUnionIdxEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RegionalFourPointInnerSideStep4D.regGlueOut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RegionalFourPointInnerSideStep4D.regGlueOut_of_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalFourPointInnerSideStep4D.regGlueOut_of_notMem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalFourPointInnerSideStep4D.continuous_regGlueOut_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalFourPointInnerSideStep4D.patchNonTree_union_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalFourPointInnerSideStep4D.integral_patchNonTree_union_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalFourPointInnerSideStep4D.regTreeGaugeIntegral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalFourPointInnerSideStep4D.regTreeGaugeCondExpect_eq_div' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalFourPointInnerSideStep4D.stepSetIntegral_regNonTree_eq_regTreeGaugeIntegral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalFourPointInnerSideStep4D.continuous_regTreeGaugeIntegral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalFourPointInnerSideStep4D.regTreeGaugeIntegral_union_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalFourPointInnerSideStep4D.regTreeGaugeIntegral_fourPoint_innerSide' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalFourPointInnerSideStep4D.stepSetIntegral_fourPoint_regNonTree_of_treeGauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

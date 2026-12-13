@@ -1,0 +1,37 @@
+'Aperanton.GaugeFormSchurComplementAndTrilinearCochainBlockStep4D.maurey_box_gaugeForm_subgaussian_mgf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeFormSchurComplementAndTrilinearCochainBlockStep4D.boxMarginalNegLog_midpoint_defect_ge_of_gaugeForm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeFormSchurComplementAndTrilinearCochainBlockStep4D.boxMarginalNegLog_midpoint_defect_ge_on_average_of_gaugeForm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeFormSchurComplementAndTrilinearCochainBlockStep4D.psd_bilinear_cauchy_schwarz' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeFormSchurComplementAndTrilinearCochainBlockStep4D.quadraticTwoBlock_exact_matrix_schur_marginal_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeFormSchurComplementAndTrilinearCochainBlockStep4D.trilinearHalfLinkLift4D_coarseGrad_eq_fineGrad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeFormSchurComplementAndTrilinearCochainBlockStep4D.trilinearHalfLinkLift4D_cochain_plaqCurl_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeFormSchurComplementAndTrilinearCochainBlockStep4D.trilinearHalfLinkLift4D_plaqCurl_and_link_sum_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeFormSchurComplementAndTrilinearCochainBlockStep4D.trilinearHalfLinkLift4D_const_link_sum_sq_eq_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeFormSchurComplementAndTrilinearCochainBlockStep4D.linStapledAvg_trilinearHalfLinkLift4D_sub_sq_le_curl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeFormSchurComplementAndTrilinearCochainBlockStep4D.projectNonTreeGauge4D_preserves_curl_and_stapledAvg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeFormSchurComplementAndTrilinearCochainBlockStep4D.quadraticBlockStep_trilinear_upper_and_zero_on_grad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,14 @@
+import Aperanton.LayerChainLinearPathCouplingAndBoundedPickup4D
+
+open Aperanton.LayerChainLinearPathCouplingAndBoundedPickup4D
+
+#print axioms sub_le_of_uniform_subdivision
+#print axioms linPath
+#print axioms continuous_linPath
+#print axioms layeredExteriorV_linPath_sandwich
+#print axioms layeredExteriorV_linPath_mixed_le
+#print axioms pathCrossLipOn_layeredExteriorV_linPath
+#print axioms boxProbExpect_le_exp_mul_of_diff_bounds
+#print axioms boxProbExpect_abs_sub_le_of_diff_bounds
+#print axioms boxProbExpect_bounded_pickup_behind_chain
+#print axioms boxProbExpect_flatLayered_bounded_pickup

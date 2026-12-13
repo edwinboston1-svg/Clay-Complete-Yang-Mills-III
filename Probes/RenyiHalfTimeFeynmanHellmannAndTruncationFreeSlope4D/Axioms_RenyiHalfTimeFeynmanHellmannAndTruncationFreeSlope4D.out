@@ -1,0 +1,49 @@
+'Aperanton.RenyiHalfTimeFeynmanHellmannAndTruncationFreeSlope4D.renyiHalfDefectFn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RenyiHalfTimeFeynmanHellmannAndTruncationFreeSlope4D.weighted_log_inv_le_two_log_ratio_and_renyiHalf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RenyiHalfTimeFeynmanHellmannAndTruncationFreeSlope4D.two_log_sum_div_le_count_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RenyiHalfTimeFeynmanHellmannAndTruncationFreeSlope4D.renyiGapExcitedSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RenyiHalfTimeFeynmanHellmannAndTruncationFreeSlope4D.renyiGapDefect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RenyiHalfTimeFeynmanHellmannAndTruncationFreeSlope4D.hasDerivAt_renyiGapDefect_and_slope_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RenyiHalfTimeFeynmanHellmannAndTruncationFreeSlope4D.renyiGapDefect_interval_step_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RenyiHalfTimeFeynmanHellmannAndTruncationFreeSlope4D.gramModeRatio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RenyiHalfTimeFeynmanHellmannAndTruncationFreeSlope4D.gramModeRatio_renyiHalf_entropy_le_polyAxis0Defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RenyiHalfTimeFeynmanHellmannAndTruncationFreeSlope4D.polyAxis0Defect_twoCoupling_step_le_of_gramModeRatio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RenyiHalfTimeFeynmanHellmannAndTruncationFreeSlope4D.exactAxis0Defect_twoCoupling_step_le_of_gramModeRatio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RenyiHalfTimeFeynmanHellmannAndTruncationFreeSlope4D.optQ0_4d_le_seventeen_halves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RenyiHalfTimeFeynmanHellmannAndTruncationFreeSlope4D.doubledFirst_leftEndpoint_full_and_halfTime_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RenyiHalfTimeFeynmanHellmannAndTruncationFreeSlope4D.hcold_sc_of_doubledFirst_wide_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RenyiHalfTimeFeynmanHellmannAndTruncationFreeSlope4D.clayComplete4D_of_doubledFirst_wide_slope_twoLoop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RenyiHalfTimeFeynmanHellmannAndTruncationFreeSlope4D.unconditional_halfTime_defect_optQ0_dyadic_decay_4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

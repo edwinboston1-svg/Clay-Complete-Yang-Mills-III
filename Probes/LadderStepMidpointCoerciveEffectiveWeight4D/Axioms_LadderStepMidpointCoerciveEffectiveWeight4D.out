@@ -1,0 +1,10 @@
+'Aperanton.LadderStepMidpointCoerciveEffectiveWeight4D.boxIterIntegral_mono_on_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderStepMidpointCoerciveEffectiveWeight4D.boxMarginalNegLog_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderStepMidpointCoerciveEffectiveWeight4D.midpointCoercive_boxMarginal_of_ladder_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

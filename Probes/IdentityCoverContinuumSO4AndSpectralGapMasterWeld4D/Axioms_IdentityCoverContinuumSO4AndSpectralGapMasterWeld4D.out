@@ -1,0 +1,49 @@
+'Aperanton.IdentityCoverContinuumSO4AndSpectralGapMasterWeld4D.icsmCombesThomasMomConst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverContinuumSO4AndSpectralGapMasterWeld4D.canonicalTower_latRenormSymDivStress_isotropic_and_clover_offDiag_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverContinuumSO4AndSpectralGapMasterWeld4D.canonicalTower_ward_four_way_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverContinuumSO4AndSpectralGapMasterWeld4D.collar_subGaussian_moments_of_combesThomas_and_tail_on_canonicalTower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverContinuumSO4AndSpectralGapMasterWeld4D.canonicalTower_symMidpoint_even_and_movingOctave_wilsonC' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverContinuumSO4AndSpectralGapMasterWeld4D.canonicalTower_gball_ope_of_evenTaylor_and_cellLip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverContinuumSO4AndSpectralGapMasterWeld4D.Layer3BIdentityCoverContinuumSO4MasterHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverContinuumSO4AndSpectralGapMasterWeld4D.Layer3BIdentityCoverContinuumSO4MasterAtLatticeLimitHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverContinuumSO4AndSpectralGapMasterWeld4D.so4AndUVFloorReduced_of_continuumSO4Master' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverContinuumSO4AndSpectralGapMasterWeld4D.nonPrimaryReflReduced_of_continuumSO4Master' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverContinuumSO4AndSpectralGapMasterWeld4D.clayComplete4D_of_simplyConnected_continuumSO4Master' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverContinuumSO4AndSpectralGapMasterWeld4D.sun_clayComplete4D_of_continuumSO4Master' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverContinuumSO4AndSpectralGapMasterWeld4D.su3_clayComplete4D_of_continuumSO4Master' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverContinuumSO4AndSpectralGapMasterWeld4D.simplyConnected_faithful_clayComplete4D_of_continuumSO4Master' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverContinuumSO4AndSpectralGapMasterWeld4D.all20_families_layer3A_and_continuumSO4_master_dichotomy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverContinuumSO4AndSpectralGapMasterWeld4D.icsm_su2_su3_so3_and_all20_master_checks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

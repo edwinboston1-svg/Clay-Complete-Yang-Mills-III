@@ -1,0 +1,8 @@
+import Aperanton.OneSidedRatesLadderLogOfSideUnboundedCold4D
+
+open Aperanton.OneSidedRatesLadderLogOfSideUnboundedCold4D
+
+#print axioms cold_of_oneSided_rates_ladder
+#print axioms unboundedCold_of_oneSided_rates_ladder
+#print axioms tendsto_harmonicSchedule
+#print axioms unboundedCold_of_oneSided_rates_ladder_log

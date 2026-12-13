@@ -1,0 +1,70 @@
+'Aperanton.ThickVortexSaddleActionDimensionAndSelfDualParamagnetic4D.spreadSaddleAction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThickVortexSaddleActionDimensionAndSelfDualParamagnetic4D.latSpreadSaddleDeficit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThickVortexSaddleActionDimensionAndSelfDualParamagnetic4D.spreadSaddleAction_dim4_vs_dimGe5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThickVortexSaddleActionDimensionAndSelfDualParamagnetic4D.latSpreadSaddleDeficit_two_sided_bracket' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThickVortexSaddleActionDimensionAndSelfDualParamagnetic4D.u1Plaq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThickVortexSaddleActionDimensionAndSelfDualParamagnetic4D.u1Twist01' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThickVortexSaddleActionDimensionAndSelfDualParamagnetic4D.u1SpreadAngle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThickVortexSaddleActionDimensionAndSelfDualParamagnetic4D.u1SpreadConn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThickVortexSaddleActionDimensionAndSelfDualParamagnetic4D.Zt_circle_eq_spread_ymExpect4D_and_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThickVortexSaddleActionDimensionAndSelfDualParamagnetic4D.latCurl4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThickVortexSaddleActionDimensionAndSelfDualParamagnetic4D.sum_latCurl4D_plane_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThickVortexSaddleActionDimensionAndSelfDualParamagnetic4D.u1HarmonicTwistRatio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThickVortexSaddleActionDimensionAndSelfDualParamagnetic4D.u1_harmonic_spinWave_decoupling_and_oneLoop_zero_foil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThickVortexSaddleActionDimensionAndSelfDualParamagnetic4D.spin1CovHessian4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThickVortexSaddleActionDimensionAndSelfDualParamagnetic4D.selfDualToron_hessian_foil_and_nielsenHughes_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThickVortexSaddleActionDimensionAndSelfDualParamagnetic4D.su2ParamagSlope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThickVortexSaddleActionDimensionAndSelfDualParamagnetic4D.effStiffness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThickVortexSaddleActionDimensionAndSelfDualParamagnetic4D.su2_paramag_stiffness_and_corrScale_foil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThickVortexSaddleActionDimensionAndSelfDualParamagnetic4D.bar70_fourStep_contraction_and_sixtyNine_foil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThickVortexSaddleActionDimensionAndSelfDualParamagnetic4D.su2_cold80_at_sixteen_of_thickTwistEquilibration' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThickVortexSaddleActionDimensionAndSelfDualParamagnetic4D.CoarseWindowThickEquilibrationHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThickVortexSaddleActionDimensionAndSelfDualParamagnetic4D.su2_unboundedCold_of_coarseWindowThickEquilibration' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThickVortexSaddleActionDimensionAndSelfDualParamagnetic4D.su2_uniform_side_cold_on_Icc_of_coarseWindow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

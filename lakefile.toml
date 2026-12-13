@@ -1,0 +1,21 @@
+name = "aperanton"
+version = "0.1.0"
+keywords = ["math"]
+defaultTargets = ["Aperanton"]
+# Mathlib is written for the module system and this library's files are not: Lake's setting for a
+# package that knowingly mixes the two (Lake/Config/LeanConfig.lean, `allowNonModules`).
+allowNonModules = true
+
+[leanOptions]
+pp.unicode.fun = true # pretty-prints `fun a ↦ b`
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = true
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.35.0"
+
+[[lean_lib]]
+name = "Aperanton"

@@ -1,0 +1,7 @@
+import Aperanton.MidpointConvexityOnAverageMarginalDefect4D
+
+open Aperanton.MidpointConvexityOnAverageMarginalDefect4D
+
+#print axioms boxIterIntegral_add_cont
+#print axioms log_boxIterIntegral_exp_neg_le_of_envelope
+#print axioms boxMarginalNegLog_midpoint_defect_ge_on_average

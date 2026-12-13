@@ -1,0 +1,7 @@
+import Aperanton.MultiChannelMeshContraction4D
+
+#print axioms Aperanton.MultiChannelMeshContraction4D.exists_mcChain_bounds
+#print axioms Aperanton.MultiChannelMeshContraction4D.mc_meshContraction_of_cold
+#print axioms Aperanton.MultiChannelMeshContraction4D.growth_of_subExp
+#print axioms Aperanton.MultiChannelMeshContraction4D.growth_of_subExp_twoLoop
+#print axioms Aperanton.MultiChannelMeshContraction4D.mc_meshContraction_twoLoop

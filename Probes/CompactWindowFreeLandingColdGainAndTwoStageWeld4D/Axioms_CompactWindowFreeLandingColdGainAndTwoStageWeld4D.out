@@ -1,0 +1,22 @@
+'Aperanton.CompactWindowFreeLandingColdGainAndTwoStageWeld4D.compactWindowColdGain_of_window_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompactWindowFreeLandingColdGainAndTwoStageWeld4D.compactWindowColdTiltFreeLanding_of_carry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompactWindowFreeLandingColdGainAndTwoStageWeld4D.compactWindowColdGain_of_coldTiltFreeLanding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompactWindowFreeLandingColdGainAndTwoStageWeld4D.compactWindowColdGain_of_coldGainOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompactWindowFreeLandingColdGainAndTwoStageWeld4D.uvEntrance_of_compactWindow_coldGain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompactWindowFreeLandingColdGainAndTwoStageWeld4D.simplyConnected_twoStage_of_compactWindow_coldGain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompactWindowFreeLandingColdGainAndTwoStageWeld4D.su2_twoStage_241_of_compactWindow_coldGain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

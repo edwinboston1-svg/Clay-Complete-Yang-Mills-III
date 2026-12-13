@@ -1,0 +1,9 @@
+import Aperanton.BoxIterIntegralProductMeasureBridge4D
+
+open Aperanton.BoxIterIntegralProductMeasureBridge4D
+
+#print axioms cons_mem_boxSet_iff
+#print axioms piFinSuccAbove_zero_symm_apply
+#print axioms continuous_cons_fixed
+#print axioms continuous_cons_pair
+#print axioms boxIterIntegral_eq_setIntegral

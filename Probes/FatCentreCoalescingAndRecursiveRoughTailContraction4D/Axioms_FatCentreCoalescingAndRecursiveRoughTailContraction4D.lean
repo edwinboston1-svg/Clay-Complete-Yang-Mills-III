@@ -1,0 +1,30 @@
+import Aperanton.FatCentreCoalescingAndRecursiveRoughTailContraction4D
+
+open Aperanton Aperanton.ClayYangMillsDefs Aperanton.LatticeGaugeModel4D
+open Aperanton.SUNCompactSimpleLieGroup4D
+open Aperanton.BoxIterIntegralReindexSplitAndFlatLayeredMarginal4D
+open Aperanton.ConcentricAnnulusMarkovShellDecompositionAndCrossLipschitz4D
+open Aperanton.ClassTowerCentredReductionAndRoughGroupRules4D
+open Aperanton.FatCentreCoalescingAndRecursiveRoughTailContraction4D
+
+#print axioms coreBlockDim
+#print axioms coalesceFatDim
+#print axioms coalesceFatEquiv
+#print axioms coreTopProj
+#print axioms coreBottomProj
+#print axioms coreInternalSum
+#print axioms coalesceFatInnerPot
+#print axioms coalesceFatCoupling
+#print axioms coalesceFat_density_and_convex_preserve
+#print axioms flatLayered_fatCore_twoOuter_lipschitz_mean_sub_le
+#print axioms fatCore_outerShellCondMean_lipschitz_and_sq_mgf
+#print axioms embedFatCoreVec
+#print axioms concentricFatBall_twoCoarse_twoExteriors_lipschitzPickup_le
+#print axioms concentricFatBall_outerShellCondMean_mgf_and_betaFree_slope
+#print axioms concentricFatBall_stepSetCondExpect_centred_le
+#print axioms stepSetCondExpect_pull_out_off_set
+#print axioms disjointSlices_stepSetCondExpect_prod_le
+#print axioms roughRangeProd
+#print axioms closedForm_roughTail_on_class
+#print axioms closedForm_nonnegRough_contraction_on_class
+#print axioms closedForm_signed_centred_contraction_on_class

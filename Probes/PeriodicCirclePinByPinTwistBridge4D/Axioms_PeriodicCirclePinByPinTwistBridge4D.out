@@ -1,0 +1,15 @@
+'Aperanton.PeriodicCirclePinByPinTwistBridge4D.periodic_twoPi_oscillation_le_half_pi_sq_of_secondDeriv_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicCirclePinByPinTwistBridge4D.pinByPin_defect_le_of_negLog_oscillation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicCirclePinByPinTwistBridge4D.periodic_torus_twistDefect_le_of_pinByPin_goodWall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicCirclePinByPinTwistBridge4D.su2PauliDot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PeriodicCirclePinByPinTwistBridge4D.su2AxisExp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PeriodicCirclePinByPinTwistBridge4D.su2AxisTwist_at_pi_eq_neg_one_and_periodic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

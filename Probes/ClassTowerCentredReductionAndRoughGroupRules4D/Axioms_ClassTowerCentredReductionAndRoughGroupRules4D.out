@@ -1,0 +1,40 @@
+'Aperanton.ClassTowerCentredReductionAndRoughGroupRules4D.ofCondExpectTower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClassTowerCentredReductionAndRoughGroupRules4D.ClassCondExpectTower.adm_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClassTowerCentredReductionAndRoughGroupRules4D.ClassCondExpectTower.adm_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClassTowerCentredReductionAndRoughGroupRules4D.ClassCondExpectTower.E_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClassTowerCentredReductionAndRoughGroupRules4D.ClassCondExpectTower.globalE_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClassTowerCentredReductionAndRoughGroupRules4D.ClassCondExpectTower.abs_E_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClassTowerCentredReductionAndRoughGroupRules4D.ClassCondExpectTower.abs_globalE_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClassTowerCentredReductionAndRoughGroupRules4D.ClassCondExpectTower.E_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClassTowerCentredReductionAndRoughGroupRules4D.ClassCondExpectTower.E_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClassTowerCentredReductionAndRoughGroupRules4D.abs_E_centred_le_of_two_sided' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClassTowerCentredReductionAndRoughGroupRules4D.cleanGroup_centered_reduction_on_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClassTowerCentredReductionAndRoughGroupRules4D.multiplicativeRoughStep_split_bound_on_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClassTowerCentredReductionAndRoughGroupRules4D.nestedRoughGroups_joint_contraction_on_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

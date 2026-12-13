@@ -1,0 +1,10 @@
+import Aperanton.PyramidFinestSliceIntegratedWeight4D
+
+open Aperanton.PyramidFinestSliceIntegratedWeight4D
+
+#print axioms trajCondExpect_congr_pred
+#print axioms stepSetPartition
+#print axioms trajCondPartition_finestLevel_eq
+#print axioms pyrLowerPred
+#print axioms pyrLinkPred_iff_slice_or_lower
+#print axioms pyrCondExpect_eq_lower_mean_of_slice_mean

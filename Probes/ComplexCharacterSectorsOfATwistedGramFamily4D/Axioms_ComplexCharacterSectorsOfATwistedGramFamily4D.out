@@ -1,0 +1,25 @@
+'Aperanton.ComplexCharacterSectorsOfATwistedGramFamily4D.trace_pow_eq_sum_eigenvalues_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComplexCharacterSectorsOfATwistedGramFamily4D.re_trace_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComplexCharacterSectorsOfATwistedGramFamily4D.re_trace_mul_self_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComplexCharacterSectorsOfATwistedGramFamily4D.sectorMatrix_mul_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComplexCharacterSectorsOfATwistedGramFamily4D.sectorMatrix_mul_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComplexCharacterSectorsOfATwistedGramFamily4D.sectorTrace_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComplexCharacterSectorsOfATwistedGramFamily4D.sectorTrace_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComplexCharacterSectorsOfATwistedGramFamily4D.sectorTrace_double_le_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

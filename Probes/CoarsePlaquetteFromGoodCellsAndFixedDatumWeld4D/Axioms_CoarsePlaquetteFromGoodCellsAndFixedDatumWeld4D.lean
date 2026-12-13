@@ -1,0 +1,13 @@
+import Aperanton.CoarsePlaquetteFromGoodCellsAndFixedDatumWeld4D
+
+open Aperanton.CoarsePlaquetteFromGoodCellsAndFixedDatumWeld4D
+
+#print axioms deficit_conj_eq
+#print axioms deficit_conj_inv_eq
+#print axioms orientedPlaqHol4D_cell_deficit_le
+#print axioms cornerLoop22_deficit_le
+#print axioms coarsePlaquette_deficit_le_of_cell
+#print axioms simple_coarsePlaquette_deficit_le_of_goodCells
+#print axioms exists_badCell_of_coarsePlaquette_deficit_gt
+#print axioms coarsePlaquettes_le_of_goodCells_collar
+#print axioms simple_jointRough_stepSetCondExpect_prod_le_pow_of_goodCells

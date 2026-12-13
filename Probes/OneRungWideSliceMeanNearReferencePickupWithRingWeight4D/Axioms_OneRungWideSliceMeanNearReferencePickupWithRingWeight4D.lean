@@ -1,0 +1,10 @@
+import Aperanton.OneRungWideSliceMeanNearReferencePickupWithRingWeight4D
+
+open Aperanton.OneRungWideSliceMeanNearReferencePickupWithRingWeight4D
+
+#print axioms stepSetCondExpect_near_const_of_inner_on_event
+#print axioms measurableSet_badCellSection
+#print axioms measurableSet_goodRingEvent
+#print axioms stepSetCondExpect_compl_goodRingEvent_le_sum
+#print axioms wideSet_stepSetCondExpect_near_of_goodRing
+#print axioms nestedBallAnnulus_wideSlice_mean_near_refPickup

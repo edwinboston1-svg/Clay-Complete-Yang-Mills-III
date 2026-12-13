@@ -1,0 +1,40 @@
+'Aperanton.BulkCancelledTiltCurvatureAndEndpointTwoStageWeld4D.hasDerivAt_tiltSlope_eq_two_expVar_sub_expVar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BulkCancelledTiltCurvatureAndEndpointTwoStageWeld4D.tiltSlope_zero_and_twoSided_bounds_of_tiltCurvature' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BulkCancelledTiltCurvatureAndEndpointTwoStageWeld4D.stapledStep_and_reverse_of_bulkCancelled_tiltCurvature' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BulkCancelledTiltCurvatureAndEndpointTwoStageWeld4D.compactWindowColdTiltFreeLanding_of_bulkCancelled_slack90' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BulkCancelledTiltCurvatureAndEndpointTwoStageWeld4D.swapDefect4D_le_bar75_of_bulkCancelled_slack1200' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BulkCancelledTiltCurvatureAndEndpointTwoStageWeld4D.scoreboard_hstep_of_window_bulkCancelled_slack1200' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BulkCancelledTiltCurvatureAndEndpointTwoStageWeld4D.stapledStepBoundAtCold_zero_forces_global_nonpos_tiltSlope_and_arch_squeeze' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BulkCancelledTiltCurvatureAndEndpointTwoStageWeld4D.lastColdOf_double_twoLoop_sandwich_of_endpoint_defects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BulkCancelledTiltCurvatureAndEndpointTwoStageWeld4D.endpoint_sandwich_of_uvColdTiltTwoLoopSandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BulkCancelledTiltCurvatureAndEndpointTwoStageWeld4D.simplyConnected_twoStage_endpoint_unboundedCold_hasymp_and_clayComplete4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BulkCancelledTiltCurvatureAndEndpointTwoStageWeld4D.su2_twoStage_241_endpoint_unboundedCold_hasymp_and_clayComplete4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BulkCancelledTiltCurvatureAndEndpointTwoStageWeld4D.casimir_mismatch_dyadicIncrement_gap_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BulkCancelledTiltCurvatureAndEndpointTwoStageWeld4D.casimir_mismatch_refutes_twoLoop_invSq_steps_and_uvColdTiltSandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

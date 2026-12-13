@@ -1,0 +1,17 @@
+import Aperanton.FinestSliceConditionalMeanIsOneRungMean4D
+
+open Aperanton.FinestSliceConditionalMeanIsOneRungMean4D
+
+#print axioms patchLinks
+#print axioms patchLinks_of_pos
+#print axioms patchLinks_of_neg
+#print axioms stepSetCondExpect
+#print axioms coarserKerProd
+#print axioms coarserKerProd_pos
+#print axioms iterTrajBoltzmann_succ_eq
+#print axioms trajLevelConfig_patchTraj_of_le
+#print axioms finestLinkSet
+#print axioms finestLinkEquiv
+#print axioms piCongrLeft_finestLinkEquiv_apply
+#print axioms trajTopConfig_patchTraj_finest
+#print axioms trajCondExpect_finestLevel_eq_stepSetCondExpect

@@ -1,0 +1,6 @@
+'Aperanton.TwoSliceKernelGramBound.Kit_sum_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoSliceKernelGramBound.abs_Kit_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoSliceKernelGramBound.integral_Kit_sq_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoSliceKernelGramBound.dot_twoSliceBlock_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoSliceKernelGramBound.twoSlice_GBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,94 @@
+'Aperanton.MeetingOfTheGaugeCouplingsWithGravityOnTheLadder.meetingGap_strictMono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeetingOfTheGaugeCouplingsWithGravityOnTheLadder.meeting_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeetingOfTheGaugeCouplingsWithGravityOnTheLadder.exists_meeting' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeetingOfTheGaugeCouplingsWithGravityOnTheLadder.existsUnique_meeting' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeetingOfTheGaugeCouplingsWithGravityOnTheLadder.meeting_mem_Ioo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeetingOfTheGaugeCouplingsWithGravityOnTheLadder.dial_eq_slope_mul_rungs_above_gapRung' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeetingOfTheGaugeCouplingsWithGravityOnTheLadder.gapRung_lt_meeting' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeetingOfTheGaugeCouplingsWithGravityOnTheLadder.meeting_in_gap_units' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeetingOfTheGaugeCouplingsWithGravityOnTheLadder.fineStructure_of_common_meeting' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeetingOfTheGaugeCouplingsWithGravityOnTheLadder.exp_neg_natCast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeetingOfTheGaugeCouplingsWithGravityOnTheLadder.le_exp_neg_natCast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeetingOfTheGaugeCouplingsWithGravityOnTheLadder.exp_neg_natCast_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeetingOfTheGaugeCouplingsWithGravityOnTheLadder.gravityDialAtZ_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeetingOfTheGaugeCouplingsWithGravityOnTheLadder.strongDial_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeetingOfTheGaugeCouplingsWithGravityOnTheLadder.electromagneticDial_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeetingOfTheGaugeCouplingsWithGravityOnTheLadder.hyperchargeDial_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeetingOfTheGaugeCouplingsWithGravityOnTheLadder.weakDial_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeetingOfTheGaugeCouplingsWithGravityOnTheLadder.gap_slope7_at_74_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeetingOfTheGaugeCouplingsWithGravityOnTheLadder.gap_slope7_at_75_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeetingOfTheGaugeCouplingsWithGravityOnTheLadder.gap_slope3_at_75_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeetingOfTheGaugeCouplingsWithGravityOnTheLadder.gap_slope3_at_76_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeetingOfTheGaugeCouplingsWithGravityOnTheLadder.gap_at_74_neg_of_slope_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeetingOfTheGaugeCouplingsWithGravityOnTheLadder.gap_at_77_pos_of_slope_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeetingOfTheGaugeCouplingsWithGravityOnTheLadder.strong_meets_gravity_standardModel_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeetingOfTheGaugeCouplingsWithGravityOnTheLadder.strong_meets_gravity_supersymmetric_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeetingOfTheGaugeCouplingsWithGravityOnTheLadder.strong_rungs_from_gapRung_to_gravity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeetingOfTheGaugeCouplingsWithGravityOnTheLadder.no_common_meeting_standardModel_slopes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeetingOfTheGaugeCouplingsWithGravityOnTheLadder.no_common_meeting_supersymmetric_slopes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeetingOfTheGaugeCouplingsWithGravityOnTheLadder.slopes_of_common_meeting' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeetingOfTheGaugeCouplingsWithGravityOnTheLadder.standardModel_slopes_contradict_the_measured_dials' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeetingOfTheGaugeCouplingsWithGravityOnTheLadder.supersymmetric_slopes_contradict_the_measured_dials' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

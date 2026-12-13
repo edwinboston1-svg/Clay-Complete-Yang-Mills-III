@@ -1,0 +1,82 @@
+'Aperanton.HessianOfTheIntegratedSliceAlongAOneParameterSubgroupIsGaugeNull4D.hasDerivAt_mul_oneParam' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAlongAOneParameterSubgroupIsGaugeNull4D.hasDerivAt_stapledLinkAct_oneParam' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAlongAOneParameterSubgroupIsGaugeNull4D.continuous_stapledLinkAct_fineField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAlongAOneParameterSubgroupIsGaugeNull4D.abs_stapledLinkAct_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAlongAOneParameterSubgroupIsGaugeNull4D.exists_abs_le_of_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAlongAOneParameterSubgroupIsGaugeNull4D.linkKerRatio_eq_exp_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAlongAOneParameterSubgroupIsGaugeNull4D.unitKerRatio_eq_exp_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAlongAOneParameterSubgroupIsGaugeNull4D.stapledBlockKer_eq_unit_mul_exp_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAlongAOneParameterSubgroupIsGaugeNull4D.weightedForce_zero_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAlongAOneParameterSubgroupIsGaugeNull4D.rayExp_zero_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAlongAOneParameterSubgroupIsGaugeNull4D.hasDerivAt_rayExp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAlongAOneParameterSubgroupIsGaugeNull4D.hasDerivAt_weightedForce' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAlongAOneParameterSubgroupIsGaugeNull4D.continuous_rayExp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAlongAOneParameterSubgroupIsGaugeNull4D.continuous_weightedForce' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAlongAOneParameterSubgroupIsGaugeNull4D.continuous_forceSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAlongAOneParameterSubgroupIsGaugeNull4D.abs_rayExp_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAlongAOneParameterSubgroupIsGaugeNull4D.abs_weightedForce_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAlongAOneParameterSubgroupIsGaugeNull4D.stapledBlockKer_oneParamField_ray' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAlongAOneParameterSubgroupIsGaugeNull4D.ymExpect4D_stapledBlockKer_mul_gradientForce_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAlongAOneParameterSubgroupIsGaugeNull4D.unitWeight_ray_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAlongAOneParameterSubgroupIsGaugeNull4D.hessForm_gradient_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAlongAOneParameterSubgroupIsGaugeNull4D.hasDerivAt_neg_log_ymExpect4D_ray' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAlongAOneParameterSubgroupIsGaugeNull4D.hasDerivAt_ray_force_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAlongAOneParameterSubgroupIsGaugeNull4D.simpleGroupOneParamRegular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAlongAOneParameterSubgroupIsGaugeNull4D.hessForm_gradient_left_simpleGroup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAlongAOneParameterSubgroupIsGaugeNull4D.hasDerivAt_ray_force_mean_simpleGroup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'probe_affine_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'probe_weightedForce_zero_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'probe_simpleGroup_gaugeNull' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

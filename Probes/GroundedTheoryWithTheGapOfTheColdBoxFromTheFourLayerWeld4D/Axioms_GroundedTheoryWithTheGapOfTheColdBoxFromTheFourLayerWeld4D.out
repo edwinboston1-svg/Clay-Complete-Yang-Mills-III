@@ -1,0 +1,16 @@
+'Aperanton.GroundedTheoryWithTheGapOfTheColdBoxFromTheFourLayerWeld4D.faithfulTwoLoopBetaSchedule_pos_of_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GroundedTheoryWithTheGapOfTheColdBoxFromTheFourLayerWeld4D.groundedGap_of_subExpMGF_fourLayer_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GroundedTheoryWithTheGapOfTheColdBoxFromTheFourLayerWeld4D.groundedGap_of_subExpMGF_fourLayer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GroundedTheoryWithTheGapOfTheColdBoxFromTheFourLayerWeld4D.groundedGap_of_spanningCutSet_fourLayer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GroundedTheoryWithTheGapOfTheColdBoxFromTheFourLayerWeld4D.groundedGap_of_spanningCutSet_simplyConnected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

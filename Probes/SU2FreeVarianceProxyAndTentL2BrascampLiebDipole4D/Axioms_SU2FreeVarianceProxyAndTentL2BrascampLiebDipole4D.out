@@ -1,0 +1,25 @@
+'Aperanton.SU2FreeVarianceProxyAndTentL2BrascampLiebDipole4D.gaugeTransform4D_farEndGauge_nonincident' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SU2FreeVarianceProxyAndTentL2BrascampLiebDipole4D.weighted_link_orthog_of_farEnd_blind' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SU2FreeVarianceProxyAndTentL2BrascampLiebDipole4D.ymExpect4D_nonincident_links_cov_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SU2FreeVarianceProxyAndTentL2BrascampLiebDipole4D.ymExpect4D_su2_smallField_freeVarianceProxy_of_mgf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SU2FreeVarianceProxyAndTentL2BrascampLiebDipole4D.ymExpect4D_su2_smallField_freeVarianceProxy_of_herbst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SU2FreeVarianceProxyAndTentL2BrascampLiebDipole4D.tentProfile_l2_le_inv_pow4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SU2FreeVarianceProxyAndTentL2BrascampLiebDipole4D.curl_inv_pow6_lt_tent_inv_pow4_above_radius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SU2FreeVarianceProxyAndTentL2BrascampLiebDipole4D.ymExpect4D_su2_tentL2_brascampLieb_linear_and_quad_mgf_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,9 @@
+import Aperanton.IntegratedLayerCouplingContractionAndExteriorFading4D
+
+open Aperanton.IntegratedLayerCouplingContractionAndExteriorFading4D
+
+#print axioms sqrt_sum_sq_smul
+#print axioms pathCrossLipOn_boxFreeEnergy_of_layer
+#print axioms boxProbExpect_response_of_pathCrossLipOn
+#print axioms pathCrossLipOn_layeredExterior
+#print axioms boxProbExpect_response_behind_layers

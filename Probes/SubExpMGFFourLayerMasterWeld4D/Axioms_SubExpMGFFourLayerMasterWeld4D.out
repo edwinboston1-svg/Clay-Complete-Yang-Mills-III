@@ -1,0 +1,25 @@
+'Aperanton.SubExpMGFFourLayerMasterWeld4D.Layer3BSubExpMGFWardOPEHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SubExpMGFFourLayerMasterWeld4D.Layer3BSubExpMGFAtLatticeLimitHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SubExpMGFFourLayerMasterWeld4D.layer3B_clayComplete_of_subExpMGF_cover_uv_ward_and_ope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SubExpMGFFourLayerMasterWeld4D.subExpMGF_fourLayer_clayComplete4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SubExpMGFFourLayerMasterWeld4D.subExpMGF_allSimple_clayStatements4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SubExpMGFFourLayerMasterWeld4D.const_le_exp_div_twoLoopSpacing_eventually' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SubExpMGFFourLayerMasterWeld4D.const_mul_inv_twoLoopSpacing_pow_le_exp_div_eventually' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SubExpMGFFourLayerMasterWeld4D.mcJointWeibull_shell_and_e0prime_of_annulus_mgf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

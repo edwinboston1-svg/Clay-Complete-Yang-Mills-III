@@ -1,0 +1,16 @@
+'Aperanton.OneRungCovarianceOfACoreAndAnOuterPickupAtEveryOutsideWithPockets4D.stepSetCondExpect_sub_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungCovarianceOfACoreAndAnOuterPickupAtEveryOutsideWithPockets4D.stepSetCondExpect_centred_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungCovarianceOfACoreAndAnOuterPickupAtEveryOutsideWithPockets4D.abs_stepSetCondExpect_sub_cutoff_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungCovarianceOfACoreAndAnOuterPickupAtEveryOutsideWithPockets4D.oneRung_cleanBallCutoff_complement_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungCovarianceOfACoreAndAnOuterPickupAtEveryOutsideWithPockets4D.oneRung_core_outerBlock_covariance_all_outsides' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

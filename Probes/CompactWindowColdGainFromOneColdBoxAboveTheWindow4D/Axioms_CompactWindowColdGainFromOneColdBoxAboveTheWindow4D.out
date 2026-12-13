@@ -1,0 +1,22 @@
+'Aperanton.CompactWindowColdGainFromOneColdBoxAboveTheWindow4D.compactWindowColdGain_of_cold_above' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompactWindowColdGainFromOneColdBoxAboveTheWindow4D.compactWindowColdGain_of_lastColdOf_gt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompactWindowColdGainFromOneColdBoxAboveTheWindow4D.exists_cold_ge_of_compactWindowColdGain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompactWindowColdGainFromOneColdBoxAboveTheWindow4D.dobrushinColdCeiling_lt_uvTwoLoopEntranceThreshold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompactWindowColdGainFromOneColdBoxAboveTheWindow4D.compactWindowColdGain_dobrushin_uvEntrance_of_lastColdOf_gt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompactWindowColdGainFromOneColdBoxAboveTheWindow4D.lastColdOf_double_gt_entrance_of_endpoint_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompactWindowColdGainFromOneColdBoxAboveTheWindow4D.unboundedCold_and_stepRow_of_one_cold_box_at_entrance_and_endpoint_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

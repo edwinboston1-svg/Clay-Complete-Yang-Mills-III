@@ -1,0 +1,46 @@
+'Aperanton.FlatBoxJointConvexityLayerChainAndTwoExteriorPickup4D.append_mem_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FlatBoxJointConvexityLayerChainAndTwoExteriorPickup4D.append_midpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FlatBoxJointConvexityLayerChainAndTwoExteriorPickup4D.sum_sq_append' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FlatBoxJointConvexityLayerChainAndTwoExteriorPickup4D.midConvexOn_convexCombo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FlatBoxJointConvexityLayerChainAndTwoExteriorPickup4D.FlatChainConvex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FlatBoxJointConvexityLayerChainAndTwoExteriorPickup4D.flatChainConvex_succ_append' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FlatBoxJointConvexityLayerChainAndTwoExteriorPickup4D.flatChainConvex_slice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FlatBoxJointConvexityLayerChainAndTwoExteriorPickup4D.midConvexOn_of_flatChainConvex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FlatBoxJointConvexityLayerChainAndTwoExteriorPickup4D.flatChainConvex_head_marginal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FlatBoxJointConvexityLayerChainAndTwoExteriorPickup4D.chainConvex_of_flatChainConvex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FlatBoxJointConvexityLayerChainAndTwoExteriorPickup4D.flatLayeredDensity_linPath_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FlatBoxJointConvexityLayerChainAndTwoExteriorPickup4D.flatChainConvex_linPath_of_ends' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FlatBoxJointConvexityLayerChainAndTwoExteriorPickup4D.boxProbExpect_flatLayered_bounded_pickup_of_flat_ends' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FlatBoxJointConvexityLayerChainAndTwoExteriorPickup4D.boxProbExpect_flatLayered_bounded_pickup_two_exteriors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FlatBoxJointConvexityLayerChainAndTwoExteriorPickup4D.boxProbExpect_flatLayered_bounded_pickup_two_exteriors_of_full_flat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

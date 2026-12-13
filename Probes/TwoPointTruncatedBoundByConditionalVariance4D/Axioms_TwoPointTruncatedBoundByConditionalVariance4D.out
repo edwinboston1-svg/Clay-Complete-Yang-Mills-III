@@ -1,0 +1,19 @@
+'Aperanton.TwoPointTruncatedBoundByConditionalVariance4D.abs_ymExpect4D_centred_pair_le_condSecondMoment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPointTruncatedBoundByConditionalVariance4D.abs_ymExpect4D_plaqCube_pair_le_condSecondMoment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPointTruncatedBoundByConditionalVariance4D.ymExpect4D_abs_sq_annulusCondCentred_le_of_condSecondMoment_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPointTruncatedBoundByConditionalVariance4D.condSecondMoment_le_of_ymExpect4D_abs_sq_annulusCondCentred_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPointTruncatedBoundByConditionalVariance4D.annulusMoment_order_two_of_condSecondMoment_decay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPointTruncatedBoundByConditionalVariance4D.faithful_annulusMoment_order_two_of_condSecondMoment_decay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

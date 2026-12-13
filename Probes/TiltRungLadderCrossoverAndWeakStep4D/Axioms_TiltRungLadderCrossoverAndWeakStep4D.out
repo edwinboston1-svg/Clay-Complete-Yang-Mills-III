@@ -1,0 +1,20 @@
+'Aperanton.TiltRungLadderCrossoverAndWeakStep4D.TiltRung' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TiltRungLadderCrossoverAndWeakStep4D.coldCoupling_of_tiltRung' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltRungLadderCrossoverAndWeakStep4D.coldGain_of_tiltRungs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltRungLadderCrossoverAndWeakStep4D.coldCoupling_of_tiltLadder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltRungLadderCrossoverAndWeakStep4D.unboundedCold_of_tiltLadder_and_weak_rungs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltRungLadderCrossoverAndWeakStep4D.unboundedCold_of_tiltLadder_from_strong_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltRungLadderCrossoverAndWeakStep4D.coldCoupling_iff_blocked_mem_allCold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

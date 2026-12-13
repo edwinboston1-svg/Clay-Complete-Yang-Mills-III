@@ -1,0 +1,7 @@
+'Aperanton.ConditionedPlanarSquareBoxFromTheRemainderBeyondTreeLevel4D.abs_le_eighth_of_remainder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionedPlanarSquareBoxFromTheRemainderBeyondTreeLevel4D.spanningCutSetCondPlanarSquareBoxHyp_of_treeLevel_remainder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

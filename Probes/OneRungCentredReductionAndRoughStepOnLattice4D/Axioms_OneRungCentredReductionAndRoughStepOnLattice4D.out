@@ -1,0 +1,13 @@
+'Aperanton.OneRungCentredReductionAndRoughStepOnLattice4D.abs_stepSetCondExpect_le_of_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungCentredReductionAndRoughStepOnLattice4D.abs_le_of_centred_residual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungCentredReductionAndRoughStepOnLattice4D.concentricBlockBall_oneRung_centred_reduction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungCentredReductionAndRoughStepOnLattice4D.concentricBlockAnnulus_oneRung_roughStep_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,40 @@
+'Aperanton.TouchSplitBufferedChartEquipartitionAndBottleneckBumpMGF4D.siteRoughRamp4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TouchSplitBufferedChartEquipartitionAndBottleneckBumpMGF4D.bottleneckReachDP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TouchSplitBufferedChartEquipartitionAndBottleneckBumpMGF4D.bottleneckSpanBump4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TouchSplitBufferedChartEquipartitionAndBottleneckBumpMGF4D.bottleneckSpanBump4D_laws' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TouchSplitBufferedChartEquipartitionAndBottleneckBumpMGF4D.bottleneckSpanBump4D_softGoodExterior_compl_uvWindow_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TouchSplitBufferedChartEquipartitionAndBottleneckBumpMGF4D.restWeight_gluingCost_le_of_collarSplit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TouchSplitBufferedChartEquipartitionAndBottleneckBumpMGF4D.touchSplit_stepSetCondExpect_indicator_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TouchSplitBufferedChartEquipartitionAndBottleneckBumpMGF4D.exists_maximal_stepConnected_badPocket_of_no_escape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TouchSplitBufferedChartEquipartitionAndBottleneckBumpMGF4D.outerCollarGoodIndicator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TouchSplitBufferedChartEquipartitionAndBottleneckBumpMGF4D.outerCollarGoodIndicator_congr_off_touch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TouchSplitBufferedChartEquipartitionAndBottleneckBumpMGF4D.wideSlice_nonEscaping_cellBad_stepSetCondExpect_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TouchSplitBufferedChartEquipartitionAndBottleneckBumpMGF4D.smallRadius_annulusCondCentred_exp_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TouchSplitBufferedChartEquipartitionAndBottleneckBumpMGF4D.bct5_bottleneckBump_uvWindow_mgf_and_compl_of_largeRadius_pyramid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

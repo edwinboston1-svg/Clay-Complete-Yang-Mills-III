@@ -1,0 +1,7 @@
+'Aperanton.HessianKernelStrideGroupDecayInClosedForm4D.hessKernel_strideGroups_decay_closedForm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianKernelStrideGroupDecayInClosedForm4D.abs_hessKernel_total_le_of_far_layer_strideGroups' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

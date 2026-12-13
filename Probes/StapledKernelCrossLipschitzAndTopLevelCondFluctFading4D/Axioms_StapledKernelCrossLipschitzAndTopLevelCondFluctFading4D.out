@@ -1,0 +1,39 @@
+'Aperanton.StapledKernelCrossLipschitzAndTopLevelCondFluctFading4D.stapledPathHolonomy_eq_start_mul_end_inv' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.StapledKernelCrossLipschitzAndTopLevelCondFluctFading4D.stapledLinkAct_mixedDiff_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelCrossLipschitzAndTopLevelCondFluctFading4D.stapledLinkKer_negLog_mixedDiff_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelCrossLipschitzAndTopLevelCondFluctFading4D.stapledLinkKer_negLog_lip_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelCrossLipschitzAndTopLevelCondFluctFading4D.stapledLinkKer_diff_two_exteriors_lip_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelCrossLipschitzAndTopLevelCondFluctFading4D.midConvexOn_boxFreeEnergy_append_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelCrossLipschitzAndTopLevelCondFluctFading4D.midConvexOn_boxFreeEnergy_append_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelCrossLipschitzAndTopLevelCondFluctFading4D.chainConvex_of_joint_midConvexOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelCrossLipschitzAndTopLevelCondFluctFading4D.condMean_global_slope_of_sup_var' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelCrossLipschitzAndTopLevelCondFluctFading4D.layeredExteriorV_sub_eq_neg_log_condMeanV' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelCrossLipschitzAndTopLevelCondFluctFading4D.layeredExteriorV_two_exteriors_lip_decay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelCrossLipschitzAndTopLevelCondFluctFading4D.boxProbExpect_osc_tilt_response' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelCrossLipschitzAndTopLevelCondFluctFading4D.flatLayered_arbitraryInnerPot_boundedPickup_fading' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

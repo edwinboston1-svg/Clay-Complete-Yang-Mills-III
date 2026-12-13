@@ -1,0 +1,7 @@
+import Aperanton.TwoSliceKernelGramBound
+
+#print axioms Aperanton.TwoSliceKernelGramBound.Kit_sum_smul
+#print axioms Aperanton.TwoSliceKernelGramBound.abs_Kit_le
+#print axioms Aperanton.TwoSliceKernelGramBound.integral_Kit_sq_le
+#print axioms Aperanton.TwoSliceKernelGramBound.dot_twoSliceBlock_mulVec
+#print axioms Aperanton.TwoSliceKernelGramBound.twoSlice_GBound

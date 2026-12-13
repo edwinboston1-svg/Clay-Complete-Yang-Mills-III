@@ -1,0 +1,28 @@
+'Aperanton.StapledLinkKernelPathDeficitTwoSided4D.stapledPathDeficit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledLinkKernelPathDeficitTwoSided4D.stapledLinkAct_eq_mul_sub_deficit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledLinkKernelPathDeficitTwoSided4D.abs_pathSum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledLinkKernelPathDeficitTwoSided4D.stapledPathDeficit_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledLinkKernelPathDeficitTwoSided4D.stapledPathDeficit_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledLinkKernelPathDeficitTwoSided4D.exp_neg_mul_deficit_le_stapledLinkKer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledLinkKernelPathDeficitTwoSided4D.stapledLinkKer_le_poly_mul_exp_deficit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledLinkKernelPathDeficitTwoSided4D.half_deficit_sub_le_stapledPathDeficit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledLinkKernelPathDeficitTwoSided4D.stapledLinkKer_le_of_misaligned' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,13 @@
+import Aperanton.SU2HaarLieIBPCasimirAndWittenStein4D
+
+open MeasureTheory Matrix
+open scoped BigOperators
+open Aperanton Aperanton.LatticeGaugeModel4D Aperanton.ClayYangMillsDefs
+open Aperanton.SU2HaarLieIBPCasimirAndWittenStein4D
+
+#print axioms measurePreserving_linkRightMul_linkHaar4D
+#print axioms linkHaar4D_oneParam_right_ibp
+#print axioms su2SpinHalfTrace_casimir_eq_neg_three
+#print axioms probHaar_su2SpinHalf_grad_sq_eq_three_sq
+#print axioms su2_wilsonBoltzmann4D_witten_stein_ibp
+#print axioms su2_pinned_twist_witten_stein_cramer_rao_le

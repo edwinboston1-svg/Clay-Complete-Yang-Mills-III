@@ -1,0 +1,25 @@
+'Aperanton.SpanningCutSetMomentCouplingRadii4D.exp_le_sum_range_add_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpanningCutSetMomentCouplingRadii4D.ymExpect4D_exp_le_of_factorial_moments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpanningCutSetMomentCouplingRadii4D.coupling_range_eventually' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpanningCutSetMomentCouplingRadii4D.annulus_expMoment_le_of_field_moments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpanningCutSetMomentCouplingRadii4D.bareWilson_annulus_expMoment_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpanningCutSetMomentCouplingRadii4D.spanningCutSet_mgf_coupling_radii' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpanningCutSetMomentCouplingRadii4D.spanningCutSet_hmgf_of_radii_above_coupling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpanningCutSetMomentCouplingRadii4D.coldPair_mgf_of_radii_above_coupling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

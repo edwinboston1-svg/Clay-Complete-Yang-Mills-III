@@ -1,0 +1,10 @@
+import Aperanton.IntegratedSliceLiftFormulaInEveryDirectionKernelFree4D
+
+open Aperanton.IntegratedSliceLiftFormulaInEveryDirectionKernelFree4D
+
+#print axioms continuous_fibreForceCoord
+#print axioms hasDerivAt_blockKernelPotential_coord
+#print axioms sum_mul_fibreForceCoord
+#print axioms dir_kernelForce_mean_eq
+#print axioms dir_boxMarginal_first_variation
+#print axioms hasDerivAt_dir_fineForce_mean

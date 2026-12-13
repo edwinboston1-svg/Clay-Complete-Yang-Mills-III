@@ -1,0 +1,70 @@
+'Aperanton.SpanningCutSetLayer2ARotAFUrsellReduction4D.latMomComp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpanningCutSetLayer2ARotAFUrsellReduction4D.latLapSymbol4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpanningCutSetLayer2ARotAFUrsellReduction4D.lattice_fourier_symbol_o4_isotropy_and_brillouin_green_diff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpanningCutSetLayer2ARotAFUrsellReduction4D.offDiagOpenShell4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpanningCutSetLayer2ARotAFUrsellReduction4D.isOpen_offDiagOpenShell4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpanningCutSetLayer2ARotAFUrsellReduction4D.offDiagShell4D_subset_offDiagOpenShell4D_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpanningCutSetLayer2ARotAFUrsellReduction4D.isOffDiagWithSep_pos_and_zero_trivial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpanningCutSetLayer2ARotAFUrsellReduction4D.schwartzO4N_mul_o4Kernel_contDiff2_and_fderiv2_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpanningCutSetLayer2ARotAFUrsellReduction4D.TestFreeOffDiagMidpointHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpanningCutSetLayer2ARotAFUrsellReduction4D.hmid_tendsto_of_testFree_shellC2_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpanningCutSetLayer2ARotAFUrsellReduction4D.testFree_shellC2_kernel_implies_o4Haar_and_hrot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpanningCutSetLayer2ARotAFUrsellReduction4D.invNormPow8_o4Invariant_and_contDiffAt_offDiagOpenShell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpanningCutSetLayer2ARotAFUrsellReduction4D.iterCoarseSiteCorr_eq_fine_siteCorr_all_octaves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpanningCutSetLayer2ARotAFUrsellReduction4D.hcoarse_af_iff_bare_hLat_af' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpanningCutSetLayer2ARotAFUrsellReduction4D.MovingOctaveCoarseAFHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpanningCutSetLayer2ARotAFUrsellReduction4D.hcoarse_af_of_moving_octave' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpanningCutSetLayer2ARotAFUrsellReduction4D.moving_octave_subgrid_af_implies_hcoarse_af' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpanningCutSetLayer2ARotAFUrsellReduction4D.FaithfulUVBoxCumulant4Hyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpanningCutSetLayer2ARotAFUrsellReduction4D.faithful_cover_hUrsell4_lb_of_uv_pointwise_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpanningCutSetLayer2ARotAFUrsellReduction4D.coverSpanningCutSetLayer2AHyp_of_reduced_walls' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpanningCutSetLayer2ARotAFUrsellReduction4D.coverSpanningCutSetLayer2AHyp_of_coldPairs_and_reduced_walls' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpanningCutSetLayer2ARotAFUrsellReduction4D.taxicabTwoPointKernel4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpanningCutSetLayer2ARotAFUrsellReduction4D.su2_ymExpect4D_finiteRung_invariance_and_foils' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

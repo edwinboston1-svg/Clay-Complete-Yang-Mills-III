@@ -1,0 +1,10 @@
+'Aperanton.FibreMeanResponseToACoarseLinkIsAKernelCovariance4D.hasDerivAt_softFibreMean_observable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FibreMeanResponseToACoarseLinkIsAKernelCovariance4D.hasDerivAt_softFibreMean_weighted_stapled_observable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FibreMeanResponseToACoarseLinkIsAKernelCovariance4D.abs_softFibreMean_weighted_stapled_response_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,54 @@
+'Aperanton.PairLawChainFormAndOneStepSlope4D.chain_rate_add_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairLawChainFormAndOneStepSlope4D.exp_le_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PairLawChainFormAndOneStepSlope4D.oneStep_term_le_entropy_plus_deep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairLawChainFormAndOneStepSlope4D.transport_commutator_diag_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairLawChainFormAndOneStepSlope4D.frame_derivative_diag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairLawChainFormAndOneStepSlope4D.pairLaw_quadratic_form' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairLawChainFormAndOneStepSlope4D.form_le_of_pairTensor_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairLawChainFormAndOneStepSlope4D.ChainFormAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PairLawChainFormAndOneStepSlope4D.chainFormAt_of_pairTensor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairLawChainFormAndOneStepSlope4D.quadForm_col' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PairLawChainFormAndOneStepSlope4D.conj_spec_eq_diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairLawChainFormAndOneStepSlope4D.col_sq_sum_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairLawChainFormAndOneStepSlope4D.chain_rate_of_chainFormAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairLawChainFormAndOneStepSlope4D.hasDerivAt_defect_le_of_levelBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairLawChainFormAndOneStepSlope4D.hasDerivAt_defect_le_oneStep_of_chainRate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairLawChainFormAndOneStepSlope4D.hasDerivAt_defect_le_oneStep_of_chainFormAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairLawChainFormAndOneStepSlope4D.hasDerivAt_defect_le_entropy_plus_deep_of_chainRate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairLawChainFormAndOneStepSlope4D.logKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PairLawChainFormAndOneStepSlope4D.GeneratorFormAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PairLawChainFormAndOneStepSlope4D.oneSided_of_generatorFormAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairLawChainFormAndOneStepSlope4D.hasDerivAt_defect_le_entropy_of_generatorFormAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,56 @@
+'Aperanton.KovacsTomboulisCosetTwistIdentity4D.subLinkAct' depends on axioms: [propext]
+'Aperanton.KovacsTomboulisCosetTwistIdentity4D.cosetWilsonBoltzmannAvg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KovacsTomboulisCosetTwistIdentity4D.cosetTwBoltzmannAvg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KovacsTomboulisCosetTwistIdentity4D.cosetTwistRatio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KovacsTomboulisCosetTwistIdentity4D.continuous_cosetWilsonBoltzmannAvg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KovacsTomboulisCosetTwistIdentity4D.continuous_cosetTwBoltzmannAvg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KovacsTomboulisCosetTwistIdentity4D.cosetWilsonBoltzmannAvg_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KovacsTomboulisCosetTwistIdentity4D.cosetTwBoltzmannAvg_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KovacsTomboulisCosetTwistIdentity4D.cosetTwistRatio_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KovacsTomboulisCosetTwistIdentity4D.continuous_cosetTwistRatio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KovacsTomboulisCosetTwistIdentity4D.cosetWilsonBoltzmannAvg_mul_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KovacsTomboulisCosetTwistIdentity4D.cosetTwBoltzmannAvg_mul_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KovacsTomboulisCosetTwistIdentity4D.cosetTwistRatio_mul_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KovacsTomboulisCosetTwistIdentity4D.twPartition_div_wilsonPartition4D_eq_ymExpect4D_cosetTwistRatio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KovacsTomboulisCosetTwistIdentity4D.Zt_div_wilsonPartition4D_eq_ymExpect4D_cosetTwistRatio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KovacsTomboulisCosetTwistIdentity4D.Zt_ge_of_cutoff_cosetTwistRatio_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KovacsTomboulisCosetTwistIdentity4D.fluxSum_le_of_cutoff_cosetTwistRatio_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KovacsTomboulisCosetTwistIdentity4D.cosetTwistRatio_eq_one_of_blind' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KovacsTomboulisCosetTwistIdentity4D.su2_unboundedCold_of_neutralCold_and_cosetTwistRatio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

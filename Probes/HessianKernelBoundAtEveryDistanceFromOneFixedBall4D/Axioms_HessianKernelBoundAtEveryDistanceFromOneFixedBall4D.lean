@@ -1,0 +1,7 @@
+import Aperanton.HessianKernelBoundAtEveryDistanceFromOneFixedBall4D
+
+set_option autoImplicit false
+
+open Aperanton.HessianKernelBoundAtEveryDistanceFromOneFixedBall4D
+
+#print axioms hessKernel_abs_le_of_far_oneBall

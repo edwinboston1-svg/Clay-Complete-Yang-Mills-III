@@ -1,0 +1,92 @@
+'Aperanton.CovariantKatoDiamagneticAndGaugeInvFriedrichs4D.eZ4' depends on axioms: [propext]
+'Aperanton.CovariantKatoDiamagneticAndGaugeInvFriedrichs4D.covWalkStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantKatoDiamagneticAndGaugeInvFriedrichs4D.scalarWalkStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantKatoDiamagneticAndGaugeInvFriedrichs4D.covLapZ4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantKatoDiamagneticAndGaugeInvFriedrichs4D.scalarLapZ4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantKatoDiamagneticAndGaugeInvFriedrichs4D.covGreenTrunc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantKatoDiamagneticAndGaugeInvFriedrichs4D.scalarGreenTrunc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantKatoDiamagneticAndGaugeInvFriedrichs4D.covLapZ4_eq_eight_smul_sub_walk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantKatoDiamagneticAndGaugeInvFriedrichs4D.covLapZ4_covGreenTrunc_eq_sub_iter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantKatoDiamagneticAndGaugeInvFriedrichs4D.kato_covWalk_iter_norm_le_scalarWalk_iter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantKatoDiamagneticAndGaugeInvFriedrichs4D.kato_covGreenTrunc_norm_le_scalarGreenTrunc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantKatoDiamagneticAndGaugeInvFriedrichs4D.covTentGradCoupling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantKatoDiamagneticAndGaugeInvFriedrichs4D.covLapZ4_smul_tent_commutator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantKatoDiamagneticAndGaugeInvFriedrichs4D.stokes_constant_plaquette_circulation_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantKatoDiamagneticAndGaugeInvFriedrichs4D.IsSubpatchInteriorSite4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantKatoDiamagneticAndGaugeInvFriedrichs4D.IsInteriorPatchSite4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantKatoDiamagneticAndGaugeInvFriedrichs4D.IsSubpatchInteriorGaugeInvariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantKatoDiamagneticAndGaugeInvFriedrichs4D.IsInteriorPatchGaugeInvariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantKatoDiamagneticAndGaugeInvFriedrichs4D.isGaugeInvariantObs_condExpSub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantKatoDiamagneticAndGaugeInvFriedrichs4D.condExpSub_preserves_isInteriorPatchGaugeInvariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantKatoDiamagneticAndGaugeInvFriedrichs4D.slice_isSubpatchInteriorGaugeInvariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantKatoDiamagneticAndGaugeInvFriedrichs4D.obs_condExpSub_export' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantKatoDiamagneticAndGaugeInvFriedrichs4D.gibbsVar_eq_condFluct_add_gibbsVar_condExpSub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantKatoDiamagneticAndGaugeInvFriedrichs4D.gibbsCov_condExpSub_self_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantKatoDiamagneticAndGaugeInvFriedrichs4D.asymmetric_friedrichs_condExpSub_var_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantKatoDiamagneticAndGaugeInvFriedrichs4D.gibbsFluctProj_condExpSub_eq_zero_of_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantKatoDiamagneticAndGaugeInvFriedrichs4D.disjoint_slab_dirichlet_partition_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantKatoDiamagneticAndGaugeInvFriedrichs4D.kSlab_averaged_poincare_doubling_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantKatoDiamagneticAndGaugeInvFriedrichs4D.weierstrass_dyadic_gap_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantKatoDiamagneticAndGaugeInvFriedrichs4D.geometric_dyadic_gap_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantKatoDiamagneticAndGaugeInvFriedrichs4D.exists_patch_side_satisfying_lemm_margin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

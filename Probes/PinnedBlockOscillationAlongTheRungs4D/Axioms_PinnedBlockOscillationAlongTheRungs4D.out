@@ -1,0 +1,56 @@
+'Aperanton.PinnedBlockOscillationAlongTheRungs4D.le_trajCondExpect_of_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedBlockOscillationAlongTheRungs4D.trajCondExpect_le_of_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedBlockOscillationAlongTheRungs4D.trajCondExpect_finset_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedBlockOscillationAlongTheRungs4D.trajCondExpect_sub_le_of_pairwise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedBlockOscillationAlongTheRungs4D.levelAbovePred' does not depend on any axioms
+'Aperanton.PinnedBlockOscillationAlongTheRungs4D.levelBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedBlockOscillationAlongTheRungs4D.continuous_levelBlock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedBlockOscillationAlongTheRungs4D.OscLe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedBlockOscillationAlongTheRungs4D.OscLe.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PinnedBlockOscillationAlongTheRungs4D.levelBlock_oscLe_of_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedBlockOscillationAlongTheRungs4D.levelBlock_eq_trajCondExpect_sum_children' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedBlockOscillationAlongTheRungs4D.levelBlock_oscLe_sum_children' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedBlockOscillationAlongTheRungs4D.pinnedBlock_eq_levelBlock_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedBlockOscillationAlongTheRungs4D.pinnedBlock_finset_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedBlockOscillationAlongTheRungs4D.levelBlock_oscLe_of_rungs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedBlockOscillationAlongTheRungs4D.prod_three_regimes_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedBlockOscillationAlongTheRungs4D.levelBlock_oscLe_of_three_regimes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedBlockOscillationAlongTheRungs4D.abs_defectSlope_le_of_levelBlock_osc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedBlockOscillationAlongTheRungs4D.ThreeRegimeRungsHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedBlockOscillationAlongTheRungs4D.threeRegimeRungs_baseCells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PinnedBlockOscillationAlongTheRungs4D.unboundedCold_of_three_regimes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

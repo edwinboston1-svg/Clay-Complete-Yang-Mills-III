@@ -1,0 +1,22 @@
+'Aperanton.SpanningCutSetMomentLargeRadiiAndColdPairs4D.spanningCutSet_mgf_small_radii' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpanningCutSetMomentLargeRadiiAndColdPairs4D.spanningCutSet_hmgf_of_large_radii' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpanningCutSetMomentLargeRadiiAndColdPairs4D.ColdPairSpanningCutSetMGFHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpanningCutSetMomentLargeRadiiAndColdPairs4D.spanningCutSet_hmgf_of_coldPairs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpanningCutSetMomentLargeRadiiAndColdPairs4D.CubeChartMGFIdentityHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpanningCutSetMomentLargeRadiiAndColdPairs4D.cubeChartMGFIdentityHyp_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpanningCutSetMomentLargeRadiiAndColdPairs4D.sun_single_shell_mgf_of_cubeChartIdentity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

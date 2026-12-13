@@ -1,0 +1,13 @@
+import Aperanton.WilsonActionUnderTheCoMovingMoveAtCentralTurns4D
+
+open Aperanton.WilsonActionUnderTheCoMovingMoveAtCentralTurns4D
+
+#print axioms canonicalFineField_mem_center
+#print axioms plaquetteHolonomy4D_exitMove_of_central
+#print axioms plaquetteHolonomy4D_canonicalFineField
+#print axioms wilsonAction4D_exitMove_of_central
+#print axioms sum_plaquette_eq_sum_blockSite
+#print axioms wilsonAction4D_exitMove_of_central_blocks
+#print axioms wilsonAction4D_exitMove_secondDifference_of_central
+#print axioms stapled_integratedSlice_secondDifference_le_corners_of_central
+#print axioms stapled_integratedSlice_secondDifference_le_corners_of_comm

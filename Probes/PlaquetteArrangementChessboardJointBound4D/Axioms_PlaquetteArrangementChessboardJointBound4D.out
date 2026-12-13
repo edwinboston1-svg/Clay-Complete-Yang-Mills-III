@@ -1,0 +1,25 @@
+'Aperanton.PlaquetteArrangementChessboardJointBound4D.prod_rot3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteArrangementChessboardJointBound4D.prod_rot4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteArrangementChessboardJointBound4D.orbit_step0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteArrangementChessboardJointBound4D.orbit_step1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteArrangementChessboardJointBound4D.orbit_step2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteArrangementChessboardJointBound4D.orbit_step3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteArrangementChessboardJointBound4D.ymExpect4D_orbit_arrangement_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteArrangementChessboardJointBound4D.ymExpect4D_orbit_set_joint_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

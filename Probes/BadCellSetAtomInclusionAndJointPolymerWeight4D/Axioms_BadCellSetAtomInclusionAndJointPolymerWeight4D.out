@@ -1,0 +1,28 @@
+'Aperanton.BadCellSetAtomInclusionAndJointPolymerWeight4D.card_cellPlaqSlot4D_and_atom4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BadCellSetAtomInclusionAndJointPolymerWeight4D.cellPlaqOfSlot_injective_and_mem_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BadCellSetAtomInclusionAndJointPolymerWeight4D.measurableSet_cellAtomEvent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BadCellSetAtomInclusionAndJointPolymerWeight4D.cellBadStepEvent_eq_iUnion_and_badCellSet_indicator_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BadCellSetAtomInclusionAndJointPolymerWeight4D.stapledBlockKer_linkSet_wire_misalignment_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BadCellSetAtomInclusionAndJointPolymerWeight4D.card_selectedPlaqFinset_add_wire_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BadCellSetAtomInclusionAndJointPolymerWeight4D.iterTowerExpect4D_badCellSet_reduction_and_joint_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BadCellSetAtomInclusionAndJointPolymerWeight4D.iterTowerExpect4D_orbit01AndWireBadCellSet_joint_weight_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BadCellSetAtomInclusionAndJointPolymerWeight4D.iterTowerExpect4D_badCellSet_joint_weight_allClasses_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

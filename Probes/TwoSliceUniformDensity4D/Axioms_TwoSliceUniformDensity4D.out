@@ -1,0 +1,9 @@
+'Aperanton.TwoSliceUniformDensity4D.tensorSubalgebra_separatesPoints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoSliceUniformDensity4D.exists_isTensorSum_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoSliceUniformDensity4D.exists_tensorSum_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoSliceUniformDensity4D.wilson_twoSliceFn_variance_cluster' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

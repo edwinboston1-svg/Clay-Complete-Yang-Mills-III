@@ -1,0 +1,11 @@
+'Aperanton.DefectCurvatureSlopeBound4D.lastColdOf_le_dyadic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DefectCurvatureSlopeBound4D.defectSlope_le_of_curvature_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DefectCurvatureSlopeBound4D.defectSlope_le_ratio_of_curvature' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DefectCurvatureSlopeBound4D.unboundedCold_of_curvature_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

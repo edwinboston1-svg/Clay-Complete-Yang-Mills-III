@@ -1,0 +1,55 @@
+'Aperanton.ThickTubeSpreadJensenAndSectorContraction4D.tubePatch2D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThickTubeSpreadJensenAndSectorContraction4D.tubePlaqSet4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThickTubeSpreadJensenAndSectorContraction4D.tubePlaqSet4D_pairwiseDisjoint_and_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThickTubeSpreadJensenAndSectorContraction4D.sunCartanDiag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThickTubeSpreadJensenAndSectorContraction4D.sunCartanDiag_hom_and_center_bridge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThickTubeSpreadJensenAndSectorContraction4D.sunTubeSpreadDeficit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThickTubeSpreadJensenAndSectorContraction4D.sunTubeSpreadDeficit_two_sided_bracket' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThickTubeSpreadJensenAndSectorContraction4D.sunTwist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThickTubeSpreadJensenAndSectorContraction4D.sunTwist_zero_add_and_mem_center' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThickTubeSpreadJensenAndSectorContraction4D.swapDefect4D_le_of_neutralDefect_and_twistRatio_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThickTubeSpreadJensenAndSectorContraction4D.sun_neutralCold140_and_twistLeak281_contraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThickTubeSpreadJensenAndSectorContraction4D.SUNFiniteWindowNeutralTwistHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThickTubeSpreadJensenAndSectorContraction4D.sun_unboundedCold_of_finiteWindowNeutralTwist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThickTubeSpreadJensenAndSectorContraction4D.ymExpect4D_exp_ge_exp_ymExpect4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThickTubeSpreadJensenAndSectorContraction4D.Zt_div_Z_eq_and_ge_exp_ymExpect4D_leftShift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThickTubeSpreadJensenAndSectorContraction4D.sunConj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThickTubeSpreadJensenAndSectorContraction4D.sun_ymExpect4D_im_char_eq_zero_and_Zt_jensen_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThickTubeSpreadJensenAndSectorContraction4D.sun_ymExpect4D_temporalCartan_plaq02_schur' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,115 @@
+'Aperanton.FinishLineOnEveryReducedFormAtOnceWithTheEntryBoxFromDecimation4D.add_mul_le_iterate_carrierTwoLoopStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineOnEveryReducedFormAtOnceWithTheEntryBoxFromDecimation4D.iterate_carrierTwoLoopStep_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineOnEveryReducedFormAtOnceWithTheEntryBoxFromDecimation4D.coldSequence_of_cold_orbit_of_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineOnEveryReducedFormAtOnceWithTheEntryBoxFromDecimation4D.coldSequence_of_entry_and_oneSided_matching_of_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineOnEveryReducedFormAtOnceWithTheEntryBoxFromDecimation4D.su2_entry_box_of_decimation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineOnEveryReducedFormAtOnceWithTheEntryBoxFromDecimation4D.entry_box_of_cold_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineOnEveryReducedFormAtOnceWithTheEntryBoxFromDecimation4D.su2_coldSequence_of_oneSided_matching' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineOnEveryReducedFormAtOnceWithTheEntryBoxFromDecimation4D.coverSubExpMGFLayer2A_of_reduced_forms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineOnEveryReducedFormAtOnceWithTheEntryBoxFromDecimation4D.coverSubExpMGFLayer2A_along_cold_twoLoop_of_reduced_forms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineOnEveryReducedFormAtOnceWithTheEntryBoxFromDecimation4D.groundedGap_of_coldSequence_and_reduced_forms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineOnEveryReducedFormAtOnceWithTheEntryBoxFromDecimation4D.groundedGap_of_entry_oneSided_matching_and_reduced_forms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineOnEveryReducedFormAtOnceWithTheEntryBoxFromDecimation4D.clayComplete4D_of_coldSequence_and_reduced_forms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineOnEveryReducedFormAtOnceWithTheEntryBoxFromDecimation4D.su2_groundedGap_of_oneSided_matching_and_reduced_forms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineOnEveryReducedFormAtOnceWithTheEntryBoxFromDecimation4D.su2_unboundedCold_of_coarse_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineOnEveryReducedFormAtOnceWithTheEntryBoxFromDecimation4D.su2_carrierTwoLoopStep_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineOnEveryReducedFormAtOnceWithTheEntryBoxFromDecimation4D.su2_groundedGap_of_coarse_step_uvSandwich_and_reduced_forms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineOnEveryReducedFormAtOnceWithTheEntryBoxFromDecimation4D.simple_entry_box_of_oneLink' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineOnEveryReducedFormAtOnceWithTheEntryBoxFromDecimation4D.simple_groundedGap_of_oneSided_matching_and_reduced_forms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineOnEveryReducedFormAtOnceWithTheEntryBoxFromDecimation4D.simple_groundedGap_of_cold_orbit_and_reduced_forms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineOnEveryReducedFormAtOnceWithTheEntryBoxFromDecimation4D.simple_unboundedCold_of_coarse_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineOnEveryReducedFormAtOnceWithTheEntryBoxFromDecimation4D.simple_groundedGap_of_coarse_step_uvSandwich_and_reduced_forms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineOnEveryReducedFormAtOnceWithTheEntryBoxFromDecimation4D.sun_groundedGap_of_oneSided_matching_and_reduced_forms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineOnEveryReducedFormAtOnceWithTheEntryBoxFromDecimation4D.simple_gap_along_lastCold_floor_and_dichotomy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineOnEveryReducedFormAtOnceWithTheEntryBoxFromDecimation4D.simple_gap_along_lastCold_and_tendsto_of_coarse_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineOnEveryReducedFormAtOnceWithTheEntryBoxFromDecimation4D.simple_lastCold_at_the_bar_increasing_and_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineOnEveryReducedFormAtOnceWithTheEntryBoxFromDecimation4D.swapDefect4D_fst_le_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineOnEveryReducedFormAtOnceWithTheEntryBoxFromDecimation4D.swapDefect4D_snd_le_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineOnEveryReducedFormAtOnceWithTheEntryBoxFromDecimation4D.unboundedCold_fst_and_snd_of_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineOnEveryReducedFormAtOnceWithTheEntryBoxFromDecimation4D.pair_entry_box_of_oneLink' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineOnEveryReducedFormAtOnceWithTheEntryBoxFromDecimation4D.twoLoopBetaSchedule_eq_faithful_ofSimpleLieGroup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineOnEveryReducedFormAtOnceWithTheEntryBoxFromDecimation4D.groundedGap_of_one_cold_twoLoop_schedule_and_reduced_forms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineOnEveryReducedFormAtOnceWithTheEntryBoxFromDecimation4D.reducedFormsAtSchedule_of_along' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineOnEveryReducedFormAtOnceWithTheEntryBoxFromDecimation4D.ReducedFormsAtScheduleOnLargeTori.mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineOnEveryReducedFormAtOnceWithTheEntryBoxFromDecimation4D.layer3BSubExpMGFAtSchedule_of_atLatticeLimit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineOnEveryReducedFormAtOnceWithTheEntryBoxFromDecimation4D.clayComplete4D_of_subExpMGF_fourLayer_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineOnEveryReducedFormAtOnceWithTheEntryBoxFromDecimation4D.layer3BSubExpMGFAtSchedule_of_freeBaseTowerClass_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineOnEveryReducedFormAtOnceWithTheEntryBoxFromDecimation4D.clayComplete4D_of_one_cold_twoLoop_schedule_and_reduced_forms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineOnEveryReducedFormAtOnceWithTheEntryBoxFromDecimation4D.clayStatements4D_of_one_cold_schedule_per_group' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

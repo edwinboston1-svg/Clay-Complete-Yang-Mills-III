@@ -1,0 +1,9 @@
+import Aperanton.RegionConditionalExpectation4D
+
+#print axioms Aperanton.RegionConditionalExpectation4D.regionCondPartition_pos
+#print axioms Aperanton.RegionConditionalExpectation4D.continuous_regionCondExpect
+#print axioms Aperanton.RegionConditionalExpectation4D.abs_regionCondExpect_le
+#print axioms Aperanton.RegionConditionalExpectation4D.regionCondExpect_congr_exterior
+#print axioms Aperanton.RegionConditionalExpectation4D.ymExpect4D_mul_regionCondExpect_eq
+#print axioms Aperanton.RegionConditionalExpectation4D.regionCondExpect_congr_closure
+#print axioms Aperanton.RegionConditionalExpectation4D.regionCondExpect_gaugeTransform4D

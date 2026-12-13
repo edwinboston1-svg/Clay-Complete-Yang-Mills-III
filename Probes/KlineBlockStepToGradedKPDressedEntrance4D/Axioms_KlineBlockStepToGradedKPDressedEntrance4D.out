@@ -1,0 +1,34 @@
+'Aperanton.KlineBlockStepToGradedKPDressedEntrance4D.klineSmallFieldEvent4D_meas_pos_and_neg_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KlineBlockStepToGradedKPDressedEntrance4D.klineCoarseSaddleTarget4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KlineBlockStepToGradedKPDressedEntrance4D.klineDressedSaddleRef4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KlineBlockStepToGradedKPDressedEntrance4D.klineDressedSaddleRef4D_pos_gaugeInv_and_klnl3_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KlineBlockStepToGradedKPDressedEntrance4D.klineBulkCancel_swapDefect_to_dressedSwapDefect4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KlineBlockStepToGradedKPDressedEntrance4D.faithfulCarrier_klineLargeField_tail_evenBox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KlineBlockStepToGradedKPDressedEntrance4D.gradedKP_dressedSwapDefect_cold_of_sq_margin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KlineBlockStepToGradedKPDressedEntrance4D.klineGradedKP_singleStep_fortyEight_cold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KlineBlockStepToGradedKPDressedEntrance4D.KlineGradedKPEntranceHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KlineBlockStepToGradedKPDressedEntrance4D.unboundedCold_of_klineGradedKPEntrance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KlineBlockStepToGradedKPDressedEntrance4D.kbgd_su2_su3_strongCoupling_and_all20_tail_anchor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

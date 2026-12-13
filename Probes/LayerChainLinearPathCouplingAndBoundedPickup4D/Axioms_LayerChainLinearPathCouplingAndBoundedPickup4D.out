@@ -1,0 +1,31 @@
+'Aperanton.LayerChainLinearPathCouplingAndBoundedPickup4D.sub_le_of_uniform_subdivision' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LayerChainLinearPathCouplingAndBoundedPickup4D.linPath' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LayerChainLinearPathCouplingAndBoundedPickup4D.continuous_linPath' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LayerChainLinearPathCouplingAndBoundedPickup4D.layeredExteriorV_linPath_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LayerChainLinearPathCouplingAndBoundedPickup4D.layeredExteriorV_linPath_mixed_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LayerChainLinearPathCouplingAndBoundedPickup4D.pathCrossLipOn_layeredExteriorV_linPath' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LayerChainLinearPathCouplingAndBoundedPickup4D.boxProbExpect_le_exp_mul_of_diff_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LayerChainLinearPathCouplingAndBoundedPickup4D.boxProbExpect_abs_sub_le_of_diff_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LayerChainLinearPathCouplingAndBoundedPickup4D.boxProbExpect_bounded_pickup_behind_chain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LayerChainLinearPathCouplingAndBoundedPickup4D.boxProbExpect_flatLayered_bounded_pickup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

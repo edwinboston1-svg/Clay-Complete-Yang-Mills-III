@@ -1,0 +1,16 @@
+'Aperanton.GoodEventIsEverythingAboveTwiceTheCarrierDimension4D.spanningCutSetGoodEvent4D_eq_univ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GoodEventIsEverythingAboveTwiceTheCarrierDimension4D.condSiteCumulant4Good4D_eq_connSiteCumulant4_of_eq_univ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GoodEventIsEverythingAboveTwiceTheCarrierDimension4D.condSiteCorr2Match4D_eq_siteCorr_of_eq_univ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GoodEventIsEverythingAboveTwiceTheCarrierDimension4D.condPlanarSquareBox_of_wilson_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GoodEventIsEverythingAboveTwiceTheCarrierDimension4D.logSubgridTwoLoopCoarse_of_latticeTwoPointMatch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

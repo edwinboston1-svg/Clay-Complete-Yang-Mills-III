@@ -1,0 +1,31 @@
+'Aperanton.EvenParityJacobianAndFirstCrossingWeld4D.faithful_haarExpJacobian_eq_and_log_expansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EvenParityJacobianAndFirstCrossingWeld4D.nonTreeEuclBall_jacobian_integral_eq_evenSymm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EvenParityJacobianAndFirstCrossingWeld4D.boltzmann_evenOdd_cosh_decomp_and_sq_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EvenParityJacobianAndFirstCrossingWeld4D.faithful_evenParity_quartic_saddle_integral_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EvenParityJacobianAndFirstCrossingWeld4D.first_crossing_from_top_into_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EvenParityJacobianAndFirstCrossingWeld4D.bareWilson_mem_generalRangeCoupledExitTube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EvenParityJacobianAndFirstCrossingWeld4D.generalRangeExit_first_crossing_from_bareWilson' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EvenParityJacobianAndFirstCrossingWeld4D.exists_exitSide_for_generalRange_heatBath_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EvenParityJacobianAndFirstCrossingWeld4D.generalRangeCoupledExit_cold_of_dressedCutMid_heatBath_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EvenParityJacobianAndFirstCrossingWeld4D.faithful_unboundedCold_of_firstCrossing_and_window_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

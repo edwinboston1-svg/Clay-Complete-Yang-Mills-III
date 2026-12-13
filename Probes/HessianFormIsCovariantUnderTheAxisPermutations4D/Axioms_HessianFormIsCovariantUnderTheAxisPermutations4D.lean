@@ -1,0 +1,13 @@
+import Aperanton.HessianFormIsCovariantUnderTheAxisPermutations4D
+
+set_option autoImplicit false
+
+open Aperanton.HessianFormIsCovariantUnderTheAxisPermutations4D
+
+#print axioms forceSum_permLinkConfig
+#print axioms softFibreMean_permLinkConfig
+#print axioms softFibreMean_unitKernel_permLinkConfig
+#print axioms hessFormW_permLinkConfig
+#print axioms hessKernelW_permLinkConfig
+#print axioms crossKernel_hessKernelW_permLinkConfig
+#print axioms stiffTensor_crossKernel_hessKernelW_permLinkConfig

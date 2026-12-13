@@ -1,0 +1,13 @@
+'Aperanton.IntegratedSliceSecondDifferenceSofteningAlongAnyLift4D.haarFreeEnergy_secondDifference_le_of_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceSecondDifferenceSofteningAlongAnyLift4D.neg_log_ymExpect4D_eq_haarFreeEnergy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceSecondDifferenceSofteningAlongAnyLift4D.neg_log_ymExpect4D_secondDifference_le_of_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceSecondDifferenceSofteningAlongAnyLift4D.stapled_integratedSlice_secondDifference_le_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,16 @@
+'Aperanton.MultiChannelGoodEventAndContinuumSynthesis4D.IsQuotientMixedLatticeLimitAlong' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiChannelGoodEventAndContinuumSynthesis4D.quotientLimit_im_eq_zero_of_conv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiChannelGoodEventAndContinuumSynthesis4D.quotientLimit_onePoint_eq_zero_of_conv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiChannelGoodEventAndContinuumSynthesis4D.layer3B_clayComplete_of_subSymm_tensor_system_and_ward_ope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiChannelGoodEventAndContinuumSynthesis4D.layer3B_clayComplete_of_goodEvent_cover_uv_ward_and_ope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

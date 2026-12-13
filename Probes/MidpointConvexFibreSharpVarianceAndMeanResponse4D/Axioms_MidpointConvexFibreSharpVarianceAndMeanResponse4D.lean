@@ -1,0 +1,23 @@
+import Aperanton.MidpointConvexFibreSharpVarianceAndMeanResponse4D
+
+open Aperanton.MidpointConvexFibreSharpVarianceAndMeanResponse4D
+
+#print axioms two_add_sq_le_exp_add_exp_neg
+#print axioms exp_sub_one_le_div
+#print axioms le_of_one_add_sq_mul_le_exp
+#print axioms response_algebra
+#print axioms mul_one_sub_le_of_steps
+#print axioms boxPartition_pos
+#print axioms boxProbExpect_add
+#print axioms boxProbExpect_const_mul
+#print axioms boxProbExpect_const
+#print axioms boxProbExpect_mono
+#print axioms boxProbExpect_nonneg
+#print axioms boxProbExpect_pos
+#print axioms boxProbExpect_sub
+#print axioms boxProbExpect_centered_sq
+#print axioms boxProbExpect_mul_sq_le
+#print axioms boxProbExpect_tilt
+#print axioms boxProbExpect_variance_le_of_midpoint_convex
+#print axioms boxProbExpect_mean_response_sq_le
+#print axioms boxProbExpect_mean_response_le_of_family

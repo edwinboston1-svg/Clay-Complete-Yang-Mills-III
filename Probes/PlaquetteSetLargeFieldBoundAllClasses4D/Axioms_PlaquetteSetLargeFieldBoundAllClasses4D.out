@@ -1,0 +1,16 @@
+'Aperanton.PlaquetteSetLargeFieldBoundAllClasses4D.planePerm_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteSetLargeFieldBoundAllClasses4D.card_plaqClass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteSetLargeFieldBoundAllClasses4D.wilsonProb4D_plaquetteSet_rough_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteSetLargeFieldBoundAllClasses4D.wilsonProb4D_plaquetteSet_rough_le_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteSetLargeFieldBoundAllClasses4D.plaquetteSet_largeField_bound_allClasses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

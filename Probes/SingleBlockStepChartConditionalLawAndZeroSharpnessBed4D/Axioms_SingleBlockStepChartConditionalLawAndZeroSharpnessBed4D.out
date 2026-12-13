@@ -1,0 +1,28 @@
+'Aperanton.SingleBlockStepChartConditionalLawAndZeroSharpnessBed4D.coarseBoltzmann4D_stapled_laws' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SingleBlockStepChartConditionalLawAndZeroSharpnessBed4D.ymExpect4D_indicator_eq_coarseGibbsMean_condFluctExpect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SingleBlockStepChartConditionalLawAndZeroSharpnessBed4D.treeGaugeFixedNonTree_props' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SingleBlockStepChartConditionalLawAndZeroSharpnessBed4D.integral_linkHaar4D_treePreimage_eq_nonTree_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SingleBlockStepChartConditionalLawAndZeroSharpnessBed4D.stapledBlockKer_carrierOnto_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SingleBlockStepChartConditionalLawAndZeroSharpnessBed4D.condFluctExpect_and_ymExpect4D_chartEvent_eq_boxProbExpect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SingleBlockStepChartConditionalLawAndZeroSharpnessBed4D.stapledChartNegLogDensity_zero_eq_curvedBlockFibreNegLogDensity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SingleBlockStepChartConditionalLawAndZeroSharpnessBed4D.ymExpect4D_chartEvent_zero_sharpness_eq_curvedBlockFibreExpect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SingleBlockStepChartConditionalLawAndZeroSharpnessBed4D.ymExpect4D_zero_beta_chartEvent_plaqDipole_subgaussian_mgf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

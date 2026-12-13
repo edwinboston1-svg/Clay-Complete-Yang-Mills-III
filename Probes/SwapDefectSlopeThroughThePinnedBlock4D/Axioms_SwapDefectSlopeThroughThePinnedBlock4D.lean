@@ -1,0 +1,16 @@
+import Aperanton.SwapDefectSlopeThroughThePinnedBlock4D
+
+open Aperanton.SwapDefectSlopeThroughThePinnedBlock4D
+
+#print axioms pinnedBlock
+#print axioms ymExpect4D_eq_coarse_integral_pinnedBlock
+#print axioms ymExpect4D_le_of_pinnedBlock_le
+#print axioms le_ymExpect4D_of_le_pinnedBlock
+#print axioms abs_ymExpect4D_sum_sub_le_of_pinnedBlock
+#print axioms abs_defectSlope_le_of_pinnedBlock_osc
+#print axioms abs_defectSlope_le_of_pinnedBlock_osc_baseCells
+#print axioms swapDefect4D_slope_le_of_pinnedBlock_osc
+#print axioms unboundedCold_of_pinnedBlock_osc_linear
+#print axioms pinnedBlock_zero_rungs
+#print axioms pinnedBlock_zero_sharpness_eq_ymExpect4D
+#print axioms su2_exists_pinnedBlock_const_and_slope_pos

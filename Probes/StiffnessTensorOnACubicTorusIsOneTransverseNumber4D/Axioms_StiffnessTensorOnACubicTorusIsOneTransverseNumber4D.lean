@@ -1,0 +1,11 @@
+import Aperanton.StiffnessTensorOnACubicTorusIsOneTransverseNumber4D
+
+set_option autoImplicit false
+
+open Aperanton.StiffnessTensorOnACubicTorusIsOneTransverseNumber4D
+
+#print axioms exists_perm_map_pair
+#print axioms stiffTensor_crossKernel_hessKernelW_cube_perm
+#print axioms stiffTensor_transverse_cube_eq
+#print axioms stiffTensor_longitudinal_cube_eq
+#print axioms stiffTensor_transverse_cube_eq_unitWeight

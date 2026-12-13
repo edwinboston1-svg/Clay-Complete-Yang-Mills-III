@@ -1,0 +1,17 @@
+'Aperanton.PyramidFinestSliceIntegratedWeight4D.trajCondExpect_congr_pred' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PyramidFinestSliceIntegratedWeight4D.stepSetPartition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PyramidFinestSliceIntegratedWeight4D.trajCondPartition_finestLevel_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PyramidFinestSliceIntegratedWeight4D.pyrLowerPred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PyramidFinestSliceIntegratedWeight4D.pyrLinkPred_iff_slice_or_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PyramidFinestSliceIntegratedWeight4D.pyrCondExpect_eq_lower_mean_of_slice_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

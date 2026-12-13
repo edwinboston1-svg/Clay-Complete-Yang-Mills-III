@@ -1,0 +1,31 @@
+'Aperanton.GroundedTheoryWithTheGapOfTheColdBoxFromTheMatchingForm4D.groundedGap_of_coldTwoLoopAsymptotic_schedule' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GroundedTheoryWithTheGapOfTheColdBoxFromTheMatchingForm4D.groundedGap_of_lastCold_twoLoopAsymptotics' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GroundedTheoryWithTheGapOfTheColdBoxFromTheMatchingForm4D.groundedGap_of_lastCold_forward_twoLoop_summable_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GroundedTheoryWithTheGapOfTheColdBoxFromTheMatchingForm4D.groundedGap_of_lastCold_oneStep_matching' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GroundedTheoryWithTheGapOfTheColdBoxFromTheMatchingForm4D.groundedGap_of_lastCold_oneStep_matching_at_the_bar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GroundedTheoryWithTheGapOfTheColdBoxFromTheMatchingForm4D.groundedGap_of_lastCold_twoLadder_matching' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GroundedTheoryWithTheGapOfTheColdBoxFromTheMatchingForm4D.groundedGap_of_lastCold_twoLadder_matching_self_growing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GroundedTheoryWithTheGapOfTheColdBoxFromTheMatchingForm4D.groundedGap_of_lastCold_twoLadder_matching_four_clauses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GroundedTheoryWithTheGapOfTheColdBoxFromTheMatchingForm4D.groundedGap_of_fourClauses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GroundedTheoryWithTheGapOfTheColdBoxFromTheMatchingForm4D.clayComplete4D_four_structures_with_gap_of_fourClauses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

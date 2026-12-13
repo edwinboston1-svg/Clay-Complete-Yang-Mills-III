@@ -1,0 +1,35 @@
+'Aperanton.ShellRiccatiPotentialAndExtensiveCollarTail4D.ymExpect4D_indicator_exp_riccati_potential_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShellRiccatiPotentialAndExtensiveCollarTail4D.ymExpect4D_indicator_dyadic_riccati_mgf_to_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShellRiccatiPotentialAndExtensiveCollarTail4D.plaqPlane01' depends on axioms: [propext]
+'Aperanton.ShellRiccatiPotentialAndExtensiveCollarTail4D.evenClass01' depends on axioms: [propext]
+'Aperanton.ShellRiccatiPotentialAndExtensiveCollarTail4D.evenBandSite' depends on axioms: [propext, Quot.sound]
+'Aperanton.ShellRiccatiPotentialAndExtensiveCollarTail4D.evenBandPlaq' depends on axioms: [propext, Quot.sound]
+'Aperanton.ShellRiccatiPotentialAndExtensiveCollarTail4D.evenBandPlaqSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShellRiccatiPotentialAndExtensiveCollarTail4D.card_evenBandPlaqSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShellRiccatiPotentialAndExtensiveCollarTail4D.plaqTransverseClass_mem_evenBandPlaqSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShellRiccatiPotentialAndExtensiveCollarTail4D.evenCollarBandGoodEvent4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShellRiccatiPotentialAndExtensiveCollarTail4D.evenCollarBandGoodEvent4D_open_exterior_and_constField_excl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShellRiccatiPotentialAndExtensiveCollarTail4D.evenCollarBandGoodEvent4D_compl_prob_le_evenBox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShellRiccatiPotentialAndExtensiveCollarTail4D.evenCollarBand_dyadic_badTail_eventually_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShellRiccatiPotentialAndExtensiveCollarTail4D.spanningCutSet_hmgf_and_hoffB_of_bandRiccatiShells_above_coupling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

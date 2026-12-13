@@ -1,0 +1,16 @@
+'Aperanton.ConcentricBallCentredOneRungMeanBetaFree4D.integrable_regTreeGauge_of_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConcentricBallCentredOneRungMeanBetaFree4D.regTreeGaugeIntegral_add_const_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConcentricBallCentredOneRungMeanBetaFree4D.regTreeGaugeIntegral_bilinear_buffer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConcentricBallCentredOneRungMeanBetaFree4D.concentricBlockBall_chartEvent_additive_bilinear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConcentricBallCentredOneRungMeanBetaFree4D.concentricBlockBall_stepSetCondExpect_centred_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

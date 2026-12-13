@@ -1,0 +1,10 @@
+'Aperanton.IntegratedSliceStiffnessAtMostTheKernelContact4D.abs_softFibreMean_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessAtMostTheKernelContact4D.neg_log_coarse_stapled_second_variation_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegratedSliceStiffnessAtMostTheKernelContact4D.neg_log_coarse_stapled_second_variation_le_zero_sharpness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

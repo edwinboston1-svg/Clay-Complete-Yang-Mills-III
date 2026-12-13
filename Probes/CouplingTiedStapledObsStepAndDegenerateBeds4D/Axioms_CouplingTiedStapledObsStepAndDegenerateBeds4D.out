@@ -1,0 +1,31 @@
+'Aperanton.CouplingTiedStapledObsStepAndDegenerateBeds4D.coarseBoltzmann4D_stapled_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingTiedStapledObsStepAndDegenerateBeds4D.condFluctExpect_zero_eq_ymExpect4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingTiedStapledObsStepAndDegenerateBeds4D.expCov_condFluctExpect_zero_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingTiedStapledObsStepAndDegenerateBeds4D.ymExpect4D_sub_coarse_at_zero_sharpness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingTiedStapledObsStepAndDegenerateBeds4D.ymExpect4D_couplingTied_twoPart_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingTiedStapledObsStepAndDegenerateBeds4D.abs_ymExpect4D_couplingTied_sub_coarse_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingTiedStapledObsStepAndDegenerateBeds4D.siteCorr_faithfulRescaledCubeField_couplingTied_step_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingTiedStapledObsStepAndDegenerateBeds4D.fineStapledSchurQuadForm_le_mul_normSq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingTiedStapledObsStepAndDegenerateBeds4D.untied_sharpness_bounded_vs_wilson_divergent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingTiedStapledObsStepAndDegenerateBeds4D.couplingTied_staggered_gap_and_oneMode_bed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

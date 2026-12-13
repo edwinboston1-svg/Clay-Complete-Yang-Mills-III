@@ -1,0 +1,22 @@
+'Aperanton.StapledKernelIsCovariantUnderTheAxisPermutations4D.fwdTransPath_permLinkConfig' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelIsCovariantUnderTheAxisPermutations4D.stapledPathHolonomy_permLinkConfig' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelIsCovariantUnderTheAxisPermutations4D.stapledLinkAct_permLinkConfig' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelIsCovariantUnderTheAxisPermutations4D.stapledLinkKer_permLinkConfig' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelIsCovariantUnderTheAxisPermutations4D.stapledBlockKer_permLinkConfig' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelIsCovariantUnderTheAxisPermutations4D.ymExpect4D_weight_mul_stapledBlockKer_permLinkConfig' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledKernelIsCovariantUnderTheAxisPermutations4D.ymExpect4D_stapledBlockKer_permLinkConfig' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,8 @@
+import Aperanton.ClayCompleteWeldFromSummableTwoLoopStepsOfTheLastColdSchedule4D
+
+set_option autoImplicit false
+
+open Aperanton.ClayCompleteWeldFromSummableTwoLoopStepsOfTheLastColdSchedule4D
+
+#print axioms unboundedCold_and_transmutation_of_lastCold_summable_steps
+#print axioms clayComplete4D_of_lastCold_forward_twoLoop_summable_steps

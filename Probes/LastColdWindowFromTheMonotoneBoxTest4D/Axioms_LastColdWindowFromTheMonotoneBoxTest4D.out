@@ -1,0 +1,7 @@
+'Aperanton.LastColdWindowFromTheMonotoneBoxTest4D.abs_sub_le_of_monotoneOn_of_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LastColdWindowFromTheMonotoneBoxTest4D.clayComplete4D_of_lastCold_twoLadder_matching_monotone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

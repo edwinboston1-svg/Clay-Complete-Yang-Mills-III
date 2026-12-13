@@ -1,0 +1,22 @@
+import Aperanton.RegionalFourPointInnerSideStep4D
+
+open Aperanton.RegionalFourPointInnerSideStep4D
+
+#print axioms patchNonTree_of_mem
+#print axioms patchNonTree_of_notMem
+#print axioms continuous_patchNonTree_pair
+#print axioms continuous_extendTreeOne_field
+#print axioms regUnionIdxEquiv
+#print axioms regGlueOut
+#print axioms regGlueOut_of_mem
+#print axioms regGlueOut_of_notMem
+#print axioms continuous_regGlueOut_pair
+#print axioms patchNonTree_union_eq
+#print axioms integral_patchNonTree_union_eq
+#print axioms regTreeGaugeIntegral
+#print axioms regTreeGaugeCondExpect_eq_div
+#print axioms stepSetIntegral_regNonTree_eq_regTreeGaugeIntegral
+#print axioms continuous_regTreeGaugeIntegral
+#print axioms regTreeGaugeIntegral_union_eq
+#print axioms regTreeGaugeIntegral_fourPoint_innerSide
+#print axioms stepSetIntegral_fourPoint_regNonTree_of_treeGauge

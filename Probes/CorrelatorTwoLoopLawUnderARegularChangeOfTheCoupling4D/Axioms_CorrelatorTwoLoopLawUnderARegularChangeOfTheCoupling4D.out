@@ -1,0 +1,22 @@
+'Aperanton.CorrelatorTwoLoopLawUnderARegularChangeOfTheCoupling4D.tendsto_log_add_sub_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CorrelatorTwoLoopLawUnderARegularChangeOfTheCoupling4D.tendsto_logInv_nhdsGT_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CorrelatorTwoLoopLawUnderARegularChangeOfTheCoupling4D.log_shifted_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CorrelatorTwoLoopLawUnderARegularChangeOfTheCoupling4D.twoLoop_of_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CorrelatorTwoLoopLawUnderARegularChangeOfTheCoupling4D.tendsto_atTop_of_twoLoop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CorrelatorTwoLoopLawUnderARegularChangeOfTheCoupling4D.twoLoop_of_regular_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CorrelatorTwoLoopLawUnderARegularChangeOfTheCoupling4D.corrTwoLoopAsymptotic4D_of_regular_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

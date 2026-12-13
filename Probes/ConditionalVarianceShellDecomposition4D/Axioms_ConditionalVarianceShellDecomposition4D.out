@@ -1,0 +1,19 @@
+'Aperanton.ConditionalVarianceShellDecomposition4D.torusInfDist_le_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalVarianceShellDecomposition4D.ballCondExpect_eq_ymExpect4D_of_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalVarianceShellDecomposition4D.ballCondExpect_eq_ymExpect4D_of_side_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalVarianceShellDecomposition4D.ymExpect4D_sq_ballCondExpect_sub_const_eq_sum_increments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalVarianceShellDecomposition4D.ymExpect4D_sq_ballCondExpect_sub_mean_eq_sum_increments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalVarianceShellDecomposition4D.ymExpect4D_sq_annulusCondCentred_eq_weighted_shells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

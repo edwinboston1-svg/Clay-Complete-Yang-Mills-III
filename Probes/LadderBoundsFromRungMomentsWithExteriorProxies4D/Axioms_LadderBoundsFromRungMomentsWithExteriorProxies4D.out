@@ -1,0 +1,28 @@
+'Aperanton.LadderBoundsFromRungMomentsWithExteriorProxies4D.exp_half_add_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderBoundsFromRungMomentsWithExteriorProxies4D.iterTowerExpect4D_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderBoundsFromRungMomentsWithExteriorProxies4D.iterTowerExpect4D_exp_sub_proxies_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderBoundsFromRungMomentsWithExteriorProxies4D.iterTowerExpect4D_exp_le_half_of_proxies' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderBoundsFromRungMomentsWithExteriorProxies4D.iterTowerExpect4D_bump_mul_exp_pyramid_le_of_proxies' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderBoundsFromRungMomentsWithExteriorProxies4D.largeRadius_pyramid_bounds_of_rungProxies' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderBoundsFromRungMomentsWithExteriorProxies4D.rungProxiesUVWindow_of_rungTerms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderBoundsFromRungMomentsWithExteriorProxies4D.rungProxiesAlongReadSchedules_of_rungTerms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderBoundsFromRungMomentsWithExteriorProxies4D.clayComplete4D_of_rungProxies_and_named_statements' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

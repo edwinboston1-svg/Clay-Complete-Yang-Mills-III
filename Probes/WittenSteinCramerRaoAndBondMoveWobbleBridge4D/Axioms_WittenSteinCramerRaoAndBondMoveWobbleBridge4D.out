@@ -1,0 +1,19 @@
+'Aperanton.WittenSteinCramerRaoAndBondMoveWobbleBridge4D.witten_stein_multimode_gram_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WittenSteinCramerRaoAndBondMoveWobbleBridge4D.witten_stein_canonical_grad_cramer_rao_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WittenSteinCramerRaoAndBondMoveWobbleBridge4D.stepAll_const_eq_six_plane_words' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WittenSteinCramerRaoAndBondMoveWobbleBridge4D.exists_permPlane4D_from_plane01' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WittenSteinCramerRaoAndBondMoveWobbleBridge4D.planePartition4D_double_all_target_in_ccss_slot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WittenSteinCramerRaoAndBondMoveWobbleBridge4D.wobble_taylor_bridge_and_net_notch_rescue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

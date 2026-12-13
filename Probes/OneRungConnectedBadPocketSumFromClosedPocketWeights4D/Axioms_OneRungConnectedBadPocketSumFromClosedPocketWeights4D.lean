@@ -1,0 +1,11 @@
+import Aperanton.OneRungConnectedBadPocketSumFromClosedPocketWeights4D
+
+open Aperanton.OneRungConnectedBadPocketSumFromClosedPocketWeights4D
+
+#print axioms isStepConnected4D_insert
+#print axioms exists_closed_stepConnected_superset
+#print axioms measurableSet_closedBadPocketEvent
+#print axioms measurableSet_existsConnectedBadPocketSection
+#print axioms exists_closedBadPocket_of_connectedBadPocket
+#print axioms stepSetCondExpect_exists_connectedBadPocket_le
+#print axioms touchSplit_pocket_stepSetCondExpect_le_of_restFactor

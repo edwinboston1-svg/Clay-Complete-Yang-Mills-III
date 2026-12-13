@@ -1,0 +1,22 @@
+'Aperanton.CompactCeilingPinnedMismatchEquivUnboundedColdS24D.compactCeiling_of_softTailTopWindow_pinnedMismatch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompactCeilingPinnedMismatchEquivUnboundedColdS24D.unboundedCold_of_compactCeiling_softTailTopWindow_pinnedMismatch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompactCeilingPinnedMismatchEquivUnboundedColdS24D.compactCeiling_softTailTopWindow_pinnedMismatch_of_unboundedCold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompactCeilingPinnedMismatchEquivUnboundedColdS24D.unboundedCold_iff_compactCeiling_softTailTopWindow_pinnedMismatch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompactCeilingPinnedMismatchEquivUnboundedColdS24D.oneColdBox_S2_of_unboundedCold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompactCeilingPinnedMismatchEquivUnboundedColdS24D.oneColdBox_S2_of_compactCeiling_softTailTopWindow_pinnedMismatch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'probe_su2_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'probe_su3_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'probe_su2_uniform_gives_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

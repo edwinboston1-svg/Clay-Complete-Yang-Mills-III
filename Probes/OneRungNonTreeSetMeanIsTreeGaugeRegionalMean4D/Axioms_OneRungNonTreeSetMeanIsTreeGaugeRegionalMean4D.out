@@ -1,0 +1,37 @@
+'Aperanton.OneRungNonTreeSetMeanIsTreeGaugeRegionalMean4D.regNonTreeLinkSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungNonTreeSetMeanIsTreeGaugeRegionalMean4D.regNonTreeIdxEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungNonTreeSetMeanIsTreeGaugeRegionalMean4D.regOutProj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungNonTreeSetMeanIsTreeGaugeRegionalMean4D.regTreeGaugeInEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungNonTreeSetMeanIsTreeGaugeRegionalMean4D.regTreeGaugeInEquiv_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungNonTreeSetMeanIsTreeGaugeRegionalMean4D.measurePreserving_regTreeGaugeInEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungNonTreeSetMeanIsTreeGaugeRegionalMean4D.treeGaugeFixedNonTree_patchLinks_regNonTree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungNonTreeSetMeanIsTreeGaugeRegionalMean4D.integral_patchLinks_regNonTree_eq_treeGauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungNonTreeSetMeanIsTreeGaugeRegionalMean4D.regTreeGaugePartition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungNonTreeSetMeanIsTreeGaugeRegionalMean4D.regTreeGaugeCondExpect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungNonTreeSetMeanIsTreeGaugeRegionalMean4D.stepSetPartition_regNonTree_eq_treeGauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneRungNonTreeSetMeanIsTreeGaugeRegionalMean4D.stepSetCondExpect_regNonTree_eq_treeGauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

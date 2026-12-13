@@ -1,0 +1,43 @@
+'Aperanton.LatticeSymmetriesLeaveNoAnisotropyBelowDegreeFour4D.actHyperoctahedral4_inversion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeSymmetriesLeaveNoAnisotropyBelowDegreeFour4D.linPart_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeSymmetriesLeaveNoAnisotropyBelowDegreeFour4D.quadPart_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeSymmetriesLeaveNoAnisotropyBelowDegreeFour4D.cubPart_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeSymmetriesLeaveNoAnisotropyBelowDegreeFour4D.linPart_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeSymmetriesLeaveNoAnisotropyBelowDegreeFour4D.cubPart_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeSymmetriesLeaveNoAnisotropyBelowDegreeFour4D.linPart_add_cubPart_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeSymmetriesLeaveNoAnisotropyBelowDegreeFour4D.cubPart_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeSymmetriesLeaveNoAnisotropyBelowDegreeFour4D.linPart_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeSymmetriesLeaveNoAnisotropyBelowDegreeFour4D.quadPart_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeSymmetriesLeaveNoAnisotropyBelowDegreeFour4D.quadPart_eq_mul_normSq4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeSymmetriesLeaveNoAnisotropyBelowDegreeFour4D.taylor3_eq_of_hyperoctahedral_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeSymmetriesLeaveNoAnisotropyBelowDegreeFour4D.taylor3_orthogonal_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeSymmetriesLeaveNoAnisotropyBelowDegreeFour4D.quartic_anisotropy_at_degree_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

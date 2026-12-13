@@ -1,0 +1,6 @@
+import Aperanton.HessianKernelEntriesAtEveryCleanCoarseFieldHalvePerStride4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.HessianKernelEntriesAtEveryCleanCoarseFieldHalvePerStride4D.siteInfDist_le_of_mem_collar_collar
+#print axioms Aperanton.HessianKernelEntriesAtEveryCleanCoarseFieldHalvePerStride4D.hessKernelAt_abs_le_half_pow_of_strides

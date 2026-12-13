@@ -1,0 +1,4 @@
+'Aperanton.HessianKernelEntriesDecayAtTheOrderOfTheSharpness4D.hessKernel_abs_le_decay_orderOfSharpness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

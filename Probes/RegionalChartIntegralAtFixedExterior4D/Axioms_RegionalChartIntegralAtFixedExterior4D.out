@@ -1,0 +1,22 @@
+'Aperanton.RegionalChartIntegralAtFixedExterior4D.regChartSetIn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalChartIntegralAtFixedExterior4D.integral_regChartSetIn_eq_boxIterIntegral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalChartIntegralAtFixedExterior4D.mem_regNonTreeChartEvent4D_extendTreeOne_patchNonTree_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalChartIntegralAtFixedExterior4D.regTreeGauge_chartEvent_numerator_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalChartIntegralAtFixedExterior4D.regChartBoxWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalChartIntegralAtFixedExterior4D.regChartBoxWeight_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalChartIntegralAtFixedExterior4D.regTreeGaugeCondExpect_chartEvent_eq_boxWeight_mul_boxProbExpect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

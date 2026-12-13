@@ -1,0 +1,28 @@
+'Aperanton.CompactCrossoverColdCarryingAndAllCoverUNB4D.su2_unboundedCold_and_tendsto_of_coldTilts_above_241' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompactCrossoverColdCarryingAndAllCoverUNB4D.allSimple_unboundedCold_and_tendsto_of_coldTilts_above_dobrushin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompactCrossoverColdCarryingAndAllCoverUNB4D.uvEntrance_of_compactWindow_coldTilt_carry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompactCrossoverColdCarryingAndAllCoverUNB4D.uvEntrance_of_compact_bar75_or_localShift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompactCrossoverColdCarryingAndAllCoverUNB4D.uvTwoLoopEntranceThreshold_pos_and_anchor_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompactCrossoverColdCarryingAndAllCoverUNB4D.simplyConnected_twoStage_unboundedCold_hasymp_and_clayComplete4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompactCrossoverColdCarryingAndAllCoverUNB4D.su2_twoStage_241_unboundedCold_hasymp_and_clayComplete4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompactCrossoverColdCarryingAndAllCoverUNB4D.sun_su3_and_all20_universalCover_ground_vs_so3_foil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompactCrossoverColdCarryingAndAllCoverUNB4D.all20_universalCover_dobrushin_and_quotient_foil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

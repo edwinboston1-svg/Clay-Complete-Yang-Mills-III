@@ -1,0 +1,16 @@
+'Aperanton.KernelStiffnessUpperSideByMeanCurvatureOnABox4D.blockVariable_id_single_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelStiffnessUpperSideByMeanCurvatureOnABox4D.sum_single_zero_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelStiffnessUpperSideByMeanCurvatureOnABox4D.hasDerivAt_blockKernelPotential_firstCoord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelStiffnessUpperSideByMeanCurvatureOnABox4D.hasDerivAt_firstCoordFibreForce' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelStiffnessUpperSideByMeanCurvatureOnABox4D.firstCoord_kernel_stiffness_upper_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

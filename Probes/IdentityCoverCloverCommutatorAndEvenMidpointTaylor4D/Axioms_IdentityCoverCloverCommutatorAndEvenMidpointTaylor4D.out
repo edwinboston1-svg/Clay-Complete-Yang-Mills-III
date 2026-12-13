@@ -1,0 +1,55 @@
+'Aperanton.IdentityCoverCloverCommutatorAndEvenMidpointTaylor4D.linkMulRight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverCloverCommutatorAndEvenMidpointTaylor4D.linkMulRightDeltaAction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverCloverCommutatorAndEvenMidpointTaylor4D.ymExpect4D_linkMulRight_and_origin_cloverDefect_sd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverCloverCommutatorAndEvenMidpointTaylor4D.curvBilinear_frobInner_and_plaqStress_deficit_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverCloverCommutatorAndEvenMidpointTaylor4D.ward_symDiv_of_origin_stencil_moment_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverCloverCommutatorAndEvenMidpointTaylor4D.jetSupportLe5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverCloverCommutatorAndEvenMidpointTaylor4D.evenJetSupport024' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverCloverCommutatorAndEvenMidpointTaylor4D.evenJetSupport024_laws_and_sixthOrder_ope_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverCloverCommutatorAndEvenMidpointTaylor4D.torusL1Dist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverCloverCommutatorAndEvenMidpointTaylor4D.gball_cellLip_of_torusL1Dist_physGrad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverCloverCommutatorAndEvenMidpointTaylor4D.smallField_evenBox_plaqDeficit_and_stress_secondMoment_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverCloverCommutatorAndEvenMidpointTaylor4D.uvAnnulusRadius_eventually_ge_rung_and_combesThomas_weibull' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverCloverCommutatorAndEvenMidpointTaylor4D.Layer3BIdentityCoverCloverAndEvenJetKernelHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverCloverCommutatorAndEvenMidpointTaylor4D.Layer3BIdentityCoverCloverAndEvenJetKernelAtLatticeLimitHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverCloverCommutatorAndEvenMidpointTaylor4D.anomalyAndOPEKernel_of_cloverAndEvenJet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverCloverCommutatorAndEvenMidpointTaylor4D.cloverAndEvenJetAtLatticeLimit_imp_anomalyAndOPEKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverCloverCommutatorAndEvenMidpointTaylor4D.spanningCutSet_clayComplete4D_of_simplyConnected_cloverAndEvenJet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverCloverCommutatorAndEvenMidpointTaylor4D.su2_and_su3_clover_evenJet_and_secondMoment_concrete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

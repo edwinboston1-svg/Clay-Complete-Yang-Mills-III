@@ -1,0 +1,34 @@
+'Aperanton.SchurMarginalStrongMidpointConvexityAndCoarseBlockSubGaussian4D.continuous_boxIterIntegral_parameter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SchurMarginalStrongMidpointConvexityAndCoarseBlockSubGaussian4D.boxIterIntegral_pos_of_continuous_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SchurMarginalStrongMidpointConvexityAndCoarseBlockSubGaussian4D.boxIterIntegral_const_mul_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SchurMarginalStrongMidpointConvexityAndCoarseBlockSubGaussian4D.neg_log_boxIterIntegral_midpoint_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SchurMarginalStrongMidpointConvexityAndCoarseBlockSubGaussian4D.exp_neg_boxMarginalNegLog' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SchurMarginalStrongMidpointConvexityAndCoarseBlockSubGaussian4D.boxMarginalNegLog_midpoint_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SchurMarginalStrongMidpointConvexityAndCoarseBlockSubGaussian4D.boxMarginalNegLog_strong_midpoint_convex_of_joint_schur' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SchurMarginalStrongMidpointConvexityAndCoarseBlockSubGaussian4D.continuous_boxMarginalNegLog' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SchurMarginalStrongMidpointConvexityAndCoarseBlockSubGaussian4D.coarseBlock_subgaussian_mgf_of_joint_midpoint_convex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SchurMarginalStrongMidpointConvexityAndCoarseBlockSubGaussian4D.gaussianTwoBlock_joint_midpoint_parallelSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SchurMarginalStrongMidpointConvexityAndCoarseBlockSubGaussian4D.gaussianTwoBlock_coarse_subgaussian_parallelSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,11 @@
+import Aperanton.FinishLineFromRungTermsOfThePyramid4D
+
+open Aperanton.FinishLineFromRungTermsOfThePyramid4D
+
+#print axioms strict_rung_relations_pin_base_radius
+#print axioms no_strict_ladder_of_capped_base_radius
+#print axioms exists_ladder_shape_at_every_radius
+#print axioms RungTermsUVWindowHyp
+#print axioms largeRadius_pyramid_bounds_of_rungTerms
+#print axioms RungTermsAlongReadSchedulesHyp
+#print axioms clayComplete4D_of_rungTerms_and_named_statements

@@ -1,0 +1,65 @@
+'Aperanton.SinglePlaqQuarticVarAndInterpolatedBadTailDischarge4D.ymExpect4D_var_le_sq_expect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SinglePlaqQuarticVarAndInterpolatedBadTailDischarge4D.singlePlaqQuarticDefect_scale_and_global_sq_deficit_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SinglePlaqQuarticVarAndInterpolatedBadTailDischarge4D.plaqQuarticDefectVar_evenBox_logPow_div_betaPow4_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SinglePlaqQuarticVarAndInterpolatedBadTailDischarge4D.plaqQuarticDefectVar_tendsto_zero_evenBox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SinglePlaqQuarticVarAndInterpolatedBadTailDischarge4D.duhamelBridgeCeiling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SinglePlaqQuarticVarAndInterpolatedBadTailDischarge4D.spqvCutRadius' depends on axioms: [propext]
+'Aperanton.SinglePlaqQuarticVarAndInterpolatedBadTailDischarge4D.duhamelBridgePlaq_symm_ceiling_and_multiPlaq_evenBox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SinglePlaqQuarticVarAndInterpolatedBadTailDischarge4D.duhamelBridgePlaq_sheetTamed_peierls_badEvent_evenBox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SinglePlaqQuarticVarAndInterpolatedBadTailDischarge4D.duhamelBridgePlaq_pureRep_compactSub_and_spin8_tOne_degeneracy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SinglePlaqQuarticVarAndInterpolatedBadTailDischarge4D.shiftedSpanningCutSet_collar_split_of_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SinglePlaqQuarticVarAndInterpolatedBadTailDischarge4D.cubeQuarticSupBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SinglePlaqQuarticVarAndInterpolatedBadTailDischarge4D.separated_cubeQuarticDefect_expect_collar_and_peierls_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SinglePlaqQuarticVarAndInterpolatedBadTailDischarge4D.CollarOnlyBridgeIIHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SinglePlaqQuarticVarAndInterpolatedBadTailDischarge4D.hlayer3A_transfer_of_collarOnlyBridgeII' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SinglePlaqQuarticVarAndInterpolatedBadTailDischarge4D.spanningCutSet_fourLayer_clayComplete4D_of_collarOnlyBridgeII' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SinglePlaqQuarticVarAndInterpolatedBadTailDischarge4D.centralCover_clusterFree_clayComplete4D_of_collarOnlyBridgeII' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SinglePlaqQuarticVarAndInterpolatedBadTailDischarge4D.PureSpin4kCollarOnlyHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SinglePlaqQuarticVarAndInterpolatedBadTailDischarge4D.hlayer3A_transfer_of_pureSpin4kCollarOnly' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SinglePlaqQuarticVarAndInterpolatedBadTailDischarge4D.all20_collarOnly_layer3A_master_weld' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SinglePlaqQuarticVarAndInterpolatedBadTailDischarge4D.su3_spqv_quarticVar_and_badTail_unconditional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SinglePlaqQuarticVarAndInterpolatedBadTailDischarge4D.spin8_collarOnly_and_tOne_sharpness_weld' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SinglePlaqQuarticVarAndInterpolatedBadTailDischarge4D.su2_so3_collarOnly_and_clayComplete4D_weld' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

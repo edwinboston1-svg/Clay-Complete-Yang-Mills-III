@@ -1,0 +1,28 @@
+'Aperanton.LipschitzSquareExponentialMomentUnderMidpointConvexDensity4D.sq_tilt_le_of_lipschitz' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LipschitzSquareExponentialMomentUnderMidpointConvexDensity4D.le_of_sq_le_sq_of_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LipschitzSquareExponentialMomentUnderMidpointConvexDensity4D.boxProbExpect_exp_sq_mul_exp_neg_sq_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LipschitzSquareExponentialMomentUnderMidpointConvexDensity4D.boxProbExpect_exp_sq_le_exp_mul_secondMoment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LipschitzSquareExponentialMomentUnderMidpointConvexDensity4D.boxProbExpect_exp_sq_le_exp_two_mul_secondMoment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LipschitzSquareExponentialMomentUnderMidpointConvexDensity4D.boxProbExpect_exp_centered_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LipschitzSquareExponentialMomentUnderMidpointConvexDensity4D.boxProbExpect_exp_abs_sq_sub_secondMoment_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LipschitzSquareExponentialMomentUnderMidpointConvexDensity4D.condMeanV_succ_exp_centered_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LipschitzSquareExponentialMomentUnderMidpointConvexDensity4D.condMeanV_succ_exp_abs_sq_sub_secondMoment_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

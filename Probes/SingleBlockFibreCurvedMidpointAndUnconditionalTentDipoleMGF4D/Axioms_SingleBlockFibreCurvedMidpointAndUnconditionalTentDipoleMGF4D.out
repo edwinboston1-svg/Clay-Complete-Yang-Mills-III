@@ -1,0 +1,22 @@
+'Aperanton.SingleBlockFibreCurvedMidpointAndUnconditionalTentDipoleMGF4D.kappaBlockFibre_pos_and_zero_a_foil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SingleBlockFibreCurvedMidpointAndUnconditionalTentDipoleMGF4D.curvedBlockFibre_eq_boltzmann_haar_and_midpoint_strong_convex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SingleBlockFibreCurvedMidpointAndUnconditionalTentDipoleMGF4D.curvedBlockFibrePlaqDipole_lipschitz_l2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SingleBlockFibreCurvedMidpointAndUnconditionalTentDipoleMGF4D.curvedBlockFibre_plaqDipole_unconditional_subgaussian_mgf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SingleBlockFibreCurvedMidpointAndUnconditionalTentDipoleMGF4D.boxProbExpect_exp_sq_le_two_of_linear_subGaussian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SingleBlockFibreCurvedMidpointAndUnconditionalTentDipoleMGF4D.torusRmsTentPlaqProfile_sum_sq_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SingleBlockFibreCurvedMidpointAndUnconditionalTentDipoleMGF4D.curvedBlockFibre_tentProfile_allRadius_mgf_and_quad_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

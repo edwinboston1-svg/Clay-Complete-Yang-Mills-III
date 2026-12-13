@@ -1,0 +1,43 @@
+'Aperanton.MultiscaleIteratedStapledTowerAndChartSubGaussianComposition4D.iterTowerKerProd_zero_aSeq_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleIteratedStapledTowerAndChartSubGaussianComposition4D.iterTowerExpect4D_zero_eq_ymExpect4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleIteratedStapledTowerAndChartSubGaussianComposition4D.iterTowerBoltzmann4D_partition_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleIteratedStapledTowerAndChartSubGaussianComposition4D.iterTowerExpect4D_indicator_topConfig_eq_ymExpect4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleIteratedStapledTowerAndChartSubGaussianComposition4D.towerLevelWeight_zero_eq_iterStapledBoltzmann4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleIteratedStapledTowerAndChartSubGaussianComposition4D.stepStapledWeight_carrierOnto_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleIteratedStapledTowerAndChartSubGaussianComposition4D.iterStapledBoltzmann4D_carrierOnto_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleIteratedStapledTowerAndChartSubGaussianComposition4D.towerLevelWeight_carrierOnto_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleIteratedStapledTowerAndChartSubGaussianComposition4D.effStapledChartNegLogDensity_wilson_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleIteratedStapledTowerAndChartSubGaussianComposition4D.weightCondFluctExpect_chartEvent_eq_boxProbExpect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleIteratedStapledTowerAndChartSubGaussianComposition4D.iterTowerExpect4D_adapted_subgaussian_mgf_composition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleIteratedStapledTowerAndChartSubGaussianComposition4D.ymExpect4D_multiscale_chart_largeField_mgf_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleIteratedStapledTowerAndChartSubGaussianComposition4D.dyadic_physical_tent_variance_sum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleIteratedStapledTowerAndChartSubGaussianComposition4D.ymExpect4D_oneStep_toron_tent_small_large_mgf_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

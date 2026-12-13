@@ -1,0 +1,71 @@
+'Aperanton.HessianKernelOfTheIntegratedSliceOnProfilesOfOneDirection4D.softFibreMean_finset_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianKernelOfTheIntegratedSliceOnProfilesOfOneDirection4D.softFibreMean_const_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianKernelOfTheIntegratedSliceOnProfilesOfOneDirection4D.softFibreMean_forceSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianKernelOfTheIntegratedSliceOnProfilesOfOneDirection4D.softFibreMean_mul_forceSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianKernelOfTheIntegratedSliceOnProfilesOfOneDirection4D.forceSum_linkDelta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianKernelOfTheIntegratedSliceOnProfilesOfOneDirection4D.forceSum_mul_linkDelta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianKernelOfTheIntegratedSliceOnProfilesOfOneDirection4D.hessForm_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianKernelOfTheIntegratedSliceOnProfilesOfOneDirection4D.hessForm_linkDelta_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianKernelOfTheIntegratedSliceOnProfilesOfOneDirection4D.hessForm_eq_sum_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianKernelOfTheIntegratedSliceOnProfilesOfOneDirection4D.hessForm_eq_sum_hessKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianKernelOfTheIntegratedSliceOnProfilesOfOneDirection4D.hessKernel_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianKernelOfTheIntegratedSliceOnProfilesOfOneDirection4D.hessKernel_gaugeNull' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianKernelOfTheIntegratedSliceOnProfilesOfOneDirection4D.stapledLinkAct_shiftConfig' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianKernelOfTheIntegratedSliceOnProfilesOfOneDirection4D.shiftConfig_const_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianKernelOfTheIntegratedSliceOnProfilesOfOneDirection4D.softFibreMean_unit_shiftConfig' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianKernelOfTheIntegratedSliceOnProfilesOfOneDirection4D.hessKernel_translation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianKernelOfTheIntegratedSliceOnProfilesOfOneDirection4D.hessForm_profileField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianKernelOfTheIntegratedSliceOnProfilesOfOneDirection4D.hessForm_profileField_eq_total_sub_half_increments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianKernelOfTheIntegratedSliceOnProfilesOfOneDirection4D.abs_hessKernel_total_mul_circleSecondMoment_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianKernelOfTheIntegratedSliceOnProfilesOfOneDirection4D.hasDerivAt_ray_force_mean_profileField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianKernelOfTheIntegratedSliceOnProfilesOfOneDirection4D.hessForm_profileField_simpleGroup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'probe_linkDelta_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'probe_linkDelta_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'probe_profileField_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'probe_profileField_other' depends on axioms: [propext, Classical.choice, Quot.sound]
+'probe_hessForm_const_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'probe_simpleGroup_hessKernel_gaugeNull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'probe_simpleGroup_total_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

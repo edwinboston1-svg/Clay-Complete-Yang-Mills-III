@@ -1,0 +1,10 @@
+import Aperanton.ZeroFreeStripFourthPowerAndNonColdZeroAccumulation4D
+
+open Aperanton.ZeroFreeStripFourthPowerAndNonColdZeroAccumulation4D
+
+#print axioms re_wilsonPartition4DComplex_pos
+#print axioms trivialZeroFreeLogPair
+#print axioms swapDefect4D_twoConstants_fourthPower_radius
+#print axioms exists_cold_side_of_cold_anchor_and_frequent_zeroFree_discs
+#print axioms finite_zeroFree_sides_of_noncold
+#print axioms finite_zeroFree_sides_at_first_noncold

@@ -1,0 +1,31 @@
+'Aperanton.AlgebraicCollarContinuumSO4MasterAndQuantifiedGapWeld4D.so4AndUVFloorReduced_of_algebraicCollarMaster' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlgebraicCollarContinuumSO4MasterAndQuantifiedGapWeld4D.specSO4Reduced_of_algebraicCollarMaster' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlgebraicCollarContinuumSO4MasterAndQuantifiedGapWeld4D.latticeLimitTarget_of_algebraicCollarAtLatticeLimit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlgebraicCollarContinuumSO4MasterAndQuantifiedGapWeld4D.clayCompleteCorrelator_of_unboundedCold_farGeometry_twoLoop_and_algebraicCollar_layer3B' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlgebraicCollarContinuumSO4MasterAndQuantifiedGapWeld4D.clayCompleteCorrelator_of_traceShift_farGeometry_twoLoop_and_algebraicCollar_layer3B' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlgebraicCollarContinuumSO4MasterAndQuantifiedGapWeld4D.clayCompleteCorrelator_of_defectStep_farGeometry_twoLoop_and_algebraicCollar_layer3B' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlgebraicCollarContinuumSO4MasterAndQuantifiedGapWeld4D.algebraic_inv_pow4_satisfies_weibull_moments_not_exp_mCT' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlgebraicCollarContinuumSO4MasterAndQuantifiedGapWeld4D.log_20_div_17_certified_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlgebraicCollarContinuumSO4MasterAndQuantifiedGapWeld4D.massGap_over_transmutedLambdaYM_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlgebraicCollarContinuumSO4MasterAndQuantifiedGapWeld4D.su2_oneLoopBetaSlope_and_massGap_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

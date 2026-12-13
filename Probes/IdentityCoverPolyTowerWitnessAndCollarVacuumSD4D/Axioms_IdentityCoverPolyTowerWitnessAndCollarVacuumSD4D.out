@@ -1,0 +1,101 @@
+'Aperanton.IdentityCoverPolyTowerWitnessAndCollarVacuumSD4D.instNeZeroTwoLoopTorusSide' depends on axioms: [propext]
+'Aperanton.IdentityCoverPolyTowerWitnessAndCollarVacuumSD4D.centeredSublistMix_abs_prod_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverPolyTowerWitnessAndCollarVacuumSD4D.centeredSublistMix_abs_sum_le_two_mul_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverPolyTowerWitnessAndCollarVacuumSD4D.oneLoopPosNorm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverPolyTowerWitnessAndCollarVacuumSD4D.oneLoopPosNorm_laws' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverPolyTowerWitnessAndCollarVacuumSD4D.polyPerturbBaseTower4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverPolyTowerWitnessAndCollarVacuumSD4D.polyPerturbRenormTower4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverPolyTowerWitnessAndCollarVacuumSD4D.twoLoopCubeField4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverPolyTowerWitnessAndCollarVacuumSD4D.polyPerturbRenormTower4D_laws_and_subExp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverPolyTowerWitnessAndCollarVacuumSD4D.polyCap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverPolyTowerWitnessAndCollarVacuumSD4D.polyCap_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverPolyTowerWitnessAndCollarVacuumSD4D.polyClampedRenormTower4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverPolyTowerWitnessAndCollarVacuumSD4D.polyClampedRenormTower4D_isPoly_unconditional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverPolyTowerWitnessAndCollarVacuumSD4D.ballCondGibbsMeasure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverPolyTowerWitnessAndCollarVacuumSD4D.ballCondExpect_eq_integral_gibbs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverPolyTowerWitnessAndCollarVacuumSD4D.ballLinkMul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverPolyTowerWitnessAndCollarVacuumSD4D.ballCondExpect_linkVar_schwingerDyson_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverPolyTowerWitnessAndCollarVacuumSD4D.deepInterior_staple_in_ball_and_vacuumSD_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverPolyTowerWitnessAndCollarVacuumSD4D.annulusCollarDiff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverPolyTowerWitnessAndCollarVacuumSD4D.annulusCondCentred_eq_collarDiff_add_coldVacuum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverPolyTowerWitnessAndCollarVacuumSD4D.ballCondExpect_sub_coldVacuum_le_sum_collarCov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverPolyTowerWitnessAndCollarVacuumSD4D.idcRawField_local_at_switchLevel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverPolyTowerWitnessAndCollarVacuumSD4D.polyClampedCenteredTower4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverPolyTowerWitnessAndCollarVacuumSD4D.idcCentredScaledObs4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverPolyTowerWitnessAndCollarVacuumSD4D.mcSysChannelState' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverPolyTowerWitnessAndCollarVacuumSD4D.mcSysVacuum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverPolyTowerWitnessAndCollarVacuumSD4D.mcSysState' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverPolyTowerWitnessAndCollarVacuumSD4D.opeIdentityTerm4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverPolyTowerWitnessAndCollarVacuumSD4D.Layer3BIdentityCoverPolyTowerReducedHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverPolyTowerWitnessAndCollarVacuumSD4D.Layer3BIdentityCoverPolyTowerReducedAtLatticeLimitHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverPolyTowerWitnessAndCollarVacuumSD4D.minimalCore_of_polyTowerReduced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverPolyTowerWitnessAndCollarVacuumSD4D.minimalCoreAtLatticeLimit_of_polyTowerReduced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverPolyTowerWitnessAndCollarVacuumSD4D.spanningCutSet_clayComplete4D_of_simplyConnected_polyTowerReduced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IdentityCoverPolyTowerWitnessAndCollarVacuumSD4D.su2_and_su3_polyPerturb_and_collarVacuum_concrete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

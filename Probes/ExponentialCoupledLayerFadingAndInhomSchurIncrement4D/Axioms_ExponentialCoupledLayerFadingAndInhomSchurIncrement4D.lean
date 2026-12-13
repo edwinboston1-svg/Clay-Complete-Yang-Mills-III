@@ -1,0 +1,37 @@
+import Aperanton.ExponentialCoupledLayerFadingAndInhomSchurIncrement4D
+
+open scoped BigOperators
+open Aperanton Aperanton.ClayYangMillsDefs Aperanton.LatticeGaugeModel4D
+open Aperanton.OneLoopBackgroundDetShift4D Aperanton.SharpNonTreeCombesThomas4D
+open Aperanton.CovariantStapledBlockGauge4D Aperanton.CovariantSoftBlockStep4D
+open Aperanton.UVMultiscalePolymerDescent4D
+open Aperanton.BoxIterIntegralReindexSplitAndFlatLayeredMarginal4D
+open Aperanton.GaugeFormSchurComplementAndTrilinearCochainBlockStep4D
+open Aperanton.MultiscaleSchurFormRecursionAndCurvedTrilinearStageStep4D
+open Aperanton.InhomogeneousPlaquetteDialBlockSchurAndSixteenthTiltShare4D
+open Aperanton.ExponentialCoupledLayerFadingAndInhomSchurIncrement4D
+
+#print axioms flatLayerProj
+#print axioms flatLayerSet
+#print axioms ExpLayerCrossLipOn
+#print axioms ExpLayerForceLipOn
+#print axioms flatRangeSplitEquiv
+#print axioms outerBlockMarginalNegLog
+#print axioms expLayerForce_block_lip_le
+#print axioms expLayerCross_block_mixed_le
+#print axioms outerBlockMarginal_midConvex_and_expLayerCross
+#print axioms boxProbExpect_param_total_variance
+#print axioms twoBlock_nonMarkov_variance_step
+#print axioms expLayerMacroStep
+#print axioms expLayerMacroStep_pos
+#print axioms macroBlock_expLayerForce_halving
+#print axioms expCoupledFlatBox_twoExteriors_lipschitzPickup_fading
+#print axioms integratedFineSlice_coarse_expLayerCross
+#print axioms DescendTraj4D
+#print axioms trajTopField4D
+#print axioms trajLevelField4D
+#print axioms trajCouplerCost4D
+#print axioms descendBlockSchurForm4D_eq_ciInf_traj
+#print axioms inhomBlockSchurForm4D_concave
+#print axioms inhomBlockSchurForm4D_increment_twoSided_envelope
+#print axioms inhomBlockSchurForm4D_increment_of_localCurl_le

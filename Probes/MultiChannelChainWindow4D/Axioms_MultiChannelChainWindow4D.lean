@@ -1,0 +1,13 @@
+import Aperanton.MultiChannelChainWindow4D
+
+#print axioms Aperanton.MultiChannelChainWindow4D.reflLinkConfig0_gaugeTransform4D
+#print axioms Aperanton.MultiChannelChainWindow4D.cellRefl0SymPartner_gauge
+#print axioms Aperanton.MultiChannelChainWindow4D.cellRefl0SymPartner_cellRefl0
+#print axioms Aperanton.MultiChannelChainWindow4D.cellRefl0SymPartner_local
+#print axioms Aperanton.MultiChannelChainWindow4D.cellRefl0SymPartner_shift0
+#print axioms Aperanton.MultiChannelChainWindow4D.abs_cellRefl0SymPartner_le
+#print axioms Aperanton.MultiChannelChainWindow4D.continuous_cellRefl0SymPartner
+#print axioms Aperanton.MultiChannelChainWindow4D.abs_mcChainPoly_le
+#print axioms Aperanton.MultiChannelChainWindow4D.mcChainPoly_gauge
+#print axioms Aperanton.MultiChannelChainWindow4D.mcChainPoly_reads_slab
+#print axioms Aperanton.MultiChannelChainWindow4D.mc_rung

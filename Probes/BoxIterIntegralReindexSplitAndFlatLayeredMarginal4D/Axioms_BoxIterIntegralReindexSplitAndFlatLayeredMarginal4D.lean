@@ -1,0 +1,15 @@
+import Aperanton.BoxIterIntegralReindexSplitAndFlatLayeredMarginal4D
+
+open Aperanton.BoxIterIntegralReindexSplitAndFlatLayeredMarginal4D
+
+#print axioms setIntegral_boxSetOn_reindex
+#print axioms setIntegral_boxSetOn_sum
+#print axioms boxIterIntegral_reindex
+#print axioms boxProbExpect_reindex
+#print axioms boxFreeEnergy_reindex
+#print axioms boxIterIntegral_const_mul'
+#print axioms boxIterIntegral_append_split
+#print axioms continuous_layeredExteriorV
+#print axioms continuous_flatLayeredDensity
+#print axioms boxIterIntegral_flatLayered_eq
+#print axioms boxProbExpect_flatLayered_head_eq

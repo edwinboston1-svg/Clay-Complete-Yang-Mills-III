@@ -1,0 +1,11 @@
+import Aperanton.RegionalChartIntegralAtFixedExterior4D
+
+open Aperanton.RegionalChartIntegralAtFixedExterior4D
+
+#print axioms regChartSetIn
+#print axioms integral_regChartSetIn_eq_boxIterIntegral
+#print axioms mem_regNonTreeChartEvent4D_extendTreeOne_patchNonTree_iff
+#print axioms regTreeGauge_chartEvent_numerator_eq
+#print axioms regChartBoxWeight
+#print axioms regChartBoxWeight_eq
+#print axioms regTreeGaugeCondExpect_chartEvent_eq_boxWeight_mul_boxProbExpect

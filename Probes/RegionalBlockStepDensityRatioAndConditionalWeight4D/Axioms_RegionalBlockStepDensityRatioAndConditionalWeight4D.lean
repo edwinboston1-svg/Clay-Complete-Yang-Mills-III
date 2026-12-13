@@ -1,0 +1,9 @@
+import Aperanton.RegionalBlockStepDensityRatioAndConditionalWeight4D
+
+open Aperanton.RegionalBlockStepDensityRatioAndConditionalWeight4D
+
+#print axioms regCollarPlaquettes
+#print axioms plaquetteHolonomy4D_congr_off_region
+#print axioms stapledLinkKer_congr_off_region
+#print axioms regional_blockStepDensity_le
+#print axioms regional_stepSetCondExpect_indicator_le

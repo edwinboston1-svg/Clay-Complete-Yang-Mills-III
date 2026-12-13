@@ -1,0 +1,10 @@
+import Aperanton.StapledKernelBracketToSecondOrderUnderTheTransportedMove4D
+
+open Aperanton.StapledKernelBracketToSecondOrderUnderTheTransportedMove4D
+
+#print axioms exp_le_cosh_add_sinh_div_mul
+#print axioms integral_mul_exp_pair_le
+#print axioms stapledLinkKer_bracket_le
+#print axioms stapledBlockKer_bracket_le
+#print axioms stapledLinkAct_transMove_pair_abs_le
+#print axioms stapled_integratedSlice_secondDifference_le_wilson_add_secondOrder

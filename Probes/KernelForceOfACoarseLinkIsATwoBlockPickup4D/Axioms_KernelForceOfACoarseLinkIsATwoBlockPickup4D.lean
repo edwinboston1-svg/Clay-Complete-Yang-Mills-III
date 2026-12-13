@@ -1,0 +1,87 @@
+import Aperanton.KernelForceOfACoarseLinkIsATwoBlockPickup4D
+
+set_option autoImplicit false
+
+open Filter Set Topology MeasureTheory Finset
+open scoped BigOperators
+open Aperanton Aperanton.ClayYangMillsDefs Aperanton.LatticeGaugeModel4D Aperanton.Peristrophe
+open Aperanton.CompactSimpleGaugeData4D Aperanton.SimpleLieMatrixReduction4D
+open Aperanton.SimpleLieKillingCasimir4D Aperanton.LieExpHaarJacobian4D
+open Aperanton.CarrierSmallBallRate4D
+open Aperanton.CovariantSoftBlockStep4D Aperanton.CovariantStapledBlockGauge4D
+open Aperanton.PrekopaLeindlerAndHaarJacobianLogConcavity4D
+open Aperanton.MidpointConvexFibreSharpVarianceAndMeanResponse4D
+open Aperanton.BoxIterIntegralProductMeasureBridge4D
+open Aperanton.BoxIterIntegralReindexSplitAndFlatLayeredMarginal4D
+open Aperanton.LayerChainConditionalMeanGlobalSlope4D
+open Aperanton.SharpNonTreeCombesThomas4D
+open Aperanton.SingleBlockFibreCurvedMidpointAndUnconditionalTentDipoleMGF4D
+open Aperanton.SingleBlockStepChartConditionalLawAndZeroSharpnessBed4D
+open Aperanton.CanonicalCoarseChartCoverAndPeierlsWireLargeFieldMGF4D
+open Aperanton.LocalBlockRegionCondChartConvexityAndTrajPyramidBridge4D
+open Aperanton.ConcentricAnnulusMarkovShellDecompositionAndCrossLipschitz4D
+open Aperanton.ConcentricAnnulusCleanCollarCrossLipschitzAndCondFluctWeld4D
+open Aperanton.ConcentricBallLipschitzPickupTwoExteriorsMeanResponse4D
+open Aperanton.FinestSliceConditionalMeanIsOneRungMean4D
+open Aperanton.PyramidFinestSliceIntegratedWeight4D
+open Aperanton.OneRungNonTreeSetMeanIsTreeGaugeRegionalMean4D
+open Aperanton.AnnularFreeEnergyMixedDiffAndOneRungFourPointRatio4D
+open Aperanton.ClassTowerCentredReductionAndRoughGroupRules4D
+open Aperanton.OneRungNestedSetsClassTower4D
+open Aperanton.OuterShellCondMeanExponentialMomentAndCoarseFieldResponse4D
+open Aperanton.NestedBallAnnulusOneRungContractionAndCoarseLocalMean4D
+open Aperanton.FatCentreCoalescingAndRecursiveRoughTailContraction4D
+open Aperanton.BadCellSetPeierlsBoundAtReferencePatch4D
+open Aperanton.CanonicalReferencePatchCostAndFlatCollarPeierlsBound4D
+open Aperanton.ConnectedBadPocketPolymerSumAndSeparatingShellCutSet4D
+open Aperanton.OneRungConnectedBadPocketSumFromClosedPocketWeights4D
+open Aperanton.GroupCutoffOneOnGoodCollarAndStrideGroupsJointRoughWeight4D
+open Aperanton.OneRungTwoExteriorsClosedFormAtFlatRing4D
+open Aperanton.OneRungReferencePickupCoarseGaugeInvarianceAndLocality4D
+open Aperanton.OneRungWideSliceMeanNearReferencePickupWithRingWeight4D
+open Aperanton.PuncturedAnnulusShellRuleAndLatticeFineSliceRungStep4D
+open Aperanton.OneRungRefPickupCoarseChartLipschitzAndPyramidIteration4D
+open Aperanton.NonTreeTouchSplitPerLinkEquipartitionAndPuncturedPocket4D
+open Aperanton.OneRungConnectedBadPocketBoundFromPocketsOfOneSize4D
+open Aperanton.UVCurvedFibreAndCoarseCumulant4D
+open Aperanton.RegionBlockShellFlatReindexAndUVWindowOnlyClayWeld4D
+open Aperanton.ToronSmallPlaquetteCurvedStapledMidpointAndYmDipoleMGF4D
+open Aperanton.OneRungFourPointRatioEnlargement4D
+open Aperanton.RegionalBlockStepDensityRatioAndConditionalWeight4D
+open Aperanton.JointBadCellsConditionalWeightAtFlatRing4D
+open Aperanton.KoteckyPreissSymanzikDress4D
+open Aperanton.ExteriorMeanJensenOntoAnyLadderLinkSet4D
+open Aperanton.CoarseFieldQuadraticResponseAndPyramidRungAssembly4D
+open Aperanton.PuncturedFreeHoleChartEquipartitionAndFading4D
+open Aperanton.OneRungPocketWeightAtFixedCoarseFieldByRegionInduction4D
+
+open Aperanton.KillingBasisForceIdentity4D
+open Aperanton.KernelForceOfACoarseLinkIsATwoBlockPickup4D
+
+/- KNOWN ANSWER. At one and the same fine field the bound of the link action reads 0. -/
+theorem probe_same_field {G : Type*} [Group G] [TopologicalSpace G]
+    [IsTopologicalGroup G] [CompactSpace G] [T2Space G] [SecondCountableTopology G]
+    [MeasurableSpace G] [BorelSpace G] (L : IsCompactConnectedSimpleLieGroup G)
+    {Nf Nc : Fin 4 → ℕ} (A : Matrix (Fin L.repDim) (Fin L.repDim) ℂ) (a : ℝ)
+    (U : Link4D Nf → carrierRange L) (ℓ : Link4D Nc) :
+    |stapledLinkAct (trPair L A) a U ℓ 1 - stapledLinkAct (trPair L A) a U ℓ 1| ≤
+      |a| * (frobNorm A * (10 * 0)) :=
+  abs_stapledLinkAct_trPair_sub_le L A a U U (le_refl 0)
+    (fun e ↦ by rw [sub_self, frobNorm_zero]) ℓ
+
+#print axioms chartField_link_frobNorm_sub_le
+#print axioms frobNorm_unitary_mul
+#print axioms frobNorm_mul_unitary
+#print axioms frobNorm_range_mul_sub_le
+#print axioms frobNorm_range_inv_sub_inv
+#print axioms frobNorm_condStepHol_sub_le
+#print axioms frobNorm_fwdTransPath_sub_le
+#print axioms frobNorm_longTwoStep_sub_le
+#print axioms frobNorm_stapledPathHolonomy_sub_le
+#print axioms abs_trPair_sub_le
+#print axioms abs_stapledLinkAct_trPair_sub_le
+#print axioms kernelForce_fatCore_chart_lipschitz
+#print axioms stapledLinkAct_congr_of_twoBlocks
+#print axioms stapledLinkAct_carrierOnto_gauge
+#print axioms kernelForce_cov_decay_all_outsides
+#print axioms probe_same_field

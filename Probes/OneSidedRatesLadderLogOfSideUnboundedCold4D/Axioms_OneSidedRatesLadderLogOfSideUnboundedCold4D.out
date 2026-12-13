@@ -1,0 +1,13 @@
+'Aperanton.OneSidedRatesLadderLogOfSideUnboundedCold4D.cold_of_oneSided_rates_ladder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneSidedRatesLadderLogOfSideUnboundedCold4D.unboundedCold_of_oneSided_rates_ladder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneSidedRatesLadderLogOfSideUnboundedCold4D.tendsto_harmonicSchedule' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneSidedRatesLadderLogOfSideUnboundedCold4D.unboundedCold_of_oneSided_rates_ladder_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

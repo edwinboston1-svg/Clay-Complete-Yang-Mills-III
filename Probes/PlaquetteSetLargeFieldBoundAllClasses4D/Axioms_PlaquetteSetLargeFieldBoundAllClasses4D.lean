@@ -1,0 +1,9 @@
+import Aperanton.PlaquetteSetLargeFieldBoundAllClasses4D
+
+open Aperanton.PlaquetteSetLargeFieldBoundAllClasses4D
+
+#print axioms planePerm_spec
+#print axioms card_plaqClass
+#print axioms wilsonProb4D_plaquetteSet_rough_le
+#print axioms wilsonProb4D_plaquetteSet_rough_le_pow
+#print axioms plaquetteSet_largeField_bound_allClasses

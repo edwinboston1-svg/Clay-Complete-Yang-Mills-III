@@ -1,0 +1,37 @@
+'Aperanton.MidpointLocalShiftUnwrapping4D.sitePlaqSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.MidpointLocalShiftUnwrapping4D.midpointFin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.MidpointLocalShiftUnwrapping4D.midpointPlaqSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.MidpointLocalShiftUnwrapping4D.continuous_sitePlaqSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MidpointLocalShiftUnwrapping4D.plaquetteHolonomy4D_firstBlock_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MidpointLocalShiftUnwrapping4D.sitePlaqSum_firstBlock_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MidpointLocalShiftUnwrapping4D.swapInner_congr_boundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MidpointLocalShiftUnwrapping4D.localShift_mul_swapMean_eq_neg_ymCov4D_interior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MidpointLocalShiftUnwrapping4D.localShift_mul_exp_neg_swapDefect_eq_neg_ymCov4D_midpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MidpointLocalShiftUnwrapping4D.defectSlope_eq_neg_sixteen_pow4_exp_swapDefect_mul_ymCov4D_midpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MidpointLocalShiftUnwrapping4D.defectSlope_le_of_sublevel_midpoint_cov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MidpointLocalShiftUnwrapping4D.unboundedCold_of_continuous_midpoint_swapInner_cov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MidpointLocalShiftUnwrapping4D.swapInner_beta_zero_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MidpointLocalShiftUnwrapping4D.ymCov4D_midpoint_swapInner_beta_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

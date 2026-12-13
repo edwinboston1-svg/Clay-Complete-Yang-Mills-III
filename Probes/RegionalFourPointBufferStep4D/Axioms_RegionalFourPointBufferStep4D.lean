@@ -1,0 +1,8 @@
+import Aperanton.RegionalFourPointBufferStep4D
+
+open Aperanton.RegionalFourPointBufferStep4D
+
+#print axioms integral_patchNonTree_union_eq_of_integrable
+#print axioms integrable_regTreeGauge_prod_of_measurable
+#print axioms regTreeGaugeIntegral_union_eq_of_measurable
+#print axioms regTreeGaugeIntegral_fourPoint_buffer

@@ -1,0 +1,10 @@
+import Aperanton.TwoKickIdentificationFromTwoExpansionsOfOneBoxTest4D
+
+set_option autoImplicit false
+
+open Aperanton.TwoKickIdentificationFromTwoExpansionsOfOneBoxTest4D
+
+#print axioms abs_cumulativeKick_one_le
+#print axioms secondCoefficient_add_sq_eq
+#print axioms abs_cumulativeKick_two_le
+#print axioms kickLimit_eq_of_cumulative

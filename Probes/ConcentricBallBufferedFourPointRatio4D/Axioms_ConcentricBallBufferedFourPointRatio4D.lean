@@ -1,0 +1,8 @@
+import Aperanton.ConcentricBallBufferedFourPointRatio4D
+
+open Aperanton.ConcentricBallBufferedFourPointRatio4D
+
+#print axioms bufferValuesOf
+#print axioms continuous_bufferValuesOf
+#print axioms bufferValuesOf_extendTreeOne_patchNonTree_regGlueOut
+#print axioms concentricBlockBall_buffered_fourPoint

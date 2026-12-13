@@ -1,0 +1,70 @@
+'Aperanton.LongitudinalStiffnessOnWavesOfItsOwnCoordinateAndTheLowestMode4D.centredCoord_add_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LongitudinalStiffnessOnWavesOfItsOwnCoordinateAndTheLowestMode4D.circlePhase_add_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LongitudinalStiffnessOnWavesOfItsOwnCoordinateAndTheLowestMode4D.circleCos_add_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LongitudinalStiffnessOnWavesOfItsOwnCoordinateAndTheLowestMode4D.circleSin_add_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LongitudinalStiffnessOnWavesOfItsOwnCoordinateAndTheLowestMode4D.circleP_sq_add_circleQ_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LongitudinalStiffnessOnWavesOfItsOwnCoordinateAndTheLowestMode4D.turn_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LongitudinalStiffnessOnWavesOfItsOwnCoordinateAndTheLowestMode4D.circleP_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LongitudinalStiffnessOnWavesOfItsOwnCoordinateAndTheLowestMode4D.circleQ_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LongitudinalStiffnessOnWavesOfItsOwnCoordinateAndTheLowestMode4D.coordDiff_sums_of_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LongitudinalStiffnessOnWavesOfItsOwnCoordinateAndTheLowestMode4D.sum_circleP_sq_add_sum_circleQ_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LongitudinalStiffnessOnWavesOfItsOwnCoordinateAndTheLowestMode4D.sums_coordDiff_circlePair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LongitudinalStiffnessOnWavesOfItsOwnCoordinateAndTheLowestMode4D.pair_combine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LongitudinalStiffnessOnWavesOfItsOwnCoordinateAndTheLowestMode4D.latMomentumSq_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LongitudinalStiffnessOnWavesOfItsOwnCoordinateAndTheLowestMode4D.latMomentumSq_mul_abs_total_add_longitudinalStiffness_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LongitudinalStiffnessOnWavesOfItsOwnCoordinateAndTheLowestMode4D.centredCoord_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LongitudinalStiffnessOnWavesOfItsOwnCoordinateAndTheLowestMode4D.latMomentumSq_one_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LongitudinalStiffnessOnWavesOfItsOwnCoordinateAndTheLowestMode4D.sixteen_div_sq_le_latMomentumSq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LongitudinalStiffnessOnWavesOfItsOwnCoordinateAndTheLowestMode4D.latMomentumSq_one_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LongitudinalStiffnessOnWavesOfItsOwnCoordinateAndTheLowestMode4D.fourthMoment_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LongitudinalStiffnessOnWavesOfItsOwnCoordinateAndTheLowestMode4D.abs_le_of_mode' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LongitudinalStiffnessOnWavesOfItsOwnCoordinateAndTheLowestMode4D.abs_longitudinalStiffness_le_lowestMode' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LongitudinalStiffnessOnWavesOfItsOwnCoordinateAndTheLowestMode4D.abs_longitudinalStiffness_le_lowestMode_simpleGroup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LongitudinalStiffnessOnWavesOfItsOwnCoordinateAndTheLowestMode4D.abs_longitudinalStiffness_le_lowestMode_closedForm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

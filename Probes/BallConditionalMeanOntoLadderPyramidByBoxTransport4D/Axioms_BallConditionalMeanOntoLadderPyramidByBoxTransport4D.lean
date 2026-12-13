@@ -1,0 +1,27 @@
+import Aperanton.BallConditionalMeanOntoLadderPyramidByBoxTransport4D
+
+open Aperanton.BallConditionalMeanOntoLadderPyramidByBoxTransport4D
+
+#print axioms zmod_val_natCast_le_self
+#print axioms torusCoordDist_le_two_mul_half_add_one
+#print axioms siteInfDist_le_two_mul_halfSite4D_add_one
+#print axioms siteInfDist_add_one_le_two_pow_mul_coarseProjSite
+#print axioms halfSite4D_zero
+#print axioms coarseProjSite_zero
+#print axioms scaleBox4D_cube4_eq
+#print axioms castSite
+#print axioms castLink
+#print axioms castCfg
+#print axioms castSite_zero
+#print axioms castLink_fst
+#print axioms castCfg_castLink
+#print axioms castCfg_symm_castCfg
+#print axioms siteInfDist_castSite
+#print axioms continuous_castCfg
+#print axioms castCfg_agree_of_agree
+#print axioms castCfg_symm_agree_of_agree
+#print axioms ymExpect4D_castCfg
+#print axioms ymExpect4D_weight_mul_exp_ballCondExpect_le_iterTowerExpect4D_pyrCondExpect
+#print axioms ymExpect4D_weight_mul_exp_abs_ballCondExpect_le_iterTowerExpect4D_pyrCondExpect
+#print axioms ymExpect4D_weight_mul_exp_abs_ballCondExpect_origin_le_iterTowerExpect4D_pyrCondExpect
+#print axioms ymExpect4D_annulusCondCentred_mgf_and_compl_of_pyramid

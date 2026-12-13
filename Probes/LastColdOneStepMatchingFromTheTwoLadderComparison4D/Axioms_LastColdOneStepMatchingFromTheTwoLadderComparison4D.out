@@ -1,0 +1,7 @@
+'Aperanton.LastColdOneStepMatchingFromTheTwoLadderComparison4D.abs_swapDefect4D_oneStep_le_of_twoLadderBaseData' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LastColdOneStepMatchingFromTheTwoLadderComparison4D.clayComplete4D_of_lastCold_twoLadder_matching' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,46 @@
+'Aperanton.BlockKernelStiffnessIsFibreVarianceWithCumulantResponses4D.boxProbExpect_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockKernelStiffnessIsFibreVarianceWithCumulantResponses4D.boxProbExpect_mul_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockKernelStiffnessIsFibreVarianceWithCumulantResponses4D.boxCovariance_affine_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockKernelStiffnessIsFibreVarianceWithCumulantResponses4D.boxVariance_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockKernelStiffnessIsFibreVarianceWithCumulantResponses4D.continuous_blockVariable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockKernelStiffnessIsFibreVarianceWithCumulantResponses4D.blockKernelForce_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockKernelStiffnessIsFibreVarianceWithCumulantResponses4D.hasDerivAt_blockKernelPotential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockKernelStiffnessIsFibreVarianceWithCumulantResponses4D.hasDerivAt_blockKernelForce' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockKernelStiffnessIsFibreVarianceWithCumulantResponses4D.continuous_blockKernelPotential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockKernelStiffnessIsFibreVarianceWithCumulantResponses4D.continuous_blockKernelForce' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockKernelStiffnessIsFibreVarianceWithCumulantResponses4D.blockKernel_boxMarginal_first_variation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockKernelStiffnessIsFibreVarianceWithCumulantResponses4D.blockKernel_boxMarginal_second_variation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockKernelStiffnessIsFibreVarianceWithCumulantResponses4D.blockKernel_stiffness_third_variation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockKernelStiffnessIsFibreVarianceWithCumulantResponses4D.dial_stiffness_response' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockKernelStiffnessIsFibreVarianceWithCumulantResponses4D.blockKernel_stiffness_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

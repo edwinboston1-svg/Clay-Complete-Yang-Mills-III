@@ -1,0 +1,13 @@
+'Aperanton.TwoKickIdentificationFromTwoExpansionsOfOneBoxTest4D.abs_cumulativeKick_one_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoKickIdentificationFromTwoExpansionsOfOneBoxTest4D.secondCoefficient_add_sq_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoKickIdentificationFromTwoExpansionsOfOneBoxTest4D.abs_cumulativeKick_two_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoKickIdentificationFromTwoExpansionsOfOneBoxTest4D.kickLimit_eq_of_cumulative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

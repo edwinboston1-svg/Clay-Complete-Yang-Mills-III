@@ -1,0 +1,17 @@
+import Aperanton.OneRungTwoExteriorsClosedFormAtFlatRing4D
+
+open Aperanton.OneRungTwoExteriorsClosedFormAtFlatRing4D
+
+#print axioms ReadsTreeGaugeOn.mono
+#print axioms ReadsTreeGaugeOn.mul
+#print axioms readsTreeGaugeOn_roughRangeProd
+#print axioms twoSided_weaken
+#print axioms roughRangeProd_measurable_and_range
+#print axioms roughGroupWeight_nonneg
+#print axioms readsTreeGaugeOn_centrePickup
+#print axioms readsTreeGaugeOn_cleanBallGroupCutoff4D
+#print axioms ball_subset_nestedRegion_one
+#print axioms ballBuffer_subset_nestedRegion_one
+#print axioms regCollar3_ball_subset_nestedRegion
+#print axioms regCollar3_strideGroup_subset_nestedRegion
+#print axioms nestedBallAnnulus_oneRung_twoExteriors_closedForm

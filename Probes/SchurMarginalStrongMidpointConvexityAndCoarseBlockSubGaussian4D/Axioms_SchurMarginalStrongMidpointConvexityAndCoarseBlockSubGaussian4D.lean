@@ -1,0 +1,15 @@
+import Aperanton.SchurMarginalStrongMidpointConvexityAndCoarseBlockSubGaussian4D
+
+open Aperanton.SchurMarginalStrongMidpointConvexityAndCoarseBlockSubGaussian4D
+
+#print axioms continuous_boxIterIntegral_parameter
+#print axioms boxIterIntegral_pos_of_continuous_pos
+#print axioms boxIterIntegral_const_mul_left
+#print axioms neg_log_boxIterIntegral_midpoint_le
+#print axioms exp_neg_boxMarginalNegLog
+#print axioms boxMarginalNegLog_midpoint_le
+#print axioms boxMarginalNegLog_strong_midpoint_convex_of_joint_schur
+#print axioms continuous_boxMarginalNegLog
+#print axioms coarseBlock_subgaussian_mgf_of_joint_midpoint_convex
+#print axioms gaussianTwoBlock_joint_midpoint_parallelSum
+#print axioms gaussianTwoBlock_coarse_subgaussian_parallelSum

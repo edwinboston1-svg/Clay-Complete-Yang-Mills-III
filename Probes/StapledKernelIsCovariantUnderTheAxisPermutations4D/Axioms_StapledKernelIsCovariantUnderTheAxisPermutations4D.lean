@@ -1,0 +1,13 @@
+import Aperanton.StapledKernelIsCovariantUnderTheAxisPermutations4D
+
+set_option autoImplicit false
+
+open Aperanton.StapledKernelIsCovariantUnderTheAxisPermutations4D
+
+#print axioms fwdTransPath_permLinkConfig
+#print axioms stapledPathHolonomy_permLinkConfig
+#print axioms stapledLinkAct_permLinkConfig
+#print axioms stapledLinkKer_permLinkConfig
+#print axioms stapledBlockKer_permLinkConfig
+#print axioms ymExpect4D_weight_mul_stapledBlockKer_permLinkConfig
+#print axioms ymExpect4D_stapledBlockKer_permLinkConfig

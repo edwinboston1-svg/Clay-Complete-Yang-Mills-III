@@ -1,0 +1,7 @@
+'Aperanton.HessianKernelEntriesOfTheOrderOfTheSharpnessAtEveryCleanCoarseField4D.kernelForce_fibreVar_at_le_orderOfSharpness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianKernelEntriesOfTheOrderOfTheSharpnessAtEveryCleanCoarseField4D.hessKernelAt_abs_le_orderOfSharpness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

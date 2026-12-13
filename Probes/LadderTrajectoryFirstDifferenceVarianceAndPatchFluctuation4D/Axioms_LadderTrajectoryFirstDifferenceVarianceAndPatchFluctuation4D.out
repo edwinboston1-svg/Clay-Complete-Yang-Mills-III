@@ -1,0 +1,67 @@
+'Aperanton.LadderTrajectoryFirstDifferenceVarianceAndPatchFluctuation4D.gibbsVar_eq_gibbs_sq_sub_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderTrajectoryFirstDifferenceVarianceAndPatchFluctuation4D.neg_log_gibbs_exp_neg_le_gibbs_sub_gibbsVar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderTrajectoryFirstDifferenceVarianceAndPatchFluctuation4D.integral_eq_mul_gibbs_ratio_of_measurePreserving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderTrajectoryFirstDifferenceVarianceAndPatchFluctuation4D.neg_log_integral_sub_le_gibbs_sub_gibbsVar_of_measurePreserving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderTrajectoryFirstDifferenceVarianceAndPatchFluctuation4D.neg_log_integral_secondDifference_le_gibbs_sub_gibbsVar_of_measurePreserving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderTrajectoryFirstDifferenceVarianceAndPatchFluctuation4D.gibbsVar_ge_gibbs_patch_fluctuation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderTrajectoryFirstDifferenceVarianceAndPatchFluctuation4D.exists_weight_of_continuous_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderTrajectoryFirstDifferenceVarianceAndPatchFluctuation4D.exists_obs_of_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderTrajectoryFirstDifferenceVarianceAndPatchFluctuation4D.trajFirstDiff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderTrajectoryFirstDifferenceVarianceAndPatchFluctuation4D.trajVar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderTrajectoryFirstDifferenceVarianceAndPatchFluctuation4D.iterTrajExpect_eq_gibbs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderTrajectoryFirstDifferenceVarianceAndPatchFluctuation4D.trajVar_eq_gibbsVar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderTrajectoryFirstDifferenceVarianceAndPatchFluctuation4D.neg_log_iterTrajPartition_sub_le_mean_sub_var' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderTrajectoryFirstDifferenceVarianceAndPatchFluctuation4D.neg_log_iterTrajPartition_secondDifference_le_mean_sub_var' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderTrajectoryFirstDifferenceVarianceAndPatchFluctuation4D.neg_log_iterStapledBoltzmann4D_secondDifference_le_mean_sub_var' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderTrajectoryFirstDifferenceVarianceAndPatchFluctuation4D.trajVar_ge_patch_fluctuation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderTrajectoryFirstDifferenceVarianceAndPatchFluctuation4D.neg_log_iterTrajPartition_secondDifference_le_mean_sub_patch_fluctuation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderTrajectoryFirstDifferenceVarianceAndPatchFluctuation4D.softFibreMean_eq_gibbs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderTrajectoryFirstDifferenceVarianceAndPatchFluctuation4D.softFibreVar_eq_gibbsVar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderTrajectoryFirstDifferenceVarianceAndPatchFluctuation4D.softFibreVar_ge_patch_fluctuation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderTrajectoryFirstDifferenceVarianceAndPatchFluctuation4D.stapled_integratedSlice_secondDifference_le_mean_sub_patch_fluctuation_of_transMove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'probe_identity_move_firstDiff_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'probe_ladder_identity_moves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'probe_su2_ladder_mean_is_gibbs' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

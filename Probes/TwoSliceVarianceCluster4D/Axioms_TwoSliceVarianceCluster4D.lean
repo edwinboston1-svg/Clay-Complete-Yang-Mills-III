@@ -1,0 +1,7 @@
+import Aperanton.TwoSliceVarianceCluster4D
+
+#print axioms Aperanton.TwoSliceVarianceCluster4D.kerD_avg_one_nonneg
+#print axioms Aperanton.TwoSliceVarianceCluster4D.integral_poly_pairFn
+#print axioms Aperanton.TwoSliceVarianceCluster4D.integral_poly_meanFn
+#print axioms Aperanton.TwoSliceVarianceCluster4D.poly_twoSlice_variance_cluster
+#print axioms Aperanton.TwoSliceVarianceCluster4D.wilson_twoSlice_variance_cluster

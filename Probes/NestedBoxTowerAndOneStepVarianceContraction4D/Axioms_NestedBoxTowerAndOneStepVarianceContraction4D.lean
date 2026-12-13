@@ -1,0 +1,12 @@
+import Aperanton.NestedBoxTowerAndOneStepVarianceContraction4D
+
+open Aperanton.NestedBoxTowerAndOneStepVarianceContraction4D
+
+#print axioms boxIterIntegral_swap
+#print axioms exp_neg_boxFreeEnergy
+#print axioms continuous_condMean
+#print axioms continuous_fibreFreeEnergy
+#print axioms boxIterIntegral_tower
+#print axioms boxProbExpect_tower
+#print axioms boxProbExpect_total_variance
+#print axioms condMean_variance_contraction

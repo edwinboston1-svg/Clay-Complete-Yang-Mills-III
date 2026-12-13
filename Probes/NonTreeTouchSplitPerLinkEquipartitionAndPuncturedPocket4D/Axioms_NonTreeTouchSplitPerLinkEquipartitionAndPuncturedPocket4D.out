@@ -1,0 +1,87 @@
+'Aperanton.NonTreeTouchSplitPerLinkEquipartitionAndPuncturedPocket4D.nonTreeSubSlice_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonTreeTouchSplitPerLinkEquipartitionAndPuncturedPocket4D.stepSetCondExpect_le_of_nonTreeSubSlice_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonTreeTouchSplitPerLinkEquipartitionAndPuncturedPocket4D.gaugeTransform4D_intraBlockTreeGauge_covTreeRefField' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.NonTreeTouchSplitPerLinkEquipartitionAndPuncturedPocket4D.covTreeRefField_eq_on_treeLinks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonTreeTouchSplitPerLinkEquipartitionAndPuncturedPocket4D.touchCost_covTreeRefField_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonTreeTouchSplitPerLinkEquipartitionAndPuncturedPocket4D.pairDeficit_covTreeRefField_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonTreeTouchSplitPerLinkEquipartitionAndPuncturedPocket4D.pairDeficit_covTreeRefField_touchPatch_zero_on_tree_or_hole' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonTreeTouchSplitPerLinkEquipartitionAndPuncturedPocket4D.measurePreserving_nonTreeRestTreeGaugeEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonTreeTouchSplitPerLinkEquipartitionAndPuncturedPocket4D.restDensity_perLink_nonTree_eq_treeGauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonTreeTouchSplitPerLinkEquipartitionAndPuncturedPocket4D.card_plaqFourLinksFinset_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonTreeTouchSplitPerLinkEquipartitionAndPuncturedPocket4D.card_coarseLinkReadsFinset_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonTreeTouchSplitPerLinkEquipartitionAndPuncturedPocket4D.plaquetteDeficit_le_of_fourLinkSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonTreeTouchSplitPerLinkEquipartitionAndPuncturedPocket4D.stapledPathDeficit_le_of_readSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonTreeTouchSplitPerLinkEquipartitionAndPuncturedPocket4D.touchCost_le_of_termwise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonTreeTouchSplitPerLinkEquipartitionAndPuncturedPocket4D.meanLeastGluingCost_of_perLinkMeanDistance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonTreeTouchSplitPerLinkEquipartitionAndPuncturedPocket4D.pocketMeanLeastGluingCost_of_activeCollarPerLink' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonTreeTouchSplitPerLinkEquipartitionAndPuncturedPocket4D.measurableSet_coreBadFamily' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonTreeTouchSplitPerLinkEquipartitionAndPuncturedPocket4D.closedBadPocketEvent_coreBadFamily_eq_empty_of_not_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonTreeTouchSplitPerLinkEquipartitionAndPuncturedPocket4D.cellBad_subset_existsConnectedCoreBad_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonTreeTouchSplitPerLinkEquipartitionAndPuncturedPocket4D.singleton_cellBad_stepSetCondExpect_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonTreeTouchSplitPerLinkEquipartitionAndPuncturedPocket4D.wideSlice_corePocket_cellBad_stepSetCondExpect_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonTreeTouchSplitPerLinkEquipartitionAndPuncturedPocket4D.plaqTouchesRegion_singleton_disjoint_of_dist_ge_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonTreeTouchSplitPerLinkEquipartitionAndPuncturedPocket4D.regActiveCoarseLinks_singleton_disjoint_of_dist_ge_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonTreeTouchSplitPerLinkEquipartitionAndPuncturedPocket4D.intraBlockPlaqs_disjoint_plaqTouchesRegion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonTreeTouchSplitPerLinkEquipartitionAndPuncturedPocket4D.dominoPlaqs_and_coarseLink_disjoint_of_both_outside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonTreeTouchSplitPerLinkEquipartitionAndPuncturedPocket4D.restFactor_union_disjoint_factorization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonTreeTouchSplitPerLinkEquipartitionAndPuncturedPocket4D.measurePreserving_restSplitEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonTreeTouchSplitPerLinkEquipartitionAndPuncturedPocket4D.restDensity_perLink_le_of_localSplit_goodShare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonTreeTouchSplitPerLinkEquipartitionAndPuncturedPocket4D.wideSlice_refPickup_contraction_of_smoothBall_and_perLinkEquipartition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

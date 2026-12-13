@@ -1,0 +1,39 @@
+'Aperanton.StiffnessOfTheIntegratedSliceIsASecondMomentOfItsHessianKernel4D.sum_add_right_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessOfTheIntegratedSliceIsASecondMomentOfItsHessianKernel4D.shift_sub_eq_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessOfTheIntegratedSliceIsASecondMomentOfItsHessianKernel4D.sum_shift_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessOfTheIntegratedSliceIsASecondMomentOfItsHessianKernel4D.sum_shift_mul_shift_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessOfTheIntegratedSliceIsASecondMomentOfItsHessianKernel4D.crossSum_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessOfTheIntegratedSliceIsASecondMomentOfItsHessianKernel4D.incSq_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessOfTheIntegratedSliceIsASecondMomentOfItsHessianKernel4D.sum_shift_sq_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessOfTheIntegratedSliceIsASecondMomentOfItsHessianKernel4D.exists_nat_coord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessOfTheIntegratedSliceIsASecondMomentOfItsHessianKernel4D.nsmul_coordStep_same' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.StiffnessOfTheIntegratedSliceIsASecondMomentOfItsHessianKernel4D.incSq_coordProfile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessOfTheIntegratedSliceIsASecondMomentOfItsHessianKernel4D.abs_dirForm_coordProfile_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessOfTheIntegratedSliceIsASecondMomentOfItsHessianKernel4D.abs_hessForm_coordProfile_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StiffnessOfTheIntegratedSliceIsASecondMomentOfItsHessianKernel4D.abs_hessForm_coordProfile_sub_le_simpleGroup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0
