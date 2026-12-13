@@ -114,9 +114,4 @@ integrals that no theorem of the library concludes from proved premises.
   from any one of the rung moment product, the rung ranges, the rung terms. Each a premise.
 * The floor of the four-point cumulant: from the conditioned planar-square box, which is the
   small-field Gaussian transfer; also from the tree value with a remainder of relative order the
-  square of the coupling (`spanningCutSetCondPlanarSquareBoxHyp_of_treeLevel_remainder`). A premise.
-* The test-free midpoint statement: from the finite-mode O(4) midpoint statement, from the
-  small-field Wick midpoint expansion. A premise.
-* The two-loop matching of the two-point function: from a lattice match to a profile and that
-  profile's approach to the two-loop model. The first lattice match: a premise.
-* The tower: its clauses are premises.
+  square of the coupling (`spanningCutSetCondPlanarSquareBoxHyp_of_treeLevel_remainder`). 
