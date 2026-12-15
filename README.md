@@ -4,6 +4,10 @@ Main file: `Aperanton/ClayMasterAssembly4D.lean` (Lean 4.35.0, Mathlib at the re
 `lake-manifest.json`). Library commit: `fe7e86127d74fdbe36650097b7064d20dcfd0e49`, 2026-12-15.
 The main file is the library's file as of commit `8fe940b75e1997b5697f10452d5dea5f543e1365`.
 
+On GitHub the web page of `Aperanton/` lists the first 1,000 of its 1,126 files and says that 126
+entries were left out of the list. All 1,126 files are in the repository. `INDEX.md` links every
+one of them, the 126 unlisted files first.
+
 The main file is one module: 45 theorems, 13 definitions and 13 aliases, in 19 pieces. Its header
 lists the pieces in order. The comment above each statement says what the statement is proved
 from, and the statement itself, with every hypothesis it takes, is what `#check` prints (step 5
