@@ -1,0 +1,7 @@
+'Aperanton.WilsonSiteDensity4D.continuous_uncurryField' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonSiteDensity4D.siteHaar4D_eq_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonSiteDensity4D.affineWeight_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonSiteDensity4D.integral_withDensity_affineWeight_eq_ymExpect4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

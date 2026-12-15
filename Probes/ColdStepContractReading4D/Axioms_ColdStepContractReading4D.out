@@ -1,0 +1,16 @@
+'Aperanton.ColdStepContractReading4D.coldIter_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ColdStepContractReading4D.coldIter_succ_of_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ColdStepContractReading4D.coldIter_prefix_defect_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdStepContractReading4D.coldIter_hits_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ColdStepContractReading4D.unboundedCold_of_coldUVCone_and_betaStar_crossover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdStepContractReading4D.unboundedCold_of_coldUVCone_and_band_cold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdStepContractReading4D.unboundedCold_of_uvCone_and_band_cold_via_cold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

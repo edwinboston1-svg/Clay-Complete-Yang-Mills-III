@@ -1,0 +1,40 @@
+import Aperanton.IteratedLineDerivativesAlongListsAndTheirProductBound4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.OutsideIterated.itD_nil
+#print axioms Aperanton.OutsideIterated.itD_cons
+#print axioms Aperanton.OutsideIterated.itD_append
+#print axioms Aperanton.OutsideIterated.itD_replicate
+#print axioms Aperanton.OutsideIterated.lineDeriv_eq_fderiv_fun
+#print axioms Aperanton.OutsideIterated.smooth_lineDeriv_gen
+#print axioms Aperanton.OutsideIterated.contDiff_itD
+#print axioms Aperanton.OutsideIterated.tsupport_lineDeriv_subset_gen
+#print axioms Aperanton.OutsideIterated.tsupport_itD_subset
+#print axioms Aperanton.OutsideIterated.lineDeriv_add_gen
+#print axioms Aperanton.OutsideIterated.lineDeriv_sub_gen
+#print axioms Aperanton.OutsideIterated.lineDeriv_mul_gen
+#print axioms Aperanton.OutsideIterated.lineDeriv_const_mul_gen
+#print axioms Aperanton.OutsideIterated.itD_sub
+#print axioms Aperanton.OutsideIterated.norm_itD_const_le
+#print axioms Aperanton.OutsideIterated.lineDeriv_comm
+#print axioms Aperanton.OutsideIterated.itD_perm
+#print axioms Aperanton.OutsideIterated.itR_cons
+#print axioms Aperanton.OutsideIterated.itD_eq_itR_reverse
+#print axioms Aperanton.OutsideIterated.itR_add
+#print axioms Aperanton.OutsideIterated.norm_itR_mul_le
+#print axioms Aperanton.OutsideIterated.norm_itD_mul_le
+#print axioms Aperanton.OutsideIterated.lineDeriv_comp_linear
+#print axioms Aperanton.OutsideIterated.itD_comp_scaled
+#print axioms Aperanton.OutsideIterated.exists_bound_itD
+#print axioms Aperanton.OutsideIterated.foldr_itD
+#print axioms Aperanton.OutsideIterated.partialDeriv_eq_itD
+#print axioms Aperanton.OutsideIterated.count_canonIdx
+#print axioms Aperanton.OutsideIterated.length_canonIdx
+#print axioms Aperanton.OutsideIterated.exists_index_of_list
+#print axioms Aperanton.OutsideIterated.DB.nonneg
+#print axioms Aperanton.OutsideIterated.DB.mono
+#print axioms Aperanton.OutsideIterated.DB.mul
+#print axioms Aperanton.OutsideIterated.DB.sub
+#print axioms Aperanton.OutsideIterated.DB.const
+#print axioms Aperanton.OutsideIterated.DB.partialDeriv

@@ -1,0 +1,19 @@
+'Aperanton.PerfectDecimationBesselConcavityAndBCStarNematic4D.besselZ0_vandermonde_turan_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PerfectDecimationBesselConcavityAndBCStarNematic4D.besselZ0_turan_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PerfectDecimationBesselConcavityAndBCStarNematic4D.keptLink_degree_six_regular_2pow4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PerfectDecimationBesselConcavityAndBCStarNematic4D.sixUnitQuat_normSq_fifteen_loops' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PerfectDecimationBesselConcavityAndBCStarNematic4D.antisymSixStaple_deficit_eq_twelve_wilson' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PerfectDecimationBesselConcavityAndBCStarNematic4D.frustrated_three_plus_minus_wilson_vs_bcStar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,19 @@
+'Aperanton.CurvedBlockHessianCubicControlAndLocalBoxStability4D.orthogonal_involution_trace_odd_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedBlockHessianCubicControlAndLocalBoxStability4D.posDef_perturbation_coercive_and_cubic_dom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedBlockHessianCubicControlAndLocalBoxStability4D.posDef_logDet_cubicFree_envelope_and_involution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedBlockHessianCubicControlAndLocalBoxStability4D.wilsonBoxHessMatDiff_symm_and_opBound_of_axialGauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedBlockHessianCubicControlAndLocalBoxStability4D.wilsonBoxHessMat_axialGauge_autoSPD_cubicFree_logDet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedBlockHessianCubicControlAndLocalBoxStability4D.involution_strict_negative_logDet_of_even_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

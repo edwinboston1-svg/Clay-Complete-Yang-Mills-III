@@ -1,0 +1,21 @@
+import Aperanton.FluxSurfaceGasStarTableAndColdWindowStatement4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.FluxSurfaceGasTable.starBound_pos
+#print axioms Aperanton.FluxSurfaceGasTable.rate_column
+#print axioms Aperanton.FluxSurfaceGasTable.exact_rows_le_wall_rate
+#print axioms Aperanton.FluxSurfaceGasTable.all_rows_le_top_rate
+#print axioms Aperanton.FluxSurfaceGasTable.top_rate_at_sixteen
+#print axioms Aperanton.FluxSurfaceGasTable.three_mul_rate_pow_four
+#print axioms Aperanton.FluxSurfaceGasTable.su2ColdWindowUpTo_proved
+#print axioms Aperanton.FluxSurfaceGasTable.SU2ColdWindowUpTo.anti
+#print axioms Aperanton.FluxSurfaceGasTable.two_mul_recordThreshold
+#print axioms Aperanton.FluxSurfaceGasTable.proved_lt_recordThreshold
+#print axioms Aperanton.FluxSurfaceGasTable.exists_cold_box_of_window
+#print axioms Aperanton.FluxSurfaceGasTable.anchor_of_window
+#print axioms Aperanton.FluxSurfaceGasTable.anchor_of_fluxSurfaceGasWindowStatement
+#print axioms Aperanton.FluxSurfaceGasTable.recordThreshold_lt_faithfulOneLoopSlope
+#print axioms Aperanton.FluxSurfaceGasTable.recordThreshold_lt_of_firstSizeCondition
+#print axioms Aperanton.FluxSurfaceGasTable.su2_recordThreshold_lt_of_firstSizeCondition
+#print axioms Aperanton.FluxSurfaceGasTable.recordInput_cases

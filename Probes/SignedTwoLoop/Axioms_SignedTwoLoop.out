@@ -1,0 +1,6 @@
+'Aperanton.SignedWilson.step_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SignedWilson.half_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SignedWilson.fixed_signed_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SignedWilson.failure_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SignedWilson.twoLoop_signed_or_joint_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

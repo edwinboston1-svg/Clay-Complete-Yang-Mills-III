@@ -1,0 +1,45 @@
+'Aperanton.Section5ToIntegralBridge4D.frobInnerC_self_eq_sum_normSq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Section5ToIntegralBridge4D.frobInnerC_self_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.Section5ToIntegralBridge4D.frobNormC_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.Section5ToIntegralBridge4D.frobNormC_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.Section5ToIntegralBridge4D.abs_frobInnerC_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.Section5ToIntegralBridge4D.frobNormC_add_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.Section5ToIntegralBridge4D.frobNormC_mul_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.Section5ToIntegralBridge4D.frobNormC_unitary_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.Section5ToIntegralBridge4D.frobNormC_mul_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.Section5ToIntegralBridge4D.frobNormC_of_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.Section5ToIntegralBridge4D.frobNormC_smul_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.Section5ToIntegralBridge4D.abs_taylor_cubic_remainder_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Section5ToIntegralBridge4D.plaquette_exact_cubic_remainder_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Section5ToIntegralBridge4D.scalar_log_one_add_le_sub_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Section5ToIntegralBridge4D.scalar_log_one_add_ge_sub_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Section5ToIntegralBridge4D.real_symm_spectral_decomp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Section5ToIntegralBridge4D.half_log_det_add_relative_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Section5ToIntegralBridge4D.integral_prod_fin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.Section5ToIntegralBridge4D.volume_preserving_orth_mulVec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Section5ToIntegralBridge4D.integral_gaussian_matrix_posDef' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Section5ToIntegralBridge4D.curved_laplace_integral_log_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Section5ToIntegralBridge4D.curved_vs_free_smallField_integral_antiScreening_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

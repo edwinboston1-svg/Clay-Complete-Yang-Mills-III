@@ -1,0 +1,41 @@
+import Aperanton.AbsenceOfZerosOfThePartitionFunctionsAloneGivesColdBoxesAtUnboundedCouplings4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.ZeroFreeAlone.abs_plaqSum_le_card_mul
+#print axioms Aperanton.ZeroFreeAlone.abs_plaqSum_half_le
+#print axioms Aperanton.ZeroFreeAlone.abs_plaqSum_full_le
+#print axioms Aperanton.ZeroFreeAlone.wilsonPartition4D_le_exp_of_abs_plaqSum_le
+#print axioms Aperanton.ZeroFreeAlone.exp_neg_le_wilsonPartition4D_of_abs_plaqSum_le
+#print axioms Aperanton.ZeroFreeAlone.norm_complexPartition_le
+#print axioms Aperanton.ZeroFreeAlone.exists_log_on_ball
+#print axioms Aperanton.ZeroFreeAlone.log_on_ball_real
+#print axioms Aperanton.ZeroFreeAlone.norm_le_two_mul_of_re_le_on_double_ball
+#print axioms Aperanton.ZeroFreeAlone.exists_log_complexPartition
+#print axioms Aperanton.ZeroFreeAlone.tan_pi_div_eight_pos
+#print axioms Aperanton.ZeroFreeAlone.tan_pi_div_eight_lt_one
+#print axioms Aperanton.ZeroFreeAlone.exists_exponent_of_slitDisc
+#print axioms Aperanton.ZeroFreeAlone.rpow_mul_rpow_le_of_mul_le_sq
+#print axioms Aperanton.ZeroFreeAlone.small_left_le
+#print axioms Aperanton.ZeroFreeAlone.iterated_doubling
+#print axioms Aperanton.ZeroFreeAlone.exists_stage_small_product
+#print axioms Aperanton.ZeroFreeAlone.cold_on_extended_segment_of_small_left
+#print axioms Aperanton.ZeroFreeAlone.exists_stage_cold_on_extended_segment
+#print axioms Aperanton.ZeroFreeAlone.unboundedCold_of_sliding_segments_at_some_side
+#print axioms Aperanton.ZeroFreeAlone.unboundedCold_of_zeroFreeNearRealCouplings
+#print axioms Aperanton.ZeroFreeAlone.unboundedCold_of_absence_of_zeros
+#print axioms Aperanton.ZeroFreeAlone.su2_unboundedCold_of_zeroFreeNearRealCouplings
+#print axioms Aperanton.ZeroFreeAlone.radiiCoupling_zero
+#print axioms Aperanton.ZeroFreeAlone.radiiCoupling_succ
+#print axioms Aperanton.ZeroFreeAlone.le_radiiCoupling
+#print axioms Aperanton.ZeroFreeAlone.exists_side_cold_along_radii
+#print axioms Aperanton.ZeroFreeAlone.unboundedCold_of_zeroFreeAlongRadii
+#print axioms Aperanton.ZeroFreeAlone.radiiCoupling_unbounded_of_radii_over_stage
+#print axioms Aperanton.ZeroFreeAlone.su2_unboundedCold_of_zeroFreeAlongRadii
+#print axioms Aperanton.ZeroFreeAlone.su2_unboundedCold_of_zeroFree_with_radii_over_stage
+#print axioms Aperanton.ZeroFreeAlone.cos_mul_le_norm_complexPartition
+#print axioms Aperanton.ZeroFreeAlone.complexPartition_ne_zero_of_abs_im_mul_lt
+#print axioms Aperanton.ZeroFreeAlone.complexPartition_eq_mul_actionCharFn
+#print axioms Aperanton.ZeroFreeAlone.norm_actionCharFn_le_one
+#print axioms Aperanton.ZeroFreeAlone.actionCharFn_zero
+#print axioms Aperanton.ZeroFreeAlone.complexPartition_ne_zero_iff_actionCharFn_ne_zero

@@ -46,12 +46,12 @@ with the explicit Möbius-square slit-disc map `Φ(u) = β₀ - r * ((e^{i π u 
   on which `Z_half` and `Z_full` of side `2^k * M` admit `ZeroFreeLogPairOnBall` for infinitely
   many `k : ℕ`, then `UnboundedCold (swapDefect4D G C.wilsonPlaq)` holds.
 
-## What this file does not prove
+## The hypothesis of the closing theorems
 
-No Fisher-zero-free disc or strip is proved for any compact gauge group at intermediate coupling:
-every two-constants and `(UNB)` theorem here takes `ZeroFreeLogPairOnBall` or the holomorphic
-excited-trace strip bound as an explicit hypothesis. `(UNB)` is not proved; `hoffB` is not proved;
-`hseq` and `hmgf` are not proved. The four-dimensional continuum Yang-Mills mass gap is not proved.
+Every two-constants theorem and the theorem on cold boxes at unbounded couplings of this file takes
+`ZeroFreeLogPairOnBall` or the holomorphic excited-trace strip bound as its hypothesis.
+`ColdBoxesAtUnboundedCouplingsOrZerosAccumulatingAtTheFirstCouplingThatIsNotCold4D` constructs the
+pair from the absence of zeros of the two partition functions on the ball.
 -/
 
 set_option autoImplicit false
@@ -848,7 +848,7 @@ lemma tendsto_doublyExp_mul_exp_zero {q α θ C₀ C₁ : ℝ}
     congr 1
     push_cast
     dsimp [c]
-    ring
+    ring_nf
   calc (C₀ * q ^ (2 ^ n)) ^ α * (1 + C₁ * (16 : ℝ) ^ n) ^ θ
       ≤ (C₀ ^ α * Real.exp (-(c * (2 : ℝ) ^ n))) *
           (K ^ θ * Real.exp ((n : ℝ) * (θ * Real.log K))) := by

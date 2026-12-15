@@ -1,0 +1,29 @@
+'Aperanton.KeptWireFatBlockRGKernel4D.siteWord_doubleSite4D' depends on axioms: [propext, Quot.sound]
+'Aperanton.KeptWireFatBlockRGKernel4D.evenSublattice_spatial_straight_kept' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KeptWireFatBlockRGKernel4D.evenSublattice_time_six_detours_kept' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KeptWireFatBlockRGKernel4D.su2OneLinkZ_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KeptWireFatBlockRGKernel4D.su2OneLinkZ_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KeptWireFatBlockRGKernel4D.continuous_su2FatKeptKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KeptWireFatBlockRGKernel4D.integral_su2FatKeptKernel_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KeptWireFatBlockRGKernel4D.swapDefect4D_eq_su2FatKeptCoarse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KeptWireFatBlockRGKernel4D.groupOneLinkZ_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KeptWireFatBlockRGKernel4D.continuous_unitKeptKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KeptWireFatBlockRGKernel4D.integral_unitKeptKernel_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KeptWireFatBlockRGKernel4D.swapDefect4D_eq_unitKeptCoarse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

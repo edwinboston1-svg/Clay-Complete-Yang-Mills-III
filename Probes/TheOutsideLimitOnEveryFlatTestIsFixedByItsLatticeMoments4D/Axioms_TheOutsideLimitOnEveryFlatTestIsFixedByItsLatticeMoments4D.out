@@ -1,0 +1,11 @@
+'Aperanton.OutsideLatticeOrigin.seminorm_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OutsideLatticeOrigin.flat_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OutsideLatticeOrigin.exists_sepSpan_near_of_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OutsideLatticeOrigin.eq_on_flat_of_eq_on_separated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OutsideLatticeOrigin.lattice_origin_of_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OutsideLatticeOrigin.outside_limits_are_fixed_by_the_lattice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

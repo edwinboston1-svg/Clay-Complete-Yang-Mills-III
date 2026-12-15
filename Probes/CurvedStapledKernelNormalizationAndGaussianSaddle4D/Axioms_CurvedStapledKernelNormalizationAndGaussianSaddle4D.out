@@ -1,0 +1,40 @@
+'Aperanton.CurvedStapledKernelNormalizationAndGaussianSaddle4D.stapledLinkAct_eq_re_trace_meanMat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedStapledKernelNormalizationAndGaussianSaddle4D.stapledLinkKer_shifted_exact_factorization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedStapledKernelNormalizationAndGaussianSaddle4D.hermitian_psd_re_trace_one_sub_unitary_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedStapledKernelNormalizationAndGaussianSaddle4D.freeHaar_skew_tilt_odd_parity_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedStapledKernelNormalizationAndGaussianSaddle4D.freeLinkPartition_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedStapledKernelNormalizationAndGaussianSaddle4D.freeLinkPartition_sub_le_rpow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedStapledKernelNormalizationAndGaussianSaddle4D.freeLinkPartition_half_div_uniform_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedStapledKernelNormalizationAndGaussianSaddle4D.covSmoothQuarter_stapledBlockKer_cancel_eighth_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedStapledKernelNormalizationAndGaussianSaddle4D.covStapledPathCurl_gauge_cov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedStapledKernelNormalizationAndGaussianSaddle4D.stapledPathHolonomy_fluctuation_secondOrder_noAbg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedStapledKernelNormalizationAndGaussianSaddle4D.stapledLinkKer_fluctuation_gaussian_mean_sandwich_noAbg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedStapledKernelNormalizationAndGaussianSaddle4D.covSmoothQuarter_normalized_stapledSaddle_pullback' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedStapledKernelNormalizationAndGaussianSaddle4D.posDef_logDet_concave_and_quadratic_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

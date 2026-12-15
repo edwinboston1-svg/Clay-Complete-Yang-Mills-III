@@ -1,0 +1,34 @@
+'Aperanton.AdjointRPAndPfaffianTwistDeletion4D.su2_negAdjoint_fails_posDef_foil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdjointRPAndPfaffianTwistDeletion4D.coerciveClassPlaq_largeField_evenBox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdjointRPAndPfaffianTwistDeletion4D.coerciveClassPlaq_initialCutoff_l1_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdjointRPAndPfaffianTwistDeletion4D.coerciveClassPlaq_dobrushin_coldBase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdjointRPAndPfaffianTwistDeletion4D.card_pfaffian_zero_and_one_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdjointRPAndPfaffianTwistDeletion4D.twPartition_twoPlane_le_singlePlane_and_untwisted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdjointRPAndPfaffianTwistDeletion4D.q1_proliferation_forces_singlePlane_twistRatio_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdjointRPAndPfaffianTwistDeletion4D.twistEaterSlabConfig4D_exact_zero_deficit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdjointRPAndPfaffianTwistDeletion4D.abelian_no_flat_twistEater_and_slice_holonomy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdjointRPAndPfaffianTwistDeletion4D.su2_no_flat_q1_commutator_quadruple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdjointRPAndPfaffianTwistDeletion4D.disjunctive_route2_route4_q1_unboundedCold_weld' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

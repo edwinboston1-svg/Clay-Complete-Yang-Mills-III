@@ -1,0 +1,44 @@
+'Aperanton.ActionVarianceZeroFree.re_wilsonPartition4DComplex_mul_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ActionVarianceZeroFree.wilsonPartition4D_mul_le_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ActionVarianceZeroFree.wilsonPartition4DComplex_ne_zero_of_sq_mul_lt_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ActionVarianceZeroFree.ymExpect4D_sq_sub_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ActionVarianceZeroFree.wilsonPartition4DComplex_ne_zero_of_sq_mul_actionVariance_lt_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ActionVarianceZeroFree.two_le_sq_mul_actionVariance_of_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ActionVarianceZeroFree.wilsonPartition4DComplex_ne_zero_of_im_sq_mul_actionVariance_lt_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ActionVarianceZeroFree.wilsonPartition4DComplex_ne_zero_on_ball' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ActionVarianceZeroFree.wilsonPartition4DComplex_ne_zero_of_sq_mul_card_lt_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ActionVarianceZeroFree.part_ne_zero_of_im_sq_mul_actionVariance_lt_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ActionVarianceZeroFree.boxes_ne_zero_on_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ActionVarianceZeroFree.wilsonPartition4DComplex_eq_integral_actionLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ActionVarianceZeroFree.drKnown_held' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ActionVarianceZeroFree.drSlope_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ActionVarianceZeroFree.drSlope_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ActionVarianceZeroFree.drCircleSlope_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ActionVarianceZeroFree.drSea_mul_sdMin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ActionVarianceZeroFree.drSea_mul_sdMin_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ActionVarianceZeroFree.drStrip_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ActionVarianceZeroFree.drAdmitted_common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ActionVarianceZeroFree.drCircleSix_held' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ActionVarianceZeroFree.drCircleFour_held' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ActionVarianceZeroFree.drZeros_eq' does not depend on any axioms
+LEAN_RC=0

@@ -1,0 +1,39 @@
+'Aperanton.BalabanBlockPropagatorCoercivity4D.card_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BalabanBlockPropagatorCoercivity4D.sum_cube_sub_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BalabanBlockPropagatorCoercivity4D.sum_cube_sq_sub_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BalabanBlockPropagatorCoercivity4D.sum_cube_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BalabanBlockPropagatorCoercivity4D.update_cons_zero' depends on axioms: [propext, Quot.sound]
+'Aperanton.BalabanBlockPropagatorCoercivity4D.update_cons_succ' depends on axioms: [propext, Quot.sound]
+'Aperanton.BalabanBlockPropagatorCoercivity4D.cubeEnergy_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BalabanBlockPropagatorCoercivity4D.hypercube_poincare_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BalabanBlockPropagatorCoercivity4D.frobNormSqC_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BalabanBlockPropagatorCoercivity4D.hypercube_poincare_matrix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BalabanBlockPropagatorCoercivity4D.stepTorus_blockSite_false' depends on axioms: [propext, Quot.sound]
+'Aperanton.BalabanBlockPropagatorCoercivity4D.flat_balaban_block_coercivity_and_ceiling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BalabanBlockPropagatorCoercivity4D.inv_lorentzBlockDiag_of_lorentzBlockDiag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BalabanBlockPropagatorCoercivity4D.trace_inv_lorentzBlockDiag_mul_offDiag_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BalabanBlockPropagatorCoercivity4D.curved_balaban_block_loewner_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BalabanBlockPropagatorCoercivity4D.trace_inv_sq_lower_of_ceiling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

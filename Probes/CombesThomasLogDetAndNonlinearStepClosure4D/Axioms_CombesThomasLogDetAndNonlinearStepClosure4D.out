@@ -1,0 +1,58 @@
+'Aperanton.CombesThomasLogDetAndNonlinearStepClosure4D.zmodClosedWalkProd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CombesThomasLogDetAndNonlinearStepClosure4D.walkTraceSupport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CombesThomasLogDetAndNonlinearStepClosure4D.walkTraceSupport_locality_and_sum_eq_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CombesThomasLogDetAndNonlinearStepClosure4D.closedWalk_two_mul_torusSpan4D_le_stepSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CombesThomasLogDetAndNonlinearStepClosure4D.walkTraceSupport_pinned_banach_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CombesThomasLogDetAndNonlinearStepClosure4D.detRem3Polymer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CombesThomasLogDetAndNonlinearStepClosure4D.combesThomas_log_det_rem3_banach_and_wrap_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CombesThomasLogDetAndNonlinearStepClosure4D.faithfulCarrier_lieAlg_trace_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CombesThomasLogDetAndNonlinearStepClosure4D.faithful_central_strictLocalMax_or_Min_of_re_sign' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CombesThomasLogDetAndNonlinearStepClosure4D.sun_unimodal_su2_su3_vs_su5_secondary_localMax' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CombesThomasLogDetAndNonlinearStepClosure4D.haarJacobian_prod_fourth_order_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CombesThomasLogDetAndNonlinearStepClosure4D.evenParity_saddle_to_gaussian_quadratic_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CombesThomasLogDetAndNonlinearStepClosure4D.boxFull4D_site_card_eq_two_mul_boxHalf4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CombesThomasLogDetAndNonlinearStepClosure4D.GradedBudgetExitTube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CombesThomasLogDetAndNonlinearStepClosure4D.bareWilson_and_gradedBudget_to_exitTube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CombesThomasLogDetAndNonlinearStepClosure4D.stapledBlock_gradedBudgetExit_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CombesThomasLogDetAndNonlinearStepClosure4D.DyadicGradedTower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CombesThomasLogDetAndNonlinearStepClosure4D.dyadicGradedTower_firstCrossing_into_exitTube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CombesThomasLogDetAndNonlinearStepClosure4D.faithful_gradedTower_firstCrossing_and_window_gap_unboundedCold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

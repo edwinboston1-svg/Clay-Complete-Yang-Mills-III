@@ -1,0 +1,49 @@
+'Aperanton.BalabanShermanMorrisonAndTomboulisDecimation4D.norm_sq_blockVec1D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BalabanShermanMorrisonAndTomboulisDecimation4D.norm_sq_blockVec1D_add_pi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BalabanShermanMorrisonAndTomboulisDecimation4D.blockVec4D_normSq_sum_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BalabanShermanMorrisonAndTomboulisDecimation4D.sherman_morrison_diag_rankOne_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BalabanShermanMorrisonAndTomboulisDecimation4D.lapSymbol4D_at_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BalabanShermanMorrisonAndTomboulisDecimation4D.blockSymbol_at_zero_decouples' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BalabanShermanMorrisonAndTomboulisDecimation4D.cos_taylor_quad_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BalabanShermanMorrisonAndTomboulisDecimation4D.four_sin_sq_half_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BalabanShermanMorrisonAndTomboulisDecimation4D.four_sin_sq_half_ge_on_pi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BalabanShermanMorrisonAndTomboulisDecimation4D.lattice_laplacian_vs_continuum_inv_sq_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BalabanShermanMorrisonAndTomboulisDecimation4D.lattice_spacing_O_a_sq_convergence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BalabanShermanMorrisonAndTomboulisDecimation4D.log_theta_div_sin_ge_sq_div_six' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BalabanShermanMorrisonAndTomboulisDecimation4D.mkFlow_4D_u1_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BalabanShermanMorrisonAndTomboulisDecimation4D.mkFlow_4D_su2_reaches_strong_coupling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BalabanShermanMorrisonAndTomboulisDecimation4D.mkFlow_5D_su2_fixed_point_dichotomy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BalabanShermanMorrisonAndTomboulisDecimation4D.bond_moving_holder_upper_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

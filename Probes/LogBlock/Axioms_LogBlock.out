@@ -1,0 +1,6 @@
+'Aperanton.WilsonStepControl.bound_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonStepControl.bound_cov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonStepControl.logZ_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonStepControl.logZ_taylor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonStepControl.logZ_rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

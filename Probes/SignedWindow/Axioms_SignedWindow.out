@@ -1,0 +1,5 @@
+'Aperanton.SignedWilson.increment_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SignedWilson.capacity_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SignedWilson.uniform_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SignedWilson.signed_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

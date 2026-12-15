@@ -1,0 +1,37 @@
+'Aperanton.InverseSquareKnabeAndPinnedBoxBismutWard4D.tentTaper1D_moments_and_autocorr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InverseSquareKnabeAndPinnedBoxBismutWard4D.inverseSquare_knabe_torus_gap_general' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InverseSquareKnabeAndPinnedBoxBismutWard4D.heatBath4D_inverseSquare_box_criterion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InverseSquareKnabeAndPinnedBoxBismutWard4D.gaussianDirichlet_inverseSquare_marginality_foil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InverseSquareKnabeAndPinnedBoxBismutWard4D.pinnedBox_posDef_of_reflection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InverseSquareKnabeAndPinnedBoxBismutWard4D.su2_pinnedBox_twist_le_two_kappa' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InverseSquareKnabeAndPinnedBoxBismutWard4D.pinnedBox_twist_le_integral_meanCurrent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InverseSquareKnabeAndPinnedBoxBismutWard4D.pinnedBox_so3_u1_foils_50_7' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InverseSquareKnabeAndPinnedBoxBismutWard4D.linkHaar4D_bismut_vectorField_ward_ibp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InverseSquareKnabeAndPinnedBoxBismutWard4D.bismut_cauchySchwarz_variance_lower_and_gaussian_attainment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InverseSquareKnabeAndPinnedBoxBismutWard4D.seagull_contact_lossy_obstruction_54_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InverseSquareKnabeAndPinnedBoxBismutWard4D.ikbw_candor_fence_4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

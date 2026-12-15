@@ -1,0 +1,46 @@
+'Aperanton.CoarseSmallFieldCutoffAndPeierlsMismatch4D.faithfulCarrier_wilsonDefect_eq_half_frobNorm_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseSmallFieldCutoffAndPeierlsMismatch4D.longTwoStepPlaq4D_eq_four_conj_fine_plaq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseSmallFieldCutoffAndPeierlsMismatch4D.longTwoStepPlaq4D_frobNorm_le_four_fine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseSmallFieldCutoffAndPeierlsMismatch4D.stapledPathHolonomy_vs_longTwoStep_frobNorm_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseSmallFieldCutoffAndPeierlsMismatch4D.coarseRough_fineSmooth_exists_link_deficit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseSmallFieldCutoffAndPeierlsMismatch4D.coarseSmallFieldCutoff_gaugeInv_and_union_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseSmallFieldCutoffAndPeierlsMismatch4D.stapled_smallFieldDomain_l1_bootstrap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseSmallFieldCutoffAndPeierlsMismatch4D.haarBumpMass_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseSmallFieldCutoffAndPeierlsMismatch4D.stapledLinkNorm_ge_haarBumpMass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseSmallFieldCutoffAndPeierlsMismatch4D.stapledLinkKer_mismatch_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseSmallFieldCutoffAndPeierlsMismatch4D.stapled_coarseRough_fineSmooth_l1_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseSmallFieldCutoffAndPeierlsMismatch4D.integral_cellCustomMayer_nonempty_eq_fineLargeField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseSmallFieldCutoffAndPeierlsMismatch4D.finiteBanachTower_smallFieldDomain_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseSmallFieldCutoffAndPeierlsMismatch4D.iterated_smallFieldDomain_twoLoop_from_bareWilson' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseSmallFieldCutoffAndPeierlsMismatch4D.faithful_smallFieldDomain_formB_and_momentumCold_weld' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,26 @@
+import Aperanton.HardPartsProved4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.HardPartsProved4D.sum_inv_le_three_sqrt
+#print axioms Aperanton.HardPartsProved4D.sub_log_one_add_bounds
+#print axioms Aperanton.HardPartsProved4D.tendsto_of_summable_norm_sub
+#print axioms Aperanton.HardPartsProved4D.summable_sqrt_div_sq
+#print axioms Aperanton.HardPartsProved4D.twoLoop_summable_to_explicit_schedule
+#print axioms Aperanton.HardPartsProved4D.symm_eq_of_quad_eq
+#print axioms Aperanton.HardPartsProved4D.frobInnerC_symm
+#print axioms Aperanton.HardPartsProved4D.frobInnerC_comm_adjoint
+#print axioms Aperanton.HardPartsProved4D.hasDerivAt_matrix_exp_zero
+#print axioms Aperanton.HardPartsProved4D.hasDerivAt_weitzenbock_at_identity
+#print axioms Aperanton.HardPartsProved4D.hasDerivAt_total_spin_coupling_factor_two
+#print axioms Aperanton.HardPartsProved4D.scalar_log_one_add_le_sub_sq
+#print axioms Aperanton.HardPartsProved4D.real_symm_spectral_decomp
+#print axioms Aperanton.HardPartsProved4D.half_log_det_add_le_trace_sub_relative_sq_mathlib
+#print axioms Aperanton.HardPartsProved4D.block_propagator_weitzenbock_logDet_drop
+#print axioms Aperanton.HardPartsProved4D.exists_holo_log_on_ball
+#print axioms Aperanton.HardPartsProved4D.holo_log_real_diameter
+#print axioms Aperanton.HardPartsProved4D.iteratedDeriv_real_of_complex
+#print axioms Aperanton.HardPartsProved4D.entire_ne_zero_iff_cumulantRadius
+#print axioms Aperanton.HardPartsProved4D.abs_sub_le_two_eta_div_one_sub
+#print axioms Aperanton.HardPartsProved4D.two_eta_div_one_sub_sq_le
+#print axioms Aperanton.HardPartsProved4D.cold_of_replica_coalescence

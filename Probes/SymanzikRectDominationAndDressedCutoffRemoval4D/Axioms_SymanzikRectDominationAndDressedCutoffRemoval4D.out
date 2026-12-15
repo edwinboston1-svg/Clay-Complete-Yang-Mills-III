@@ -1,0 +1,25 @@
+'Aperanton.SymanzikRectDominationAndDressedCutoffRemoval4D.rect1x2Holonomy4D_eq_conj_plaq_mul_plaq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SymanzikRectDominationAndDressedCutoffRemoval4D.symanzikRect_deficit_le_eight_wilsonDeficit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SymanzikRectDominationAndDressedCutoffRemoval4D.dressedBoltzmann4D_twoSided_wilsonDeficit_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SymanzikRectDominationAndDressedCutoffRemoval4D.faithfulRateConst_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SymanzikRectDominationAndDressedCutoffRemoval4D.faithful_plaquette_equipartition_mean_evenBox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SymanzikRectDominationAndDressedCutoffRemoval4D.wilsonDeficitPartition_logRatio_le_evenBox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SymanzikRectDominationAndDressedCutoffRemoval4D.dressedBoltzmann_cutoff_and_annulus_l1_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SymanzikRectDominationAndDressedCutoffRemoval4D.dressedExit_cutoffRemoval_to_generalRangeExit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

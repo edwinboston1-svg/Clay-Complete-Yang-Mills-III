@@ -1,0 +1,28 @@
+'Aperanton.ParamagneticResolventFloorAndSpectralLogDetSplit4D.posDef_trace_inv_sq_mul_symm_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticResolventFloorAndSpectralLogDetSplit4D.orthogonal_involution_trace_sq_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticResolventFloorAndSpectralLogDetSplit4D.posDef_logDet_cubic_oddTaylor_prfs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticResolventFloorAndSpectralLogDetSplit4D.plaquette_incidence_count_eq_six' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticResolventFloorAndSpectralLogDetSplit4D.wilsonHessMatCurl_flat_le_24' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticResolventFloorAndSpectralLogDetSplit4D.flat_wilson_plus_staple_spectral_ceiling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticResolventFloorAndSpectralLogDetSplit4D.su2_su3_paramagnetic_resolvent_sq_floor_vs_u1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticResolventFloorAndSpectralLogDetSplit4D.involution_paramagnetic_cubic_logDet_reduction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticResolventFloorAndSpectralLogDetSplit4D.faithfulCarrier_flat_ceiling_and_haar_resolvent_weld' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

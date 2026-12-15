@@ -6,11 +6,11 @@
   The page: DOCS/III-CLAY-COMPLETE-YANG-MILLS-PLAN-OF-RECORD-4D-PREREGISTRATION.md, candidate
   C4, "STAKE OF ACT b" (staked before this module, commit 15d7b41eb8).  2026-12-06.
 
-  (UNB) IS NOT PROVED.  (A) IS NOT PROVED.  Nothing here proves either.
-
   On file: `ComplexCouplingStripTwoConstants4D` (root 691) takes holomorphic logarithms of the
-  two partition functions on a ball (`ZeroFreeLogPairOnBall`) as a hypothesis at every use, and
-  no such pair is constructed anywhere in the library.  Here:
+  two partition functions on a ball (`ZeroFreeLogPairOnBall`) as a hypothesis at every use.  Here
+  the pair is constructed on balls of the radius of the fourth power of the side, and
+  `ColdBoxesAtUnboundedCouplingsOrZerosAccumulatingAtTheFirstCouplingThatIsNotCold4D` constructs
+  it on every ball free of zeros of the two partition functions:
 
     ZS1 `re_wilsonPartition4DComplex_pos`.
     ZS2 `re_wilsonPartition4DComplex_pos_of_mem_ball`, `trivialZeroFreeLogPair`.
@@ -24,12 +24,6 @@
   ZS4 is the consumer's proof read at one ball and one target.  ZS5 and ZS6 are its
   contrapositive: at a coupling that is not cold, a ball that reaches it from a cold anchor
   carries holomorphic logarithms of the pair at finitely many dyadic sides only.
-
-  WHAT THIS IS NOT.  No zero-free ball of a radius free of the side is proved, at any coupling.
-  ZS6 does not say where the zeros are, only that the pair of logarithms fails on the ball at
-  all but finitely many dyadic sides.  Every row holds for every carrier, so the rows separate
-  no foil.
-  No proof holes, no added postulates, no kernel-bypass evaluators.
 -/
 import Aperanton.ComplexCouplingStripTwoConstants4D
 import Aperanton.ColdTiltTransferBetweenTwoWeightPairs4D

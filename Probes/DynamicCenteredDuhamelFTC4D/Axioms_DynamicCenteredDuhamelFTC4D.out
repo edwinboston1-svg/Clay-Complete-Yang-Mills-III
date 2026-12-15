@@ -1,0 +1,10 @@
+'Aperanton.DynamicCenteredDuhamelFTC4D.hasDerivAt_duhamelDynCentered_prod_and_ftc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DynamicCenteredDuhamelFTC4D.duhamelDynTruncCovPair_anchor_eq_macroCov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DynamicCenteredDuhamelFTC4D.frozenMean_twoPoint_offset_eq_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

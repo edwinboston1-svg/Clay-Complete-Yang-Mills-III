@@ -1,0 +1,26 @@
+'Aperanton.FluxSurfaceGasTable.starBound_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FluxSurfaceGasTable.rate_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FluxSurfaceGasTable.exact_rows_le_wall_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FluxSurfaceGasTable.all_rows_le_top_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FluxSurfaceGasTable.top_rate_at_sixteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FluxSurfaceGasTable.three_mul_rate_pow_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FluxSurfaceGasTable.su2ColdWindowUpTo_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FluxSurfaceGasTable.SU2ColdWindowUpTo.anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FluxSurfaceGasTable.two_mul_recordThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FluxSurfaceGasTable.proved_lt_recordThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FluxSurfaceGasTable.exists_cold_box_of_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FluxSurfaceGasTable.anchor_of_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FluxSurfaceGasTable.anchor_of_fluxSurfaceGasWindowStatement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxSurfaceGasTable.recordThreshold_lt_faithfulOneLoopSlope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxSurfaceGasTable.recordThreshold_lt_of_firstSizeCondition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxSurfaceGasTable.su2_recordThreshold_lt_of_firstSizeCondition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxSurfaceGasTable.recordInput_cases' depends on axioms: [propext]
+LEAN_RC=0

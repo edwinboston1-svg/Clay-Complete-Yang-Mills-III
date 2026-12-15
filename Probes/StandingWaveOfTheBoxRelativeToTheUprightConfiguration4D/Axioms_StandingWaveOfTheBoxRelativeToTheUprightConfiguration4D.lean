@@ -1,0 +1,11 @@
+import Aperanton.StandingWaveOfTheBoxRelativeToTheUprightConfiguration4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.StandingWaveUpright.plaquetteHolonomy4D_upright
+#print axioms Aperanton.StandingWaveUpright.wilsonBoltzmann4D_upright
+#print axioms Aperanton.StandingWaveUpright.wilsonBoltzmann4D_div_upright
+#print axioms Aperanton.StandingWaveUpright.deficit_eq_half_sum_normSq
+#print axioms Aperanton.StandingWaveUpright.deficit_nonneg_and_le
+#print axioms Aperanton.StandingWaveUpright.charBoltzmann_div_upright_eq
+#print axioms Aperanton.StandingWaveUpright.ymExpect4D_add_const_eq

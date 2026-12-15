@@ -1,0 +1,46 @@
+'Aperanton.ComplexCouplingContinuation.normSq_cos_sub_normSq_sin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComplexCouplingContinuation.normSq_sin_le_normSq_cos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComplexCouplingContinuation.normSq_sin_lt_normSq_cos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComplexCouplingContinuation.cos_ne_zero_of_abs_re_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComplexCouplingContinuation.norm_tan_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ComplexCouplingContinuation.norm_tan_lt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ComplexCouplingContinuation.half_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ComplexCouplingContinuation.half_im' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ComplexCouplingContinuation.slitMap_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ComplexCouplingContinuation.slitMap_mem_closedBall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComplexCouplingContinuation.slitMap_mem_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ComplexCouplingContinuation.slitMap_differentiableAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComplexCouplingContinuation.slitMap_of_re_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ComplexCouplingContinuation.slitMap_ofReal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ComplexCouplingContinuation.norm_le_of_slitDisc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ComplexCouplingContinuation.gainAngle_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ComplexCouplingContinuation.gainAngle_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ComplexCouplingContinuation.tan_gainAngle_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ComplexCouplingContinuation.tan_gainAngle_lt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ComplexCouplingContinuation.gain_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ComplexCouplingContinuation.gain_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ComplexCouplingContinuation.cold_on_shifted_segment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComplexCouplingContinuation.unboundedCold_of_continuation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComplexCouplingContinuation.unboundedCold_of_complex_continuation_of_the_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComplexCouplingContinuation.su2_unboundedCold_of_continuation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

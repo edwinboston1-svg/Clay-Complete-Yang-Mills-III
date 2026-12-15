@@ -1,0 +1,42 @@
+import Aperanton.FlatTestsOfTheOutsideStatementAreLimitsOfTestsCarriedByDistinctPoints4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.OutsideCutoff.one_le_wt
+#print axioms Aperanton.OutsideCutoff.wt_pos
+#print axioms Aperanton.OutsideCutoff.DB_of_flat
+#print axioms Aperanton.OutsideCutoff.DB_zero_of_flat
+#print axioms Aperanton.OutsideCutoff.slot_apply_self
+#print axioms Aperanton.OutsideCutoff.slot_apply_of_ne
+#print axioms Aperanton.OutsideCutoff.seg_apply_self
+#print axioms Aperanton.OutsideCutoff.seg_apply_of_ne
+#print axioms Aperanton.OutsideCutoff.collapse_add
+#print axioms Aperanton.OutsideCutoff.collapse_not_injective
+#print axioms Aperanton.OutsideCutoff.slot_eq_sum
+#print axioms Aperanton.OutsideCutoff.wt_le_of_slot
+#print axioms Aperanton.OutsideCutoff.rpow_wt_le
+#print axioms Aperanton.OutsideCutoff.vanishing_order
+#print axioms Aperanton.OutsideCutoff.contDiff_bump4c
+#print axioms Aperanton.OutsideCutoff.hasCompactSupport_bump4c
+#print axioms Aperanton.OutsideCutoff.bump4c_eq_one
+#print axioms Aperanton.OutsideCutoff.bump4c_eq_zero
+#print axioms Aperanton.OutsideCutoff.contDiff_bumpNc
+#print axioms Aperanton.OutsideCutoff.hasCompactSupport_bumpNc
+#print axioms Aperanton.OutsideCutoff.bumpNc_eq_one
+#print axioms Aperanton.OutsideCutoff.bumpNc_eq_zero
+#print axioms Aperanton.OutsideCutoff.abs_prod_map_le
+#print axioms Aperanton.OutsideCutoff.DB_comp_scaled
+#print axioms Aperanton.OutsideCutoff.pairMap_apply
+#print axioms Aperanton.OutsideCutoff.pairMap_ev
+#print axioms Aperanton.OutsideCutoff.contDiff_kf
+#print axioms Aperanton.OutsideCutoff.contDiff_cut
+#print axioms Aperanton.OutsideCutoff.cut_eq_zero
+#print axioms Aperanton.OutsideCutoff.cut_eq_one
+#print axioms Aperanton.OutsideCutoff.DB_prod
+#print axioms Aperanton.OutsideCutoff.exists_DB_cut
+#print axioms Aperanton.OutsideCutoff.contDiff_rho
+#print axioms Aperanton.OutsideCutoff.rho_eq_one
+#print axioms Aperanton.OutsideCutoff.rho_eq_zero
+#print axioms Aperanton.OutsideCutoff.exists_DB_rho
+#print axioms Aperanton.OutsideCutoff.norm_sq_le_wt
+#print axioms Aperanton.OutsideCutoff.exists_carriedInj_near_of_flat

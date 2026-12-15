@@ -1,0 +1,80 @@
+'Aperanton.MonopoleFreeCosetIsingAndThinVortexFreeze4D.zmod2Sign' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MonopoleFreeCosetIsingAndThinVortexFreeze4D.su2ZMod2Elem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MonopoleFreeCosetIsingAndThinVortexFreeze4D.zmod2_add_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MonopoleFreeCosetIsingAndThinVortexFreeze4D.zmod2_neg_eq_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MonopoleFreeCosetIsingAndThinVortexFreeze4D.zmod2Sign_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MonopoleFreeCosetIsingAndThinVortexFreeze4D.su2ZMod2Elem_add_and_char' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MonopoleFreeCosetIsingAndThinVortexFreeze4D.isingD1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MonopoleFreeCosetIsingAndThinVortexFreeze4D.isingGaugePartition4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MonopoleFreeCosetIsingAndThinVortexFreeze4D.su2ZMod2LinkAct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MonopoleFreeCosetIsingAndThinVortexFreeze4D.su2ZMod2Twist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MonopoleFreeCosetIsingAndThinVortexFreeze4D.su2_cosetSum_eq_isingGaugePartition4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MonopoleFreeCosetIsingAndThinVortexFreeze4D.integral_isingGaugePartition4D_eq_card_mul_twPartition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MonopoleFreeCosetIsingAndThinVortexFreeze4D.realNegBit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MonopoleFreeCosetIsingAndThinVortexFreeze4D.real_eq_zmod2Sign_mul_abs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MonopoleFreeCosetIsingAndThinVortexFreeze4D.isingGaugePartition4D_sign_abs_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MonopoleFreeCosetIsingAndThinVortexFreeze4D.isingGaugePartition4D_monopoleFree_sector_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MonopoleFreeCosetIsingAndThinVortexFreeze4D.isingGaugePartition4D_thick_vortex_match' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MonopoleFreeCosetIsingAndThinVortexFreeze4D.isingGaugePartition4D_eq_card_ker_mul_exp_sum_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MonopoleFreeCosetIsingAndThinVortexFreeze4D.site4DOf' depends on axioms: [propext]
+'Aperanton.MonopoleFreeCosetIsingAndThinVortexFreeze4D.exists_frustrated_plaquette_on_twoTorus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MonopoleFreeCosetIsingAndThinVortexFreeze4D.walshChar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MonopoleFreeCosetIsingAndThinVortexFreeze4D.IsWalshNonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MonopoleFreeCosetIsingAndThinVortexFreeze4D.walsh_orthogonality' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MonopoleFreeCosetIsingAndThinVortexFreeze4D.walsh_inversion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MonopoleFreeCosetIsingAndThinVortexFreeze4D.gks_first_walshNonneg_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MonopoleFreeCosetIsingAndThinVortexFreeze4D.walshHamiltonian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MonopoleFreeCosetIsingAndThinVortexFreeze4D.gks_second_ginibre_cov_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

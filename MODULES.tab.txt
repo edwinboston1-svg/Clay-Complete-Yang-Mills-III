@@ -153,6 +153,7 @@
 276	imported by the main module	CliffordOverlapIndex4D	
 277	imported by the main module	ThetaVacuumAndPredictiveGlueballs	
 278	imported by the main module	SchwingerCauchyAndComputedMask4D	
+280	cited, not imported by the main module	CrossoverContractReading4D	
 282	imported by the main module	FrobeniusDescentAndDeuringLaw	
 283	imported by the main module	GroundedContinuumSynthesis4D	
 284	imported by the main module	MasterSynthesis	
@@ -224,7 +225,7 @@
 388	imported by the main module	DivFreeSchwartzVortexRingDatum3D	
 389	imported by the main module	NavierStokesSmoothUniquenessAndStatementC3D	
 390	imported by the main module	DekastylonClaySynthesis	
-391	imported by the main module	ClayCompleteJaffeWittenTarget4D	declaration ClayCompleteYangMills4D
+391	imported by the main module	ClayCompleteJaffeWittenTarget4D	declaration ClayCompleteFaithfulYangMills4D; declaration ClayCompleteYangMills4D; declaration ClayYangMillsStatement4D; declaration ClayYangMillsUniformCarrierStatement4D
 392	imported by the main module	SectorPurityOptions	
 393	imported by the main module	ClaySpecVacuumUnique4D	
 394	imported by the main module	ColdBoxCompanionSpecs4D	root 394
@@ -328,6 +329,7 @@
 497	imported by the main module	PerfectDecimation	declaration su2_cold_window_le_241
 498	cited, not imported by the main module	BondMoveAllAxes4D	
 523	cited, not imported by the main module	VmfBounds	root 523
+524	cited, not imported by the main module	WilsonExcitedTrace4D	
 526	imported by the main module	DressedDobrushinColdBase4D	
 527	imported by the main module	SymanzikPolymerLatticeReblock4D	
 528	imported by the main module	ColdClassHotWilsonGuard4D	
@@ -396,12 +398,17 @@
 593	imported by the main module	EvenParityJacobianAndFirstCrossingWeld4D	
 595	imported by the main module	UnimodalCoverAndWeakenedStepTransition4D	
 597	imported by the main module	UVBareWilsonSubExpMoments4D	
+598	cited, not imported by the main module	CombesThomasLogDetAndNonlinearStepClosure4D	
 599	imported by the main module	UVNonAbelianCumulantSeparationAndLogWeld4D	
 600	cited, not imported by the main module	MasterMinimalCoreContinuumGap4D	declaration clayYangMillsUniformCarrier_and_statement_of_minimalCore; root 600
 603	imported by the main module	FourierFreeBalabanFibreGapAndCert4D	
+606	cited, not imported by the main module	BanachTubeTwoLoopScheduleFormB4D	
+607	cited, not imported by the main module	MultiChannelEuclideanWardOPEAndCP104D	
 610	imported by the main module	WeibullJointMGFAndCrossoverLipschitz4D	
+611	cited, not imported by the main module	DyadicL2CurvedRGInvariantAndHafnian4D	
 613	imported by the main module	MultiChannelTraceAnomalyAndScaleExclusion4D	
 614	imported by the main module	CurvedShellSubGaussianAndHoffBMaster4D	
+615	cited, not imported by the main module	PerfectDecimationKeptWireAndChessboardFTC4D	
 616	imported by the main module	QuotientUrsell4AndMovingOctaveAFWeld4D	
 618	imported by the main module	PeriodicTwistFluxColdAndSUNFrustratedBarrier4D	
 619	imported by the main module	All20FamiliesSpanningCutSetAndHlfFreeHoffB4D	
@@ -462,13 +469,15 @@
 687	imported by the main module	CentralCoverClusterAndBridgeDischarge4D	declaration allSimple_spanningCutSet_clayStatements4D_of_centralCover_clusterFree; root 687
 688	imported by the main module	NonTrivialCenterBridgeCollarAndDuhamelMatch4D	
 689	imported by the main module	ShellRiccatiPotentialAndExtensiveCollarTail4D	
+690	cited, not imported by the main module	DefectCurvatureSeamCovariance4D	
 691	cited, not imported by the main module	ComplexCouplingStripTwoConstants4D	
 692	imported by the main module	SpanningCutSetLayer2ARotAFUrsellReduction4D	declaration FaithfulUVBoxCumulant4Hyp; declaration TestFreeOffDiagMidpointHyp
 693	imported by the main module	IdentityCoverSpecSO4AndReflDischarge4D	
+696	cited, not imported by the main module	ColdSublevelSuperExpSlopeAndFeynmanHellmann4D	
 697	imported by the main module	MidpointLocalShiftUnwrapping4D	
 698	imported by the main module	KovacsTomboulisCosetTwistIdentity4D	
 699	cited, not imported by the main module	NeutralDefectLevelSplitAndLandauSlope4D	root 699
-701	imported by the main module	FiniteCeilingCriticalPointAndBoundedCouplingUNB4D	declaration lastColdOf_lt_double; root 701
+701	imported by the main module	FiniteCeilingCriticalPointAndBoundedCouplingUNB4D	declaration lastColdOf_lt_double; declaration unboundedCold_iff_compact_ceiling_divergent_slopes; root 701
 702	imported by the main module	FrequentCompactWindowNeutralFluxUNB4D	
 704	imported by the main module	LogFreePlaquetteMomentsAndCouplingRadii4D	
 705	imported by the main module	WeitzenbockLatticeGreenTent4D	
@@ -491,9 +500,11 @@
 727	imported by the main module	SmallFieldLaplaceCoulombAndIROctaveStability4D	
 728	imported by the main module	IdentityCoverAllChannelAsympReflAndFourSectorGram4D	
 731	cited, not imported by the main module	PinnedBoundaryHolonomyReflectionPositivity4D	
+732	cited, not imported by the main module	MonopoleFreeCosetIsingAndThinVortexFreeze4D	
 733	cited, not imported by the main module	CovariantKatoDiamagneticAndGaugeInvFriedrichs4D	
 734	imported by the main module	HalfTorusExactClosureAndFullKScheduleMGF4D	
 736	imported by the main module	AdditiveSlackTraceRungAndChiSqMutual4D	
+739	cited, not imported by the main module	SubLogTwoShortTimeAmplifierAndUnboundedColdIff4D	
 742	imported by the main module	RenyiHalfTimeFeynmanHellmannAndTruncationFreeSlope4D	
 744	imported by the main module	BallInteriorGaugeAndAnisotropicCubeSubGamma4D	
 745	imported by the main module	IdentityCoverShellCovWardLimitAndOPEDefectDischarge4D	
@@ -528,7 +539,7 @@
 791	imported by the main module	CrossingFormsPrimitiveLayer3BCorrelatorClayWeld4D	
 796	imported by the main module	PairLawChainFormAndOneStepSlope4D	
 797	imported by the main module	RayleighRatesAtLastColdUnboundedCold4D	
-798	imported by the main module	OneSidedRayleighRatesUnboundedCold4D	
+798	imported by the main module	OneSidedRayleighRatesUnboundedCold4D	declaration unboundedCold_iff_oneSidedRates_at_lastCold
 799	imported by the main module	LevelsHalvingUnboundedCold4D	root 799
 800	imported by the main module	ColdGainOneTargetWeakCoupling4D	
 801	imported by the main module	ColdGainWindowFormAndForwardStepJoin4D	
@@ -805,7 +816,7 @@
 1141	imported by the main module	ExponentialMomentsOfNestedMeansFromIncrementBounds4D	root 1141
 1143	imported by the main module	LadderConditionalMeansAreNestedAndRungTermsHaveExponentialMoments4D	root 1143
 1144	imported by the main module	FourClausesOfTheMatchingFormAndItsReducedForms4D	declaration LastColdMatchingFourClauses; declaration clayComplete4D_of_fourClauses; root 1144
-1145	cited, not imported by the main module	ConditionedPlanarSquareBoxFromTheRemainderBeyondTreeLevel4D	root 1145
+1145	cited, not imported by the main module	ConditionedPlanarSquareBoxFromTheRemainderBeyondTreeLevel4D	declaration spanningCutSetCondPlanarSquareBoxHyp_of_treeLevel_remainder; root 1145
 1146	cited, not imported by the main module	LastColdCouplingShadowsTheInverseFlowOfTheEntryBox4D	root 1146
 1147	imported by the main module	GroundedTheoryWithTheGapOfTheColdBoxFromTheCoverSchedule4D	
 1150	imported by the main module	GroundedTheoryWithTheGapOfTheColdBoxFromTheFourLayerWeld4D	root 1150
@@ -870,15 +881,16 @@
 1213	cited, not imported by the main module	ColdReadSchedulesTendToInfinityUnderTheFirstTwoStatements4D	root 1213
 1216	imported by the main module	AnchorRefutesTheUnreachedThresholdOfTheSandwich4D	root 1216
 1219	imported by the main module	ThreeFormsOfTheAnchorAreRuledOut4D	root 1219
-1221	imported by the main module	FirstStatementExactForm4D	
+1221	imported by the main module	FirstStatementExactForm4D	declaration uvColdTiltSandwich_iff_wholeTilt_and_upperEndpoint; name
 1222	imported by the main module	PureTwoLoopScheduleViolatesTheStepSandwichOfTheLastColdSchedule4D	
 1224	imported by the main module	FinishLineOnTheFloorOfTheFourPointCumulantOfTheCubeField4D	declaration CubeFieldFourPointFloorHyp
+1225	cited, not imported by the main module	AnchorOfTheSecondStatementIsAPropertyOfTheThresholdAlone4D	name
 1228	imported by the main module	ShortDistanceBundlesFromTheTestFreeMidpointStatement4D	
 1230	imported by the main module	FourPointFloorFailsAtTheHaarSchedule4D	
 1231	cited, not imported by the main module	TwoLadderComparisonOnAGoodEventOfBaseFields4D	root 1231
 1232	imported by the main module	GoodEventIsEverythingAboveTwiceTheCarrierDimension4D	
 1234	imported by the main module	FourthAndSixthStatementsFromWilsonsOwnCorrelators4D	declaration WilsonTwoLoopTwoPointMatch
-1235	imported by the main module	FinishLineOnOneColdSequenceWithSummableTwoLoopSteps4D	root 1235
+1235	imported by the main module	FinishLineOnOneColdSequenceWithSummableTwoLoopSteps4D	declaration ColdSequenceWithSummableTwoLoopSteps; root 1235
 1238	imported by the main module	ColdScheduleFormsHoldTriviallyAtTheBaseSideZero4D	
 1239	imported by the main module	FourPointFloorFailsAlongTheFastCoolingSchedule4D	
 1242	cited, not imported by the main module	WardIdentityOfTheLinkMeasureAlongAOneParameterSubgroup4D	root 1242
@@ -892,7 +904,104 @@
 1261	cited, not imported by the main module	AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D	root 1261
 1262	cited, not imported by the main module	GaussianTelescopeOfTheBlockStepForTheOneLoopReading4D	root 1262
 1263	cited, not imported by the main module	MeasuredRowsOfTheInstrumentsBesideTheKernelConstants4D	name; root 1263
-1264	imported by the main module	ClayMasterAssembly4D	declaration MatchingRoute; declaration SU2GapPremise; declaration SU2ThickSheetColdStep; declaration SU2ThickSheetStep
+1264	imported by the main module	ClayMasterAssembly4D	declaration FieldStatements; declaration GapPremise; declaration MatchingRoute; declaration SU2ColdWindowRoute
+1265	cited, not imported by the main module	OneColdBoxGivesOneClusteringRateOnEveryLargerTorus4D	root 1265
+1266	cited, not imported by the main module	PlaquetteEnergySumsClusterInTheVarianceFormOnEveryLargeTorus4D	root 1266
+1267	cited, not imported by the main module	WilsonExpectationAsANormalisedDensityOnFieldsWrittenSiteBySite4D	root 1267
+1268	cited, not imported by the main module	ConvergenceOnADenseSetWithOneSeminormBoundIsConvergenceEverywhere	root 1268
+1269	cited, not imported by the main module	OutsideStatementOfTheContinuumLimitOfSU2AndItsLatticeMeasure4D	root 1269
+1270	cited, not imported by the main module	ColdBoxesAlongTheOutsideCouplingsGiveTheGapOfTheOutsideLimit4D	root 1270
+1271	cited, not imported by the main module	SeparatedTensorsOfTheOutsideStatementAreFlatAtCollisions4D	root 1271
+1272	cited, not imported by the main module	TheGapOfTheOutsideLimitAlongItsOwnTimeAxis4D	root 1272
+1273	cited, not imported by the main module	TheReflectedPairingOfTheOutsideStatementIsASymmetricPositiveForm4D	root 1273
+1274	cited, not imported by the main module	TheSchwingerFunctionsOfTheOutsideStatementGrowPolynomiallyAlongTimeTranslations4D	root 1274
+1275	cited, not imported by the main module	TheOsterwalderSchraderDatumOfTheOutsideLimitAndItsMassGap4D	root 1275
+1276	cited, not imported by the main module	ColdBoxesAlongTheOutsideCouplingsAreColdBoxesAtUnboundedCouplings4D	root 1276
+1277	cited, not imported by the main module	TheOsterwalderSchraderDatumOfTheOutsideLimitIsNotTheVacuumAlone4D	root 1277
+1278	cited, not imported by the main module	ThePartialDerivativesOfTheOutsideStatementPassThroughSumsAndConvolutions4D	root 1278
+1279	cited, not imported by the main module	TestsCarriedByDistinctPointsAreLimitsOfSumsOfSeparatedTensors4D	root 1279
+1280	cited, not imported by the main module	IteratedLineDerivativesAlongListsAndTheirProductBound4D	root 1280
+1281	cited, not imported by the main module	FlatTestsOfTheOutsideStatementAreLimitsOfTestsCarriedByDistinctPoints4D	root 1281
+1282	cited, not imported by the main module	TheOutsideLimitOnEveryFlatTestIsFixedByItsLatticeMoments4D	root 1282
+1283	cited, not imported by the main module	OneColdBoxAboveTheThresholdIsTheAnchorOfTheTarget4D	root 1283
+1284	cited, not imported by the main module	UVAveragedDobrushinAndWeylAnisotropy4D	root 1284
+1285	cited, not imported by the main module	FreeLandingColdCrossoverAndBulkCoexistenceFoil4D	root 1285
+1286	cited, not imported by the main module	DynamicCenteredDuhamelFTC4D	root 1286
+1287	cited, not imported by the main module	PureUVCellAveragedSymanzikIsotropyAndUrsell4D	root 1287
+1288	cited, not imported by the main module	S3MeridianW1AndKeptDobrushinRow4D	root 1288
+1289	cited, not imported by the main module	KeptWireFatBlockRGKernel4D	root 1289
+1290	cited, not imported by the main module	MultiscaleWeylMidpointAndStressWardNoetherBridge4D	root 1290
+1291	cited, not imported by the main module	BoostTRDVZeroInteriorEntropyAndSchur4D	root 1291
+1292	cited, not imported by the main module	MetricLipschitzDobrushinAndS3Meridian4D	root 1292
+1293	cited, not imported by the main module	KantorovichDobrushinAndS3Hessian4D	root 1293
+1294	cited, not imported by the main module	UVBrillingerCumulantAndGoodEventAF4D	root 1294
+1295	cited, not imported by the main module	SquareRootPlaquetteCurvatureAndTask6Fix4D	root 1295
+1296	cited, not imported by the main module	PeriodicWalshTwistAndSUNFrustratedBarrier4D	root 1296
+1297	cited, not imported by the main module	StapledPolymerTwoLoopTrajectoryAndTransfer4D	root 1297
+1298	cited, not imported by the main module	CentrelessFluxVoidAndE8Group4D	root 1298
+1299	cited, not imported by the main module	Su2HeatBathTuran	root 1299
+1300	cited, not imported by the main module	AdaptiveResolventAndFrobeniusSphereDominance4D	root 1300
+1301	cited, not imported by the main module	MultiChannelTensorSO4Dim6Suppression4D	root 1301
+1302	cited, not imported by the main module	PerfectDecimationBesselConcavityAndBCStarNematic4D	root 1302
+1303	cited, not imported by the main module	ColdStepContractReading4D	root 1303
+1304	cited, not imported by the main module	MCLU4aAndUrsellBridge	root 1304
+1305	cited, not imported by the main module	FluxSurfaceGasStarTableAndColdWindowStatement4D	root 1305
+1306	cited, not imported by the main module	SingleStepCurvedSaddleAndClusterPushforward4D	root 1306
+1307	cited, not imported by the main module	DyadicWrappingMonotonicityAndPolymerReblockStep4D	root 1307
+1308	cited, not imported by the main module	SmallFieldPolymerReblockAndFormBWeld4D	root 1308
+1309	cited, not imported by the main module	IteratedFineCubeScheduleAndColdBoxFloor4D	root 1309
+1310	cited, not imported by the main module	IntrinsicOrbitLaplacianAndBanachStep4D	root 1310
+1311	cited, not imported by the main module	CoarseSmallFieldCutoffAndPeierlsMismatch4D	root 1311
+1312	cited, not imported by the main module	BalabanThreeZoneCutoffAndDressedAnnulus4D	root 1312
+1313	cited, not imported by the main module	SymanzikRectDominationAndDressedCutoffRemoval4D	root 1313
+1314	cited, not imported by the main module	NonTreeChartLocalizationAndSaddleSplit4D	root 1314
+1315	cited, not imported by the main module	CoarseBlockBackgroundActionAndChartCutoff4D	root 1315
+1316	cited, not imported by the main module	LocalCellPolymerPartitionAndVolumeFreeNonChart4D	root 1316
+1317	cited, not imported by the main module	SmoothQuarterAngleBackgroundAndSaddleRelaxation4D	root 1317
+1318	cited, not imported by the main module	CovariantQuarterSaddleActionAndNonlinearRelaxation4D	root 1318
+1319	cited, not imported by the main module	CurvedQuarterSaddleFluctuationExpansion4D	root 1319
+1320	cited, not imported by the main module	CurvedStapledKernelNormalizationAndGaussianSaddle4D	root 1320
+1321	cited, not imported by the main module	CurvedGaussianDetEvaluationAndOddTaylorFlow4D	root 1321
+1322	cited, not imported by the main module	AdjointRPAndPfaffianTwistDeletion4D	root 1322
+1323	cited, not imported by the main module	TwoLoopSandwichIncrementWindowAndThresholdAboveALargeStep4D	root 1323
+1324	cited, not imported by the main module	StandingWaveOfTheBoxRelativeToTheUprightConfiguration4D	root 1324
+1325	cited, not imported by the main module	ComparisonOfABoxReadThroughAnIsometryOfItsWaveSpace4D	root 1325
+1326	cited, not imported by the main module	TwistRatioOfTheIsingGaugeTotalFallsWithTheDial4D	root 1326
+1327	cited, not imported by the main module	ForwardStepAtTheLastColdCouplingsGivesColdBoxesAtUnboundedCouplings4D	root 1327
+1328	cited, not imported by the main module	ComparisonContinuedToComplexCouplingsGivesColdBoxesAtUnboundedCouplings4D	root 1328
+1329	cited, not imported by the main module	PartitionFunctionsFreeOfZerosNearTheRealCouplingsGiveColdBoxesAtUnboundedCouplings4D	root 1329
+1330	cited, not imported by the main module	AbsenceOfZerosOfThePartitionFunctionsAloneGivesColdBoxesAtUnboundedCouplings4D	root 1330
+1331	cited, not imported by the main module	ColdBoxesAtUnboundedCouplingsOrZerosAccumulatingAtTheFirstCouplingThatIsNotCold4D	root 1331
+1332	cited, not imported by the main module	ExactCurvedWilsonHessianAndParamagneticSplit4D	root 1332
+1333	cited, not imported by the main module	ZerosAtTheFirstCouplingWithNoColdBoxAndTheLastColdCouplingsOfTheLadder4D	root 1333
+1334	cited, not imported by the main module	InverseSquareKnabeAndPinnedBoxBismutWard4D	root 1334
+1335	cited, not imported by the main module	ZeroModeCommutatorSimonBartaGap4D	root 1335
+1336	cited, not imported by the main module	LocalAxialGaugeCurvatureBoundAndHessianPerturbation4D	root 1336
+1337	cited, not imported by the main module	ParamagneticResolventFloorAndSpectralLogDetSplit4D	root 1337
+1338	cited, not imported by the main module	CurrentStateToMillennium4D	root 1338
+1339	cited, not imported by the main module	VarianceOfTheActionKeepsTheZerosOfTheBoxTotalsOffTheRealAxisAndTheDensityReadings4D	root 1339
+1340	cited, not imported by the main module	HardPartsProved4D	root 1340
+1341	cited, not imported by the main module	RemainingPillarsProved4D	root 1341
+1342	cited, not imported by the main module	CurvedBlockHessianCubicControlAndLocalBoxStability4D	root 1342
+1343	cited, not imported by the main module	GeneralSimpleLieParaSplit4D	root 1343
+1344	cited, not imported by the main module	Section5ToIntegralBridge4D	root 1344
+1345	cited, not imported by the main module	SquareDeficitThirdOrderAndFrames4D	root 1345
+1346	cited, not imported by the main module	WeitzenbockSplitAndHaarJacobian4D	root 1346
+1347	cited, not imported by the main module	BalabanBlockPropagatorCoercivity4D	root 1347
+1348	cited, not imported by the main module	BalabanShermanMorrisonAndTomboulisDecimation4D	root 1348
+1349	cited, not imported by the main module	LogBlock	root 1349
+1350	cited, not imported by the main module	WilsonBlock	root 1350
+1351	cited, not imported by the main module	WilsonRemainder	root 1351
+1352	cited, not imported by the main module	WilsonTilt	root 1352
+1353	cited, not imported by the main module	WilsonInduction	root 1353
+1354	cited, not imported by the main module	WilsonAccuracy	root 1354
+1355	cited, not imported by the main module	WilsonTrace	root 1355
+1356	cited, not imported by the main module	SignedContact	root 1356
+1357	cited, not imported by the main module	SignedTwoLoop	root 1357
+1358	cited, not imported by the main module	SignedArea	root 1358
+1359	cited, not imported by the main module	SignedUniform	root 1359
+1360	cited, not imported by the main module	SignedDensity	root 1360
+1361	cited, not imported by the main module	SignedWindow	root 1361
 -	imported by the main module	BlockedWitnessTransport	
 -	imported by the main module	BondMoveDecimation4D	
 -	imported by the main module	ClaimZFullZoneSecular	
@@ -918,6 +1027,7 @@
 -	imported by the main module	CouplingSequence	
 -	imported by the main module	CrossoverCriterion	
 -	imported by the main module	DobrushinMeasure	
+-	cited, not imported by the main module	ExcitedTraceAtTheBar	
 -	imported by the main module	GephyrosisAutomaton	
 -	imported by the main module	GephyrosisBounds	
 -	imported by the main module	GephyrosisCertificate2D	

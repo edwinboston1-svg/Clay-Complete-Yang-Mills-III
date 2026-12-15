@@ -1,0 +1,13 @@
+'Aperanton.OutsideFlat.good_lineDeriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OutsideFlat.good_partialDeriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OutsideFlat.isCompact_supportBox' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OutsideFlat.contDiff_tensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OutsideFlat.tsupport_tensor_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OutsideFlat.finite_index_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OutsideFlat.flatOutside_tensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OutsideFlat.flat_tensor_of_separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OutsideFlat.positiveTime_tensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OutsideFlat.growth_on_separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OutsideFlat.permutation_on_separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OutsideFlat.euclidean_on_separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

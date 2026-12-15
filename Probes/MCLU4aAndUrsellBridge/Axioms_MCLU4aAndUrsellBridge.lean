@@ -1,0 +1,8 @@
+import Aperanton.MCLU4aAndUrsellBridge
+
+set_option autoImplicit false
+
+#print axioms SynthesisCrownMCLU4aUrsell.onePt_latticeMixedSiteCorr_and_schwinger_eq_origin
+#print axioms SynthesisCrownMCLU4aUrsell.onePt_schwinger_tube_and_vac_orthog_from_lattice
+#print axioms SynthesisCrownMCLU4aUrsell.reflPair_cover_to_quotient_floor
+#print axioms SynthesisCrownMCLU4aUrsell.intrinsic_faithfulTwoLoop_hUrsell4_lb_of_iterStapled

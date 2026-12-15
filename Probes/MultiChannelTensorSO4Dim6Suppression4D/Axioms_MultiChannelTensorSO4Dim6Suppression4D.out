@@ -1,0 +1,19 @@
+'Aperanton.MultiChannelTensorSO4Dim6Suppression4D.mtsr_latticeMixedSchwinger_so4_sub_eq_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiChannelTensorSO4Dim6Suppression4D.mtsr_latticeMixedSchwinger_so4_zero_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiChannelTensorSO4Dim6Suppression4D.mtsr_norm_latticeMixedSchwinger_so4_sub_le_of_covariant_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiChannelTensorSO4Dim6Suppression4D.mtsr_cllc1_hso4_log_of_symanzik_covariant_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiChannelTensorSO4Dim6Suppression4D.mtsr_mgfw3a_hrot_sc_of_symanzik_covariant_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiChannelTensorSO4Dim6Suppression4D.mtsr_spin2_rot01_covariant_vs_cubic_anisotropy_foil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

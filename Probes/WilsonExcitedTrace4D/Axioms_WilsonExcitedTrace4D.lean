@@ -1,0 +1,13 @@
+import Aperanton.WilsonExcitedTrace4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.WilsonExcitedTrace4D.poly_family
+#print axioms Aperanton.WilsonExcitedTrace4D.poly_excited_trace_window
+#print axioms Aperanton.WilsonExcitedTrace4D.poly_exists_state
+#print axioms Aperanton.WilsonExcitedTrace4D.excited_trace_eventually_window
+#print axioms Aperanton.WilsonExcitedTrace4D.su2_bar_excited_trace_window
+#print axioms Aperanton.WilsonExcitedTrace4D.finite_gap_of_correlation_limits
+#print axioms Aperanton.WilsonExcitedTrace4D.timeAxis_gap_le_of_correlation_limits
+#print axioms Aperanton.WilsonExcitedTrace4D.slice_gap_le_of_surviving_correlation
+#print axioms Aperanton.WilsonExcitedTrace4D.su2_lastCold_gap_le_of_surviving_correlation

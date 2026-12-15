@@ -1,0 +1,5 @@
+'Aperanton.WilsonStepControl.trace_plaquette' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonStepControl.action_taylor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonStepControl.top_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonStepControl.top_step_curved' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

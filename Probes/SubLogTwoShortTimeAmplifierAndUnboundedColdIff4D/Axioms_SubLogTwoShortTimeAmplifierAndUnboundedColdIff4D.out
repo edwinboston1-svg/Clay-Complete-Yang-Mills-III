@@ -1,0 +1,24 @@
+'Aperanton.SubLogTwoShortTimeAmplifierAndUnboundedColdIff4D.cubeSlice4D' does not depend on any axioms
+'Aperanton.SubLogTwoShortTimeAmplifierAndUnboundedColdIff4D.instNeZeroCubeSlice4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SubLogTwoShortTimeAmplifierAndUnboundedColdIff4D.instNeZeroDyadicConfBaseSLTA' depends on axioms: [propext]
+'Aperanton.SubLogTwoShortTimeAmplifierAndUnboundedColdIff4D.swapDefect4D_le_of_subLogTwo_shortTime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SubLogTwoShortTimeAmplifierAndUnboundedColdIff4D.swapDefect4D_cold_of_subLogTwo_shortTime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SubLogTwoShortTimeAmplifierAndUnboundedColdIff4D.unboundedCold_iff_subLogTwo_shortTime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SubLogTwoShortTimeAmplifierAndUnboundedColdIff4D.eventuallyCold_and_unboundedCold_of_sublinear_subLogTwo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SubLogTwoShortTimeAmplifierAndUnboundedColdIff4D.clayComplete4D_of_sublinear_subLogTwo_twoLoop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SubLogTwoShortTimeAmplifierAndUnboundedColdIff4D.unconditional_shortTime_subLogTwo_amplifies_4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

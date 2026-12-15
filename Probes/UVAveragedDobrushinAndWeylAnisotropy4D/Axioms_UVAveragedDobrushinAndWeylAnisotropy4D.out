@@ -1,0 +1,31 @@
+'Aperanton.UVAveragedDobrushinAndWeylAnisotropy4D.averaged_dobrushin_comparison_no_target_uniqueness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVAveragedDobrushinAndWeylAnisotropy4D.averaged_dobrushin_twoSite_zeroSlack_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVAveragedDobrushinAndWeylAnisotropy4D.variational_block_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVAveragedDobrushinAndWeylAnisotropy4D.pythagorean_sublattice_congruence_index' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVAveragedDobrushinAndWeylAnisotropy4D.pythagorean_cell_moment_isotropy_L5_L13' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVAveragedDobrushinAndWeylAnisotropy4D.weyl_polarization_21x21_spectrum_and_seven_elevenths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVAveragedDobrushinAndWeylAnisotropy4D.coprime_power_group_dense_in_pos_reals' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVAveragedDobrushinAndWeylAnisotropy4D.o4S2_ctrl_diag_and_ctrl_kappa8_exact_controls' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVAveragedDobrushinAndWeylAnisotropy4D.halfFloor_oneHomog_bkm_and_twoSlab_anchor_foil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVAveragedDobrushinAndWeylAnisotropy4D.uadw_dobrushin_weyl_home_exports' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

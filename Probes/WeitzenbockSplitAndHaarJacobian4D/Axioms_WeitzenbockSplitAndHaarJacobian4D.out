@@ -1,0 +1,81 @@
+'Aperanton.WeitzenbockSplitAndHaarJacobian4D.stepFwd_stepBwd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeitzenbockSplitAndHaarJacobian4D.stepBwd_stepFwd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeitzenbockSplitAndHaarJacobian4D.stepFwd_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeitzenbockSplitAndHaarJacobian4D.sum_stepFwd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeitzenbockSplitAndHaarJacobian4D.frobInnerC_sub_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeitzenbockSplitAndHaarJacobian4D.frobInnerC_sub_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeitzenbockSplitAndHaarJacobian4D.frobNormSqC_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeitzenbockSplitAndHaarJacobian4D.frobNormSqC_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeitzenbockSplitAndHaarJacobian4D.frobNormSqC_sub_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeitzenbockSplitAndHaarJacobian4D.incomingField_stepFwd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeitzenbockSplitAndHaarJacobian4D.bochnerForm_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeitzenbockSplitAndHaarJacobian4D.exact_lattice_weitzenbock_bochner_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeitzenbockSplitAndHaarJacobian4D.wilsonHessMatWeitz_isSymm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeitzenbockSplitAndHaarJacobian4D.wilsonHessMatWeitz_lorentzOffDiag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeitzenbockSplitAndHaarJacobian4D.trace_lorentzBlockDiag_mul_weitzenbock_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeitzenbockSplitAndHaarJacobian4D.wilsonHessMatWeitz_abelian_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeitzenbockSplitAndHaarJacobian4D.flat_feynman_gauge_eq_four_scalar_laplacians' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeitzenbockSplitAndHaarJacobian4D.one_div_sqrt_two_sq_fast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeitzenbockSplitAndHaarJacobian4D.so3BasisFast_orth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeitzenbockSplitAndHaarJacobian4D.so3BasisFast_comm_01' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeitzenbockSplitAndHaarJacobian4D.so3BasisFast_comm_12' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeitzenbockSplitAndHaarJacobian4D.so3BasisFast_comm_20' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeitzenbockSplitAndHaarJacobian4D.so3BasisFast_comm_all' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeitzenbockSplitAndHaarJacobian4D.frobInnerC_comm_cyclic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeitzenbockSplitAndHaarJacobian4D.frobInnerC_ad_skew' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeitzenbockSplitAndHaarJacobian4D.sum_frobNormSq_ad_and_trace_ad_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeitzenbockSplitAndHaarJacobian4D.history_C3_to_C7_multi_equilibrium_general' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeitzenbockSplitAndHaarJacobian4D.two_equilibria_witness_log_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeitzenbockSplitAndHaarJacobian4D.so3LieSubalgebraFrameFast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeitzenbockSplitAndHaarJacobian4D.u1LieSubalgebraFrame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

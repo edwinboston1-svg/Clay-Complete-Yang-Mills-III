@@ -1,0 +1,19 @@
+'Aperanton.ZeroModeCommutatorSimonBartaGap4D.harmonicOscillator1D_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ZeroModeCommutatorSimonBartaGap4D.crossProduct3D_transverse_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ZeroModeCommutatorSimonBartaGap4D.barta_radial_linear_3D_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ZeroModeCommutatorSimonBartaGap4D.su2ZeroMode_simon_split_and_ground_bound_4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ZeroModeCommutatorSimonBartaGap4D.faithfulCarrier_adSq_trace_sqrt_lower_4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ZeroModeCommutatorSimonBartaGap4D.abelian_zeroMode_infimum_zero_and_candor_4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

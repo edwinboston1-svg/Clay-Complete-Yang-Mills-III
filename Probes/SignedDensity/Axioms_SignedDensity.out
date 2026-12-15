@@ -1,0 +1,4 @@
+'Aperanton.SignedWilson.cost_per_volume_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SignedWilson.uniform_bulk_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SignedWilson.signed_of_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,163 @@
+'Aperanton.ZerosAndTheLadder.swapDefect4D_le_twoConstants_of_no_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ZerosAndTheLadder.exists_cold_side_on_next_segment_of_no_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ZerosAndTheLadder.exists_first_noncold_with_zeros_at_all_large_sides' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ZerosAndTheLadder.mem_coldSet_of_zeros_away_from_every_coupling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ZerosAndTheLadder.eventually_le_lastColdOf_of_mem_coldSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ZerosAndTheLadder.eventually_le_lastColdScheduleOf_of_mem_coldSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ZerosAndTheLadder.tendsto_lastColdOf_of_zeros_away_from_every_coupling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ZerosAndTheLadder.tendsto_lastColdScheduleOf_of_zeros_away_from_every_coupling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ZerosAtEverySide.polynomial_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ZerosAtEverySide.cold_at_every_large_side_of_no_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ZerosAtEverySide.all_sides_on_disc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ZerosAtEverySide.all_sides_at_first_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ZerosAtEverySide.every_coupling_of_arbitrary_frequent_sides' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ZerosAtEverySide.tendsto_lastColdOf_of_zero_free_discs_at_frequent_sides' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ZerosAtEverySide.tendsto_lastColdScheduleOf_of_zero_free_discs_at_frequent_sides' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SurvivingZeros.strip_zeros' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SurvivingZeros.logDeriv_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SurvivingZeros.weight_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SurvivingZeros.regularized_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SurvivingZeros.moment_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SurvivingZeros.hankel_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SurvivingZeros.contour_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SurvivingZeros.weighted_jump_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SurvivingZeros.part_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SurvivingZeros.part_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SurvivingZeros.part_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SurvivingZeros.wilson_logDeriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SurvivingZeros.wilson_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SurvivingZeros.survivors_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SurvivingZeros.survivorCount_eq_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SurvivingZeros.survivorCount_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SurvivingZeros.survivorCount_eq_zero_of_no_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SurvivingZeros.real_sub_zero_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SurvivingZeros.weight_real_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SurvivingZeros.cold_of_few_survivors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SurvivingZeros.survivors_of_not_cold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SurvivingZeros.survivors_at_first_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SurvivingZeros.every_coupling_of_sparse_survivors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SurvivingZeros.tendsto_lastColdOf_of_sparse_survivors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SurvivingZeros.tendsto_lastColdScheduleOf_of_sparse_survivors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SurvivingZeros.annulus_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SurvivingZeros.disc_of_diameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SurvivingZeros.split_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SurvivingZeros.exists_far_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SurvivingZeros.exists_far_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SurvivingZeros.zeros_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SurvivingZeros.ratio_along_segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SurvivingZeros.norm_ratio_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SurvivingZeros.weight_ge_of_proj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SurvivingZeros.pow_le_pow_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SurvivingZeros.rpow_log_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SurvivingZeros.rate_of_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SurvivingZeros.small_on_large_disc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SurvivingZeros.ratio_along_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SurvivingZeros.path_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SurvivingZeros.cold_point_of_linearly_few_survivors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SurvivingZeros.linearly_many_survivors_of_bounded_cold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SurvivingZeros.unboundedCold_of_linearly_sparse_survivors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SurvivingZeros.tendsto_lastColdOf_of_linearly_sparse_survivors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SurvivingZeros.tendsto_lastColdScheduleOf_of_linearly_sparse_survivors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SurvivingZeros.ratio_poles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SurvivingZeros.part_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SurvivingZeros.wilson_poles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SurvivingZeros.survivor_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteWilsonOrbit.failed_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteWilsonOrbit.response_eq_defectSlope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteWilsonOrbit.failed_step_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteWilsonOrbit.orbit_increases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteWilsonOrbit.finite_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteWilsonOrbit.cold_sequence_of_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteWilsonOrbit.orbit_or_uniform_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteWilsonOrbit.uniform_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteWilsonOrbit.seed_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteWilsonOrbit.cold_sequence_of_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteWilsonOrbit.exists_seed_interval_cold_sequence_of_width' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteWilsonOrbit.exists_seed_interval_groundedGap_of_width' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LastColdCorrelation.general_lastCold_gap_le_of_surviving_correlation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LastColdCorrelation.general_lastCold_gap_le_of_eventually_surviving_correlation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClassicalGluing.gluing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClassicalGluing.slab_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClassicalGluing.slice_CS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClassicalGluing.slab_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClassicalGluing.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClassicalGluing.pair_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClassicalGluing.even_CS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClassicalGluing.poly_gluing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClassicalGluing.poly_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClassicalGluing.wilson_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClassicalGluing.cold_of_badShare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClassicalGluing.overlap_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClassicalGluing.product_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClassicalGluing.projection_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClassicalGluing.factor_of_reference_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClassicalGluing.sq_sub_le_of_share' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClassicalGluing.reference_of_pointwise_share' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClassicalGluing.transfer_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClassicalGluing.tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClassicalGluing.defect_le_entropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClassicalGluing.poly_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClassicalGluing.wilson_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClassicalGluing.hot_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClassicalGluing.poly_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClassicalGluing.wilson_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClassicalGluing.factorTest_of_referenceTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClassicalGluing.wilson_reference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClassicalGluing.referenceTest_of_pointwise_share' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClassicalGluing.wilson_pointwise_share' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClassicalGluing.step_of_sliceTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClassicalGluing.sequence_of_sliceTests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClassicalGluing.sequence_of_referenceTests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClassicalGluing.grounded_of_sliceTests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClassicalGluing.twoStep_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClassicalGluing.twoStep_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClassicalGluing.twoTotal_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClassicalGluing.twoState_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClassicalGluing.twoState_moving' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

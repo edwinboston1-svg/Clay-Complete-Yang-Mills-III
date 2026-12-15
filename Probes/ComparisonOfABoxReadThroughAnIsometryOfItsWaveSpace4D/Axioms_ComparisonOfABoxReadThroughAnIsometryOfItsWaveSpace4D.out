@@ -1,0 +1,57 @@
+'Aperanton.ComparisonThroughIsometry.trace_transpose_mul_self_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComparisonThroughIsometry.trace_transpose_idem_mul_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComparisonThroughIsometry.trace_idem_sandwich_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ComparisonThroughIsometry.trace_compress_mul_self_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComparisonThroughIsometry.opComparison_le_compress' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComparisonThroughIsometry.opComparison_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ComparisonThroughIsometry.opComparison_le_of_compress_eq_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComparisonThroughIsometry.opComparison_le_add_of_share' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComparisonThroughIsometry.trace_mul_gram_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ComparisonThroughIsometry.sq_mul_trace_le_of_dominates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComparisonThroughIsometry.opComparison_le_of_compress_dominates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComparisonThroughIsometry.opComparison_le_of_unit_wave' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComparisonThroughIsometry.opComparison_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ComparisonThroughIsometry.polyPartition4D_eq_gramSlice_trace_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComparisonThroughIsometry.gramSlice_transpose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ComparisonThroughIsometry.polyAxis0Defect_eq_opComparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComparisonThroughIsometry.polyAxis0Defect_le_of_isometry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComparisonThroughIsometry.polyAxis0Defect_le_add_of_isometry_share' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComparisonThroughIsometry.gramSlice_pow_two_mul_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComparisonThroughIsometry.polyAxis0Defect_le_of_isometry_dominates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComparisonThroughIsometry.polyAxis0Defect_le_of_unit_wave' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComparisonThroughIsometry.polyAxis0Defect_le_of_unit_wave_share' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,12 @@
+'Aperanton.SignedWilson.gap_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SignedWilson.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SignedWilson.loss_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SignedWilson.loss_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SignedWilson.loss_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SignedWilson.perSite_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SignedWilson.loss_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SignedWilson.axis_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SignedWilson.area_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SignedWilson.box_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SignedWilson.increment_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,38 @@
+import Aperanton.TheOsterwalderSchraderDatumOfTheOutsideLimitIsNotTheVacuumAlone4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.OutsideNonTrivial.continuous_energySum
+#print axioms Aperanton.OutsideNonTrivial.centeredMoment_one
+#print axioms Aperanton.OutsideNonTrivial.onePoint_eq_zero
+#print axioms Aperanton.OutsideNonTrivial.separated_pair
+#print axioms Aperanton.OutsideNonTrivial.separated_single
+#print axioms Aperanton.OutsideNonTrivial.tensor_pair
+#print axioms Aperanton.OutsideNonTrivial.tensor_single
+#print axioms Aperanton.OutsideNonTrivial.carriedInj_tensor
+#print axioms Aperanton.OutsideNonTrivial.carriedInj_sum
+#print axioms Aperanton.OutsideNonTrivial.S_sum
+#print axioms Aperanton.OutsideNonTrivial.tensor_pair_sum
+#print axioms Aperanton.OutsideNonTrivial.S2_sum
+#print axioms Aperanton.OutsideNonTrivial.S2_swap
+#print axioms Aperanton.OutsideNonTrivial.exists_small_pieces
+#print axioms Aperanton.OutsideNonTrivial.swapAt_swapAt
+#print axioms Aperanton.OutsideNonTrivial.swapMat_mulVec
+#print axioms Aperanton.OutsideNonTrivial.swapMat_mul_self
+#print axioms Aperanton.OutsideNonTrivial.swapMat_transpose
+#print axioms Aperanton.OutsideNonTrivial.swapMat_mem
+#print axioms Aperanton.OutsideNonTrivial.swapMat_inv
+#print axioms Aperanton.OutsideNonTrivial.moveTo_moveBack
+#print axioms Aperanton.OutsideNonTrivial.moveBack_moveTo
+#print axioms Aperanton.OutsideNonTrivial.contDiff_moveTo
+#print axioms Aperanton.OutsideNonTrivial.moveTo_apply_self
+#print axioms Aperanton.OutsideNonTrivial.swapMat_inv_mulVec_sub
+#print axioms Aperanton.OutsideNonTrivial.exists_reflected_form
+#print axioms Aperanton.OutsideNonTrivial.exists_orthogonal_vector
+#print axioms Aperanton.OutsideNonTrivial.exists_hilbert_vector
+#print axioms Aperanton.OutsideNonTrivial.nontrivial_of_outsideLimitData
+#print axioms Aperanton.OutsideNonTrivial.outside_limit_with_nonvacuous_mass_gap
+#print axioms Aperanton.OutsideNonTrivial.outside_bridge
+#print axioms Aperanton.OutsideNonTrivial.outside_bridge_of_cold_tori
+#print axioms Aperanton.OutsideNonTrivial.bridge_of_frequentlyColdTorus
+#print axioms Aperanton.OutsideNonTrivial.bridge_of_coldScale

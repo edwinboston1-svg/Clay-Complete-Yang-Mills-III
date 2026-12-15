@@ -1,0 +1,25 @@
+'Aperanton.NonTreeChartLocalizationAndSaddleSplit4D.coarseBlockBg_stapledPathHolonomy_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonTreeChartLocalizationAndSaddleSplit4D.extendTreeOne_interior_frobNorm_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonTreeChartLocalizationAndSaddleSplit4D.faithfulChartExtRadius_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonTreeChartLocalizationAndSaddleSplit4D.extendTreeOne_nonTree_vs_coarseBlockBg_frobNorm_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonTreeChartLocalizationAndSaddleSplit4D.nonTree_outside_expBall_exists_coarseLink_mismatch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonTreeChartLocalizationAndSaddleSplit4D.stepStapledWeight_eq_nonTreeChart_add_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonTreeChartLocalizationAndSaddleSplit4D.stepStapledNonChartTail_l1_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonTreeChartLocalizationAndSaddleSplit4D.threeZone_chartBootstrap_l1_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

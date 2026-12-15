@@ -1,0 +1,80 @@
+'Aperanton.DefectCurvatureSeamCovariance4D.sitePlaqSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DefectCurvatureSeamCovariance4D.continuous_sitePlaqSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DefectCurvatureSeamCovariance4D.plaqSum_eq_sum_sitePlaqSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DefectCurvatureSeamCovariance4D.sitePlaqSum_shiftConfig' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DefectCurvatureSeamCovariance4D.siteActionCov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DefectCurvatureSeamCovariance4D.siteActionCov_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DefectCurvatureSeamCovariance4D.actionVariance_eq_card_mul_sum_cov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DefectCurvatureSeamCovariance4D.localCovShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DefectCurvatureSeamCovariance4D.localCovShift_of_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DefectCurvatureSeamCovariance4D.defectCurvature_eq_localCovShift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DefectCurvatureSeamCovariance4D.defectCurvature_eq_pairedBulk_sub_antipodal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DefectCurvatureSeamCovariance4D.defectCurvature_bulkKernel_cancels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DefectCurvatureSeamCovariance4D.halfBlockSum0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DefectCurvatureSeamCovariance4D.halfBlockSum1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DefectCurvatureSeamCovariance4D.ymCov4D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DefectCurvatureSeamCovariance4D.defectCurvature_eq_subboxVar_sub_crossCov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DefectCurvatureSeamCovariance4D.cutOpenedPlaqSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DefectCurvatureSeamCovariance4D.continuous_cutOpenedPlaqSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DefectCurvatureSeamCovariance4D.cutOpenedBoltzmann4D_zero_eq_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DefectCurvatureSeamCovariance4D.cutOpenedActionVariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DefectCurvatureSeamCovariance4D.cutOpenedActionVariance_eq_gibbs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DefectCurvatureSeamCovariance4D.cutOpened_defectCurvature_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DefectCurvatureSeamCovariance4D.defectCurvature_le_of_localCovShift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DefectCurvatureSeamCovariance4D.defectSlope_le_of_localCovShift_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DefectCurvatureSeamCovariance4D.defectSlope_le_ratio_of_localCovShift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DefectCurvatureSeamCovariance4D.unboundedCold_of_localCovShift_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DefectCurvatureSeamCovariance4D.excitedSpectralDefect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DefectCurvatureSeamCovariance4D.vacuum_cancels_excitedSpectralDefect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DefectCurvatureSeamCovariance4D.hasDerivAt_excitedSpectralDefect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DefectCurvatureSeamCovariance4D.defectSlope_eq_excited_eigenvalue_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DefectCurvatureSeamCovariance4D.defectSlope_le_of_log_gap_beta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

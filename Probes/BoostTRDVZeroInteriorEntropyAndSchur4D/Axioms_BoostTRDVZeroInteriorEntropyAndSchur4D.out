@@ -1,0 +1,22 @@
+'Aperanton.BoostTRDVZeroInteriorEntropyAndSchur4D.ymKL4D_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoostTRDVZeroInteriorEntropyAndSchur4D.ymKL4D_eq_marginal_of_extInvariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoostTRDVZeroInteriorEntropyAndSchur4D.ymExpect4D_indicator_exp_le_of_extInvariant_kl_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoostTRDVZeroInteriorEntropyAndSchur4D.ymExpect4D_kl_variational_of_exp_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoostTRDVZeroInteriorEntropyAndSchur4D.ymExpect4D_highEntropy_cutoff_and_jointWeibull_mgf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoostTRDVZeroInteriorEntropyAndSchur4D.universalCovering_localWindow_schur_lb' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoostTRDVZeroInteriorEntropyAndSchur4D.gd2_peierls_vacuous_at_ln7776_foil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

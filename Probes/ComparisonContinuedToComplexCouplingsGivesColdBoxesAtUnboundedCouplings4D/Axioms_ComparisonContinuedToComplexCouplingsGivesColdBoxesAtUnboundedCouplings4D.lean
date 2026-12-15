@@ -1,0 +1,29 @@
+import Aperanton.ComparisonContinuedToComplexCouplingsGivesColdBoxesAtUnboundedCouplings4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.ComplexCouplingContinuation.normSq_cos_sub_normSq_sin
+#print axioms Aperanton.ComplexCouplingContinuation.normSq_sin_le_normSq_cos
+#print axioms Aperanton.ComplexCouplingContinuation.normSq_sin_lt_normSq_cos
+#print axioms Aperanton.ComplexCouplingContinuation.cos_ne_zero_of_abs_re_le
+#print axioms Aperanton.ComplexCouplingContinuation.norm_tan_le_one
+#print axioms Aperanton.ComplexCouplingContinuation.norm_tan_lt_one
+#print axioms Aperanton.ComplexCouplingContinuation.half_re
+#print axioms Aperanton.ComplexCouplingContinuation.half_im
+#print axioms Aperanton.ComplexCouplingContinuation.slitMap_sub
+#print axioms Aperanton.ComplexCouplingContinuation.slitMap_mem_closedBall
+#print axioms Aperanton.ComplexCouplingContinuation.slitMap_mem_ball
+#print axioms Aperanton.ComplexCouplingContinuation.slitMap_differentiableAt
+#print axioms Aperanton.ComplexCouplingContinuation.slitMap_of_re_eq_zero
+#print axioms Aperanton.ComplexCouplingContinuation.slitMap_ofReal
+#print axioms Aperanton.ComplexCouplingContinuation.norm_le_of_slitDisc
+#print axioms Aperanton.ComplexCouplingContinuation.gainAngle_pos
+#print axioms Aperanton.ComplexCouplingContinuation.gainAngle_lt
+#print axioms Aperanton.ComplexCouplingContinuation.tan_gainAngle_pos
+#print axioms Aperanton.ComplexCouplingContinuation.tan_gainAngle_lt_one
+#print axioms Aperanton.ComplexCouplingContinuation.gain_pos
+#print axioms Aperanton.ComplexCouplingContinuation.gain_le
+#print axioms Aperanton.ComplexCouplingContinuation.cold_on_shifted_segment
+#print axioms Aperanton.ComplexCouplingContinuation.unboundedCold_of_continuation
+#print axioms Aperanton.ComplexCouplingContinuation.unboundedCold_of_complex_continuation_of_the_comparison
+#print axioms Aperanton.ComplexCouplingContinuation.su2_unboundedCold_of_continuation

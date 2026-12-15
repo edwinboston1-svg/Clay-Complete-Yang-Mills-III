@@ -1,0 +1,3 @@
+'Aperanton.SignedWilson.min_deriv2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SignedWilson.contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

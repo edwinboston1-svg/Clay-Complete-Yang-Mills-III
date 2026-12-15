@@ -1,0 +1,16 @@
+'Aperanton.CovariantQuarterSaddleActionAndNonlinearRelaxation4D.covSmoothQuarterConfig_coarse_gauge_covariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantQuarterSaddleActionAndNonlinearRelaxation4D.covSmoothQuarterConfig_plaq_transport_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantQuarterSaddleActionAndNonlinearRelaxation4D.covSmoothQuarterConfig_plaquette_nonlinear_approx' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantQuarterSaddleActionAndNonlinearRelaxation4D.covSmoothQuarterNonTree_wilsonDeficit_relaxation_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantQuarterSaddleActionAndNonlinearRelaxation4D.covSmoothQuarterNonTree_symanzikRect_relaxation_and_chart_nesting' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

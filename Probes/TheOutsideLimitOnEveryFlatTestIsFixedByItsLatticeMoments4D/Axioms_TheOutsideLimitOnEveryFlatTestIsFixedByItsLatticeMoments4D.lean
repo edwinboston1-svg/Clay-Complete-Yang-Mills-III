@@ -1,0 +1,10 @@
+import Aperanton.TheOutsideLimitOnEveryFlatTestIsFixedByItsLatticeMoments4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.OutsideLatticeOrigin.seminorm_sub_le
+#print axioms Aperanton.OutsideLatticeOrigin.flat_sub
+#print axioms Aperanton.OutsideLatticeOrigin.exists_sepSpan_near_of_flat
+#print axioms Aperanton.OutsideLatticeOrigin.eq_on_flat_of_eq_on_separated
+#print axioms Aperanton.OutsideLatticeOrigin.lattice_origin_of_flat
+#print axioms Aperanton.OutsideLatticeOrigin.outside_limits_are_fixed_by_the_lattice

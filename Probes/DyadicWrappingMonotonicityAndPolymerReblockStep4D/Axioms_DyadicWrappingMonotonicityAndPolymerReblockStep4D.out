@@ -1,0 +1,25 @@
+'Aperanton.DyadicWrappingMonotonicityAndPolymerReblockStep4D.sixteen_mul_exp_neg_four_lt_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicWrappingMonotonicityAndPolymerReblockStep4D.dyadicWrapEnvelope_antitone_of_four_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicWrappingMonotonicityAndPolymerReblockStep4D.quartic_mul_exp_neg_le_inv_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicWrappingMonotonicityAndPolymerReblockStep4D.exists_dyadic_wrapping_side_threshold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicWrappingMonotonicityAndPolymerReblockStep4D.symanzikRect_and_patch_twoChannel_contraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicWrappingMonotonicityAndPolymerReblockStep4D.detRem3_wrapping_and_short_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicWrappingMonotonicityAndPolymerReblockStep4D.dyadicGradedTower_step_from_level_mayer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicWrappingMonotonicityAndPolymerReblockStep4D.faithful_derivedWrapping_and_betaIndexed_unboundedCold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

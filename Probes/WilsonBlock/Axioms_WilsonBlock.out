@@ -1,0 +1,10 @@
+'Aperanton.WilsonStepControl.fibre_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonStepControl.act_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonStepControl.score_obs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonStepControl.tilt_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonStepControl.pushLog_taylor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonStepControl.jump_obs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonStepControl.tilt_jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonStepControl.pushLog_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonStepControl.iterated_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

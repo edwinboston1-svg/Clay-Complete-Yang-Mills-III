@@ -1,0 +1,28 @@
+'Aperanton.CoarseBlockBackgroundActionAndChartCutoff4D.coarseBlockBg_plaquetteHolonomy_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseBlockBackgroundActionAndChartCutoff4D.coarseBlockBg_wilsonAction_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseBlockBackgroundActionAndChartCutoff4D.coarseBlockBg_wilsonDeficit_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseBlockBackgroundActionAndChartCutoff4D.coarseBlockBg_rect1x2Holonomy_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseBlockBackgroundActionAndChartCutoff4D.coarseBlockBg_symanzikRectAction_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseBlockBackgroundActionAndChartCutoff4D.chartPerturbed_plaquetteDeficit_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseBlockBackgroundActionAndChartCutoff4D.coarseSmallFieldCutoff_eq_one_on_chartBall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseBlockBackgroundActionAndChartCutoff4D.stepStapledChartPart_cutoff_eq_bare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CoarseBlockBackgroundActionAndChartCutoff4D.chartSaddle_sandwich_to_threeZone_l1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

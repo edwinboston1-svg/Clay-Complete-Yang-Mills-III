@@ -1,0 +1,89 @@
+'Aperanton.RemainingPillarsProved4D.radialShellIntegral_4D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RemainingPillarsProved4D.radialShellIntegral_ge_five' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RemainingPillarsProved4D.fiveD_shells_summable_and_tsum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RemainingPillarsProved4D.u1_quartic_shift_telescopes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RemainingPillarsProved4D.fourD_oneLoop_shift_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RemainingPillarsProved4D.polymerZ_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RemainingPillarsProved4D.polymerZ_deletion_contraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RemainingPillarsProved4D.polymerZ_sdiff_norm_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RemainingPillarsProved4D.dobrushin_cluster_expansion_zero_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RemainingPillarsProved4D.kotecky_preiss_exponential_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RemainingPillarsProved4D.pathVtx_zero' depends on axioms: [propext, Quot.sound]
+'Aperanton.RemainingPillarsProved4D.pathVtx_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RemainingPillarsProved4D.pathVtx_last' depends on axioms: [propext, Quot.sound]
+'Aperanton.RemainingPillarsProved4D.firstMeet_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RemainingPillarsProved4D.firstMeet_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RemainingPillarsProved4D.tailSwap_coalesces_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RemainingPillarsProved4D.firstMeet_tailSwap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RemainingPillarsProved4D.tailSwap_of_coalesces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RemainingPillarsProved4D.tailSwap_of_not_coalesces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RemainingPillarsProved4D.tailSwap_involutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RemainingPillarsProved4D.pathVtx_tailSwap_fst_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RemainingPillarsProved4D.pathVtx_tailSwap_snd_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RemainingPillarsProved4D.pathVtx_tailSwap_fst_high' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RemainingPillarsProved4D.pathVtx_tailSwap_snd_high' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RemainingPillarsProved4D.pathWeight_tailSwap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RemainingPillarsProved4D.slab_det_eq_nonCoal_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RemainingPillarsProved4D.slab_det_le_of_nonCoal_share' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RemainingPillarsProved4D.transpose_pow_of_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RemainingPillarsProved4D.matrix_pow_pos_of_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RemainingPillarsProved4D.history_C1_log_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RemainingPillarsProved4D.history_C2_even_defect_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RemainingPillarsProved4D.history_C3_to_C7_multi_equilibrium' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RemainingPillarsProved4D.one_sub_cos_ge_two_div_pi_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RemainingPillarsProved4D.u1_timeTwist_plane_action_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RemainingPillarsProved4D.u1_timeTwist_4D_cubic_action_ge_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RemainingPillarsProved4D.su2J1_unitary_and_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RemainingPillarsProved4D.su2J2_unitary_and_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RemainingPillarsProved4D.su2J1_su2J2_commutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RemainingPillarsProved4D.su2_twistEater_zero_action' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RemainingPillarsProved4D.os_gap_upper_bound_of_surviving_correlation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RemainingPillarsProved4D.abs_pow_mul_exp_neg_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RemainingPillarsProved4D.integrable_pow_mul_exp_neg_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RemainingPillarsProved4D.tendsto_pow_mul_exp_neg_sq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RemainingPillarsProved4D.centered_gaussian_ursell4_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

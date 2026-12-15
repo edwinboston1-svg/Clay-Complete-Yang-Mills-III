@@ -1,0 +1,50 @@
+'Aperanton.CurrentStateToMillennium4D.isTerminalHotBoundary_sSup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurrentStateToMillennium4D.not_unboundedCold_iff_exists_terminal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurrentStateToMillennium4D.unboundedCold_of_terminal_sparse_survivors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurrentStateToMillennium4D.part_ne_zero_on_ball_iff_hasCumulantRadius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurrentStateToMillennium4D.unboundedCold_of_uniform_cumulant_radius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurrentStateToMillennium4D.unboundedCold_of_criterion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurrentStateToMillennium4D.oneLoop_spin_orbital_balance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurrentStateToMillennium4D.exists_seq_of_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CurrentStateToMillennium4D.exists_coldChain_of_unboundedCold_and_uvStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurrentStateToMillennium4D.coldSequence_of_unboundedCold_and_uvStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurrentStateToMillennium4D.coldSequence_of_millennium_route' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurrentStateToMillennium4D.millennium_master_assembly_4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurrentStateToMillennium4D.millennium_of_terminal_sparse_survivors_and_uv_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurrentStateToMillennium4D.millennium_of_uniform_cumulant_radius_and_uv_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurrentStateToMillennium4D.millennium_of_unboundedCold_and_uv_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurrentStateToMillennium4D.millennium_of_orbit_width_on_seed_interval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurrentStateToMillennium4D.currentAperantonState4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

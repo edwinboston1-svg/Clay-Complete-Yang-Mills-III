@@ -1,0 +1,17 @@
+import Aperanton.ColdBoxesAlongTheOutsideCouplingsAreColdBoxesAtUnboundedCouplings4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.OutsideAnchor.outside_couplings_tendsto_atTop
+#print axioms Aperanton.OutsideAnchor.unboundedCold_of_coldAlong
+#print axioms Aperanton.OutsideAnchor.unboundedCold_of_outside_statement
+#print axioms Aperanton.OutsideAnchor.siteCount_cast
+#print axioms Aperanton.OutsideAnchor.coldAlong_of_coldTorus
+#print axioms Aperanton.OutsideAnchor.coldTorus_of_coldAlong
+#print axioms Aperanton.OutsideAnchor.exists_coldAlong_iff_exists_coldTorus
+#print axioms Aperanton.OutsideAnchor.coldAlong_premise_of_coldTorus_premise
+#print axioms Aperanton.OutsideAnchor.exists_cold_subsequence
+#print axioms Aperanton.OutsideAnchor.outsideLimitData_subseq
+#print axioms Aperanton.OutsideAnchor.defect_le_of_coldTorus
+#print axioms Aperanton.OutsideAnchor.frequentlyColdTorus_of_coldScale
+#print axioms Aperanton.OutsideAnchor.exists_frequentlyColdTorus_of_coldScale

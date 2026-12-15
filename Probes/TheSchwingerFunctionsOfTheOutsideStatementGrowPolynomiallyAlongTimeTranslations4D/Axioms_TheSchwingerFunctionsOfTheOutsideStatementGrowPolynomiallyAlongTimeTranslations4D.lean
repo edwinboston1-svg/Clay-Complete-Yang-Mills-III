@@ -1,0 +1,18 @@
+import Aperanton.TheSchwingerFunctionsOfTheOutsideStatementGrowPolynomiallyAlongTimeTranslations4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.OutsideGrowth.lineDeriv_shiftBy
+#print axioms Aperanton.OutsideGrowth.iterate_lineDeriv_shiftBy
+#print axioms Aperanton.OutsideGrowth.foldr_shiftBy
+#print axioms Aperanton.OutsideGrowth.partialDeriv_shiftBy
+#print axioms Aperanton.OutsideGrowth.weight_le
+#print axioms Aperanton.OutsideGrowth.le_seminorm
+#print axioms Aperanton.OutsideGrowth.seminorm_shiftBy_le
+#print axioms Aperanton.OutsideGrowth.seminorm_shiftBy_toReal_le
+#print axioms Aperanton.OutsideGrowth.growth_shiftBy
+#print axioms Aperanton.OutsideGrowth.rp_translate_right
+#print axioms Aperanton.OutsideGrowth.rightShift_weight_le
+#print axioms Aperanton.OutsideGrowth.exists_poly_bound_rp
+#print axioms Aperanton.OutsideGrowth.le_one_of_pow_two_pow_le_poly
+#print axioms Aperanton.OutsideGrowth.le_zero_value_of_dyadic_of_poly

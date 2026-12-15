@@ -1,0 +1,27 @@
+'Aperanton.OneColdBoxAnchor.anchor_of_one_cold_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OneColdBoxAnchor.coldSequence_of_one_cold_box_and_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneColdBoxAnchor.exists_coldCoupling_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OneColdBoxAnchor.compactWindowColdGainHyp_of_coldCoupling_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneColdBoxAnchor.exists_coldCoupling_ge_of_compactWindowColdGainHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneColdBoxAnchor.compactWindowColdGainHyp_iff_exists_coldCoupling_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneColdBoxAnchor.everyGroup_freeLanding_iff_one_cold_coupling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneColdBoxAnchor.groundedTheory_of_one_cold_box_and_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneColdBoxAnchor.completeTheory_of_one_cold_box_and_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneColdBoxAnchor.clayStatements4D_of_one_cold_box_per_group' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

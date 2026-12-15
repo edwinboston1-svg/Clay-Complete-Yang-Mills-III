@@ -1,0 +1,25 @@
+'Aperanton.CurvedQuarterSaddleFluctuationExpansion4D.covPlaq_fluctuation_twoSided_expansion_noAbg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedQuarterSaddleFluctuationExpansion4D.wilsonDeficit_fluctuation_twoSided_expansion_noAbg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedQuarterSaddleFluctuationExpansion4D.covPlaqCurl_and_tadpole_gauge_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedQuarterSaddleFluctuationExpansion4D.wilsonCovTadpole_eq_sum_link_eom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedQuarterSaddleFluctuationExpansion4D.covSmoothQuarter_wilsonCovTadpole_cancel_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedQuarterSaddleFluctuationExpansion4D.covSmoothQuarter_stapledPath_exact_reduction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedQuarterSaddleFluctuationExpansion4D.covSmoothQuarter_stapledWireDeficit_eighth_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedQuarterSaddleFluctuationExpansion4D.covSmoothQuarter_shiftedBall_pullback_and_action_envelope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

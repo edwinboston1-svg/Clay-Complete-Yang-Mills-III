@@ -1,0 +1,19 @@
+'Aperanton.SquareDeficitThirdOrderAndFrames4D.frobNorm_plaqBaseTransportedLinks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquareDeficitThirdOrderAndFrames4D.wilsonPlaqDeficit_cubic_remainder_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquareDeficitThirdOrderAndFrames4D.trace_conjTranspose_mul_im_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquareDeficitThirdOrderAndFrames4D.trace_conjTranspose_mul_of_colorFrame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquareDeficitThirdOrderAndFrames4D.sum_sq_bracket_of_colorFrame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquareDeficitThirdOrderAndFrames4D.mixed_block_general_of_colorFrame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

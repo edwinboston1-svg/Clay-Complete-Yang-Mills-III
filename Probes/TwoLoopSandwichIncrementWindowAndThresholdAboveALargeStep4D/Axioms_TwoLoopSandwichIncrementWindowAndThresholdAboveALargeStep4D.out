@@ -1,0 +1,28 @@
+'Aperanton.SandwichIncrementWindow.lastColdOf_double_sub_mem_of_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SandwichIncrementWindow.lastColdOf_lt_threshold_of_double_step_gt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SandwichIncrementWindow.lastColdOf_lt_threshold_of_double_step_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SandwichIncrementWindow.not_cold_at_or_above_threshold_of_double_step_gt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SandwichIncrementWindow.sandwich_window_numbers_of_cR_eq_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SandwichIncrementWindow.su2_lastColdOf_lt_threshold_of_double_step_ge_quarter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SandwichIncrementWindow.su2_lastColdOf_lt_threshold_of_two_readings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SandwichIncrementWindow.su2_not_cold_at_or_above_threshold_of_double_step_ge_quarter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SandwichIncrementWindow.su2_lastColdOf_lt_threshold_of_double_step_le_sixteenth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

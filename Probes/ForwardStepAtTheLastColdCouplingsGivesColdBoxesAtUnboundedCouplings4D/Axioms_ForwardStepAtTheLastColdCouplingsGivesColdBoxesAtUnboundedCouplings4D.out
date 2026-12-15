@@ -1,0 +1,46 @@
+'Aperanton.ForwardStepAtTheLastColdCouplings.gainPositiveOnBounded_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ForwardStepAtTheLastColdCouplings.forwardStepOnChain_of_forwardStepAtLastCold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ForwardStepAtTheLastColdCouplings.lastColdOf_add_le_double_of_stapledStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ForwardStepAtTheLastColdCouplings.dyadic_lastColdOf_step_of_forwardStepOnChain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ForwardStepAtTheLastColdCouplings.exists_dyadic_lastColdOf_ge_of_forwardStepOnChain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ForwardStepAtTheLastColdCouplings.unboundedCold_of_forwardStepOnChain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ForwardStepAtTheLastColdCouplings.unboundedCold_of_forwardStepAtLastCold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ForwardStepAtTheLastColdCouplings.unboundedCold_of_forwardStepAtLastCold_at_every_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ForwardStepAtTheLastColdCouplings.forwardStepAtLastCold_of_uvColdTiltSandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ForwardStepAtTheLastColdCouplings.gainPositiveOnBounded_caswellJones' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ForwardStepAtTheLastColdCouplings.unboundedCold_of_one_cold_box_and_forward_clause' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ForwardStepAtTheLastColdCouplings.unboundedCold_of_one_cold_box_and_uvColdTiltSandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ForwardStepAtTheLastColdCouplings.forwardStepAtLastCold_of_endpointSlope_and_tiltCurvature' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ForwardStepAtTheLastColdCouplings.unboundedCold_of_endpointSlope_and_tiltCurvature_at_every_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ForwardStepAtTheLastColdCouplings.unboundedCold_of_endpointSlope_and_tiltCurvature_const_gain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

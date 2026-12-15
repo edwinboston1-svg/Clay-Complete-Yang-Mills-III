@@ -1,0 +1,23 @@
+import Aperanton.GeneralSimpleLieParaSplit4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.GeneralSimpleLieParaSplit4D.frobInnerC_symm
+#print axioms Aperanton.GeneralSimpleLieParaSplit4D.frobInnerC_add_left
+#print axioms Aperanton.GeneralSimpleLieParaSplit4D.frobInnerC_add_right
+#print axioms Aperanton.GeneralSimpleLieParaSplit4D.frobInnerC_neg_left
+#print axioms Aperanton.GeneralSimpleLieParaSplit4D.frobInnerC_smul_left
+#print axioms Aperanton.GeneralSimpleLieParaSplit4D.frobInnerC_smul_right
+#print axioms Aperanton.GeneralSimpleLieParaSplit4D.frobInnerC_sum_left
+#print axioms Aperanton.GeneralSimpleLieParaSplit4D.frobInnerC_sum_right
+#print axioms Aperanton.GeneralSimpleLieParaSplit4D.frobInnerC_conj_unitary
+#print axioms Aperanton.GeneralSimpleLieParaSplit4D.frobNormSqC_projLie
+#print axioms Aperanton.GeneralSimpleLieParaSplit4D.frobInnerC_eq_projLie
+#print axioms Aperanton.GeneralSimpleLieParaSplit4D.isOrthBasisOf_conj_unitary
+#print axioms Aperanton.GeneralSimpleLieParaSplit4D.orth_sum_sq_invariance
+#print axioms Aperanton.GeneralSimpleLieParaSplit4D.mixed_block_general
+#print axioms Aperanton.GeneralSimpleLieParaSplit4D.orth_sum_bilin_invariance
+#print axioms Aperanton.GeneralSimpleLieParaSplit4D.mixed_orthogonal_general
+#print axioms Aperanton.GeneralSimpleLieParaSplit4D.plaq_para_sq_sum_general
+#print axioms Aperanton.GeneralSimpleLieParaSplit4D.grad_sq_le_para_general
+#print axioms Aperanton.GeneralSimpleLieParaSplit4D.logDet_para_drop_general

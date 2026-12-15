@@ -1,0 +1,24 @@
+'Aperanton.ZeroFreePartition.wilsonBoltzmann4D_eq_exp_plaqSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ZeroFreePartition.continuous_plaqSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ZeroFreePartition.exists_abs_plaqSum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ZeroFreePartition.complexPartition_ofReal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ZeroFreePartition.differentiable_complexPartition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ZeroFreePartition.swapRatio_ofReal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ZeroFreePartition.diffContOnCl_swapRatio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ZeroFreePartition.gainOf_angle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ZeroFreePartition.gainOf_tan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ZeroFreePartition.gainOf_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ZeroFreePartition.gainOf_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ZeroFreePartition.norm_le_add_of_slitDisc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ZeroFreePartition.exp_seventeen_sixteenhundredths_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ZeroFreePartition.cold_on_shifted_segment_of_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ZeroFreePartition.unboundedCold_of_sliding_segments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ZeroFreePartition.unboundedCold_of_zeroFree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ZeroFreePartition.su2_unboundedCold_of_zeroFree' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

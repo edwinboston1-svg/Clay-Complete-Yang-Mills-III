@@ -1,0 +1,12 @@
+import Aperanton.OneColdBoxGivesOneClusteringRateOnEveryLargerTorus4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.OneColdBoxClusteringRate4D.half_pow_two_pow_le_half
+#print axioms Aperanton.OneColdBoxClusteringRate4D.forty_mul_swapDefect4D_dyadic_le
+#print axioms Aperanton.OneColdBoxClusteringRate4D.forty_mul_swapDefect4D_le_of_far
+#print axioms Aperanton.OneColdBoxClusteringRate4D.ymExpect4D_axis_slabSum_cluster_of_one_cold_box
+#print axioms Aperanton.OneColdBoxClusteringRate4D.forty_mul_swapDefect4D_le_half_rpow
+#print axioms Aperanton.OneColdBoxClusteringRate4D.exp_sub_one_le_two_mul
+#print axioms Aperanton.OneColdBoxClusteringRate4D.variance_step_bound
+#print axioms Aperanton.OneColdBoxClusteringRate4D.winPoly_variance_cluster_of_one_cold_box

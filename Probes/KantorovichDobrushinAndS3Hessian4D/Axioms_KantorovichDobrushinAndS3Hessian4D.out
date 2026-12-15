@@ -1,0 +1,32 @@
+'Aperanton.KantorovichDobrushinAndS3Hessian4D.abs_integral_sub_mul_le_of_krBounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KantorovichDobrushinAndS3Hessian4D.krBounded_of_tv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KantorovichDobrushinAndS3Hessian4D.lipBound_condExp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KantorovichDobrushinAndS3Hessian4D.lipBound_sweep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KantorovichDobrushinAndS3Hessian4D.comparison_level_kantorovich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KantorovichDobrushinAndS3Hessian4D.cov_le_kantorovich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KantorovichDobrushinAndS3Hessian4D.radial_concave_hessian_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KantorovichDobrushinAndS3Hessian4D.directPlaqMixedVec_normSq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KantorovichDobrushinAndS3Hessian4D.unitSphere_chordLip_variance_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KantorovichDobrushinAndS3Hessian4D.su2ChordDist_isBoundedPseudometric' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KantorovichDobrushinAndS3Hessian4D.su2_partition_305_and_chord_lt_geodesic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

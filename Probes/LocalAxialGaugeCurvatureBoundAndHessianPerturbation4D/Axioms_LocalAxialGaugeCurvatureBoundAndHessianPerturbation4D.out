@@ -1,0 +1,60 @@
+'Aperanton.LocalAxialGaugeCurvatureBoundAndHessianPerturbation4D.siteOfNat4D_val_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAxialGaugeCurvatureBoundAndHessianPerturbation4D.shiftSite4D_siteOfNat4D_0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAxialGaugeCurvatureBoundAndHessianPerturbation4D.shiftSite4D_siteOfNat4D_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAxialGaugeCurvatureBoundAndHessianPerturbation4D.shiftSite4D_siteOfNat4D_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAxialGaugeCurvatureBoundAndHessianPerturbation4D.shiftSite4D_siteOfNat4D_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAxialGaugeCurvatureBoundAndHessianPerturbation4D.shiftSite4D_coord_val_of_lt' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.LocalAxialGaugeCurvatureBoundAndHessianPerturbation4D.shiftSite4D_coord_val_of_ne' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.LocalAxialGaugeCurvatureBoundAndHessianPerturbation4D.axialLegProd4D_zero' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.LocalAxialGaugeCurvatureBoundAndHessianPerturbation4D.axialLegProd4D_succ' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.LocalAxialGaugeCurvatureBoundAndHessianPerturbation4D.axialLegProd4D_succ_siteOfNat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAxialGaugeCurvatureBoundAndHessianPerturbation4D.axialGauge_tree_links_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAxialGaugeCurvatureBoundAndHessianPerturbation4D.axialGauge_preserves_plaq_frobNorm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAxialGaugeCurvatureBoundAndHessianPerturbation4D.unitary_mul_sub_one_frobNorm_le_ecwh' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAxialGaugeCurvatureBoundAndHessianPerturbation4D.axialGauge_link_dev_le_coordSum_mul_Fbg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAxialGaugeCurvatureBoundAndHessianPerturbation4D.axialGauge_box_link_dev_le_three_R_Fbg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAxialGaugeCurvatureBoundAndHessianPerturbation4D.axialGauge_unitCell_link_dev_le_three_Fbg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAxialGaugeCurvatureBoundAndHessianPerturbation4D.plaqTransporter_sub_one_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAxialGaugeCurvatureBoundAndHessianPerturbation4D.plaqBaseTransportedLinks_sub_flat_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAxialGaugeCurvatureBoundAndHessianPerturbation4D.axialGauge_box_plaq_threeChannel_perturbation_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAxialGaugeCurvatureBoundAndHessianPerturbation4D.axialGauge_localBox_totalHessian_perturbation_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAxialGaugeCurvatureBoundAndHessianPerturbation4D.axialGauge_faithfulCarrier_localBox_hessian_envelope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

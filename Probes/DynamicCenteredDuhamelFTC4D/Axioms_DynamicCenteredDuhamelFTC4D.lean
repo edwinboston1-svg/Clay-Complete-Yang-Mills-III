@@ -1,0 +1,7 @@
+import Aperanton.DynamicCenteredDuhamelFTC4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.DynamicCenteredDuhamelFTC4D.hasDerivAt_duhamelDynCentered_prod_and_ftc
+#print axioms Aperanton.DynamicCenteredDuhamelFTC4D.duhamelDynTruncCovPair_anchor_eq_macroCov
+#print axioms Aperanton.DynamicCenteredDuhamelFTC4D.frozenMean_twoPoint_offset_eq_sq

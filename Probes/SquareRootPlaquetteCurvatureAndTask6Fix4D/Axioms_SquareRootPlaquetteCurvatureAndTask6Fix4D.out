@@ -1,0 +1,25 @@
+'Aperanton.SquareRootPlaquetteCurvatureAndTask6Fix4D.two_mul_abs_plaqCrossPairing_le_sqrt2_add_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquareRootPlaquetteCurvatureAndTask6Fix4D.two_mul_plaqCrossPairing_sharp_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquareRootPlaquetteCurvatureAndTask6Fix4D.onePlaq_sqrt_curvature_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquareRootPlaquetteCurvatureAndTask6Fix4D.lattice6_plaquette_sqrt_curvature_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquareRootPlaquetteCurvatureAndTask6Fix4D.task6_corrected_sqrt_thresholds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquareRootPlaquetteCurvatureAndTask6Fix4D.task6_corrected_sqrt_thresholds_with_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquareRootPlaquetteCurvatureAndTask6Fix4D.task6_fibre_floor_at_one_millionth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquareRootPlaquetteCurvatureAndTask6Fix4D.cshm_one_twelfth_exceeds_one_thirtysixth_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

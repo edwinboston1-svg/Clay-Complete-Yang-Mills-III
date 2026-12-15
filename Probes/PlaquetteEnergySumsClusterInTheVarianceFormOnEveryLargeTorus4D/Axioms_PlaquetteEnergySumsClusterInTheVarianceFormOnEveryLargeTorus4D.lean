@@ -1,0 +1,15 @@
+import Aperanton.PlaquetteEnergySumsClusterInTheVarianceFormOnEveryLargeTorus4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.PlaquetteEnergyCluster4D.charPlaq_holonomy_reflLinkConfig0
+#print axioms Aperanton.PlaquetteEnergyCluster4D.energySum_reflLinkConfig0
+#print axioms Aperanton.PlaquetteEnergyCluster4D.energySum_shift0Conf
+#print axioms Aperanton.PlaquetteEnergyCluster4D.isWinPoly_energyTerm
+#print axioms Aperanton.PlaquetteEnergyCluster4D.isWinPoly_energySum
+#print axioms Aperanton.PlaquetteEnergyCluster4D.centredProduct_reflLinkConfig0
+#print axioms Aperanton.PlaquetteEnergyCluster4D.centredProduct_shift0Conf
+#print axioms Aperanton.PlaquetteEnergyCluster4D.energyClusterAt_cons
+#print axioms Aperanton.PlaquetteEnergyCluster4D.cube4_eq_cons4
+#print axioms Aperanton.PlaquetteEnergyCluster4D.energyClusterAt_cube
+#print axioms Aperanton.PlaquetteEnergyCluster4D.energy_variance_cluster_cube

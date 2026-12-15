@@ -1,0 +1,6 @@
+'Aperanton.WilsonStepControl.tilt_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonStepControl.tilt_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonStepControl.peak_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonStepControl.radius_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonStepControl.boxSum_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

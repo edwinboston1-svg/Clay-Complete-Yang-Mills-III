@@ -1,0 +1,6 @@
+'Aperanton.WilsonStepControl.radius_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonStepControl.explicit_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonStepControl.mesh_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonStepControl.prescribed_accuracy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonStepControl.cold_of_finite_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

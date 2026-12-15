@@ -1,0 +1,11 @@
+import Aperanton.ColdStepContractReading4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.ColdStepContractReading4D.coldIter_zero
+#print axioms Aperanton.ColdStepContractReading4D.coldIter_succ_of_gt
+#print axioms Aperanton.ColdStepContractReading4D.coldIter_prefix_defect_le
+#print axioms Aperanton.ColdStepContractReading4D.coldIter_hits_band
+#print axioms Aperanton.ColdStepContractReading4D.unboundedCold_of_coldUVCone_and_betaStar_crossover
+#print axioms Aperanton.ColdStepContractReading4D.unboundedCold_of_coldUVCone_and_band_cold
+#print axioms Aperanton.ColdStepContractReading4D.unboundedCold_of_uvCone_and_band_cold_via_cold

@@ -1,0 +1,22 @@
+'Aperanton.PlaquetteEnergyCluster4D.charPlaq_holonomy_reflLinkConfig0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteEnergyCluster4D.energySum_reflLinkConfig0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteEnergyCluster4D.energySum_shift0Conf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PlaquetteEnergyCluster4D.isWinPoly_energyTerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PlaquetteEnergyCluster4D.isWinPoly_energySum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PlaquetteEnergyCluster4D.centredProduct_reflLinkConfig0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteEnergyCluster4D.centredProduct_shift0Conf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteEnergyCluster4D.energyClusterAt_cons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PlaquetteEnergyCluster4D.cube4_eq_cons4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PlaquetteEnergyCluster4D.energyClusterAt_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PlaquetteEnergyCluster4D.energy_variance_cluster_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

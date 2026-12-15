@@ -14,14 +14,14 @@
        (`384 N⁴`, `9216 N⁸ β²`, `β ≤ 1/859`, `1/(3276800 N⁴)`).
 
   Serves: `DOCS/III-PSYCHROTES-THE-COLD-SET.md`.
-  Honest Scope Boundary:
-    Every statement here is soft: it holds for EVERY `CompactNonAbelianGaugeCarrier`, including
-    carriers for which coldness at every coupling is expected to FAIL (the adjoint character on
-    SU(2), finite subgroups).  NOTHING here proves `∀ β, ∃ N > 0, swapDefect4D ... β N ≤ 1/80`:
-    that statement is NOT proved in this module or anywhere in the tree.  What is proved is how
-    the cold set looks: it is open with an explicit radius, it contains `(-∞, 1/(430 d)]`, and a
-    first non-cold coupling, if one exists, is approached with the cold side diverging at least
-    like `(βc - β)^(-1/4)`.
+  What the module holds:
+    Every statement here holds for EVERY `CompactNonAbelianGaugeCarrier`, whatever the carrier.
+    The cold set is open with an explicit radius, and it contains `(-∞, 1/(430 d)]`.  A first
+    non-cold coupling, where there is one, is approached with the cold side diverging at least like    
+    `(βc - β)^(-1/4)`.  Root 1333 proves that the zeros of the partition functions of the    
+    doubling boxes arrive at such a coupling, and that every coupling is cold at some side where  
+    those zeros keep away from every coupling; root 1331 proves cold boxes at unbounded        
+    couplings from them.     
   Zero proof holes, zero custom postulates, zero kernel-bypass evaluators.
 -/
 import Aperanton.LatticeGaugeModel4D

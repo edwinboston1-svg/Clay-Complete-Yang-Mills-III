@@ -1,0 +1,40 @@
+'Aperanton.AnchorOfTheSecondStatementIsAPropertyOfTheThresholdAlone4D.anchorAt_iff_exists_le_lastColdOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnchorOfTheSecondStatementIsAPropertyOfTheThresholdAlone4D.anchorAt_iff_eventually_le_lastColdOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnchorOfTheSecondStatementIsAPropertyOfTheThresholdAlone4D.dyadic_anchor_of_anchorAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnchorOfTheSecondStatementIsAPropertyOfTheThresholdAlone4D.anchor_binder_of_anchorAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnchorOfTheSecondStatementIsAPropertyOfTheThresholdAlone4D.anchorAt_iff_dyadic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnchorOfTheSecondStatementIsAPropertyOfTheThresholdAlone4D.anchorAt_open' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnchorOfTheSecondStatementIsAPropertyOfTheThresholdAlone4D.unboundedCold_iff_forall_anchorAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnchorOfTheSecondStatementIsAPropertyOfTheThresholdAlone4D.dobrushin_le_dyadicLastColdSchedule' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnchorOfTheSecondStatementIsAPropertyOfTheThresholdAlone4D.anchorAt_dobrushin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnchorOfTheSecondStatementIsAPropertyOfTheThresholdAlone4D.floor_le_dyadicLastColdSchedule_of_floor_le_dobrushin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnchorOfTheSecondStatementIsAPropertyOfTheThresholdAlone4D.anchorAt_of_subLogTwo_shortTime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnchorOfTheSecondStatementIsAPropertyOfTheThresholdAlone4D.anchorAt_necessary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnchorOfTheSecondStatementIsAPropertyOfTheThresholdAlone4D.anchorAt_every_threshold_of_uv_coldTilt_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

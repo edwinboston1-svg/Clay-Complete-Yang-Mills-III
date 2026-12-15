@@ -1,0 +1,43 @@
+'Aperanton.ColdSublevelSuperExpSlopeAndFeynmanHellmann4D.actionVariance_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdSublevelSuperExpSlopeAndFeynmanHellmann4D.actionVariance_le_card_mul_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdSublevelSuperExpSlopeAndFeynmanHellmann4D.defectCurvature_le_two_mul_fortyeight_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdSublevelSuperExpSlopeAndFeynmanHellmann4D.cold_sublevel_dyadic_defectSlope_superexp_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdSublevelSuperExpSlopeAndFeynmanHellmann4D.tendsto_cold_sublevel_dyadic_defectSlope_posPart_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdSublevelSuperExpSlopeAndFeynmanHellmann4D.spectralDefect_ground_cancel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdSublevelSuperExpSlopeAndFeynmanHellmann4D.excited_sum_le_exp_sub_one_of_spectralDefect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdSublevelSuperExpSlopeAndFeynmanHellmann4D.hasDerivAt_spectralDefect_feynman_hellmann' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdSublevelSuperExpSlopeAndFeynmanHellmann4D.sum_mul_log_inv_le_shannon' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdSublevelSuperExpSlopeAndFeynmanHellmann4D.spectralDefect_deriv_le_of_gap_beta_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WiderColdInterval.sqrt_lip_of_curvature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WiderColdInterval.slope_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WiderColdInterval.wilson_slope_and_sqrt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WiderColdInterval.wider_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WiderColdInterval.one_lt_of_cold_below_not_cold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WiderColdInterval.last_cold_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.EveryOrderOnColdSets.diameter_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.EveryOrderOnColdSets.real_jet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.EveryOrderOnColdSets.compact_geometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.EveryOrderOnColdSets.all_order_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.EveryOrderOnColdSets.response_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.EveryOrderOnColdSets.growing_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

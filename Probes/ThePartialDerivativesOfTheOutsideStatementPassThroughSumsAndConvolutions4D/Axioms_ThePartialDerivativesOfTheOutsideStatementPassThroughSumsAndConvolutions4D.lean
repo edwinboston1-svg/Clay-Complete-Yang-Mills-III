@@ -1,0 +1,32 @@
+import Aperanton.ThePartialDerivativesOfTheOutsideStatementPassThroughSumsAndConvolutions4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.OutsideDerivatives.partialDeriv_family
+#print axioms Aperanton.OutsideDerivatives.partialDeriv_rel₂
+#print axioms Aperanton.OutsideDerivatives.partialDeriv_rel₃
+#print axioms Aperanton.OutsideDerivatives.smooth_lineDeriv
+#print axioms Aperanton.OutsideDerivatives.contDiff_partialDeriv
+#print axioms Aperanton.OutsideDerivatives.tsupport_partialDeriv_subset
+#print axioms Aperanton.OutsideDerivatives.hasCompactSupport_of_zero
+#print axioms Aperanton.OutsideDerivatives.lineDeriv_add_smooth
+#print axioms Aperanton.OutsideDerivatives.lineDeriv_sub_smooth
+#print axioms Aperanton.OutsideDerivatives.partialDeriv_zero
+#print axioms Aperanton.OutsideDerivatives.partialDeriv_add
+#print axioms Aperanton.OutsideDerivatives.partialDeriv_sub
+#print axioms Aperanton.OutsideDerivatives.seminorm_le_of_forall
+#print axioms Aperanton.OutsideDerivatives.seminorm_add_le
+#print axioms Aperanton.OutsideDerivatives.cv_apply
+#print axioms Aperanton.OutsideDerivatives.integrable_cv_term
+#print axioms Aperanton.OutsideDerivatives.lineDeriv_cv
+#print axioms Aperanton.OutsideDerivatives.partialDeriv_cv
+#print axioms Aperanton.OutsideDerivatives.cv_comm
+#print axioms Aperanton.OutsideDerivatives.cv_sub
+#print axioms Aperanton.OutsideDerivatives.norm_cv_le
+#print axioms Aperanton.OutsideDerivatives.norm_sub_cv_le
+#print axioms Aperanton.OutsideDerivatives.contDiff_prodBump
+#print axioms Aperanton.OutsideDerivatives.prodBump_nonneg
+#print axioms Aperanton.OutsideDerivatives.norm_lt_of_prodBump_ne_zero
+#print axioms Aperanton.OutsideDerivatives.hasCompactSupport_prodBump
+#print axioms Aperanton.OutsideDerivatives.integral_prodBump
+#print axioms Aperanton.OutsideDerivatives.cv_prod

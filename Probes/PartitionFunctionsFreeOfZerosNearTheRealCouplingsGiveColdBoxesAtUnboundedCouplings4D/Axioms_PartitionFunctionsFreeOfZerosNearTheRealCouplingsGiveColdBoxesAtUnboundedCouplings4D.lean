@@ -1,0 +1,21 @@
+import Aperanton.PartitionFunctionsFreeOfZerosNearTheRealCouplingsGiveColdBoxesAtUnboundedCouplings4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.ZeroFreePartition.wilsonBoltzmann4D_eq_exp_plaqSum
+#print axioms Aperanton.ZeroFreePartition.continuous_plaqSum
+#print axioms Aperanton.ZeroFreePartition.exists_abs_plaqSum_le
+#print axioms Aperanton.ZeroFreePartition.complexPartition_ofReal
+#print axioms Aperanton.ZeroFreePartition.differentiable_complexPartition
+#print axioms Aperanton.ZeroFreePartition.swapRatio_ofReal
+#print axioms Aperanton.ZeroFreePartition.diffContOnCl_swapRatio
+#print axioms Aperanton.ZeroFreePartition.gainOf_angle
+#print axioms Aperanton.ZeroFreePartition.gainOf_tan
+#print axioms Aperanton.ZeroFreePartition.gainOf_pos
+#print axioms Aperanton.ZeroFreePartition.gainOf_le
+#print axioms Aperanton.ZeroFreePartition.norm_le_add_of_slitDisc
+#print axioms Aperanton.ZeroFreePartition.exp_seventeen_sixteenhundredths_le
+#print axioms Aperanton.ZeroFreePartition.cold_on_shifted_segment_of_exp
+#print axioms Aperanton.ZeroFreePartition.unboundedCold_of_sliding_segments
+#print axioms Aperanton.ZeroFreePartition.unboundedCold_of_zeroFree
+#print axioms Aperanton.ZeroFreePartition.su2_unboundedCold_of_zeroFree

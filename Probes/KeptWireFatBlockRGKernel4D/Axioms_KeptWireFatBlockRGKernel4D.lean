@@ -1,0 +1,16 @@
+import Aperanton.KeptWireFatBlockRGKernel4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.KeptWireFatBlockRGKernel4D.siteWord_doubleSite4D
+#print axioms Aperanton.KeptWireFatBlockRGKernel4D.evenSublattice_spatial_straight_kept
+#print axioms Aperanton.KeptWireFatBlockRGKernel4D.evenSublattice_time_six_detours_kept
+#print axioms Aperanton.KeptWireFatBlockRGKernel4D.su2OneLinkZ_pos
+#print axioms Aperanton.KeptWireFatBlockRGKernel4D.su2OneLinkZ_zero
+#print axioms Aperanton.KeptWireFatBlockRGKernel4D.continuous_su2FatKeptKernel
+#print axioms Aperanton.KeptWireFatBlockRGKernel4D.integral_su2FatKeptKernel_eq_one
+#print axioms Aperanton.KeptWireFatBlockRGKernel4D.swapDefect4D_eq_su2FatKeptCoarse
+#print axioms Aperanton.KeptWireFatBlockRGKernel4D.groupOneLinkZ_pos
+#print axioms Aperanton.KeptWireFatBlockRGKernel4D.continuous_unitKeptKernel
+#print axioms Aperanton.KeptWireFatBlockRGKernel4D.integral_unitKeptKernel_eq_one
+#print axioms Aperanton.KeptWireFatBlockRGKernel4D.swapDefect4D_eq_unitKeptCoarse

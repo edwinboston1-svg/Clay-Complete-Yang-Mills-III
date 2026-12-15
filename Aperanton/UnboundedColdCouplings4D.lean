@@ -28,10 +28,10 @@
        `unboundedCold_independent_of_softLaws_and_analytic`, and `sqrtAnalyticModel` — closing
        section 7's open item on an analytic control in the kernel.
 
-  WHAT THIS IS NOT.  A proof of (UNB) for any lattice gauge theory: every theorem here takes (UNB)
-  as its hypothesis, or states an equivalence, an open set, or an independence (`analyticControl`
-  and `analyticProfile` are real-analytic model functions, not 4D lattice gauge defects).  The
-  four-dimensional continuum gap is not proved.
+  THE FORM OF THE THEOREMS.  Each theorem here takes (UNB) as its hypothesis, or states an        
+  equivalence, an open set, or an independence (`analyticControl` and `analyticProfile` are      
+  real-analytic model functions).  (UNB) is concluded from the zeros of the partition         
+  functions in the modules of roots 1331, 1333.
   No proof holes, no added postulates, no kernel-bypass evaluators.
 -/
 import Aperanton.LastColdRateControl

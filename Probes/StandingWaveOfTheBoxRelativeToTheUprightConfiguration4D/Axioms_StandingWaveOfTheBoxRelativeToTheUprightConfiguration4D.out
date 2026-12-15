@@ -1,0 +1,8 @@
+'Aperanton.StandingWaveUpright.plaquetteHolonomy4D_upright' depends on axioms: [propext, Quot.sound]
+'Aperanton.StandingWaveUpright.wilsonBoltzmann4D_upright' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StandingWaveUpright.wilsonBoltzmann4D_div_upright' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StandingWaveUpright.deficit_eq_half_sum_normSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StandingWaveUpright.deficit_nonneg_and_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StandingWaveUpright.charBoltzmann_div_upright_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StandingWaveUpright.ymExpect4D_add_const_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

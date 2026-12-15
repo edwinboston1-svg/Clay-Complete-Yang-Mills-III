@@ -1,0 +1,31 @@
+'Aperanton.SingleStepCurvedSaddleAndClusterPushforward4D.torusPairDist4D_deckShiftSiteFull_self_eq_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SingleStepCurvedSaddleAndClusterPushforward4D.deck_general_fiber_log_det_eq_and_combesThomas_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SingleStepCurvedSaddleAndClusterPushforward4D.truncated_euclBall_gaussian_det_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SingleStepCurvedSaddleAndClusterPushforward4D.faithful_curved_saddle_closedForm_det_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SingleStepCurvedSaddleAndClusterPushforward4D.continuous_stapledBlockKer_smoothed_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SingleStepCurvedSaddleAndClusterPushforward4D.continuous_cellCustomPolymerWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SingleStepCurvedSaddleAndClusterPushforward4D.cellCustom_mayer_smoothed_step_and_gradedBudget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SingleStepCurvedSaddleAndClusterPushforward4D.backward_crossing_invSq_and_exp_sum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SingleStepCurvedSaddleAndClusterPushforward4D.dyadicGradedTower_betaIndexed_firstCrossing_into_exitTube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SingleStepCurvedSaddleAndClusterPushforward4D.faithful_betaIndexed_gradedTower_unboundedCold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

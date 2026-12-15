@@ -1,0 +1,25 @@
+'Aperanton.LocalCellPolymerPartitionAndVolumeFreeNonChart4D.cellPolymerZoneWeight_partition_of_unity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalCellPolymerPartitionAndVolumeFreeNonChart4D.local_chartPerturbed_fineCellSmallCutoff_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalCellPolymerPartitionAndVolumeFreeNonChart4D.integral_finset_link_prod_stapledBlockKer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalCellPolymerPartitionAndVolumeFreeNonChart4D.stepStapledMultiCellNonChartTail_l1_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalCellPolymerPartitionAndVolumeFreeNonChart4D.stepStapledWeight_eq_chart_add_exactNonChart_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalCellPolymerPartitionAndVolumeFreeNonChart4D.umcp3_multiCell_polymer_peierls_to_fine_zone_l1_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalCellPolymerPartitionAndVolumeFreeNonChart4D.stepStapledRegionNonChartTail_l1_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalCellPolymerPartitionAndVolumeFreeNonChart4D.volumeFree_cellNonChart_threshold_and_measure_countkill' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

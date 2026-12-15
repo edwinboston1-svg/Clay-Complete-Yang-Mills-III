@@ -1,0 +1,22 @@
+'Aperanton.CurvedGaussianDetEvaluationAndOddTaylorFlow4D.curvedQuadHessMat_isSymm_and_quadForm_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedGaussianDetEvaluationAndOddTaylorFlow4D.spd_gaussian_full_and_ball_integral_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedGaussianDetEvaluationAndOddTaylorFlow4D.covSmoothQuarter_normalized_effectiveAction_detRatio_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedGaussianDetEvaluationAndOddTaylorFlow4D.posDef_logDet_oddTaylor_upper_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedGaussianDetEvaluationAndOddTaylorFlow4D.posDef_logDet_cubic_upper_and_local_trace_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedGaussianDetEvaluationAndOddTaylorFlow4D.posDef_linearTransport_half_thirdOrder_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedGaussianDetEvaluationAndOddTaylorFlow4D.linearTransport_jensen_freeEnergy_upper_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

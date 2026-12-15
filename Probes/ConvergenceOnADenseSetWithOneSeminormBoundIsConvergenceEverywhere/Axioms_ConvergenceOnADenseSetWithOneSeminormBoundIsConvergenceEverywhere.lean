@@ -1,0 +1,7 @@
+import Aperanton.ConvergenceOnADenseSetWithOneSeminormBoundIsConvergenceEverywhere
+
+set_option autoImplicit false
+
+#print axioms Aperanton.ConvergenceOnADenseSet.exists_tendsto_of_seminorm_bound_of_dense
+#print axioms Aperanton.ConvergenceOnADenseSet.limit_bound_of_seminorm_bound
+#print axioms Aperanton.ConvergenceOnADenseSet.eq_of_seminorm_bound_of_dense

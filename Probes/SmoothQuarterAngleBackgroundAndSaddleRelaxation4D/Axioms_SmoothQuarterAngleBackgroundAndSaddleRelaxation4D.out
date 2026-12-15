@@ -1,0 +1,23 @@
+'Aperanton.SmoothQuarterAngleBackgroundAndSaddleRelaxation4D.quarterRoot_pow4_and_deficit_factor16' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SmoothQuarterAngleBackgroundAndSaddleRelaxation4D.nonAbelian_plaq2x2_quarterRoot_exact' depends on axioms: [propext]
+'Aperanton.SmoothQuarterAngleBackgroundAndSaddleRelaxation4D.smoothQuarterLinShift_zero_coarse_drift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SmoothQuarterAngleBackgroundAndSaddleRelaxation4D.smoothQuarterLinPlaq_constant_curv_and_action_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SmoothQuarterAngleBackgroundAndSaddleRelaxation4D.smoothQuarterLinPlaq_general_grad_decomp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SmoothQuarterAngleBackgroundAndSaddleRelaxation4D.smoothQuarterFineConfig_norm_and_treeGauge_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SmoothQuarterAngleBackgroundAndSaddleRelaxation4D.smoothQuarterNonTree_chart_nesting_and_local_cutoff_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SmoothQuarterAngleBackgroundAndSaddleRelaxation4D.stepBg_excess_contrast_and_shiftedSaddle_weld' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

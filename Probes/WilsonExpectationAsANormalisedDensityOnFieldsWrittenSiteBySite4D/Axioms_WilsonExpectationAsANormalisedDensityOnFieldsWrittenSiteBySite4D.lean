@@ -1,0 +1,8 @@
+import Aperanton.WilsonExpectationAsANormalisedDensityOnFieldsWrittenSiteBySite4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.WilsonSiteDensity4D.continuous_uncurryField
+#print axioms Aperanton.WilsonSiteDensity4D.siteHaar4D_eq_map
+#print axioms Aperanton.WilsonSiteDensity4D.affineWeight_eq
+#print axioms Aperanton.WilsonSiteDensity4D.integral_withDensity_affineWeight_eq_ymExpect4D

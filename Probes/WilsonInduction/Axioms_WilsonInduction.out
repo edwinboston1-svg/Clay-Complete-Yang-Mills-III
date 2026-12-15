@@ -1,0 +1,7 @@
+'Aperanton.WilsonStepControl.signed_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonStepControl.defect_induction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonStepControl.all_meshes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonStepControl.cold_iff_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonStepControl.uv_iff_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonStepControl.uniform_defect_induction' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

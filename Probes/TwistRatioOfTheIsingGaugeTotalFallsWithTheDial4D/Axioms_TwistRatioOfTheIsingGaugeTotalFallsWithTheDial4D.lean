@@ -1,0 +1,34 @@
+import Aperanton.TwistRatioOfTheIsingGaugeTotalFallsWithTheDial4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.TwistRatioDial.walshChar_add_right
+#print axioms Aperanton.TwistRatioDial.walshChar_add_left
+#print axioms Aperanton.TwistRatioDial.abs_zmod2Sign_le_one
+#print axioms Aperanton.TwistRatioDial.abs_walshChar_le_one
+#print axioms Aperanton.TwistRatioDial.one_sub_walshChar_nonneg
+#print axioms Aperanton.TwistRatioDial.one_add_walshChar_nonneg
+#print axioms Aperanton.TwistRatioDial.mul_le_of_abs_le_one
+#print axioms Aperanton.TwistRatioDial.walshTotal_pos
+#print axioms Aperanton.TwistRatioDial.walshHamiltonian_mul_left
+#print axioms Aperanton.TwistRatioDial.pair_exp
+#print axioms Aperanton.TwistRatioDial.walshTotal_mul_walshMoment_eq
+#print axioms Aperanton.TwistRatioDial.walshTotal_mul_walshMoment_twisted_eq
+#print axioms Aperanton.TwistRatioDial.sum_walshChar_mul_exp_nonneg
+#print axioms Aperanton.TwistRatioDial.walshMoment_nonneg
+#print axioms Aperanton.TwistRatioDial.dupInner_nonneg
+#print axioms Aperanton.TwistRatioDial.walshMoment_cross_le
+#print axioms Aperanton.TwistRatioDial.neg_walshMoment_cross_le
+#print axioms Aperanton.TwistRatioDial.abs_walshMoment_cross_le
+#print axioms Aperanton.TwistRatioDial.sum_hamiltonian_mul_exp
+#print axioms Aperanton.TwistRatioDial.walsh_ratio_numerator_nonpos
+#print axioms Aperanton.TwistRatioDial.hasDerivAt_exp_mul
+#print axioms Aperanton.TwistRatioDial.hasDerivAt_walshTotal_dial
+#print axioms Aperanton.TwistRatioDial.walshTwistRatio_antitoneOn
+#print axioms Aperanton.TwistRatioDial.walshTwistRatio_le_one
+#print axioms Aperanton.TwistRatioDial.sum_plaqLinks_mul
+#print axioms Aperanton.TwistRatioDial.zmod2Sign_isingD1
+#print axioms Aperanton.TwistRatioDial.isingGaugePartition4D_eq_walshTotal
+#print axioms Aperanton.TwistRatioDial.isingGauge_ratio_eq
+#print axioms Aperanton.TwistRatioDial.isingGauge_twistRatio_antitoneOn
+#print axioms Aperanton.TwistRatioDial.isingGauge_twistRatio_le_one

@@ -1,0 +1,36 @@
+'Aperanton.GeneralSimpleLieParaSplit4D.frobInnerC_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GeneralSimpleLieParaSplit4D.frobInnerC_add_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GeneralSimpleLieParaSplit4D.frobInnerC_add_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GeneralSimpleLieParaSplit4D.frobInnerC_neg_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GeneralSimpleLieParaSplit4D.frobInnerC_smul_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GeneralSimpleLieParaSplit4D.frobInnerC_smul_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GeneralSimpleLieParaSplit4D.frobInnerC_sum_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GeneralSimpleLieParaSplit4D.frobInnerC_sum_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GeneralSimpleLieParaSplit4D.frobInnerC_conj_unitary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeneralSimpleLieParaSplit4D.frobNormSqC_projLie' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GeneralSimpleLieParaSplit4D.frobInnerC_eq_projLie' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GeneralSimpleLieParaSplit4D.isOrthBasisOf_conj_unitary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeneralSimpleLieParaSplit4D.orth_sum_sq_invariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeneralSimpleLieParaSplit4D.mixed_block_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GeneralSimpleLieParaSplit4D.orth_sum_bilin_invariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeneralSimpleLieParaSplit4D.mixed_orthogonal_general' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeneralSimpleLieParaSplit4D.plaq_para_sq_sum_general' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeneralSimpleLieParaSplit4D.grad_sq_le_para_general' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeneralSimpleLieParaSplit4D.logDet_para_drop_general' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

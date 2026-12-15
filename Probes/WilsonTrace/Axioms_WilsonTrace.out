@@ -1,0 +1,8 @@
+'Aperanton.WilsonStepControl.sin_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonStepControl.para_same_color' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonStepControl.inv_color' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonStepControl.free_color' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonStepControl.plaq_trace_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonStepControl.inverse_para_trace_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonStepControl.scalar_regulator_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

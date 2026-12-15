@@ -1,0 +1,10 @@
+'Aperanton.ConvergenceOnADenseSet.exists_tendsto_of_seminorm_bound_of_dense' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOnADenseSet.limit_bound_of_seminorm_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOnADenseSet.eq_of_seminorm_bound_of_dense' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

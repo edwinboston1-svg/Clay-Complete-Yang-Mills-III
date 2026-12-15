@@ -1,0 +1,24 @@
+'Aperanton.ZerosAccumulate.plaqSum_eq_klitys_plaqSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ZerosAccumulate.complexPartition_eq_wilsonPartition4DComplex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ZerosAccumulate.exists_log_wilsonPartition4DComplex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ZerosAccumulate.nonempty_zeroFreeLogPairOnBall_of_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ZerosAccumulate.nonempty_zeroFreeLogPairOnBall_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ZerosAccumulate.unboundedCold_of_zeros_away_from_every_coupling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ZerosAccumulate.finite_sides_free_of_zeros_at_first_noncold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ZerosAccumulate.exists_zero_at_all_large_sides_at_first_noncold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ZerosAccumulate.unboundedCold_or_zeros_accumulate' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

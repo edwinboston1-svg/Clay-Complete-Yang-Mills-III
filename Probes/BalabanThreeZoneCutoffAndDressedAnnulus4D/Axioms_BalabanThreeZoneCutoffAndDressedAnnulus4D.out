@@ -1,0 +1,31 @@
+'Aperanton.BalabanThreeZoneCutoffAndDressedAnnulus4D.coarseSmallFieldCutoff_mono_delta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BalabanThreeZoneCutoffAndDressedAnnulus4D.coarseSmallFieldAnnulus_props' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BalabanThreeZoneCutoffAndDressedAnnulus4D.threeZone_stapled_l1_bootstrap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BalabanThreeZoneCutoffAndDressedAnnulus4D.stapled_cutoffWeight_outerMismatch_l1_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BalabanThreeZoneCutoffAndDressedAnnulus4D.bareWilson_initialCutoff_l1_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BalabanThreeZoneCutoffAndDressedAnnulus4D.cutoffBanachTower_bareWilson_base' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BalabanThreeZoneCutoffAndDressedAnnulus4D.cutoffBanachTower_threeZone_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BalabanThreeZoneCutoffAndDressedAnnulus4D.iterated_threeZone_twoLoop_from_bareWilson' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BalabanThreeZoneCutoffAndDressedAnnulus4D.cutoffExit_to_generalRangeExit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BalabanThreeZoneCutoffAndDressedAnnulus4D.faithful_threeZone_formB_and_momentumCold_weld' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

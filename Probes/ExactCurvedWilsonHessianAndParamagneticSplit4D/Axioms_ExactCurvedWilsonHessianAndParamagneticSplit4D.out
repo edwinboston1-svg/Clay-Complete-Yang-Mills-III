@@ -1,0 +1,208 @@
+'Aperanton.ExactCurvedWilsonHessianAndParamagneticSplit4D.unitaryCosPart_add_sinPart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactCurvedWilsonHessianAndParamagneticSplit4D.unitaryCosPart_isHerm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactCurvedWilsonHessianAndParamagneticSplit4D.unitarySinPart_isSkew' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactCurvedWilsonHessianAndParamagneticSplit4D.frobNorm_conj_unitary_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactCurvedWilsonHessianAndParamagneticSplit4D.unitarySinPart_conj_unitary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactCurvedWilsonHessianAndParamagneticSplit4D.trace_re_herm_mul_skew_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactCurvedWilsonHessianAndParamagneticSplit4D.frobInner_skew_eq_neg_trace_re' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactCurvedWilsonHessianAndParamagneticSplit4D.frobInner_skew_unitary_eq_sinPart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactCurvedWilsonHessianAndParamagneticSplit4D.neg_trace_re_skewSq_mul_unitary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactCurvedWilsonHessianAndParamagneticSplit4D.exp_conj_unitary_ecwh' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactCurvedWilsonHessianAndParamagneticSplit4D.plaqBaseTransportedLinks_skew' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactCurvedWilsonHessianAndParamagneticSplit4D.plaqBaseTransportedLinks_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactCurvedWilsonHessianAndParamagneticSplit4D.plaqBaseTransportedLinks_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactCurvedWilsonHessianAndParamagneticSplit4D.plaqBaseTransportedLinks_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactCurvedWilsonHessianAndParamagneticSplit4D.plaqCovCurlExact_skew' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactCurvedWilsonHessianAndParamagneticSplit4D.plaqCovCurlExact_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactCurvedWilsonHessianAndParamagneticSplit4D.plaqCovCurlExact_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactCurvedWilsonHessianAndParamagneticSplit4D.plaqCovCurlExact_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactCurvedWilsonHessianAndParamagneticSplit4D.plaqCommutatorSumExact_skew' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactCurvedWilsonHessianAndParamagneticSplit4D.wilsonPlaqQuadCos_nonpos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactCurvedWilsonHessianAndParamagneticSplit4D.plaqRightExpHolonomy_eq_leftTransport_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactCurvedWilsonHessianAndParamagneticSplit4D.plaqCovCurlExact_and_quads_gauge_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactCurvedWilsonHessianAndParamagneticSplit4D.wilsonPlaqDeficit_hasDerivAt_first_and_second_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactCurvedWilsonHessianAndParamagneticSplit4D.vecToSkewField_skew' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactCurvedWilsonHessianAndParamagneticSplit4D.vecToSkewField_eq_sum_basis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactCurvedWilsonHessianAndParamagneticSplit4D.plaqBaseTransportedLinks_sum_ecwh' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactCurvedWilsonHessianAndParamagneticSplit4D.plaqCovCurlExact_sum_ecwh' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactCurvedWilsonHessianAndParamagneticSplit4D.frobInner_sum_left_ecwh' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactCurvedWilsonHessianAndParamagneticSplit4D.wilsonHessMat_symm_and_threeTerm_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactCurvedWilsonHessianAndParamagneticSplit4D.shiftSite4D_ne_self_of_two_le' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ExactCurvedWilsonHessianAndParamagneticSplit4D.wilsonHessMatPara_linkBlockDiag_eq_zero_and_trace_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactCurvedWilsonHessianAndParamagneticSplit4D.u1OrthoBasis_skew_and_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactCurvedWilsonHessianAndParamagneticSplit4D.wilsonHessMat_abelian_collapse_and_u1_instantiation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactCurvedWilsonHessianAndParamagneticSplit4D.wilsonHessMat_u1_exact_collapse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactCurvedWilsonHessianAndParamagneticSplit4D.su2OrthoBasis_skew_and_orthonormal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactCurvedWilsonHessianAndParamagneticSplit4D.su3OrthoBasis_skew_and_orthonormal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactCurvedWilsonHessianAndParamagneticSplit4D.su2_su3_paramagnetic_casimir_exact_vs_u1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactCurvedWilsonHessianAndParamagneticSplit4D.unitarySinPart_su2CartanRot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactCurvedWilsonHessianAndParamagneticSplit4D.unitarySinPart_su3CartanRot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactCurvedWilsonHessianAndParamagneticSplit4D.su2_su3_lattice_wilsonHessMatPara_strict_pos_vs_u1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactCurvedWilsonHessianAndParamagneticSplit4D.posDef_trace_mul_negSemidef_le_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactCurvedWilsonHessianAndParamagneticSplit4D.wilsonHessMat_logDet_threeChannel_upper_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactCurvedWilsonHessianAndParamagneticSplit4D.wilsonHessMat_u1_logDet_nonpos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactCurvedWilsonHessianAndParamagneticSplit4D.wilsonHessMat_faithfulCarrier_haar_almostEverywhere_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticBlocks.mixed_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ParamagneticBlocks.twelve_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ParamagneticBlocks.mixed_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ParamagneticWholeField.offCoef_zero_or_one' depends on axioms: [propext]
+'Aperanton.ParamagneticWholeField.position_of_link' depends on axioms: [propext]
+'Aperanton.ParamagneticWholeField.plane_of_two_links' depends on axioms: [propext]
+'Aperanton.ParamagneticWholeField.int_eq_of_zmod_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ParamagneticWholeField.plaqLink_zero' depends on axioms: [propext, Quot.sound]
+'Aperanton.ParamagneticWholeField.plaqLink_one' depends on axioms: [propext, Quot.sound]
+'Aperanton.ParamagneticWholeField.plaqLink_two' depends on axioms: [propext, Quot.sound]
+'Aperanton.ParamagneticWholeField.plaqLink_three' depends on axioms: [propext, Quot.sound]
+'Aperanton.ParamagneticWholeField.plaqLink_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ParamagneticWholeField.plaq_eq_of_two_links' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ParamagneticWholeField.transported_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ParamagneticWholeField.colorFrame_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ParamagneticWholeField.colorFrame_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ParamagneticWholeField.plaqFrame_colorFrame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ParamagneticWholeField.commutatorBilin_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ParamagneticWholeField.wilsonPlaqBilinPara_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ParamagneticWholeField.para_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ParamagneticWholeField.para_eq_zero_of_not_link' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ParamagneticWholeField.sum_links_eq_sum_positions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ParamagneticWholeField.plaqHessPara_sq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ParamagneticWholeField.wilsonHessMatPara_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ParamagneticWholeField.exists_positions_of_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticWholeField.wilsonHessMatPara_sq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ParamagneticWholeField.covCurl_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ParamagneticWholeField.covCurl_eq_zero_of_not_link' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticWholeField.curlCos_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ParamagneticWholeField.curlCos_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ParamagneticWholeField.plaqHessCurlCos_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ParamagneticWholeField.curlCos_eq_zero_of_not_link' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticWholeField.exists_positions_of_curlCos_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticWholeField.plaq_curlCos_para_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ParamagneticWholeField.wilsonHessMat_curlCos_para_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticWholeField.wilsonHessMatTotal_sq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ParamagneticWholeField.sum_sq_eq_trace_mul_transpose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticWholeField.sum_sq_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ParamagneticWholeField.eigen_le_of_form_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ParamagneticWholeField.trace_inv_mul_inv_mul_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ParamagneticWholeField.form_add_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ParamagneticWholeField.coercive_add_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ParamagneticWholeField.form_add_smul_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ParamagneticWholeField.trace_inv_add_smul_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ParamagneticWholeField.logDet_step_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ParamagneticWholeField.path_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ParamagneticWholeField.logDet_add_le_trace_sub_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ParamagneticWholeField.wilsonHessMatPara_logDet_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticWholeField.position_of_key' depends on axioms: [propext]
+'Aperanton.ParamagneticWholeField.otherDir_ne_linkDir' depends on axioms: [propext]
+'Aperanton.ParamagneticWholeField.card_plaqLink_fibre_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ParamagneticWholeField.sq_sum_fibre_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ParamagneticWholeField.sum_fibre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ParamagneticWholeField.frame_parseval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ParamagneticWholeField.plaqForce_skew' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ParamagneticWholeField.plaqForce_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ParamagneticWholeField.frobInner_sinPart_eq_plaqForce' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticWholeField.hasDerivAt_totalDeficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ParamagneticWholeField.wilsonGrad_sq_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ParamagneticWholeField.wilsonGrad_sq_sum_le_para' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0
