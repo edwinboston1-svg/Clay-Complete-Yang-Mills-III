@@ -854,6 +854,21 @@ the pure exterior marginal KL integral for every exterior-invariant density (zer
 entropy penalty), yielding exact two-way Donsker–Varadhan equivalence, joint sum-of-Weibulls MGF
 bounds, and universal-covering lift of local-window Schur lower bounds to every torus size.
 
+**Proven** (`oscBound_of_lipSite`, `lipSite_condExp`, `lipSite_sweep`, `comparison_level_lip`,
+`cov_le_lip`, `meridWallisRatio_zero_one_two`, `starBound_pos`, `rate_column`,
+`exact_rows_le_wall_rate`, `all_rows_le_top_rate`, `top_rate_at_sixteen`,
+`su2ColdWindowUpTo_proved`, `exists_cold_box_of_window`, `anchor_of_window`).
+(i) For any bounded pseudo-metric `distG` (`0 ≤ distG x y ≤ D_max`), Lipschitz Dobrushin
+interdependence `LipInterdep` with row sums `≤ α < 1` propagates site-wise Lipschitz constants
+through single-site conditional expectations and sweeps to exponential Gibbs covariance decay at
+distance `R` (`cov_le_lip`), paired with the exact Wallis-to-Bessel meridian ratios
+`R_0 = 1`, `R_1 = 16/25`, `R_2 = 576/1225`.
+(ii) The sixteen-row flux-surface gas star-integral table (canon `T-794`, `k = 9, …, 24`) is
+verified entry by entry (`starBound_pos`, `rate_column`) with exact rows `k = 9, …, 14` bounded
+by `1.113533`, all rows `k = 9, …, 24` bounded by the top rate attained at `k = 16`, and the
+`SU(2)` cold window `SU2ColdWindowUpTo (241 / 2000)` yielding cold boxes and UV anchors on every
+sub-window (`exists_cold_box_of_window`, `anchor_of_window`).
+
 ### 2.11 What each characteristic did
 
 *Wave-only* (1.8). The comparison `A` is formed from the wave and from nothing else, and the gap
@@ -943,6 +958,8 @@ inequality between totals is proved from the totals.
 | `harmonicOscillator1D_lower_bound`, `crossProduct3D_transverse_lower_bound`, `barta_radial_linear_3D_lower_bound`, `su2ZeroMode_simon_split_and_ground_bound_4D`, `faithfulCarrier_adSq_trace_sqrt_lower_4D`, `abelian_zeroMode_infimum_zero_and_candor_4D` | `ZeroModeCommutatorSimonBartaGap4D` |
 | `besselZ0_vandermonde_turan_identity`, `besselZ0_turan_pos`, `keptLink_degree_six_regular_2pow4`, `antisymSixStaple_deficit_eq_twelve_wilson` | `PerfectDecimationBesselConcavityAndBCStarNematic4D` |
 | `ymKL4D_nonneg`, `ymKL4D_eq_marginal_of_extInvariant`, `ymExpect4D_indicator_exp_le_of_extInvariant_kl_bound`, `ymExpect4D_highEntropy_cutoff_and_jointWeibull_mgf`, `universalCovering_localWindow_schur_lb` | `BoostTRDVZeroInteriorEntropyAndSchur4D` |
+| `oscBound_of_lipSite`, `lipSite_condExp`, `lipSite_sweep`, `comparison_level_lip`, `cov_le_lip`, `meridWallisRatio_zero_one_two` | `MetricLipschitzDobrushinAndS3Meridian4D` |
+| `starBound_pos`, `rate_column`, `exact_rows_le_wall_rate`, `all_rows_le_top_rate`, `top_rate_at_sixteen`, `su2ColdWindowUpTo_proved`, `exists_cold_box_of_window`, `anchor_of_window` | `FluxSurfaceGasStarTableAndColdWindowStatement4D` |
 
 ---
 
@@ -1445,6 +1462,32 @@ simultaneous invariant channel, giving a strictly positive finite-volume covaria
 coercivity floor on every twisted periodic 4-torus (whereas the untwisted background retains a
 non-zero Cartan zero mode).
 
+**Proven** (`one_add_fluxSum_eq_inv_avg_twistRatio`, `su2_one_add_fluxSum_eq_inv_avg_twistRatio`,
+`even_freeEnergy_le_half_stiffness_mul_sq`, `v1a_four_dropped_twists_avg_le_half`,
+`abs_sub_sin_le_one_sub_cos_of_le_two_pi_div_three`, `sun_frustrated_staple_barrier_ge_four`,
+`su3_frustrated_staple_barrier`, `su2_negAdjoint_fails_posDef_foil`,
+`coerciveClassPlaq_largeField_evenBox`, `coerciveClassPlaq_initialCutoff_l1_le`,
+`coerciveClassPlaq_dobrushin_coldBase`, `card_pfaffian_zero_and_one_eq`,
+`twPartition_twoPlane_le_singlePlane_and_untwisted`,
+`q1_proliferation_forces_singlePlane_twistRatio_ge`,
+`twistEaterSlabConfig4D_exact_zero_deficit`, `abelian_no_flat_twistEater_and_slice_holonomy`,
+`su2_no_flat_q1_commutator_quadruple`, `disjunctive_route2_route4_q1_unboundedCold_weld`).
+(i) On every periodic 4-torus and every finite commutative twist group `A`, exact
+Walsh–Hadamard reciprocity yields `1 + fluxSum = (|A|⁻¹ ∑_{a ∈ A} Zt(τ a) / Z₀)⁻¹` (`8` twists
+on `SU(2)`), paired with the second-order smooth even free-energy stiffness bound and the exact
+frustrated-staple barrier `21 / 64 ≤ N cos(π / N) − ∑ cos θ_i` for every `N ≥ 4` and `1 / 4`
+for `SU(3)` under odd-`π` determinant sum and `|∑ sin θ_i| ≤ 1`.
+(ii) For every faithful carrier and every coercive symmetric class function `s`, Site-Plane
+Reflection Positivity yields the 4D even-box chessboard large-field Peierls bound, the `k = 0`
+small-field cutoff `L¹` bound, and an explicit Dobrushin strong-coupling cold window (with
+`su2_negAdjoint_fails_posDef_foil` separating positive-definiteness from Site-RP).
+(iii) On the `64` twist sectors (`36` with Pfaffian `q = 0`, `28` with `q = 1`), pure Site-RP
+establishes `0 < Z[z₁, z₂] ≤ Z[z₁, 1] ≤ Z[0]` on every four-even torus, forcing single-plane
+twist ratios toward `1` under `q = 1` proliferation; a flat zero-deficit twist-eater slab
+exists on `SU(2)` (and is ruled out for every commutative group and for every `q = 1`
+commutator quadruple on `SU(2)`), welding Route-2, Route-4, and `q = 1` proliferation directly
+into `UnboundedCold` on simply connected groups.
+
 ### 3.9 What the step asks
 
 The step asks one thing of a box off the dial: that its wave, with the phases of 3.1, not total
@@ -1500,6 +1543,8 @@ every continuous `s` of the stated kind (1.17).
 | `abs_walshMoment_cross_le`, `walshTwistRatio_antitoneOn`, `isingGauge_twistRatio_antitoneOn`, `isingGauge_twistRatio_le_one` | `TwistRatioOfTheIsingGaugeTotalFallsWithTheDial4D` |
 | `periodicStepA_fluxOdds_eq`, `periodicStepB_twistRatio_eq`, `periodicCubeDouble_twistRatio_eq`, `u1_refutes_dyadicTwistRatioStepLaw`, `su2_cold80_of_dyadicTwistStep_and_neutralCold160` | `PeriodicBoxVortexSpreadAndCoPlaneStackStep4D` |
 | `su2_ad_eater_simultaneous_fixed_eq_zero`, `zmod_antiperiodic_dirichlet_floor`, `su2_eater_covariant_grad_coercive_4D`, `su2_untwisted_eater_has_nonzero_cartan_zero_mode` | `Su2ToronEaterAdjointRigidityAndAntiperiodicGap4D` |
+| `one_add_fluxSum_eq_inv_avg_twistRatio`, `su2_one_add_fluxSum_eq_inv_avg_twistRatio`, `even_freeEnergy_le_half_stiffness_mul_sq`, `v1a_four_dropped_twists_avg_le_half`, `abs_sub_sin_le_one_sub_cos_of_le_two_pi_div_three`, `sun_frustrated_staple_barrier_ge_four`, `su3_frustrated_staple_barrier` | `PeriodicWalshTwistAndSUNFrustratedBarrier4D` |
+| `su2_negAdjoint_fails_posDef_foil`, `coerciveClassPlaq_largeField_evenBox`, `coerciveClassPlaq_initialCutoff_l1_le`, `coerciveClassPlaq_dobrushin_coldBase`, `card_pfaffian_zero_and_one_eq`, `twPartition_twoPlane_le_singlePlane_and_untwisted`, `q1_proliferation_forces_singlePlane_twistRatio_ge`, `twistEaterSlabConfig4D_exact_zero_deficit`, `abelian_no_flat_twistEater_and_slice_holonomy`, `su2_no_flat_q1_commutator_quadruple`, `disjunctive_route2_route4_q1_unboundedCold_weld` | `AdjointRPAndPfaffianTwistDeletion4D` |
 
 ---
 
@@ -3888,6 +3933,38 @@ the hypercubic Fejér fat-block form factor preserves IR stiffness (`= 1` at `p 
 the Nyquist corner `(π, π, π, π)` identically for every even blocking factor, driving the
 `M_c⁴`-free multiscale two-loop `ε_tr` polymer transfer weld.
 
+**Proven** (`two_mul_abs_plaqCrossPairing_le_sqrt2_add_one`,
+`two_mul_plaqCrossPairing_sharp_witness`, `onePlaq_sqrt_curvature_bound`,
+`lattice6_plaquette_sqrt_curvature_bound`, `task6_corrected_sqrt_thresholds`,
+`task6_corrected_sqrt_thresholds_with_gauge`, `task6_fibre_floor_at_one_millionth`,
+`logZ_taylor`, `logZ_rectangle`, `fibre_weight`, `score_obs`, `tilt_score`, `pushLog_taylor`,
+`pushLog_mixed`, `iterated_mixed`, `tilt_sum`, `tilt_center`, `radius_le`, `boxSum_error`,
+`density_sandwich`, `chart_integral_sandwich`, `cos_on_two_links`, `cos_para_color`,
+`six_with_cos`, `off_floor_with_cos`, `trace_product_nn`, `trace_cos_nonpos`, `pos_of_floor`,
+`determinant_with_cos`).
+(i) For any four `ℝ³` tangent vectors and unit axis `u`, the plaquette cross-pairing obeys the
+sharp bound `2 |∑_{i<j} ⟨u, z_i × z_j⟩| ≤ (√2 + 1) ∑ ‖z_l‖²` (`cot(π/8) = √2 + 1`, attained by
+an explicit `ℝ[√2]` witness), giving the 6-plaquettes-per-link square-root curvature bound
+`6 (√2 + 1) √(2 ε_sf)` and the curved-fibre coercivity floor `> 1 / 18` at `ε_sf = 10⁻⁶` and
+gauge-rescaled `10⁻⁶ / M_gauge²`.
+(ii) Uniform log-partition Taylor and rectangular mixed-difference bounds (`logZ_taylor`,
+`logZ_rectangle`) apply directly to the score-tilted fibre weight (`pushLog_taylor`,
+`pushLog_mixed`) and to the logarithm of the iterated stapled weight at every depth `r + 1`
+(`iterated_mixed`), while `k`-mesh moment sums approximate `log (ymExpect4D (exp ∘ T))` to
+within `radius³ / (2 k²)` (`tilt_sum`, `tilt_center`, `boxSum_error`).
+(iii) On any open exponential product ball `{X | ∀ e, ‖X e‖ < r}` (`r ≤ 1/10`), the full
+Wilson weight times the product Haar density obeys a period-independent two-sided sandwich
+against the curved quadratic-plus-Jacobian exponent `approxLog ± radiusError · squareSum`
+pointwise and under every weighted measure (`density_sandwich`, `chart_integral_sandwich`).
+(iv) On any periodic box with periods `≥ 3`, the cosine part `C` of the curved Wilson Hessian
+is colour-orthogonal to the paramagnetic part `P` on every pair of distinct links of a
+plaquette (`cos_para_color`), preserving the six-pair cross-direction floor
+`(3 c_R / 2) ∑_p energy F U p ≤ ∑_{i,j} (sectorOff direction M i j)²` for the full curved
+Hessian `M = K + W + C + P` (`six_with_cos`, `off_floor_with_cos`); for every symmetric
+direction-preserving `K` with `a I ≤ K, M ≤ b I` (`a > 0`), `Tr(K⁻¹ W) = 0`, `Tr(K⁻¹ C) ≤ 0`,
+and `(3 c_R / (8 b²)) ∑_p energy F U p − (1/2) Tr(K⁻¹ P) ≤ (1/2)(log det K − log det M)`
+(`trace_cos_nonpos`, `determinant_with_cos`).
+
 ### 5.14 At the arrangements of every group with a faithful carrier
 
 **Proven** (`wilsonHessMat_faithfulCarrier_haar_almostEverywhere_split`). Let `G` be a group
@@ -4084,6 +4161,13 @@ it presses the logarithm down.
 | `stepStapledMultiCellNonChartTail_l1_le`, `umcp3_multiCell_polymer_peierls_to_fine_zone_l1_le`, `stepStapledRegionNonChartTail_l1_le` | `LocalCellPolymerPartitionAndVolumeFreeNonChart4D` |
 | `swapDefect4D_eq_su2FatKeptCoarse`, `swapDefect4D_eq_unitKeptCoarse` | `KeptWireFatBlockRGKernel4D` |
 | `fejerCellFormSq4D_bounds_and_nyquist_kill`, `multiscale_twoLoop_polymer_epsTr_transfer_weld` | `StapledPolymerTwoLoopTrajectoryAndTransfer4D` |
+| `two_mul_abs_plaqCrossPairing_le_sqrt2_add_one`, `two_mul_plaqCrossPairing_sharp_witness`, `onePlaq_sqrt_curvature_bound`, `lattice6_plaquette_sqrt_curvature_bound`, `task6_corrected_sqrt_thresholds`, `task6_corrected_sqrt_thresholds_with_gauge`, `task6_fibre_floor_at_one_millionth` | `SquareRootPlaquetteCurvatureAndTask6Fix4D` |
+| `logZ_taylor`, `logZ_rectangle` | `LogBlock` |
+| `fibre_weight`, `score_obs`, `tilt_score`, `pushLog_taylor`, `pushLog_mixed`, `iterated_mixed` | `WilsonBlock` |
+| `tilt_sum`, `tilt_center`, `radius_le`, `boxSum_error` | `WilsonTilt` |
+| `density_sandwich`, `chart_integral_sandwich` | `WilsonChart` |
+| `cos_on_two_links`, `cos_para_color`, `six_with_cos`, `off_floor_with_cos` | `WilsonCosine` |
+| `trace_product_nn`, `trace_cos_nonpos`, `pos_of_floor`, `determinant_with_cos` | `WilsonDeterminant` |
 
 ---
 
@@ -5082,6 +5166,61 @@ truncation-free global affine rate `gramSlice_global_affine_oneSidedRate`. Likew
 the ultraviolet drift-cone step contract to cold right-hand boxes alone suffices with band
 coldness to establish `UnboundedCold`.
 
+**Proven** (`lastColdOf_double_sub_mem_of_sandwich`, `lastColdOf_lt_threshold_of_double_step_gt`,
+`lastColdOf_lt_threshold_of_double_step_lt`, `not_cold_at_or_above_threshold_of_double_step_gt`,
+`sandwich_window_numbers_of_cR_eq_four`, `su2_lastColdOf_lt_threshold_of_double_step_ge_quarter`,
+`su2_lastColdOf_lt_threshold_of_two_readings`,
+`su2_lastColdOf_lt_threshold_of_double_step_le_sixteenth`, `uniform_upper`, `uniform_signed`,
+`uniform_matching`, `cost_per_volume_zero`, `uniform_bulk_cancellation`, `signed_of_size`).
+(i) Above any ultraviolet sandwich threshold satisfying the two anchor size conditions, every
+doubling step `lastColdOf (2 N) − lastColdOf N` is confined to
+`[(1/2) c₁ log 2, (3/2 + 51/121) c₁ log 2]`—strictly inside `(1/16, 1/4)` for every carrier
+with `c_R = 4` (including `SU(2)`)—certifying that any side whose doubling step lies outside
+that window sits strictly below every sandwich threshold.
+(ii) For every faithful carrier, `y ≥ 4 c₁`, and cold box `(y, n)`, the signed comparison
+increment satisfies `D (T y) (2 n) − D y n ≤ areaCost F n − D y n / 2` and the same bound
+holds for `meanMatching` under every stiffness sequence (`uniform_signed`, `uniform_matching`);
+the normalised cost `(areaCost F n + 1/80) / n⁴` vanishes as `n → ∞`, proving uniform bulk
+cancellation `|meanMatching| ≤ ε n⁴` and preserving coldness `D (T y) (2 n) ≤ 1/80` whenever
+`160 stepSize F y (2 (2 n))⁴ perSite d y ≤ y` (`cost_per_volume_zero`,
+`uniform_bulk_cancellation`, `signed_of_size`).
+
+**Proven** (`clay_norm_gap_iff_quad_gap`, `clay_vacuum_unique_and_ergodic_of_mass_gap`,
+`clay_excited_gap_upper_bound`, `continuum_mass_gap_of_lattice_cold_ladder`,
+`continuum_so4_invariance_of_dim6_suppression`, `continuum_nongaussian_of_uniform_ursell4_floor`,
+`uv_cold_chain_of_balaban_transfer`, `not_unboundedCold_iff_exists_terminal_hot`,
+`unboundedCold_of_crossover`, `damp_zero`, `damp_add`, `damp_symm`, `damp_norm_le`,
+`limitDataOnComplex`, `continuumLimitPart`, `assembly_of_crossover_and_uv_step`,
+`clayStandard_nonempty`, `transfer_chain_tends_to_zero`, `coldOrbit_of_power_tolerant_step`,
+`coldChain_of_section5_anchor`, `coldChain_of_wall1`, `wall1_gives_coldChain_and_physical_length`,
+`os_contraction_of_symm_bounded`, `tendsto_rgLimit_of_dyadic_step`,
+`so4_invariance_of_rgLimit_dim6`, `excited_state_of_lattice_short_distance_floor`,
+`nongaussian_of_short_distance_ursell_expansion`,
+`two_walls_imply_clay_standard_yang_mills_4D`, `kill_switch_terminal_hot_refutes_wall1`,
+`kill_switch_gaussian_refutes_wall2`, `wall1_iff_unifiedColdRoute`,
+`wall1_iff_exists_coldSequence`, `wall1_of_coldAlongTheOrbit`,
+`wall1_of_summableScalingViolation`, `not_wall1_of_terminal_hot`,
+`grounded_of_wall1_and_clauses`).
+(i) The two-wall continuum assembly (`FinalCurrentStateToClayStandard4D`,
+`TwoWallsToClayStandard4D`, `TwoWallsAtTheWilsonComparison4D`) proves unconditionally that
+every Wall-1 route (`PowerTolerantOrbitStep4D`, `Section5PolymerTransferStep4D`,
+`SignedWindow` handoff, `ColdOrbit`, or `SummableTwoLoopColdChain`) yields a diverging cold
+two-loop chain with strictly positive finite continuum box length `ℓ_* > 0` (and is equivalent
+to `UnifiedColdRoute4D` and to the existence of a `ColdSequenceWithSummableTwoLoopSteps` at
+Wilson's comparison), and that along any transfer chain `A (y m) (2^m M) → 0`.
+(ii) On the correlator side, OS semigroup contraction `‖P_t x‖ ≤ ‖x‖` is derived purely from
+symmetry, the semigroup law, and orbit boundedness (`os_contraction_of_symm_bounded`);
+continuum Schwinger functions `S₂, S₄` are constructed explicitly as telescoping RG Cauchy
+limits (`tendsto_rgLimit_of_dyadic_step`) with exact continuous `SO(4)` invariance from
+`O(a_m²)` dimension-6 suppression (`so4_invariance_of_rgLimit_dim6`), exact mass gap
+`Δ = log(20/17) / ℓ_* > 0` with operator-norm/quadratic-form equivalence, vacuum uniqueness,
+and exponential ergodic relaxation, a non-zero excited state with upper gap bound
+`Δ ≤ log(B_exc / ε_exc) / t₀`, and strict interacting non-Gaussianity from the short-distance
+Ursell floor—paired with an explicit complex-Hilbert-space model (`limitDataOnComplex`,
+`clayStandard_nonempty`) and sharp kill-switch refutations of terminal-hot (`U(1)`) and free
+Gaussian models (`kill_switch_terminal_hot_refutes_wall1`,
+`kill_switch_gaussian_refutes_wall2`).
+
 ### 6.12 A control on two states
 
 Take two states and the symmetric weight with the diagonal `(1 + r)/2` and the off-diagonal
@@ -5224,6 +5363,13 @@ one of them reads tells anything of what the other reads; and that is what a col
 | `unboundedCold_of_oneSidedRates_at_lastCold`, `unboundedCold_iff_oneSidedRates_at_lastCold` | `OneSidedRayleighRatesUnboundedCold4D` |
 | `gramSlice_global_affine_oneSidedRate`, `unboundedCold_iff_lowWindowOneSidedRates_at_lastCold`, `oneColdBox_S2_of_lowWindowOneSidedRates_at_lastCold` | `GramSliceGlobalAffineRateAndLowWindowUnboundedCold4D` |
 | `unboundedCold_of_coldUVCone_and_betaStar_crossover`, `unboundedCold_of_coldUVCone_and_band_cold` | `ColdStepContractReading4D` |
+| `lastColdOf_double_sub_mem_of_sandwich`, `lastColdOf_lt_threshold_of_double_step_gt`, `lastColdOf_lt_threshold_of_double_step_lt`, `not_cold_at_or_above_threshold_of_double_step_gt`, `sandwich_window_numbers_of_cR_eq_four`, `su2_lastColdOf_lt_threshold_of_double_step_ge_quarter`, `su2_lastColdOf_lt_threshold_of_two_readings`, `su2_lastColdOf_lt_threshold_of_double_step_le_sixteenth` | `TwoLoopSandwichIncrementWindowAndThresholdAboveALargeStep4D` |
+| `uniform_upper`, `uniform_signed`, `uniform_matching` | `SignedUniform` |
+| `cost_per_volume_zero`, `uniform_bulk_cancellation`, `signed_of_size` | `SignedDensity` |
+| `clay_norm_gap_iff_quad_gap`, `clay_vacuum_unique_and_ergodic_of_mass_gap`, `clay_excited_gap_upper_bound`, `continuum_mass_gap_of_lattice_cold_ladder`, `continuum_so4_invariance_of_dim6_suppression`, `continuum_nongaussian_of_uniform_ursell4_floor`, `uv_cold_chain_of_balaban_transfer`, `not_unboundedCold_iff_exists_terminal_hot`, `unboundedCold_of_crossover` | `FinalCurrentStateToClayStandard4D` |
+| `damp_zero`, `damp_add`, `damp_symm`, `damp_norm_le`, `limitDataOnComplex`, `continuumLimitPart`, `assembly_of_crossover_and_uv_step`, `clayStandard_nonempty`, `transfer_chain_tends_to_zero` | `AssemblyLimitDataOnTheComplexNumbers4D` |
+| `coldOrbit_of_power_tolerant_step`, `coldChain_of_section5_anchor`, `coldChain_of_wall1`, `wall1_gives_coldChain_and_physical_length`, `os_contraction_of_symm_bounded`, `tendsto_rgLimit_of_dyadic_step`, `so4_invariance_of_rgLimit_dim6`, `excited_state_of_lattice_short_distance_floor`, `nongaussian_of_short_distance_ursell_expansion`, `two_walls_imply_clay_standard_yang_mills_4D`, `kill_switch_terminal_hot_refutes_wall1`, `kill_switch_gaussian_refutes_wall2` | `TwoWallsToClayStandard4D` |
+| `wall1_iff_unifiedColdRoute`, `wall1_iff_exists_coldSequence`, `wall1_of_coldAlongTheOrbit`, `wall1_of_summableScalingViolation`, `not_wall1_of_terminal_hot`, `grounded_of_wall1_and_clauses` | `TwoWallsAtTheWilsonComparison4D` |
 
 ---
 
@@ -5473,6 +5619,37 @@ quotient at `≥ v₀ / 2` along the lattice sequence and `≥ v₀` in the cont
 iterated stapled-box cumulant floors establish the intrinsic simply-connected four-point Ursell
 bound `hUrsell4_lb` directly without any auxiliary quotient group.
 
+**Proven** (`hasDerivAt_duhamelDynCentered_prod_and_ftc`,
+`duhamelDynTruncCovPair_anchor_eq_macroCov`, `frozenMean_twoPoint_offset_eq_sq`,
+`hypercubic_B4_dim4_curvature_form_o4_isotropic`, `frobenius_sq_ortho_conj_invariant`,
+`chiral_dual_pontryagin_violates_reflection_foil`, `dim6_cellAveraged_dyadic_contraction_le`,
+`pureUV_dim6_anisotropy_tendsto_zero`, `cellAveraged_symanzik_cauchy_summable_bound`,
+`thinLink_kline_linear_perimeter_diverges_foil`,
+`pureUV_movingOctave_af_and_nonAbelian_ursell4_pos`,
+`abelian_planarSquare_commutator_eq_one`, `selfDualSq_add_antiSelfDualSq`,
+`selfDualSq_sub_antiSelfDualSq`, `two_pontryagin_abs_le`, `pontryagin_axisReflect`,
+`selfDualSq_axisReflect`, `antiSelfDualSq_axisReflect`,
+`twoHalvesDensity_reflection_invariant_iff`, `interpolatingDensity_eq`,
+`interpolatingDensity_eq_sixSq`, `interpolatingDensity_ge`).
+(i) Along any dynamically centered Duhamel interpolation (`E_t[φ_t i] = 0` for every `t`), the
+Leibniz subtraction cancels every disconnected one-site contact term identically and rewrites
+every truncated covariance pair into macroscopically separated covariances whenever `2 ≤ n`
+(`hasDerivAt_duhamelDynCentered_prod_and_ftc`, `duhamelDynTruncCovPair_anchor_eq_macroCov`),
+while shifting two zero-mean observables by a frozen offset `Δμ` adds exactly `Δμ²`.
+(ii) Every `B_4`-invariant quadratic curvature form in four dimensions is automatically `O(4)`
+invariant (`hypercubic_B4_dim4_curvature_form_o4_isotropic`; zero dimension-4 hypercubic
+anisotropy); dimension-6 cell-averaged operators contract dyadically to `0`
+(`dim6_cellAveraged_dyadic_contraction_le`, `pureUV_dim6_anisotropy_tendsto_zero`) with
+summable Symanzik Cauchy tail `≤ 8 C_sym (1/2)^M` (contrasted against linear perimeter growth
+of thin-link lines), and short-distance asymptotic freedom with strictly positive non-Abelian
+planar-square 4-point scale holds across every compact connected simple Lie group.
+(iii) Every 4D two-form decomposes into non-negative self-dual and anti-self-dual squares
+(`selfDualSq_add_antiSelfDualSq`, `selfDualSq_sub_antiSelfDualSq`, `two_pontryagin_abs_le`);
+any single axis reflection exchanges the two halves and reverses the Pontryagin density, so a
+weighted density `a selfDualSq F + b antiSelfDualSq F` is reflection-invariant for all `F` if
+and only if `a = b` (`twoHalvesDensity_reflection_invariant_iff`), with the explicit
+interpolating density lower bound `interpolatingDensity_ge`.
+
 ### 7.5 Osterwalder–Schrader reconstruction to Wightman quantum field theory
 
 From any off-diagonal Euclidean Schwinger limit obeying `OffDiagLimitLaws` (linear growth,
@@ -5616,6 +5793,9 @@ sufficient for consistency (7.5).
 | `unrestricted_bridge_impossible`, `no_unrestricted_target`, `no_wall2_of_wall1` | `OSSupport` |
 | `positiveTimeTests`, `positiveTime_tests_separate`, `os_contraction_of_symm_bounded`, `ClayMillenniumYangMills4D`, `two_walls_imply_clay_millennium_yang_mills_4D`, `kill_switch_terminal_hot_refutes_wall1`, `kill_switch_abelian_refutes_gauge_data`, `kill_switch_finite_refutes_gauge_data`, `kill_switch_fixed_torus_refutes_clay_target`, `kill_switch_wick_gaussian_refutes_clay_target`, `kill_switch_free_proca_powerlaw_refutes_clay_target`, `kill_switch_discontinuous_projection_refutes_strong_cont`, `kill_switch_site_independent_refutes_grounded_origin` | `PositiveTimeMillennium4D` |
 | `onePt_latticeMixedSiteCorr_and_schwinger_eq_origin`, `onePt_schwinger_tube_and_vac_orthog_from_lattice`, `reflPair_cover_to_quotient_floor`, `intrinsic_faithfulTwoLoop_hUrsell4_lb_of_iterStapled` | `MCLU4aAndUrsellBridge` |
+| `hasDerivAt_duhamelDynCentered_prod_and_ftc`, `duhamelDynTruncCovPair_anchor_eq_macroCov`, `frozenMean_twoPoint_offset_eq_sq` | `DynamicCenteredDuhamelFTC4D` |
+| `hypercubic_B4_dim4_curvature_form_o4_isotropic`, `frobenius_sq_ortho_conj_invariant`, `chiral_dual_pontryagin_violates_reflection_foil`, `dim6_cellAveraged_dyadic_contraction_le`, `pureUV_dim6_anisotropy_tendsto_zero`, `cellAveraged_symanzik_cauchy_summable_bound`, `thinLink_kline_linear_perimeter_diverges_foil`, `pureUV_movingOctave_af_and_nonAbelian_ursell4_pos`, `abelian_planarSquare_commutator_eq_one` | `PureUVCellAveragedSymanzikIsotropyAndUrsell4D` |
+| `selfDualSq_add_antiSelfDualSq`, `selfDualSq_sub_antiSelfDualSq`, `two_pontryagin_abs_le`, `pontryagin_axisReflect`, `selfDualSq_axisReflect`, `antiSelfDualSq_axisReflect`, `twoHalvesDensity_reflection_invariant_iff`, `interpolatingDensity_eq`, `interpolatingDensity_eq_sixSq`, `interpolatingDensity_ge` | `TwoHalvesOfATwoFormAndAxisReflection4D` |
 
 ---
 
