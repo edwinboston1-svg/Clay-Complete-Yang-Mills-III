@@ -1,0 +1,10 @@
+import Aperanton.TwoWallsAtTheWilsonComparison4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.TwoWallsAtTheWilsonComparison4D.wall1_iff_unifiedColdRoute
+#print axioms Aperanton.TwoWallsAtTheWilsonComparison4D.wall1_iff_exists_coldSequence
+#print axioms Aperanton.TwoWallsAtTheWilsonComparison4D.wall1_of_coldAlongTheOrbit
+#print axioms Aperanton.TwoWallsAtTheWilsonComparison4D.wall1_of_summableScalingViolation
+#print axioms Aperanton.TwoWallsAtTheWilsonComparison4D.not_wall1_of_terminal_hot
+#print axioms Aperanton.TwoWallsAtTheWilsonComparison4D.grounded_of_wall1_and_clauses

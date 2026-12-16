@@ -1,0 +1,5 @@
+'Aperanton.WilsonCrossDirection.cos_on_two_links' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonCrossDirection.cos_para_color' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonCrossDirection.six_with_cos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonCrossDirection.off_floor_with_cos' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

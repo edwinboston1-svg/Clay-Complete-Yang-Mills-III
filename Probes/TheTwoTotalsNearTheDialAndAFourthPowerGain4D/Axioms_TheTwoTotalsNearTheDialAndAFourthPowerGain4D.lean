@@ -1,0 +1,10 @@
+import Aperanton.TheTwoTotalsNearTheDialAndAFourthPowerGain4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.TwoTotalsNearTheDial4D.seven_eighths_mul_le_norm
+#print axioms Aperanton.TwoTotalsNearTheDial4D.full_le_sq_half_of_nonneg
+#print axioms Aperanton.TwoTotalsNearTheDial4D.norm_full_le_mul_sq_norm_half
+#print axioms Aperanton.TwoTotalsNearTheDial4D.half_and_full_ne_zero
+#print axioms Aperanton.TwoTotalsNearTheDial4D.sizes_hypothesis_near_the_dial
+#print axioms Aperanton.TwoTotalsNearTheDial4D.lastColdOf_double_gain_fourth_power

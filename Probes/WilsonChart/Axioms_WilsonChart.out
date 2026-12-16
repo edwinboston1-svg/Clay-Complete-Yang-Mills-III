@@ -1,0 +1,3 @@
+'Aperanton.BoxFluctuation.density_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BoxFluctuation.chart_integral_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,35 @@
+'Aperanton.ObstructionsAAndBFrontier4D.abs_exp_sub_one_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ObstructionsAAndBFrontier4D.coercive_symm_invertible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ObstructionsAAndBFrontier4D.combes_thomas_exp_decay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ObstructionsAAndBFrontier4D.balaban_small_field_minimizer_exists_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ObstructionsAAndBFrontier4D.balaban_multiscale_uv_banach_induction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ObstructionsAAndBFrontier4D.so4_irrelevant_contraction_rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ObstructionsAAndBFrontier4D.log_partition_ge_bogoliubov_jensen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ObstructionsAAndBFrontier4D.swapDefect_le_decimated_plus_bondMoving_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ObstructionsAAndBFrontier4D.finVar_eq_sq_sub_mean_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ObstructionsAAndBFrontier4D.law_of_total_variance_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ObstructionsAAndBFrontier4D.two_scale_poincare_composition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ObstructionsAAndBFrontier4D.multiscale_poincare_telescope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

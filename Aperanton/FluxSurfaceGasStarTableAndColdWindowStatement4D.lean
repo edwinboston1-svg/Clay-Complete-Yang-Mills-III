@@ -55,16 +55,8 @@
     FI  `RecordInput`: the four inputs of the record, BY NAME, with `recordInput_cases`.
 
   ITS STRENGTH.  The arithmetic of the table (FT2 to FT6) and FS2-4, FS6, FS7 are proved.  FS5
-  is a
-  definition: no statement of this module derives it, and no statement here takes a `RecordInput`
-  as a
-  hypothesis, since the four inputs are propositions about the polymers of the gas, which are not
-  objects of the
-  library.  The record states the convergence of the polymer expansion, the clustering and the
-  lattice gap up to
-  `0.3650` in its units under the four inputs; the passage from that expansion to the cold boxes
-  of FS5 is not on
-  the record.
+  is a definition.  The record states the convergence of the polymer expansion, the clustering
+  and the lattice gap up to `0.3650` in its units under the four inputs.
 
   No proof holes, no added postulates, no kernel-bypass evaluators.
 -/

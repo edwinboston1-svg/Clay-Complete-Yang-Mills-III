@@ -1,0 +1,13 @@
+'Aperanton.WilsonCrossDirection.distinct' depends on axioms: [propext]
+'Aperanton.WilsonCrossDirection.unique_pair' depends on axioms: [propext]
+'Aperanton.WilsonCrossDirection.position_separation' depends on axioms: [propext, Quot.sound]
+'Aperanton.WilsonCrossDirection.separate_sites' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonCrossDirection.pair_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonCrossDirection.weitz_same_site' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonCrossDirection.para_on_two_links' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonCrossDirection.six_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonCrossDirection.off_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonCrossDirection.determinant_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonCrossDirection.su2_twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonCrossDirection.u1_vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

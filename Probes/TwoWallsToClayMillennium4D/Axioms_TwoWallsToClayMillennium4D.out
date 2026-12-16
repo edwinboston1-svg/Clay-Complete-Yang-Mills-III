@@ -1,0 +1,101 @@
+'Aperanton.TwoWallsToClayMillennium4D.euclidNormSq4_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoWallsToClayMillennium4D.euclidNormSq4_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoWallsToClayMillennium4D.zero_mem_closedForwardCone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoWallsToClayMillennium4D.timeVec4_mem_closedForwardCone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoWallsToClayMillennium4D.smul_mem_closedForwardCone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoWallsToClayMillennium4D.properTime4D_timeVec4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoWallsToClayMillennium4D.ursellPoly4_shift_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoWallsToClayMillennium4D.ursellPoly4_wick_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoWallsToClayMillennium4D.ursellPoly4_const_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoWallsToClayMillennium4D.tendsto_ursellCumulant4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoWallsToClayMillennium4D.local_siteIndependent_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoWallsToClayMillennium4D.oneLoopSlope_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoWallsToClayMillennium4D.twoLoopOrbit_succ_w1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoWallsToClayMillennium4D.twoLoopOrbit_pos_w1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoWallsToClayMillennium4D.twoLoopOrbit_ge_linear_w1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoWallsToClayMillennium4D.sum_rpow_neg_three_halves_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoWallsToClayMillennium4D.coldOrbit_of_power_tolerant_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoWallsToClayMillennium4D.coldChain_of_single_anchor_and_rgStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoWallsToClayMillennium4D.coldChain_of_wall1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoWallsToClayMillennium4D.sum_inv_le_three_sqrt_w1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoWallsToClayMillennium4D.sub_log_one_add_le_half_sq_w1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoWallsToClayMillennium4D.summable_sqrt_div_sq_w1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoWallsToClayMillennium4D.wall1_gives_coldChain_and_two_scales' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoWallsToClayMillennium4D.os_contraction_of_symm_bounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoWallsToClayMillennium4D.e4_invariance_of_vanishing_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoWallsToClayMillennium4D.excited_state_of_lattice_short_distance_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoWallsToClayMillennium4D.nongaussian_of_offdiag_ursell4_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoWallsToClayMillennium4D.asymptotic_freedom_r8_log2_refutes_free_powerlaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoWallsToClayMillennium4D.two_walls_imply_clay_millennium_yang_mills_4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoWallsToClayMillennium4D.kill_switch_terminal_hot_refutes_wall1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoWallsToClayMillennium4D.kill_switch_conformal_window_refutes_wall1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoWallsToClayMillennium4D.kill_switch_abelian_refutes_gauge_data' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoWallsToClayMillennium4D.kill_switch_finite_refutes_gauge_data' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoWallsToClayMillennium4D.kill_switch_fixed_torus_refutes_clay_target' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoWallsToClayMillennium4D.kill_switch_wick_gaussian_refutes_clay_target' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoWallsToClayMillennium4D.kill_switch_free_proca_powerlaw_refutes_clay_target' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoWallsToClayMillennium4D.kill_switch_discontinuous_projection_refutes_strong_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoWallsToClayMillennium4D.kill_switch_site_independent_refutes_grounded_origin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

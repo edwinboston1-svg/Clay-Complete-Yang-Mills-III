@@ -1,0 +1,25 @@
+'Aperanton.CurvedBlockIntegralFullStepAndLargeGaugeSpectral4D.covSmoothQuarter_normalized_stapledSaddle_pullback_of_gradBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedBlockIntegralFullStepAndLargeGaugeSpectral4D.covSmoothQuarter_effectiveAction_detRatio_rankMTail_of_gradBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedBlockIntegralFullStepAndLargeGaugeSpectral4D.curvedQuadHessMat_twoBg_spectral_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedBlockIntegralFullStepAndLargeGaugeSpectral4D.curvedQuadHessMat_smoothBg_vs_coarseBlockBg_linearTransport_detRatio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedBlockIntegralFullStepAndLargeGaugeSpectral4D.curvedQuadHessMat_smoothBg_vs_coarseBlockBg_logDet_and_trace_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedBlockIntegralFullStepAndLargeGaugeSpectral4D.curvedQuadHessMat_gaugeTransform_det_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedBlockIntegralFullStepAndLargeGaugeSpectral4D.setIntegral_compl_chartSet_wilson_le_peierls' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedBlockIntegralFullStepAndLargeGaugeSpectral4D.stepStapledWeight_wilson_log_ratio_sandwich_of_gradBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

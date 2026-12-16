@@ -1,0 +1,7 @@
+import Aperanton.ComparisonStepFromTheLogarithmsOfTheTwoTotals4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.ComparisonStepFromTheLogarithmsOfTheTwoTotals4D.swapDefect4D_eq_logs
+#print axioms Aperanton.ComparisonStepFromTheLogarithmsOfTheTwoTotals4D.abs_comparison_step_le_of_logTotal_step
+#print axioms Aperanton.ComparisonStepFromTheLogarithmsOfTheTwoTotals4D.coldSequence_of_anchor_and_logTotal_step

@@ -1,0 +1,10 @@
+'Aperanton.TraceTermsOfTheBlockHessianAtBackgroundsWithEveryLinkNearOne4D.curvedQuadHessMat_smallLink_logDet_and_trace_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TraceTermsOfTheBlockHessianAtBackgroundsWithEveryLinkNearOne4D.frobNorm_smoothBackground_sub_one_le_of_links_near_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TraceTermsOfTheBlockHessianAtBackgroundsWithEveryLinkNearOne4D.curvedQuadHessMat_smoothBackground_logDet_and_trace_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

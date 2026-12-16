@@ -60,10 +60,8 @@ total of `n` layers is the trace of the `n`-th power of that matrix) and `one_le
 ## From which hypotheses
 `CTI1` to `CTI10`, `CTI13`, `CTI14`, `CTI16`, `CTI18` and `CTI19` take no hypothesis beyond the
 ones they name.  `CTI11`, `CTI12`, `CTI15` and `CTI17` take the matrix `V` with `Vᵀ V = 1` and the
-equation `Vᵀ T ^ n V = κ T' ^ n'`, or the inequality `κ T' ^ n' ≤ Vᵀ T ^ n V`, as hypotheses: no
-statement of this module gives such a `V` for two slices and two couplings.  `CTI18` and `CTI19`
-take the wave `v` as given: no statement of this module gives a wave that carries a stated share
-of the total of a box.
+equation `Vᵀ T ^ n V = κ T' ^ n'`, or the inequality `κ T' ^ n' ≤ Vᵀ T ^ n V`, as hypotheses.
+`CTI18` and `CTI19` take the wave `v` as given.
 -/
 
 namespace Aperanton.ComparisonThroughIsometry

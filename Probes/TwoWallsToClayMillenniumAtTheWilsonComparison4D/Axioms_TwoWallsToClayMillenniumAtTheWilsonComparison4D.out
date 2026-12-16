@@ -1,0 +1,16 @@
+'Aperanton.TwoWallsToClayMillenniumAtTheWilsonComparison4D.wall1_iff_unifiedColdRoute' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoWallsToClayMillenniumAtTheWilsonComparison4D.oneLoopSlope_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoWallsToClayMillenniumAtTheWilsonComparison4D.wall1_iff_exists_coldSequence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoWallsToClayMillenniumAtTheWilsonComparison4D.section5RGPolymerStep_of_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoWallsToClayMillenniumAtTheWilsonComparison4D.coldSequence_of_anchor_and_rgStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

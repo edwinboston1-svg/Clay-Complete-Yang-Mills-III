@@ -1,0 +1,49 @@
+'Aperanton.UnifiedColdRouteAtTheWilsonComparison4D.signProductsOfLimitData' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnifiedColdRouteAtTheWilsonComparison4D.wilsonMatchOfLimitData' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnifiedColdRouteAtTheWilsonComparison4D.testFreeOfLimitData' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnifiedColdRouteAtTheWilsonComparison4D.fourPointFloorOfLimitData' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnifiedColdRouteAtTheWilsonComparison4D.fourCorrelatorClausesOnComplex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnifiedColdRouteAtTheWilsonComparison4D.clay_standard_of_unified_cold_route' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnifiedColdRouteAtTheWilsonComparison4D.unifiedColdRoute_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnifiedColdRouteAtTheWilsonComparison4D.chain_of_eventual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnifiedColdRouteAtTheWilsonComparison4D.unifiedColdRoute_of_coldAlongTheOrbit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnifiedColdRouteAtTheWilsonComparison4D.unifiedColdRoute_of_unboundedCold_and_uvStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnifiedColdRouteAtTheWilsonComparison4D.coldSequence_of_chain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnifiedColdRouteAtTheWilsonComparison4D.coldSequence_of_unifiedColdRoute' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnifiedColdRouteAtTheWilsonComparison4D.unifiedColdRoute_of_coldSequence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnifiedColdRouteAtTheWilsonComparison4D.unifiedColdRoute_iff_exists_coldSequence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnifiedColdRouteAtTheWilsonComparison4D.unifiedColdRoute_of_millennium_route' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnifiedColdRouteAtTheWilsonComparison4D.grounded_of_unifiedColdRoute_and_clauses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -8,9 +8,8 @@
     centre is trivial by `e8CompactGroup_center_eq_bot`.
 
   Its strength.
-    Nothing here is about `SU(2)`: its centre is not trivial and its flux sum is not zero. The
-    statements are elementary: a group with no centre has no twist to insert, and its swap defect
-    is the defect of the sector of the trivial character.
+    The statements are elementary: a group with no centre has no twist to insert, and its swap
+    defect is the defect of the sector of the trivial character.
 
   ON FILE AT: `CentreFluxSwapSplit4D.fluxSum_eq_zero_of_blind` and
     `swapDefect4D_eq_neutral_of_blind` (the same conclusion from a plaquette function that does

@@ -51,8 +51,7 @@ carrier of `su2IsCompactConnectedSimpleLieGroup`.
   FUNCTION.  `ColdScale Φ β₀`: at every coupling `β ≥ β₀` some box of side at most `Φ β` is
   cold.  `TunedWithin Φ L M g₀ K C`: at infinitely many cutoffs `Φ` at the coupling of the cutoff
   is at most `C · L ^ (K j)` sites.  FROM both: the torus of physical side `2 L ^ m₀` is cold at
-  infinitely many cutoffs for every `m₀` with `32 C ≤ 2 L ^ m₀`.  The module derives neither
-  statement.
+  infinitely many cutoffs for every `m₀` with `32 C ≤ 2 L ^ m₀`.
 
 ## Its use
 Root 1264 (`sandwichRoute_of_unboundedCold`) takes cold boxes at unbounded couplings as the
@@ -60,7 +59,7 @@ anchor of its Route B at every threshold.  By `AN3` the one premise of the bridg
 `ColdAlong`, with the outside statement, gives that anchor.
 
 ## From which hypotheses
-`AN3` has the two hypotheses of root 1270's `OG12`.  The module derives neither.
+`AN3` has the two hypotheses of root 1270's `OG12`.
 -/
 
 namespace Aperanton.OutsideAnchor

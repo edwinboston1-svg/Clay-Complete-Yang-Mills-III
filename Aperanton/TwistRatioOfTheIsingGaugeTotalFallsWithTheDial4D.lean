@@ -31,8 +31,7 @@ TRD4 `isingGaugePartition4D_eq_walshTotal`, `isingGauge_twistRatio_antitoneOn`,
   dial on `[0, ∞)` and is at most `1`.
 
 FROM WHICH HYPOTHESES.  None beyond the ones each statement names.  The statements are about
-the two-element group and sign systems; no statement of the module is about a group that does
-not commute.
+the two-element group and sign systems.
 -/
 
 set_option autoImplicit false

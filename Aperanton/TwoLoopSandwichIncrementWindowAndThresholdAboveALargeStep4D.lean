@@ -49,9 +49,8 @@ its two-sided form on the last cold coupling), `faithfulOneLoopSlope` (the one-l
 
 ## From which hypotheses
 `SIW1` to `SIW4` and `SIW6` to `SIW9` take the sandwich `UVColdTiltTwoLoopSandwichAboveHyp` and
-the two size conditions as hypotheses; no statement of this module derives the sandwich at a
-threshold, and no statement derives a value or a bound of `lastColdOf` at a side.  `SIW6` to
-`SIW9` take the size of a doubling step, or two bounds of last cold couplings, as hypotheses.
+the two size conditions as hypotheses.  `SIW6` to `SIW9` take the size of a doubling step, or two
+bounds of last cold couplings, as hypotheses.
 `SIW5` has no hypothesis beyond `c_R = 4`.
 
 ## The readings on file

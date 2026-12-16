@@ -1,0 +1,19 @@
+'Aperanton.TwoWallsAtTheWilsonComparison4D.wall1_iff_unifiedColdRoute' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoWallsAtTheWilsonComparison4D.wall1_iff_exists_coldSequence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoWallsAtTheWilsonComparison4D.wall1_of_coldAlongTheOrbit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoWallsAtTheWilsonComparison4D.wall1_of_summableScalingViolation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoWallsAtTheWilsonComparison4D.not_wall1_of_terminal_hot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoWallsAtTheWilsonComparison4D.grounded_of_wall1_and_clauses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

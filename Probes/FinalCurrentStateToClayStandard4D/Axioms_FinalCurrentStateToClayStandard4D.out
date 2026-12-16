@@ -1,0 +1,37 @@
+'Aperanton.FinalCurrentStateToClayStandard4D.clay_norm_gap_iff_quad_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinalCurrentStateToClayStandard4D.clay_vacuum_unique_and_ergodic_of_mass_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinalCurrentStateToClayStandard4D.clay_excited_gap_upper_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinalCurrentStateToClayStandard4D.continuum_mass_gap_of_lattice_cold_ladder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinalCurrentStateToClayStandard4D.continuum_so4_invariance_of_dim6_suppression' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinalCurrentStateToClayStandard4D.continuum_nongaussian_of_uniform_ursell4_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinalCurrentStateToClayStandard4D.exists_seq_of_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinalCurrentStateToClayStandard4D.uv_cold_chain_of_balaban_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinalCurrentStateToClayStandard4D.not_unboundedCold_iff_exists_terminal_hot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinalCurrentStateToClayStandard4D.unboundedCold_of_crossover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinalCurrentStateToClayStandard4D.finalCurrentStateLedger4D_proved' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinalCurrentStateToClayStandard4D.final_current_state_to_clay_standard_4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

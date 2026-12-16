@@ -1,0 +1,29 @@
+'Aperanton.TwoHalvesOfATwoForm4D.selfDualSq_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoHalvesOfATwoForm4D.antiSelfDualSq_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoHalvesOfATwoForm4D.selfDualSq_add_antiSelfDualSq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoHalvesOfATwoForm4D.selfDualSq_sub_antiSelfDualSq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoHalvesOfATwoForm4D.two_pontryagin_abs_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoHalvesOfATwoForm4D.pontryagin_axisReflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoHalvesOfATwoForm4D.sixSq_axisReflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoHalvesOfATwoForm4D.selfDualSq_axisReflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoHalvesOfATwoForm4D.antiSelfDualSq_axisReflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoHalvesOfATwoForm4D.twoHalvesDensity_axisReflect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoHalvesOfATwoForm4D.selfDualTestForm_halves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoHalvesOfATwoForm4D.twoHalvesDensity_reflection_invariant_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoHalvesOfATwoForm4D.interpolatingDensity_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoHalvesOfATwoForm4D.interpolatingDensity_eq_sixSq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoHalvesOfATwoForm4D.interpolatingDensity_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoHalvesOfATwoForm4D.interpolatingDensity_reflection_invariant_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

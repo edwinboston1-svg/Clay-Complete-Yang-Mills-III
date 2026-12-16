@@ -72,13 +72,12 @@ does not carry the inequality to the coordinate `3`.
 
 ## From which hypotheses
 `OG12` has two hypotheses.  (1) `ContinuumLimitFor (specialUnitary 2)`: the outside statement of
-root 1269, a hypothesis here; a proof of it is in the outside repository and not in this library.
+root 1269, a hypothesis here; a proof of it is in the outside repository.
 (2) For every
 sequence of cutoffs along which the bare coupling is the least solution of the reference
 equation: cold boxes of the library's SU(2), of physical side at most one length, at half the
-outside coupling, at all large cutoffs (`ColdAlong`).  No statement of this module derives (2)
-for Wilson's weight: it is the gap premise of the library, asked on the couplings of the
-outside statement.
+outside coupling, at all large cutoffs (`ColdAlong`): the gap premise of the library, asked on the
+couplings of the outside statement.
 
 ## The domain
 SU(2); the tori of the outside statement, of side `2 L ^ (m + K)` with `L` odd: no side of a

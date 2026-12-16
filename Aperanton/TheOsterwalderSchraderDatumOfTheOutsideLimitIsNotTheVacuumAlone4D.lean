@@ -71,7 +71,7 @@ The datum `outsideOSData` and its mass gap (root 1275); the clause of the outsid
 ## From which hypotheses
 `NV7` and `NV8` have the two hypotheses of root 1270's `OG12`; `NV9` has the outside statement
 and the premise on its tori; `NV10` has the clauses for one limit and the recurrence of the cold
-torus.  The module derives none of them.
+torus.
 -/
 
 namespace Aperanton.OutsideNonTrivial

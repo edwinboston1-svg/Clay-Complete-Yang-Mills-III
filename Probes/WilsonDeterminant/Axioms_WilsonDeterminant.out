@@ -1,0 +1,5 @@
+'Aperanton.WilsonCrossDirection.trace_product_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonCrossDirection.trace_cos_nonpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonCrossDirection.pos_of_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonCrossDirection.determinant_with_cos' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,48 @@
+'Aperanton.FinishLineUnificationAndReduction4D.one_le_two_pow_mul' depends on axioms: [propext]
+'Aperanton.FinishLineUnificationAndReduction4D.anchor_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FinishLineUnificationAndReduction4D.summable_div_sq_of_linear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineUnificationAndReduction4D.tendsto_atTop_of_linear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineUnificationAndReduction4D.summableTwoLoopColdChain_of_anchor_and_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineUnificationAndReduction4D.summableTwoLoopColdChain_of_unified_cold_route' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineUnificationAndReduction4D.length_tendsto_of_schedule' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineUnificationAndReduction4D.chain_length_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineUnificationAndReduction4D.coldAlong_coldScale_tunedWithin_of_coldChain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineUnificationAndReduction4D.dotProduct_mulVec_of_isometry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineUnificationAndReduction4D.quadForm_spectral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineUnificationAndReduction4D.exists_trap_vector' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineUnificationAndReduction4D.root1325_rank1_wave_share_gives_cold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineUnificationAndReduction4D.root1325_full_slice_isometry_spectral_trap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineUnificationAndReduction4D.root1326_twist_ratio_sector_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineUnificationAndReduction4D.root1305_window_ends_below_threshold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FinishLineUnificationAndReduction4D.item1_and_item2_imply_clay_standard_4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

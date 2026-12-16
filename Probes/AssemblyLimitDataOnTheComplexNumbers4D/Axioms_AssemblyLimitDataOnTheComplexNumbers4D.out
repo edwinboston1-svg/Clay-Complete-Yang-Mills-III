@@ -1,0 +1,64 @@
+'Aperanton.AssemblyLimitDataOnTheComplexNumbers4D.damp_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.AssemblyLimitDataOnTheComplexNumbers4D.damp_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.AssemblyLimitDataOnTheComplexNumbers4D.damp_im' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.AssemblyLimitDataOnTheComplexNumbers4D.inner_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.AssemblyLimitDataOnTheComplexNumbers4D.damp_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.AssemblyLimitDataOnTheComplexNumbers4D.damp_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.AssemblyLimitDataOnTheComplexNumbers4D.damp_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.AssemblyLimitDataOnTheComplexNumbers4D.damp_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.AssemblyLimitDataOnTheComplexNumbers4D.damp_norm_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AssemblyLimitDataOnTheComplexNumbers4D.inner_one_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AssemblyLimitDataOnTheComplexNumbers4D.inner_damp_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AssemblyLimitDataOnTheComplexNumbers4D.side_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.AssemblyLimitDataOnTheComplexNumbers4D.spacing_tendsto_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AssemblyLimitDataOnTheComplexNumbers4D.tendsto_floor_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AssemblyLimitDataOnTheComplexNumbers4D.latCorr_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AssemblyLimitDataOnTheComplexNumbers4D.latCorr_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AssemblyLimitDataOnTheComplexNumbers4D.latCorr_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AssemblyLimitDataOnTheComplexNumbers4D.latCorr_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AssemblyLimitDataOnTheComplexNumbers4D.limitDataOnComplex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AssemblyLimitDataOnTheComplexNumbers4D.continuumLimitPart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AssemblyLimitDataOnTheComplexNumbers4D.premisesOfCrossoverAndUVStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AssemblyLimitDataOnTheComplexNumbers4D.assembly_of_crossover_and_uv_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AssemblyLimitDataOnTheComplexNumbers4D.crossover_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AssemblyLimitDataOnTheComplexNumbers4D.uv_step_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AssemblyLimitDataOnTheComplexNumbers4D.clayStandard_nonempty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AssemblyLimitDataOnTheComplexNumbers4D.tendsto_zero_of_contraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AssemblyLimitDataOnTheComplexNumbers4D.transfer_chain_tends_to_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

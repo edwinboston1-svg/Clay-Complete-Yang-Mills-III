@@ -27,6 +27,16 @@ integration by parts on a torus, and Rademacher orthogonality over `{false, true
    (`covSmoothQuarter_stapledPath_exact_reduction`) and exact `(1 / 8) S_W(V) + O(|P_c| δ_V^{3/2})`
    stapled-wire variance at `covSmoothQuarterNonTree` on covariantly constant `V`
    (`covSmoothQuarter_stapledWireDeficit_eighth_le`).
+   **`CQSF3a′`, `CQSF3b′`:** the two statements with a bound `η_g` of the covariant differences
+   of the coarse curvature in the place of their constancy
+   (`covSmoothQuarter_stapledPath_reduction_of_gradBound`,
+   `covSmoothQuarter_stapledWireDeficit_eighth_le_of_gradBound`): the forward transport of the
+   next block, carried back by the coarse link, is within `8 * η_g` of the forward transport of
+   the block; the Wilson character of a stapled path is within
+   `8 * η_g * ‖ρ (E E') - 1‖ + (8 * η_g) ^ 2 / 2` of the one of the two exponentials along the
+   coarse link; the stapled-wire deficit is within
+   `400 * a * |P_c| * δ_V^{3/2} + a * |L_c| * (64 * η_g * sqrt (2 * δ_V) + 32 * η_g ^ 2)` of
+   `(a / 8) * S_W(V)`.
 4. **`CQSF4`:** Shifted-ball pullback via `faithfulNonTreeSaddlePullback` at
    `W_sad = covSmoothQuarterNonTree F hNf V`, local `Λᶜ` chart nesting (`fineCellSmallCutoff = 1`),
    two-sided zero-`A_bg` curved fine Wilson action envelope on the shifted ball, and exact
@@ -37,7 +47,8 @@ integration by parts on a torus, and Rademacher orthogonality over `{false, true
 
 Each statement takes the hypotheses it names.  `CQSF2b` bounds the linear term under a bound
 `η_g` of the covariant differences of the coarse curvature, a hypothesis; `CQSF3a`, `CQSF3b`
-and `CQSF4` take `covCurvGrad F V z α a b = 0` at every site as a hypothesis.  A lower bound of
+and `CQSF4` take `covCurvGrad F V z α a b = 0` at every site as a hypothesis; `CQSF3a′` and
+`CQSF3b′` take the bound `frobNorm (covCurvGrad F V z α a b) ≤ η_g` in its place.  A lower bound of
 the quadratic form `(1 / 2) ∑_p ‖covPlaqCurl F U_nt X_ζ p‖²` plus the stapled term, and the
 Gaussian integral of the fluctuation, are not among the statements of this file.
 
@@ -1996,6 +2007,391 @@ theorem covSmoothQuarter_stapledPath_exact_reduction
     rw [h1, wilsonPlaq_conj_cqsf F]
   rw [hinv_tr, hprod_eq, wilsonPlaq_conj_cqsf F]
 
+/-- The Wilson character at a product `n * Δ` against the one at `n`: the difference is bounded
+    by the product of the distances of `n` and `Δ` from one plus half the squared distance of
+    `Δ` from one. -/
+private lemma wilsonPlaq_mul_sub_le_cqsf {G : Type*} [Group G] [TopologicalSpace G] {d : ℕ}
+    (F : FaithfulGaugeCarrier G d) (n Δ : G) :
+    |F.wilsonPlaq (n * Δ) - F.wilsonPlaq n| ≤
+      frobNorm (F.rep.ρ n - 1) * frobNorm (F.rep.ρ Δ - 1) +
+        (1 / 2 : ℝ) * frobNorm (F.rep.ρ Δ - 1) ^ 2 := by
+  have hid := faithfulCarrier_wilsonDefect_eq_half_frobNorm_sq F Δ
+  have hsplit : F.rep.ρ (n * Δ) - F.rep.ρ n =
+      ((F.rep.ρ n)ᴴ - 1)ᴴ * (F.rep.ρ Δ - 1) + (F.rep.ρ Δ - 1) := by
+    rw [F.rep.ρ_mul, Matrix.conjTranspose_sub, Matrix.conjTranspose_conjTranspose,
+      Matrix.conjTranspose_one]
+    simp only [Matrix.sub_mul, Matrix.mul_sub, Matrix.one_mul, Matrix.mul_one]
+    abel
+  have e1 : (Matrix.trace (F.rep.ρ (n * Δ) - F.rep.ρ n)).re =
+      F.wilsonPlaq (n * Δ) - F.wilsonPlaq n := by
+    rw [Matrix.trace_sub, Complex.sub_re]
+    rfl
+  have e2 : (Matrix.trace (((F.rep.ρ n)ᴴ - 1)ᴴ * (F.rep.ρ Δ - 1))).re =
+      frobInner ((F.rep.ρ n)ᴴ - 1) (F.rep.ρ Δ - 1) := rfl
+  have e3 : (Matrix.trace (F.rep.ρ Δ - 1)).re = F.wilsonPlaq Δ - F.wilsonPlaq 1 := by
+    have h1 : F.wilsonPlaq 1 = (Matrix.trace (1 : Matrix (Fin d) (Fin d) ℂ)).re := by
+      change (Matrix.trace (F.rep.ρ 1)).re = _
+      rw [F.rep.ρ_one]
+    rw [Matrix.trace_sub, Complex.sub_re, h1]
+    rfl
+  have e4 := congrArg (fun M : Matrix (Fin d) (Fin d) ℂ ↦ (Matrix.trace M).re) hsplit
+  simp only [Matrix.trace_add, Complex.add_re] at e4
+  rw [e1, e2, e3] at e4
+  have hab := abs_frobInner_le_mul_cqsf ((F.rep.ρ n)ᴴ - 1) (F.rep.ρ Δ - 1)
+  have hn : frobNorm ((F.rep.ρ n)ᴴ - 1) = frobNorm (F.rep.ρ n - 1) := by
+    have h : (F.rep.ρ n)ᴴ - 1 = (F.rep.ρ n - 1)ᴴ := by
+      rw [Matrix.conjTranspose_sub, Matrix.conjTranspose_one]
+    rw [h, frobNorm_conjTranspose]
+  rw [hn] at hab
+  have hsq := sq_nonneg (frobNorm (F.rep.ρ Δ - 1))
+  have hlo := (abs_le.mp hab).1
+  have hhi := (abs_le.mp hab).2
+  rw [abs_le]
+  constructor <;> linarith
+
+/-- The distance between two products of two group elements in the carrier is at most the sum
+    of the distances of the factors. -/
+private lemma frobNorm_rep_mul_sub_le_cqsf {G : Type*} [Group G] [TopologicalSpace G] {d : ℕ}
+    (F : FaithfulGaugeCarrier G d) (g₁ g₂ h₁ h₂ : G) :
+    frobNorm (F.rep.ρ (g₁ * g₂) - F.rep.ρ (h₁ * h₂)) ≤
+      frobNorm (F.rep.ρ g₁ - F.rep.ρ h₁) + frobNorm (F.rep.ρ g₂ - F.rep.ρ h₂) := by
+  have hsplit : F.rep.ρ (g₁ * g₂) - F.rep.ρ (h₁ * h₂) =
+      (F.rep.ρ g₁ - F.rep.ρ h₁) * F.rep.ρ g₂ + F.rep.ρ h₁ * (F.rep.ρ g₂ - F.rep.ρ h₂) := by
+    rw [F.rep.ρ_mul, F.rep.ρ_mul]
+    simp only [Matrix.sub_mul, Matrix.mul_sub]
+    abel
+  rw [hsplit]
+  refine (frobNorm_add_le _ _).trans ?_
+  rw [frobNorm_rep_mul_right_cqsf, frobNorm_rep_mul_left_cqsf]
+
+/-- The distance from one of a conjugate is the distance from one of the conjugated element. -/
+private lemma frobNorm_rep_conj_sub_one_cqsf {G : Type*} [Group G] [TopologicalSpace G]
+    {d : ℕ} (F : FaithfulGaugeCarrier G d) (h u : G) :
+    frobNorm (F.rep.ρ (h * u * h⁻¹) - 1) = frobNorm (F.rep.ρ u - 1) := by
+  have hc : F.rep.ρ h * F.rep.ρ h⁻¹ = 1 := (rep_inv_eq_cqsf F h).1
+  have e : F.rep.ρ (h * u * h⁻¹) - 1 = F.rep.ρ h * (F.rep.ρ u - 1) * F.rep.ρ h⁻¹ := by
+    rw [F.rep.ρ_mul, F.rep.ρ_mul, Matrix.mul_sub, Matrix.sub_mul, Matrix.mul_one, hc]
+  rw [e, frobNorm_rep_conj_cqsf]
+
+/-- The distance from one of `p * q⁻¹` is the distance between `q` and `p`. -/
+private lemma frobNorm_rep_mul_inv_sub_one_cqsf {G : Type*} [Group G] [TopologicalSpace G]
+    {d : ℕ} (F : FaithfulGaugeCarrier G d) (p q : G) :
+    frobNorm (F.rep.ρ (p * q⁻¹) - 1) = frobNorm (F.rep.ρ q - F.rep.ρ p) := by
+  have hc : F.rep.ρ q * F.rep.ρ q⁻¹ = 1 := (rep_inv_eq_cqsf F q).1
+  have e : F.rep.ρ (p * q⁻¹) - 1 = (F.rep.ρ p - F.rep.ρ q) * F.rep.ρ q⁻¹ := by
+    rw [F.rep.ρ_mul, Matrix.sub_mul, hc]
+  rw [e, frobNorm_rep_mul_right_cqsf, frobNorm_sub_rev]
+
+/-- The forward transverse transport of the smooth quarter-angle field from the corner of a
+    block is the product of the exponentials of the shifts along its steps. -/
+private lemma covSmoothQuarter_fwdTransPath_eval_cqsf
+    {G : Type*} [Group G] [TopologicalSpace G] [CompactSpace G]
+    {d : ℕ} (F : FaithfulGaugeCarrier G d)
+    {Nc Nf : Fin 4 → ℕ} [∀ μ, NeZero (Nc μ)]
+    (hNf : ∀ μ : Fin 4, Nf μ = 2 * Nc μ) (V : Link4D Nc → G)
+    (η : Fin 4 → Bool) (σ : Equiv.Perm (Fin 4)) (z : Site4D Nc) :
+    let E : Site4D Nc → (Fin 4 → Bool) → Fin 4 → G := fun z ζ α ↦
+      (faithfulHomeomorph F).symm
+        (expEucl (faithfulRange F) (isClosed_faithfulRange F)
+          (smoothQuarterLinShift (coarseCurvVec F V) z ζ α))
+    let ζ0 : Fin 4 → Bool := fun _ ↦ false
+    let ζ1 : Fin 4 → Bool := Function.update ζ0 (σ 0) (η (σ 0))
+    let ζ2 : Fin 4 → Bool := Function.update ζ1 (σ 1) (η (σ 1))
+    let ζ3 : Fin 4 → Bool := Function.update ζ2 (σ 2) (η (σ 2))
+    fwdTransPath (covSmoothQuarterConfig F hNf V) (dblSite4D z) η σ =
+      (if η (σ 0) then E z ζ0 (σ 0) else 1) *
+      (if η (σ 1) then E z ζ1 (σ 1) else 1) *
+      (if η (σ 2) then E z ζ2 (σ 2) else 1) *
+      (if η (σ 3) then E z ζ3 (σ 3) else 1) := by
+  intro E ζ0 ζ1 ζ2 ζ3
+  let U_cov := covSmoothQuarterConfig F hNf V
+  have hcond_eq : ∀ (z : Site4D Nc) (ζ : Fin 4 → Bool) (α : Fin 4) (b : Bool),
+      ζ α = false →
+      condStepHol U_cov (blockSite4D (Nf := Nf) z ζ) α b = if b then E z ζ α else 1 := by
+    intro z ζ α b hζ
+    cases b
+    · simp [condStepHol]
+    · simp only [condStepHol, Bool.cond_true, ↓reduceIte]
+      dsimp only [U_cov, covSmoothQuarterConfig, E]
+      have hbs1 : (blockSiteEquiv hNf).symm
+          (blockSite4D (Nf := Nf) z ζ) = (z, ζ) :=
+        (blockSiteEquiv hNf).symm_apply_apply (z, ζ)
+      rw [hbs1, extendTreeOne_coarseBlockBg_apply_cqsf, hζ]
+      simp
+  have hz0 : ζ0 (σ 0) = false := rfl
+  have hz1 : ζ1 (σ 1) = false := by
+    have hne : σ 1 ≠ σ 0 := fun h ↦ absurd (σ.injective h) (by decide)
+    simp [ζ1, ζ0, hne]
+  have hz2 : ζ2 (σ 2) = false := by
+    have hne0 : σ 2 ≠ σ 0 := fun h ↦ absurd (σ.injective h) (by decide)
+    have hne1 : σ 2 ≠ σ 1 := fun h ↦ absurd (σ.injective h) (by decide)
+    simp [ζ2, ζ1, ζ0, hne0, hne1]
+  have hz3 : ζ3 (σ 3) = false := by
+    have hne0 : σ 3 ≠ σ 0 := fun h ↦ absurd (σ.injective h) (by decide)
+    have hne1 : σ 3 ≠ σ 1 := fun h ↦ absurd (σ.injective h) (by decide)
+    have hne2 : σ 3 ≠ σ 2 := fun h ↦ absurd (σ.injective h) (by decide)
+    simp [ζ3, ζ2, ζ1, ζ0, hne0, hne1, hne2]
+  change fwdTransPath U_cov (dblSite4D z) η σ = _
+  unfold fwdTransPath
+  dsimp only
+  have hw0 : dblSite4D (Nf := Nf) z = blockSite4D (Nf := Nf) z ζ0 :=
+    (blockSite4D_zeroParity z).symm
+  rw [hw0, condStepSite_blockSite4D_cqsf z ζ0 (σ 0) (η (σ 0)) hz0,
+    condStepSite_blockSite4D_cqsf z ζ1 (σ 1) (η (σ 1)) hz1,
+    condStepSite_blockSite4D_cqsf z ζ2 (σ 2) (η (σ 2)) hz2,
+    hcond_eq z ζ0 (σ 0) _ hz0, hcond_eq z ζ1 (σ 1) _ hz1,
+    hcond_eq z ζ2 (σ 2) _ hz2, hcond_eq z ζ3 (σ 3) _ hz3]
+
+/-- **`CQSF3a′` (`covSmoothQuarter_stapledPath_reduction_of_gradBound`):** the stapled-path
+    reduction of `CQSF3a` with a bound in the place of the constancy of the coarse curvature.
+    FROM `frobNorm (covCurvGrad F V z α a b) ≤ η_g` at every site and a bound `s ≤ 1 / 4` of the
+    quarter-angle shifts, for every coarse link `(x, μ)`, every face offset `η` and every order
+    `σ` of the transverse steps:
+    1. `frobNorm (ρ (V (x, μ) * fwdTransPath U_cov (dbl (x + μ)) η σ * (V (x, μ))⁻¹) -
+        ρ (fwdTransPath U_cov (dbl x) η σ)) ≤ 8 * η_g`;
+    2. `|wilsonPlaq ((stapledPathHolonomy U_nt (x, μ) η σ)⁻¹ * V (x, μ)) -
+        wilsonPlaq (E x η μ * E x (update η μ true) μ)| ≤
+        8 * η_g * frobNorm (ρ (E x η μ * E x (update η μ true) μ) - 1) + (8 * η_g) ^ 2 / 2`.
+    At `η_g = 0` both are the identities of `CQSF3a`. -/
+theorem covSmoothQuarter_stapledPath_reduction_of_gradBound
+    {G : Type*} [Group G] [TopologicalSpace G] [CompactSpace G]
+    {d : ℕ} (F : FaithfulGaugeCarrier G d)
+    {Nc Nf : Fin 4 → ℕ} [∀ μ, NeZero (Nc μ)] [∀ μ, NeZero (Nf μ)]
+    (hNf : ∀ μ : Fin 4, Nf μ = 2 * Nc μ)
+    (V : Link4D Nc → G) {η_g s : ℝ} (hη_nn : 0 ≤ η_g) (hs4 : 4 * s ≤ 1)
+    (hsh : ∀ (z : Site4D Nc) (ζ : Fin 4 → Bool) (α : Fin 4),
+      ‖smoothQuarterLinShift (coarseCurvVec F V) z ζ α‖ ≤ s)
+    (hgrad : ∀ (z : Site4D Nc) (α a b : Fin 4), frobNorm (covCurvGrad F V z α a b) ≤ η_g)
+    (x : Site4D Nc) (μ : Fin 4) (η : Fin 4 → Bool) (hη : η ∈ faceOffsets4D μ)
+    (σ : Equiv.Perm (Fin 4)) :
+    let H := faithfulRange F
+    let hCl := isClosed_faithfulRange F
+    let E : Site4D Nc → (Fin 4 → Bool) → Fin 4 → G := fun z ζ α ↦
+      (faithfulHomeomorph F).symm
+        (expEucl H hCl (smoothQuarterLinShift (coarseCurvVec F V) z ζ α))
+    let U_cov := covSmoothQuarterConfig F hNf V
+    let U_nt := extendTreeOne (covSmoothQuarterNonTree F hNf V)
+    frobNorm (F.rep.ρ (V (x, μ) * fwdTransPath U_cov (dblSite4D (shiftSite4D x μ)) η σ *
+        (V (x, μ))⁻¹) - F.rep.ρ (fwdTransPath U_cov (dblSite4D x) η σ)) ≤ 8 * η_g ∧
+    |F.wilsonPlaq ((stapledPathHolonomy U_nt (x, μ) η σ)⁻¹ * V (x, μ)) -
+        F.wilsonPlaq (E x η μ * E x (Function.update η μ true) μ)| ≤
+      8 * η_g * frobNorm (F.rep.ρ (E x η μ * E x (Function.update η μ true) μ) - 1) +
+        (8 * η_g) ^ 2 / 2 := by
+  intro H hCl E U_cov U_nt
+  -- one exponential of a shift, carried back by the coarse link
+  have hE_near : ∀ (ζ : Fin 4 → Bool) (α : Fin 4),
+      frobNorm (F.rep.ρ (V (x, μ) * E (shiftSite4D x μ) ζ α * (V (x, μ))⁻¹) -
+        F.rep.ρ (E x ζ α)) ≤ 2 * η_g := fun ζ α ↦ by
+    have hrep : ∀ (z : Site4D Nc) (ζ' : Fin 4 → Bool) (α' : Fin 4),
+        F.rep.ρ (E z ζ' α') =
+          NormedSpace.exp
+            (chartToLie H hCl (smoothQuarterLinShift (coarseCurvVec F V) z ζ' α')).1 :=
+      fun z ζ' α' ↦ by
+        have happ := (faithfulHomeomorph F).apply_symm_apply
+          (expEucl H hCl (smoothQuarterLinShift (coarseCurvVec F V) z ζ' α'))
+        exact congrArg (fun h : H ↦ (h.1 : Matrix (Fin d) (Fin d) ℂ)) happ
+    rw [F.rep.ρ_mul, F.rep.ρ_mul, hrep, hrep, ← exp_conj_rep_cqsf F (V (x, μ))]
+    have hA_eq : ∀ (z : Site4D Nc),
+        (chartToLie H hCl (smoothQuarterLinShift (coarseCurvVec F V) z ζ α)).1 =
+          ∑ ρ : Fin 4, (quarterCoeff (ζ α) (ζ ρ) : ℂ) • coarseCurvMat F V z α ρ := fun z ↦ by
+      unfold smoothQuarterLinShift coarseCurvMat
+      rw [map_sum, AddSubmonoidClass.coe_finsetSum]
+      refine Finset.sum_congr rfl fun ρ _ ↦ by rw [map_smul]; rfl
+    have hdiff : F.rep.ρ (V (x, μ)) *
+        (chartToLie H hCl
+          (smoothQuarterLinShift (coarseCurvVec F V) (shiftSite4D x μ) ζ α)).1 *
+        F.rep.ρ (V (x, μ))⁻¹ -
+        (chartToLie H hCl (smoothQuarterLinShift (coarseCurvVec F V) x ζ α)).1 =
+        ∑ ρ : Fin 4, (quarterCoeff (ζ α) (ζ ρ) : ℂ) • covCurvGrad F V x μ α ρ := by
+      rw [hA_eq, hA_eq, Matrix.mul_sum, Matrix.sum_mul, ← Finset.sum_sub_distrib]
+      refine Finset.sum_congr rfl fun ρ _ ↦ ?_
+      rw [Matrix.mul_smul, Matrix.smul_mul, ← smul_sub]
+      rfl
+    have hqc_le : ∀ p q : Bool, |quarterCoeff p q| ≤ 1 / 4 := fun p q ↦ by
+      cases p <;> cases q <;> simp only [quarterCoeff] <;> norm_num
+    have hnorm : frobNorm (F.rep.ρ (V (x, μ)) *
+        (chartToLie H hCl
+          (smoothQuarterLinShift (coarseCurvVec F V) (shiftSite4D x μ) ζ α)).1 *
+        F.rep.ρ (V (x, μ))⁻¹ -
+        (chartToLie H hCl (smoothQuarterLinShift (coarseCurvVec F V) x ζ α)).1) ≤ η_g := by
+      rw [hdiff]
+      refine (frobNorm_sum_le _ _).trans ?_
+      calc (∑ ρ : Fin 4,
+              frobNorm ((quarterCoeff (ζ α) (ζ ρ) : ℂ) • covCurvGrad F V x μ α ρ))
+          ≤ ∑ _ρ : Fin 4, ((1 / 4 : ℝ) * η_g) := Finset.sum_le_sum fun ρ _ ↦ by
+            have hfn : frobNorm ((quarterCoeff (ζ α) (ζ ρ) : ℂ) • covCurvGrad F V x μ α ρ) =
+                |quarterCoeff (ζ α) (ζ ρ)| * frobNorm (covCurvGrad F V x μ α ρ) := by
+              change frobNorm ((quarterCoeff (ζ α) (ζ ρ) : ℝ) • _) = _
+              rw [frobNorm_smul]
+            rw [hfn]
+            exact mul_le_mul (hqc_le _ _) (hgrad x μ α ρ) (frobNorm_nonneg _) (by norm_num)
+        _ = η_g := by
+            rw [Finset.sum_const, Finset.card_univ, Fintype.card_fin, nsmul_eq_mul]
+            push_cast
+            ring
+    have hsumAB : frobNorm (F.rep.ρ (V (x, μ)) *
+        (chartToLie H hCl
+          (smoothQuarterLinShift (coarseCurvVec F V) (shiftSite4D x μ) ζ α)).1 *
+        F.rep.ρ (V (x, μ))⁻¹) +
+        frobNorm (chartToLie H hCl (smoothQuarterLinShift (coarseCurvVec F V) x ζ α)).1 ≤
+        1 / 2 := by
+      rw [frobNorm_rep_conj_cqsf, frobNorm_chartToLie, frobNorm_chartToLie]
+      have h1 := hsh (shiftSite4D x μ) ζ α
+      have h2 := hsh x ζ α
+      linarith
+    exact (frobNorm_exp_sub_exp_le hsumAB).trans (by linarith)
+  have hconj_ite : ∀ (ζ : Fin 4 → Bool) (α : Fin 4) (b : Bool),
+      frobNorm (F.rep.ρ (V (x, μ) * (if b then E (shiftSite4D x μ) ζ α else 1) *
+        (V (x, μ))⁻¹) - F.rep.ρ (if b then E x ζ α else 1)) ≤ 2 * η_g := fun ζ α b ↦ by
+    cases b
+    · simp only [Bool.false_eq_true, ↓reduceIte, mul_one, mul_inv_cancel, sub_self,
+        frobNorm_zero]
+      linarith
+    · simp only [↓reduceIte]
+      exact hE_near ζ α
+  -- part 1: the forward transport of the next block, carried back by the coarse link
+  have hfwd_near : frobNorm (F.rep.ρ (V (x, μ) *
+      fwdTransPath U_cov (dblSite4D (shiftSite4D x μ)) η σ * (V (x, μ))⁻¹) -
+      F.rep.ρ (fwdTransPath U_cov (dblSite4D x) η σ)) ≤ 8 * η_g := by
+    have hev : ∀ z : Site4D Nc, fwdTransPath U_cov (dblSite4D z) η σ =
+        (if η (σ 0) then E z (fun _ ↦ false) (σ 0) else 1) *
+        (if η (σ 1) then E z (Function.update (fun _ ↦ false) (σ 0) (η (σ 0))) (σ 1) else 1) *
+        (if η (σ 2) then E z
+          (Function.update (Function.update (fun _ ↦ false) (σ 0) (η (σ 0))) (σ 1) (η (σ 1)))
+          (σ 2) else 1) *
+        (if η (σ 3) then E z
+          (Function.update (Function.update (Function.update (fun _ ↦ false) (σ 0) (η (σ 0)))
+            (σ 1) (η (σ 1))) (σ 2) (η (σ 2))) (σ 3) else 1) := fun z ↦
+      covSmoothQuarter_fwdTransPath_eval_cqsf F hNf V η σ z
+    rw [hev (shiftSite4D x μ), hev x]
+    have hmul4 : ∀ p q r t v : G,
+        v * (p * q * r * t) * v⁻¹ =
+          (v * p * v⁻¹) * (v * q * v⁻¹) * (v * r * v⁻¹) * (v * t * v⁻¹) := fun p q r t v ↦ by
+      group
+    rw [hmul4]
+    have m1 := frobNorm_rep_mul_sub_le_cqsf F
+      (V (x, μ) * (if η (σ 0) then E (shiftSite4D x μ) (fun _ ↦ false) (σ 0) else 1) *
+          (V (x, μ))⁻¹ *
+        (V (x, μ) * (if η (σ 1) then E (shiftSite4D x μ)
+          (Function.update (fun _ ↦ false) (σ 0) (η (σ 0))) (σ 1) else 1) * (V (x, μ))⁻¹) *
+        (V (x, μ) * (if η (σ 2) then E (shiftSite4D x μ)
+          (Function.update (Function.update (fun _ ↦ false) (σ 0) (η (σ 0))) (σ 1) (η (σ 1)))
+          (σ 2) else 1) * (V (x, μ))⁻¹))
+      (V (x, μ) * (if η (σ 3) then E (shiftSite4D x μ)
+        (Function.update (Function.update (Function.update (fun _ ↦ false) (σ 0) (η (σ 0)))
+          (σ 1) (η (σ 1))) (σ 2) (η (σ 2))) (σ 3) else 1) * (V (x, μ))⁻¹)
+      ((if η (σ 0) then E x (fun _ ↦ false) (σ 0) else 1) *
+        (if η (σ 1) then E x (Function.update (fun _ ↦ false) (σ 0) (η (σ 0))) (σ 1) else 1) *
+        (if η (σ 2) then E x
+          (Function.update (Function.update (fun _ ↦ false) (σ 0) (η (σ 0))) (σ 1) (η (σ 1)))
+          (σ 2) else 1))
+      (if η (σ 3) then E x
+        (Function.update (Function.update (Function.update (fun _ ↦ false) (σ 0) (η (σ 0)))
+          (σ 1) (η (σ 1))) (σ 2) (η (σ 2))) (σ 3) else 1)
+    have m2 := frobNorm_rep_mul_sub_le_cqsf F
+      (V (x, μ) * (if η (σ 0) then E (shiftSite4D x μ) (fun _ ↦ false) (σ 0) else 1) *
+          (V (x, μ))⁻¹ *
+        (V (x, μ) * (if η (σ 1) then E (shiftSite4D x μ)
+          (Function.update (fun _ ↦ false) (σ 0) (η (σ 0))) (σ 1) else 1) * (V (x, μ))⁻¹))
+      (V (x, μ) * (if η (σ 2) then E (shiftSite4D x μ)
+        (Function.update (Function.update (fun _ ↦ false) (σ 0) (η (σ 0))) (σ 1) (η (σ 1)))
+        (σ 2) else 1) * (V (x, μ))⁻¹)
+      ((if η (σ 0) then E x (fun _ ↦ false) (σ 0) else 1) *
+        (if η (σ 1) then E x (Function.update (fun _ ↦ false) (σ 0) (η (σ 0))) (σ 1) else 1))
+      (if η (σ 2) then E x
+        (Function.update (Function.update (fun _ ↦ false) (σ 0) (η (σ 0))) (σ 1) (η (σ 1)))
+        (σ 2) else 1)
+    have m3 := frobNorm_rep_mul_sub_le_cqsf F
+      (V (x, μ) * (if η (σ 0) then E (shiftSite4D x μ) (fun _ ↦ false) (σ 0) else 1) *
+        (V (x, μ))⁻¹)
+      (V (x, μ) * (if η (σ 1) then E (shiftSite4D x μ)
+        (Function.update (fun _ ↦ false) (σ 0) (η (σ 0))) (σ 1) else 1) * (V (x, μ))⁻¹)
+      (if η (σ 0) then E x (fun _ ↦ false) (σ 0) else 1)
+      (if η (σ 1) then E x (Function.update (fun _ ↦ false) (σ 0) (η (σ 0))) (σ 1) else 1)
+    have c0 := hconj_ite (fun _ ↦ false) (σ 0) (η (σ 0))
+    have c1 := hconj_ite (Function.update (fun _ ↦ false) (σ 0) (η (σ 0))) (σ 1) (η (σ 1))
+    have c2 := hconj_ite
+      (Function.update (Function.update (fun _ ↦ false) (σ 0) (η (σ 0))) (σ 1) (η (σ 1)))
+      (σ 2) (η (σ 2))
+    have c3 := hconj_ite
+      (Function.update (Function.update (Function.update (fun _ ↦ false) (σ 0) (η (σ 0)))
+        (σ 1) (η (σ 1))) (σ 2) (η (σ 2))) (σ 3) (η (σ 3))
+    linarith
+  refine ⟨hfwd_near, ?_⟩
+  -- part 2: the stapled path against the two exponentials along the coarse link
+  have hst_nt : stapledPathHolonomy U_nt (x, μ) η σ = stapledPathHolonomy U_cov (x, μ) η σ := by
+    dsimp only [U_nt]
+    rw [extendTreeOne_covSmoothQuarterNonTree_eq_gauge_cqsf F hNf V,
+      stapledPathHolonomy_gaugeTransform_cqsf hNf]
+    have hg1 : ∀ z : Site4D Nc, intraBlockTreeGauge hNf U_cov (dblSite4D z) = 1 := fun z ↦ by
+      unfold intraBlockTreeGauge
+      have h0 : dblSite4D (Nf := Nf) z = blockSite4D (Nf := Nf) z (fun _ ↦ false) :=
+        (blockSite4D_zeroParity z).symm
+      have hbs0 : (blockSiteEquiv hNf).symm
+          (blockSite4D (Nf := Nf) z (fun _ ↦ false)) = (z, fun _ ↦ false) :=
+        (blockSiteEquiv hNf).symm_apply_apply (z, fun _ ↦ false)
+      rw [h0, hbs0]
+      simp [fwdTransPath, condStepHol]
+    rw [hg1 x, hg1 (shiftSite4D x μ), inv_one, one_mul, mul_one]
+  have hημ : η μ = false := (Finset.mem_filter.mp hη).2
+  have hlong_eq : longTwoStep U_cov (blockSite4D x η) μ =
+      E x η μ * E x (Function.update η μ true) μ * V (x, μ) := by
+    unfold longTwoStep
+    rw [shiftSite4D_blockSite4D_false_cqsf x η hημ]
+    dsimp only [U_cov, covSmoothQuarterConfig, E]
+    have hbs2 : (blockSiteEquiv hNf).symm
+        (blockSite4D (Nf := Nf) x η) = (x, η) :=
+      (blockSiteEquiv hNf).symm_apply_apply (x, η)
+    have hbs3 : (blockSiteEquiv hNf).symm
+        (blockSite4D (Nf := Nf) x (Function.update η μ true)) = (x, Function.update η μ true) :=
+      (blockSiteEquiv hNf).symm_apply_apply (x, Function.update η μ true)
+    rw [hbs2,
+      hbs3,
+      extendTreeOne_coarseBlockBg_apply_cqsf, extendTreeOne_coarseBlockBg_apply_cqsf,
+      hημ, Function.update_self]
+    simp [mul_assoc]
+    rfl
+  -- the path, times the inverse of the coarse link, is the conjugate of the two exponentials
+  -- times the defect of the two forward transports
+  have hprod_eq : stapledPathHolonomy U_cov (x, μ) η σ * (V (x, μ))⁻¹ =
+      (fwdTransPath U_cov (dblSite4D x) η σ *
+        (E x η μ * E x (Function.update η μ true) μ) *
+        (fwdTransPath U_cov (dblSite4D x) η σ)⁻¹) *
+      (fwdTransPath U_cov (dblSite4D x) η σ *
+        (V (x, μ) * fwdTransPath U_cov (dblSite4D (shiftSite4D x μ)) η σ *
+          (V (x, μ))⁻¹)⁻¹) := by
+    unfold stapledPathHolonomy
+    dsimp only
+    rw [hlong_eq]
+    group
+  have hinv_tr : F.wilsonPlaq ((stapledPathHolonomy U_cov (x, μ) η σ)⁻¹ * V (x, μ)) =
+      F.wilsonPlaq (stapledPathHolonomy U_cov (x, μ) η σ * (V (x, μ))⁻¹) := by
+    rw [← wilsonPlaq_inv_cqsf F ((stapledPathHolonomy U_cov (x, μ) η σ)⁻¹ * V (x, μ))]
+    have h1 : ((stapledPathHolonomy U_cov (x, μ) η σ)⁻¹ * V (x, μ))⁻¹ =
+        (V (x, μ))⁻¹ * (stapledPathHolonomy U_cov (x, μ) η σ * (V (x, μ))⁻¹) *
+          ((V (x, μ))⁻¹)⁻¹ := by group
+    rw [h1, wilsonPlaq_conj_cqsf F]
+  rw [hst_nt, hinv_tr, hprod_eq]
+  have hW := wilsonPlaq_mul_sub_le_cqsf F
+    (fwdTransPath U_cov (dblSite4D x) η σ *
+      (E x η μ * E x (Function.update η μ true) μ) *
+      (fwdTransPath U_cov (dblSite4D x) η σ)⁻¹)
+    (fwdTransPath U_cov (dblSite4D x) η σ *
+      (V (x, μ) * fwdTransPath U_cov (dblSite4D (shiftSite4D x μ)) η σ * (V (x, μ))⁻¹)⁻¹)
+  rw [wilsonPlaq_conj_cqsf F] at hW
+  have hn_eq := frobNorm_rep_conj_sub_one_cqsf F (fwdTransPath U_cov (dblSite4D x) η σ)
+    (E x η μ * E x (Function.update η μ true) μ)
+  have hΔ_eq := frobNorm_rep_mul_inv_sub_one_cqsf F (fwdTransPath U_cov (dblSite4D x) η σ)
+    (V (x, μ) * fwdTransPath U_cov (dblSite4D (shiftSite4D x μ)) η σ * (V (x, μ))⁻¹)
+  rw [hn_eq, hΔ_eq] at hW
+  have hn_nn := frobNorm_nonneg (F.rep.ρ (E x η μ * E x (Function.update η μ true) μ) - 1)
+  have hΔ_nn := frobNorm_nonneg (F.rep.ρ (V (x, μ) *
+    fwdTransPath U_cov (dblSite4D (shiftSite4D x μ)) η σ * (V (x, μ))⁻¹) -
+    F.rep.ρ (fwdTransPath U_cov (dblSite4D x) η σ))
+  have hprod := mul_le_mul_of_nonneg_left hfwd_near hn_nn
+  have hsq := pow_le_pow_left₀ hΔ_nn hfwd_near 2
+  linarith
+
 private lemma rademacher_faceOffsets_ortho_cqsf (μ : Fin 4) {ν₁ ν₂ : Fin 4}
     (hν₁ : ν₁ ∈ Finset.univ.erase μ) (hν₂ : ν₂ ∈ Finset.univ.erase μ) :
     (∑ η ∈ faceOffsets4D μ,
@@ -2710,6 +3106,615 @@ theorem covSmoothQuarter_stapledWireDeficit_eighth_le
     _ = (Fintype.card (Link4D Nc) : ℝ) * (500 * a * (δ_V * Real.sqrt δ_V)) := by
         rw [Finset.sum_const, Finset.card_univ, nsmul_eq_mul]
     _ ≤ 400 * a * (Fintype.card (Plaquette4D Nc) : ℝ) * (δ_V * Real.sqrt δ_V) := by
+        have hcard_l : (Fintype.card (Link4D Nc) : ℝ) = 4 * (Fintype.card (Site4D Nc) : ℝ) := by
+          unfold Link4D; rw [Fintype.card_prod, Fintype.card_fin]; push_cast; ring
+        have hcard_p : (Fintype.card (Plaquette4D Nc) : ℝ) =
+            6 * (Fintype.card (Site4D Nc) : ℝ) := by
+          have h1 : Fintype.card (Plaquette4D Nc) =
+              Fintype.card (Site4D Nc) * Fintype.card { pq : Fin 4 × Fin 4 // pq.1 < pq.2 } :=
+            Fintype.card_prod _ _
+          have h6 : Fintype.card { pq : Fin 4 × Fin 4 // pq.1 < pq.2 } = 6 := by decide
+          rw [h1, h6]; push_cast; ring
+        rw [hcard_l, hcard_p]
+        have hnn : 0 ≤ (Fintype.card (Site4D Nc) : ℝ) * (a * (δ_V * Real.sqrt δ_V)) :=
+          mul_nonneg (Nat.cast_nonneg _) (mul_nonneg ha (mul_nonneg hδ_nn (Real.sqrt_nonneg _)))
+        nlinarith
+
+set_option maxHeartbeats 1600000 in
+-- one long theorem: the default budget of heartbeats ends inside its proof
+/-- **`CQSF3b′` (`covSmoothQuarter_stapledWireDeficit_eighth_le_of_gradBound`):**
+    the stapled-wire deficit of `CQSF3b` with a bound in the place of the constancy of the
+    coarse curvature. FROM the hypotheses of `CQSF3b` other than the constancy, and
+    `frobNorm (covCurvGrad F V z α a b) ≤ η_g` at every site:
+    `|(∑ ℓ : Link4D Nc, (a * (d : ℝ) - stapledLinkAct F.wilsonPlaq a U_nt ℓ (V ℓ))) -
+      (a / 8) * ∑ p_c : Plaquette4D Nc, ((d : ℝ) - F.wilsonPlaq (plaquetteHolonomy4D V p_c))| ≤
+      400 * a * |Plaquette4D Nc| * δ_V ^ (3 / 2 : ℝ) +
+        a * |Link4D Nc| * (64 * η_g * sqrt (2 * δ_V) + 32 * η_g ^ 2)`.
+    At `η_g = 0` it is `CQSF3b`. -/
+theorem covSmoothQuarter_stapledWireDeficit_eighth_le_of_gradBound
+    {G : Type*} [Group G] [TopologicalSpace G] [CompactSpace G]
+    {d : ℕ} (F : FaithfulGaugeCarrier G d)
+    {Nc Nf : Fin 4 → ℕ} [∀ μ, NeZero (Nc μ)] [∀ μ, NeZero (Nf μ)]
+    (hNf : ∀ μ : Fin 4, Nf μ = 2 * Nc μ)
+    {a : ℝ} (ha : 0 ≤ a)
+    {V : Link4D Nc → G} {δ_V : ℝ} (hδ_nn : 0 ≤ δ_V)
+    (hrad : 2 * Real.sqrt (2 * δ_V) < faithfulChartExtRadius F)
+    (hδ_10 : 12 * Real.sqrt (2 * δ_V) ≤ 1 / 10)
+    (hV : ∀ p_c : Plaquette4D Nc, (d : ℝ) - F.wilsonPlaq (plaquetteHolonomy4D V p_c) ≤ δ_V)
+    {η_g : ℝ} (hη_nn : 0 ≤ η_g)
+    (hgrad : ∀ (z : Site4D Nc) (α a b : Fin 4), frobNorm (covCurvGrad F V z α a b) ≤ η_g) :
+    let U_nt := extendTreeOne (covSmoothQuarterNonTree F hNf V)
+    |(∑ ℓ : Link4D Nc, (a * (d : ℝ) - stapledLinkAct F.wilsonPlaq a U_nt ℓ (V ℓ))) -
+      (a / 8 : ℝ) * ∑ p_c : Plaquette4D Nc,
+        ((d : ℝ) - F.wilsonPlaq (plaquetteHolonomy4D V p_c))| ≤
+      400 * a * (Fintype.card (Plaquette4D Nc) : ℝ) * δ_V ^ (3 / 2 : ℝ) +
+        a * (Fintype.card (Link4D Nc) : ℝ) * (64 * η_g * Real.sqrt (2 * δ_V) + 32 * η_g ^ 2) := by
+  dsimp only
+  let H := faithfulRange F
+  let hCl := isClosed_faithfulRange F
+  have hs1 : F.wilsonPlaq 1 = (d : ℝ) := charPlaq_one_dim F.rep
+  let U_nt := extendTreeOne (covSmoothQuarterNonTree F hNf V)
+  let E : Site4D Nc → (Fin 4 → Bool) → Fin 4 → G := fun z ζ α ↦
+    (faithfulHomeomorph F).symm
+      (expEucl H hCl (smoothQuarterLinShift (coarseCurvVec F V) z ζ α))
+  set M : ℝ := 2 * Real.sqrt (2 * δ_V)
+  have hM_nn : 0 ≤ M := by positivity
+  have hM_sq : M ^ 2 = 8 * δ_V := by
+    dsimp only [M]; have h := Real.sq_sqrt (by positivity : (0 : ℝ) ≤ 2 * δ_V); nlinarith
+  have hM_10 : M ≤ 1 / 10 := by dsimp only [M]; linarith
+  have hpow32 : δ_V ^ (3 / 2 : ℝ) = δ_V * Real.sqrt δ_V := by
+    rw [show (3 / 2 : ℝ) = 1 + (1 / 2 : ℝ) by norm_num, Real.rpow_add' hδ_nn (by norm_num),
+      Real.rpow_one, Real.sqrt_eq_rpow]
+  have hrt2 : Real.sqrt (2 * δ_V) ≤ 2 * Real.sqrt δ_V := by
+    rw [Real.sqrt_mul (by norm_num : (0 : ℝ) ≤ 2)]
+    have hs2 : Real.sqrt 2 ≤ 2 := by
+      have h := Real.sqrt_le_sqrt (by norm_num : (2 : ℝ) ≤ 2 ^ 2)
+      rwa [Real.sqrt_sq (by norm_num : (0 : ℝ) ≤ 2)] at h
+    nlinarith [Real.sqrt_nonneg δ_V]
+  have hδ_le_rt : δ_V ≤ (1 / 120 : ℝ) * Real.sqrt δ_V := by
+    have h1 : Real.sqrt δ_V ≤ 1 / 120 :=
+      (Real.sqrt_le_sqrt (by linarith : δ_V ≤ 2 * δ_V)).trans (by linarith)
+    have hsq : Real.sqrt δ_V * Real.sqrt δ_V = δ_V := Real.mul_self_sqrt hδ_nn
+    nlinarith [Real.sqrt_nonneg δ_V]
+  have hcurv_spec : ∀ (z : Site4D Nc) (α β : Fin 4),
+      frobNorm (coarseCurvMat F V z α β) ≤ M ∧
+      (∀ (hlt : α < β),
+        F.rep.ρ (plaquetteHolonomy4D V (z, ⟨(α, β), hlt⟩)) =
+          NormedSpace.exp (coarseCurvMat F V z α β)) := fun z α β ↦ by
+    have hfn_sp : ∀ (a b : Fin 4) (h : a < b),
+        ‖logVec H hCl (faithfulOnto F (plaquetteHolonomy4D V (z, ⟨(a, b), h⟩)))‖ ≤ M ∧
+        expEucl H hCl (logVec H hCl (faithfulOnto F (plaquetteHolonomy4D V (z, ⟨(a, b), h⟩)))) =
+          faithfulOnto F (plaquetteHolonomy4D V (z, ⟨(a, b), h⟩)) := fun a b h ↦ by
+      have hid := faithfulCarrier_wilsonDefect_eq_half_frobNorm_sq F
+        (plaquetteHolonomy4D V (z, ⟨(a, b), h⟩))
+      rw [hs1] at hid
+      have hfn_le : frobNorm (F.rep.ρ (plaquetteHolonomy4D V (z, ⟨(a, b), h⟩)) - 1) ≤
+          Real.sqrt (2 * δ_V) := by
+        have hsq : frobNorm (F.rep.ρ (plaquetteHolonomy4D V (z, ⟨(a, b), h⟩)) - 1) ^ 2 ≤
+            2 * δ_V := by linarith [hV (z, ⟨(a, b), h⟩)]
+        have hrt := Real.sqrt_le_sqrt hsq
+        rwa [Real.sqrt_sq (frobNorm_nonneg _)] at hrt
+      have hM_def : M = 2 * Real.sqrt (2 * δ_V) := rfl
+      have hsp := logVec_spec_of_frobNorm_lt_half_cqsf F
+        (g := plaquetteHolonomy4D V (z, ⟨(a, b), h⟩)) (by linarith)
+      exact ⟨hsp.1.trans (by linarith), hsp.2.2⟩
+    refine ⟨?_, fun hlt ↦ ?_⟩
+    · unfold coarseCurvMat; rw [frobNorm_chartToLie]; unfold coarseCurvVec
+      by_cases h1 : α < β
+      · simp only [h1, ↓reduceDIte]; exact (hfn_sp α β h1).1
+      · by_cases h2 : β < α
+        · simp only [h1, h2, ↓reduceDIte, norm_neg]; exact (hfn_sp β α h2).1
+        · simp only [h1, h2, ↓reduceDIte, norm_zero]; exact hM_nn
+    · unfold coarseCurvMat coarseCurvVec; simp only [hlt, ↓reduceDIte]
+      exact (congrArg (fun h : H ↦ (h.1 : Matrix (Fin d) (Fin d) ℂ)) (hfn_sp α β hlt).2).symm
+  have hqc_le' : ∀ p q : Bool, |quarterCoeff p q| ≤ 1 / 4 := fun p q ↦ by
+    cases p <;> cases q <;> simp only [quarterCoeff] <;> norm_num
+  have hsh_all : ∀ (z : Site4D Nc) (ζ : Fin 4 → Bool) (α : Fin 4),
+      ‖smoothQuarterLinShift (coarseCurvVec F V) z ζ α‖ ≤ M := fun z ζ α ↦ by
+    rw [← frobNorm_chartToLie H hCl]
+    have hA_eq' : (chartToLie H hCl (smoothQuarterLinShift (coarseCurvVec F V) z ζ α)).1 =
+        ∑ ρ : Fin 4, (quarterCoeff (ζ α) (ζ ρ) : ℂ) • coarseCurvMat F V z α ρ := by
+      unfold smoothQuarterLinShift coarseCurvMat
+      rw [map_sum, AddSubmonoidClass.coe_finsetSum]
+      refine Finset.sum_congr rfl fun ρ _ ↦ by rw [map_smul]; rfl
+    rw [hA_eq']
+    refine (frobNorm_sum_le _ _).trans ?_
+    calc (∑ ρ : Fin 4, frobNorm ((quarterCoeff (ζ α) (ζ ρ) : ℂ) • coarseCurvMat F V z α ρ))
+        ≤ ∑ _ρ : Fin 4, ((1 / 4 : ℝ) * M) := Finset.sum_le_sum fun ρ _ ↦ by
+          have hfn : frobNorm ((quarterCoeff (ζ α) (ζ ρ) : ℂ) • coarseCurvMat F V z α ρ) =
+              |quarterCoeff (ζ α) (ζ ρ)| * frobNorm (coarseCurvMat F V z α ρ) := by
+            change frobNorm ((quarterCoeff (ζ α) (ζ ρ) : ℝ) • _) = _
+            rw [frobNorm_smul]
+          rw [hfn]
+          exact mul_le_mul (hqc_le' _ _) (hcurv_spec z α ρ).1 (frobNorm_nonneg _) (by norm_num)
+      _ = M := by
+          rw [Finset.sum_const, Finset.card_univ, Fintype.card_fin, nsmul_eq_mul]
+          push_cast
+          ring
+  have hM_eq : M = 2 * Real.sqrt (2 * δ_V) := rfl
+  -- Per-coarse-link bound, with the term of the gradient bound.
+  have hlink_bd : ∀ (x : Site4D Nc) (μ : Fin 4),
+      |(a * (d : ℝ) - stapledLinkAct F.wilsonPlaq a U_nt (x, μ) (V (x, μ))) -
+        (a / 16 : ℝ) * ∑ ν ∈ Finset.univ.erase μ,
+          (if hlt : μ < ν then (d : ℝ) - F.wilsonPlaq (plaquetteHolonomy4D V (x, ⟨(μ, ν), hlt⟩))
+           else if hgt : ν < μ then
+             (d : ℝ) - F.wilsonPlaq (plaquetteHolonomy4D V (x, ⟨(ν, μ), hgt⟩))
+           else 0)| ≤
+      500 * a * (δ_V * Real.sqrt δ_V) + a * (64 * η_g * Real.sqrt (2 * δ_V) + 32 * η_g ^ 2) := by
+    intro x μ
+    have hE_one : ∀ (ζ : Fin 4 → Bool) (α : Fin 4),
+        frobNorm (F.rep.ρ (E x ζ α) - 1) ≤ 2 * M := fun ζ α ↦ by
+      have hrepE : F.rep.ρ (E x ζ α) = NormedSpace.exp
+          (chartToLie H hCl (smoothQuarterLinShift (coarseCurvVec F V) x ζ α)).1 := by
+        have happ := (faithfulHomeomorph F).apply_symm_apply
+          (expEucl H hCl (smoothQuarterLinShift (coarseCurvVec F V) x ζ α))
+        exact congrArg (fun h : H ↦ (h.1 : Matrix (Fin d) (Fin d) ℂ)) happ
+      rw [hrepE]
+      have hA : frobNorm
+          (chartToLie H hCl (smoothQuarterLinShift (coarseCurvVec F V) x ζ α)).1 ≤ M := by
+        rw [frobNorm_chartToLie]
+        exact hsh_all x ζ α
+      exact (frobNorm_exp_sub_one_le (hA.trans (by linarith))).trans (by linarith)
+    have hEE_le : ∀ η' : Fin 4 → Bool,
+        frobNorm (F.rep.ρ (E x η' μ * E x (Function.update η' μ true) μ) - 1) ≤ 4 * M :=
+      fun η' ↦ by
+        have h := frobNorm_rep_mul_sub_le_cqsf F (E x η' μ) (E x (Function.update η' μ true) μ)
+          1 1
+        rw [_root_.mul_one, F.rep.ρ_one] at h
+        have h1 := hE_one η' μ
+        have h2 := hE_one (Function.update η' μ true) μ
+        linarith
+    -- Step 1: reduction of `a * d - stapledLinkAct` to the sum over `faceOffsets4D μ`, up to
+    -- the term of the gradient bound.
+    have hact_approx :
+        |(a * (d : ℝ) - stapledLinkAct F.wilsonPlaq a U_nt (x, μ) (V (x, μ))) -
+          (a / 8 : ℝ) * ∑ η ∈ faceOffsets4D μ,
+            ((d : ℝ) - F.wilsonPlaq (E x η μ * E x (Function.update η μ true) μ))| ≤
+        a * (64 * η_g * Real.sqrt (2 * δ_V) + 32 * η_g ^ 2) := by
+      rw [stapledLinkAct_def]
+      have hconst_d : a * (d : ℝ) =
+          (a / 192 : ℝ) * ∑ _η ∈ faceOffsets4D μ, ∑ _σ : Equiv.Perm (Fin 4), (d : ℝ) := by
+        rw [Finset.sum_const, card_faceOffsets4D μ, Finset.sum_const, Finset.card_univ,
+          Fintype.card_perm, Fintype.card_fin, nsmul_eq_mul, nsmul_eq_mul]
+        norm_num [Nat.factorial]; ring
+      rw [hconst_d, ← mul_sub, ← Finset.sum_sub_distrib]
+      have hrew : ∀ (S : Finset (Fin 4 → Bool)) (f g : (Fin 4 → Bool) → ℝ),
+          (a / 192 : ℝ) * (∑ η ∈ S, f η) - (a / 8 : ℝ) * ∑ η ∈ S, g η =
+            (a / 192 : ℝ) * ∑ η ∈ S, (f η - 24 * g η) := fun S f g ↦ by
+        rw [Finset.sum_sub_distrib, ← Finset.mul_sum]
+        ring
+      rw [hrew, abs_mul, abs_of_nonneg (by positivity : (0 : ℝ) ≤ a / 192)]
+      have hinner : ∀ η ∈ faceOffsets4D μ,
+          |((∑ _σ : Equiv.Perm (Fin 4), (d : ℝ)) -
+            (∑ σ : Equiv.Perm (Fin 4),
+              F.wilsonPlaq ((stapledPathHolonomy U_nt (x, μ) η σ)⁻¹ * V (x, μ)))) -
+            24 * ((d : ℝ) - F.wilsonPlaq (E x η μ * E x (Function.update η μ true) μ))| ≤
+          24 * (64 * η_g * Real.sqrt (2 * δ_V) + 32 * η_g ^ 2) := fun η hη ↦ by
+        have h24 : (∑ _σ : Equiv.Perm (Fin 4),
+            ((d : ℝ) - F.wilsonPlaq (E x η μ * E x (Function.update η μ true) μ))) =
+            24 * ((d : ℝ) - F.wilsonPlaq (E x η μ * E x (Function.update η μ true) μ)) := by
+          rw [Finset.sum_const, Finset.card_univ, Fintype.card_perm, Fintype.card_fin,
+            nsmul_eq_mul]
+          norm_num [Nat.factorial]
+        rw [← h24, ← Finset.sum_sub_distrib, ← Finset.sum_sub_distrib]
+        refine (Finset.abs_sum_le_sum_abs _ _).trans ?_
+        refine (Finset.sum_le_sum
+          (g := fun _ ↦ (64 * η_g * Real.sqrt (2 * δ_V) + 32 * η_g ^ 2))
+          fun σ _ ↦ ?_).trans (le_of_eq ?_)
+        · have hred := (covSmoothQuarter_stapledPath_reduction_of_gradBound F hNf V hη_nn
+            (by linarith : 4 * M ≤ 1) hsh_all hgrad x μ η hη σ).2
+          have hEE := hEE_le η
+          have he : ((d : ℝ) -
+              F.wilsonPlaq ((stapledPathHolonomy U_nt (x, μ) η σ)⁻¹ * V (x, μ))) -
+              ((d : ℝ) - F.wilsonPlaq (E x η μ * E x (Function.update η μ true) μ)) =
+              -(F.wilsonPlaq ((stapledPathHolonomy U_nt (x, μ) η σ)⁻¹ * V (x, μ)) -
+                F.wilsonPlaq (E x η μ * E x (Function.update η μ true) μ)) := by ring
+          rw [he, abs_neg]
+          refine hred.trans ?_
+          have hmul := mul_le_mul_of_nonneg_left hEE (by linarith : (0 : ℝ) ≤ 8 * η_g)
+          nlinarith [hM_eq]
+        · rw [Finset.sum_const, Finset.card_univ, Fintype.card_perm, Fintype.card_fin,
+            nsmul_eq_mul]
+          norm_num [Nat.factorial]
+      have hsum_le : |∑ η ∈ faceOffsets4D μ,
+          (((∑ _σ : Equiv.Perm (Fin 4), (d : ℝ)) -
+            (∑ σ : Equiv.Perm (Fin 4),
+              F.wilsonPlaq ((stapledPathHolonomy U_nt (x, μ) η σ)⁻¹ * V (x, μ)))) -
+            24 * ((d : ℝ) - F.wilsonPlaq (E x η μ * E x (Function.update η μ true) μ)))| ≤
+          8 * (24 * (64 * η_g * Real.sqrt (2 * δ_V) + 32 * η_g ^ 2)) := by
+        refine (Finset.abs_sum_le_sum_abs _ _).trans ?_
+        calc (∑ η ∈ faceOffsets4D μ,
+              |((∑ _σ : Equiv.Perm (Fin 4), (d : ℝ)) -
+                (∑ σ : Equiv.Perm (Fin 4),
+                  F.wilsonPlaq ((stapledPathHolonomy U_nt (x, μ) η σ)⁻¹ * V (x, μ)))) -
+                24 * ((d : ℝ) -
+                  F.wilsonPlaq (E x η μ * E x (Function.update η μ true) μ))|)
+            ≤ ∑ _η ∈ faceOffsets4D μ, (24 * (64 * η_g * Real.sqrt (2 * δ_V) + 32 * η_g ^ 2)) :=
+              Finset.sum_le_sum fun η hη ↦ hinner η hη
+          _ = 8 * (24 * (64 * η_g * Real.sqrt (2 * δ_V) + 32 * η_g ^ 2)) := by
+              rw [Finset.sum_const, card_faceOffsets4D μ, nsmul_eq_mul]; norm_num
+      refine (mul_le_mul_of_nonneg_left hsum_le (by positivity : (0 : ℝ) ≤ a / 192)).trans
+        (le_of_eq ?_)
+      ring
+    -- Step 2: per-`η` quadratic deficit approximation for `E x η μ * E x (upd η μ true) μ`.
+    let S_mat : (Fin 4 → Bool) → Matrix (Fin d) (Fin d) ℂ := fun η ↦
+      ∑ ν ∈ Finset.univ.erase μ,
+        (((if η ν then (-1 / 4 : ℝ) else (1 / 4 : ℝ)) : ℂ)) • coarseCurvMat F V x μ ν
+    have hη_approx : ∀ η ∈ faceOffsets4D μ,
+        |((d : ℝ) - F.wilsonPlaq (E x η μ * E x (Function.update η μ true) μ)) -
+          (1 / 2 : ℝ) * frobNorm (S_mat η) ^ 2| ≤ 400 * (δ_V * Real.sqrt δ_V) := fun η hη ↦ by
+      have hημ : η μ = false := (Finset.mem_filter.mp hη).2
+      let A₀ := (chartToLie H hCl (smoothQuarterLinShift (coarseCurvVec F V) x η μ)).1
+      let A₁ := (chartToLie H hCl
+        (smoothQuarterLinShift (coarseCurvVec F V) x (Function.update η μ true) μ)).1
+      have hA_le : ∀ ζ : Fin 4 → Bool,
+          frobNorm (chartToLie H hCl (smoothQuarterLinShift (coarseCurvVec F V) x ζ μ)).1 ≤
+            (3 / 4 : ℝ) * M := fun ζ ↦ by
+        rw [frobNorm_chartToLie]
+        have hqc_le : ∀ a b : Bool, |quarterCoeff a b| ≤ 1 / 4 := fun a b ↦ by
+          cases a <;> cases b <;> simp only [quarterCoeff] <;> norm_num
+        unfold smoothQuarterLinShift
+        rw [← Finset.add_sum_erase Finset.univ _ (Finset.mem_univ μ)]
+        have hdiag0 : coarseCurvVec F V x μ μ = 0 := by unfold coarseCurvVec; simp
+        rw [hdiag0, smul_zero, zero_add]
+        refine (norm_sum_le _ _).trans ?_
+        calc (∑ ν ∈ Finset.univ.erase μ, ‖quarterCoeff (ζ μ) (ζ ν) • coarseCurvVec F V x μ ν‖)
+            ≤ ∑ _ν ∈ Finset.univ.erase μ, ((1 / 4 : ℝ) * M) := by
+              refine Finset.sum_le_sum fun ν _ ↦ ?_
+              rw [norm_smul, Real.norm_eq_abs, ← frobNorm_chartToLie H hCl]
+              exact mul_le_mul (hqc_le _ _) (hcurv_spec x μ ν).1 (frobNorm_nonneg _) (by norm_num)
+          _ = (3 / 4 : ℝ) * M := by
+              rw [Finset.sum_const, nsmul_eq_mul, Finset.card_erase_of_mem (Finset.mem_univ μ),
+                Finset.card_univ, Fintype.card_fin]; norm_num; ring
+      have hA₀_le : frobNorm A₀ ≤ M := (hA_le η).trans (by linarith)
+      have hA₁_le : frobNorm A₁ ≤ M := (hA_le _).trans (by linarith)
+      have hsum_eq : A₀ + A₁ = S_mat η := by
+        have hA_sum : ∀ ζ : Fin 4 → Bool,
+            (chartToLie H hCl (smoothQuarterLinShift (coarseCurvVec F V) x ζ μ)).1 =
+              ∑ ν ∈ Finset.univ.erase μ,
+                ((quarterCoeff (ζ μ) (ζ ν) : ℝ) : ℂ) • coarseCurvMat F V x μ ν := fun ζ ↦ by
+          unfold smoothQuarterLinShift coarseCurvMat
+          rw [← Finset.add_sum_erase Finset.univ _ (Finset.mem_univ μ)]
+          have hdiag0 : coarseCurvVec F V x μ μ = 0 := by unfold coarseCurvVec; simp
+          rw [hdiag0, smul_zero, zero_add, map_sum, AddSubmonoidClass.coe_finsetSum]
+          refine Finset.sum_congr rfl fun ν _ ↦ by rw [map_smul]; rfl
+        dsimp only [A₀, A₁, S_mat]
+        rw [hA_sum η, hA_sum (Function.update η μ true), ← Finset.sum_add_distrib]
+        refine Finset.sum_congr rfl fun ν hν ↦ ?_
+        have hne : ν ≠ μ := (Finset.mem_erase.mp hν).1
+        rw [hημ, Function.update_self, Function.update_of_ne hne, ← add_smul]
+        congr 1
+        cases η ν <;> simp only [quarterCoeff] <;> norm_num
+      have hrep_E : ∀ ζ : Fin 4 → Bool,
+          F.rep.ρ (E x ζ μ) =
+            NormedSpace.exp
+              (chartToLie H hCl (smoothQuarterLinShift (coarseCurvVec F V) x ζ μ)).1 :=
+        fun ζ ↦ by
+          have happ := (faithfulHomeomorph F).apply_symm_apply
+            (expEucl H hCl (smoothQuarterLinShift (coarseCurvVec F V) x ζ μ))
+          exact congrArg (fun h : H ↦ (h.1 : Matrix (Fin d) (Fin d) ℂ)) happ
+      obtain ⟨hprod_eq, hq_le⟩ := two_exp_mul_quad_cqsf (by linarith : M ≤ 1 / 8) hA₀_le hA₁_le
+      have hdiff_le : frobNorm (F.rep.ρ (E x η μ * E x (Function.update η μ true) μ) - 1 -
+          S_mat η) ≤ 80 * δ_V := by
+        rw [F.rep.ρ_mul, hrep_E η, hrep_E _, hprod_eq, hsum_eq]
+        have hsub : 1 + S_mat η +
+            ((NormedSpace.exp A₀ - 1 - A₀) + (NormedSpace.exp A₁ - 1 - A₁) +
+              (A₀ + (NormedSpace.exp A₀ - 1 - A₀)) * (NormedSpace.exp A₁ - 1)) - 1 - S_mat η =
+            (NormedSpace.exp A₀ - 1 - A₀) + (NormedSpace.exp A₁ - 1 - A₁) +
+              (A₀ + (NormedSpace.exp A₀ - 1 - A₀)) * (NormedSpace.exp A₁ - 1) := by abel
+        rw [hsub]
+        have ha02 : frobNorm A₀ ^ 2 ≤ M ^ 2 := pow_le_pow_left₀ (frobNorm_nonneg _) hA₀_le 2
+        have ha12 : frobNorm A₁ ^ 2 ≤ M ^ 2 := pow_le_pow_left₀ (frobNorm_nonneg _) hA₁_le 2
+        nlinarith [hq_le, hM_sq]
+      have hS_norm : frobNorm (S_mat η) ≤ (3 / 2 : ℝ) * M := by
+        rw [← hsum_eq]
+        exact (frobNorm_add_le A₀ A₁).trans
+          (by linarith [hA_le η, hA_le (Function.update η μ true)])
+      set A_u := F.rep.ρ (E x η μ * E x (Function.update η μ true) μ) - 1
+      have hsq_d := frobNorm_sq_diff_le_cqsf A_u (S_mat η)
+      have hid_u := faithfulCarrier_wilsonDefect_eq_half_frobNorm_sq F
+        (E x η μ * E x (Function.update η μ true) μ)
+      rw [hs1] at hid_u
+      rw [hid_u]
+      have h1 : frobNorm (A_u - S_mat η) * (2 * frobNorm (S_mat η) + frobNorm (A_u - S_mat η)) ≤
+          80 * δ_V * (3 * M + 80 * δ_V) :=
+        mul_le_mul hdiff_le (by linarith)
+          (by linarith [frobNorm_nonneg (S_mat η), frobNorm_nonneg (A_u - S_mat η)])
+          (by positivity)
+      have hsq_bd : |frobNorm A_u ^ 2 - frobNorm (S_mat η) ^ 2| ≤ 80 * δ_V * (3 * M + 80 * δ_V) :=
+        hsq_d.trans h1
+      have hcoef : (1 / 2 : ℝ) * (80 * δ_V * (3 * M + 80 * δ_V)) ≤ 400 * (δ_V * Real.sqrt δ_V) := by
+        have hrt2' : Real.sqrt (2 * δ_V) ≤ (3 / 2 : ℝ) * Real.sqrt δ_V := by
+          rw [Real.sqrt_mul (by norm_num : (0 : ℝ) ≤ 2)]
+          have hs2 : Real.sqrt 2 ≤ 3 / 2 := by
+            have h := Real.sqrt_le_sqrt (by norm_num : (2 : ℝ) ≤ (3 / 2) ^ 2)
+            rwa [Real.sqrt_sq (by norm_num : (0 : ℝ) ≤ 3 / 2)] at h
+          exact mul_le_mul_of_nonneg_right hs2 (Real.sqrt_nonneg δ_V)
+        have h3M : 3 * M + 80 * δ_V ≤ 10 * Real.sqrt δ_V := by
+          dsimp only [M]; linarith [Real.sqrt_nonneg δ_V]
+        have h80 : (0 : ℝ) ≤ 80 * δ_V := mul_nonneg (by norm_num) hδ_nn
+        have hmul := mul_le_mul_of_nonneg_left h3M h80
+        calc (1 / 2 : ℝ) * (80 * δ_V * (3 * M + 80 * δ_V))
+            ≤ (1 / 2 : ℝ) * (80 * δ_V * (10 * Real.sqrt δ_V)) := by linarith
+          _ = 400 * (δ_V * Real.sqrt δ_V) := by ring
+      have hlr := abs_le.mp hsq_bd
+      exact abs_le.mpr ⟨by linarith, by linarith⟩
+    -- Step 3: exact Rademacher orthogonality over `faceOffsets4D μ`.
+    have hrad_sum :
+        (∑ η ∈ faceOffsets4D μ, (1 / 2 : ℝ) * frobNorm (S_mat η) ^ 2) =
+        (1 / 4 : ℝ) * ∑ ν ∈ Finset.univ.erase μ, frobNorm (coarseCurvMat F V x μ ν) ^ 2 := by
+      have hexp_sq : ∀ η : Fin 4 → Bool,
+          frobNorm (S_mat η) ^ 2 =
+          ∑ ν₁ ∈ Finset.univ.erase μ, ∑ ν₂ ∈ Finset.univ.erase μ,
+            ((if η ν₁ then (-1 / 4 : ℝ) else (1 / 4 : ℝ)) *
+              (if η ν₂ then (-1 / 4 : ℝ) else (1 / 4 : ℝ))) *
+              frobInner (coarseCurvMat F V x μ ν₁) (coarseCurvMat F V x μ ν₂) := fun η ↦ by
+        rw [← frobInner_self_eq_frobNorm_sq]
+        dsimp only [S_mat]
+        have hlin_l : ∀ (s : Finset (Fin 4)) (f : Fin 4 → Matrix (Fin d) (Fin d) ℂ)
+            (B : Matrix (Fin d) (Fin d) ℂ),
+            frobInner (∑ i ∈ s, f i) B = ∑ i ∈ s, frobInner (f i) B := fun s f B ↦ by
+          refine Finset.induction_on s (by simp [frobInner]) fun a s' ha ih ↦ ?_
+          rw [Finset.sum_insert ha, Finset.sum_insert ha, frobInner_add_left, ih]
+        have hlin_r : ∀ (s : Finset (Fin 4)) (A : Matrix (Fin d) (Fin d) ℂ)
+            (f : Fin 4 → Matrix (Fin d) (Fin d) ℂ),
+            frobInner A (∑ i ∈ s, f i) = ∑ i ∈ s, frobInner A (f i) := fun s A f ↦ by
+          refine Finset.induction_on s (by simp [frobInner]) fun a s' ha ih ↦ ?_
+          rw [Finset.sum_insert ha, Finset.sum_insert ha, frobInner_add_right, ih]
+        rw [hlin_l]
+        refine Finset.sum_congr rfl fun ν₁ _ ↦ ?_
+        rw [hlin_r]
+        refine Finset.sum_congr rfl fun ν₂ _ ↦ ?_
+        have hsm1 : ∀ (c : ℝ) (P Q : Matrix (Fin d) (Fin d) ℂ),
+            frobInner ((c : ℂ) • P) Q = c * frobInner P Q := fun c P Q ↦ by
+          change frobInner (c • P) Q = c * frobInner P Q; exact frobInner_smul_left c P Q
+        have hsm2 : ∀ (c : ℝ) (P Q : Matrix (Fin d) (Fin d) ℂ),
+            frobInner P ((c : ℂ) • Q) = c * frobInner P Q := fun c P Q ↦ by
+          change frobInner P (c • Q) = c * frobInner P Q; exact frobInner_smul_right P Q c
+        cases η ν₁ <;> cases η ν₂ <;>
+          simp only [Bool.false_eq_true, ↓reduceIte] <;> rw [hsm1, hsm2] <;> ring
+      rw [← Finset.mul_sum]
+      simp_rw [hexp_sq]
+      rw [Finset.sum_comm]
+      have hswap :
+          (∑ ν₁ ∈ Finset.univ.erase μ,
+            ∑ η ∈ faceOffsets4D μ, ∑ ν₂ ∈ Finset.univ.erase μ,
+              ((if η ν₁ then (-1 / 4 : ℝ) else (1 / 4 : ℝ)) *
+                (if η ν₂ then (-1 / 4 : ℝ) else (1 / 4 : ℝ))) *
+                frobInner (coarseCurvMat F V x μ ν₁) (coarseCurvMat F V x μ ν₂)) =
+          ∑ ν₁ ∈ Finset.univ.erase μ,
+            (1 / 2 : ℝ) * frobNorm (coarseCurvMat F V x μ ν₁) ^ 2 := by
+        refine Finset.sum_congr rfl fun ν₁ hν₁ ↦ ?_
+        rw [Finset.sum_comm]
+        have hdiag : ∀ ν₂ ∈ Finset.univ.erase μ,
+            (∑ η ∈ faceOffsets4D μ,
+              ((if η ν₁ then (-1 / 4 : ℝ) else (1 / 4 : ℝ)) *
+                (if η ν₂ then (-1 / 4 : ℝ) else (1 / 4 : ℝ))) *
+                frobInner (coarseCurvMat F V x μ ν₁) (coarseCurvMat F V x μ ν₂)) =
+            (if ν₁ = ν₂ then (1 / 2 : ℝ) else 0) *
+              frobInner (coarseCurvMat F V x μ ν₁) (coarseCurvMat F V x μ ν₂) := fun ν₂ hν₂ ↦ by
+          rw [← Finset.sum_mul, rademacher_faceOffsets_ortho_cqsf μ hν₁ hν₂]
+        rw [Finset.sum_congr rfl hdiag, Finset.sum_eq_single ν₁]
+        · simp [frobInner_self_eq_frobNorm_sq]
+        · intro ν₂ _ hne; simp [Ne.symm hne]
+        · intro hnot; exact absurd hν₁ hnot
+      rw [hswap, ← Finset.mul_sum]; ring
+    -- Step 4: compare `(1 / 2) frobNorm (coarseCurvMat F V x μ ν)^2` with `D(V_{x, {μ, ν}})`.
+    have hcurv_to_D : ∀ ν ∈ Finset.univ.erase μ,
+        |(1 / 2 : ℝ) * frobNorm (coarseCurvMat F V x μ ν) ^ 2 -
+          (if hlt : μ < ν then (d : ℝ) - F.wilsonPlaq (plaquetteHolonomy4D V (x, ⟨(μ, ν), hlt⟩))
+           else if hgt : ν < μ then
+             (d : ℝ) - F.wilsonPlaq (plaquetteHolonomy4D V (x, ⟨(ν, μ), hgt⟩))
+           else 0)| ≤ 16 * δ_V ^ 2 := fun ν hν ↦ by
+      have hpair_tay : ∀ {a b : Fin 4} (hlt : a < b),
+          |(1 / 2 : ℝ) * frobNorm (coarseCurvMat F V x a b) ^ 2 -
+            ((d : ℝ) - F.wilsonPlaq (plaquetteHolonomy4D V (x, ⟨(a, b), hlt⟩)))| ≤ 16 * δ_V ^ 2 :=
+        fun {a b} hlt ↦ by
+          set X_p := coarseCurvMat F V x a b
+          have hXp_skew : X_pᴴ = -X_p := (chartToLie H hCl (coarseCurvVec F V x a b)).2.1
+          have htay := skew_exp_frobNorm_sq_taylor_cqsf hXp_skew
+          rw [← (hcurv_spec x a b).2 hlt] at htay
+          have hid_V := faithfulCarrier_wilsonDefect_eq_half_frobNorm_sq F
+            (plaquetteHolonomy4D V (x, ⟨(a, b), hlt⟩))
+          rw [hs1] at hid_V
+          rw [hid_V]
+          have hXp_M : frobNorm X_p ≤ M := (hcurv_spec x a b).1
+          have hlr := abs_le.mp htay
+          have hXp_10 : frobNorm X_p ≤ 1 / 10 := hXp_M.trans hM_10
+          have hXp2_100 : frobNorm X_p ^ 2 ≤ 1 / 100 := by
+            have h := pow_le_pow_left₀ (frobNorm_nonneg _) hXp_10 2
+            norm_num at h; exact h
+          have hXp4_le : frobNorm X_p ^ 4 ≤ (1 / 100 : ℝ) * frobNorm X_p ^ 2 := by
+            have h := mul_le_mul_of_nonneg_right hXp2_100 (sq_nonneg (frobNorm X_p))
+            nlinarith
+          have hD := hV (x, ⟨(a, b), hlt⟩)
+          have hXp2_bd : (2 / 5 : ℝ) * frobNorm X_p ^ 2 ≤ δ_V := by linarith [hlr.1, hlr.2]
+          have hX4 : frobNorm X_p ^ 4 ≤ (25 / 4 : ℝ) * δ_V ^ 2 := by
+            have h0 : (0 : ℝ) ≤ (2 / 5) * frobNorm X_p ^ 2 := by positivity
+            have h := pow_le_pow_left₀ h0 hXp2_bd 2
+            nlinarith
+          exact abs_le.mpr ⟨by linarith [hlr.1, hlr.2, sq_nonneg δ_V],
+            by linarith [hlr.1, hlr.2, sq_nonneg δ_V]⟩
+      have hne : ν ≠ μ := (Finset.mem_erase.mp hν).1
+      rcases lt_or_gt_of_ne hne.symm with hlt | hgt
+      · simp only [hlt, ↓reduceDIte]; exact hpair_tay hlt
+      · have hnot : ¬ μ < ν := not_lt.mpr hgt.le
+        simp only [hnot, hgt, ↓reduceDIte]
+        have hanti : frobNorm (coarseCurvMat F V x μ ν) = frobNorm (coarseCurvMat F V x ν μ) := by
+          unfold coarseCurvMat coarseCurvVec
+          simp only [hnot, hgt, ↓reduceDIte, map_neg]
+          change frobNorm (-(chartToLie H hCl _).1) = frobNorm (chartToLie H hCl _).1
+          exact frobNorm_neg _
+        rw [hanti]; exact hpair_tay hgt
+    -- Combine Steps 1–4.
+    suffices hideal : |(a / 8 : ℝ) * ∑ η ∈ faceOffsets4D μ,
+          ((d : ℝ) - F.wilsonPlaq (E x η μ * E x (Function.update η μ true) μ)) -
+        (a / 16 : ℝ) * ∑ ν ∈ Finset.univ.erase μ,
+          (if hlt : μ < ν then (d : ℝ) - F.wilsonPlaq (plaquetteHolonomy4D V (x, ⟨(μ, ν), hlt⟩))
+           else if hgt : ν < μ then
+             (d : ℝ) - F.wilsonPlaq (plaquetteHolonomy4D V (x, ⟨(ν, μ), hgt⟩))
+           else 0)| ≤ 500 * a * (δ_V * Real.sqrt δ_V) by
+      have hT := abs_sub_le
+        (a * (d : ℝ) - stapledLinkAct F.wilsonPlaq a U_nt (x, μ) (V (x, μ)))
+        ((a / 8 : ℝ) * ∑ η ∈ faceOffsets4D μ,
+          ((d : ℝ) - F.wilsonPlaq (E x η μ * E x (Function.update η μ true) μ)))
+        ((a / 16 : ℝ) * ∑ ν ∈ Finset.univ.erase μ,
+          (if hlt : μ < ν then (d : ℝ) - F.wilsonPlaq (plaquetteHolonomy4D V (x, ⟨(μ, ν), hlt⟩))
+           else if hgt : ν < μ then
+             (d : ℝ) - F.wilsonPlaq (plaquetteHolonomy4D V (x, ⟨(ν, μ), hgt⟩))
+           else 0))
+      linarith
+    let D_pair : Fin 4 → ℝ := fun ν ↦
+      if hlt : μ < ν then (d : ℝ) - F.wilsonPlaq (plaquetteHolonomy4D V (x, ⟨(μ, ν), hlt⟩))
+      else if hgt : ν < μ then (d : ℝ) - F.wilsonPlaq (plaquetteHolonomy4D V (x, ⟨(ν, μ), hgt⟩))
+      else 0
+    have hsplit_all :
+        (a / 8 : ℝ) * (∑ η ∈ faceOffsets4D μ,
+            ((d : ℝ) - F.wilsonPlaq (E x η μ * E x (Function.update η μ true) μ))) -
+          (a / 16 : ℝ) * (∑ ν ∈ Finset.univ.erase μ, D_pair ν) =
+        (a / 8 : ℝ) * (∑ η ∈ faceOffsets4D μ,
+            (((d : ℝ) - F.wilsonPlaq (E x η μ * E x (Function.update η μ true) μ)) -
+              (1 / 2 : ℝ) * frobNorm (S_mat η) ^ 2)) +
+        (a / 16 : ℝ) * (∑ ν ∈ Finset.univ.erase μ,
+            ((1 / 2 : ℝ) * frobNorm (coarseCurvMat F V x μ ν) ^ 2 - D_pair ν)) := by
+      have h1 : (∑ η ∈ faceOffsets4D μ,
+            (((d : ℝ) - F.wilsonPlaq (E x η μ * E x (Function.update η μ true) μ)) -
+              (1 / 2 : ℝ) * frobNorm (S_mat η) ^ 2)) =
+          (∑ η ∈ faceOffsets4D μ,
+            ((d : ℝ) - F.wilsonPlaq (E x η μ * E x (Function.update η μ true) μ))) -
+          (1 / 4 : ℝ) * ∑ ν ∈ Finset.univ.erase μ, frobNorm (coarseCurvMat F V x μ ν) ^ 2 := by
+        rw [Finset.sum_sub_distrib, hrad_sum]
+      have h2 : (∑ ν ∈ Finset.univ.erase μ,
+            ((1 / 2 : ℝ) * frobNorm (coarseCurvMat F V x μ ν) ^ 2 - D_pair ν)) =
+          (1 / 2 : ℝ) * (∑ ν ∈ Finset.univ.erase μ, frobNorm (coarseCurvMat F V x μ ν) ^ 2) -
+          ∑ ν ∈ Finset.univ.erase μ, D_pair ν := by
+        rw [Finset.sum_sub_distrib, Finset.mul_sum]
+      rw [h1, h2]; ring
+    rw [hsplit_all]
+    have hpart1 : |(a / 8 : ℝ) * (∑ η ∈ faceOffsets4D μ,
+        (((d : ℝ) - F.wilsonPlaq (E x η μ * E x (Function.update η μ true) μ)) -
+          (1 / 2 : ℝ) * frobNorm (S_mat η) ^ 2))| ≤ a * (400 * (δ_V * Real.sqrt δ_V)) := by
+      rw [abs_mul, abs_of_nonneg (by positivity : (0 : ℝ) ≤ a / 8)]
+      have h1 : |∑ η ∈ faceOffsets4D μ,
+          (((d : ℝ) - F.wilsonPlaq (E x η μ * E x (Function.update η μ true) μ)) -
+            (1 / 2 : ℝ) * frobNorm (S_mat η) ^ 2)| ≤ 8 * (400 * (δ_V * Real.sqrt δ_V)) := by
+        refine (Finset.abs_sum_le_sum_abs _ _).trans ?_
+        calc (∑ η ∈ faceOffsets4D μ,
+                |((d : ℝ) - F.wilsonPlaq (E x η μ * E x (Function.update η μ true) μ)) -
+                  (1 / 2 : ℝ) * frobNorm (S_mat η) ^ 2|)
+            ≤ ∑ _η ∈ faceOffsets4D μ, (400 * (δ_V * Real.sqrt δ_V)) :=
+              Finset.sum_le_sum fun η hη ↦ hη_approx η hη
+          _ = 8 * (400 * (δ_V * Real.sqrt δ_V)) := by
+              rw [Finset.sum_const, card_faceOffsets4D μ, nsmul_eq_mul]; norm_num
+      have hmul := mul_le_mul_of_nonneg_left h1 (by positivity : (0 : ℝ) ≤ a / 8)
+      linarith
+    have hpart2 : |(a / 16 : ℝ) * (∑ ν ∈ Finset.univ.erase μ,
+        ((1 / 2 : ℝ) * frobNorm (coarseCurvMat F V x μ ν) ^ 2 - D_pair ν))| ≤
+        a * (3 * δ_V ^ 2) := by
+      rw [abs_mul, abs_of_nonneg (by positivity : (0 : ℝ) ≤ a / 16)]
+      have h1 : |∑ ν ∈ Finset.univ.erase μ,
+          ((1 / 2 : ℝ) * frobNorm (coarseCurvMat F V x μ ν) ^ 2 - D_pair ν)| ≤
+          3 * (16 * δ_V ^ 2) := by
+        refine (Finset.abs_sum_le_sum_abs _ _).trans ?_
+        calc (∑ ν ∈ Finset.univ.erase μ,
+                |(1 / 2 : ℝ) * frobNorm (coarseCurvMat F V x μ ν) ^ 2 - D_pair ν|)
+            ≤ ∑ _ν ∈ Finset.univ.erase μ, (16 * δ_V ^ 2) :=
+              Finset.sum_le_sum fun ν hν ↦ hcurv_to_D ν hν
+          _ = 3 * (16 * δ_V ^ 2) := by
+              rw [Finset.sum_const, Finset.card_erase_of_mem (Finset.mem_univ μ), Finset.card_univ,
+                Fintype.card_fin]; norm_num
+      have hmul := mul_le_mul_of_nonneg_left h1 (by positivity : (0 : ℝ) ≤ a / 16)
+      linarith
+    have hδ2_le : 3 * δ_V ^ 2 ≤ 100 * (δ_V * Real.sqrt δ_V) := by
+      nlinarith [mul_nonneg hδ_nn (Real.sqrt_nonneg δ_V)]
+    have haδ2 : a * (3 * δ_V ^ 2) ≤ a * (100 * (δ_V * Real.sqrt δ_V)) :=
+      mul_le_mul_of_nonneg_left hδ2_le ha
+    exact (abs_add_le _ _).trans (by linarith)
+  -- Sum over all `ℓ : Link4D Nc` and match `(a / 16) ∑_x ∑_μ ∑_{ν ≠ μ} D = (a / 8) ∑_{p_c} D`.
+  have hsum_id :
+      (a / 8 : ℝ) * ∑ p_c : Plaquette4D Nc,
+        ((d : ℝ) - F.wilsonPlaq (plaquetteHolonomy4D V p_c)) =
+      ∑ ℓ : Link4D Nc, (a / 16 : ℝ) * ∑ ν ∈ Finset.univ.erase ℓ.2,
+        (if hlt : ℓ.2 < ν then
+            (d : ℝ) - F.wilsonPlaq (plaquetteHolonomy4D V (ℓ.1, ⟨(ℓ.2, ν), hlt⟩))
+         else if hgt : ν < ℓ.2 then
+            (d : ℝ) - F.wilsonPlaq (plaquetteHolonomy4D V (ℓ.1, ⟨(ν, ℓ.2), hgt⟩))
+         else 0) := by
+    unfold Plaquette4D Link4D
+    rw [Fintype.sum_prod_type, Fintype.sum_prod_type, Finset.mul_sum]
+    refine Finset.sum_congr rfl fun x _ ↦ ?_
+    rw [← Finset.mul_sum]
+    have hpair : ∀ g : { pq : Fin 4 × Fin 4 // pq.1 < pq.2 } → ℝ,
+        (∑ μ : Fin 4, ∑ ν ∈ Finset.univ.erase μ,
+          (if hlt : μ < ν then g ⟨(μ, ν), hlt⟩
+           else if hgt : ν < μ then g ⟨(ν, μ), hgt⟩ else 0)) =
+        2 * ∑ pq : { pq : Fin 4 × Fin 4 // pq.1 < pq.2 }, g pq := fun g ↦ by
+      let G : Fin 4 → Fin 4 → ℝ := fun p q ↦ if h : p < q then g ⟨(p, q), h⟩ else 0
+      have hsub : (∑ pq : { pq : Fin 4 × Fin 4 // pq.1 < pq.2 }, g pq) =
+          ∑ μ : Fin 4, ∑ ν : Fin 4, G μ ν := by
+        rw [← Fintype.sum_prod_type']
+        calc (∑ pq : { pq : Fin 4 × Fin 4 // pq.1 < pq.2 }, g pq)
+            = ∑ pq : { pq : Fin 4 × Fin 4 // pq.1 < pq.2 }, G pq.1.1 pq.1.2 :=
+              Finset.sum_congr rfl fun pq _ ↦ by
+                dsimp only [G]; rw [dite_eq_left pq.2]
+          _ = ∑ x ∈ Finset.univ.filter (fun p : Fin 4 × Fin 4 ↦ p.1 < p.2), G x.1 x.2 :=
+              (Finset.sum_subtype (p := fun p : Fin 4 × Fin 4 ↦ p.1 < p.2)
+                (Finset.univ.filter fun p : Fin 4 × Fin 4 ↦ p.1 < p.2) (fun p ↦ by simp)
+                (fun p ↦ G p.1 p.2)).symm
+          _ = ∑ x : Fin 4 × Fin 4, G x.1 x.2 := by
+              rw [Finset.sum_filter]
+              refine Finset.sum_congr rfl fun p _ ↦ ?_
+              by_cases h : p.1 < p.2
+              · rw [ite_eq_left h]
+              · rw [ite_eq_right h]; dsimp only [G]; rw [dite_eq_right h]
+      have hlt_eq : (∑ μ : Fin 4, ∑ ν ∈ Finset.univ.erase μ, G μ ν) =
+          ∑ μ : Fin 4, ∑ ν : Fin 4, G μ ν := by
+        refine Finset.sum_congr rfl fun μ _ ↦ ?_
+        rw [← Finset.add_sum_erase Finset.univ _ (Finset.mem_univ μ)]; simp [G]
+      have hgt_eq : (∑ μ : Fin 4, ∑ ν ∈ Finset.univ.erase μ, G ν μ) =
+          ∑ μ : Fin 4, ∑ ν : Fin 4, G μ ν := by
+        have h1 : (∑ μ : Fin 4, ∑ ν ∈ Finset.univ.erase μ, G ν μ) =
+            ∑ μ : Fin 4, ∑ ν : Fin 4, G ν μ := by
+          refine Finset.sum_congr rfl fun μ _ ↦ ?_
+          rw [← Finset.add_sum_erase Finset.univ _ (Finset.mem_univ μ)]; simp [G]
+        rw [h1, Finset.sum_comm]
+      have hsplit : (∑ μ : Fin 4, ∑ ν ∈ Finset.univ.erase μ,
+          (if hlt : μ < ν then g ⟨(μ, ν), hlt⟩
+           else if hgt : ν < μ then g ⟨(ν, μ), hgt⟩ else 0)) =
+          (∑ μ : Fin 4, ∑ ν ∈ Finset.univ.erase μ, G μ ν) +
+          (∑ μ : Fin 4, ∑ ν ∈ Finset.univ.erase μ, G ν μ) := by
+        simp_rw [← Finset.sum_add_distrib]
+        refine Finset.sum_congr rfl fun μ _ ↦ Finset.sum_congr rfl fun ν _ ↦ ?_
+        dsimp only [G]
+        by_cases h1 : μ < ν
+        · have h2 : ¬ ν < μ := not_lt.mpr h1.le; simp [h1, h2]
+        · by_cases h2 : ν < μ
+          · simp [h1, h2]
+          · simp [h1, h2]
+      rw [hsplit, hlt_eq, hgt_eq, hsub]; ring
+    rw [hpair (fun pq ↦ (d : ℝ) - F.wilsonPlaq (plaquetteHolonomy4D V (x, pq)))]; ring
+  rw [hsum_id, ← Finset.sum_sub_distrib, hpow32]
+  refine (Finset.abs_sum_le_sum_abs _ _).trans ?_
+  calc (∑ ℓ : Link4D Nc,
+          |(a * (d : ℝ) - stapledLinkAct F.wilsonPlaq a U_nt ℓ (V ℓ)) -
+            (a / 16 : ℝ) * ∑ ν ∈ Finset.univ.erase ℓ.2,
+              (if hlt : ℓ.2 < ν then
+                  (d : ℝ) - F.wilsonPlaq (plaquetteHolonomy4D V (ℓ.1, ⟨(ℓ.2, ν), hlt⟩))
+               else if hgt : ν < ℓ.2 then
+                  (d : ℝ) - F.wilsonPlaq (plaquetteHolonomy4D V (ℓ.1, ⟨(ν, ℓ.2), hgt⟩))
+               else 0)|)
+      ≤ ∑ _ℓ : Link4D Nc, (500 * a * (δ_V * Real.sqrt δ_V) +
+          a * (64 * η_g * Real.sqrt (2 * δ_V) + 32 * η_g ^ 2)) :=
+        Finset.sum_le_sum fun ℓ _ ↦ hlink_bd ℓ.1 ℓ.2
+    _ = (Fintype.card (Link4D Nc) : ℝ) *
+          (500 * a * (δ_V * Real.sqrt δ_V) +
+            a * (64 * η_g * Real.sqrt (2 * δ_V) + 32 * η_g ^ 2)) := by
+        rw [Finset.sum_const, Finset.card_univ, nsmul_eq_mul]
+    _ ≤ 400 * a * (Fintype.card (Plaquette4D Nc) : ℝ) * (δ_V * Real.sqrt δ_V) +
+          a * (Fintype.card (Link4D Nc) : ℝ) * (64 * η_g * Real.sqrt (2 * δ_V) + 32 * η_g ^ 2) := by
+        suffices hold : (Fintype.card (Link4D Nc) : ℝ) * (500 * a * (δ_V * Real.sqrt δ_V)) ≤
+            400 * a * (Fintype.card (Plaquette4D Nc) : ℝ) * (δ_V * Real.sqrt δ_V) by
+          linarith
         have hcard_l : (Fintype.card (Link4D Nc) : ℝ) = 4 * (Fintype.card (Site4D Nc) : ℝ) := by
           unfold Link4D; rw [Fintype.card_prod, Fintype.card_fin]; push_cast; ring
         have hcard_p : (Fintype.card (Plaquette4D Nc) : ℝ) =

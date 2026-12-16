@@ -1,0 +1,20 @@
+import Aperanton.TwoHalvesOfATwoFormAndAxisReflection4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.TwoHalvesOfATwoForm4D.selfDualSq_nonneg
+#print axioms Aperanton.TwoHalvesOfATwoForm4D.antiSelfDualSq_nonneg
+#print axioms Aperanton.TwoHalvesOfATwoForm4D.selfDualSq_add_antiSelfDualSq
+#print axioms Aperanton.TwoHalvesOfATwoForm4D.selfDualSq_sub_antiSelfDualSq
+#print axioms Aperanton.TwoHalvesOfATwoForm4D.two_pontryagin_abs_le
+#print axioms Aperanton.TwoHalvesOfATwoForm4D.pontryagin_axisReflect
+#print axioms Aperanton.TwoHalvesOfATwoForm4D.sixSq_axisReflect
+#print axioms Aperanton.TwoHalvesOfATwoForm4D.selfDualSq_axisReflect
+#print axioms Aperanton.TwoHalvesOfATwoForm4D.antiSelfDualSq_axisReflect
+#print axioms Aperanton.TwoHalvesOfATwoForm4D.twoHalvesDensity_axisReflect
+#print axioms Aperanton.TwoHalvesOfATwoForm4D.selfDualTestForm_halves
+#print axioms Aperanton.TwoHalvesOfATwoForm4D.twoHalvesDensity_reflection_invariant_iff
+#print axioms Aperanton.TwoHalvesOfATwoForm4D.interpolatingDensity_eq
+#print axioms Aperanton.TwoHalvesOfATwoForm4D.interpolatingDensity_eq_sixSq
+#print axioms Aperanton.TwoHalvesOfATwoForm4D.interpolatingDensity_ge
+#print axioms Aperanton.TwoHalvesOfATwoForm4D.interpolatingDensity_reflection_invariant_iff

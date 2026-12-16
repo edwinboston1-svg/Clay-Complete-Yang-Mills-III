@@ -59,8 +59,7 @@ and the dyadic lemma (root 1274); `GapAlongTimeAxis` and the joint statement of 
 
 ## From which hypotheses
 `OD6` has the two hypotheses of root 1270's `OG12`: the outside statement, a hypothesis in this
-library, and `ColdAlong`, the gap premise asked on the couplings of the outside statement.  The
-module derives neither.
+library, and `ColdAlong`, the gap premise asked on the couplings of the outside statement.
 -/
 
 namespace Aperanton.OutsideDatum

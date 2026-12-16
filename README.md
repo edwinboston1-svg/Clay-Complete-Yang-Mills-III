@@ -1,12 +1,16 @@
 # ClayMasterAssembly4D: the verification folder
 
 Main file: `Aperanton/ClayMasterAssembly4D.lean` (Lean 4.35.0, Mathlib at the revision pinned in
-`lake-manifest.json`). Library commit: `fe7e86127d74fdbe36650097b7064d20dcfd0e49`, 2026-12-15.
+`lake-manifest.json`). Library commit: `c7e30cbd82e885a0e7221cc0450163de875ceb9a`, 2026-12-16.
 The main file is the library's file as of commit `8fe940b75e1997b5697f10452d5dea5f543e1365`.
 
-On GitHub the web page of `Aperanton/` lists the first 1,000 of its 1,126 files and says that 126
-entries were left out of the list. All 1,126 files are in the repository. `INDEX.md` links every
-one of them, the 126 unlisted files first.
+On GitHub the web page of `Aperanton/` lists the first 1,000 of its 1,160 files and says that 160
+entries were left out of the list. All 1,160 files are in the repository. `INDEX.md` links every
+one of them, the 160 unlisted files first.
+
+On GitHub the web page of `Aperanton/` lists the first 1,000 of its 1160 files and says that
+160 entries were left out of the list. All 1160 files are in the repository. `INDEX.md` links every one of
+them, the 160 unlisted files first.
 
 The main file is one module: 45 theorems, 13 definitions and 13 aliases, in 19 pieces. Its header
 lists the pieces in order. The comment above each statement says what the statement is proved
@@ -15,16 +19,19 @@ below).
 
 ## 1. What is in the folder
 
-* `Aperanton/`: 1,126 library modules. 830 are the main module and every library module it
-  imports, down to Mathlib. 296 more are the modules cited beside the main file that it does not
-  import, with their imports; among them are the roots entered after the main file (section 4). `MODULES.tab.txt` lists every module with its root line in the
-  library and its place.
+* `Aperanton/`: 1,160 library modules. 830 are the main module and every library module it
+  imports, down to Mathlib. 330 more are the modules cited beside the main file that it does not
+  import, with their imports; among them are the roots entered after the main file (section 4).
+  `MODULES.tab.txt` lists every module with its root line in the library and its place.
 * `Aperanton.lean`: the root file. It imports the main module, then the cited modules.
 * `lakefile.toml`, `lean-toolchain`, `lake-manifest.json`: the package files of the library.
 * `Probes/`: for each module that has one, the axiom probe `Axioms_<Module>.lean` and its
-  record `Axioms_<Module>.out` (1,140 files).
+  record `Axioms_<Module>.out` (1,206 files).
 * `records/`: the records of the five entries of the main module (the root builds, the probe
   runs, the compiles of the text alone before the entries).
+* `The mass gap of four-dimensional Yang-Mills theory from the Wilson lattice - Edwin Boston III - 2026-12-12.md`:
+  the preprint, as its text stood on 2026-12-16. Each statement it marks **Proven** names the
+  Lean declarations that state it.
 * `MANIFEST.sha256.txt`: every file with its SHA-256, its size and, for a library file, its git
   blob at the library commit above. `SHA256SUMS`: the same digests in the form `sha256sum -c`
   reads.
@@ -37,7 +44,7 @@ files of the library at the commit above.
 1. Install `elan` (the Lean toolchain manager). The file `lean-toolchain` selects Lean 4.35.0.
 2. In this folder: `lake exe cache get` (the compiled files of Mathlib at the pinned revision).
 3. `lake build Aperanton.ClayMasterAssembly4D` compiles the main module and the 829 library
-   modules it imports. `lake build` compiles all 1,126.
+   modules it imports. `lake build` compiles all 1,160.
 4. The axioms: `lake env lean Probes/ClayMasterAssembly4D/Axioms_ClayMasterAssembly4D.lean`.
    Compare the output with `Probes/ClayMasterAssembly4D/Axioms_ClayMasterAssembly4D.out`:
    58 statements; 57 depend on `propext`, `Classical.choice`, `Quot.sound` and one
@@ -70,10 +77,10 @@ above is the build of record.
 
 ## 4. The roots entered after the main file
 
-The library's root file has 1,361 lines at the commit above; the main file is root 1264. The
-97 modules of the roots 1265 to 1361 are in this folder with their imports and their probes.
+The library's root file has 1,394 lines at the commit above; the main file is root 1264. The
+130 modules of the roots 1265 to 1394 are in this folder with their imports and their probes.
 Each probe record `Probes/<Module>/Axioms_<Module>.out` lists the axioms of every statement of
-its module; for the roots 1338 to 1361 every statement depends on `propext`,
+its module; for the roots 1338 to 1394 every statement depends on `propext`,
 `Classical.choice` and `Quot.sound` only.
 
 The roots entered on 2026-12-15:
@@ -103,13 +110,58 @@ The roots entered on 2026-12-15:
 * 1349 to 1355 (`Aperanton.WilsonStepControl`): one blocking step of the stapled weight to
   second order with a cubic bound, and the comparison along a ladder as a sum of signed moment
   sums (`uv_iff_moments`: `UVTwoLoopDyadicStep4D` as an equivalence).
-* 1356 to 1361 (`Aperanton.SignedWilson`): the comparison `D` at the two-loop coupling
-  `T y`. `increment_abs`: `|D(z, m) - D(y, m)| ≤ ((z - y)/y) (2m)⁴ P(d, y)` for
+* 1356 to 1361 (`Aperanton.SignedWilson`): the comparison `D` of a faithful carrier at the
+  two-loop coupling `T y`, with `c` its one-loop slope. `half_drop`: `D(y, 2N) ≤ D(y, N) / 2`
+  for `D(y, N) ≤ 1/80`. `increment_abs`: `|D(z, m) - D(y, m)| ≤ ((z - y)/y) (2m)⁴ P(d, y)` for
   `0 < y ≤ z`. `uniform_window`, `signed_window`: for `y ≥ 4c` and
-  `n⁴ ≤ y / (81920 c P(d, y))`, `|D(T y, 2n) - D(y, 2n)| ≤ 1/160`, and a cold box of side
-  `n` at `y` has signed mean at most `1/80 - D(y, n)`. `failure_contact`: what a failure of
-  the step at a side forces on the slope and the curvature of `D` in the coupling. These
-  statements on the step are for the sides in the stated range.
+  `n⁴ ≤ y / (81920 c P(d, y))`, `|D(T y, 2n) - D(y, 2n)| ≤ 1/160`, and from `D(y, n) ≤ 1/80`
+  the signed mean at rung zero, `D(T y, 2n) - D(y, n)`, is at most `1/80 - D(y, n)`.
+  `uniform_matching`: for `y ≥ 4c` and `D(y, n) ≤ 1/80` the signed mean is at most
+  `areaCost F n - D(y, n) / 2`. `failure_contact`: for `D(y, N) ≤ 1/80`, `0 < h`, `2h < y` and
+  `D(y + h, 2N) > 1/80` there is `x = y + h t` with `-2 < t < 1`, `D(x, 2N) < 1/80`,
+  `h D'(x, 2N) = (2t + 5)/960` and `h² D''(x, 2N) ≥ 1/480`.
+
+The roots entered after those, to 2026-12-16 (1362 to 1394). Each module's header states its
+statements with every hypothesis they take, and the table below lists the modules. The roots
+1389 to 1394 are on the integral over one block of the lattice:
+
+* 1389 `UnitBackgroundAndReferenceCoercivityOfTheBlockHessian4D`: the smooth background of the
+  unit coarse field is the unit field, and the block Hessian at the unit field is bounded below
+  by `min (β / 46208) (a / 32) + c_R / 12` times the square norm.
+* 1390 `CoercivityOfTheBlockHessianAtBackgroundsNearOneInsideTheBlocks4D`: the block Hessian
+  is bounded below by `min (β / 2691840) (a / 192) + c_R / 12` times the square norm at every
+  background whose links inside the blocks are within `δ` of one, `52 δ ≤ 1`, with no
+  condition on the links that leave a block; the same at the smooth background of a coarse
+  field with small Wilson deficit. A field on the non-tree links with plaquettes within `ε` of
+  one and stapled deficits at most `a τ²` is within `20 τ + 3 ε + (27/2) s` of the smooth
+  background; outside the chart set the integrand of the block integral is at most
+  `exp (2 a d |L_c|) · exp (−min (β ε² / 2) (a τ²))`. The chart set around the smooth
+  background lies between two chart sets around the block background, and its complement
+  under the block integrand lies inside the tail `stepStapledNonChartTail`.
+* 1391 `BlockIntegralRankMTailAndLinearTransport4D`: the Gaussian integral over a product of
+  balls with the tail factor `|I| (1 − θ)^(−m/2) exp (−(θ c / 2) r²)`, the determinant-ratio
+  sandwich with that tail, and the two-sided bound of the forms of the block Hessian at a
+  background with every link within `ε` of one.
+* 1392 `VolumeFreeComparisonPerturbationAndBulkCancellation4D`: a common number in the
+  logarithms of the totals of the two boxes cancels from the comparison, with the bounds
+  `768 M / a⁴` and `768 ε / a⁴`; a two-phase pair in which a cold box is not cold after a shift
+  of the setting of order `N⁻⁴`.
+* 1393 `TraceTermsOfTheBlockHessianAtBackgroundsWithEveryLinkNearOne4D`: at a background
+  with every link within `ε` of one, `2 n log (1 − η₀) ≤ log det H_U − log det H_1 ≤
+  2 n log (1 + η₀)` and `|tr (Y^(j+1))| ≤ n (3 η₀)^(j+1)`,
+  `η₀ = sqrt ((384 β + 320000 a) ε² / c₁)`.
+* 1394 `CurvedBlockIntegralFullStepAndLargeGaugeSpectral4D`: the saddle pullback and the
+  determinant-ratio sandwich under a bound `η_g` of the covariant differences of the coarse
+  curvature; the determinant ratio of the smooth background against the block background at
+  every coarse field with small shifts; `det H_{g·U} = det H_U` for every gauge transformation
+  `g`; and, for the weight `W` of the step at the Wilson fine weight,
+  `|log (W(V) / W(1)) − (−β S_W − (1/2) (log det H_V − log det H_1))| ≤ E_g + E_1 −
+  log (1 − δ_tail) + C / I_block(V) + C / I_block(1)`.
+
+Root 1319 (`covSmoothQuarter_stapledPath_reduction_of_gradBound`,
+`covSmoothQuarter_stapledWireDeficit_eighth_le_of_gradBound`) and root 1321
+(`curvedQuadHessMat_quadForm_exists`, `posDef_logDet_and_trace_bounds_of_form_sandwich`) carry
+statements added on 2026-12-15 and 2026-12-16.
 
 | root | module |
 |---|---|
@@ -210,4 +262,37 @@ The roots entered on 2026-12-15:
 | 1359 | `SignedUniform` |
 | 1360 | `SignedDensity` |
 | 1361 | `SignedWindow` |
+| 1362 | `ObstructionsAAndBFrontier4D` |
+| 1363 | `CurlChannelOfTheBoxAndBlockForm4D` |
+| 1364 | `FinalCurrentStateToClayStandard4D` |
+| 1365 | `AssemblyLimitDataOnTheComplexNumbers4D` |
+| 1366 | `ColdBoxesAlongTheOrbitAtEverySize4D` |
+| 1367 | `ColdOrbitOfTheWilsonComparison4D` |
+| 1368 | `TwoWallsToClayStandard4D` |
+| 1369 | `FinishLineUnificationAndReduction4D` |
+| 1370 | `UnifiedColdRouteAtTheWilsonComparison4D` |
+| 1371 | `SectorSplitOfABlockMatrixAndTheGainAtSecondOrder4D` |
+| 1372 | `TwoWallsAtTheWilsonComparison4D` |
+| 1373 | `TwoWallsToClayMillennium4D` |
+| 1374 | `ParamagneticWholeFieldOfALieSubalgebraFrame4D` |
+| 1375 | `TwoWallsToClayMillenniumAtTheWilsonComparison4D` |
+| 1376 | `ComparisonStepFromTheLogarithmsOfTheTwoTotals4D` |
+| 1377 | `AffineNodeDeletionAndRankFourBuildingHecke` |
+| 1378 | `TwoHalvesOfATwoFormAndAxisReflection4D` |
+| 1379 | `BoxFluctuation` |
+| 1380 | `WilsonSixPairs` |
+| 1381 | `FiniteWilsonCost` |
+| 1382 | `OSSupport` |
+| 1383 | `PositiveTimeMillennium4D` |
+| 1384 | `SlopeAtTheBarFromTheSizesOfTheTwoTotalsOffTheDial4D` |
+| 1385 | `TheTwoTotalsNearTheDialAndAFourthPowerGain4D` |
+| 1386 | `WilsonChart` |
+| 1387 | `WilsonCosine` |
+| 1388 | `WilsonDeterminant` |
+| 1389 | `UnitBackgroundAndReferenceCoercivityOfTheBlockHessian4D` |
+| 1390 | `CoercivityOfTheBlockHessianAtBackgroundsNearOneInsideTheBlocks4D` |
+| 1391 | `BlockIntegralRankMTailAndLinearTransport4D` |
+| 1392 | `VolumeFreeComparisonPerturbationAndBulkCancellation4D` |
+| 1393 | `TraceTermsOfTheBlockHessianAtBackgroundsWithEveryLinkNearOne4D` |
+| 1394 | `CurvedBlockIntegralFullStepAndLargeGaugeSpectral4D` |
 

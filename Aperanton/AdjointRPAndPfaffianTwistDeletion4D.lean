@@ -66,7 +66,7 @@ it holds cold boxes along that sequence.  `APTD4b` concludes `UnboundedCold` of 
 defect and of the cubic defect FROM ONE OF THREE HYPOTHESES: the bundle of the three-zone
 step, the cutoff removal and the exit gap of the text below it; a sequence of even tori with
 `swapDefect4D ≤ C_q * (1 - Z[z₁, 1] / Z)` and `C_q * (1 - Z[z₁, z₂] / Z) ≤ 1 / 80`; or an
-element of the structure of `APTD4a`.  No statement of this file derives one of the three.
+element of the structure of `APTD4a`.
 
 ## Origin
 

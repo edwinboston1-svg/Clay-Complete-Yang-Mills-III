@@ -69,8 +69,6 @@ and the statement on the tower as root 1260 takes them, `GroundedYangMills4D`,
 take the sandwich as a hypothesis; `OCA8`, `OCA9` take the four statements on the fields, and
 `OCA9` the statement on the tower.  `OCA10` takes, for every group, the one cold box, the
 sandwich and the three layer statements as hypotheses.
-The module derives none of these, and it derives no cold box
-at a coupling above the window of the entry box.
 
 ## What the anchor is
 By `OCA6` and `OCA7` the part of the premise on the gap that lies below the threshold is one

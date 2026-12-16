@@ -1,0 +1,13 @@
+'Aperanton.VolumeFreeComparisonPerturbationAndBulkCancellation4D.naive_volume_free_cold_perturbation_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VolumeFreeComparisonPerturbationAndBulkCancellation4D.swapDefect_spectral_deriv_identity_and_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VolumeFreeComparisonPerturbationAndBulkCancellation4D.polymer_swapDefect_volume_free_and_perturbation_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VolumeFreeComparisonPerturbationAndBulkCancellation4D.coldSequence_of_iterated_rg_bulk_cancel_and_fixed_base' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -19,16 +19,40 @@ Preregistered in `DOCS/III-UNB-DRESSED-BLOCKED-STEP-AND-TWOLOOP-CROSSOVER-4D-PRE
    representing `2 * Q_tot` from `CSGK4a` (`(F.c_R / 12) * ∑ x² ≤ xᵀ H x` whenever `0 ≤ β, 0 ≤ a`)
    and proves exact full-space Gaussian determinant evaluation plus a free-parameter `θ ∈ (0, 1)`
    Markov ball-truncation two-sided sandwich.
+   `gaussTail_lt_one_iff`, `coordinates_lt_of_gaussTail_lt_one`: for `0 < θ < 1` the tail term
+   `(1 - θ) ^ (-n / 2) * exp (-(θ * c / 2) * r ^ 2)` of that sandwich is below one exactly when
+   `n * (-log (1 - θ)) < θ * c * r ^ 2`; where it is below one, `n < c * r ^ 2`, and
+   `n < c / 1024` at a radius with `32 * r ≤ 1`.
 2. **`CGDE2` (`covSmoothQuarter_normalized_effectiveAction_detRatio_sandwich`):**
    Wires `CSGK4a` + `CGDE1` at `V` and at the trivial reference `V₀ = 1`, cancelling
    `freeLinkPartition G F a ^ |Link4D Nc|`, `haarChartConst H hCl ^ |NonTree|`, and
    `(2 * Real.pi) ^ (N_tot / 2)` identically into the exact zero-`A_bg` normalized 1-step
    effective-action determinant ratio (zero `+(a / 8) * S_W(V)` bare shift).
+   **`CGDE2c` (`covSmoothQuarter_normalized_effectiveAction_detRatio_sandwich_of_coercive`):**
+   the same statement with a coercivity constant `c > 0` of the two matrices `H_V`, `H_1` as a
+   hypothesis in the place of the constant `F.c_R / 12` of `CGDE1b`, and the tail term
+   `(1 - θ) ^ (-N_tot / 2) * exp (-(θ * c / 2) * r_f ^ 2)`.
+   **`haarExpJacobian_log_bound_of_simple`:** for a compact connected simple Lie group with a
+   faithful carrier the hypothesis `hlog_J` of `CGDE2` and `CGDE2c` holds at `r_J = 1 / 10`
+   with one constant (root 480, `log_haarExpJacobian_expansion`).
+   **`curvedQuadHessMat_one_coercive`:** for `β > 0`, `a > 0`, on every torus with
+   `Nf = 2 * Nc`, the matrix `curvedQuadHessMat F hNf (fun _ ↦ 1) β a` at the unit field has
+   `(min (β / 46208) (a / 32) + F.c_R / 12) * ∑ x_k² ≤ xᵀ H x` for every `x`: at the unit field
+   the covariant curl of a plaquette and the mean over the 192 stapled paths are the flat
+   ones, and root 485 (`nonTree_plaq_stapled_quadratic_coercive`) bounds the flat forms on the
+   non-tree links from below.
+   **`curvedQuadHessMat_quadForm_exists`:** for every background, `β ≥ 0`, `a ≥ 0` and every
+   coordinate vector `x` there is a fluctuation field `ξ` on the non-tree links with
+   `∑ ‖ξ i‖² = ∑ x_k²` and
+   `xᵀ H x = β ∑_p ‖covPlaqCurl‖² + a ∑_ℓ ‖covStapledMeanCurl‖² + (c_R / 12) ∑ ‖ξ i‖²`.
 3. **`CGDE3` (`posDef_logDet_oddTaylor_upper_bound`,
    `posDef_logDet_cubic_upper_and_local_trace_floor`):**
    Proves `THEOREM ODD-TAYLOR-LOGDET` unconditionally across the entire SPD cone (zero `r < 1`
    upper bound), instantiates exact `k = 2` (`(1/2) Tr(Y) - (1/4) Tr(Y²) + (1/6) Tr(Y³)`), and
    proves the volume-uniform local `R`-ball subset trace floor `∑_{E_loc} (S Δ S)² ≤ Tr(Y²)`.
+   **`posDef_logDet_and_trace_bounds_of_form_sandwich`:** for symmetric coercive `H₀`, `H` with
+   `lo * xᵀ H₀ x ≤ xᵀ H x ≤ hi * xᵀ H₀ x` (`0 < lo`): `n * log lo ≤ log det H - log det H₀ ≤
+   n * log hi`, and `|Tr(Y ^ (j + 1))| ≤ n * (max (1 - lo) (hi - 1)) ^ (j + 1)` for every `j`.
 4. **`CGDE4` (`posDef_linearTransport_half_thirdOrder_bound`,
    `linearTransport_jensen_freeEnergy_upper_bound`):**
    Proves `THEOREM LINEAR-TRANSPORT-3RD-ORDER` for `M_half = 1 - (1/2) H₀⁻¹ (H - H₀)` with exact
@@ -49,6 +73,13 @@ plaquette deficits with its size conditions, the bound `hlog_J` of the logarithm
 Jacobian of the exponential chart, the size condition `hsmall_tot`), `0 < F.c_R`, `0 < θ < 1`
 and the hypothesis `htail_lt` that the tail term `δ_tail` is below 1; its conclusion compares
 the integral `I_block V` over the set `S_cov_of V` with `I_block V₀` at the unit field `V₀`.
+By `coordinates_lt_of_gaussTail_lt_one`, with the constant `F.c_R / 12` and `32 * r_f ≤ 1` the
+hypothesis `htail_lt` of `CGDE2` asks `N_tot < F.c_R / 12288`. `CGDE2c` takes a constant `c`
+with `c * ∑ x_i² ≤ xᵀ H_V x` and `c * ∑ x_i² ≤ xᵀ H_1 x`; its tail hypothesis asks
+`N_tot * (-log (1 - θ)) < θ * c * r_f ^ 2`. Root 485 (`nonTree_plaq_stapled_quadratic_coercive`)
+holds the lower bound `min (1 / 46208) (a / 32)` of the flat forms on the non-tree links, and
+`curvedQuadHessMat_one_coercive` carries it to the matrix at the unit field with the constant
+`min (β / 46208) (a / 32) + F.c_R / 12`; it takes `0 < β` and `0 < a` and no other hypothesis.
 `CGDE3a`, `CGDE3b` and `CGDE4a` are statements on two real symmetric matrices `H₀`, `H` with
 coercivity constants `c₀`, `c₁`; `CGDE3b` takes a symmetric `S` with `S * S = H₀⁻¹` and any
 finite set `E_loc` of index pairs; `CGDE4a` takes `xᵀ H x < 3 xᵀ H₀ x` for `x ≠ 0`, and for its
@@ -647,6 +678,44 @@ theorem spd_gaussian_full_and_ball_integral_bounds
   refine ⟨hdet_pos, hfull_eq, ?_, hup⟩
   linarith [hadd, hfull_eq, hcompl_bd]
 
+/-- **The tail term of `CGDE1c` (`gaussTail_lt_one_iff`).** For `0 < θ < 1` the tail term
+    `(1 - θ) ^ (-n / 2) * exp (-(θ * c / 2) * r ^ 2)` is below one exactly when
+    `n * (-log (1 - θ)) < θ * c * r ^ 2`. -/
+theorem gaussTail_lt_one_iff {n : ℕ} {θ c r : ℝ} (_hθ0 : 0 < θ) (hθ1 : θ < 1) :
+    (1 - θ) ^ (-(n : ℝ) / 2) * Real.exp (-(θ * c / 2) * r ^ 2) < 1 ↔
+      (n : ℝ) * (-Real.log (1 - θ)) < θ * c * r ^ 2 := by
+  have h1 : 0 < 1 - θ := by linarith
+  have key : ∀ u : ℝ, Real.exp u < 1 ↔ u < 0 := fun u ↦ by
+    constructor
+    · intro h
+      by_contra hu
+      exact absurd h (not_lt.mpr (Real.one_le_exp (not_lt.mp hu)))
+    · intro h
+      calc Real.exp u < Real.exp 0 := Real.exp_lt_exp.mpr h
+        _ = 1 := Real.exp_zero
+  rw [Real.rpow_def_of_pos h1, ← Real.exp_add, key]
+  constructor <;> intro h <;> linarith
+
+/-- **What the tail term asks of the number of coordinates
+    (`coordinates_lt_of_gaussTail_lt_one`).** If the tail term is below one, the number `n` of
+    coordinates is below `c * r ^ 2`; at a radius with `32 * r ≤ 1` it is below `c / 1024`. -/
+theorem coordinates_lt_of_gaussTail_lt_one {n : ℕ} {θ c r : ℝ} (hθ0 : 0 < θ) (hθ1 : θ < 1)
+    (h : (1 - θ) ^ (-(n : ℝ) / 2) * Real.exp (-(θ * c / 2) * r ^ 2) < 1) :
+    (n : ℝ) < c * r ^ 2 ∧ (0 ≤ c → 0 ≤ r → 32 * r ≤ 1 → (n : ℝ) < c / 1024) := by
+  have h1 : 0 < 1 - θ := by linarith
+  have h2 := (gaussTail_lt_one_iff (n := n) (c := c) (r := r) hθ0 hθ1).mp h
+  have h3 : θ ≤ -Real.log (1 - θ) := by
+    have h4 := Real.log_le_sub_one_of_pos h1
+    linarith
+  have h5 : (n : ℝ) * θ ≤ (n : ℝ) * (-Real.log (1 - θ)) :=
+    mul_le_mul_of_nonneg_left h3 (Nat.cast_nonneg n)
+  have h6 : θ * (n : ℝ) < θ * (c * r ^ 2) := by linarith
+  have h7 : (n : ℝ) < c * r ^ 2 := lt_of_mul_lt_mul_left h6 hθ0.le
+  refine ⟨h7, fun hc hr0 hr ↦ ?_⟩
+  have h8 : r ^ 2 ≤ 1 / 1024 := by nlinarith
+  have h9 : c * r ^ 2 ≤ c * (1 / 1024) := mul_le_mul_of_nonneg_left h8 hc
+  linarith
+
 end CGDE1
 
 /-! ## Section 2 (`CGDE2`): Complete Normalized 1-Step Effective-Action Determinant Ratio -/
@@ -1062,6 +1131,479 @@ theorem covSmoothQuarter_normalized_effectiveAction_detRatio_sandwich
     Real.log_mul (Real.exp_pos _).ne' (inv_pos.mpr h1mδ).ne', Real.log_exp,
     Real.log_inv, hlog_rt] at hlog_hi
   refine ⟨hdetV, hdet1, hIV_pos, hI1_pos, abs_le.mpr ⟨by linarith, by linarith⟩⟩
+
+/-- **`CGDE2c` (`covSmoothQuarter_normalized_effectiveAction_detRatio_sandwich_of_coercive`):**
+    the statement of `CGDE2` with a coercivity constant `c > 0` of the two matrices as a
+    hypothesis in the place of the constant `F.c_R / 12` of `CGDE1b`: FROM
+    `c * ∑ x_i² ≤ xᵀ H_V x` and `c * ∑ x_i² ≤ xᵀ H_1 x` for every `x`, and the tail term
+    `δ_tail = (1 - θ) ^ (-N_tot / 2) * exp (-(θ * c / 2) * r_f ^ 2) < 1`, the bound of `CGDE2`
+    holds with that `δ_tail`. With `c = F.c_R / 12` it is `CGDE2`. -/
+theorem covSmoothQuarter_normalized_effectiveAction_detRatio_sandwich_of_coercive
+    (G : Type*) [Group G] [TopologicalSpace G] [IsTopologicalGroup G]
+    [CompactSpace G] [T2Space G] [SecondCountableTopology G]
+    [MeasurableSpace G] [BorelSpace G]
+    {d : ℕ} (F : FaithfulGaugeCarrier G d)
+    {Nc Nf : Fin 4 → ℕ} [∀ μ, NeZero (Nc μ)] [∀ μ, NeZero (Nf μ)]
+    (hNf : ∀ μ : Fin 4, Nf μ = 2 * Nc μ)
+    {β a δ_V r_f r_J C_J θ c : ℝ}
+    (hβ : 0 < β) (ha : 1 ≤ a) (hδ_nn : 0 ≤ δ_V)
+    (hrad : 2 * Real.sqrt (2 * δ_V) < faithfulChartExtRadius F)
+    (hδ_10 : 12 * Real.sqrt (2 * δ_V) ≤ 1 / 10)
+    (hrf_pos : 0 < r_f) (hrf_32 : 32 * r_f ≤ 1)
+    (hrf_chart : r_f ≤ haarChartRadius (faithfulRange F) (isClosed_faithfulRange F))
+    (hrf_J : r_f ≤ r_J) (hrJ_10 : r_J ≤ 1 / 10) (hCJ : 0 ≤ C_J)
+    (hlog_J : ∀ X : lieTangent (faithfulRange F) (isClosed_faithfulRange F),
+      frobNorm X.1 ≤ r_J →
+      |Real.log (haarExpJacobian X) + (F.c_R / 24) * frobNorm X.1 ^ 2| ≤
+        C_J * frobNorm X.1 ^ 4)
+    (hθ0 : 0 < θ) (hθ1 : θ < 1) (hc : 0 < c)
+    {V : Link4D Nc → G}
+    (hV : ∀ p_c : Plaquette4D Nc, (d : ℝ) - F.wilsonPlaq (plaquetteHolonomy4D V p_c) ≤ δ_V)
+    (hcov_const : ∀ (z : Site4D Nc) (α p q : Fin 4), covCurvGrad F V z α p q = 0)
+    (hsmall_tot : 200 * r_f ^ 2 +
+      (48 * δ_V + 30 * r_f * (12 * Real.sqrt (2 * δ_V)) + 12000 * r_f ^ 3) +
+      a * (100 * r_f ^ 2) ^ 2 ≤ 1 / 2)
+    (htail_lt :
+      (1 - θ) ^ (-((Fintype.card (Site4D Nc × CellNonTreeIdx) *
+        lieDimSubgroup (faithfulRange F) (isClosed_faithfulRange F) : ℕ) : ℝ) / 2) *
+        Real.exp (-(θ * c / 2) * r_f ^ 2) < 1)
+    (hco_V : ∀ x : Fin (Fintype.card (Site4D Nc × CellNonTreeIdx) *
+        lieDimSubgroup (faithfulRange F) (isClosed_faithfulRange F)) → ℝ,
+      c * (∑ i, x i ^ 2) ≤ dotProduct x
+        ((curvedQuadHessMat F hNf (extendTreeOne (covSmoothQuarterNonTree F hNf V)) β a).mulVec
+          x))
+    (hco_1 : ∀ x : Fin (Fintype.card (Site4D Nc × CellNonTreeIdx) *
+        lieDimSubgroup (faithfulRange F) (isClosed_faithfulRange F)) → ℝ,
+      c * (∑ i, x i ^ 2) ≤ dotProduct x
+        ((curvedQuadHessMat F hNf
+          (extendTreeOne (covSmoothQuarterNonTree F hNf (fun _ : Link4D Nc ↦ (1 : G)))) β
+            a).mulVec x)) :
+    let H := faithfulRange F
+    let hCl := isClosed_faithfulRange F
+    let m := lieDimSubgroup H hCl
+    let I := Site4D Nc × CellNonTreeIdx
+    let N_tot := Fintype.card I * m
+    let V₀ : Link4D Nc → G := fun _ ↦ 1
+    let U_V := extendTreeOne (covSmoothQuarterNonTree F hNf V)
+    let U_1 := extendTreeOne (covSmoothQuarterNonTree F hNf V₀)
+    let H_V := curvedQuadHessMat F hNf U_V β a
+    let H_1 := curvedQuadHessMat F hNf U_1 β a
+    let S_W : ℝ := ∑ p_c : Plaquette4D Nc, ((d : ℝ) - F.wilsonPlaq (plaquetteHolonomy4D V p_c))
+    let L_free : ℝ := Real.log (freeLinkPartition G F (a / 2) / freeLinkPartition G F a)
+    let r_rem : ℝ := 48 * δ_V + 30 * r_f * (12 * Real.sqrt (2 * δ_V)) + 12000 * r_f ^ 3
+    let ε_link : ℝ := 200 * r_f ^ 2 + r_rem + a * (100 * r_f ^ 2) ^ 2
+    let E_link : ℝ := 2 * ε_link * L_free +
+      a * (r_rem / 2 + 10 * r_f * r_rem + 1000 * r_f ^ 3 + 16000 * r_f ^ 4)
+    let E_wilson : ℝ := β * (192000 * (Fintype.card (Plaquette4D Nc) : ℝ) * δ_V ^ (3 / 2 : ℝ) +
+      2450 * δ_V * (Fintype.card (Link4D Nf) : ℝ) * r_f +
+      240 * (3 * Real.sqrt (2 * δ_V) + r_f) * (Fintype.card (Link4D Nf) : ℝ) * r_f ^ 2)
+    let E_tot_V : ℝ := E_wilson + (Fintype.card (Link4D Nc) : ℝ) * E_link +
+      C_J * (Fintype.card I : ℝ) * r_f ^ 4
+    let r_rem1 : ℝ := 12000 * r_f ^ 3
+    let ε_link1 : ℝ := 200 * r_f ^ 2 + r_rem1 + a * (100 * r_f ^ 2) ^ 2
+    let E_link1 : ℝ := 2 * ε_link1 * L_free +
+      a * (r_rem1 / 2 + 10 * r_f * r_rem1 + 1000 * r_f ^ 3 + 16000 * r_f ^ 4)
+    let E_tot_1 : ℝ := β * (240 * r_f * (Fintype.card (Link4D Nf) : ℝ) * r_f ^ 2) +
+      (Fintype.card (Link4D Nc) : ℝ) * E_link1 + C_J * (Fintype.card I : ℝ) * r_f ^ 4
+    let δ_tail : ℝ :=
+      (1 - θ) ^ (-(N_tot : ℝ) / 2) * Real.exp (-(θ * c / 2) * r_f ^ 2)
+    let S_cov_of : (Link4D Nc → G) → Set (NonTreeLink4D Nc Nf → G) := fun V' ↦
+      { W | ∀ w : NonTreeLink4D Nc Nf,
+        faithfulOnto F ((covSmoothQuarterNonTree F hNf V' w)⁻¹ * W w) ∈ expBall H hCl r_f }
+    let I_block : (Link4D Nc → G) → ℝ := fun V' ↦
+      ∫ W in S_cov_of V',
+        stapledBlockKer G F.wilsonPlaq a (extendTreeOne W) V' *
+          Real.exp (-β * ∑ p : Plaquette4D Nf,
+            ((d : ℝ) - F.wilsonPlaq (plaquetteHolonomy4D (extendTreeOne W) p)))
+        ∂(nonTreeHaar4D G Nc Nf)
+    0 < H_V.det ∧ 0 < H_1.det ∧ 0 < I_block V ∧ 0 < I_block V₀ ∧
+    |-Real.log (I_block V / I_block V₀) -
+        (β * S_W + (1 / 2 : ℝ) * (Real.log H_V.det - Real.log H_1.det))| ≤
+      E_tot_V + E_tot_1 - Real.log (1 - δ_tail) := by
+  intro H hCl m I N_tot V₀ U_V U_1 H_V H_1 S_W L_free r_rem ε_link E_link E_wilson E_tot_V
+    r_rem1 ε_link1 E_link1 E_tot_1 δ_tail S_cov_of I_block
+  have ha_nn : 0 ≤ a := by linarith
+  have hZa_pos : 0 < freeLinkPartition G F a := (freeLinkPartition_pos G F a).1
+  have hZ_pref_pos : 0 < ((freeLinkPartition G F a) ^ (Fintype.card (Link4D Nc)))⁻¹ *
+      (haarChartConst H hCl) ^ (Fintype.card (NonTreeLink4D Nc Nf)) :=
+    mul_pos (inv_pos.mpr (pow_pos hZa_pos _)) (pow_pos (haarChartConst_pos H hCl) _)
+  -- Step 1: Apply `CSGK4a` at `V` and at `V₀ = 1` (with `δ_V = 0`).
+  have hp_V := covSmoothQuarter_normalized_stapledSaddle_pullback G F hNf hβ ha hδ_nn hrad hδ_10
+    hrf_pos hrf_32 hrf_chart hrf_J hrJ_10 hCJ hlog_J hV hcov_const hsmall_tot
+  obtain ⟨hV₀_D, hV₀_cov⟩ := covSmoothQuarter_one_identities_cgde F hNf
+  have hrad0 : 2 * Real.sqrt (2 * (0 : ℝ)) < faithfulChartExtRadius F := by
+    simp only [mul_zero, Real.sqrt_zero]; exact (faithfulChartExtRadius_spec F).1
+  have hsmall0 : 200 * r_f ^ 2 +
+      (48 * (0 : ℝ) + 30 * r_f * (12 * Real.sqrt (2 * (0 : ℝ))) + 12000 * r_f ^ 3) +
+      a * (100 * r_f ^ 2) ^ 2 ≤ 1 / 2 := by
+    have hnn : 0 ≤ 48 * δ_V + 30 * r_f * (12 * Real.sqrt (2 * δ_V)) := by positivity
+    simp only [mul_zero, Real.sqrt_zero, zero_add]; linarith
+  have hp_1 := covSmoothQuarter_normalized_stapledSaddle_pullback G F hNf hβ ha le_rfl hrad0
+    (by norm_num) hrf_pos hrf_32 hrf_chart hrf_J hrJ_10 hCJ hlog_J
+    (fun p_c ↦ (hV₀_D p_c).le) hV₀_cov hsmall0
+  have hSW1 : (∑ p_c : Plaquette4D Nc, ((d : ℝ) - F.wilsonPlaq (plaquetteHolonomy4D V₀ p_c))) = 0 :=
+    Finset.sum_eq_zero fun p_c _ ↦ hV₀_D p_c
+  -- Step 2: Convert BOTH ball Gaussian integrals `I_gauss(U_nt)` via `CGDE1` (`e_meas`).
+  let B_fluct : Set (I → EuclideanSpace ℝ (Fin m)) := { ξ | ∀ i : I, ‖ξ i‖ < r_f }
+  let e_meas : (I → EuclideanSpace ℝ (Fin m)) ≃ᵐ (Fin N_tot → ℝ) :=
+    (euclFlattenEquiv I m).trans
+      (MeasurableEquiv.arrowCongr' (coordIdxEquiv_cgde I m) (MeasurableEquiv.refl ℝ))
+  obtain ⟨he_apply, hmp_e⟩ := measurePreserving_fluctToCoord_cgde I m
+  let B_flat : Set (Fin N_tot → ℝ) := e_meas.symm ⁻¹' B_fluct
+  have hBf_meas : MeasurableSet B_fluct := by
+    have heq : B_fluct = Set.univ.pi (fun _ : I ↦
+      Metric.ball (0 : EuclideanSpace ℝ (Fin m)) r_f) := by
+      ext ξ; simp only [B_fluct, Set.mem_ofPred_eq, Set.mem_univ_pi, Metric.mem_ball,
+        dist_zero_right]
+    rw [heq]; exact MeasurableSet.univ_pi fun _ ↦ Metric.isOpen_ball.measurableSet
+  have hBflat_meas : MeasurableSet B_flat := e_meas.symm.measurable hBf_meas
+  have hBflat_ball : { x : Fin N_tot → ℝ | (∑ k : Fin N_tot, x k ^ 2) < r_f ^ 2 } ⊆ B_flat := by
+    intro x hx
+    change ∀ i : I, ‖e_meas.symm x i‖ < r_f
+    have hsym : e_meas.symm x = coordToFluct_cgde I m x := by
+      apply e_meas.injective
+      rw [e_meas.apply_symm_apply, he_apply, fluctToCoord_coordToFluct_cgde]
+    rw [hsym]; intro i
+    have hi_le : ‖coordToFluct_cgde I m x i‖ ^ 2 ≤ ∑ k : Fin N_tot, x k ^ 2 := by
+      rw [← sum_norm_sq_eq_sum_coord_sq_cgde]
+      exact Finset.single_le_sum (fun j _ ↦ sq_nonneg ‖coordToFluct_cgde I m x j‖)
+        (Finset.mem_univ i)
+    have hsq_lt : ‖coordToFluct_cgde I m x i‖ ^ 2 < r_f ^ 2 := lt_of_le_of_lt hi_le hx
+    nlinarith [norm_nonneg (coordToFluct_cgde I m x i), hrf_pos]
+  have hgauss_eval : ∀ (U_bg : Link4D Nf → G),
+      (∀ x : Fin N_tot → ℝ, c * (∑ i, x i ^ 2) ≤
+        dotProduct x ((curvedQuadHessMat F hNf U_bg β a).mulVec x)) →
+      let H_bg := curvedQuadHessMat F hNf U_bg β a
+      let I_full := (2 * Real.pi) ^ ((N_tot : ℝ) / 2) * (Real.sqrt H_bg.det)⁻¹
+      let Q_bg : (I → EuclideanSpace ℝ (Fin m)) → ℝ := fun ξ ↦
+        let X_e := extendTreeZero (fun w ↦ ξ ((nonTreeCellEquiv hNf).symm w))
+        let X := treeZeroLieEmbed F hNf (fun i ↦ chartToFaithfulLie F (ξ i))
+        (β / 2 : ℝ) * (∑ p : Plaquette4D Nf, frobNorm (covPlaqCurl F U_bg X_e p) ^ 2) +
+        (a / 2 : ℝ) * (∑ ℓ : Link4D Nc, frobNorm (covStapledMeanCurl F U_bg X ℓ).1 ^ 2) +
+        (F.c_R / 24 : ℝ) * (∑ i : I, ‖ξ i‖ ^ 2)
+      0 < H_bg.det ∧
+      (1 - δ_tail) * I_full ≤ (∫ ξ in B_fluct, Real.exp (-Q_bg ξ) ∂volume) ∧
+      (∫ ξ in B_fluct, Real.exp (-Q_bg ξ) ∂volume) ≤ I_full := by
+    intro U_bg hco H_bg I_full Q_bg
+    obtain ⟨hHsymm, hHquad, _⟩ :=
+      curvedQuadHessMat_isSymm_and_quadForm_eq F hNf U_bg hβ.le ha_nn
+    obtain ⟨hdet, _, hlo, hhi⟩ := spd_gaussian_full_and_ball_integral_bounds H_bg hHsymm
+      hc hrf_pos.le hθ0 hθ1 hco hBflat_meas hBflat_ball
+    have hint_eq : (∫ ξ in B_fluct, Real.exp (-Q_bg ξ) ∂volume) =
+        ∫ x in B_flat, Real.exp (-(1 / 2 : ℝ) * dotProduct x (H_bg.mulVec x)) ∂volume := by
+      have hpre : e_meas ⁻¹' B_flat = B_fluct := by
+        ext ξ; simp [B_flat]
+      have hmp_res : MeasurePreserving e_meas (volume.restrict B_fluct) (volume.restrict B_flat)
+        := by
+        rw [← hpre]
+        exact hmp_e.restrict_preimage hBflat_meas
+      have hcomp := hmp_res.integral_comp e_meas.measurableEmbedding
+        (fun x : Fin N_tot → ℝ ↦ Real.exp (-(1 / 2 : ℝ) * dotProduct x (H_bg.mulVec x)))
+      rw [← hcomp]
+      refine MeasureTheory.integral_congr_ae (Eventually.of_forall fun ξ ↦ ?_)
+      have hξ : e_meas ξ = fluctToCoord_cgde I m ξ := he_apply ξ
+      have hq : (1 / 2 : ℝ) * dotProduct (fluctToCoord_cgde I m ξ)
+          (H_bg.mulVec (fluctToCoord_cgde I m ξ)) = Q_bg ξ := hHquad ξ
+      change Real.exp (-Q_bg ξ) =
+        Real.exp (-(1 / 2 : ℝ) * dotProduct (e_meas ξ) (H_bg.mulVec (e_meas ξ)))
+      rw [hξ, ← hq]
+      congr 1
+      ring
+    rw [hint_eq]
+    exact ⟨hdet, hlo, hhi⟩
+  obtain ⟨hdetV, hGV_lo, hGV_hi⟩ := hgauss_eval U_V hco_V
+  obtain ⟨hdet1, hG1_lo, hG1_hi⟩ := hgauss_eval U_1 hco_1
+  -- Step 3: Cancel `Z_pref` and `(2 * π) ^ (N_tot / 2)` in `I_block V / I_block V₀`!
+  have h1mδ : 0 < 1 - δ_tail := by linarith
+  have hpi_pos : 0 < (2 * Real.pi) ^ ((N_tot : ℝ) / 2) := Real.rpow_pos_of_pos (by positivity) _
+  have hIF_V_pos : 0 < (2 * Real.pi) ^ ((N_tot : ℝ) / 2) * (Real.sqrt H_V.det)⁻¹ :=
+    mul_pos hpi_pos (inv_pos.mpr (Real.sqrt_pos.mpr hdetV))
+  have hIF_1_pos : 0 < (2 * Real.pi) ^ ((N_tot : ℝ) / 2) * (Real.sqrt H_1.det)⁻¹ :=
+    mul_pos hpi_pos (inv_pos.mpr (Real.sqrt_pos.mpr hdet1))
+  have hIV_lo : ((freeLinkPartition G F a) ^ (Fintype.card (Link4D Nc)))⁻¹ *
+      (haarChartConst H hCl) ^ (Fintype.card (NonTreeLink4D Nc Nf)) *
+      Real.exp (-β * S_W - E_tot_V) *
+      ((1 - δ_tail) * ((2 * Real.pi) ^ ((N_tot : ℝ) / 2) * (Real.sqrt H_V.det)⁻¹)) ≤
+      I_block V :=
+    (mul_le_mul_of_nonneg_left hGV_lo (mul_nonneg hZ_pref_pos.le (Real.exp_pos _).le)).trans hp_V.1
+  have hIV_hi : I_block V ≤ ((freeLinkPartition G F a) ^ (Fintype.card (Link4D Nc)))⁻¹ *
+      (haarChartConst H hCl) ^ (Fintype.card (NonTreeLink4D Nc Nf)) *
+      Real.exp (-β * S_W + E_tot_V) *
+      ((2 * Real.pi) ^ ((N_tot : ℝ) / 2) * (Real.sqrt H_V.det)⁻¹) :=
+    hp_V.2.trans (mul_le_mul_of_nonneg_left hGV_hi (mul_nonneg hZ_pref_pos.le (Real.exp_pos _).le))
+  have hE1_eq : (β * (192000 * (Fintype.card (Plaquette4D Nc) : ℝ) * (0 : ℝ) ^ (3 / 2 : ℝ) +
+      2450 * (0 : ℝ) * (Fintype.card (Link4D Nf) : ℝ) * r_f +
+      240 * (3 * Real.sqrt (2 * (0 : ℝ)) + r_f) * (Fintype.card (Link4D Nf) : ℝ) * r_f ^ 2) +
+      (Fintype.card (Link4D Nc) : ℝ) *
+        (2 * (200 * r_f ^ 2 +
+            (48 * (0 : ℝ) + 30 * r_f * (12 * Real.sqrt (2 * (0 : ℝ))) + 12000 * r_f ^ 3) +
+            a * (100 * r_f ^ 2) ^ 2) * L_free +
+          a * ((48 * (0 : ℝ) + 30 * r_f * (12 * Real.sqrt (2 * (0 : ℝ))) + 12000 * r_f ^ 3) / 2 +
+            10 * r_f * (48 * (0 : ℝ) + 30 * r_f * (12 * Real.sqrt (2 * (0 : ℝ))) +
+              12000 * r_f ^ 3) + 1000 * r_f ^ 3 + 16000 * r_f ^ 4)) +
+      C_J * (Fintype.card I : ℝ) * r_f ^ 4) = E_tot_1 := by
+    dsimp only [E_tot_1, E_link1, ε_link1, r_rem1]
+    simp only [Real.zero_rpow (by norm_num : (3 / 2 : ℝ) ≠ 0), mul_zero, zero_mul,
+      Real.sqrt_zero, zero_add]
+  have hI1_lo : ((freeLinkPartition G F a) ^ (Fintype.card (Link4D Nc)))⁻¹ *
+      (haarChartConst H hCl) ^ (Fintype.card (NonTreeLink4D Nc Nf)) *
+      Real.exp (-E_tot_1) *
+      ((1 - δ_tail) * ((2 * Real.pi) ^ ((N_tot : ℝ) / 2) * (Real.sqrt H_1.det)⁻¹)) ≤
+      I_block V₀ := by
+    have h1 := hp_1.1
+    rw [hSW1, mul_zero, zero_sub, hE1_eq] at h1
+    exact (mul_le_mul_of_nonneg_left hG1_lo (mul_nonneg hZ_pref_pos.le (Real.exp_pos _).le)).trans
+      h1
+  have hI1_hi : I_block V₀ ≤ ((freeLinkPartition G F a) ^ (Fintype.card (Link4D Nc)))⁻¹ *
+      (haarChartConst H hCl) ^ (Fintype.card (NonTreeLink4D Nc Nf)) *
+      Real.exp E_tot_1 *
+      ((2 * Real.pi) ^ ((N_tot : ℝ) / 2) * (Real.sqrt H_1.det)⁻¹) := by
+    have h2 := hp_1.2
+    rw [hSW1, mul_zero, zero_add, hE1_eq] at h2
+    exact h2.trans (mul_le_mul_of_nonneg_left hG1_hi (mul_nonneg hZ_pref_pos.le (Real.exp_pos
+      _).le))
+  have hIV_pos : 0 < I_block V :=
+    lt_of_lt_of_le (mul_pos (mul_pos hZ_pref_pos (Real.exp_pos _)) (mul_pos h1mδ hIF_V_pos)) hIV_lo
+  have hI1_pos : 0 < I_block V₀ :=
+    lt_of_lt_of_le (mul_pos (mul_pos hZ_pref_pos (Real.exp_pos _)) (mul_pos h1mδ hIF_1_pos)) hI1_lo
+  -- Compute exact cancelled lower/upper ratios for `I_block V / I_block V₀`.
+  have hrat_lo : Real.exp (-β * S_W - E_tot_V - E_tot_1) * (1 - δ_tail) *
+      ((Real.sqrt H_V.det)⁻¹ / (Real.sqrt H_1.det)⁻¹) ≤ I_block V / I_block V₀ := by
+    have hch_ne : haarChartConst H hCl ≠ 0 := (haarChartConst_pos H hCl).ne'
+    have hstep := div_le_div₀ hIV_pos.le hIV_lo hI1_pos hI1_hi
+    refine (le_of_eq ?_).trans hstep
+    have hz_ne : (((freeLinkPartition G F a) ^ (Fintype.card (Link4D Nc)))⁻¹ *
+        (haarChartConst H hCl) ^ (Fintype.card (NonTreeLink4D Nc Nf))) ≠ 0 := hZ_pref_pos.ne'
+    have hpi_ne : (2 * Real.pi) ^ ((N_tot : ℝ) / 2) ≠ 0 := hpi_pos.ne'
+    have hrtV_ne : Real.sqrt H_V.det ≠ 0 := (Real.sqrt_pos.mpr hdetV).ne'
+    have hrt1_ne : Real.sqrt H_1.det ≠ 0 := (Real.sqrt_pos.mpr hdet1).ne'
+    rw [show -β * S_W - E_tot_V - E_tot_1 = (-β * S_W - E_tot_V) + (-E_tot_1) by ring,
+      Real.exp_add, Real.exp_neg]
+    field_simp [hz_ne, hch_ne, hpi_ne, hrtV_ne, hrt1_ne, (Real.exp_pos E_tot_1).ne']
+  have hrat_hi : I_block V / I_block V₀ ≤
+      Real.exp (-β * S_W + E_tot_V + E_tot_1) * (1 - δ_tail)⁻¹ *
+        ((Real.sqrt H_V.det)⁻¹ / (Real.sqrt H_1.det)⁻¹) := by
+    have hden_pos : 0 < ((freeLinkPartition G F a) ^ (Fintype.card (Link4D Nc)))⁻¹ *
+        (haarChartConst H hCl) ^ (Fintype.card (NonTreeLink4D Nc Nf)) *
+        Real.exp (-E_tot_1) *
+        ((1 - δ_tail) * ((2 * Real.pi) ^ ((N_tot : ℝ) / 2) * (Real.sqrt H_1.det)⁻¹)) :=
+      mul_pos (mul_pos hZ_pref_pos (Real.exp_pos _)) (mul_pos h1mδ hIF_1_pos)
+    have hch_ne : haarChartConst H hCl ≠ 0 := (haarChartConst_pos H hCl).ne'
+    have hstep := div_le_div₀ (hIV_pos.le.trans hIV_hi) hIV_hi hden_pos hI1_lo
+    refine hstep.trans (le_of_eq ?_)
+    have hz_ne : (((freeLinkPartition G F a) ^ (Fintype.card (Link4D Nc)))⁻¹ *
+        (haarChartConst H hCl) ^ (Fintype.card (NonTreeLink4D Nc Nf))) ≠ 0 := hZ_pref_pos.ne'
+    have hpi_ne : (2 * Real.pi) ^ ((N_tot : ℝ) / 2) ≠ 0 := hpi_pos.ne'
+    have hrtV_ne : Real.sqrt H_V.det ≠ 0 := (Real.sqrt_pos.mpr hdetV).ne'
+    have hrt1_ne : Real.sqrt H_1.det ≠ 0 := (Real.sqrt_pos.mpr hdet1).ne'
+    rw [show -β * S_W + E_tot_V + E_tot_1 = (-β * S_W + E_tot_V) - (-E_tot_1) by ring,
+      Real.exp_sub]
+    field_simp [hz_ne, hch_ne, hpi_ne, hrtV_ne, hrt1_ne, h1mδ.ne', (Real.exp_pos (-E_tot_1)).ne']
+  have hlog_rt : Real.log ((Real.sqrt H_V.det)⁻¹ / (Real.sqrt H_1.det)⁻¹) =
+      -(1 / 2 : ℝ) * (Real.log H_V.det - Real.log H_1.det) := by
+    rw [Real.log_div (inv_ne_zero (Real.sqrt_pos.mpr hdetV).ne')
+        (inv_ne_zero (Real.sqrt_pos.mpr hdet1).ne'),
+      Real.log_inv, Real.log_inv, Real.log_sqrt hdetV.le, Real.log_sqrt hdet1.le]
+    ring
+  have hlog_lo := Real.log_le_log
+    (mul_pos (mul_pos (Real.exp_pos _) h1mδ)
+      (div_pos (inv_pos.mpr (Real.sqrt_pos.mpr hdetV)) (inv_pos.mpr (Real.sqrt_pos.mpr hdet1))))
+    hrat_lo
+  rw [Real.log_mul (mul_pos (Real.exp_pos _) h1mδ).ne'
+      (div_pos (inv_pos.mpr (Real.sqrt_pos.mpr hdetV))
+        (inv_pos.mpr (Real.sqrt_pos.mpr hdet1))).ne',
+    Real.log_mul (Real.exp_pos _).ne' h1mδ.ne', Real.log_exp, hlog_rt] at hlog_lo
+  have hlog_hi := Real.log_le_log (div_pos hIV_pos hI1_pos) hrat_hi
+  rw [Real.log_mul (mul_pos (Real.exp_pos _) (inv_pos.mpr h1mδ)).ne'
+      (div_pos (inv_pos.mpr (Real.sqrt_pos.mpr hdetV))
+        (inv_pos.mpr (Real.sqrt_pos.mpr hdet1))).ne',
+    Real.log_mul (Real.exp_pos _).ne' (inv_pos.mpr h1mδ).ne', Real.log_exp,
+    Real.log_inv, hlog_rt] at hlog_hi
+  refine ⟨hdetV, hdet1, hIV_pos, hI1_pos, abs_le.mpr ⟨by linarith, by linarith⟩⟩
+
+
+/-- **The bound of the Jacobian for a simple group (`haarExpJacobian_log_bound_of_simple`).**
+    For a compact connected simple Lie group with a faithful carrier, the hypothesis `hlog_J`
+    of `CGDE2` and `CGDE2c` holds at `r_J = 1 / 10` with one constant `C_J > 0`: it is
+    `log_haarExpJacobian_expansion` of root 480, read at the carrier
+    `FaithfulGaugeCarrier.ofSimpleLieGroup L hfaith`, whose range is the carrier range of `L`
+    and whose constant `c_R` is `killingRatio L`. -/
+theorem haarExpJacobian_log_bound_of_simple
+    {G : Type*} [Group G] [TopologicalSpace G] [IsTopologicalGroup G]
+    [CompactSpace G] [T2Space G] [SecondCountableTopology G]
+    [MeasurableSpace G] [BorelSpace G]
+    (L : IsCompactConnectedSimpleLieGroup G)
+    (hfaith : Function.Injective L.carrier.rep.ρ) :
+    ∃ C_J : ℝ, 0 < C_J ∧
+      ∀ X : lieTangent (faithfulRange (FaithfulGaugeCarrier.ofSimpleLieGroup L hfaith))
+          (isClosed_faithfulRange (FaithfulGaugeCarrier.ofSimpleLieGroup L hfaith)),
+        frobNorm X.1 ≤ 1 / 10 →
+        |Real.log (haarExpJacobian X) +
+            ((FaithfulGaugeCarrier.ofSimpleLieGroup L hfaith).c_R / 24) * frobNorm X.1 ^ 2| ≤
+          C_J * frobNorm X.1 ^ 4 := by
+  obtain ⟨C, hC, h⟩ := log_haarExpJacobian_expansion L
+  exact ⟨C, hC, h⟩
+
+/-! ### The matrix at the unit field is coercive with a constant that grows with the couplings -/
+
+/-- The transport of a tangent vector by the unit element is the vector. -/
+private lemma faithfulAdjointConj_one_cgde {G : Type*} [Group G] [TopologicalSpace G] {d : ℕ}
+    (F : FaithfulGaugeCarrier G d) (Y : F.lieAlg) : faithfulAdjointConj F 1 Y = Y := by
+  apply Subtype.ext
+  simp [faithfulAdjointConj, F.rep.ρ_one]
+
+/-- At the unit field the covariant curl of a plaquette is the image, under the chart of the
+    tangent space, of the flat curl of the chart coordinates. -/
+private lemma covPlaqCurl_one_cgde {G : Type*} [Group G] [TopologicalSpace G] [CompactSpace G]
+    {d : ℕ} (F : FaithfulGaugeCarrier G d) {N : Fin 4 → ℕ}
+    (X : Link4D N →
+      EuclideanSpace ℝ (Fin (lieDimSubgroup (faithfulRange F) (isClosed_faithfulRange F))))
+    (p : Plaquette4D N) :
+    covPlaqCurl F (fun _ ↦ (1 : G)) X p =
+      (chartToLie (faithfulRange F) (isClosed_faithfulRange F) (linPlaqCurl X p)).1 := by
+  unfold covPlaqCurl linPlaqCurl
+  simp only [mul_one, inv_one, F.rep.ρ_one, Matrix.one_mul, map_add, map_sub,
+    Submodule.coe_add, Submodule.coe_sub]
+
+/-- At the unit field the transported sum along a stapled path is the flat sum along the path. -/
+private lemma covStapledPathCurl_one_cgde {G : Type*} [Group G] [TopologicalSpace G]
+    [CompactSpace G] {d : ℕ} (F : FaithfulGaugeCarrier G d) {Nf Nc : Fin 4 → ℕ}
+    (X : Link4D Nf → F.lieAlg) (ℓ : Link4D Nc) (η : Fin 4 → Bool) (σ : Equiv.Perm (Fin 4)) :
+    covStapledPathCurl F (fun _ ↦ (1 : G)) X ℓ η σ = linStapledPath X ℓ η σ := by
+  unfold covStapledPathCurl stapledPathSteps linStapledPath linFwdTrans linLongTwoStep linCondStep
+  cases h0 : η (σ 0) <;> cases h1 : η (σ 1) <;> cases h2 : η (σ 2) <;> cases h3 : η (σ 3) <;>
+    simp [signedStepsTransportList, faithfulAdjointConj_one_cgde] <;> abel
+
+/-- At the unit field the mean over the 192 stapled paths is the flat mean. -/
+private lemma covStapledMeanCurl_one_cgde {G : Type*} [Group G] [TopologicalSpace G]
+    [CompactSpace G] {d : ℕ} (F : FaithfulGaugeCarrier G d) {Nf Nc : Fin 4 → ℕ}
+    (X : Link4D Nf → F.lieAlg) (ℓ : Link4D Nc) :
+    covStapledMeanCurl F (fun _ ↦ (1 : G)) X ℓ = linStapledAvg X ℓ := by
+  unfold covStapledMeanCurl linStapledAvg
+  simp only [covStapledPathCurl_one_cgde]
+
+/-- The flat mean over the stapled paths commutes with a linear map. -/
+private lemma linStapledAvg_map_cgde {E E' : Type*} [AddCommGroup E] [Module ℝ E]
+    [AddCommGroup E'] [Module ℝ E'] (T : E →ₗ[ℝ] E') {Nf Nc : Fin 4 → ℕ}
+    (A : Link4D Nf → E) (ℓ : Link4D Nc) :
+    linStapledAvg (fun e ↦ T (A e)) ℓ = T (linStapledAvg A ℓ) := by
+  unfold linStapledAvg linStapledPath linFwdTrans linLongTwoStep linCondStep
+  simp only [map_smul, map_sum, map_add, map_sub]
+  congr 1
+  refine Finset.sum_congr rfl fun η _ ↦ Finset.sum_congr rfl fun σ _ ↦ ?_
+  cases η (σ 0) <;> cases η (σ 1) <;> cases η (σ 2) <;> cases η (σ 3) <;> simp
+
+/-- The chart of the tangent space into the Lie algebra of a faithful carrier, as a linear map. -/
+private noncomputable def chartFaithfulLM_cgde {G : Type*} [Group G] [TopologicalSpace G]
+    [CompactSpace G] [T2Space G] {d : ℕ} (F : FaithfulGaugeCarrier G d) :
+    EuclideanSpace ℝ (Fin (lieDimSubgroup (faithfulRange F) (isClosed_faithfulRange F)))
+      →ₗ[ℝ] F.lieAlg where
+  toFun := chartToFaithfulLie F
+  map_add' x y := by
+    apply Subtype.ext
+    simp [chartToFaithfulLie]
+  map_smul' c x := by
+    apply Subtype.ext
+    simp [chartToFaithfulLie]
+
+/-- **The matrix at the unit field is coercive (`curvedQuadHessMat_one_coercive`).** For
+    `β > 0`, `a > 0` and every vector `x` of chart coordinates of the non-tree links,
+    `(min (β / 46208) (a / 32) + F.c_R / 12) * ∑ x_k² ≤ xᵀ H_1 x`, with `H_1` the matrix
+    `curvedQuadHessMat` at the unit field. At the unit field the covariant curl and the mean
+    over the stapled paths are the flat ones, and root 485
+    (`nonTree_plaq_stapled_quadratic_coercive`) bounds the flat forms on the non-tree links of
+    every torus from below. -/
+theorem curvedQuadHessMat_one_coercive
+    {G : Type*} [Group G] [TopologicalSpace G] [CompactSpace G] [T2Space G]
+    {d : ℕ} (F : FaithfulGaugeCarrier G d)
+    {Nc Nf : Fin 4 → ℕ} [∀ μ, NeZero (Nc μ)] [∀ μ, NeZero (Nf μ)]
+    (hNf : ∀ μ : Fin 4, Nf μ = 2 * Nc μ) {β a : ℝ} (hβ : 0 < β) (ha : 0 < a)
+    (x : Fin (Fintype.card (Site4D Nc × CellNonTreeIdx) *
+      lieDimSubgroup (faithfulRange F) (isClosed_faithfulRange F)) → ℝ) :
+    (min (β / 46208) (a / 32) + F.c_R / 12) * (∑ k, x k ^ 2) ≤
+      dotProduct x ((curvedQuadHessMat F hNf (fun _ ↦ (1 : G)) β a).mulVec x) := by
+  obtain ⟨_, hquad, _⟩ :=
+    curvedQuadHessMat_isSymm_and_quadForm_eq F hNf (fun _ ↦ (1 : G)) hβ.le ha.le
+  have hq := hquad (coordToFluct_cgde (Site4D Nc × CellNonTreeIdx)
+    (lieDimSubgroup (faithfulRange F) (isClosed_faithfulRange F)) x)
+  dsimp only at hq
+  rw [fluctToCoord_coordToFluct_cgde] at hq
+  set ξ := coordToFluct_cgde (Site4D Nc × CellNonTreeIdx)
+    (lieDimSubgroup (faithfulRange F) (isClosed_faithfulRange F)) x with hξ
+  set X_e : Link4D Nf →
+      EuclideanSpace ℝ (Fin (lieDimSubgroup (faithfulRange F) (isClosed_faithfulRange F))) :=
+    extendTreeZero (fun w ↦ ξ ((nonTreeCellEquiv hNf).symm w)) with hXe
+  have hXT : treeZeroLieEmbed F hNf (fun i ↦ chartToFaithfulLie F (ξ i)) =
+      fun e ↦ chartFaithfulLM_cgde F (X_e e) := by
+    funext e
+    rw [hXe]
+    unfold treeZeroLieEmbed extendTreeZero
+    split_ifs with he
+    · exact (map_zero (chartFaithfulLM_cgde F)).symm
+    · rfl
+  have hc : ∀ p : Plaquette4D Nf,
+      frobNorm (covPlaqCurl F (fun _ ↦ (1 : G)) X_e p) = ‖linPlaqCurl X_e p‖ := fun p ↦ by
+    rw [covPlaqCurl_one_cgde, frobNorm_chartToLie]
+  have hs : ∀ ℓ : Link4D Nc,
+      frobNorm (covStapledMeanCurl F (fun _ ↦ (1 : G))
+        (treeZeroLieEmbed F hNf (fun i ↦ chartToFaithfulLie F (ξ i))) ℓ).1 =
+        ‖linStapledAvg X_e ℓ‖ := fun ℓ ↦ by
+    rw [covStapledMeanCurl_one_cgde, hXT, linStapledAvg_map_cgde]
+    exact frobNorm_chartToLie _ _ _
+  simp only [hc, hs] at hq
+  have hOL := nonTree_plaq_stapled_quadratic_coercive hNf (a := a / β) (div_pos ha hβ)
+    (fun w ↦ ξ ((nonTreeCellEquiv hNf).symm w))
+  rw [← hXe] at hOL
+  have hsumW : (∑ w : NonTreeLink4D Nc Nf, ‖ξ ((nonTreeCellEquiv hNf).symm w)‖ ^ 2) =
+      ∑ i : Site4D Nc × CellNonTreeIdx, ‖ξ i‖ ^ 2 :=
+    Equiv.sum_comp (nonTreeCellEquiv hNf).symm (fun i ↦ ‖ξ i‖ ^ 2)
+  have hsumξ : (∑ i : Site4D Nc × CellNonTreeIdx, ‖ξ i‖ ^ 2) = ∑ k, x k ^ 2 :=
+    sum_norm_sq_eq_sum_coord_sq_cgde _ _ x
+  rw [hsumW, hsumξ] at hOL
+  rw [hsumξ] at hq
+  have hconst : β * nonTreeCoercivityConst (a / β) = min (β / 46208) (a / 32) := by
+    unfold nonTreeCoercivityConst
+    rw [mul_min_of_nonneg _ _ hβ.le]
+    congr 1
+    · ring
+    · field_simp
+  have hmul := mul_le_mul_of_nonneg_left hOL hβ.le
+  have hab : β * (a / β) = a := mul_div_cancel₀ a hβ.ne'
+  rw [← mul_assoc, hconst, mul_add, ← mul_assoc, hab] at hmul
+  linarith
+
+/-- **The quadratic form of the block Hessian in the fluctuation fields
+    (`curvedQuadHessMat_quadForm_exists`).** For every background `U_nt`, `β ≥ 0`, `a ≥ 0` and
+    every coordinate vector `x` there is a fluctuation field `ξ` on the non-tree links of the
+    cells with `∑ ‖ξ i‖² = ∑ x_k²` and
+    `xᵀ H x = β ∑_p ‖covPlaqCurl‖² + a ∑_ℓ ‖covStapledMeanCurl‖² + (c_R / 12) ∑ ‖ξ i‖²`,
+    the two sums taken at the extension of `ξ` by zero on the tree links. -/
+theorem curvedQuadHessMat_quadForm_exists
+    {G : Type*} [Group G] [TopologicalSpace G] [CompactSpace G] [T2Space G]
+    {d : ℕ} (F : FaithfulGaugeCarrier G d)
+    {Nc Nf : Fin 4 → ℕ} [∀ μ, NeZero (Nc μ)] [∀ μ, NeZero (Nf μ)]
+    (hNf : ∀ μ : Fin 4, Nf μ = 2 * Nc μ)
+    (U_nt : Link4D Nf → G) {β a : ℝ} (hβ : 0 ≤ β) (ha : 0 ≤ a)
+    (x : Fin (Fintype.card (Site4D Nc × CellNonTreeIdx) *
+      lieDimSubgroup (faithfulRange F) (isClosed_faithfulRange F)) → ℝ) :
+    ∃ ξ : Site4D Nc × CellNonTreeIdx →
+        EuclideanSpace ℝ (Fin (lieDimSubgroup (faithfulRange F) (isClosed_faithfulRange F))),
+      (∑ i, ‖ξ i‖ ^ 2) = ∑ k, x k ^ 2 ∧
+      dotProduct x ((curvedQuadHessMat F hNf U_nt β a).mulVec x) =
+        β * (∑ p : Plaquette4D Nf, frobNorm (covPlaqCurl F U_nt
+          (extendTreeZero (fun w ↦ ξ ((nonTreeCellEquiv hNf).symm w))) p) ^ 2) +
+        a * (∑ ℓ : Link4D Nc, frobNorm (covStapledMeanCurl F U_nt
+          (treeZeroLieEmbed F hNf (fun i ↦ chartToFaithfulLie F (ξ i))) ℓ).1 ^ 2) +
+        F.c_R / 12 * (∑ i, ‖ξ i‖ ^ 2) := by
+  obtain ⟨_, hquad, _⟩ := curvedQuadHessMat_isSymm_and_quadForm_eq F hNf U_nt hβ ha
+  have hq := hquad (coordToFluct_cgde (Site4D Nc × CellNonTreeIdx)
+    (lieDimSubgroup (faithfulRange F) (isClosed_faithfulRange F)) x)
+  dsimp only at hq
+  rw [fluctToCoord_coordToFluct_cgde] at hq
+  refine ⟨coordToFluct_cgde (Site4D Nc × CellNonTreeIdx)
+    (lieDimSubgroup (faithfulRange F) (isClosed_faithfulRange F)) x,
+    sum_norm_sq_eq_sum_coord_sq_cgde _ _ x, ?_⟩
+  linarith
 
 end CGDE2
 
@@ -1516,6 +2058,84 @@ theorem posDef_logDet_cubic_upper_and_local_trace_floor
     exact Finset.sum_le_sum_of_subset_of_nonneg (Finset.subset_univ E_loc)
       fun p _ _ ↦ sq_nonneg (W p.1 p.2)
   exact ⟨hodd, hloc_le, by linarith⟩
+
+/-- **The determinant ratio and the traces under a two-sided bound of the forms.** For real
+    symmetric coercive matrices `H₀`, `H` with `lo * xᵀ H₀ x ≤ xᵀ H x ≤ hi * xᵀ H₀ x` for every
+    `x` (`0 < lo`), and `Y := H₀⁻¹ * (H - H₀)`:
+    `n * log lo ≤ log H.det - log H₀.det ≤ n * log hi`, and for every `j`,
+    `|(Y ^ (j + 1)).trace| ≤ n * (max (1 - lo) (hi - 1)) ^ (j + 1)`. -/
+theorem posDef_logDet_and_trace_bounds_of_form_sandwich
+    {n : ℕ} (H₀ H : Matrix (Fin n) (Fin n) ℝ)
+    (hH₀_symm : H₀.IsSymm) (hH_symm : H.IsSymm)
+    {c₀ c₁ : ℝ} (hc₀ : 0 < c₀) (hc₁ : 0 < c₁)
+    (hH₀_co : ∀ x : Fin n → ℝ, c₀ * (∑ i : Fin n, x i ^ 2) ≤ dotProduct x (H₀.mulVec x))
+    (hH_co : ∀ x : Fin n → ℝ, c₁ * (∑ i : Fin n, x i ^ 2) ≤ dotProduct x (H.mulVec x))
+    {lo hi : ℝ} (hlo : 0 < lo)
+    (hform_lo : ∀ x : Fin n → ℝ,
+      lo * dotProduct x (H₀.mulVec x) ≤ dotProduct x (H.mulVec x))
+    (hform_hi : ∀ x : Fin n → ℝ,
+      dotProduct x (H.mulVec x) ≤ hi * dotProduct x (H₀.mulVec x)) :
+    let Y : Matrix (Fin n) (Fin n) ℝ := H₀⁻¹ * (H - H₀)
+    (n : ℝ) * Real.log lo ≤ Real.log H.det - Real.log H₀.det ∧
+    Real.log H.det - Real.log H₀.det ≤ (n : ℝ) * Real.log hi ∧
+    ∀ j : ℕ, |(Y ^ (j + 1)).trace| ≤ (n : ℝ) * (max (1 - lo) (hi - 1)) ^ (j + 1) := by
+  intro Y
+  obtain ⟨S, Q, lam, hH₀_det, hH_det, _, hSS, hSAS, hSdet, hQtQ, hQQt, hMspec, hlam_pos,
+    hM_ev_quad⟩ := spd_congruent_spectral_cgde H₀ H hH₀_symm hH_symm hc₀ hc₁ hH₀_co hH_co
+  have hlam_lo : ∀ i : Fin n, lo ≤ lam i := fun i ↦ by
+    have h := hform_lo (S.mulVec (Q.mulVec (Pi.single i 1)))
+    rw [(hM_ev_quad i).2, mul_one, ← (hM_ev_quad i).1] at h
+    exact h
+  have hlam_hi : ∀ i : Fin n, lam i ≤ hi := fun i ↦ by
+    have h := hform_hi (S.mulVec (Q.mulVec (Pi.single i 1)))
+    rw [(hM_ev_quad i).2, mul_one, ← (hM_ev_quad i).1] at h
+    exact h
+  let M : Matrix (Fin n) (Fin n) ℝ := S * H * S
+  have hM_det : M.det = H.det / H₀.det := by
+    dsimp only [M]
+    rw [Matrix.det_mul, Matrix.det_mul, show S.det * H.det * S.det = S.det ^ 2 * H.det by ring,
+      hSdet, inv_mul_eq_div]
+  have hM_det_prod : M.det = ∏ i : Fin n, lam i := by
+    change (S * H * S).det = _
+    rw [hMspec, Matrix.det_mul, Matrix.det_mul, Matrix.det_diagonal]
+    have hQdet : Q.det * Qᵀ.det = 1 := by
+      rw [← Matrix.det_mul, hQQt, Matrix.det_one]
+    calc Q.det * (∏ i : Fin n, lam i) * Qᵀ.det
+        = (Q.det * Qᵀ.det) * (∏ i : Fin n, lam i) := by ring
+      _ = ∏ i : Fin n, lam i := by rw [hQdet, one_mul]
+  have hlog_eq : Real.log H.det - Real.log H₀.det = ∑ i : Fin n, Real.log (lam i) := by
+    rw [← Real.log_div hH_det.ne' hH₀_det.ne', ← hM_det, hM_det_prod]
+    exact Real.log_prod fun i _ ↦ (hlam_pos i).ne'
+  have hM1_spec : S * (H - H₀) * S = Q * Matrix.diagonal (fun i ↦ lam i - 1) * Qᵀ := by
+    have h1 : S * (H - H₀) * S = M - 1 := by
+      dsimp only [M]; rw [Matrix.mul_sub, Matrix.sub_mul, hSAS]
+    rw [h1]; change S * H * S - 1 = _; rw [hMspec, ← hQQt]
+    have hd : Matrix.diagonal lam - 1 = Matrix.diagonal (fun i ↦ lam i - 1) := by
+      rw [← Matrix.diagonal_one, ← Matrix.diagonal_sub]
+    calc Q * Matrix.diagonal lam * Qᵀ - Q * Qᵀ
+        = Q * (Matrix.diagonal lam - 1) * Qᵀ := by
+            rw [Matrix.mul_sub, Matrix.sub_mul, Matrix.mul_one]
+      _ = _ := by rw [hd]
+  have htr_pow : ∀ j : ℕ, (Y ^ (j + 1)).trace = ∑ i : Fin n, (lam i - 1) ^ (j + 1) := fun j ↦ by
+    dsimp only [Y]; rw [← hSS, trace_congruent_pow_eq_cgde S (H - H₀) j, hM1_spec]
+    exact trace_orth_diag_pow_cgde Q hQtQ (fun i ↦ lam i - 1) j
+  have hcard : ∀ c : ℝ, (∑ _i : Fin n, c) = (n : ℝ) * c := fun c ↦ by
+    simp only [Finset.sum_const, Finset.card_univ, Fintype.card_fin, nsmul_eq_mul]
+  refine ⟨?_, ?_, fun j ↦ ?_⟩
+  · rw [hlog_eq, ← hcard]
+    exact Finset.sum_le_sum fun i _ ↦ Real.log_le_log hlo (hlam_lo i)
+  · rw [hlog_eq, ← hcard]
+    exact Finset.sum_le_sum fun i _ ↦ Real.log_le_log (hlam_pos i) (hlam_hi i)
+  · rw [htr_pow j, ← hcard]
+    refine (Finset.abs_sum_le_sum_abs _ _).trans (Finset.sum_le_sum fun i _ ↦ ?_)
+    rw [abs_pow]
+    refine pow_le_pow_left₀ (abs_nonneg _) (abs_le.mpr ⟨?_, ?_⟩) _
+    · have h1 := le_max_left (1 - lo) (hi - 1)
+      have h2 := hlam_lo i
+      linarith
+    · have h1 := le_max_right (1 - lo) (hi - 1)
+      have h2 := hlam_hi i
+      linarith
 
 end CGDE3
 

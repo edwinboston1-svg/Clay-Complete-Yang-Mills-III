@@ -1,0 +1,25 @@
+'Aperanton.BlockIntegralRankMTailAndLinearTransport4D.det_sub_rankM_proj_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockIntegralRankMTailAndLinearTransport4D.spd_gaussian_product_ball_tail_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockIntegralRankMTailAndLinearTransport4D.covSmoothQuarter_normalized_effectiveAction_detRatio_rankMTail_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockIntegralRankMTailAndLinearTransport4D.covSmoothQuarter_rankMTail_sandwich_of_simple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockIntegralRankMTailAndLinearTransport4D.curvedQuadHessMat_smallLink_spectral_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockIntegralRankMTailAndLinearTransport4D.curvedQuadHessMat_smallLink_linearTransport_detRatio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockIntegralRankMTailAndLinearTransport4D.fullBlockIntegral_log_ratio_of_smallChart_and_complement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockIntegralRankMTailAndLinearTransport4D.fullBlockIntegral_complement_ratio_of_action_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

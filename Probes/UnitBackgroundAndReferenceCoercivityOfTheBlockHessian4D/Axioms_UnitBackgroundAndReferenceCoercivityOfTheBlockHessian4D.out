@@ -1,0 +1,21 @@
+'Aperanton.UnitBackgroundAndReferenceCoercivityOfTheBlockHessian4D.coarseCurvVec_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnitBackgroundAndReferenceCoercivityOfTheBlockHessian4D.covSmoothQuarterConfig_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnitBackgroundAndReferenceCoercivityOfTheBlockHessian4D.intraBlockTreeGauge_one' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.UnitBackgroundAndReferenceCoercivityOfTheBlockHessian4D.covSmoothQuarterNonTree_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnitBackgroundAndReferenceCoercivityOfTheBlockHessian4D.extendTreeOne_covSmoothQuarterNonTree_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnitBackgroundAndReferenceCoercivityOfTheBlockHessian4D.curvedQuadHessMat_reference_coercive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnitBackgroundAndReferenceCoercivityOfTheBlockHessian4D.hco_one_of_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

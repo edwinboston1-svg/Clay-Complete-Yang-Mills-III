@@ -19,7 +19,8 @@ Namespace `Aperanton.SignedWilson`. `capacity F y = y / (81920 c perSite d y)`.
 * `signed_window`: if moreover `D y n ≤ 1/80`, then for every stiffness sequence
   `meanMatching F.wilsonPlaq aSeq (T y) y n 0 ≤ 1/80 - D y n`. The signed mean on the left is
   `D (T y) (2 n) - D y n` (`swapDefect4D_oneStep_sub_eq_meanMatching`).
-Every statement on the step is for sides with `n⁴ ≤ capacity F y`.
+* `cold_step_on_window`: for `y ≥ 4 c`, `n⁴ ≤ capacity F y` and `D y n ≤ 1/80`:
+  `D (T y) (2 n) ≤ 1/80`. The box of the doubled side is cold at the two-loop coupling.
 -/
 
 set_option linter.mathlibStandardSet false
@@ -124,6 +125,14 @@ theorem signed_window (y : ℝ) (hy : 4 * faithfulOneLoopSlope F ≤ y)
   rw [← swapDefect4D_oneStep_sub_eq_meanMatching hs aSeq
     (by linarith : 0 ≤ carrierTwoLoopStep F y) (by linarith : 0 ≤ y) n 0,
     Nat.zero_add, pow_one, pow_zero, one_mul]
+  linarith [half_drop F y n hc, (abs_le.mp (uniform_window F y hy n hn)).2]
+
+/-- For `y ≥ 4 c` and a side `n` with `n⁴ ≤ capacity F y`: if the box of the side `n` is cold at
+    `y`, the box of the side `2 n` is cold at the two-loop coupling `T y`. -/
+theorem cold_step_on_window (y : ℝ) (hy : 4 * faithfulOneLoopSlope F ≤ y)
+    (n : ℕ) [NeZero n] (hn : (n:ℝ)^4 ≤ capacity F y)
+    (hc : swapDefect4D G F.wilsonPlaq y n ≤ 1/80) :
+    swapDefect4D G F.wilsonPlaq (carrierTwoLoopStep F y) (2*n) ≤ 1/80 := by
   linarith [half_drop F y n hc, (abs_le.mp (uniform_window F y hy n hn)).2]
 
 end

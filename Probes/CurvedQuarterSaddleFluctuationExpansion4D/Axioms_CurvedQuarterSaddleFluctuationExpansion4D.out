@@ -19,6 +19,12 @@
 'Aperanton.CurvedQuarterSaddleFluctuationExpansion4D.covSmoothQuarter_stapledWireDeficit_eighth_le' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
+'Aperanton.CurvedQuarterSaddleFluctuationExpansion4D.covSmoothQuarter_stapledPath_reduction_of_gradBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedQuarterSaddleFluctuationExpansion4D.covSmoothQuarter_stapledWireDeficit_eighth_le_of_gradBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
 'Aperanton.CurvedQuarterSaddleFluctuationExpansion4D.covSmoothQuarter_shiftedBall_pullback_and_action_envelope' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]

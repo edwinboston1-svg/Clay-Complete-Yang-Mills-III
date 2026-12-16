@@ -1,0 +1,55 @@
+'Aperanton.ColdBoxesAlongTheOrbitAtEverySize4D.twoLoopOrbit_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdBoxesAlongTheOrbitAtEverySize4D.twoLoopOrbit_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdBoxesAlongTheOrbitAtEverySize4D.twoLoopOrbit_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdBoxesAlongTheOrbitAtEverySize4D.twoLoopOrbit_ge_linear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdBoxesAlongTheOrbitAtEverySize4D.twoLoopOrbit_strictMono_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdBoxesAlongTheOrbitAtEverySize4D.twoLoopOrbit_tendsto_atTop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdBoxesAlongTheOrbitAtEverySize4D.continuousOn_twoLoopStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdBoxesAlongTheOrbitAtEverySize4D.continuousOn_twoLoopOrbit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdBoxesAlongTheOrbitAtEverySize4D.existsColdOrbit_iff_finite_horizons' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdBoxesAlongTheOrbitAtEverySize4D.twoLoopOrbit_uniform_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdBoxesAlongTheOrbitAtEverySize4D.existsColdOrbit_of_width_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdBoxesAlongTheOrbitAtEverySize4D.coldOrbit_or_uniform_failed_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdBoxesAlongTheOrbitAtEverySize4D.twoLoopOrbit_explicit_schedule' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdBoxesAlongTheOrbitAtEverySize4D.twoLoop_physical_length_converges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdBoxesAlongTheOrbitAtEverySize4D.doubly_exp_coldness_along_orbit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdBoxesAlongTheOrbitAtEverySize4D.unboundedCold_of_coldAlongTheOrbit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdBoxesAlongTheOrbitAtEverySize4D.existsColdOrbit_asymptotically_free_model' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdBoxesAlongTheOrbitAtEverySize4D.not_coldAlongTheOrbit_of_terminal_hot_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0
