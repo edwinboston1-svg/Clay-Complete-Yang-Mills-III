@@ -3642,7 +3642,8 @@ on every torus with even sides, for every faithful carrier, `ε₀ > 0`, `K ≥ 
 K^k · ⟨ 1[ every plaquette of S has deficit ≥ ε₀ ] ⟩_β   ≤   exp(−(ε₀ / 48) β k) .
 ```
 
-The fine tori of the block step have even sides.
+The fine tori of the block step have even sides. Section 6.2 sums this estimate over all
+sets of a fixed size in all balls of a growing radius on the two tori of the comparison.
 
 *(j) The tail of the Gaussian outside a product of balls, the sandwich with that tail, and the
 block Hessian at a background with every link near one.*
@@ -4174,18 +4175,21 @@ it presses the logarithm down.
 ## 6. The step of two loops and the weight between two slices
 
 Section 4 followed the settings that have a cold box wherever they lie. This section follows
-one schedule of settings fixed in advance, the orbit of an explicit step, against the ladder of
-doubled sides. It says what the step and its orbit are (6.1), what a cold orbit gives, that a
-step which loses a bounded total power still gives a cold orbit, what cold boxes beyond every
-bound give once each cold box passes its coldness to the doubled side near the step, how long
-the boxes of an orbit and of every sequence that follows the step are, and which five hypotheses
-each give a cold chain (6.2),
-that orbits which are cold to within a margin on every finite stretch of the ladder give one
-cold orbit (6.3), what the first failed doubling of an orbit forces (6.4), that neighbouring
-orbits keep at least half of their distance at every rung (6.5), and what that buys: a test by
-lengths (6.6). It then turns to one torus. The comparison of a doubled side is read from one
-weight between two opposite slices (6.7). Three tests of that weight each give a cold box
-(6.8), and a pair of reference slices gives the first of them (6.9). The tests are asked along
+one schedule fixed in advance, the orbit of the two-loop step, against the ladder of doubled
+sides (6.1). Section 6.2 gives five routes to a cold chain and shows how to allow a bounded
+total loss of power along the orbit. It relates the lengths of the boxes to the errors in
+the steps. It also gives two equivalent finite costs for the Wilson cold route, one on the
+full measure and one on fields with a bound on the number of rough plaquettes in every ball.
+
+An orbit cold to within a vanishing margin on each finite stretch gives a cold orbit when
+the seeds lie in a common compact set (6.3). A failed doubling forces a slope and a curvature
+at one intermediate setting. At sufficiently late failures both responses persist under the
+restriction of 6.2 (6.4). Neighbouring orbits keep at least half their initial distance
+(6.5), which gives a test by lengths (6.6).
+
+The comparison of a doubled side can also be read from one weight between two opposite
+slices of a single torus (6.7). Three tests of that weight each give a cold box (6.8),
+and a pair of reference slices gives the first of them (6.9). The tests are asked along
 the orbit only, one doubling at a time (6.10). Five hypotheses, each sufficient alone, give a
 cold sequence, and with the four statements on the fields a grounded theory with its gap (6.11).
 A control on two states shows which properties of a weight a cold box at a growing side is not
@@ -4645,6 +4649,120 @@ has `Σ_{j < n} charge F M y j ≤ B` (`boundedStarts`, `finiteCost`): the seque
 on `n`, coldness is relaxed to `1/60`, and hot overshoots are controlled only by their
 `L²` sum.
 
+*The comparison restricted by the number of rough plaquettes.*
+
+The cost above uses the whole Wilson integral. We give an equivalent cost in which one
+counts rough plaquettes in balls. A field can have rough plaquettes in many different parts
+of the torus. What matters is how many of them lie together in any one ball. The radius of
+the ball will grow with the setting, and the bound on the number will stay fixed.
+
+Fix a faithful carrier `F` of dimension `d` and a number `ε > 0`. Call a plaquette `p` rough
+at the field `U` when its Wilson deficit `d − F.wilsonPlaq(holonomy(U,p))` is at least `ε`.
+Use the periodic maximum distance on the sites. Write `E(r,k)` for the event that every
+closed ball of radius `r` contains fewer than `k` rough plaquettes, counted at their base
+sites. Two rough plaquettes in different planes at one site count twice. Write `u` for the
+Wilson probability of the complement.
+
+**Proven** (`sparse_iff`, `witness_count`, `escape_le`). On a torus of `V` sites with all
+four sides even, at `β ≥ slrpPeierlsBetaMin d ε 1`,
+
+    u ≤ V · (6(2r + 1)⁴)^k · exp(−ε β k / 48).
+
+Indeed, failure of the count gives a centre and a set of exactly `k` different rough
+plaquettes based in its ball. Conversely any such set violates the count. There are at most
+`(2r + 1)⁴` sites in each ball, including when the ball wraps round the torus, and six choices
+of plane at each site. The number of sets at one centre is at most the `k`-th power of the
+number of available plaquettes. Sum the estimate of 5.13 for a prescribed set, with `K = 1`,
+over these sets and over all `V` centres. Overlaps between balls and between sets require
+no independence.
+
+**Proven** (`local_count_paid`, `cap_spec`, `volume_paid`, `escape_dyadic`, `bound_summable`).
+Fix `M ≥ 1`, `s > 0` and `q > 0`. For the sides `Nⱼ = 2^j · M` put
+
+    r(β)  = ⌊ exp(ε β / 384) ⌋,
+    k     = ⌈ 96 (4 log 2 + q) / (ε s) ⌉,
+    δⱼ    = (2M)⁴ · 486^k · exp(−q j).
+
+For `j ≥ 1` both the half box and the full box of side parameter `Nⱼ` have even sides and
+at most `(2Nⱼ)⁴` sites. On each, `u ≤ δⱼ` whenever `β ≥ s j` and `β` is at or above the
+Peierls threshold. To see the choice of constants, put `v = exp(ε β / 384) ≥ 1`. Then
+`2r + 1 ≤ 3v` and `6(2r + 1)⁴ ≤ 486 exp(ε β / 96)`. The count inside one ball thus uses
+half the exponent in the probability estimate. The other half gives
+
+    (2Nⱼ)⁴ · 486^k · exp(−ε β k / 96)
+      ≤ (2M)⁴ · 486^k · exp((4 log 2 − ε s k / 96) j) ≤ δⱼ.
+
+The series of the `δⱼ` converges. In particular, from one rung on, both the threshold on
+`β` and `δⱼ ≤ 1/2` hold throughout the range `β ≥ s j`.
+
+**Proven** (`partition_eq`, `log_sparseZ`, `swap_approx`, `eventually_swap`). Write `Zₛ` for
+the integral of the Wilson weight over `E(r(β),k)` with the original product Haar measure.
+Write `Aₛ` for twice the logarithm of `Zₛ` on the half box less the logarithm of `Zₛ` on the
+full box. On each box `Zₛ = (1 − u) Z`. Thus for `δⱼ ≤ 1/2` under the preceding bounds,
+
+    Zₛ > 0,       0 ≤ log Z − log Zₛ = −log(1 − u) ≤ u/(1 − u) ≤ 2δⱼ.
+
+Call the two logarithmic losses `l_h` and `l_f`. The signed loss `2l_h − l_f` lies between
+`−2δⱼ` and `4δⱼ`. Consequently, uniformly for `β ≥ s j` from one rung on,
+
+    | A(β; Nⱼ) − Aₛ(β; Nⱼ) | ≤ 4δⱼ.
+
+*The signed integral along the tilt.*
+
+**Proven** (`integral_slope`, `integrated_error`, `orbit_cost`). Let `b` and `β` be the
+coarse and fine settings, `a` the strength of the staple, and `S(t)` the signed mean
+`tiltSlope` at side `N`. This is twice the tilted mean of the remainder on the half box
+less its tilted mean on the full box. For `b, β ≥ 0` and `N ≥ 1`,
+
+    ∫₀¹ S(t) dt = A(β; 2N) − A(b; N).
+
+The derivative of the tilted comparison is `S`. The variance formula of 6.11 gives the
+continuity of `S`. At tilt zero the comparison is the coarse one, and at tilt one integration
+of the staple kernel gives the fine one. The fundamental theorem of calculus gives the
+identity. Apply the preceding bound at both ends. For all sufficiently large `j`, every real
+`a`, `b ≥ s j` and `β ≥ s(j + 1)`, with `N = Nⱼ`,
+
+    | ∫₀¹ S(t) dt − (Aₛ(β; Nⱼ₊₁) − Aₛ(b; Nⱼ)) | ≤ 4δⱼ₊₁ + 4δⱼ.
+
+On the exact orbit `yⱼ = Tʲ(x₀)` from any `x₀ > 0`, take `s = c₁ log 2`, `b = yⱼ` and
+`β = yⱼ₊₁`. The lower bound of 6.1 applies at each end. The absolute differences in this
+display have finite sum even when the strength of the staple changes at every rung.
+
+*The finite costs on the restricted fields.*
+
+**Proven** (`path_bounds`, `uniform_tail`, `wall_iff_sparseStarts`). Fix any `ε, q > 0` and
+now choose `s = c₁ log 2 / 2` in the count above. Wilson's `Wall1WeakCouplingColdRoute4D`
+holds if and only if there exist `M ≥ 1` and finite bounds `Y,B` such that, for every `n`,
+some path `y₀,…,yₙ` satisfies `y₀ ≤ Y`, `yⱼ ≥ c₁` for `0 ≤ j ≤ n` and
+
+    Σ_{j < n} ( | yⱼ₊₁ − T(yⱼ) | + ( max(0, Aₛ(yⱼ; 2^j · M) − 1/70) )² ) ≤ B.
+
+One pair of bounds serves every horizon. The path may change with the horizon. The cost
+uses Lean's real logarithm, with its value zero at zero. The comparison of the two costs
+below uses only a tail on which both restricted integrals are positive.
+
+Put `a₁ = c₁ log 2` and `a₂ = (51/121)c₁² log 2`. A bound `B` on the sum of the absolute
+step errors gives, at every rung of the path,
+
+    j a₁ − B ≤ yⱼ ≤ Y + j(a₁ + a₂/c₁) + B.
+
+Indeed the increment before the error is `a₁ + a₂/yⱼ`, between `a₁` and `a₁ + a₂/c₁`.
+For `j a₁/2 ≥ B` the lower estimate gives `yⱼ ≥ s j`. Choose a single rung `R` so that
+from `R` on this inequality holds, the comparison bound applies and `4δⱼ ≤ 1/560`.
+
+In the forward direction take the cold chain with summable step errors supplied by the cold
+route. Use their sum for `B` in the preceding estimate. The chain has `A ≤ 1/80` at each
+rung. Hence `Aₛ ≤ 1/80 + 1/560 = 1/70` from `R` on. Only finitely many squared excesses
+contribute, and adding them to the error sum bounds every finite cost.
+
+Conversely, take the path for horizon `R + n` and read its last `n` steps from the new base
+side `2^R · M`. The upper estimate bounds its starting setting `y_R` independently of `n`.
+At every one of these steps `A ≤ Aₛ + 1/560` and `1/70 + 1/560 ≤ 1/60`. Thus the positive
+excess of `A` over `1/60` is at most that of `Aₛ` over `1/70`. The step errors are unchanged.
+The cost of the unrestricted path is at most `B`. Apply `wall_iff_boundedStarts` at the new
+base side. This transfer precedes the compactness argument, so the changing boundary of
+`E(r(β),k)` requires no continuity argument.
+
 A cold sequence is what the statements on the fields take from the dial.
 
 **Proven** (`groundedGap_of_coldSequence_and_reduced_forms`). Let `(G, L)` be a compact
@@ -4761,6 +4879,76 @@ at `t = −2`, where the comparison is not negative; at most zero at `t = 0`, wh
 box reads at most a half of the bar; and above zero at `t = 1`. Its least value on
 `−2 ≤ t ≤ 1` is therefore taken inside, at a point where the difference is at most zero, its
 slope is zero and its curvature is at least zero (`contact`).
+
+*The two responses at one setting after the restriction of 6.2.*
+
+The point just found depends on the full comparison. To keep that point while restricting
+the fields, we estimate the two moments on the same event, uniformly over the interval of
+settings in which the point may lie.
+
+**Proven** (`mean_bound`, `moments`). Fix one box and one setting. Write `⟨·⟩ₛ` for the
+Wilson integral on `E(r(β),k)` divided by `Zₛ` and `⟨·⟩` for the full Wilson expectation.
+If `u ≤ δ ≤ 1/2` and a continuous real observable `X` has `|X| ≤ H`, then
+
+    | ⟨X⟩ − ⟨X⟩ₛ | ≤ 2Hδ,
+    | Var(X) − Varₛ(X) | ≤ 6H²δ.
+
+Indeed `|⟨X⟩ₛ| ≤ H`. On the retained event the contribution to the full mean is
+`(1 − u)⟨X⟩ₛ`. The absolute contribution of the complement is at most `Hu`. These two
+terms give the first bound. Applying it to `X²` costs `2H²δ`. The difference of the
+squares of the means costs at most `2Hδ · 2H`, giving the second bound.
+
+On each box take `X` to be the sum of the Wilson characters of all its plaquettes.
+Let `Pₛ` be twice its conditional mean on the half box less its conditional mean on the
+full box. Define `Kₛ` by the same subtraction of conditional variances. These quantities
+are evaluated at the given setting with the same event as `Aₛ`. The derivatives below
+act on the full comparison. No derivative of the indicator of a ball event is used.
+
+**Proven** (`action_moments`, `response_summable`, `simultaneous_response`). In the
+count of 6.2 use `q′ = q + 8 log 2` in place of `q`, with `ε, s, q > 0`. For `Nⱼ = 2^j · M`
+and the corresponding `k` and `δⱼ`, put
+
+    Hⱼ = (1 + 6(2M)⁴ d) · 2^(4j),        eⱼ = 18 Hⱼ² δⱼ.
+
+Then `Σⱼ eⱼ < ∞`. From one rung on, simultaneously for every `β ≥ s j`,
+
+    | A(β; Nⱼ)  − Aₛ(β; Nⱼ) | ≤ eⱼ,
+    | A′(β; Nⱼ) − Pₛ(β; Nⱼ) | ≤ eⱼ,
+    | A″(β; Nⱼ) − Kₛ(β; Nⱼ) | ≤ eⱼ.
+
+The first two setting derivatives of a log partition function are the mean and variance of
+`X`. There are six plaquettes per site and the absolute character is at most `d`, so
+`|X| ≤ Hⱼ` on either box. The coefficients of the two boxes have absolute values `2` and
+`1`. Thus the variance estimate costs at most `3 · 6 Hⱼ² δⱼ`, which also covers the mean
+estimate and the logarithmic loss of 6.2. The factor `2^(8j)` in `Hⱼ²` cancels
+`exp(−8 j log 2)` in `δⱼ`, leaving a constant times `exp(−q j)`.
+
+**Proven** (`step_upper`, `sparse_contact`). Take `y ≥ s j` and `N = 2^j · M` with
+`A(y; N) ≤ 1/80` and `A(T(y); 2N) > 1/80`. Set `h = T(y) − y`. For this doubling use the
+preceding response bounds with base side `2M` and speed `s/2`, and denote their errors by
+`eⱼ`. At every sufficiently large such rung, there is one `−2 < t < 1` for which
+`x = y + h t > 0`, `A(x; 2N) < 1/80` and
+
+    Aₛ(x; 2N) ≤ (t + 2)(t + 3)/960 + eⱼ,
+    | h Pₛ(x; 2N) − (2t + 5)/960 | ≤ 2 c₁ eⱼ,
+    1/480 ≤ h² Kₛ(x; 2N) + (2 c₁)² eⱼ.
+
+For `y ≥ 4c₁` the two-loop formula gives `0 < h ≤ 2c₁` and `2h < y`. Hence for
+`s j/2 ≥ 4c₁` every setting of the contact interval is at least `s j/2`. Apply the three
+estimates at the point of `failure_contact` on the doubled box, multiplying the last two
+errors by `h` and `h²` respectively.
+
+**Proven** (`orbit_obstruction`). From each seed `x₀ > 0` take `y = Tʲ(x₀)` and
+`s = c₁ log 2`. Fix any `M ≥ 1` and `ε, q > 0`. At every sufficiently late doubling that
+passes from a cold box to a box above the bar, the same point satisfies
+
+    A(x; 2N) < 1/80,       Aₛ(x; 2N) < 1/70,
+    h Pₛ(x; 2N) > 1/1920,  h² Kₛ(x; 2N) > 1/960.
+
+Indeed `(t + 2)(t + 3)/960 ≤ 1/80` and `(2t + 5)/960 > 1/960` throughout the open
+interval. The three errors eventually fall below `1/560`, `1/1920` and `1/960` respectively.
+Thus both positive responses required by a failed doubling persist together on the fields
+that satisfy the count in every ball.
 
 The comparison of one box is continuous in the setting, at a rate that its volume fixes. On the
 sides that are small against the setting this gives the doubling at the next setting of the
@@ -5284,6 +5472,16 @@ box of the doubled side is cold at the next setting `T(y)` of the orbit; such a 
 / (7864320 · c₁)`, and along every orbit the sides of the doubling ladder satisfy the condition
 at finitely many rungs (6.4).
 
+The estimate on a prescribed set of rough plaquettes in 5.13 also controls all balls at
+once. With the radius and the fixed count of 6.2, restriction to the fields obeying that
+count changes the signed integral along the tilt by an absolutely summable sequence on
+every two-loop orbit. A bound independent of the horizon on the restricted finite costs
+is equivalent to the Wilson cold route (6.2). At every sufficiently late failed step, twice
+the conditional mean on the half box less that on the full box exceeds `1/(1920 h)`, and
+the corresponding difference of conditional variances exceeds `1/(960 h²)`. Both
+inequalities hold for the plaquette sum at the same intermediate setting `x` on the
+doubled side, where the full comparison is strictly below the bar (6.4).
+
 *For every compact connected simple Lie group whose carrier is injective, with no hypothesis.*
 Orbits that are cold to within `1/(n + 1)` on the first `n` rungs, from seeds in one compact set,
 give one orbit that is cold at every rung (6.3). On a compact set of seeds in the entrance,
@@ -5326,7 +5524,9 @@ one of them reads tells anything of what the other reads; and that is what a col
 
 ### 6.14 Where each name stands
 
-| Names | Module of `LEAN/aperanton/Aperanton/` |
+The declarations in `SparseWilson4D` belong to the namespace `Aperanton.SparseWilson`.
+
+| Names | Module of `Aperanton/` in the verification folder |
 |---|---|
 | `FaithfulGaugeCarrier`, `hKilling_prop`, `FaithfulGaugeCarrier.ofSimpleLieGroup` | `CompactSimpleGaugeData4D` |
 | `faithfulOneLoopSlope`, `faithfulTwoLoopBetaSchedule` | `GroundedYangMillsSimplyConnected4D` |
@@ -5353,6 +5553,15 @@ one of them reads tells anything of what the other reads; and that is what a col
 | `cells`, `perSite` | `SignedArea` |
 | `capacity`, `increment_abs`, `capacity_unbounded`, `uniform_window`, `cold_step_on_window` | `SignedWindow` |
 | `charge`, `charge_nn`, `finiteCost`, `wall_iff`, `boundedStarts`, `wall_iff_boundedStarts` | `FiniteWilsonCost` |
+| `localPlaqs`, `witnesses`, `witness_size`, `witness_count`, `sparse`, `sparse_iff`, `rough_meas`, `sparse_meas`, `escape`, `escape_nonneg`, `escape_le` | `SparseWilson4D` |
+| `radius`, `local_count_paid`, `bound`, `bound_nn`, `bound_summable`, `cap`, `cap_spec`, `volume_paid`, `escape_dyadic`, `sparseZ`, `partition_eq`, `log_sparseZ` | `SparseWilson4D` |
+| `comparison`, `swap_approx`, `grows`, `eventually_swap` | `SparseWilson4D` |
+| `integral_slope`, `integrated_error`, `orbit_cost` | `SparseWilson4D` |
+| `speed`, `speed_pos`, `path_bounds`, `sparseCharge`, `sparseStarts`, `uniform_tail`, `wall_iff_sparseStarts` | `SparseWilson4D` |
+| `sparseMean`, `mean_bound`, `sparseVar`, `moments` | `SparseWilson4D` |
+| `actionScale`, `scale_one`, `rate`, `responseBound`, `response_summable`, `slope`, `curvature`, `action_moments`, `signed_le`, `simultaneous_response` | `SparseWilson4D` |
+| `step_upper`, `sparse_contact` | `SparseWilson4D` |
+| `orbit_obstruction` | `SparseWilson4D` |
 | `ReducedFormsAtScheduleOnLargeTori`, `groundedGap_of_one_cold_twoLoop_schedule_and_reduced_forms`, `reducedFormsAtSchedule_of_along`, `ReducedFormsAtScheduleOnLargeTori.mono`, `simple_groundedGap_of_oneSided_matching_and_reduced_forms`, `sun_groundedGap_of_oneSided_matching_and_reduced_forms` | `FinishLineOnEveryReducedFormAtOnceWithTheEntryBoxFromDecimation4D` |
 | `groundedTheory_of_one_cold_box_and_sandwich` | `OneColdBoxAboveTheThresholdIsTheAnchorOfTheTarget4D` |
 | `hasDerivAt_tiltSlope_eq_two_expVar_sub_expVar`, `stapledStep_and_reverse_of_bulkCancelled_tiltCurvature`, `compactWindowColdTiltFreeLanding_of_bulkCancelled_slack90`, `lastColdOf_double_twoLoop_sandwich_of_endpoint_defects`, `simplyConnected_twoStage_endpoint_unboundedCold_hasymp_and_clayComplete4D`, `casimir_mismatch_refutes_twoLoop_invSq_steps_and_uvColdTiltSandwich` | `BulkCancelledTiltCurvatureAndEndpointTwoStageWeld4D` |

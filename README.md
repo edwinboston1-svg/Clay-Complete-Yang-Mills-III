@@ -4,13 +4,12 @@ Main file: `Aperanton/ClayMasterAssembly4D.lean` (Lean 4.35.0, Mathlib at the re
 `lake-manifest.json`). Library commit: `c7e30cbd82e885a0e7221cc0450163de875ceb9a`, 2026-12-16.
 The main file is the library's file as of commit `8fe940b75e1997b5697f10452d5dea5f543e1365`.
 
-On GitHub the web page of `Aperanton/` lists the first 1,000 of its 1,160 files and says that 160
-entries were left out of the list. All 1,160 files are in the repository. `INDEX.md` links every
-one of them, the 160 unlisted files first.
+The [index](INDEX.md) links all 1,246 Lean modules. Its first table lists the 246 files
+beyond the first 1,000 shown on GitHub.
 
-On GitHub the web page of `Aperanton/` lists the first 1,000 of its 1160 files and says that
-160 entries were left out of the list. All 1160 files are in the repository. `INDEX.md` links every one of
-them, the 160 unlisted files first.
+The [sparse Wilson comparison](Aperanton/SparseWilson4D.lean) accompanies Sections 6.2
+and 6.4 of the preprint. The [axiom report](Probes/SparseWilson4D/Axioms_SparseWilson4D.out)
+covers its 35 theorems and lemmas. Each uses only `propext`, `Classical.choice` and `Quot.sound`.
 
 The main file is one module: 45 theorems, 13 definitions and 13 aliases, in 19 pieces. Its header
 lists the pieces in order. The comment above each statement says what the statement is proved
@@ -19,14 +18,14 @@ below).
 
 ## 1. What is in the folder
 
-* `Aperanton/`: 1,160 library modules. 830 are the main module and every library module it
-  imports, down to Mathlib. 330 more are the modules cited beside the main file that it does not
+* `Aperanton/`: 1,246 library modules. 914 are the main module and every library module it
+  imports, down to Mathlib. 332 more are the modules cited beside the main file that it does not
   import, with their imports; among them are the roots entered after the main file (section 4).
   `MODULES.tab.txt` lists every module with its root line in the library and its place.
 * `Aperanton.lean`: the root file. It imports the main module, then the cited modules.
 * `lakefile.toml`, `lean-toolchain`, `lake-manifest.json`: the package files of the library.
 * `Probes/`: for each module that has one, the axiom probe `Axioms_<Module>.lean` and its
-  record `Axioms_<Module>.out` (1,206 files).
+  record `Axioms_<Module>.out` (1,210 files).
 * `records/`: the records of the five entries of the main module (the root builds, the probe
   runs, the compiles of the text alone before the entries).
 * `The mass gap of four-dimensional Yang-Mills theory from the Wilson lattice - Edwin Boston III - 2026-12-12.md`:
@@ -36,15 +35,16 @@ below).
   blob at the library commit above. `SHA256SUMS`: the same digests in the form `sha256sum -c`
   reads.
 
-Every file under `Aperanton/` and `Probes/` and the three package files are byte for byte the
-files of the library at the commit above.
+The library files and probes come from the pinned revision above. `SparseWilson4D` and its
+probe are published here alongside that revision. The module list follows both `import` and
+`public import` declarations. The main assembly file is unchanged.
 
 ## 2. How to verify
 
 1. Install `elan` (the Lean toolchain manager). The file `lean-toolchain` selects Lean 4.35.0.
 2. In this folder: `lake exe cache get` (the compiled files of Mathlib at the pinned revision).
-3. `lake build Aperanton.ClayMasterAssembly4D` compiles the main module and the 829 library
-   modules it imports. `lake build` compiles all 1,160.
+3. `lake build Aperanton.ClayMasterAssembly4D` compiles the main module and the 913 library
+   modules it imports. `lake build` compiles all 1,246.
 4. The axioms: `lake env lean Probes/ClayMasterAssembly4D/Axioms_ClayMasterAssembly4D.lean`.
    Compare the output with `Probes/ClayMasterAssembly4D/Axioms_ClayMasterAssembly4D.out`:
    58 statements; 57 depend on `propext`, `Classical.choice`, `Quot.sound` and one
@@ -54,6 +54,18 @@ files of the library at the commit above.
    `#check @Aperanton.ClayMasterAssembly4D.completeTheory_of_either_route`
    prints it. The same for any other name of the main file.
 6. The files: `sha256sum -c SHA256SUMS`.
+
+For the sparse comparison run `lake build Aperanton.SparseWilson4D` followed by
+`lake env lean Probes/SparseWilson4D/Axioms_SparseWilson4D.lean`. The recorded output
+includes the exit code on the last line.
+
+* `orbit_cost` proves absolute summability of the change in the integrated signed tilt
+  increment when configurations with too many rough plaquettes in a ball are excluded.
+* `wall_iff_sparseStarts` gives the finite-path cost criterion for the Wilson cold route.
+  The same bound must hold for every horizon.
+* `orbit_obstruction` shows that any sufficiently late failed step on the exact orbit
+  forces the two rescaled conditional responses to exceed `1/1920` and `1/960` at one
+  intermediate coupling.
 
 ## 3. The records of the library's own run
 

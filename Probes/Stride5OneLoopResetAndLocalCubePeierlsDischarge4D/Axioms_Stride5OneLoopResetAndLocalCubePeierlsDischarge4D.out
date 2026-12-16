@@ -1,0 +1,37 @@
+'Aperanton.Stride5OneLoopResetAndLocalCubePeierlsDischarge4D.roughPlaqAnimalEvent4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Stride5OneLoopResetAndLocalCubePeierlsDischarge4D.slrpPeierlsBetaMin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Stride5OneLoopResetAndLocalCubePeierlsDischarge4D.peierls_plaqAnimal_and_summedCluster_exp_le_evenBox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Stride5OneLoopResetAndLocalCubePeierlsDischarge4D.KlineSmallFieldCubeCumulantWithAnimalsSideAfterHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Stride5OneLoopResetAndLocalCubePeierlsDischarge4D.KlinePureDiameter2SymanzikCumulantSideAfterHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Stride5OneLoopResetAndLocalCubePeierlsDischarge4D.unboundedCold_of_smallFieldCubeCumulant_sideAfter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Stride5OneLoopResetAndLocalCubePeierlsDischarge4D.duhamel_oneLoop_singleCube_to_reset_slack_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Stride5OneLoopResetAndLocalCubePeierlsDischarge4D.OneLoopSelfResettingStepHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Stride5OneLoopResetAndLocalCubePeierlsDischarge4D.selfResettingSystem_and_unboundedCold_of_oneLoopStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Stride5OneLoopResetAndLocalCubePeierlsDischarge4D.PostBulkWindowAndHighBetaStride5Hyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Stride5OneLoopResetAndLocalCubePeierlsDischarge4D.hcold_and_clayComplete_of_postBulkWindow_and_highBetaStride5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Stride5OneLoopResetAndLocalCubePeierlsDischarge4D.slrp_su2_su3_so3_peierls_reset_and_foils' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0
