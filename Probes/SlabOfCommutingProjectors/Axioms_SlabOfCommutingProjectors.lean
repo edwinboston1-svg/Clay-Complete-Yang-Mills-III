@@ -1,0 +1,35 @@
+import Aperanton.SlabOfCommutingProjectors
+
+set_option autoImplicit false
+
+#print axioms Aperanton.SlabOfCommutingProjectors.card_ne_zero_complex
+#print axioms Aperanton.SlabOfCommutingProjectors.gaugeProj_idem
+#print axioms Aperanton.SlabOfCommutingProjectors.gaugeProj_comm
+#print axioms Aperanton.SlabOfCommutingProjectors.gaugeProj_form
+#print axioms Aperanton.SlabOfCommutingProjectors.fluxProj_idem
+#print axioms Aperanton.SlabOfCommutingProjectors.fluxProj_comm
+#print axioms Aperanton.SlabOfCommutingProjectors.fluxProj_form
+#print axioms Aperanton.SlabOfCommutingProjectors.gaugeProj_fluxProj_comm
+#print axioms Aperanton.SlabOfCommutingProjectors.form_self_nonneg
+#print axioms Aperanton.SlabOfCommutingProjectors.gaugeProj_expect_nonneg
+#print axioms Aperanton.SlabOfCommutingProjectors.fluxProj_expect_nonneg
+#print axioms Aperanton.SlabOfCommutingProjectors.prismStep_comp
+#print axioms Aperanton.SlabOfCommutingProjectors.card_prism
+#print axioms Aperanton.SlabOfCommutingProjectors.card_torus
+#print axioms Aperanton.SlabOfCommutingProjectors.card_slab_five
+#print axioms Aperanton.SlabOfCommutingProjectors.Cx.commuting_projectors
+#print axioms Aperanton.SlabOfCommutingProjectors.Cx.commuting_projectors_one
+#print axioms Aperanton.SlabOfCommutingProjectors.tr_conv
+#print axioms Aperanton.SlabOfCommutingProjectors.tr_conv_comm
+#print axioms Aperanton.SlabOfCommutingProjectors.tr_adj_conv
+#print axioms Aperanton.SlabOfCommutingProjectors.tr_adj_conv_nonneg
+#print axioms Aperanton.SlabOfCommutingProjectors.tr_adj_conv_eq_zero_iff
+#print axioms Aperanton.SlabOfCommutingProjectors.mem_annihilator
+#print axioms Aperanton.SlabOfCommutingProjectors.isotropic
+#print axioms Aperanton.SlabOfCommutingProjectors.pullback_mem
+#print axioms Aperanton.SlabOfCommutingProjectors.card_mul_card_annihilator
+#print axioms Aperanton.SlabOfCommutingProjectors.mem_iff_forall_annihilator
+#print axioms Aperanton.SlabOfCommutingProjectors.lagrangian_perp
+#print axioms Aperanton.SlabOfCommutingProjectors.annihilator_bot
+#print axioms Aperanton.SlabOfCommutingProjectors.annihilator_top
+#print axioms Aperanton.SlabOfCommutingProjectors.slab_and_wilson_weld

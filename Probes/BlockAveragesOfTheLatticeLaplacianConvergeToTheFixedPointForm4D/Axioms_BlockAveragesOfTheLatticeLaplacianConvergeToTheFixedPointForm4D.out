@@ -1,0 +1,151 @@
+'Aperanton.BlockAveragesOfTheLatticeLaplacianConvergeToTheFixedPointForm4D.pa_add_pb' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAveragesOfTheLatticeLaplacianConvergeToTheFixedPointForm4D.pa_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAveragesOfTheLatticeLaplacianConvergeToTheFixedPointForm4D.pb_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAveragesOfTheLatticeLaplacianConvergeToTheFixedPointForm4D.pb_mul_one_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAveragesOfTheLatticeLaplacianConvergeToTheFixedPointForm4D.pb_domBit_le_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAveragesOfTheLatticeLaplacianConvergeToTheFixedPointForm4D.half_le_pb_of_ne_domBit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAveragesOfTheLatticeLaplacianConvergeToTheFixedPointForm4D.one_sub_sum_le_prod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAveragesOfTheLatticeLaplacianConvergeToTheFixedPointForm4D.mul_quarter_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAveragesOfTheLatticeLaplacianConvergeToTheFixedPointForm4D.sq4_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAveragesOfTheLatticeLaplacianConvergeToTheFixedPointForm4D.sq4_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAveragesOfTheLatticeLaplacianConvergeToTheFixedPointForm4D.cos_sq_alias' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAveragesOfTheLatticeLaplacianConvergeToTheFixedPointForm4D.sin_sq_alias' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAveragesOfTheLatticeLaplacianConvergeToTheFixedPointForm4D.wP_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAveragesOfTheLatticeLaplacianConvergeToTheFixedPointForm4D.wN_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAveragesOfTheLatticeLaplacianConvergeToTheFixedPointForm4D.half_le_wN_of_ne_dom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAveragesOfTheLatticeLaplacianConvergeToTheFixedPointForm4D.lapSymbol_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAveragesOfTheLatticeLaplacianConvergeToTheFixedPointForm4D.lapSymbol_eq_zero_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAveragesOfTheLatticeLaplacianConvergeToTheFixedPointForm4D.sum_sq4_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAveragesOfTheLatticeLaplacianConvergeToTheFixedPointForm4D.aliasWeight_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAveragesOfTheLatticeLaplacianConvergeToTheFixedPointForm4D.aliasWeight_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAveragesOfTheLatticeLaplacianConvergeToTheFixedPointForm4D.lapSymbol_halfMom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAveragesOfTheLatticeLaplacianConvergeToTheFixedPointForm4D.aliasClosed_regularMomenta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAveragesOfTheLatticeLaplacianConvergeToTheFixedPointForm4D.sum_bool_prod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAveragesOfTheLatticeLaplacianConvergeToTheFixedPointForm4D.sum_wP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAveragesOfTheLatticeLaplacianConvergeToTheFixedPointForm4D.alias_mean_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAveragesOfTheLatticeLaplacianConvergeToTheFixedPointForm4D.softStep_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAveragesOfTheLatticeLaplacianConvergeToTheFixedPointForm4D.sum_aliasWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAveragesOfTheLatticeLaplacianConvergeToTheFixedPointForm4D.abs_blockStep_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAveragesOfTheLatticeLaplacianConvergeToTheFixedPointForm4D.blockStep_le_blockStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAveragesOfTheLatticeLaplacianConvergeToTheFixedPointForm4D.blockStep_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAveragesOfTheLatticeLaplacianConvergeToTheFixedPointForm4D.blockStep_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAveragesOfTheLatticeLaplacianConvergeToTheFixedPointForm4D.softStep_sub_softStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAveragesOfTheLatticeLaplacianConvergeToTheFixedPointForm4D.abs_iterate_sub_iterate_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAveragesOfTheLatticeLaplacianConvergeToTheFixedPointForm4D.abs_iterate_succ_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAveragesOfTheLatticeLaplacianConvergeToTheFixedPointForm4D.blockStep_latticeCov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAveragesOfTheLatticeLaplacianConvergeToTheFixedPointForm4D.blockStep_latticeCov_sub_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAveragesOfTheLatticeLaplacianConvergeToTheFixedPointForm4D.abs_blockStep_latticeCov_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAveragesOfTheLatticeLaplacianConvergeToTheFixedPointForm4D.abs_softStep_latticeCov_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAveragesOfTheLatticeLaplacianConvergeToTheFixedPointForm4D.abs_iterate_succ_latticeCov_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAveragesOfTheLatticeLaplacianConvergeToTheFixedPointForm4D.dist_iterate_latticeCov_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAveragesOfTheLatticeLaplacianConvergeToTheFixedPointForm4D.cauchySeq_iterate_latticeCov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAveragesOfTheLatticeLaplacianConvergeToTheFixedPointForm4D.tendsto_iterate_latticeCov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAveragesOfTheLatticeLaplacianConvergeToTheFixedPointForm4D.abs_iterate_latticeCov_sub_fixedPointCov_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAveragesOfTheLatticeLaplacianConvergeToTheFixedPointForm4D.abs_blockStep_iterate_latticeCov_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAveragesOfTheLatticeLaplacianConvergeToTheFixedPointForm4D.softStep_fixedPointCov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAveragesOfTheLatticeLaplacianConvergeToTheFixedPointForm4D.abs_iterate_sub_fixedPointCov_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAveragesOfTheLatticeLaplacianConvergeToTheFixedPointForm4D.eq_fixedPointCov_of_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAveragesOfTheLatticeLaplacianConvergeToTheFixedPointForm4D.lapSymbol_eq_latLaplacian4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAveragesOfTheLatticeLaplacianConvergeToTheFixedPointForm4D.latticeCov_eq_inv_latLaplacian4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAveragesOfTheLatticeLaplacianConvergeToTheFixedPointForm4D.block_averages_of_latLaplacian4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

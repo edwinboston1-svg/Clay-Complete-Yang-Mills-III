@@ -2,7 +2,7 @@
 
 **Edwin Boston III**
 
-12 December 2026
+18 December 2026
 
 ---
 
@@ -693,6 +693,38 @@ metric has diameter `2`, and the `SU(2)` heat-bath Turán variance is at most `1
 (`radial_concave_hessian_bounds`, `directPlaqMixedVec_normSq_le`,
 `unitSphere_chordLip_variance_le_one`, `su2ChordDist_isBoundedPseudometric`, `variance_le`).
 
+**Proven** (`su2ChordDist_biinvariant_and_inv`, `charPlaq_su2_lip_su2ChordDist`,
+`decimated_plaq_condExp_lip_su2ChordDist`, `decimated_cov_le_kantorovich`,
+`swapDefect4D_le_of_su2_krInterdep`, `su2ColdWindowUpTo_of_krInterdep`,
+`su2_discrete_krInterdep_at_241_and_chord_w1_ceiling`, `su2_anchor_of_krInterdep_window`,
+`crossover_engine_four_way_control_separation`). The chordal distance `su2ChordDist` on
+`SU(2) ≅ S³` turns the decimated kept-link lattice into a metric cold-window gateway:
+(i) `su2ChordDist` is left-, right-, and inversion-invariant, and the fundamental character is
+`2`-Lipschitz (`|χ u − χ v| ≤ 2 · su2ChordDist u v`). On every even 4D box with sides at least
+`3` and every `t ≥ 0`, the decimated single-plaquette conditional mean obeys `LipBound su2ChordDist`
+supported strictly on kept links sharing a square with the cover link, with Lipschitz constant
+`8 + 64 t exp(32 t)` independent of the side (`decimated_plaq_condExp_lip_su2ChordDist`).
+(ii) From any uniform `α < 1` metric interdependence family `C` obeying
+`KrInterdep (probHaar SU2Group) su2ChordDist (decimatedWeight χ t) C` and `RangeOne` on the
+level slice over `[0, β_max]`, follow exponential decimated covariance decay
+(`decimated_cov_le_kantorovich`), the swap-defect bound
+
+    A(β; 4j + 8)  ≤  β · 196608 · (8 + 64 β exp(32 β)) · (4j + 8)¹² · (αʲ / (1 − α))
+
+(`swapDefect4D_le_of_su2_krInterdep`), the full cold window `SU2ColdWindowUpTo β_max`
+(`su2ColdWindowUpTo_of_krInterdep`), and a side `N > 0` anchoring `dyadicLastColdSchedule` at or
+above every `β_uv ≤ β_max` (`su2_anchor_of_krInterdep_window`).
+(iii) On the discrete `0–1` metric `discreteDist`, total-variation `su2_decimated_interdep` on
+`[0, 241/2000]` is an exact `KrInterdep` instance with row sum at most `9973/10000 < 1`, while
+at `t = 37/200` (`2 t = 37/100`) the `S³` chordal `W₁` polynomial row ceiling satisfies
+`(64 / (105 π)) · (150 · (37/200)²) < 999/1000 < 1`
+(`su2_discrete_krInterdep_at_241_and_chord_w1_ceiling`). Combined with the geodesic `W₁` ceiling
+at `t = 61/400`, this separates 4D `SU(2)` simultaneously from `U(1)` (`> 2`), `ℤ₂` (`> 3`),
+five-dimensional `SU(2)` Creutz deconfinement (`> 8`), massless Gaussian Dirichlet gaps (strictly
+below `heatBath4D_inverseSquare_threshold n` for all `n ≥ 1`), `SO(3)` even-spin vanishing twist,
+and `SU(N ≥ 5)` positive secondary centre-trace wells
+(`crossover_engine_four_way_control_separation`).
+
 *The gap.* Fix a base side `M ≥ 1` and a positive number `a_UV`, the length of one click of the
 base box. Take the ladder of boxes of the
 sides `13^m M`, `m = 0, 1, 2, …` (`rungN`), each at its own last cold setting
@@ -716,7 +748,8 @@ with `N ≥ 32 N₀`, whether or not `N` is a doubling of `N₀`.
 `winPoly_variance_cluster_of_one_cold_box`, `energy_variance_cluster_cube`). For every
 compact group with a gauge carrier, every `β > 0`, and one cold box of side `N₀`:
 (i) On the cubic torus of side `2 N` with `32 · 2^k N₀ ≤ N < 64 · 2^k N₀`, along any of the
-four knobs, the covariance of two slab sums at distance `d` is at most
+four knobs, the covariance of two slab sums at distance `d`, with at least `N − 1` free slices
+on the other side of the circle, is at most
 `W₁ W₂ ( (1/2)^((d + 1)/(64 N₀)) + (3/10) (1/2)^(2^k) )`.
 (ii) For every polynomial `F` of a time window with constant `K`, and in particular for every
 product of `n` centred sums of plaquette energies supported in a time window
@@ -746,6 +779,23 @@ kind of 2.1 (`finite_gap_of_correlation_limits`, `timeAxis_gap_le_of_correlation
 `⟨ψ, P_t ψ⟩ ≥ ε > 0` at one `t > 0`, each read as a limit, then `ψ ≠ 0`, and every mass gap
 `Δ` of the data has `Δ ≤ log(B/ε)/t`. Clause (ii) of 2.1 puts `⟨ψ, P_t ψ⟩` under
 `e^{−Δt} ‖ψ‖²`, and a reading that stays at `ε` puts `e^{Δt}` under `B/ε`.
+
+*Centre-free affine bion non-degeneracy across every compact simple type.* Because the cold-box
+entrance of 2.9 works directly on the faithful carrier without invoking a non-trivial centre
+`Z(G)`, it closes uniformly on centreless groups (`G₂`, `F₄`, `E₈`) where finite centre-symmetry
+diagnostics vanish. On the companion semiclassical and gauge–Langlands front—where establishing a
+universal, centre-free spectral non-degeneracy for affine magnetic bions across all compact simple
+Lie types is a desired structural goal—the extended-Dynkin root geometry supplies an exact
+algebraic counterpart: for every rank `n`, comark vector `a`, dual Gram matrix `G_dual`, and
+rooted spanning tree `(parent, σ)` of the affine diagram, the edge-difference matrix factors
+unconditionally (`edgeMatrix_eq_diff_mul_incidence`, `diffMatrix_det`, `treeIncidence_det_of_perm`,
+`universal_edgeMatrix_det`), its bion Gram determinant satisfies the universal identity
+`det(Eᵀ G_dual E) = (h∨)² det G_dual` (`universal_bion_gram_det`, recovering `324` on `F₄`, `900`
+on `E₈`, and `144` on branched `D₄` via `f4_recovered_from_universal`, `e8_recovered_from_universal`,
+and `d4_branched_bion_det`, while collapsing to `0` when acyclicity fails,
+`cycle_edgeMatrix_det_zero`), and the associated weighted affine edge form is strictly
+positive-definite with an explicit coercivity floor (`weightedEdgeForm`, `weightedEdgeForm_nonneg`,
+`weightedEdgeForm_pos`, `weightedEdgeForm_ge`).
 
 ### 2.10 Unconditional large-field Peierls decoupling and the spanning cut-set event
 
@@ -799,29 +849,47 @@ that constant small magnetic fields on `SU(2)` lie inside `spanningCutSetGoodEve
 zero rough sites yet keep an `R`-independent cell-field shift, refuting uniform sup-norm
 bounds on the good event (`spanningCutSet_zeroThreshold_and_constField_foils_4d`).
 
-*Dressed patch-gap Poincaré inequalities, inverse-square Knabe criteria, zero-mode commutator
-floors, Bessel–Turán log-concavity, and zero-interior conditional entropy lifts.*
+*Dressed patch-gap Poincaré inequalities: graded Dobrushin windows, Knabe criteria, and
+commutator ground floors.*
 
 **Proven** (`dressedCutMid_heatBath_poincare_of_singleScale_gradedDobrushin`,
 `window_poincare_of_gradedDobrushin`, `unboundedCold_of_step_and_gradedDobrushinWindow`,
-`unboundedCold_of_profileStep_and_gradedDobrushinWindow`, `unboundedCold_of_windowRecords`,
+`unboundedCold_of_profileStep_and_gradedDobrushinWindow`, `unboundedCold_of_windowRecords`).
+*The graded Dobrushin window.* For any continuous range-`r₀` patch potential bounded by `B`
+satisfying
+
+    gradedKPDobrushinAlpha b β c_rect (B / ρ^r₀) ρ  ≤  1 − γ₀ ,
+
+the dressed cut-mid measure obeys the heat-bath Poincaré inequality with gap `γ₀`
+(`dressedCutMid_heatBath_poincare_of_singleScale_gradedDobrushin`,
+`window_poincare_of_gradedDobrushin`), discharging the exit window and giving unbounded cold
+boxes from a single-scale or profile step (`unboundedCold_of_step_and_gradedDobrushinWindow`,
+`unboundedCold_of_profileStep_and_gradedDobrushinWindow`, `unboundedCold_of_windowRecords`).
+
+**Proven** (`knabe_exactOverlap_poincare`, `knabe_heatBath_poincare_of_operatorSq`,
 `sineTapered_torus_operatorSq_of_patch_gap`, `tapered_dressedCutMid_poincare_of_patch_gap`,
-`lyapunov_drift_dirichlet_lower`, `barta_dirichlet_ceiling_of_lyapunov_drift`,
-`window_dressedCutMid_poincare_of_fenced_roughSet_tb`, `block_tapered_typical_outside_operatorSq_tb`,
-`knabe_heatBath_poincare_of_operatorSq`, `knabe_exactOverlap_poincare`,
-`simpleLie_izComm_groundState_floor`, `abelian_izComm_infimum_zero_and_central_zeroGap`,
-`knabe_dressedCutMid_poincare_of_patch_gap`, `faithfulFormB_of_generalRangeExit_and_knabe_gap`).
-(i) For any continuous range-`r₀` patch potential bounded by `B` satisfying
-`gradedKPDobrushinAlpha b β c_rect (B / ρ^r₀) ρ ≤ 1 − γ₀`, the dressed cut-mid measure obeys the
-heat-bath Poincaré inequality with gap `γ₀`, discharging the exit window and giving unbounded
-cold boxes from a single-scale or profile step.
-(ii) Both exact-overlap Knabe criteria and `O(m⁻²)` sine- and parabola-tapered patch-gap
-operators lift frozen-boundary cube-patch spectral gaps to global dressed cut-mid heat-bath
-Poincaré inequalities, while Lyapunov drift and typical-outside block averaging replace
-worst-case boundary gaps by fenced rough-set averages.
-(iii) The two-matrix commutator Schrödinger operator has a strictly positive inner-zone ground
-floor on every compact connected simple Lie group, contrasting with zero infimum on abelian
-groups and zero orthogonal gap on central-boson `U(2)`.
+`knabe_dressedCutMid_poincare_of_patch_gap`, `lyapunov_drift_dirichlet_lower`,
+`barta_dirichlet_ceiling_of_lyapunov_drift`, `block_tapered_typical_outside_operatorSq_tb`,
+`window_dressedCutMid_poincare_of_fenced_roughSet_tb`,
+`faithfulFormB_of_generalRangeExit_and_knabe_gap`).
+*Knabe criteria and tapered patch gaps.* Both exact-overlap Knabe criteria and `O(m⁻²)` sine-
+and parabola-tapered patch-gap operators lift frozen-boundary cube-patch spectral gaps to global
+dressed cut-mid heat-bath Poincaré inequalities (`knabe_exactOverlap_poincare`,
+`knabe_heatBath_poincare_of_operatorSq`, `sineTapered_torus_operatorSq_of_patch_gap`,
+`tapered_dressedCutMid_poincare_of_patch_gap`, `knabe_dressedCutMid_poincare_of_patch_gap`),
+while Lyapunov drift and typical-outside block averaging replace worst-case boundary gaps by
+fenced rough-set averages (`lyapunov_drift_dirichlet_lower`,
+`barta_dirichlet_ceiling_of_lyapunov_drift`, `block_tapered_typical_outside_operatorSq_tb`,
+`window_dressedCutMid_poincare_of_fenced_roughSet_tb`).
+
+**Proven** (`simpleLie_izComm_groundState_floor`,
+`abelian_izComm_infimum_zero_and_central_zeroGap`).
+*The commutator ground floor.* The two-matrix commutator Schrödinger operator has a strictly
+positive inner-zone ground floor on every compact connected simple Lie group
+(`simpleLie_izComm_groundState_floor`), contrasting with zero infimum on abelian groups and zero
+orthogonal gap on central-boson `U(2)` (`abelian_izComm_infimum_zero_and_central_zeroGap`).
+
+*The inverse-square criterion, the Bismut variance bound, and zero-mode ground bounds.*
 
 **Proven** (`inverseSquare_knabe_torus_gap_general`, `heatBath4D_inverseSquare_box_criterion`,
 `su2_pinnedBox_twist_le_two_kappa`, `linkHaar4D_bismut_vectorField_ward_ibp`,
@@ -829,45 +897,191 @@ groups and zero orthogonal gap on central-boson `U(2)`.
 `crossProduct3D_transverse_lower_bound`, `barta_radial_linear_3D_lower_bound`,
 `su2ZeroMode_simon_split_and_ground_bound_4D`, `faithfulCarrier_adSq_trace_sqrt_lower_4D`,
 `abelian_zeroMode_infimum_zero_and_candor_4D`).
-(i) The zero-trigonometry discrete tent taper yields an exact `1 / m²` inverse-square finite-size
-gap criterion on any real inner-product space for commuting-at-distance local orthogonal
-projections, instantiated on the 4-torus with efficiency `81/256` and threshold
-`16384 / ((2n + 1)(2n + 2))`. On pinned boxes, the `SU(2)` twist defect is bounded by `2 κ`,
-and finite-volume `linkHaar4D` Bismut–Elworthy–Li vector-field integration by parts yields a
-sharp Cauchy–Schwarz variance lower bound attained on Gaussians.
-(ii) On the zero-mode commutator Hamiltonian, 1D harmonic-oscillator factorization, 3D transverse
-cross-product splitting, and radial Barta vector fields prove the nine-dimensional `SU(2)` ground
-bound `(13/4) ∫ ψ² ≤ su2ZeroModeEnergy9D ψ` and the faithful-carrier adjoint trace bound
-`(c_R / 2) ‖X‖ ≤ ∑ √λ_a` (with zero infimum in the abelian control).
+(i) *The inverse-square criterion.* The zero-trigonometry discrete tent taper yields an exact
+`1 / m²` inverse-square finite-size gap criterion on any real inner-product space for
+commuting-at-distance local orthogonal projections (`inverseSquare_knabe_torus_gap_general`),
+instantiated on the 4-torus with efficiency `81/256` and threshold
+
+    thr(n)  =  16384 / ((2n + 1)(2n + 2))
+
+(`heatBath4D_inverseSquare_box_criterion`). On pinned boxes, the `SU(2)` twist defect is bounded
+by `2 κ` (`su2_pinnedBox_twist_le_two_kappa`), and finite-volume `linkHaar4D`
+Bismut–Elworthy–Li vector-field integration by parts yields a sharp Cauchy–Schwarz variance
+lower bound attained on Gaussians (`linkHaar4D_bismut_vectorField_ward_ibp`,
+`bismut_cauchySchwarz_variance_lower_and_gaussian_attainment`).
+(ii) *The zero-mode ground bounds.* On the zero-mode commutator Hamiltonian, 1D
+harmonic-oscillator factorization, 3D transverse cross-product splitting, and radial Barta
+vector fields (`harmonicOscillator1D_lower_bound`, `crossProduct3D_transverse_lower_bound`,
+`barta_radial_linear_3D_lower_bound`) prove the nine-dimensional `SU(2)` ground bound and the
+faithful-carrier adjoint trace bound
+
+    (13/4) ∫ ψ²  ≤  su2ZeroModeEnergy9D ψ ,        (c_R / 2) ‖X‖  ≤  Σ_a √λ_a
+
+(`su2ZeroMode_simon_split_and_ground_bound_4D`, `faithfulCarrier_adSq_trace_sqrt_lower_4D`),
+with zero infimum in the abelian control (`abelian_zeroMode_infimum_zero_and_candor_4D`).
+
+*The inverse-square threshold: its scaling, its small sides, the fenced window, and the Dirichlet
+share.*
+
+The exact scaling and crossing regimes of the inverse-square threshold
+`thr(n) = 16384 / ((2n + 1)(2n + 2))` and the fenced-window patch criterion are pinned down in
+the next three statements.
+
+**Proven** (`heatBath4D_inverseSquare_threshold_bracket`,
+`heatBath4D_inverseSquare_threshold_lt_of_powerLaw`,
+`heatBath4D_inverseSquare_threshold_lt_of_powerLaw_side`,
+`exists_side_heatBath4D_inverseSquare_threshold_lt_of_powerLaw`,
+`heatBath4D_inverseSquare_threshold_lt_of_logLaw`, `lt_rpow_of_threshold_lt_powerLaw`,
+`le_heatBath4D_inverseSquare_threshold_of_invSq`,
+`le_heatBath4D_inverseSquare_threshold_of_powerLaw_ge_two`,
+`exists_side_threshold_lt_invSq_iff`, `heatBath4D_gap_of_box_gap_powerLaw`,
+`exitWindow_inverseSquareKnabe_and_pinnedTwist_bridge`).
+*The scaling of the threshold.* For every `n ≥ 1`,
+
+    (4096/3) / n²  ≤  thr(n)  <  4096 / n²
+
+(`heatBath4D_inverseSquare_threshold_bracket`). A box gap `γ ≥ C / n^α` passes `thr(n)` as soon
+as `n^(2 − α) ≥ 4096 / C` (and for `α < 2`, from `n ≥ (4096/C)^(1/(2−α))` on, giving
+`‖H φ‖² / ⟨φ, H φ⟩ ≥ (81/512) C / n^α` once `n^(2 − α) ≥ 8192 / C`;
+`heatBath4D_inverseSquare_threshold_lt_of_powerLaw`,
+`heatBath4D_inverseSquare_threshold_lt_of_powerLaw_side`,
+`exists_side_heatBath4D_inverseSquare_threshold_lt_of_powerLaw`,
+`heatBath4D_gap_of_box_gap_powerLaw`), a logarithmic law `γ ≥ C log n / n²` passes `thr(n)`
+from `n ≥ exp(4096/C)` on (`heatBath4D_inverseSquare_threshold_lt_of_logLaw`), any
+`γ ≤ (4096/3)/n²` stays at or below `thr(n)` (`le_heatBath4D_inverseSquare_threshold_of_invSq`,
+`le_heatBath4D_inverseSquare_threshold_of_powerLaw_ge_two`), and `C / n² > thr(n)` at some side
+`n ≥ 1` holds if and only if `C > 4096/3` (`exists_side_threshold_lt_invSq_iff`). Equivalently,
+`n = ⌈91 ξ / √c⌉ + 1` clears `thr(n)` with margin `(81/512)(c / ξ²)` whenever `γ_box ≥ c / ξ²`,
+packaged alongside the sharp `1 − Z(π)/Z(0) ≤ 2 κ` pinned-box twist bound and bulk-coexistence
+free-landing jump tolerance (`exitWindow_inverseSquareKnabe_and_pinnedTwist_bridge`).
+
+**Proven** (`heatBath4D_inverseSquare_threshold_gt_on_small_sides`,
+`gap_le_one_of_state_moved_by_one_projection`,
+`heatBath4D_box_gap_lt_threshold_of_single_link_state`,
+`sixtyFour_le_of_threshold_lt_of_le_one`, `fencedWindow_gap_pos_of_patch_floor`,
+`fencedWindow_gap_pos_of_patch_floor_powerLaw`, `fencedWindow_patch_side_ge_of_gap_pos`,
+`window_dressedCutMid_poincare_of_fenced_roughSet_patch_floor`).
+*Small sides and the fenced window.* On small sides, `thr(n) > 90` for `1 ≤ n ≤ 6` and
+`thr(n) > 1` for `1 ≤ n ≤ 63` (`heatBath4D_inverseSquare_threshold_gt_on_small_sides`). Any
+box-gap constant `γ` for a finite family of symmetric idempotent projections tested against a
+state moved by exactly one projection satisfies `γ ≤ 1`
+(`gap_le_one_of_state_moved_by_one_projection`), so `γ < thr(n)` for every `1 ≤ n ≤ 63`
+(`heatBath4D_box_gap_lt_threshold_of_single_link_state`), and every crossing with `γ ≤ 1` forces
+`n ≥ 64` (`sixtyFour_le_of_threshold_lt_of_le_one`). In the fenced window of
+`window_dressedCutMid_poincare_of_fenced_roughSet_tb`, the Poincaré constant is positive whenever
+
+    (8/π²)⁴ · (1 − (16 (r₀ + 1)⁸ + 2 v) / θ) · σ_bar² · (m_patch + 1)²  >  8 π² r₀² (r₀ + 1)⁸
+
+(giving the power-law crossing and Poincaré inequality directly;
+`fencedWindow_gap_pos_of_patch_floor`, `fencedWindow_gap_pos_of_patch_floor_powerLaw`,
+`window_dressedCutMid_poincare_of_fenced_roughSet_patch_floor`), and for `r₀ ≥ 2` and
+`σ_bar² ≤ 1` positivity forces patch side `m_patch ≥ 2000`
+(`fencedWindow_patch_side_ge_of_gap_pos`).
+
+**Proven** (`dirichlet_gap_lt_share_of_threshold`, `threshold_lt_quotient_of_gradient_share`,
+`quotient_lt_threshold_of_commutator_free_mode`, `faithfulCarrier_adSq_mulVec_self_eq_zero`,
+`faithfulCarrier_adSq_det_eq_zero`, `faithfulCarrier_adSq_exists_eigenvalue_eq_zero`,
+`su2ZeroMode_potential_collinear_eq_zero`).
+*The Dirichlet share and the null directions of the commutator form.* For every `n ≥ 1`, the
+one-dimensional Dirichlet gap lies strictly below a fixed share of the threshold,
+
+    λ_n  =  2 − 2 cos(π/(2n + 2))  <  (1/1024) · thr(n)
+
+(`dirichlet_gap_lt_share_of_threshold`): if a gradient share `G ≥ λ_n ‖ψ‖²` satisfies `G ≤ σ E`
+with `σ thr(n) < λ_n` then `E / ‖ψ‖² > thr(n)` and `σ < 1/1024`
+(`threshold_lt_quotient_of_gradient_share`), whereas any commutator-free mode (`E = G + Q` with
+`Q = 0` and `G ≤ π²/(2n + 2)² ‖ψ‖²`) lies strictly below `thr(n)`
+(`quotient_lt_threshold_of_commutator_free_mode`). On the commutator form,
+`faithfulCarrier_adSq_matrix` sends the coefficient vector of `X` to `0`, so `det A_X = 0` and
+`A_X` has an eigenvalue `0` for every `X ≠ 0` (`faithfulCarrier_adSq_mulVec_self_eq_zero`,
+`faithfulCarrier_adSq_det_eq_zero`, `faithfulCarrier_adSq_exists_eigenvalue_eq_zero`), and the
+`SU(2)` zero-mode commutator potential vanishes on every collinear triple `(x, s x, t x)`
+(`su2ZeroMode_potential_collinear_eq_zero`).
+
+*Bessel–Turán log-concavity, the six-staple identity, and zero-interior conditional entropy
+lifts.*
 
 **Proven** (`besselZ0_vandermonde_turan_identity`, `besselZ0_turan_pos`,
 `keptLink_degree_six_regular_2pow4`, `antisymSixStaple_deficit_eq_twelve_wilson`,
 `ymKL4D_nonneg`, `ymKL4D_eq_marginal_of_extInvariant`,
 `ymExpect4D_indicator_exp_le_of_extInvariant_kl_bound`,
 `ymExpect4D_highEntropy_cutoff_and_jointWeibull_mgf`, `universalCovering_localWindow_schur_lb`).
-(i) Chu–Vandermonde identities prove strict Turán log-concavity of the `S³` Bessel series
-`g₁(s) = I₁(2√s)/√s` with exact rational coefficients `C(2N + 4, N) / ((N + 2)! (N + 3)!) > 0`,
-exact `6`-regularity of the kept-link graph on `2⁴`, and the exact antisymmetric six-staple
-identity `36 − ‖S_c‖₄² = 12 ∑_{k<6} (1 − cos θ_k) − 4 (∑_{a<3} (1 − cos θ_a))²`.
-(ii) On bare 4D Wilson `ymExpect4D`, relative entropy `ymKL4D` is non-negative and reduces to
-the pure exterior marginal KL integral for every exterior-invariant density (zero interior
-entropy penalty), yielding exact two-way Donsker–Varadhan equivalence, joint sum-of-Weibulls MGF
-bounds, and universal-covering lift of local-window Schur lower bounds to every torus size.
+(i) *Turán log-concavity and the six staples.* Chu–Vandermonde identities prove strict Turán
+log-concavity of the `S³` Bessel series `g₁(s) = I₁(2√s)/√s` with exact rational coefficients
+`C(2N + 4, N) / ((N + 2)! (N + 3)!) > 0` (`besselZ0_vandermonde_turan_identity`,
+`besselZ0_turan_pos`), exact `6`-regularity of the kept-link graph on `2⁴`
+(`keptLink_degree_six_regular_2pow4`), and the exact antisymmetric six-staple identity
+
+    36 − ‖S_c‖₄²  =  12 Σ_{k<6} (1 − cos θ_k) − 4 ( Σ_{a<3} (1 − cos θ_a) )²
+
+(`antisymSixStaple_deficit_eq_twelve_wilson`).
+(ii) *Relative entropy with no interior penalty.* On bare 4D Wilson `ymExpect4D`, relative
+entropy `ymKL4D` is non-negative (`ymKL4D_nonneg`) and reduces to the pure exterior marginal KL
+integral for every exterior-invariant density, with zero interior entropy penalty
+(`ymKL4D_eq_marginal_of_extInvariant`), yielding exact two-way Donsker–Varadhan equivalence,
+joint sum-of-Weibulls MGF bounds, and universal-covering lift of local-window Schur lower bounds
+to every torus size (`ymExpect4D_indicator_exp_le_of_extInvariant_kl_bound`,
+`ymExpect4D_highEntropy_cutoff_and_jointWeibull_mgf`, `universalCovering_localWindow_schur_lb`).
+
+*Lipschitz Dobrushin covariance decay and the star-integral table of the `SU(2)` cold window.*
 
 **Proven** (`oscBound_of_lipSite`, `lipSite_condExp`, `lipSite_sweep`, `comparison_level_lip`,
 `cov_le_lip`, `meridWallisRatio_zero_one_two`, `starBound_pos`, `rate_column`,
 `exact_rows_le_wall_rate`, `all_rows_le_top_rate`, `top_rate_at_sixteen`,
 `su2ColdWindowUpTo_proved`, `exists_cold_box_of_window`, `anchor_of_window`).
-(i) For any bounded pseudo-metric `distG` (`0 ≤ distG x y ≤ D_max`), Lipschitz Dobrushin
-interdependence `LipInterdep` with row sums `≤ α < 1` propagates site-wise Lipschitz constants
-through single-site conditional expectations and sweeps to exponential Gibbs covariance decay at
-distance `R` (`cov_le_lip`), paired with the exact Wallis-to-Bessel meridian ratios
-`R_0 = 1`, `R_1 = 16/25`, `R_2 = 576/1225`.
-(ii) The sixteen-row flux-surface gas star-integral table (canon `T-794`, `k = 9, …, 24`) is
-verified entry by entry (`starBound_pos`, `rate_column`) with exact rows `k = 9, …, 14` bounded
-by `1.113533`, all rows `k = 9, …, 24` bounded by the top rate attained at `k = 16`, and the
-`SU(2)` cold window `SU2ColdWindowUpTo (241 / 2000)` yielding cold boxes and UV anchors on every
-sub-window (`exists_cold_box_of_window`, `anchor_of_window`).
+(i) *Lipschitz interdependence.* For any bounded pseudo-metric `distG`
+(`0 ≤ distG x y ≤ D_max`), Lipschitz Dobrushin interdependence `LipInterdep` with row sums
+`≤ α < 1` propagates site-wise Lipschitz constants through single-site conditional expectations
+and sweeps (`oscBound_of_lipSite`, `lipSite_condExp`, `lipSite_sweep`, `comparison_level_lip`)
+to exponential Gibbs covariance decay at distance `R` (`cov_le_lip`), paired with the exact
+Wallis-to-Bessel meridian ratios
+
+    R_0 = 1 ,        R_1 = 16/25 ,        R_2 = 576/1225
+
+(`meridWallisRatio_zero_one_two`).
+(ii) *The star-integral table and the cold window.* The sixteen-row flux-surface gas
+star-integral table (canon `T-794`, `k = 9, …, 24`) is verified entry by entry (`starBound_pos`,
+`rate_column`) with exact rows `k = 9, …, 14` bounded by `1.113533`
+(`exact_rows_le_wall_rate`), all rows `k = 9, …, 24` bounded by the top rate attained at
+`k = 16` (`all_rows_le_top_rate`, `top_rate_at_sixteen`), and the `SU(2)` cold window
+
+    SU2ColdWindowUpTo (241 / 2000)
+
+(`su2ColdWindowUpTo_proved`) yielding cold boxes and UV anchors on every sub-window
+(`exists_cold_box_of_window`, `anchor_of_window`).
+
+*Piece-discharging degree bound, 4D Loomis–Whitney edge bound, contact-graph cycle exponent
+`2229 / 5000 < 1 / 2`, and `SU(2)` one-loop slope clearance.*
+
+**Proven** (`plaq_discharging_netCharge_nonpos`, `lemmaE6_component_degree_bound`,
+`loomisWhitney4D_card_cube_le_prod`, `lemmaLW4_lattice4D_edge_bound`,
+`contactComponent_ratio_le_6687_div_10000`, `contactCycle_total_exponent_2229_div_5000`,
+`su2_coupling_convention_and_oneLoopSlope_clearance`, `all_sun_haar_contact_exponent_weld`).
+(i) Zero-computer piece-discharging on four- and six-valent surface components yields the exact
+degree bound `4 n₄ + 6 n₆ ≤ 12 v + 4` (`plaq_discharging_netCharge_nonpos`,
+`lemmaE6_component_degree_bound`).
+(ii) For every finite subset `V ⊂ ℤ⁴`, the four-dimensional Loomis–Whitney inequality gives
+`|V|³ ≤ ∏_{μ < 4} |π_μ(V)|`, from which the lattice edge count obeys
+`256 |V|³ ≤ (4 |V| − |E(V)|)⁴` and `|E(V)| ≤ 4 |V| − 4 |V|^{3/4}`
+(`loomisWhitney4D_card_cube_le_prod`, `lemmaLW4_lattice4D_edge_bound`).
+(iii) Combining both bounds through three explicit polynomial duals in `u = v^{1/4}` gives, for
+every component with `v ≥ 2` and `α₆ ≤ 3/4`,
+`(n₄ + n₆ − v + 1) + α₆ n₆ ≤ (6687/10000)(n₄ + 2 n₆)`. Summing over any finite collection `K` of
+components with `∑_{k ∈ K} (n₄(k) + 2 n₆(k)) ≤ (2/3) F + 4/3` bounds the total contact-graph
+cycle exponent strictly below `(1/2) F + 1`:
+
+    Σ_{k ∈ K} ( (n₄(k) + n₆(k) − v(k) + 1) + α₆ n₆(k) )  ≤  (2229/5000) F + 2229/2500  <  (2229/5000) F + 1 ,
+
+with positive slope margin `(271/5000) F` (`contactComponent_ratio_le_6687_div_10000`,
+`contactCycle_total_exponent_2229_div_5000`).
+(iv) Under the exact map `β_III = β_std / 2` (`betaIIIOfStandard`) on `sunFaithfulGaugeCarrier 2`,
+`β_std = 3778/10000` and `3786/10000` correspond to `1889/10000` and `1893/10000`, and for every
+faithful `SU(2)` carrier with Killing ratio `4`,
+
+    recordThreshold = 73/400  <  faithfulOneLoopSlope F_su2 = 11 / (6 π²)  <  1889/10000  <  1893/10000
+
+(`su2_coupling_convention_and_oneLoopSlope_clearance`), welded to the normalised Haar measure
+`linkHaar4D (SUNGroup n) N` for all `n ≥ 2` (`all_sun_haar_contact_exponent_weld`).
 
 ### 2.11 What each characteristic did
 
@@ -891,12 +1105,17 @@ the dial and vanishes at the setting zero, so every box has a last cold setting 
 
 *Every group at once* (1.17). The theorem of 2.9 is one statement with one proof for every
 compact connected simple Lie group. For `SU(2)`, the decimation window reaches `241/2000`, the
-`S³` meridian `W₁` Kantorovich–Dobrushin contraction reaches `2t = 0.305` on every torus, and one
-cold box gives a single exponential clustering rate on every larger cubic torus in both the
-observable and the plaquette-energy variance forms (2.9). On the large-field side, chessboard
-reflection positivity yields unconditional exponential Peierls decoupling on the spanning cut-set
-good event across all twenty simple Lie families, together with volume-free bad-cell, bad-pocket,
-and endpoint-hole Peierls bounds (2.10).
+`S³` meridian `W₁` Kantorovich–Dobrushin contraction reaches `2t = 0.305` on every torus and its
+chordal `W₁` ceiling stays below `999/1000` at `2t = 0.370`, any uniform `α < 1` chordal
+`KrInterdep` family produces a cold window and `dyadicLastColdSchedule` anchor with side-independent
+single-plaquette Lipschitz control, and one cold box gives a single exponential clustering rate on
+every larger cubic torus in both the observable and the plaquette-energy variance forms (2.9). On
+the large-field and crossover sides, chessboard reflection positivity yields unconditional
+exponential Peierls decoupling on the spanning cut-set good event across all twenty simple Lie
+families, together with volume-free bad-cell, bad-pocket, and endpoint-hole Peierls bounds, exact
+threshold-crossing sides (`n ≥ 64` for single-projection box gaps, `m_patch ≥ 2000` for fenced
+windows), zero-computer piece-discharging and 4D Loomis–Whitney contact-graph exponent bounds
+(`2229/5000 < 1/2`), and `SU(2)` one-loop slope clearance (2.10).
 
 ### 2.12 Where other kinds of argument stop
 
@@ -915,6 +1134,24 @@ box is doubled.
 *Reading samples of arrangements.* A sample yields a reading with a spread. Coldness is an
 inequality between two totals, and 2.7 carries that one inequality to every larger box. An
 inequality between totals is proved from the totals.
+
+*Dual-lattice sub-structures and non-abelian rank-four spectral bounds.* A parallel obstacle
+appears in naive strong-coupling dualities and centre-blind heuristics, which either lose
+discriminative invariants on centreless groups or run into alternating signs once higher-rank
+recoupling enters. Bypassing both obstructions to secure centre-free algebraic invariants and
+higher-rank automorphic spectral bounds—desired structural goals along the gauge–Langlands and
+Standard Model unification track—is realized directly by three exact kernel results
+(`AffineNodeDeletionAndRankFourBuildingHecke`): deleting a node `k` of Kac mark `a_k` from an
+affine Dynkin diagram carves out a sublattice cut precisely by `a_k ∣ x_k` with determinant
+`m_k c_k det C` (`inDeletedNodeLattice_iff`, `det_deletedNode`), recovering the cyclic `ℤ₆`
+divisibility lattice `6 ∣ 3 x₃ + 2 x₁` inside centreless `F₄` (`f4_two_nodes_lattice`) and the
+mark-6 decomposition `A₂ + A₁ + A₅` of determinant `36` inside `E₈` (`e8Deleted_blocks`,
+`e8Deleted_det`); on `G₂`, Lusztig's `8 × 8` non-abelian Fourier matrix for `S₃` furnishes an
+exact symmetric involution (`fourierS3_symm`, `fourierS3_sq`); and on the four-dimensional rank-4
+building of `PGL₅`, the coloured Hecke degrees strictly exceed the tempered ceilings `5 q²` and
+`10 q³` for every prime power `q > 1` (`lines5_sub`, `planes5_sub`, `tempered_lt_lines5`,
+`tempered_lt_planes5`) even at finite places with `gcd(5, q − 1) = 1` where `Z(SL₅(𝔽_q))` is
+trivial (`sl5_center_trivial`).
 
 ### 2.13 Where each name stands
 
@@ -960,6 +1197,11 @@ inequality between totals is proved from the totals.
 | `ymKL4D_nonneg`, `ymKL4D_eq_marginal_of_extInvariant`, `ymExpect4D_indicator_exp_le_of_extInvariant_kl_bound`, `ymExpect4D_highEntropy_cutoff_and_jointWeibull_mgf`, `universalCovering_localWindow_schur_lb` | `BoostTRDVZeroInteriorEntropyAndSchur4D` |
 | `oscBound_of_lipSite`, `lipSite_condExp`, `lipSite_sweep`, `comparison_level_lip`, `cov_le_lip`, `meridWallisRatio_zero_one_two` | `MetricLipschitzDobrushinAndS3Meridian4D` |
 | `starBound_pos`, `rate_column`, `exact_rows_le_wall_rate`, `all_rows_le_top_rate`, `top_rate_at_sixteen`, `su2ColdWindowUpTo_proved`, `exists_cold_box_of_window`, `anchor_of_window` | `FluxSurfaceGasStarTableAndColdWindowStatement4D` |
+| `su2ChordDist_biinvariant_and_inv`, `charPlaq_su2_lip_su2ChordDist`, `decimated_plaq_condExp_lip_su2ChordDist`, `decimated_cov_le_kantorovich`, `swapDefect4D_le_of_su2_krInterdep`, `su2ColdWindowUpTo_of_krInterdep`, `discreteDist`, `su2_discrete_krInterdep_at_241_and_chord_w1_ceiling`, `PlaqEdgeState4`, `isAdmissiblePlaqState4`, `plaqDischargingNetCharge`, `plaq_discharging_netCharge_nonpos`, `lemmaE6_component_degree_bound`, `axisProj4D`, `lat4DEdgeCount`, `loomisWhitney4D_card_cube_le_prod`, `lemmaLW4_lattice4D_edge_bound`, `contactComponent_ratio_le_6687_div_10000`, `contactCycle_total_exponent_2229_div_5000`, `betaIIIOfStandard`, `su2_coupling_convention_and_oneLoopSlope_clearance`, `all_sun_haar_contact_exponent_weld`, `su2_anchor_of_krInterdep_window`, `exitWindow_inverseSquareKnabe_and_pinnedTwist_bridge`, `crossover_engine_four_way_control_separation` | `CrossoverColdWindowKantorovichEngine4D` |
+| `heatBath4D_inverseSquare_threshold_bracket`, `heatBath4D_inverseSquare_threshold_lt_of_powerLaw`, `heatBath4D_inverseSquare_threshold_lt_of_powerLaw_side`, `exists_side_heatBath4D_inverseSquare_threshold_lt_of_powerLaw`, `heatBath4D_inverseSquare_threshold_lt_of_logLaw`, `lt_rpow_of_threshold_lt_powerLaw`, `le_heatBath4D_inverseSquare_threshold_of_invSq`, `le_heatBath4D_inverseSquare_threshold_of_powerLaw_ge_two`, `exists_side_threshold_lt_invSq_iff`, `heatBath4D_inverseSquare_threshold_gt_on_small_sides`, `gap_le_one_of_state_moved_by_one_projection`, `heatBath4D_box_gap_lt_threshold_of_single_link_state`, `sixtyFour_le_of_threshold_lt_of_le_one`, `heatBath4D_gap_of_box_gap_powerLaw`, `fencedWindow_gap_pos_of_patch_floor`, `fencedWindow_gap_pos_of_patch_floor_powerLaw`, `fencedWindow_patch_side_ge_of_gap_pos`, `window_dressedCutMid_poincare_of_fenced_roughSet_patch_floor`, `dirichlet_gap_lt_share_of_threshold`, `threshold_lt_quotient_of_gradient_share`, `quotient_lt_threshold_of_commutator_free_mode`, `faithfulCarrier_adSq_mulVec_self_eq_zero`, `faithfulCarrier_adSq_det_eq_zero`, `faithfulCarrier_adSq_exists_eigenvalue_eq_zero`, `su2ZeroMode_potential_collinear_eq_zero` | `MultiscaleUVRGBlockPolymerEngine4D` |
+| `edgeMatrix_eq_diff_mul_incidence`, `diffMatrix_det`, `treeIncidence_det_of_perm`, `universal_edgeMatrix_det`, `universal_bion_gram_det`, `f4_recovered_from_universal`, `e8_recovered_from_universal`, `d4_branched_bion_det`, `cycle_edgeMatrix_det_zero` | `AffineNodeUniversalDet` |
+| `weightedEdgeForm`, `weightedEdgeForm_nonneg`, `weightedEdgeForm_pos`, `weightedEdgeForm_ge` | `AffineNodeWeightedEdgeForm` |
+| `inDeletedNodeLattice_iff`, `det_deletedNode`, `f4_two_nodes_lattice`, `e8Deleted_blocks`, `e8Deleted_det`, `fourierS3_symm`, `fourierS3_sq`, `lines5_sub`, `planes5_sub`, `tempered_lt_lines5`, `tempered_lt_planes5`, `sl5_center_trivial` | `AffineNodeDeletionAndRankFourBuildingHecke` |
 
 ---
 
@@ -1554,8 +1796,9 @@ This section follows the settings that have a cold box along the whole dial, wit
 Section 3. It says where they begin and how far each cold box reaches (4.1), what holds on a
 compact stretch of them (4.2), that the ladder of 2.9 passes every one of them, what measures
 its rise and what a doubling that fails forces (4.3), where they can end (4.4), what stands at
-such an end and in what number (4.5), and what holds where the
-nulls that survive in the comparison stay few (4.6). Every statement printed with a Lean name
+such an end and in what number (4.5), what holds where the
+nulls that survive in the comparison stay few, and what the crossing from a cold box to a
+threshold asks of the means of `S` (4.6). Every statement printed with a Lean name
 is a theorem of the library: proven, and checked by the kernel. Section 4.8 lists the modules.
 
 ### 4.1 The settings that have a cold box
@@ -1816,6 +2059,241 @@ the comparison of that side is at most `1/75`,
 
 then cold boxes exist beyond every bound. The slope may grow with the setting in any
 continuous way, and with the side as fast as the number of doublings.
+
+*One-point slope at the last cold setting, forward curvature, vorticity envelopes, and scaling
+controls.*
+
+**Proven** (`swapDefect4D_le_taylor_of_curvature_forward`,
+`swapDefect4D_double_le_bar_of_slope_and_curvature`,
+`lastColdOf_add_le_double_of_slope_at_bar_and_curvature`,
+`slope_or_curvature_large_of_failed_gain`,
+`lastColdOf_dyadic_ge_of_slope_at_bar_and_curvature`,
+`lastColdOf_test_ladders_ge_of_slope_at_bar_and_curvature`,
+`unboundedCold_of_log_slope_at_bar_and_logSq_curvature`,
+`unboundedCold_of_envelope_vorticityShift`). The slope need only be tested at the single last cold
+setting of each side once the forward curvature `defectCurvature` (`2 Var_half(S) − Var_full(S)`)
+is bounded ahead of it:
+(i) For every compact group and continuous plaquette function, `N > 0`, `b > 0`, `δ ≥ 0`, and
+`defectCurvature ≤ K` on `[b, b + δ]`,
+
+    A(b + δ; N)  ≤  A(b; N) + A′(b; N) · δ + (K / 2) · δ² .
+
+For any continuous unitary representation `R`, a cold box `(b, N)` with
+`A′(b; N) · δ + (K/2) δ² ≤ 1/1200` makes `(b + δ, 2 N)` cold (`swapDefect4D_double_le_bar_of_slope_and_curvature`,
+asking no property of the group beyond compactness). For a compact connected simple Lie group,
+taking `b = lastColdOf G L N` gives `lastColdOf G L N + δ ≤ lastColdOf G L (2 N)`, and any
+doubling that fails to gain `δ` forces `A′(b; N) · δ + (K/2) δ² > 1/1200`, hence either
+`A′(b; N) · δ > 1/2400` or `K δ² > 1/1200` (`slope_or_curvature_large_of_failed_gain`).
+Finitely many doublings accumulate additively (`lastColdOf_dyadic_ge_of_slope_at_bar_and_curvature`),
+giving `b₂ + δ₂ + δ₄ ≤ b₈` and `b₃ + δ₃ ≤ b₆` on the ladders `2, 4, 8` and `3, 6`
+(`lastColdOf_test_ladders_ge_of_slope_at_bar_and_curvature`).
+(ii) For a base side `M > 0` and constants `c, κ > 0`, put `b_k = lastColdOf G L (2^k M)` and
+`A₀ = max(2400 c, 35 κ)`. If `A′(b_k; 2^k M) ≤ c (k + 1)` at each rung `k` and
+`defectCurvature ≤ κ² (k + 1)²` on `[b_k, b_k + 1 / (A₀ (k + 1))]`, then cold boxes exist beyond
+every bound (`unboundedCold_of_log_slope_at_bar_and_logSq_curvature`). Equivalently, in the band
+form for `M ≥ 2`, `β d / (4 c_K · dim 𝔤) · vorticityShift(β; 2^k M) ≤ F_env(β) · (k + 1)` on the
+band `A ≤ 1/75` above `b_k` for any continuous envelope `F_env` gives `UnboundedCold`
+(`unboundedCold_of_envelope_vorticityShift`).
+
+**Proven** (`hasDerivAt_scaling_comparison_at_level`, `scalingModelDefect_le_bar_iff`,
+`hasDerivAt_scalingModelDefect`, `hasDerivAt_scalingModelDefect_at_bar`, `hasDerivAt_twoLoopSpacing`,
+`asympFreeModel_slope_at_bar_and_on_the_band`, `unboundedCold_asympFreeModel`,
+`criticalModelDefect_le_bar_iff`, `criticalModel_isGreatest_cold`,
+`not_unboundedCold_criticalModel`, `hasDerivAt_criticalModel_at_lastCold`,
+`criticalModel_reciprocal_slopes_le`). For any scaling comparison `β ↦ f(N · a(β))` evaluated at
+a level `N · a(β) = x` with `a(β) ≠ 0`, the derivative in the setting is `(x · f′(x)) · (a′(β)/a(β))`,
+depending on the side only through `β`. Specialising to `scalingModelDefect a β N = (1/80) exp(1 − N a(β))`
+(cold iff `N a(β) ≥ 1`) separates the two control regimes:
+(i) For the two-loop spacing `a = twoLoopSpacing c₁` (`asympFreeModelDefect c₁`), the slope at a
+box on the bar is `(1/80)(1/c₁ − (51/121)/y)`, stays at most `1/(75 c₁)` across the band
+`N a(y) ≤ 1`, `A ≤ 1/75` independently of `N`, and cold boxes exist beyond every bound
+(`unboundedCold_asympFreeModel`).
+(ii) For a mass vanishing linearly at a critical setting `β_c`,
+`criticalModelDefect β_c β N = scalingModelDefect (fun b ↦ max (β_c − b) 0) β N`, the last cold
+setting of side `N > 0` is `β_c − 1/N`, its slope there is `N / 80`, the reciprocals of the slopes
+along `2^k M` have partial sums at most `160 / M`, and no box is cold at or above `β_c`.
+
+*What a hot end of the dial does to the bounds of the slope and of the curvature.* The
+statements of the passage before this one conclude cold boxes beyond every bound from a bound
+of the slope at the last cold settings and a bound of the curvature ahead of them. Read the
+other way, they say what a hot end of the dial (4.6) forces. Below, `A′` is the slope and
+`A″` the curvature of the comparison in the setting (`defectSlope`, `defectCurvature`).
+
+**Proven** (`le_taylor_of_hasDerivAt_of_le`, `isGreatest_lastColdOf`,
+`unboundedCold_of_log_slope_and_logSq_curvature_of_doubling`). The statements with the
+curvature use two laws of the comparison and no other: the doubling at the level `1/75`, and
+two derivatives in the setting.
+(i) Let `f`, `f′`, `f″` be real functions and `δ ≥ 0`. If at every `x` of `[b, b + δ]` the
+function `f` has the derivative `f′(x)`, the function `f′` has the derivative `f″(x)`, and
+`f″(x) ≤ K`, then
+
+    f(b + δ)  ≤  f(b) + f′(b) · δ + (K / 2) · δ² .
+
+(ii) For a compact connected simple Lie group and a side `N ≥ 1`, `lastColdOf G L N` is the
+greatest setting at which the box of side `N` is cold.
+(iii) Let `A` be a real function of a setting and a side, and say that it is cold at a
+setting `β` and a side `N` when `A(β; N) ≤ 1/80`. Let `A′` and `A″` be two more such
+functions, `M ≥ 1` a base side and `b_k` a number for every rung `k`, such that: a reading
+`A(β; N) ≤ 1/75` gives `A(β; 2·N) ≤ 1/80`, at every setting and every side; `b_k` is the
+greatest setting at which `A` is cold at the side `2^k · M`; and at every setting `x ≥ b_k`
+the function `β ↦ A(β; 2^k · M)` has the derivative `A′(x; 2^k · M)` and the function
+`β ↦ A′(β; 2^k · M)` has the derivative `A″(x; 2^k · M)`. If, for two numbers `c, κ > 0` and
+`A₀ = max(2400 c, 35 κ)`, at every rung `k`
+
+    A′(b_k; 2^k · M)  ≤  c · (k + 1) ,
+    A″(x; 2^k · M)  ≤  κ² · (k + 1)²        for  b_k ≤ x ≤ b_k + 1 / (A₀ · (k + 1)) ,
+
+then `A` has cold boxes beyond every bound: for every `B` there are a setting `β ≥ B` and a
+side `N ≥ 1` at which `A` is cold (`UnboundedCold`).
+
+By (ii), the statement `unboundedCold_of_log_slope_at_bar_and_logSq_curvature` of the passage
+before this one is (iii) at the comparison of a simple group; and
+`swapDefect4D_le_taylor_of_curvature_forward` is (i) at the comparison of a compact group.
+
+**Proven** (`not_unboundedCold_of_hotFrom`, `exists_hotFrom_iff_not_unboundedCold`,
+`exists_isGreatest_cold_of_hotFrom`, `lastColdOf_lt_of_hotFrom`). Say that a function `A` of a
+setting and a side is **hot from `β_c` on** (`HotFrom`) when `A(β; N) > 1/80` at every setting
+`β ≥ β_c` and every side `N ≥ 1`. For the comparison of a carrier and a setting `β_c > 0`
+these are the words by which 4.6 defines a hot end of the dial; here they are said of any
+function and of any `β_c`. For a compact connected simple Lie group whose cold boxes do not
+exist beyond every bound, (ii) of the statement of 4.4 on the setting `β_s` says that the
+comparison is hot from `β_s` on.
+(i) A function that is hot from some `β_c` on does not have cold boxes beyond every bound;
+and a function is hot from some `β_c` on **if and only if** it does not have cold boxes
+beyond every bound.
+(ii) Let `A` be hot from `β_c` on, and let `N ≥ 1` be a side at which `A(β; N)` is continuous
+in `β` and `A` is cold at some setting. Then there is a greatest setting `b` at which `A` is
+cold at the side `N`, and `b < β_c`.
+(iii) If the comparison of a compact connected simple Lie group is hot from `β_c` on, then
+`lastColdOf G L N < β_c` at every side `N ≥ 1`.
+
+**Proven** (`frequently_slope_or_curvature_gt_of_hotFrom`,
+`swapDefect4D_frequently_slope_or_curvature_gt_of_hotFrom`,
+`lastColdOf_frequently_slope_or_curvature_gt_of_hotFrom`,
+`frequently_band_slope_gt_envelope_of_hotFrom`,
+`frequently_vorticityShift_gt_envelope_of_hotFrom`). *With a hot end, the bounds fail at
+infinitely many rungs.*
+(i) Let `A`, `A′`, `A″`, `M` and `b_k` be as in
+`unboundedCold_of_log_slope_and_logSq_curvature_of_doubling`, and let `A` be hot from some
+`β_c` on. Then for all `c, κ > 0`, with `A₀ = max(2400 c, 35 κ)`, there are infinitely many
+rungs `k` at which
+
+    A′(b_k; 2^k · M)  >  c · (k + 1)
+    or    A″(x; 2^k · M)  >  κ² · (k + 1)²    at some  x  of  [ b_k ,  b_k + 1 / (A₀ · (k + 1)) ] .
+
+(ii) Let `G` be a compact group and `R` a continuous unitary representation of it, with `s`
+the real part of its character, and let the comparison be hot from some `β_c` on. Then for
+every base side `M ≥ 1` every side `2^k · M` has a greatest cold setting `b_k`, and (i) holds
+at these settings with the slope and the curvature of the comparison. Nothing is asked of the
+group beyond compactness: the statement holds for a commutative group as for a simple one.
+(iii) Let `(G, L)` be a compact connected simple Lie group whose comparison is hot from some
+`β_c` on, and `M ≥ 1` a base side. Then (i) holds at the last cold settings
+`b_k = lastColdOf G L (2^k · M)`. And for every continuous function `F_env` of the setting
+there are infinitely many rungs `k` with a setting `β ≥ b_k` at which
+
+    A(β; 2^k · M)  ≤  1/75        and        A′(β; 2^k · M)  >  F_env(β) · (k + 1) ;
+
+for `M ≥ 2`, at such a setting `β d / (4 c_K · dim 𝔤) · vorticityShift(β; 2^k · M)` exceeds
+`F_env(β) · (k + 1)`, by the identity of 5.14.
+
+The steps. If the two bounds of (i) held at every rung from a rung `k₀` on, the ladder of the
+base side `2^{k₀} · M` would have them at every rung, with `c · (k₀ + 1)` and `κ · (k₀ + 1)`
+in the places of `c` and `κ`, because `k₀ + j + 1 ≤ (k₀ + 1) · (j + 1)`. The function would
+then have cold boxes beyond every bound, and a function that is hot from `β_c` on has none at
+or above `β_c`. In (ii) the comparison of the side `2^k · M` is continuous in the setting and
+is zero at the setting zero, so that side has a greatest cold setting, below `β_c`; it is
+positive, and the comparison has its two derivatives from it on. The statement with `F_env`
+is `unboundedCold_of_continuous_envelope_linear_slopes` read in the same way, with the
+envelope `(k₀ + 1) · max(F_env, 0)`.
+
+**Proven** (`lastColdOf_add_sum_gains_lt_of_hotFrom`, `lastColdOf_test_ladders_lt_of_hotFrom`).
+*Finitely many doublings put every hot end above the sum of their gains.* Let `(G, L)` be a
+compact connected simple Lie group, `M ≥ 1` a base side and `b_k = lastColdOf G L (2^k · M)`.
+For every rung `k < n` let `δ_k ≥ 0` and `K_k` be numbers with `A″(x; 2^k · M) ≤ K_k` at
+every setting `x` of `[b_k, b_k + δ_k]` and
+
+    A′(b_k; 2^k · M) · δ_k + (K_k / 2) · δ_k²  ≤  1/1200 .
+
+Then every `β_c` from which the comparison is hot has
+
+    b_0 + δ_0 + … + δ_{n−1}  <  β_c .
+
+On the ladders `2, 4, 8` and `3, 6`, with such numbers at the sides `2`, `4` and `3`, it has
+`b₂ + δ₂ + δ₄ < β_c` and `b₃ + δ₃ < β_c`, the subscripts naming the sides. The steps: the
+last cold setting of the side `2^n · M` is at least the left side, by
+`lastColdOf_dyadic_ge_of_slope_at_bar_and_curvature` of the passage before this one, and the
+last cold setting of every side is below `β_c`.
+
+*Three functions with a hot end.* None of the three is the comparison of a lattice: each is a
+function of a setting and a side, given by a formula.
+
+**Proven** (`criticalModel_hotFrom`, `criticalModel_double_of_le_seventy_five`,
+`criticalModel_eventually_slope_at_lastCold_gt`). The function `criticalModelDefect β_c` of
+the passage before this one is hot from `β_c` on and has the doubling at the level `1/75`.
+For every base side `M ≥ 1` and every real `c`, its slope at the last cold setting
+`β_c − 1/(2^k · M)` of the side `2^k · M` exceeds `c · (k + 1)` at every rung from some rung
+on.
+
+**Proven** (`analyticControlLastCold_pos`, `analyticControlLastCold_lt_one`,
+`analyticControlLastCold_pow`, `analyticControl_eq_of_nonneg`,
+`analyticControl_isGreatest_lastCold`, `analyticControl_hotFrom_one`,
+`hasDerivAt_analyticControl`, `deriv_analyticControl_at_lastCold_ge`,
+`analyticControl_eventually_slope_at_lastCold_gt`,
+`analyticControl_eventually_slope_at_lastCold_gt_envelope`,
+`analyticControl_counterexample`). The function `analyticControl` is, at every setting
+`β ≥ 0` and every side `N ≥ 1`,
+
+    analyticControl(β; N)  =  ½ · log( 1 + β^{2N} ) .
+
+It has the twelve laws that `SoftLaws` gathers, the doubling at the level `1/75` among them;
+each of the twelve is a theorem of the library for the comparison of `SU(2)`. And it is
+real-analytic in the setting at every `β > 0`.
+(i) It is hot from the setting `1` on.
+(ii) The greatest setting at which it is cold at the side `N ≥ 1` is
+
+    b(N)  =  ( e^{1/40} − 1 )^{1/(2N)}        (`analyticControlLastCold`),
+
+with `0 < b(N) < 1` and `b(N)^{2N} = e^{1/40} − 1`.
+(iii) At every `β > 0` and every side `N ≥ 1` its derivative in the setting is
+`N · β^{2N−1} / (1 + β^{2N})`, and at `b(N)` the derivative is at least `N / 41`.
+(iv) So for every base side `M ≥ 1`, every real `c` and every continuous function `F_env` of
+the setting, its slope at `b(2^k · M)`, at the side `2^k · M`, exceeds `c · (k + 1)` and
+exceeds `F_env(b(2^k · M)) · (k + 1)` at every rung from some rung on.
+
+The statement `analyticControl_counterexample` gathers, for every base side `M ≥ 1`: the
+doubling at the level `1/75`, the twelve laws, the analyticity at every `β > 0`, (i), (ii) at
+the sides `2^k · M`, two derivatives in the setting at every setting from `b(2^k · M)` on, the
+slopes of (iv) against every real `c`, and the absence of cold boxes beyond every bound.
+
+**Proven** (`hasDerivAt_flatBarModelDefect`, `hasDerivAt_flatBarModelSlope`,
+`flatBarModel_double_of_le_seventy_five`, `flatBarModel_hotFrom`,
+`flatBarModel_isGreatest_cold`, `flatBarModelSlope_at_lastCold`,
+`flatBarModel_frequently_curvature_gt`). Put, for a real `β_c`,
+
+    F(β; N)  =  1/80 + ( N · (β − β_c) + 1 )³        (`flatBarModelDefect`),
+
+with the derivative `3 N · (N · (β − β_c) + 1)²` in the setting (`flatBarModelSlope`), whose
+derivative is `6 N² · (N · (β − β_c) + 1)` (`flatBarModelCurvature`). This function has the
+doubling at the level `1/75` and is hot from `β_c` on. The greatest setting at which it is
+cold at the side `N ≥ 1` is `β_c − 1/N`, and its slope there is `0`, at every side. For every
+base side `M ≥ 1` and all `c, κ > 0` there are infinitely many rungs `k` at which its second
+derivative, at the side `2^k · M`, exceeds `κ² · (k + 1)²` at some setting `x` with
+
+    β_c − 1/(2^k · M)  ≤  x  ≤  β_c − 1/(2^k · M) + 1 / ( max(2400 c, 35 κ) · (k + 1) ) .
+
+*What these statements say, and what they do not.* Neither a hot end of the dial of a group
+nor its absence is proved here: every statement above with a hot end takes it as its
+hypothesis. The function `analyticControl` shows that a bound of the slope at the last cold
+settings does not follow from the twelve laws together with analyticity in the setting: it
+has them, and its slope at the last cold setting of the side `N` is at least `N / 41`. It
+does not show that the bound fails for the comparison of a group: that comparison has laws
+that the twelve do not hold, the identities of the slope of 5.14 among them. The third
+function is negative at the setting `β_c − 3/N`, which the twelve laws exclude; it has the
+two laws that the step uses, a hot end, and the slope `0` at every last cold setting. So, by
+those two laws, a bound of the slope at the last cold settings with no bound of the
+curvature ahead of them excludes no hot end; and bounds of the curvature at finitely many
+doublings exclude one up to the last cold setting of the base side plus the sum of the gains,
+and not beyond.
 
 ### 4.4 The first setting with no cold box
 
@@ -2147,6 +2625,1407 @@ summability asked of the losses). Then cold boxes exist beyond every bound (`Unb
 the last cold settings of the ladder tend to infinity, and the time-slice datum of 2.9 carries
 the mass gap `(13/80)/(M · a_UV)` along those diverging settings.
 
+**Proven** (`unboundedCold_of_step_below_far_cold_couplings`,
+`unboundedCold_of_coarse_step_below`, `simple_unboundedCold_of_coarse_step_below`,
+`simple_gap_along_lastCold_and_tendsto_of_coarse_step_below`,
+`simple_gap_along_lastCold_and_tendsto_of_relative_bounds`). The coarse setting of that step
+may be any colder setting, and the loss may be `131/6300`. For every compact connected simple
+Lie group with `c = 1/(24 d)`, one blocking ratio `b ≥ 1` and one shift `Δ > 0`, suppose that
+every setting `β_f ≥ c` and every side `N ≥ 32 · 13728` admit a setting `β_c ∈ [0, β_f − Δ]`
+with `A(β_f; b N) ≤ A(β_c; N) + 131/6300`. Then cold boxes exist beyond every bound, the last
+cold settings of the ladder tend to infinity, and the time-slice datum of 2.9 carries the mass
+gap `(13/80)/(M · a_UV)` along them. The walk takes the smaller box at thirty-two times a cold
+side, where it reads at most `1/700` at every colder setting (`carrier_far`), and
+`131/6300 = 1/45 − 1/700`. The setting at which the two boxes match is admitted; at `b = 2` it
+lies below the window `[β_f − c, β_f − c/2]`.
+
+The two inequalities of 6.2 give this step with `b = 2`, and with it the gap. Let `D_half` and
+`D_full` be the factors of 6.2 for continuous block kernels `K_half ≥ 0`, `K_full` of unit
+integral, from the two boxes of the side `2N` at the setting `β_f` to those of the side `N` at
+a colder setting `0 ≤ β_c ≤ β_f − Δ`, both factors positive, and let `E_half`, `E_full` be
+continuous energies of the configurations of the two boxes of the side `N`. If at every
+setting `β_f ≥ c` and every side `N ≥ 32 · 13728` such a setting, such kernels and such
+energies exist with
+
+    log D_half ≤ κ_half + ε_half E_half,        κ_full − ε_full E_full ≤ log D_full,
+
+    2 κ_half − κ_full + 2 ε_half ⟨E_half⟩ + ε_full ⟨E_full⟩ ≤ 131/6300,
+
+the first mean taken with the coarse Boltzmann weight of the box `half N` at `β_f` and the
+second with the wave of the box `full N` at `β_c`, then cold boxes exist beyond every bound,
+the last cold settings tend to infinity, and the time-slice datum of 2.9 carries the mass gap
+`(13/80)/(M · a_UV)` along them. The mass gap along diverging last cold settings is thereby two
+inequalities on one block step, each on one box, with one fixed numerical budget.
+
+**Proven** (`simple_gap_along_lastCold_and_tendsto_of_log_mean_at_a_depth`,
+`simple_gap_along_lastCold_and_tendsto_of_relative_bounds_at_a_depth`,
+`log_mean_loss_le_of_further_common_kernels`,
+`integral_mul_log_le_integral_pushWeight_mul_log`, `pushWeight_mul_pos`). The hypothesis may be
+asked after any further common block steps, in the one-sided form of 6.2, with the energies and
+the means of the coarser boxes. Let `K_half`, `K_full` be continuous block kernels of unit
+integral from the two boxes of the side `2N` to those of the side `N`, and `Q_half`, `Q_full`
+continuous further kernels of unit integral onto coarser boxes of any shape, `Q_full ≥ 0`. On
+each coarser box let `P` be the wave of the side `2N` at `β_f` carried through both kernels, `C`
+the wave of the side `N` at `β_c` carried through the further kernel, and `ρ` their ratio,
+`P = C · ρ`, with `ρ_full > 0` continuous. If at every setting `β_f ≥ c` and every side
+`N ≥ 32 · 13728` such a setting `0 ≤ β_c ≤ β_f − Δ`, such kernels and such ratios exist with
+
+    2 log ⟨ρ_half⟩ − ⟨log ρ_full⟩ ≤ 131/6300,
+
+both means taken with `C`, then cold boxes exist beyond every bound, the last cold settings
+tend to infinity, and the time-slice datum of 2.9 carries the mass gap `(13/80)/(M · a_UV)`
+along them. No sign of `K_half`, `K_full`, `Q_half` or `ρ_half` is asked. The same three
+conclusions follow from two inequalities between the weights of the coarser boxes,
+
+    P_half ≤ e^{κ_half + ε_half E_half} · C_half,        e^{κ_full − ε_full E_full} · C_full ≤ P_full,
+
+    2 κ_half − κ_full + 2 log ⟨e^{ε_half E_half}⟩ + ε_full ⟨E_full⟩ ≤ 131/6300,
+
+with continuous energies `E_half`, `E_full` of the coarser boxes and both means taken with `C`.
+At one bare block step the budget of the statement before is at least this one-sided loss (6.2).
+
+**Proven** (`simple_gap_along_lastCold_and_tendsto_of_centred_relative_bounds_at_a_depth`,
+`simple_gap_along_lastCold_and_tendsto_of_centred_variance_at_a_depth`,
+`comparison_step_le_of_relative_bounds_and_centred_exp_moment`,
+`comparison_step_le_of_relative_bounds_and_centred_variance`, `log_mean_exp_centred_le`,
+`exp_le_one_add_add_sq_mul_exp_abs`). The energy of the half box may be read from its mean, and
+then the half box enters the budget through a constant and a variance. Let `m_half = ⟨E_half⟩`
+be the mean of `E_half` under `C_half`. With the first inequality written
+
+    P_half ≤ e^{κ_half + ε_half (E_half − m_half)} · C_half,
+
+its constant `κ_half` is the constant of the inequality before plus `ε_half ⟨E_half⟩`, and the
+three conclusions follow from
+
+    2 κ_half − κ_full + 2 log ⟨e^{ε_half (E_half − m_half)}⟩ + ε_full ⟨E_full⟩ ≤ 131/6300.
+
+The mean that stays is of the second order. For a weight `C ≥ 0`, a function `E` with the
+mean `m` under `C` and `|E − m| ≤ c`, and every real `ε`,
+
+    log ⟨e^{ε (E − m)}⟩  ≤  ε² · e^{|ε| c} · ⟨(E − m)²⟩,
+
+from `e^x ≤ 1 + x + x² e^{|x|}` at every real `x`. So with `Q_half ≥ 0` and
+`|E_half − m_half| ≤ c_half` the three conclusions follow from
+
+    2 κ_half − κ_full + 2 ε_half² e^{|ε_half| c_half} ⟨(E_half − m_half)²⟩ + ε_full ⟨E_full⟩ ≤ 131/6300:
+
+beyond its constant, the half box costs at most `2 ε_half² e^{|ε_half| c_half}` times the
+variance of its energy.
+
+**Proven** (`simple_gap_along_lastCold_and_tendsto_of_doubly_centred_relative_bounds_at_a_depth`,
+`simple_gap_along_lastCold_and_tendsto_of_doubly_centred_variance_at_a_depth`,
+`comparison_step_le_of_doubly_centred_relative_bounds`,
+`comparison_step_le_of_doubly_centred_relative_bounds_and_variance`). The full box may be read
+from its mean too, and then no term of the budget carries `ε_full`. Let `m_full = ⟨E_full⟩` be
+the mean of `E_full` under `C_full`. With the second inequality written
+
+    e^{κ_full − ε_full (E_full − m_full)} · C_full ≤ P_full,
+
+the three conclusions follow from
+
+    2 κ_half − κ_full + 2 log ⟨e^{ε_half (E_half − m_half)}⟩ ≤ 131/6300,
+
+and, with `Q_half ≥ 0` and `|E_half − m_half| ≤ c_half`, from
+
+    2 κ_half − κ_full + 2 ε_half² e^{|ε_half| c_half} ⟨(E_half − m_half)²⟩ ≤ 131/6300.
+
+The first-order part of the loss is then `2 κ_half − κ_full` alone. It is twice the mean of the
+logarithm of the ratio on the half box minus its mean on the full box when the two inequalities
+are equalities, and it carries any gap between the two constants otherwise.
+
+**Proven** (`simple_gap_along_lastCold_and_tendsto_of_doubly_centred_tiltVar_at_a_depth`,
+`simple_gap_along_lastCold_and_tendsto_of_doubly_centred_range_at_a_depth`,
+`comparison_step_le_of_doubly_centred_relative_bounds_and_tiltVar`,
+`comparison_step_le_of_doubly_centred_relative_bounds_and_range`,
+`log_mean_exp_centred_le_of_tiltVar`, `log_mean_exp_centred_le_half_sq`, `log_tiltMom_zero_le`,
+`le_taylor_two_of_deriv2_le`). *Beyond its constant the half box costs `ε_half²` times a
+variance along the tilt: no supremum stands in an exponent.* For a continuous weight `C ≥ 0` of
+positive total on the configurations of a box and a continuous `X`, write `⟨·⟩_t` for the mean
+with the weight `C e^{tX}` (`tiltMom`, `tiltMom_zero_pos`, `continuous_tiltMom_integrand`). The
+derivative in `t` of the total of `X^k C e^{tX}` is the total of `X^{k+1} C e^{tX}`
+(`hasDerivAt_tiltMom`), so the logarithm of the total of `C e^{tX}` has the derivative `⟨X⟩_t`
+(`hasDerivAt_log_tiltMom_zero`), and `⟨X⟩_t` has the derivative
+
+    Var_t(X)  =  ⟨X²⟩_t − ⟨X⟩_t²,
+
+the variance of `X` under `C e^{tX}` (`tiltVar`, `hasDerivAt_tiltMean`, `var_form`). The
+variance of `X − m` under `C e^{t (X − m)}` is `Var_t(X)` for every real `m`
+(`tiltVar_sub_const`, `var_shift_real`), and `Var_t(X) ≤ c²` at every `t` where `|X| ≤ c`
+(`tiltVar_le_sq_of_abs_le`). A function whose second derivative is at most `v` between `0` and
+`ε` is at `ε` at most its value at `0` plus `ε` times its slope at `0` plus `v ε²/2`, for `ε`
+of either sign. So for a continuous `E` with the mean `m` under `C` and every real `ε`,
+
+    log ⟨e^{ε (E − m)}⟩  ≤  v ε² / 2,
+
+the mean taken with `C`, where `v` bounds the variance of `E − m` under `C e^{t (E − m)}` for
+every `t` between `0` and `ε`; and
+
+    log ⟨e^{ε (E − m)}⟩  ≤  c² ε² / 2        where |E − m| ≤ c.
+
+With the two inequalities of the statement before, `Q_half ≥ 0` and the two means, the three
+conclusions follow from
+
+    2 κ_half − κ_full + ε_half² · v ≤ 131/6300,
+
+`v` a bound of the variance of `E_half − m_half` under `C_half e^{t (E_half − m_half)}` for
+every `t` between `0` and `ε_half`, and from
+
+    2 κ_half − κ_full + ε_half² c_half² ≤ 131/6300        where |E_half − m_half| ≤ c_half.
+
+For an energy that is a sum over `n` places of terms bounded by `c₁`, `2 n c₁` bounds
+`|E_half − m_half|`: the factor `e^{|ε_half| c_half}` of the statement before is then
+`e^{2 |ε_half| n c₁}`, the term through the range is `4 ε_half² n² c₁²`, and a variance along
+the tilt of at most `n` times a constant costs `ε_half² n` times that constant.
+
+**Proven** (`simple_gap_along_lastCold_and_tendsto_of_tilt_mean_shift_at_a_depth`,
+`comparison_step_le_of_envelopes_and_tilt_mean_shift`,
+`comparison_step_le_of_envelopes_slope_and_curvature`,
+`comparison_step_le_of_envelopes_and_two_exp_means`,
+`comparison_step_le_of_weight_bounds_and_two_exp_means`,
+`two_log_tiltMom_sub_le_of_meanShift`, `two_log_tiltMom_sub_le_of_curvature`). *With the
+exponential mean kept on the full box too, the budget is the two constants and the shift of
+the mean of the energy between the two tilted boxes: it has no second-order term.* Write the
+two inequalities with one sign,
+
+    P_half ≤ e^{κ_half + E_half} · C_half,        e^{κ_full + E_full} · C_full ≤ P_full,
+
+with `Q_full ≥ 0`. Then
+
+    A(β_f; 2N) ≤ A(β_c; N) + 2 κ_half − κ_full + 2 log ⟨e^{E_half}⟩ − log ⟨e^{E_full}⟩,
+
+the two means with `C_half` and with `C_full`: the total of the full box is bounded below
+through the exponential mean itself, where the statements before take its tangent at the mean.
+For a weight `C` and an energy `E` write `⟨E⟩_t` for the mean of `E` with the weight `C e^{tE}`
+(`tiltMean`; at `t = 0` it is the mean with `C`, `tiltMean_zero`, `tiltMom_zero_at_zero`,
+`tiltMom_zero_at_one`). The logarithm of the total of `C e^{tE}` has the derivative `⟨E⟩_t`,
+and `⟨E⟩_t` has the derivative `Var_t(E) ≥ 0`, so it does not fall as `t` rises
+(`log_tiltMom_zero_hasDerivAt`, `tiltMean_hasDerivAt`, `tiltVar_nonneg`, `tiltMean_mono`). The
+difference of the two logarithms above is therefore the integral over `[0, 1]` of
+
+    2 ⟨E_half⟩_t − ⟨E_full⟩_t,
+
+the shift of the mean of the energy between the two tilted boxes, and a function whose
+derivative is at most `σ` on `[0, 1]` rises by at most `σ` from `0` to `1`
+(`sub_le_of_deriv_le_on_unit`). So, with `Q_half ≥ 0` too, the three conclusions follow from
+
+    2 ⟨E_half⟩_t − ⟨E_full⟩_t ≤ σ   for every t of [0, 1],        2 κ_half − κ_full + σ ≤ 131/6300,
+
+and the step holds with the budget
+
+    2 κ_half − κ_full + σ₀ + w/2,
+
+where `2 ⟨E_half⟩_0 − ⟨E_full⟩_0 ≤ σ₀` and `2 Var_t(E_half) − Var_t(E_full) ≤ w` on `[0, 1]`:
+the variances of the two boxes enter as a difference. For energies that are sums of the same
+terms on the two boxes, the full box holding each term of the half box twice, the shift is the
+sum over the terms of the differences of their means between the two tilted boxes.
+
+**Proven** (`simple_gap_along_lastCold_and_tendsto_of_stapled_slope_and_curvature_below`,
+`simple_gap_along_lastCold_and_tendsto_of_tiltZeroSlopeBound_below`,
+`simple_gap_along_lastCold_and_tendsto_of_blocked_slope_and_curvature_below`,
+`swapDefect4D_blocked_le_of_firstWeight_and_curvature`, `logPairDefect_tilt_le_of_curvature`,
+`hasDerivAt_tiltPairSlope`). For the stapled kernel the budget is a difference of two means plus
+half of a difference of two variances, with no bound at single configurations. Let `R_half` and
+`R_full` be the logarithms of the factors `D_half`, `D_full` of 6.2 for one stapled block step
+from the side `2N` at `β_f` to the side `N` at a colder setting `β_c` (`remHalf`, `remFull`),
+and tilt the wave of each box at `β_c` by `e^{τ R}`, `0 ≤ τ ≤ 1`. If at every setting `β_f ≥ c`
+and every side `N ≥ 32 · 13728` there are a setting `0 ≤ β_c ≤ β_f − Δ`, a sharpness of the kernel
+and a number `κ`, of either sign, with
+
+    2 Var_τ(R_half) − Var_τ(R_full) ≤ κ   (0 ≤ τ ≤ 1),        2 ⟨R_half⟩ − ⟨R_full⟩ + κ/2 ≤ 131/6300,
+
+the two means taken with the wave at `β_c` and the variances with the tilted waves, then cold
+boxes exist beyond every bound, the last cold settings tend to infinity, and the time-slice
+datum of 2.9 carries the mass gap `(13/80)/(M · a_UV)` along them. Here the constants of the
+two inequalities before are the means of the logarithms themselves, each box is read from its
+own mean, and the full box enters the second order with the opposite sign: the comparison of
+the side `2N` at `β_f` is at most the one of the side `N` at `β_c` plus the slope at tilt zero
+plus half of a bound of the curvature (6.11, `swapDefect4D_le_of_tiltZeroSlopeBound`). No sum of
+the losses over the steps is asked. The same holds after any numbers of stapled block steps on
+the two sides, compared on one coarser side `M′` with `2^{n₀} M′ = N` and `2^{n₁} M′ = 2N`: the
+slope at the first blocked weight plus half of a bound of the curvature of the tilt between the
+two blocked weights is asked to be at most `131/6300` (`pairTiltSlopeAt`, `pairCurvatureAt`).
+For every pair of log-weights on the two boxes and a direction on each, the curvature
+`2 Var_τ(R_half) − Var_τ(R_full)` is the derivative of the slope `2 ⟨R_half⟩_τ − ⟨R_full⟩_τ`, and
+a bound `κ` of it on `[0, 1]` bounds the whole tilt by the slope at zero plus `κ/2`.
+
+**Proven** (`simple_gap_along_lastCold_and_tendsto_of_slice_terms`,
+`simple_unboundedCold_of_doubled_step_below`, `comparison_step_le_of_slice_terms`,
+`comparison_step_le_of_energy_bounds`, `boxFull4D_two_mul_eq_cons4`,
+`exp_sub_one_le_one_div_seven_thousand`). *Where the two energies are sums of terms of single
+slices, the first-order part of the loss is paid by the comparison of the colder box.* Take
+the colder box at the side `2N`: let `W` be the weight of the wave at `β_c` on its box of half
+the length and on its box of the full length, and let `P_half`, `P_full` be functions on these
+two boxes with the totals of the two boxes of the side `4N` at `β_f`. If
+
+    P_half ≤ e^{κ_half + E_half} · W,        e^{κ_full + E_full} · W ≤ P_full
+
+at every configuration, with continuous energies `E_half`, `E_full`, then
+
+    A(β_f; 4N) ≤ A(β_c; 2N) + 2 κ_half − κ_full + 2 log ⟨e^{E_half − ⟨E_half⟩}⟩ + ( 2 ⟨E_half⟩ − ⟨E_full⟩ ),
+
+the means taken with the wave at `β_c`, each in its own box: a part of the second order on the
+box of half the length, and a part of the first order, a difference of two means. Let now
+`E_half = Σ_i o_i` be a sum of finitely many functions of single slices, each continuous,
+unchanged by the re-basings of its slice, with `0 ≤ o_i ≤ c_i`, read at one slice of the box
+of half the length; and let `E_full` be the sum of the same functions, each read at two slices
+of the box of the full length. By the statement of 6.7 on the mean of a function of one slice,
+
+    2 ⟨E_half⟩ − ⟨E_full⟩  ≤  2 · (Σ_i c_i) · (e^{A(β_c; 2N)} − 1),
+
+so that
+
+    A(β_f; 4N) ≤ A(β_c; 2N) + 2 κ_half − κ_full + 2 log ⟨e^{E_half − ⟨E_half⟩}⟩ + 2 (Σ_i c_i)(e^{A(β_c; 2N)} − 1).
+
+On the walk the box of the side `N` reads at most `1/700` at every colder setting, so by the
+doubling of 2.5 the box of the side `2N` reads at most `68/700² = 68/490000` there, and
+`e^{68/490000} − 1 ≤ 1/7000`. Hence: if at every setting `β_f ≥ c` and every side
+`N ≥ 32 · 13728` there are a setting `0 ≤ β_c ≤ β_f − Δ` and such `P_half`, `P_full`, slice terms
+and constants with
+
+    2 κ_half − κ_full + 2 log ⟨e^{E_half − ⟨E_half⟩}⟩ + (Σ_i c_i)/3500  ≤  1/50,
+
+then cold boxes exist beyond every bound, the last cold settings tend to infinity, and the
+time-slice datum of 2.9 carries the mass gap `(13/80)/(M · a_UV)` along them. No mean of an
+energy stands in this budget: the first-order part costs the sum of the suprema of the slice
+terms divided by `3500`, and `68/490000 + 1/50 ≤ 1/45`; with its other terms at zero the
+budget admits a sum of the suprema of `70`. The walk is the one above at the ratio four: cold
+boxes exist beyond every bound if at every `β_f ≥ c` and every `N ≥ 32 · 13728` some
+`0 ≤ β_c ≤ β_f − Δ` has the box of the side `4N` at `β_f` at most `1/45` whenever the box of the
+side `2N` at `β_c` is at most `68/490000`.
+
+**Proven** (`simple_gap_along_lastCold_and_tendsto_of_sliceTermStep_at_a_depth`,
+`simple_unboundedCold_of_deep_step_below`, `unboundedCold_of_step_below_deep_cold_couplings`,
+`swapDefect4D_deep`, `swapDefect4D_le_of_sliceTermStep`, `SliceTermStep`, `deepBar`). *Asked at
+a depth of the colder box, the step from slice terms has no cap on the sum of their suprema.*
+On the walk the box of the side `N` reads at most `1/700` at every colder setting, and the
+doubling of 2.5 taken `j` times gives the box of the side `2^j N` at most
+
+    δ(j) = (68/700)^{2^j} / 68,
+
+with `δ(0) = 1/700`, `δ(1) = 68/490000`, `δ(4) < 10⁻¹⁸`, `δ(6) < 10⁻⁶⁶` (`deepBar_zero`,
+`deepBar_one`, `deepBar_four_lt`, `deepBar_six_lt`; `deepBar_pos`, `deepBar_le`,
+`deepBar_succ`). Let `J` be any function of the side, and write `K = 2^{J(N)} N`. If at every
+setting `β_f ≥ c` and every side `N ≥ 32 · 13728` there is a setting `0 ≤ β_c ≤ β_f − Δ` for which
+the box of the side `4K` at `β_f` reads at most `1/45` whenever the box of the side `2K` at
+`β_c` reads at most `δ(J(N) + 1)`, then cold boxes exist beyond every bound: the walk passes
+from the side `N` to sixteen times the side `4K` (`deepSide`, `le_deepSide`). With the two
+inequalities of the statement before at the side `2K`,
+
+    P_half ≤ e^{κ_half + E_half} · W,        e^{κ_full + E_full} · W ≤ P_full,
+
+`E_half` a sum of slice terms with `0 ≤ o_i ≤ c_i` and `E_full` the same terms at two slices
+each, the three conclusions (cold boxes beyond every bound, last cold settings that tend to
+infinity, the mass gap `(13/80)/(M · a_UV)` of the time-slice datum along them) follow from
+
+    2 κ_half − κ_full + 2 log ⟨e^{E_half − ⟨E_half⟩}⟩ + ( 4 · Σ_i c_i + 1 ) · δ(J(N) + 1)  ≤  1/45
+
+(`e^x − 1 ≤ 2x` on `[0, 1/2]`, `exp_sub_one_le_two_mul`). The sum of the suprema enters only
+times `δ(J(N) + 1)`: at the depth `J = 5` a sum of `10⁶³` costs less than `1/200`, and a sum
+that grows like a power of the side is paid by a depth of the order of the logarithm of the
+logarithm of the side. The budget then asks of the two inequalities their constants and the
+second-order part on the box of half the length.
+
+**Proven** (`simple_gap_along_lastCold_and_tendsto_of_twoSliceTermStep_where_cold_at_a_depth`,
+`simple_gap_along_lastCold_and_tendsto_of_twoSliceTermStep_at_a_depth`,
+`comparison_step_le_of_twoSlice_terms`, `swapDefect4D_le_of_twoSliceTermStep`,
+`TwoSliceTermStep`, `box_twoSliceFn_family_mean_shift_of_le`,
+`simple_unboundedCold_of_two_deep_step_below`,
+`unboundedCold_of_step_below_two_deep_cold_couplings`). *The step holds for energies that are
+sums of terms on two slices, of either sign; their first-order part is paid by the reading of
+the colder box of half the side, and at a depth it has no cap.* Let the energies of the two
+inequalities at the side `2K` be sums of terms on two slices: `E_half` is the sum over `i` of
+`Φ_i` read at a place of the half box, and `E_full` the sum of the same terms at two places of
+the full box each, where each `Φ_i` is a continuous function of the configurations of two
+slices, unchanged by the re-basings of each, with `|Φ_i| ≤ C_i`, read at a slice and at the
+slice `n_i + 1 ≤ K` stops later (`pairAt`). No sign of the terms is asked. With
+
+    P_half ≤ e^{κ_half + E_half} · W,        e^{κ_full + E_full} · W ≤ P_full
+
+at every configuration, `W` the weight of the wave at the colder setting `y ≥ 0`, the hotter
+setting `y′ ≥ 0`, and `a ≤ 1/40` a bound of the reading `A(y; K)` of the box of half the side,
+
+    A(y′; 4K) ≤ A(y; 2K) + 2 κ_half − κ_full + 2 log ⟨e^{E_half − ⟨E_half⟩}⟩ + 6 · (Σ_i C_i) · ( e^{43 a} − 1 )
+
+(`comparison_step_le_of_twoSlice_terms`, from the split of the loss of the statement on slice
+terms, `comparison_step_le_of_energy_bounds`). The last term bounds the first-order part
+`2 ⟨E_half⟩ − ⟨E_full⟩`: by the statement of 6.7 on the mean of a function of two slices, the
+sum over the terms of the two means on the full box less twice the mean on the half box is at
+most `6 · (Σ_i C_i) · (e^{43 a} − 1)` in absolute value
+(`box_twoSliceFn_family_mean_shift_of_le`, from `wilson_twoSliceFn_family_mean_shift` and
+`q0_4d_le_mul`). For slice terms the first-order part is paid by the comparison of the pair of
+boxes itself; for terms on two slices it is paid by the reading of the box of half the side,
+which the walk holds as well.
+
+On the walk, at every colder setting the box of the side `N` reads at most `1/700`, so the box
+of the side `K = 2^{J(N)} N` reads at most `δ(J(N))` and the box of the side `2K` at most
+`δ(J(N) + 1)` (`swapDefect4D_deep`), and the step of the walk may assume both readings
+(`unboundedCold_of_step_below_two_deep_cold_couplings`,
+`simple_unboundedCold_of_two_deep_step_below`; the walk of the statement before gave its step
+the second reading alone). Since `e^{43 a} − 1 ≤ 86 a` for `0 ≤ a ≤ 1/86`
+(`exp_fortythree_mul_sub_one_le`), the three conclusions (cold boxes beyond every bound, last
+cold settings that tend to infinity, the mass gap `(13/80)/(M · a_UV)` of the time-slice datum
+along them) follow if at every setting `β_f ≥ c` and every side `N ≥ 32 · 13728` some setting
+`0 ≤ β_c ≤ β_f − Δ` has the two inequalities at the side `2K` with
+
+    2 κ_half − κ_full + 2 log ⟨e^{E_half − ⟨E_half⟩}⟩ + 516 · (Σ_i C_i) · δ(J(N)) + δ(J(N) + 1)  ≤  1/45
+
+(`simple_gap_along_lastCold_and_tendsto_of_twoSliceTermStep_at_a_depth`; the data and the
+budget as one statement, `TwoSliceTermStep`, with `swapDefect4D_le_of_twoSliceTermStep`). The
+inequalities are asked only where the boxes of the sides `K` and `2K` at `β_c` read at most
+`δ(J(N))` and `δ(J(N) + 1)`
+(`simple_gap_along_lastCold_and_tendsto_of_twoSliceTermStep_where_cold_at_a_depth`). The sum of
+the suprema enters only times `δ(J(N)) = (68/700)^{2^{J(N)}} / 68`: at the depth `J = 6` a sum
+of `10⁶⁰` costs less than `10⁻³`. The second-order part, `2 log ⟨e^{E_half − ⟨E_half⟩}⟩`, stands
+in the budget as it does for slice terms.
+
+**Proven** (`simple_gap_along_lastCold_and_tendsto_of_slice_potential_at_a_depth`,
+`simple_gap_along_lastCold_and_tendsto_of_slice_potential`,
+`comparison_step_le_of_slice_potential_of_cold`, `comparison_step_mul_law_of_slice_potential`,
+`comparison_step_le_of_slice_potential`, `one_sub_exp_neg_sliceTiltDefect_le`,
+`mul_exp_neg_le_one_sub_exp_neg_sliceTiltDefect`, `abs_sliceTiltSlope_le`,
+`tilted_slice_shift_abs_le`, `one_sub_exp_neg_le_mul_exp_of_deriv_le`). *Where the energy is one
+function of a slice read at every slice, the step has no second-order part: the loss is a
+factor on `1 − e^{−A}`.* Let `o` be a continuous function of one slice, unchanged by the
+re-basings of its slice, with `0 ≤ o ≤ c_o`, and let `E` be the sum of its readings at every
+slice of a box. Add `τ E` to the action of the wave at a setting `β ≥ 0`, on the box of half
+the length and on the box of the full length over one slice, the half length `L` even, and let
+`D(τ)` be the comparison of the two tilted boxes: twice the logarithm of the total of the first
+less the logarithm of the total of the second. `D(0)` is the comparison of the wave itself. At
+every `τ` the means of `o` at a slice of the full box and at a slice of the half box, each
+under its tilted weight, differ by at most `c_o (e^{D(τ)} − 1)`: the tilted weights have the
+transfer matrix of 6.7 with the multiplier `e^{τ o}` at the slice, of the same Gram form, and
+the statement of 6.7 on the mean of a function of one slice holds for it with the comparison
+of the tilted boxes on its right side. The derivative of `D` is twice the tilted mean of `E` on
+the half box less its tilted mean on the full box, so
+
+    |D′(τ)|  ≤  2 L c_o · (e^{D(τ)} − 1),
+
+and a function with `f′ ≤ K (e^f − 1)` on `[0, T]` has `1 − e^{−f(T)} ≤ (1 − e^{−f(0)}) e^{KT}`.
+Hence, for `T ≥ 0`,
+
+    (1 − e^{−D(0)}) · e^{−2 L c_o T}  ≤  1 − e^{−D(T)}  ≤  (1 − e^{−D(0)}) · e^{2 L c_o T}.
+
+Take the colder box at the side `2N`, with `P_half`, `P_full` of the totals of the two boxes of
+the side `4N` at `β_f` and
+
+    P_half ≤ e^{κ_half + E} · W,        e^{κ_full + E} · W ≤ P_full
+
+at every configuration, `E` the sum of `o` over every slice of each box and `W` the weight of
+the wave at `β_c`. Then `A(β_f; 4N) ≤ 2 κ_half − κ_full + D(1)`, and
+
+    1 − e^{−( A(β_f; 4N) − (2 κ_half − κ_full) )}  ≤  ( 1 − e^{−A(β_c; 2N)} ) · e^{2 (2N) c_o};
+
+if `A(β_c; 2N) ≤ a` and `a e^{2 (2N) c_o} ≤ 1/2`, then
+
+    A(β_f; 4N)  ≤  2 κ_half − κ_full + 2 a e^{2 (2N) c_o}.
+
+No mean and no variance of `E` stands in these bounds, and `2 (2N) c_o` is twice the supremum
+of `E` on the box of half the length. So: if at every setting `β_f ≥ c` and every side
+`N ≥ 32 · 13728` there are a setting `0 ≤ β_c ≤ β_f − Δ` and such `P_half`, `P_full`, `o` and
+constants with
+
+    (68/490000) · e^{2 (2N) c_o} ≤ 1/2,        2 κ_half − κ_full + 2 · (68/490000) · e^{2 (2N) c_o} ≤ 1/45,
+
+then cold boxes exist beyond every bound, the last cold settings tend to infinity, and the
+time-slice datum of 2.9 carries the mass gap `(13/80)/(M · a_UV)` along them. At a depth, with
+`J` any function of the side, `K = 2^{J(N)} N`, the two inequalities at the side `2K` and
+`δ(J(N) + 1)` in the place of `68/490000`, the same three conclusions follow from
+
+    δ(J(N)+1) · e^{2 (2K) c_o} ≤ 1/2,        2 κ_half − κ_full + 2 δ(J(N)+1) · e^{2 (2K) c_o} ≤ 1/45.
+
+The first of these holds when `2 (2K) c_o ≤ 2^{J(N)+1} log(700/68) + log 34`, that is for
+`c_o ≤ 1.165/N` at every depth: the supremum of `E` on the box of half the length may then be
+`2.33 · 2^{J(N)}`.
+
+**Proven** (`simple_gap_along_lastCold_and_tendsto_of_deep_step_below`,
+`simple_gap_along_lastCold_and_tendsto_of_effShift_and_curvature_where_cold_at_a_depth`,
+`simple_gap_along_lastCold_and_tendsto_of_tiltZeroSlopeBound_where_cold_at_a_depth`,
+`simple_gap_along_lastCold_and_tendsto_of_sliceTermStep_where_cold_at_a_depth`,
+`swapDefect4D_le_of_effShift_and_curvature`, `tiltSlope_zero_eq_effShift_sub`, `effShift`).
+*In the slope at tilt zero of the stapled step the part of the wave's own action is paid at a
+depth, and each budget is asked only where the colder box is deep cold.* For one stapled block
+step from the side `2L` at `β_f` to the side `L` at `β_c`, the logarithm of the factor of 6.2 is
+
+    R = log P − β_c S,
+
+`P` the coarse Boltzmann weight of the step and `S` the sum of the readings of the squares:
+`β_c S` is the action of the wave at `β_c` (`polymerRem_stapled_eq`,
+`ymExpect4D_polymerRem_stapled`, `continuous_coarseEffAction_stapled`,
+`continuous_wilsonAction4D_eff`). With the means taken with the wave at `β_c`, each in its own
+box, the slope at tilt zero is therefore
+
+    2 ⟨R_half⟩ − ⟨R_full⟩  =  ( 2 ⟨log P_half⟩ − ⟨log P_full⟩ )  −  β_c · A′(β_c; L),
+
+for every continuous reading of a square, every sharpness of the kernel and all settings: the
+shift of the mean of the coarse effective action between the two boxes, less `β_c` times the
+slope of 4.1 of the wave's own comparison. At the side `L = 2N` and `β_c > 0` the two bounds of
+6.7 hold that second part between two multiples of `e^A − 1`
+(`tiltSlope_zero_le_effShift_add`, `effShift_sub_le_tiltSlope_zero`), and with a bound `κ` of
+the curvature `2 Var_τ(R_half) − Var_τ(R_full)` on `[0, 1]`
+
+    A(β_f; 4N)  ≤  A(β_c; 2N) + ( 2 ⟨log P_half⟩ − ⟨log P_full⟩ )
+                   + β_c · 4N (2d+1) n₁ · ( e^{A(β_c; 2N)} − 1 ) + κ/2,
+
+`n₁` the number of squares of one layer of the slice. On the walk at a depth, with
+`K = 2^{J(N)} N`, the three conclusions (cold boxes beyond every bound, last cold settings that
+tend to infinity, the mass gap `(13/80)/(M · a_UV)` of the time-slice datum along them) follow
+if at every setting `β_f ≥ c` and every side `N ≥ 32 · 13728` there is a setting
+`0 < β_c ≤ β_f − Δ` such that, whenever the box of the side `2K` at `β_c` reads at most
+`δ(J(N) + 1)`, a sharpness and a bound `κ` of the curvature exist with
+
+    2 ⟨log P_half⟩ − ⟨log P_full⟩ + κ/2 + ( 8 β_c K (2d+1) n₁ + 1 ) · δ(J(N) + 1)  ≤  1/45,
+
+the step being the one from the side `4K` at `β_f` to the side `2K` at `β_c`. Here
+`n₁ = 384 K³`, so the term paid at the depth is `3072 (2d+1) β_c K⁴ · δ(J(N) + 1)`: for
+`d = 2`, at `N = 32 · 13728` and the depth five it is below `6 · 10⁻³⁴ β_c`, and at any side it
+is below `1/1000` once `2.33 · 2^{J(N)+1} ≥ 4 log K + log β_c + 12.4`. The same premise on the
+colder box stands in front of the step from slice terms and of the bound at tilt zero with
+the loss `1/45 − δ(J(N) + 1)`: each asks its inequalities only at the pairs of a setting and a
+side where the colder box reads at most `δ(J(N) + 1)`, and the walk form itself gives the
+three conclusions.
+
+**Proven** (`tiltSlope_zero_le_of_twoSlice_sandwich`,
+`swapDefect4D_le_of_twoSlice_sandwich_and_curvature`, `StapledTwoSliceSandwich`,
+`swapDefect4D_le_of_stapledTwoSliceSandwich`,
+`simple_gap_along_lastCold_and_tendsto_of_stapledTwoSliceSandwich_where_cold_at_a_depth`).
+*Where the factor of the stapled step lies between two exponentials of sums of terms on two
+slices, the slope at tilt zero is paid by the reading of the colder box of half the side, and
+the second-order part is half the curvature of the tilt.* Let `R_half`, `R_full` be the
+logarithms of the factor of 6.2 of one stapled block step from the side `4N` at `β_f ≥ 0` to
+the side `2N` at `β_c ≥ 0`, on the coarse half box and on the coarse full box, and suppose that
+at every configuration
+
+    R_half ≤ κ_half + E_half,        κ_full + E_full ≤ R_full,
+
+with `E_half` the sum of terms `Φ_i` on two slices read at one place of the half box and
+`E_full` the sum of the same terms at two places of the full box each, `|Φ_i| ≤ C_i`, the two
+slices `n_i + 1 ≤ N` stops apart, as in the statement on terms on two slices above. These are
+the two inequalities of that statement in logarithms. Then the slope at tilt zero has
+
+    2 ⟨R_half⟩ − ⟨R_full⟩  ≤  2 κ_half − κ_full + 6 · (Σ_i C_i) · ( e^{43 r} − 1 ),
+
+`r ≤ 1/40` a bound of the reading `A(β_c; N)` of the box of half the side
+(`tiltSlope_zero_le_of_twoSlice_sandwich`): the means of the two remainders lie on the two
+sides of the means of the energies, and the difference of those is the first-order part of
+the statement on terms on two slices (`continuous_polymerRem_stapled`; the coarse boxes are
+read as the tori with `2N` and `4N` stops over the slice `(4N, 4N, 4N)`,
+`ymExpect4D_polymerRem_stapled_congr_coarse`). With a bound `w` of the curvature
+`2 Var_τ(R_half) − Var_τ(R_full)` on `[0, 1]`,
+
+    A(β_f; 4N)  ≤  A(β_c; 2N) + 2 κ_half − κ_full + 6 · (Σ_i C_i) · ( e^{43 r} − 1 ) + w/2
+
+(`swapDefect4D_le_of_twoSlice_sandwich_and_curvature`). No term of the wave's own action
+enters: the inequalities are on the remainder, where the statement before has the shift of the
+mean of the coarse effective action and the term `β_c · 4N (2d+1) n₁ · (e^A − 1)`. Against the
+statement on terms on two slices, the second-order part is `w/2`, in which both boxes are read
+from their means, in the place of `2 log ⟨e^{E_half − ⟨E_half⟩}⟩` of the half box alone. On the
+walk at a depth, with `K = 2^{J(N)} N`, the three conclusions follow if at every setting
+`β_f ≥ c` and every side `N ≥ 32 · 13728` there is a setting `0 ≤ β_c ≤ β_f − Δ` such that,
+whenever the boxes of the sides `K` and `2K` at `β_c` read at most `δ(J(N))` and
+`δ(J(N) + 1)`, some sharpness has the two inequalities at the side `2K` and a bound `w` of the
+curvature with
+
+    2 κ_half − κ_full + 516 · (Σ_i C_i) · δ(J(N)) + w/2 + δ(J(N) + 1)  ≤  1/45
+
+(`simple_gap_along_lastCold_and_tendsto_of_stapledTwoSliceSandwich_where_cold_at_a_depth`; the
+data, the bound of the curvature and the budget as one statement, `StapledTwoSliceSandwich`,
+with `swapDefect4D_le_of_stapledTwoSliceSandwich`).
+
+**Proven** (`abs_two_mul_mean_sub_mean_of_slab_terms`, `comparison_step_le_of_slab_terms`,
+`swapDefect4D_le_of_slab_sandwich_and_curvature`,
+`simple_gap_along_lastCold_and_tendsto_of_slabTermStep_where_cold_at_a_depth`,
+`simple_gap_along_lastCold_and_tendsto_of_stapledSlabSandwich_where_cold_at_a_depth`).
+*The two statements on terms on two slices hold for energies that are sums of terms of slabs
+of layers, which may read the links between their slices.* At the side `2N`, let `F_i` be
+finitely many continuous functions of the links of slabs of the half box, each of at most `N`
+layers, unchanged by the re-basings, with `|F_i| ≤ C_i`. Let `E_half = Σ_i F_i` on the half box,
+and on the full box let `E_full` be the sum of two copies of each `F_i`, carried to two slabs of
+the full box as in 6.7. A square with a time side and a loop are such terms. Where the box of
+the side `N` at the colder setting `y ≥ 0` reads at most `r ≤ 1/40`,
+
+    | 2 ⟨E_half⟩ − ⟨E_full⟩ | ≤ 6 · (Σ_i C_i) · ( e^{43 r} − 1 )
+
+(`abs_two_mul_mean_sub_mean_of_slab_terms`). With the two inequalities
+`P_half ≤ e^{κ_half + E_half} W` and `e^{κ_full + E_full} W ≤ P_full` at every configuration,
+`W` the weight of the wave at the colder setting `y`, the hotter setting `y′ ≥ 0`,
+
+    A(y′; 4N) ≤ A(y; 2N) + 2 κ_half − κ_full + 2 log ⟨e^{E_half − ⟨E_half⟩}⟩
+                 + 6 · (Σ_i C_i) · ( e^{43 r} − 1 )
+
+(`comparison_step_le_of_slab_terms`; the data and the budget as one statement, `SlabTermStep`,
+with `swapDefect4D_le_of_slabTermStep`), and the term `2 log ⟨e^{E_half − ⟨E_half⟩}⟩` may be
+replaced by a bound of the variance of `E_half − ⟨E_half⟩` along its tilt of the weight of the
+wave (`slabTermStep_of_tiltVar`). For the stapled step between settings `β_c ≥ 0` and
+`β_f ≥ 0`, with `R_half ≤ κ_half + E_half` and `κ_full + E_full ≤ R_full` at every
+configuration and ANY two continuous energies on the two coarse boxes, the slope at tilt zero
+is at most `2 κ_half − κ_full + 2 ⟨E_half⟩ − ⟨E_full⟩`
+(`tiltSlope_zero_le_of_energy_sandwich`), and the step follows with half a bound `w` of the
+curvature (`swapDefect4D_le_of_energy_sandwich_and_curvature`). For sums of terms of slabs,
+
+    A(β_f; 4N) ≤ A(β_c; 2N) + 2 κ_half − κ_full + 6 · (Σ_i C_i) · ( e^{43 r} − 1 ) + w/2
+
+(`tiltSlope_zero_le_of_slab_sandwich`, `swapDefect4D_le_of_slab_sandwich_and_curvature`; as
+one statement `StapledSlabSandwich`, with `swapDefect4D_le_of_stapledSlabSandwich`). On the
+walk at a depth, with `K = 2^{J(N)} N`, the three conclusions follow from either form at the
+side `2K` with `516 · (Σ_i C_i) · δ(J(N))` as the first-order part and the budget
+`1/45 − δ(J(N) + 1)`, asked at a colder setting `0 ≤ β_c ≤ β_f − Δ` and only where the boxes
+of the sides `K` and `2K` at `β_c` read at most `δ(J(N))` and `δ(J(N) + 1)`.
+
+**Proven** (`comparison_step_le_of_energy_bounds_slope_and_curvature`,
+`comparison_step_le_of_slab_terms_and_curvature`,
+`simple_gap_along_lastCold_and_tendsto_of_slabTermCurvatureStep_where_cold_at_a_depth`).
+*On the weights of the wave and for any block step, both boxes stand in the second-order part:
+the step holds with the slope at tilt zero and half a bound of the difference of the variances
+of the two energies along their tilts.* Let `P_half ≤ e^{κ_half + E_half} W` and
+`e^{κ_full + E_full} W ≤ P_full` at every configuration, `W` the weight of the wave at a
+setting `y ≥ 0`, the hotter setting `y′ ≥ 0`, with any two continuous energies, and let `w` be
+a bound, for every `t` of `[0, 1]`, of
+
+    2 Var_t(E_half) − Var_t(E_full),
+
+the variance of `E_half` under the weight `W e^{t E_half}` of the half box and the variance of
+`E_full` under the weight `W e^{t E_full}` of the full box. Then
+
+    A(y′; 4N) ≤ A(y; 2N) + 2 κ_half − κ_full + ( 2 ⟨E_half⟩ − ⟨E_full⟩ ) + w/2
+
+(`comparison_step_le_of_energy_bounds_slope_and_curvature`; the mean at tilt zero is the mean
+under the wave, `tiltMean_wilson_zero`). For energies that are sums of terms of slabs, as in
+the statement before, the slope at tilt zero is paid by the reading `r ≤ 1/40` of the box of
+the side `N` at `y`:
+
+    A(y′; 4N) ≤ A(y; 2N) + 2 κ_half − κ_full + 6 · (Σ_i C_i) · ( e^{43 r} − 1 ) + w/2
+
+(`comparison_step_le_of_slab_terms_and_curvature`; the data, the bound of the curvature and
+the budget as one statement, `SlabTermCurvatureStep`, with
+`swapDefect4D_le_of_slabTermCurvatureStep`). On the walk at a depth, with `K = 2^{J(N)} N`, the
+three conclusions follow if at every setting `β_f ≥ c` and every side `N ≥ 32 · 13728` there is
+a setting `0 ≤ β_c ≤ β_f − Δ` such that, whenever the boxes of the sides `K` and `2K` at `β_c`
+read at most `δ(J(N))` and `δ(J(N) + 1)`, the two inequalities hold at the side `2K` for sums
+of terms of slabs with
+
+    2 κ_half − κ_full + 516 · (Σ_i C_i) · δ(J(N)) + w/2 + δ(J(N) + 1)  ≤  1/45.
+
+On the weights of the wave the statement before has the half box alone in its second-order
+part; here an energy that is a sum over the sites of the box enters through the difference of
+its variances on the two boxes.
+
+**Proven** (`simple_gap_along_lastCold_and_tendsto_of_doubly_centred_tiltVar_where_cold_at_a_depth`,
+`comparison_step_le_of_doubly_centred_relative_bounds_and_tiltVar`). The same premise on the
+colder box stands in front of the two inequalities with both boxes read from their means. On
+the walk at a depth, with `K = 2^{J(N)} N`, the three conclusions follow if at every setting
+`β_f ≥ c` and every side `N ≥ 32 · 13728` there is a setting `0 ≤ β_c ≤ β_f − Δ` such that,
+whenever the box of the side `2K` at `β_c` reads at most `δ(J(N) + 1)`, the two inequalities
+hold for a block step from the side `4K` at `β_f` to the side `2K` at `β_c`, with `Q_half ≥ 0`,
+the two means, and
+
+    2 κ_half − κ_full + ε_half² · v  ≤  1/45 − δ(J(N) + 1),
+
+`v` a bound of the variance of `E_half − m_half` under `C_half e^{t (E_half − m_half)}` for
+every `t` between `0` and `ε_half`.
+
+**Proven** (`simple_gap_along_lastCold_and_tendsto_of_tilt_mean_shift_where_cold_at_a_depth`,
+`comparison_step_le_of_energy_bounds_and_tilt_mean_shift`, `twoSliceTermStep_of_tiltVar`,
+`sliceTermStep_of_tiltVar`, `two_log_ymExpect_exp_centred_le_of_tiltVar`). The same premise on
+the colder box stands in front of the step from the shift of the mean along the tilt. On the
+walk at a depth, with `K = 2^{J(N)} N`, the three conclusions follow if at every setting
+`β_f ≥ c` and every side `N ≥ 32 · 13728` there is a setting `0 ≤ β_c ≤ β_f − Δ` such that,
+whenever the box of the side `2K` at `β_c` reads at most `δ(J(N) + 1)`, the two inequalities
+written with one sign hold for a block step from the side `4K` at `β_f` to the side `2K` at
+`β_c`, with `Q_half ≥ 0`, `Q_full ≥ 0`, and
+
+    2 ⟨E_half⟩_t − ⟨E_full⟩_t ≤ σ   on [0, 1],        2 κ_half − κ_full + σ  ≤  1/45 − δ(J(N) + 1).
+
+With the weight `W` of the wave at `y ≥ 0` on the two boxes of the even side `2N`, `y′ ≥ 0`,
+`P_half ≤ e^{κ_half + E_half} · W` and `e^{κ_full + E_full} · W ≤ P_full`, the same bound of the
+shift, the means with `W e^{t E_half}` and `W e^{t E_full}`, gives
+
+    A(y′; 4N) ≤ A(y; 2N) + 2 κ_half − κ_full + σ.
+
+In the step from slice terms and in the step from terms on two slices the term
+`2 log ⟨e^{E_half − ⟨E_half⟩}⟩` is at most `v`, a bound of the variance of `E_half` under
+`W e^{t (E_half − ⟨E_half⟩)}` for every `t` between `0` and `1`: the statements `SliceTermStep`
+and `TwoSliceTermStep` with a factor `σ` and a budget `b` hold where
+
+    2 κ_half − κ_full + v + ( Σ_i c_i ) · σ  ≤  b,
+
+and their walks at a depth apply with `v` in the place of that term.
+
+**Proven** (`simple_gap_along_lastCold_and_tendsto_of_relative_rate_integral_where_cold_at_a_depth`,
+`simple_gap_along_lastCold_and_tendsto_of_relative_rate_where_cold_at_a_depth`,
+`simple_gap_along_lastCold_and_tendsto_of_relative_slope_where_cold_at_a_depth`,
+`one_sub_exp_neg_swapDefect4D_le_rpow_of_relativeSlopeRateAtCold`,
+`exp_neg_mul_log_le_log_of_relativeSlopeRateAtCold`,
+`one_sub_exp_neg_le_rpow_of_deriv_lt_rate_mul_relRate`, `deepBar_succ_rpow_le`,
+`RelativeSlopeRateAtCold`, `relRate`). *The slope along the tilt of the stapled step may be asked
+relative to the comparison and its logarithm; a depth then pays every rate with a bounded
+integral.* For one stapled block step from the side `2L` at `β_f` to the side `L` at `β_c`, let
+`D(τ)` be the comparison of the two boxes of the wave at `β_c` tilted by `e^{τ R}`: `D(0)` is
+`A(β_c; L)`, `D(1)` is `A(β_f; 2L)`, and `D′(τ)` is the slope `2 ⟨R_half⟩_τ − ⟨R_full⟩_τ`. With
+`u = 1 − e^{−D}` put
+
+    θ(D)  =  (e^D − 1) · log( 1 / (1 − e^{−D}) )  =  u log(1/u) / (1 − u),
+
+positive for `D > 0`. Suppose that at every tilt `τ` of `[0, 1)` at which `D(τ) > 0` and
+`1 − e^{−D(τ)} ≤ ū`
+
+    D′(τ)  ≤  r(τ) · θ(D(τ)),
+
+`r` a rate, of either sign. Then for `0 < w < 1` with `1 − e^{−A(β_c; L)} ≤ w`, and every
+differentiable function `I` with `I(0) = 0`, `I′ > r` on `[0, 1)` and `w^{e^{−I(τ)}} ≤ ū` on
+`[0, 1)`,
+
+    1 − e^{−A(β_f; 2L)}  ≤  w^{e^{−I(1)}},        e^{−I(1)} · log(1/w)  ≤  log( 1 / (1 − e^{−A(β_f; 2L)}) ),
+
+the second where `A(β_f; 2L) > 0`: over the step the logarithm of `1/(1 − e^{−A})` falls by at
+most the factor `e^{−I(1)}`, and `I(1)` is any number above the integral of the rate over the
+tilt. The bound of the slope is `u′ ≤ r u log(1/u)`; the tilted comparison stays under
+`−log(1 − w^{e^{−I(τ)}})`, which it can meet only where it is positive and `1 − e^{−D} ≤ ū`, so the
+bound is asked at those tilts alone. For a comparison of the form `u = 2 e^{−m L}` the slope is
+`−(m′/m) · u log(2/u)`: the rate asked is the relative speed of `m` along the tilt.
+
+On the walk at a depth the colder box of the side `2K`, `K = 2^{J(N)} N`, reads at most
+`δ(J(N) + 1) ≤ (1/46)^{2^{J(N)} + 1}`, and `δ(J(N) + 1)^{e^{−x}} ≤ 1/46` whenever
+`e^x ≤ 2^{J(N)} + 1`. So: if at every setting `β_f ≥ c` and every side `N ≥ 32 · 13728` there is
+a setting `0 ≤ β_c ≤ β_f − Δ` such that, whenever the box of the side `2K` at `β_c` reads at most
+`δ(J(N) + 1)`, a sharpness of the kernel and a continuous rate `r ≥ 0` on `[0, 1]` exist with
+
+    D′(τ) ≤ r(τ) · θ(D(τ))   where D(τ) > 0 and 1 − e^{−D(τ)} ≤ 1/46,        e^{∫₀¹ r} < 2^{J(N)} + 1
+
+for the step from the side `4K` at `β_f` to the side `2K` at `β_c`, then cold boxes exist beyond
+every bound, the last cold settings tend to infinity, and the time-slice datum of 2.9 carries
+the mass gap `(13/80)/(M · a_UV)` along them. The same holds with any rate `r` and a
+differentiable function `I` with `I(0) = 0`, `I′ > r` on `[0, 1)` and `e^{I(τ)} ≤ 2^{J(N)} + 1`
+on `[0, 1]`, and with one rate `r ≥ 0`, `e^r < 2^{J(N)} + 1`: every rate below `log 2` at the
+ratio four of the walk (`J = 0`), and below `log 3`, `log 5`, `log 9`, `log 17`, `log 33` at the
+depths one to five. At the comparison `1/45` a slope `1/45` is `0.26` times `θ(1/45)`.
+
+**Proven** (`simple_gap_along_lastCold_and_tendsto_of_relative_shift_where_cold_at_a_depth`,
+`swapDefect4D_le_of_relative_shift`, `swapDefect4D_le_of_energy_bounds_and_relative_shift`,
+`comparison_step_rpow_law_of_relative_shift`, `comparison_step_mul_law_of_tilt_mean_shift`,
+`one_sub_exp_neg_envDefect_le_rpow`, `one_sub_exp_neg_envDefect_le_rpow_of_rate`,
+`one_sub_exp_neg_envDefect_le_mul_exp`, `hasDerivAt_envDefect`, `envDefect`). *The relative law
+holds for any two energies and any weights: the shift of the mean between the two tilted boxes
+may be a rate times the relative size of the tilted comparison, and a depth pays the rate.*
+Take the two inequalities written with one sign,
+
+    P_half ≤ e^{κ_half + E_half} · C_half,        e^{κ_full + E_full} · C_full ≤ P_full,
+
+with `Q_half ≥ 0`, `Q_full ≥ 0`, at settings `β_c ≥ 0` and `β_f ≥ 0`, and let `D(t)` be the
+comparison of the two tilted weights,
+
+    D(t)  =  2 log ∫ C_half e^{t E_half}  −  log ∫ C_full e^{t E_full}.
+
+Then
+
+    D(0) = A(β_c; N),      A(β_f; 2N) − (2 κ_half − κ_full) ≤ D(1),      D′(t) = 2 ⟨E_half⟩_t − ⟨E_full⟩_t
+
+(`envDefect_zero`, `envDefect_zero_eq_swapDefect4D`; `envDefect_one`,
+`comparison_step_sub_le_envDefect_one`): the tilt starts at the comparison of the colder boxes,
+ends above the comparison of the hotter boxes less the two constants, and moves at the shift
+of the mean of the energy between the two tilted boxes. If that shift is at most
+`Λ (e^{D(t)} − 1)` on `[0, 1]`, then
+
+    1 − e^{−( A(β_f; 2N) − (2 κ_half − κ_full) )}  ≤  ( 1 − e^{−A(β_c; N)} ) · e^{Λ}.
+
+If `1 − e^{−A(β_c; N)} ≤ w` with `0 < w < 1`, and at every tilt `t` of `[0, 1)` at which
+`D(t) > 0` and `1 − e^{−D(t)} ≤ ū`
+
+    2 ⟨E_half⟩_t − ⟨E_full⟩_t  ≤  r · θ(D(t)),
+
+`θ` the relative size of the statement above and `r` a rate, of either sign, then for every
+`r′ > r` with `r′ ≥ 0` and `w^{e^{−r′}} ≤ ū`
+
+    1 − e^{−( A(β_f; 2N) − (2 κ_half − κ_full) )}  ≤  w^{e^{−r′}}:
+
+where the left side is positive, the logarithm of its reciprocal is at least
+`e^{−r′} log(1/w)`, so over the step the logarithm of `1/(1 − e^{−A})`, the two constants taken
+off the hotter comparison, falls by at most the factor `e^{−r′}`. With a differentiable
+function `I`, `I(0) = 0`, the shift below `I′(t) · θ(D(t))` at those tilts and
+`w^{e^{−I(t)}} ≤ ū` on `[0, 1)`, the tilt itself has `1 − e^{−D(1)} ≤ w^{e^{−I(1)}}`. So with
+`2 κ_half − κ_full ≤ 0`, `A(β_c; N) ≤ w`, `0 < w < 1`, such an `r′` with `w^{e^{−r′}} ≤ 1/46`,
+and the bound of the shift asked at the tilts where `D > 0` and `1 − e^{−D} ≤ 1/46`, the box of
+the side `2N` at `β_f` reads at most `1/45`; with the weight `W` of the wave at `y ≥ 0` on the
+two boxes of the even side `2N` in the place of `C_half`, `C_full`, the box of the side `4N` at
+`y′ ≥ 0` reads at most `1/45`.
+
+On the walk at a depth, with `K = 2^{J(N)} N`, the three conclusions follow if at every setting
+`β_f ≥ c` and every side `N ≥ 32 · 13728` there is a setting `0 ≤ β_c ≤ β_f − Δ` such that,
+whenever the box of the side `2K` at `β_c` reads at most `δ(J(N) + 1)`, the two inequalities
+written with one sign hold for a block step from the side `4K` at `β_f` to the side `2K` at
+`β_c`, with `Q_half ≥ 0`, `Q_full ≥ 0`, `2 κ_half − κ_full ≤ 0`, and a rate `r ≥ 0` with
+
+    2 ⟨E_half⟩_t − ⟨E_full⟩_t ≤ r · θ(D(t))   where D(t) > 0 and 1 − e^{−D(t)} ≤ 1/46,        e^{r} < 2^{J(N)} + 1.
+
+In the statement above the two energies are the logarithms of the factors of the stapled step
+and the two inequalities are equalities; here the energies are any continuous functions on the
+two coarser boxes, after any further common kernels, and the rates paid are the same: every
+rate below `log 2` at the ratio four of the walk, and below `log 3`, `log 5`, `log 9`, `log 17`,
+`log 33` at the depths one to five.
+
+**Proven** (`simple_gap_along_lastCold_and_tendsto_of_two_deep_step_along_schedule`,
+`simple_unboundedCold_of_two_deep_step_along_schedule`,
+`unboundedCold_of_two_deep_step_along_schedule`,
+`simple_gap_along_lastCold_and_tendsto_of_slabTermStep_along_schedule`,
+`simple_gap_along_lastCold_and_tendsto_of_slabTermCurvatureStep_along_schedule`,
+`simple_gap_along_lastCold_and_tendsto_of_stapledSlabSandwich_along_schedule`,
+`simple_gap_along_lastCold_and_tendsto_of_relativeShiftStep_along_schedule`). *The step of the
+walk at a depth may be asked along one schedule of settings: between consecutive settings of
+the schedule and at no other setting.* Let `b(0), b(1), b(2), …` be settings with
+`0 ≤ b(0) ≤ c` that pass every bound, and let `J(k, N)` be any depth, a function of the stage
+`k` and of the side; write `K = 2^{J(k, N)} N`. If for every stage `k` and every side
+`N ≥ 32 · 13728` the box of the side `4K` at `b(k + 1)` reads at most `1/45` whenever the boxes
+of the sides `K` and `2K` at `b(k)` read at most `δ(J(k, N))` and `δ(J(k, N) + 1)`, then cold
+boxes exist beyond every bound, the last cold settings tend to infinity, and the time-slice
+datum of 2.9 carries the mass gap `(13/80)/(M · a_UV)` along them.
+
+The steps. Every stage has a cold side: a side `S` whose box at `b(k)` reads at most `1/80`.
+At `b(0)` this is the side `13728` of the cold window. From the stage `k` to the next: the box
+of the side `32 S` at `b(k)` reads at most `1/700`, the doubling of 2.5 gives the two deep
+readings at `N = 32 S`, the step gives `1/45` at `b(k + 1)` at the side `4K`, and four more
+doublings give `1/80` at sixteen times that side. The cold side changes from stage to stage
+and no interval of settings is kept cold. The walks above ask their step at every setting
+`β_f ≥ c`, with one shift `Δ`, and keep an interval of settings cold at one side; here no
+setting between `b(k)` and `b(k + 1)` is read, so a setting at which no large box is cold may
+lie between them, the differences `b(k + 1) − b(k)` have no lower bound, and the depth may
+grow with the stage.
+
+Between `b(k)` and `b(k + 1)`, asked only where the boxes of the sides `K` and `2K` at `b(k)`
+read at most `δ(J(k, N))` and `δ(J(k, N) + 1)`, each form of the step above gives the three
+conclusions where every setting `b(k)` is at least zero. For the two inequalities at the side
+`2K` with sums of terms of slabs
+(`SlabTermStep`, `SlabTermCurvatureStep`) and for the sandwich of the remainders of the stapled
+step by terms of slabs (`StapledSlabSandwich`), the budgets are
+
+    2 κ_half − κ_full + 2 log ⟨e^{E_half − ⟨E_half⟩}⟩ + 516 · (Σ_i C_i) · δ(J(k, N))
+                 + δ(J(k, N) + 1)  ≤  1/45,
+    2 κ_half − κ_full + 516 · (Σ_i C_i) · δ(J(k, N)) + w/2 + δ(J(k, N) + 1)  ≤  1/45,
+
+the second with `w` a bound of the difference of the variances along the tilts, or of the
+curvature of the stapled step. For the relative law of the statement before, on the weights of
+the wave: with `P_half ≤ e^{κ_half + E_half} W` and `e^{κ_full + E_full} W ≤ P_full` at every
+configuration, `W` the weight of the wave at `y ≥ 0`, the hotter setting `y′ ≥ 0`,
+`2 κ_half − κ_full ≤ 0`, and a rate `r ≥ 0` with `e^r < 2^j + 1` and
+
+    2 ⟨E_half⟩_t − ⟨E_full⟩_t ≤ r · θ(D(t))   where D(t) > 0 and 1 − e^{−D(t)} ≤ 1/46
+
+on `[0, 1)` (as one statement `RelativeShiftStep`, at the depth `j`), a box of the side `2K` at
+`y` that reads at most `δ(j + 1)` gives the box of the side `4K` at `y′` at most `1/45`
+(`swapDefect4D_le_of_relativeShiftStep`); along the schedule it is asked from `b(k)` to
+`b(k + 1)` at the depth `J(k, N)`.
+
+**Proven** (`simple_gap_along_lastCold_and_tendsto_of_readShift_where_cold_at_a_depth`,
+`swapDefect4D_le_of_readShift`, `one_sub_exp_neg_swapDefect4D_le_rpow_of_readShift`,
+`one_sub_exp_neg_swapDefect4D_le_mul_exp_of_readShift`, `hasDerivAt_readDefect`,
+`readDefect_zero`, `readDefect_one`, `integral_coarseRead`, `integral_comp_pathBlockConf`,
+`map_pathBlockConf_linkHaar4D`). *The step holds along a tilt with no block kernel: the wave of
+the coarse box, read on the fine box, has the total of the coarse box, and the tilt from it to
+the wave of the fine box has an explicit energy.* Let `B` be the path block map, which reads a
+configuration `U` of a fine box on the coarse box of half the sides: at a coarse link, the
+product of the two fine links of its direction that leave the doubled site (`pathBlockConf`,
+`pathBlockConf_apply`, `pathFirst`, `pathSecond`). The first fine links of different coarse
+links are different, and no second fine link is a first one (`pathFirst_injective`,
+`pathSecond_ne_pathFirst`); so a turn `g` of the coarse couplers is the image of the turn of
+the fine couplers that is `g` on the first fine links and no turn elsewhere (`liftField`,
+`liftField_pathFirst`, `liftField_pathSecond`, `pathBlockConf_liftField_mul`). The image under
+`B` of the volume `dU` of the fine box is therefore a volume of total 1 on the coarse
+configurations that no turn of the couplers changes, and that volume is the volume `dV` of the
+coarse box (`eq_probHaar_of_isMulLeftInvariant_prob`): for every continuous `F`,
+
+    ∫ F(B(U)) dU  =  ∫ F(V) dV.
+
+So the weight `C(U) = e^{b S(B(U))}` on the fine box, the wave of the coarse box at the setting
+`b` read through `B` (`coarseRead`; `coarseRead_pos`, `continuous_coarseRead`), has the total
+of the coarse box at `b`. Put
+
+    E(U)  =  β · S(U)  −  b · S(B(U))
+
+(`readEnergy`, `continuous_readEnergy`). Then `e^{E} C` is the wave of the fine box at `β`
+(`exp_readEnergy_mul_coarseRead`, `integral_exp_readEnergy_mul_coarseRead`), and at every tilt
+
+    e^{tE} C  =  exp( t β · S(U) + (1 − t) b · S(B(U)) )
+
+(`exp_tilt_readEnergy_mul_coarseRead`): the wave of the fine box with the setting `tβ` on its
+squares and the setting `(1 − t) b` on the squares of side two at the doubled sites. For a side
+`N` let `D(t)` be the comparison of the weights `e^{tE} C` on the two fine boxes of the side
+`2N`, twice the logarithm of the total of the half box less the logarithm of the total of the
+full box (`readDefect`). Then, for `b ≥ 0` and `β ≥ 0`,
+
+    D(0) = A(b; N),        D(1) = A(β; 2N),        D′(t) = 2 ⟨E⟩_{half, t} − ⟨E⟩_{full, t},
+
+with equality at both ends and the means under `e^{tE} C` on each box (`readShift`). The two
+laws of the statement on any two energies apply to this `D`: if `D′ ≤ Λ (e^{D} − 1)` on
+`[0, 1]`, then `1 − e^{−A(β; 2N)} ≤ (1 − e^{−A(b; N)}) e^{Λ}`; if `1 − e^{−A(b; N)} ≤ w`,
+`0 < w < 1`, and `D′(t) ≤ r · θ(D(t))` at the tilts of `[0, 1)` where `D(t) > 0` and
+`1 − e^{−D(t)} ≤ ū`, then `1 − e^{−A(β; 2N)} ≤ w^{e^{−r′}}` for every `r′ > r`, `r′ ≥ 0`, with
+`w^{e^{−r′}} ≤ ū`; and with `A(b; N) ≤ w`, `w^{e^{−r′}} ≤ 1/46` and `ū = 1/46`, the box of the
+side `2N` at `β` reads at most `1/45`.
+
+On the walk at a depth, with `K = 2^{J(N)} N`, the three conclusions follow if at every setting
+`β_f ≥ c` and every side `N ≥ 32 · 13728` there is a setting `0 ≤ β_c ≤ β_f − Δ` such that,
+whenever the box of the side `2K` at `β_c` reads at most `δ(J(N) + 1)`, a rate `r ≥ 0` with
+`e^{r} < 2^{J(N)} + 1` has
+
+    2 ⟨E⟩_{half, t} − ⟨E⟩_{full, t}  ≤  r · θ(D(t))   where D(t) > 0 and 1 − e^{−D(t)} ≤ 1/46
+
+on `[0, 1)`, for the tilt from the wave of the coarse boxes at `β_c`, read on the boxes of the
+side `4K`, to the wave of those boxes at `β_f`. The premise holds no kernel, no remainder and
+no constant: its energy is `β_f` times the sum over the squares of the fine box less `β_c`
+times the sum over the squares of side two at the doubled sites.
+
+**Proven** (`swapDefect4D_stageSide_le`, `swapDefect4D_le_of_thirtytwo_stageSide_le`,
+`unboundedCold_of_step_at_the_stage_sides`, `simple_swapDefect4D_stageSide_le`,
+`simple_exists_cold_side_le_two_pow`,
+`simple_gap_along_lastCold_and_tendsto_of_step_at_the_stage_sides`,
+`simple_gap_along_lastCold_and_tendsto_of_slabTermStep_at_the_stage_sides`,
+`simple_gap_along_lastCold_and_tendsto_of_slabTermCurvatureStep_at_the_stage_sides`,
+`simple_gap_along_lastCold_and_tendsto_of_stapledSlabSandwich_at_the_stage_sides`,
+`simple_gap_along_lastCold_and_tendsto_of_relativeShiftStep_at_the_stage_sides`). *Along a
+schedule the cold box of every stage has a side that is a number, and the step is asked at one
+box at each stage.* Let the depth `J(k)` be a function of the stage, `M₀` a base side, and put
+
+    S(0) = M₀,        S(k + 1) = 2048 · 2^{J(k)} · S(k),
+
+so that `S(k) = M₀ · 2048^k · 2^{J(0) + ⋯ + J(k − 1)}` (`stageSide`, `stageSide_zero`,
+`stageSide_succ`, `stageSide_succ_eq`, `stageSide_eq`; `le_stageSide`). Let the box of the side
+`M₀` at `b(0)` read at most `1/80`, and write `K_k = 2^{J(k)} · 32 · S(k)`. If at every stage
+`k` the box of the side `4 K_k` at `b(k + 1)` reads at most `1/45` whenever the boxes of the
+sides `K_k` and `2 K_k` at `b(k)` read at most `δ(J(k))` and `δ(J(k) + 1)`, then at every stage
+
+    A(b(k); S(k)) ≤ 1/80,        A(b(k); M) ≤ 1/700 for every side M ≥ 32 · S(k).
+
+No order of the settings `b(k)` is asked in this statement. Where they pass every bound, cold
+boxes exist beyond every bound, and for every compact connected simple group, with
+`M₀ = 13728` and `0 ≤ b(0) ≤ c`, the three conclusions hold. The statement on the walk along
+one schedule above asked the step at every side `N ≥ 32 · 13728` and held the cold side of a
+stage only as a side that exists; here the premise is one statement about three boxes at each
+stage, the sides `K_k` and `2 K_k` at `b(k)` and `4 K_k` at `b(k + 1)`. The four forms of the
+step (terms of slabs with the logarithm of the exponential mean, terms of slabs with the
+curvature of the tilt, the sandwich of the remainders of the stapled step, and the relative law
+at the depth `J(k)`) give the three conclusions when asked at that one box of each stage, where
+every setting `b(k)` is at least zero.
+
+The sides grow at most by a fixed factor at each stage: where `J(i) ≤ J̄` for `i < k`,
+
+    S(k) ≤ M₀ · ( 2048 · 2^{J̄} )^k = M₀ · 2^{(11 + J̄) k}
+
+(`stageSide_le_of_depth_le`, `stageSide_le_two_pow`). So with depths at most `J̄` on a schedule
+`b(k) = b(0) + k Δ`, the setting `β = b(k)` has a cold box of a side at most
+
+    13728 · 2^{(11 + J̄) (β − b(0)) / Δ} :
+
+the side of the cold box is at most exponential in the setting, at the rate
+`(11 + J̄) log 2 / Δ`.
+
+**Proven** (`simple_gap_along_lastCold_and_tendsto_of_readShiftStep_at_the_stage_sides`,
+`simple_gap_along_lastCold_and_tendsto_of_readShiftFirstOrderStep_at_the_stage_sides`,
+`swapDefect4D_le_of_readShiftStep`, `swapDefect4D_le_of_readShiftFirstOrderStep`,
+`swapDefect4D_le_of_readShift_first_order`). *Along a schedule the three conclusions follow
+from one explicit tilt at each stage, with no block kernel.* Let `S(k)` and `K_k` be as above,
+with `M₀ = 13728`. At the stage `k` take the tilt of
+the statement on the coarse wave read on the fine box, from the wave of the coarse boxes of
+the side `2 K_k` at `b(k)`, read on the boxes of the side `4 K_k`, to the wave of those boxes
+at `b(k + 1)`: the weights
+
+    exp( t · b(k + 1) · S(U) + (1 − t) · b(k) · S(B(U)) ),        0 ≤ t ≤ 1,
+
+on the half and the full box of the side `4 K_k`. Let `D_k(t)` be their comparison; its
+derivative is the shift of the mean `2 ⟨E⟩_{half, t} − ⟨E⟩_{full, t}` of the energy
+`E(U) = b(k + 1) S(U) − b(k) S(B(U))`. Let the settings `b(k) ≥ 0` start in the cold window,
+`b(0) ≤ c`, and pass every bound. If at every stage `k`, whenever the boxes of the sides `K_k`
+and `2 K_k` at `b(k)` read at most `δ(J(k))` and `δ(J(k) + 1)`, a rate `r ≥ 0` with
+`e^{r} < 2^{J(k)} + 1` has
+
+    D_k′(t)  ≤  r · θ(D_k(t))   where D_k(t) > 0 and 1 − e^{−D_k(t)} ≤ 1/46
+
+on `[0, 1)` (as one statement, `ReadShiftStep`), then the three conclusions hold. They hold as
+well if, in the place of the rate, a number `Λ` with `δ(J(k) + 1) · e^{Λ} ≤ 1/46` has
+
+    D_k′(t)  ≤  Λ · ( e^{D_k(t)} − 1 )   on [0, 1]
+
+(`ReadShiftFirstOrderStep`); `Λ` may be as large as
+`log( 1/(46 δ(J(k) + 1)) ) = 2.3315 · 2^{J(k) + 1} + 0.39`. At one box, for `b ≥ 0` and `β ≥ 0`:
+a box of the side `N` at `b` that reads at most `δ(j + 1)` gives the box of the side `2N` at
+`β` at most `1/45` from either statement at the depth `j`, and the first-order form gives it
+with any `w` in the place of `δ(j + 1)` where `A(b; N) ≤ w` and `w e^{Λ} ≤ 1/46`. The premise
+reads one family of weights at each stage: no kernel, no remainder, no setting off the
+schedule and no side other than those of the stage.
+
+**Proven** (`box_two_slab_cluster_of_le`, `carrier_two_slab_cluster_at_the_stage_sides`,
+`simple_two_slab_cluster_at_the_stage_sides`). *The reading of a box bounds the correlations of
+the wave across time, and along a schedule the bound holds at every stage.* On the torus of the
+spatial sides `4M` and any time circle, let `F₁` be a product of bounded continuous functions
+of single slices, unchanged by the re-basings, on consecutive slices, and `F₂` another such
+product, with `g` free slices between the two and `g′ ≥ M − 1` free slices on the other side of
+the circle; let `C₁`, `C₂` be the products of their bounds. Where the box of the side `M` reads
+at most `r ≤ 1/86` at a setting `β ≥ 0`, the means under the wave at `β` have
+
+    | ⟨F₁ F₂⟩ − ⟨F₁⟩ ⟨F₂⟩ |  ≤  C₁ C₂ · ( (86 r)^{(g + 1)/M} + 6 · (86 r)^{⌊(g′ + 1)/M⌋} )
+
+(`box_two_slab_cluster_of_le`): the comparison of the circle of the length `M` over the slice of
+the box is at most `43 r`, and `e^{43 r} − 1 ≤ 86 r`. Along a schedule of settings `b(k) ≥ 0`,
+with the step asked at the one box of each stage as in the statement on the sides `S(k)`, every
+side `M ≥ 32 · S(k)` reads at most `1/700` at `b(k)`, so at every stage
+
+    | ⟨F₁ F₂⟩ − ⟨F₁⟩ ⟨F₂⟩ |  ≤  C₁ C₂ · ( (43/350)^{(g + 1)/M} + 6 · (43/350)^{⌊(g′ + 1)/M⌋} )
+
+at the setting `b(k)`: the correlations fall by more than the factor `8` over every `M` slices
+of time, at every setting of the schedule, on the tori of the spatial sides `4M` with
+`M ≥ 32 · S(k)`.
+
+**Proven** (`carrier_axis_slabSum_cluster_at_the_stage_sides`,
+`simple_axis_slabSum_cluster_at_the_stage_sides`). *At every stage of a schedule the cold box
+of the stage gives one rate of clustering on every larger cubic torus, along all four knobs.*
+The statement of 2.9 on one cold box holds at every stage, with the side `S(k)` of the stage in
+the place of `N₀`: with settings `b(k) ≥ 0` and the step asked at the one box of each stage, at
+the setting `b(k)`, on the cubic torus of the side `2N` with `32 · 2^j S(k) ≤ N < 64 · 2^j S(k)`,
+along any of the four knobs, the covariance of two slab sums at the distance `d`, with at least
+`N − 1` free slices on the other side of the circle, is at most
+
+    W₁ W₂ · ( (1/2)^{(d + 1)/(64 S(k))} + (3/10) · (1/2)^{2^j} ).
+
+The rate `log 2 / (64 S(k))` names the side of the cold box of the stage and no side of the
+torus. The statement before this one reads the same decay on other tori, those of the spatial
+sides `4M` with any time circle, for products of functions of single slices along the time
+knob, with the base `86 r` from a reading `r ≤ 1/86` of the box of the side `M`; on the cubic
+tori the statements of 2.9 held it before, along every knob and with the base `e^A − 1` of the
+reading `A` itself.
+
+**Proven** (`exists_unread_link_of_square`, `pathBlockConf_linkMul_of_odd`,
+`pathFirst_ne_of_odd`, `pathSecond_ne_of_odd`, `integral_hol_mul_comp_pathBlockConf`,
+`integral_plaqSum_mul_comp_pathBlockConf`, `tiltMean_readEnergy_zero`, `readShift_zero`,
+`readShift_zero_eq_neg_mul_deriv`, `hasDerivAt_readShift`, `swapDefect4D_le_of_readCurv`,
+`swapDefect4D_le_of_readCurv_of_half_box`, `swapDefect4D_le_of_readCurvStep`,
+`simple_gap_along_lastCold_and_tendsto_of_readCurvStep_at_the_stage_sides`). *The block map
+does not read the fine squares: the read tilt has no first-order term of its own, and the step
+along it asks one bound of a difference of two variances.* The path block map `B` reads a fine
+link `(y, μ)` only where every coordinate of `y` other than the `μ`-th is even. The two
+`μ`-links of a square in the plane `(μ, ν)` have `ν`-coordinates of opposite parity, the sides
+of the fine box being even. So every square `p` of the fine box holds a link that `B` does not
+read: the link `(y, μ)` where the `ν`-coordinate of `y` is odd, the link `(y + e_ν, μ)` where
+it is even. A turn of that one link leaves `B(U)` as it is and carries the square through every
+turn of the group; so for every continuous `f` on the group and every continuous `F` of the
+coarse configurations
+
+    ∫ f(U_p) F(B(U)) dU  =  ( ∫ f(g) dg ) · ( ∫ F(V) dV ).
+
+Nothing more is asked of `f`. Under any weight that reads the fine configuration through `B`
+alone, a fine square has the law of one turn drawn from the volume of the group, whatever the
+weight says of the coarse configuration. For the read tilt, with the energy
+`E(U) = β S(U) − b S(B(U))`, the mean at tilt zero is
+
+    ⟨E⟩_0  =  β · n · ∫ s(g) dg  −  b · ⟨S⟩_b ,
+
+`n` the number of the squares of the fine box and `⟨S⟩_b` the mean of `S` in the coarse box at
+the setting `b`. The two fine boxes of the side `2N` hold `48 (2N)⁴` and `96 (2N)⁴` squares;
+twice the first less the second is zero, and for every hotter setting `β`
+
+    D′(0)  =  − b · A′(b; N),
+
+minus the colder setting times the slope of the comparison of the coarse boxes in their own
+setting. Let `D″(t)` be the curvature of the tilt, twice the variance of `E` on the tilted half
+box less its variance on the tilted full box (`readCurv`); it is the derivative of `D′(t)`. For
+`b ≥ 0` and `β ≥ 0`: if `D″(t) ≤ w` on `[0, 1]`, then
+
+    A(β; 2N)  ≤  A(b; N) − b · A′(b; N) + w/2 ;
+
+and for a carrier of dimension `d`, at a coarse side `2N`, the first-order term is paid by the
+reading `A = A(b; 2N)` of the coarse box itself:
+
+    A(β; 4N)  ≤  A + b · 4N (2d + 1) m · (e^A − 1) + w/2 ,
+
+`m = 384 N³` the number of squares of a layer of the torus of the spatial sides `4N` (6.7).
+Along a schedule, with `S(k)` and `K_k` as above and `M₀ = 13728`,
+let the settings `b(k) ≥ 0` start in the cold
+window, `b(0) ≤ c`, and pass every bound, for a compact connected simple group with carrier of
+dimension `d`. If at every stage `k`, whenever the boxes of the sides `K_k` and `2 K_k` at
+`b(k)` read at most `δ(J(k))` and `δ(J(k) + 1)`, one number `w` bounds the curvature of the
+read tilt from `b(k)` to `b(k + 1)` on `[0, 1]`, at the coarse side `2 K_k`, with
+
+    δ(J(k) + 1) + b(k) · 4 K_k (2d + 1) m · ( e^{δ(J(k) + 1)} − 1 ) + w/2  ≤  1/45
+
+and `m = 384 K_k³` (as one statement, `ReadCurvStep`), then the three conclusions hold. The
+premise holds no first-order term: it is one bound of a difference of two variances. At the
+first stage, with `d = 2`, the first-order part `7680 K_0⁴ b(0) (e^{δ(J(0) + 1)} − 1)` is below
+`1.1 · 10⁻³ b(0)` at the depth 4 and below `10⁻³⁴ b(0)` at the depth 5.
+
+**Proven** (`le_second_order_of_second_deriv_le`,
+`le_second_order_of_second_deriv_le_where_le`, `swapDefect4D_le_of_readCurv_where_cold`,
+`swapDefect4D_le_of_readCurv_where_cold_of_half_box`, `readCurvStepWhereCold_of_forall`,
+`swapDefect4D_le_of_readCurvStepWhereCold`,
+`simple_gap_along_lastCold_and_tendsto_of_readCurvStepWhereCold_at_the_stage_sides`). *The
+curvature of the read tilt is asked only at the tilts at which the two tilted boxes are still
+cold.* For a function `f` on the line with two derivatives, `f(0) ≤ a` and `f′(0) ≤ s₀`: if
+`f″ ≤ w` on `(0, T)`, then
+
+    f(T)  ≤  a + s₀ T + (w/2) T² .
+
+Let `s₀ ≥ 0`, `w ≥ 0` and a bar `B` with `a + s₀ + w/2 < B`. If `f″(t) ≤ w` at every `t` of
+`[0, 1]` at which `f(t) ≤ B`, then `f(1) ≤ a + s₀ + w/2`: the points of `[0, 1]` with `f ≥ B`
+would have a first one; up to it the bound of the second order holds, and it reads less than
+`B` there. The sign `<` is needed: `f(t) = t³` with `a = s₀ = w = B = 0` meets every other
+hypothesis, its second derivative being asked at `t = 0` alone, and has `f(1) = 1`. Along the
+read tilt let `D(t)` be the comparison of the two tilted boxes, `D(0) = A(b; N)` and
+`D(1) = A(β; 2N)`. For `b ≥ 0`, `β ≥ 0`, a number `s₀ ≥ 0` with `−b · A′(b; N) ≤ s₀`, `w ≥ 0`
+and a bar `B` with `A(b; N) + s₀ + w/2 < B`: if `D″(t) ≤ w` at every tilt `t` of `[0, 1]` at
+which `D(t) ≤ B`, then
+
+    A(β; 2N)  ≤  A(b; N) + s₀ + w/2 ;
+
+and for a carrier of dimension `d`, at a coarse side `2N`, with `A = A(b; 2N)`, `m = 384 N³`
+and `s₀ = b · 4N (2d + 1) m · (e^A − 1)`, the same holds from `A + s₀ + w/2 < B`. Along a
+schedule, for a compact connected simple group with carrier of dimension `d`, let the settings
+`b(k) ≥ 0` start in the cold window, `b(0) ≤ c`, and pass every bound, with the sides `K_k` on
+the base side `M₀ = 13728` and the depths `J(k)` of the block before: if at every stage `k`,
+whenever the boxes of the sides `K_k` and `2 K_k` at `b(k)` read at most `δ(J(k))` and
+`δ(J(k) + 1)`, one number `w ≥ 0` with
+
+    δ(J(k) + 1) + b(k) · 4 K_k (2d + 1) m · ( e^{δ(J(k) + 1)} − 1 ) + w/2  ≤  1/45
+
+and `m = 384 K_k³` bounds the curvature of the read tilt from `b(k)` to `b(k + 1)`, at the
+coarse side `2 K_k`, at every tilt of `[0, 1]` at which the two tilted boxes read at most
+`1/44` (as one statement, `ReadCurvStepWhereCold`), then the three conclusions hold. A bound at
+every tilt of `[0, 1]` with `w ≥ 0` is a bound at those tilts. The two variances are asked only
+of tilted weights whose two boxes read at most `1/44`; a tilt at which they read more does not
+enter the premise.
+
+**Proven** (`one_sub_exp_neg_pairDefect_le_rpow_of_weightPath`, `weightPath_mix_leg`,
+`readPathStep_of_readShiftStep`, `readPathStep_of_mix_path`,
+`swapDefect4D_le_of_readPathStep`,
+`simple_gap_along_lastCold_and_tendsto_of_readPathStep_at_the_stage_sides`). *The relative
+bound may be asked along any broken path of weights between the two ends, and the rates of its
+legs add.* The statements on the read tilt ask their bound along one tilt, the straight one
+from the coarse wave read on the fine boxes to the wave of those boxes; by the slope at tilt
+zero above, that tilt begins as the coarse wave at a colder setting. A **leg** goes from a pair
+of continuous weights `(C_half, C_full)` on the two fine boxes, not negative and of positive
+totals, to the pair `(e^{X_half} C_half, e^{X_full} C_full)`, for continuous energies `X_half`
+and `X_full`; along it the comparison `D(t)` of the weights `e^{tX} C` has the derivative
+`2 ⟨X_half⟩_t − ⟨X_full⟩_t`. Its **rate** is a number `r′ ≥ 0` above some `r` with
+
+    D′(t)  ≤  r · θ(D(t))   where D(t) > 0 and 1 − e^{−D(t)} ≤ 1/46
+
+on `[0, 1)` (`LegRate`). A **path** is a finite chain of legs, each beginning at the pair at
+which the one before ends, and its rate is the sum of the rates of its legs (`WeightPath`;
+`pairDefect` is the comparison of a pair). Along a path of the rate `r`, for `0 < w < 1`: if
+`1 − e^{−D} ≤ w` at its first pair and `w^{e^{−r}} ≤ 1/46`, then at its last pair
+
+    1 − e^{−D}  ≤  w^{e^{−r}} .
+
+The rates add because `(w^{e^{−r₁}})^{e^{−r₂}} = w^{e^{−(r₁ + r₂)}}`. The plane of the two
+settings holds such paths. The weight
+
+    exp( τ · S(U) + u · S(B(U)) )
+
+on the fine box, with the setting `τ` on its squares and the setting `u` on the squares of side
+two at the doubled sites (`mixWeight`; `mixWeight_pos`, `continuous_mixWeight`,
+`integral_mixWeight_pos`), is the coarse wave read on the fine box at `τ = 0` and the wave of
+the fine box at `u = 0` (`mixWeight_zero_right`, `mixWeight_zero_left`); and a segment of the
+plane `(u, τ)` is a leg, with the energy `dτ · S(U) + du · S(B(U))` (`mixEnergy`,
+`continuous_mixEnergy`, `exp_mixEnergy_mul_mixWeight`). The straight tilt is the path of one
+leg, from `(b, 0)` to `(0, β)`.
+
+For `b ≥ 0`, `β ≥ 0` and a depth `j`: if a path of a rate `r` with `e^{r} ≤ 2^j + 1` joins the
+pair of the coarse waves at `b`, read on the fine boxes of the side `2N`, to the pair of the
+waves of those boxes at `β` (as one statement, `ReadPathStep`), and the box of the side `N` at
+`b` reads at most `δ(j + 1)`, then the box of the side `2N` at `β` reads at most `1/45`. The
+relative form of the step along the read tilt gives that statement, and so does a path in the
+plane of the two settings from `(b, 0)` to `(0, β)`. Along a schedule, with `S(k)` and `K_k` as
+above and `M₀ = 13728`, let the settings `b(k) ≥ 0` start in the cold window, `b(0) ≤ c`, and
+pass every bound.
+If at every stage `k`, whenever the boxes of the sides `K_k` and `2 K_k` at `b(k)` read at most
+`δ(J(k))` and `δ(J(k) + 1)`, such a path joins `b(k)` to `b(k + 1)` on the boxes of the side
+`4 K_k`, with `e^{r} ≤ 2^{J(k)} + 1`, then the three conclusions hold. The corners of the path
+may be any continuous positive weights of the two boxes, in the plane of the two settings or
+outside it; the sum of the rates may be as large as `log(2^{J(k)} + 1)`, which is `2.83` at the
+depth 4 and `3.50` at the depth 5.
+
+**Proven** (`slope_le_of_second_deriv_le_where_pos`,
+`le_second_order_of_second_deriv_le_where_rising`,
+`le_second_order_of_second_deriv_le_where_le_and_rising`,
+`swapDefect4D_le_of_readCurv_where_cold_and_rising`,
+`swapDefect4D_le_of_readCurv_where_cold_and_rising_of_slope_nonneg`,
+`swapDefect4D_le_of_readCurv_where_cold_and_rising_of_half_box`,
+`readCurvStepWhereRising_of_whereCold`, `swapDefect4D_le_of_readCurvStepWhereRising`,
+`simple_gap_along_lastCold_and_tendsto_of_readCurvStepWhereRising_at_the_stage_sides`). *The
+curvature of the read tilt is asked only at the cold tilts at which the comparison rises.* For
+a function `g` on the line with a derivative, `g(0) ≤ s₀`, `s₀ ≥ 0` and `c ≥ 0`: if `g′ ≤ c` at
+the points of `(0, T)` at which `g > 0`, then `g(T) ≤ s₀ + c T`; where `g` is not positive
+nothing is asked of `g′`. So for `f` with two derivatives, `f(0) ≤ a`, `f′(0) ≤ s₀`, `s₀ ≥ 0`
+and `w ≥ 0`: if `f″ ≤ w` at the points of `(0, T)` at which `f′ > 0`, then
+
+    f(T)  ≤  a + s₀ T + (w/2) T² ;
+
+and with a bar `B`, `a + s₀ + w/2 < B`: if `f″(t) ≤ w` at every `t` of `[0, 1]` at which
+`f(t) ≤ B` and `f′(t) > 0`, then `f(1) ≤ a + s₀ + w/2`. Along the read tilt, with `D(t)` the
+comparison of the two tilted boxes: for `b ≥ 0`, `β ≥ 0`, a number `s₀ ≥ 0` with
+`−b · A′(b; N) ≤ s₀`, `w ≥ 0` and a bar `B` with `A(b; N) + s₀ + w/2 < B`: if `D″(t) ≤ w` at
+every tilt `t` of `[0, 1]` at which `D(t) ≤ B` and `D′(t) > 0`, then
+
+    A(β; 2N)  ≤  A(b; N) + s₀ + w/2 .
+
+Where the comparison of the coarse boxes does not fall in its own setting, `A′(b; N) ≥ 0`, the
+term `s₀` is zero; for a carrier of dimension `d` at a coarse side `2N` it is
+`b · 4N (2d + 1) m · (e^A − 1)` with `A = A(b; 2N)`, as before. Along a schedule, for a compact
+connected simple group with carrier of dimension `d`, let the settings `b(k) ≥ 0` start in the
+cold window, `b(0) ≤ c`, and pass every bound, with the sides `K_k` on the base side
+`M₀ = 13728` and the depths `J(k)` as above: if at every stage `k`, whenever the boxes of the
+sides `K_k` and `2 K_k` at `b(k)` read at most `δ(J(k))` and `δ(J(k) + 1)`, one number `w ≥ 0`
+with
+
+    δ(J(k) + 1) + b(k) · 4 K_k (2d + 1) m · ( e^{δ(J(k) + 1)} − 1 ) + w/2  ≤  1/45
+
+and `m = 384 K_k³` bounds the curvature of the read tilt from `b(k)` to `b(k + 1)`, at the
+coarse side `2 K_k`, at every tilt of `[0, 1]` at which the two tilted boxes read at most
+`1/44` and their comparison rises (as one statement, `ReadCurvStepWhereRising`), then the three
+conclusions hold. The statement asked at every cold tilt gives this one. A tilt at which the
+comparison falls or stands does not enter the premise, whatever the two variances are there.
+
+The one-sided loss does not rise with the depth. Carry both coarser boxes once more, through
+continuous kernels `R_half`, `R_full` of unit integral with `R_full ≥ 0`, the carried `C_full`
+positive. The mean of `ρ_half` is the same at every depth, and the mean of `log ρ_full` does
+not fall: for every continuous weight `C ≥ 0`, every continuous `ρ > 0` and every continuous
+kernel `R ≥ 0` of unit integral, with `R F` the weight `F` carried through `R` and `R C > 0`,
+
+    ∫ C log ρ  ≤  ∫ (R C) · log( R(C ρ) / R C ).
+
+So the loss `2 log ⟨ρ_half⟩ − ⟨log ρ_full⟩` at the deeper boxes is at most the loss before; at
+every depth it is at least `A(β_f; 2N) − A(β_c; N)` (6.2). Along a tower of common block steps
+the one-sided losses fall and stay above that difference.
+
+*The rise of the comparison between two settings, and the crossing to a threshold as one
+inequality among means of `S`.* By the statement on the anchor above, everything below a
+threshold `β_uv` is one cold box at one setting at or above it. From a cold box below the
+threshold, that cold box is one inequality among finitely many means of `S`, all at one side.
+Write `E_h(β; N)` and `E_f(β; N)` for the means of `S` under the wave at the setting `β` in
+the box of half the length and in the box of the full length of the side `N`
+(`meanActionHalf`, `meanActionFull`); the slope of 4.1 is
+`A′(β; N) = 2 · E_h(β; N) − E_f(β; N)`.
+
+**Proven** (`swapDefect4D_sub_le_mixed_means`, `mixed_means_le_swapDefect4D_sub`,
+`swapDefect4D_sub_eq_integral_defectSlope`, `swapDefect4D_eq_integral_defectSlope`,
+`swapDefect4D_sub_le_of_defectSlope_le`). For every compact group, every continuous `s`, every
+side `N` and all settings `y, y′ ≥ 0`, in either order,
+
+    (y′ − y) · ( 2 · E_h(y; N) − E_f(y′; N) )  ≤  A(y′; N) − A(y; N)
+                                               ≤  (y′ − y) · ( 2 · E_h(y′; N) − E_f(y; N) ) .
+
+For `0 ≤ y ≤ y′` the rise is the integral of the slope,
+
+    A(y′; N) − A(y; N)  =  ∫_y^{y′} A′(t; N) dt ,        A(y; N)  =  ∫_0^y A′(t; N) dt ,
+
+and if `A′(t; N) ≤ K` at every setting `t` of `[y, y + h]`, with `y, h ≥ 0`, then
+`A(y + h; N) − A(y; N) ≤ K · h`.
+
+The steps. The logarithm of the total of a box lies above each of its tangent lines in the
+setting, and the slope of the tangent line at a setting is the mean of `S` there
+(`log_wilsonPartition4D_tangent`). For the upper bound the tangent line is taken at `y′` for
+the box of half the length and at `y` for the box of the full length; for the lower bound the
+two settings are exchanged. No derivative of the comparison is taken, so the setting zero is
+allowed.
+
+**Proven** (`node_nonneg`, `meanSums_enclose`, `upperMeanSum_sub_lowerMeanSum`,
+`lowerMeanSum_le_upperMeanSum`, `abs_meanActionHalf_le`, `abs_meanActionFull_le`,
+`upperMeanSum_sub_lowerMeanSum_le`, `exists_meanSums_width_lt`,
+`sub_lt_iff_exists_upperMeanSum_lt`, `lt_sub_iff_exists_lt_lowerMeanSum`,
+`tendsto_upperMeanSum`, `tendsto_lowerMeanSum`, `upperMeanSum_zero_step`,
+`lowerMeanSum_zero_step`, `carrier_upperMeanSum_le`). Cut a step `h ≥ 0` from a setting
+`y ≥ 0` in `n ≥ 1` equal parts, with the nodes `t_i = y + i · h/n`, which are not negative,
+and put
+
+    U_n(y, h; N)  =  Σ_{i<n} (h/n) · ( 2 · E_h(t_{i+1}; N) − E_f(t_i; N) )        (`upperMeanSum`),
+    V_n(y, h; N)  =  Σ_{i<n} (h/n) · ( 2 · E_h(t_i; N) − E_f(t_{i+1}; N) )        (`lowerMeanSum`).
+
+For every compact group, every continuous `s` and every side `N`,
+
+    V_n(y, h; N)  ≤  A(y + h; N) − A(y; N)  ≤  U_n(y, h; N) ,
+    U_n − V_n  =  (h/n) · ( 2 · ( E_h(y + h; N) − E_h(y; N) ) + ( E_f(y + h; N) − E_f(y; N) ) ) .
+
+The difference is not negative, because the means of `S` do not fall as the dial is turned
+up. For `|s| ≤ B` the two means are at most `48 · B · N⁴` and `96 · B · N⁴` in absolute
+value at every setting, so the difference is at most `384 · B · N⁴ · h/n`; and it is below
+every `ε > 0` from some `n` on. So the two sums are exact: the rise `A(y + h; N) − A(y; N)` is
+below a number `r` if and only if some `U_n` is below `r`, it is above `r` if and only if
+some `V_n` is above `r`, and both sums tend to the rise as `n` grows. Over the step zero both
+sums are zero. For a carrier of dimension `d`, `U_n(y, h; N) ≤ 96 · d · N⁴ · h`.
+
+The steps. Each part of the mesh is one use of the statement before, between two neighbouring
+nodes, and the rises over the parts add to the rise over the step. In `U_n − V_n` the sum
+telescopes.
+
+**Proven** (`cold_double_of_upperMeanSum_add_le`, `cold_double_of_upperMeanSum`,
+`cold_double_of_base_box_and_upperMeanSum`, `cold_double_of_base_box_and_defectSlope_le`,
+`cold_ladder_of_upperMeanSums`, `carrier_cold_double_of_step_le`, `onePartStep_nonneg`,
+`carrier_cold_ladder_of_onePartSteps`, `sum_onePartStep`,
+`lastColdOf_add_le_double_of_upperMeanSum`, `lastColdOf_dyadic_ge_of_upperMeanSums`). For every
+compact group and every continuous unitary representation, with `s` the real part of its
+character, and for `y, h ≥ 0` and `n ≥ 1`:
+(i) *One upper sum doubles a box.* If `A(y; N) + U_n(y, h; N) ≤ 1/75`, the box of side `2·N`
+is cold at `y + h`. So a cold box of side `N` at `y` with `U_n(y, h; N) ≤ 1/1200` gives a cold
+box of side `2·N` at `y + h`. And a cold box of side `N₀ ≥ 1` at a setting `β₀ ≥ 0` gives, for
+every side `N ≥ 32 · N₀`, a cold box of side `2·N` at `β₀ + h` as soon as
+`U_n(β₀, h; N) ≤ 1/84`, or as soon as `A′(t; N) ≤ K` on `[β₀, β₀ + h]` with `K · h ≤ 1/84`.
+Here `1/84 = 1/75 − 1/700`: the side `N` reads at most `1/700` at `β₀` (as in 4.1 (d)), and
+a side that reads at most `1/75` at a setting has a cold double there
+(`swapDefect4D_double_of_le_seventy_five`). These statements ask means of `S` at the nodes of
+one side, and no variance.
+(ii) *Finitely many steps add.* If the box of side `M` is cold at `y₀ ≥ 0` and, at every rung
+`k < K`, one upper sum of the side `2^k · M` from `y₀ + h_0 + … + h_{k−1}` over a step
+`h_k ≥ 0` is at most `1/1200`, the box of side `2^K · M` is cold at `y₀ + h_0 + … + h_{K−1}`.
+For a compact connected simple Lie group, an upper sum of the side `N ≥ 1` from its last cold
+setting over a step `h ≥ 0` that is at most `1/1200` gives
+`lastColdOf G L N + h ≤ lastColdOf G L (2·N)`, and `K` doublings of a base side `M ≥ 1`, each
+with such a sum, give `lastColdOf G L M + h_0 + … + h_{K−1} ≤ lastColdOf G L (2^K · M)`.
+(iii) *The steps that ask nothing.* For a carrier of dimension `d`, a cold box of side `N` at
+`y ≥ 0` and a step `h ≥ 0` with `115200 · d · N⁴ · h ≤ 1` give a cold box of side `2·N` at
+`y + h`: it is the mesh of one part, with `U_1 ≤ 96 · d · N⁴ · h ≤ 1/1200`. For the doubled
+side this forward stretch is longer than that of `carrier_cold_persists` (4.1 (c)); the
+sixteenfold side of 4.1 (c) reaches farther. So from a cold box of side `M` at `y₀ ≥ 0`, with
+the steps `δ_k = 1/(115200 · d · (2^k · M)⁴)` (`onePartStep`), for every `K`
+
+    A( y₀ + δ_0 + … + δ_{K−1} ;  2^K · M )  ≤  1/80 ,
+    δ_0 + … + δ_{K−1}  =  ( 1 − 16^{−K} ) / ( 108000 · d · M⁴ )        (d, M ≥ 1):
+
+with no hypothesis on the wave, these doublings carry a cold box of side `M` less than
+`1/(108000 · d · M⁴)` along the dial, however many are taken.
+
+**Proven** (`exists_side_swapDefect4D_lt`, `interpolationBound_mono`,
+`exists_coldCoupling_ge_of_interpolationBound`, `interpolationBound_of_coldCoupling_ge`,
+`exists_coldCoupling_ge_iff_interpolationBound`, `interpolationBound_iff_of_levels`,
+`interpolationBound_of_defectSlope_le`, `unboundedCold_iff_forall_interpolationBound`,
+`exists_coldCoupling_ge_iff_interpolationBound_from_zero`,
+`unboundedCold_iff_forall_interpolationBound_from_zero`,
+`simple_exists_coldCoupling_ge_iff_interpolationBound`,
+`simple_unboundedCold_iff_forall_interpolationBound`,
+`su2_exists_coldCoupling_ge_iff_interpolationBound`, `su2_step_gt_of_firstSizeCondition`).
+Say that the **interpolation bound** from a setting `β₀` and a side `N₀` to a threshold `β_uv`
+holds at the level `r` (`CouplingInterpolationBound`) when there are a side `N ≥ 32 · N₀`, a
+step `h ≥ 0` with `β_uv ≤ β₀ + h`, and a number `n ≥ 1` of parts with
+
+    U_n(β₀, h; N)  <  r .
+
+It is one inequality among `2n` means of `S` under the wave, in boxes of the one side `N`, at
+the nodes of a mesh from `β₀` to a setting at or above `β_uv`. It passes to every lower
+threshold, every smaller `N₀` and every higher level. For every compact group and every
+continuous unitary representation, with `s` the real part of its character:
+(i) *The crossing is the bound.* A setting with a cold box has, for every `r > 0`, a side at
+which it reads below `r`. For `β₀ ≥ 0`, a cold box at a setting at or above `β_uv` gives the
+interpolation bound from `β₀` to `β_uv` at every level `r > 0` and every `N₀`, and no cold box
+is asked at `β₀`. If the box of side `N₀ ≥ 1` is cold at `β₀ ≥ 0`, the bound at a level
+`r ≤ 1/84` gives a cold box at a setting at or above `β_uv`: the box of side `2·N` at
+`β₀ + h`. So, from a cold box of side `N₀ ≥ 1` at `β₀ ≥ 0` and at every level
+`0 < r ≤ 1/84`: some setting `b ≥ β_uv` has a cold box **if and only if** the interpolation
+bound from `(β₀, N₀)` to `β_uv` holds at the level `r`; the bound at one such level is the
+bound at every such level; and cold boxes exist beyond every bound (`UnboundedCold`) **if and
+only if** the interpolation bound from `(β₀, N₀)` holds to every threshold.
+(ii) *Where the cold box is not asked.* The two equivalences hold from the setting zero, with
+`(β₀, N₀) = (0, 1)`, for every compact group and every continuous unitary representation. They
+hold for every compact connected simple Lie group with carrier of dimension `d` from the end
+of the entrance of 2.9, with `(β₀, N₀) = (1/(24 d), 429)`, a cold box, so that the sides of
+the bound are `N ≥ 13728`. And for `SU(2)` there is a side `N₀ ≥ 1`, cold at the end
+`241/2000` of the window of 2.9, such that for every threshold `β_uv` and every level
+`0 < r ≤ 1/84` some setting `b ≥ β_uv` has a cold box if and only if the interpolation bound
+from `(241/2000, N₀)` to `β_uv` holds at the level `r`.
+(iii) *From a bound of the slope of one side.* For every compact group and every continuous
+`s`: if `β₀ ≥ 0`, `N ≥ 32 · N₀`, `h ≥ 0`, `β_uv ≤ β₀ + h`, and `A′(t; N) ≤ K` at every setting
+`t` of `[β₀, β₀ + h]` with `K · h < r`, the interpolation bound from `(β₀, N₀)` to `β_uv`
+holds at the level `r`.
+(iv) *The length of the step for `SU(2)`.* For a faithful carrier of `SU(2)` whose constant
+`c_R` is the Killing ratio of the group, a threshold `β_uv` at or above the one-loop slope of
+the carrier (the first of the two size conditions), and a step `h` with
+`β_uv ≤ 241/2000 + h`:
+
+    h  >  31/500 .
+
+The steps. Along the doublings of a cold side the comparison falls as in 2.7, below every
+`r > 0`. Let a setting `b ≥ β_uv` have a cold box. If `b ≥ β₀`, take a side `N′` at which `b`
+reads below `min(r, 1/80)`; at the side `N = 32 · (N′ + N₀)` it reads no more (as in
+4.1 (d)), and the comparison at `β₀` is not negative, so the rise of the side `N` from `β₀` to
+`b` is below `r`, and some `U_n(β₀, b − β₀; N)` is below `r` because the upper sums are exact.
+If `b < β₀`, the step zero serves, with the upper sum zero. Conversely the bound at a level
+`r ≤ 1/84` is the hypothesis of (i) of the statement before, at the side `N`. For (iv): by
+the one-loop slope clearance of 2.10 the one-loop slope `11/(6π²)` of such a carrier is above
+`73/400`, and `73/400 − 241/2000 = 31/500`.
+
+**Proven** (`anchor_of_interpolationBound`, `anchor_iff_interpolationBound`,
+`freeLanding_iff_interpolationBound`, `sandwichRoute_of_interpolationBound`,
+`groundedTheory_of_interpolationBound_and_sandwich`,
+`completeTheory_of_interpolationBound_and_sandwich`,
+`wall1GroundedColdRoute_of_interpolationBound`). Let `(G, L)` be a compact connected simple
+Lie group, and let the box of side `N₀ ≥ 1` be cold at a setting `β₀ ≥ 0`.
+(i) *The anchor and the free landing are the bound.* The interpolation bound from `(β₀, N₀)`
+to `β_uv` at a level `r ≤ 1/84` gives a base side `M₀ ≥ 1` with
+`β_uv ≤ dyadicLastColdSchedule G L M₀ 0`, the last cold setting of the side `M₀`. For
+`0 < r ≤ 1/84` such a base side exists **if and only if** that bound holds; and for a setting
+`β_anchor` that has a cold box, the free-landing hypothesis on the window `[β_anchor, β_uv]`
+(`CompactWindowColdGainHyp`) holds **if and only if** that bound holds.
+(ii) *With the sandwich.* Suppose the interpolation bound from `(β₀, N₀)` to `β_uv` at a level
+`r ≤ 1/84` and, for a faithful carrier, the two size conditions on `β_uv` and the ultraviolet
+cold-tilt sandwich above `β_uv`. Then the anchor, the two size conditions and the sandwich
+stand together on one base side `M₀ ≥ 1` (`SandwichRoute`). If the carrier of the group is
+injective and is that faithful carrier, and `ℓ > 0`, then with the four statements on the
+fields along the cold schedules of 6.2 (`FieldStatements`) there is a grounded theory `𝒯`
+with `𝒯.Δ = log(20/17)/ℓ`; and for a simply connected group, with the hypothesis on the tower
+of `completeTheory_of_one_cold_box_and_sandwich` (8.5; `TowerStatement`), there follow
+`GroundedYangMills4D G L`, `ClayCompleteYangMills4D G L` and `ClayCompleteFaithfulYangMills4D`.
+(iii) *With the step of 8.5.* For a faithful carrier `F`: a cold box of side `N₀ ≥ 1` at
+`β₀ ≥ 0`, the interpolation bound from it to the threshold `section5ThresholdOf` of 8.5 at a
+level `r ≤ 1/84`, and the fixed-length step `GroundedSection5RGPolymerStep4D` give the cold
+route `Wall1GroundedColdRoute4D F`.
+
+**Proven** (`exists_band_slope_gt_of_lastColdOf_lt`,
+`exists_band_slope_gt_of_not_interpolationBound`). Let `(G, L)` be a compact connected simple
+Lie group, `M ≥ 1` a base side, `n ≥ 1`, and `b_k = lastColdOf G L (2^k · M)`. If
+`b_n < β_uv`, there are a rung `k < n` and a setting `c`, with `b_k ≤ c < β_uv`, at which the
+comparison of the side `2^k · M` is at most `1/75` and
+
+    A′(c; 2^k · M)  >  n / ( 1200 · (β_uv − b_0) ) .
+
+And if the interpolation bound from a setting `β₀ ≥ 0` and a side `N₀` to `β_uv` fails at one
+level `r > 0`, this holds at every base side `M ≥ 1` and every `n ≥ 1`.
+
+The steps. The last cold settings rise strictly along the doublings (4.3), so the `n` rises
+from `b_0` to `b_n` are positive and their sum is below `β_uv − b_0`; at some rung `k` the
+rise is below `(β_uv − b_0)/n`. A bound `K` of the slope of a side on its band, the settings
+from its last cold setting on at which it reads at most `1/75`, gives its doubling the gain
+`1/(1200 · K)`, the gain behind the sums of 4.3; with `K = n/(1200 · (β_uv − b_0))` the gain
+is `(β_uv − b_0)/n`, so on the band of the side `2^k · M` the slope exceeds `K` at some
+setting. A setting of that band is at or below `b_{k+1} ≤ b_n < β_uv` (4.3). For the last
+sentence: a last cold setting at or above `β_uv` is a cold box there, and gives the
+interpolation bound by (i) of the statement on the bound.
+
+*What the crossing still asks.* With no hypothesis on the wave, the steps of this passage and
+of 4.1 (c) carry a cold box of side `N` a distance of the order `1/(d · N⁴)` along the dial.
+The interpolation bound from a cold box to a threshold at or above the one-loop slope of the
+carrier is proved here for no group: every statement above that uses it asks it. For `SU(2)`,
+from the end `241/2000` of its window, the step that it must cover is longer than `31/500`,
+and over such a step the means of `S` at the nodes are bounded here only through the count of
+the squares, of the order `N⁴`. The bound is not a shorter road than the cold box it stands
+for: it is that cold box, written as finitely many means of `S` under the wave at one side.
+
+*Adelic cancellation, all-place hidden zeros, and the genus-one automorphic jump.* Tracking how
+zeros cancel across coupled partition factors, how composite denominators collapse into exact
+splits, and where higher-genus automorphic obstructions first enter are likewise desired
+structural goals of the adelic amplitudes and surface-geometry programme—an adjacent discipline
+whose zero-locus geometry mirrors the surviving-null machinery of 4.5–4.6. Modeled across all
+places (`ℚ_p`, `ℝ`, and the field-theory limit `𝔽₁`) via Denef's stable-tree sums
+(`KampyleAdelicAmplitudes`), universal Tate reflection `Γ_v(s) Γ_v(1 − s) = 1`
+(`gammaFinite_reflection`, `gammaReal_reflection`, `gammaOne_reflection`) forces the shared poles
+and zeros of any two distinct places at four points to collapse strictly to the `𝔽₁` divisor `{0}`
+and `{1}` (`amp4Finite_eq_gamma_prod`, `tendsto_amp4Finite_placeOne`,
+`theorem_C4_common_poles_and_zeros`). At five points (`26` strata), composite denominators cancel
+identically to produce exact kinematic splitting and all-place hidden zeros
+(`theorem_S_five_finite`, `theorem_S_five_one`, `theorem_Z_five_finite`, `theorem_Z_five_one`). At
+six points (`236` stable trees, `card_total_strata6`, `amp6Finite_pointCount`), opening a unique
+triangle via Möbius star–triangle covariance (`mobius_star_triangle_jacobian`,
+`edgeG_mobius_and_family`, `theorem_G_four_move_gamma_identity`, certified across all `25`
+channels and `5` stars by `theoremG_convergence_witness`, `kg2_kg3_kg4_P1_matches_236_trees`,
+`kf1_F1_nonsplit_classO_zero`, and `koff_OFF1_disagrees`) exposes an explicit four-dimensional
+non-split zero family `F` invariant under `S₃` (`theoremG_vanishes_on_family_F`,
+`planeC1_embeds_in_F`, `theoremG_slice_A_zero`, `theoremG_S3_invariance`). Passing from genus `0`
+to genus `1` then triggers the first genuine automorphic cusp defect `−τ(p)` on `M_{1,11}(𝔽_p)`
+(`genus1Count_indep_le_10_and_cusp_at_11`, `genus1Count_11_at_5_and_7`), whose cleared twelfth
+divided difference is universally divisible by the Ramanujan prime `691`
+(`clearedDivDiff_polynomial_eq_zero`, `ramanujan_691_divides_clearedDivDiff_11`).
+
 ### 4.7 What Sections 3 and 4 establish
 
 *For every carrier, with no hypothesis.* The settings that have a cold box begin at zero and
@@ -2173,9 +4052,35 @@ the comparison on the way; and cold boxes exist beyond every bound exactly when,
 ceiling, the slopes of the comparison beyond the last cold settings have reciprocals whose sum
 diverges (4.3). A doubling that fails between two settings `x < y` has, at a setting between
 them at which the doubled side reads between `1/160` and `1/80`, a slope above
-`1/(160 · (y − x))` (4.3). If the cold boxes stop for good, they stop at one setting `β_s`:
+`1/(160 · (y − x))` (4.3). At the single last cold setting `b_k` of each side `2^k M`, a forward
+curvature ceiling `K` on `[b_k, b_k + δ]` turns `A′(b_k) δ + (K/2) δ² ≤ 1/1200` into a cold
+doubled box at `b_k + δ` (and `O(k + 1)` single-point slopes with `O((k + 1)²)` forward curvature
+give `UnboundedCold`, contrasted explicitly on asymptotically free versus critical scaling models)
+(4.3). Where the dial has a hot end, for all `c, κ > 0` there are infinitely many rungs `k`
+at which the slope at `b_k` exceeds `c · (k + 1)` or the curvature exceeds `κ² · (k + 1)²` at
+a setting of the stretch of length `1/(max(2400 c, 35 κ) · (k + 1))` ahead of `b_k`; and
+bounds of the slope and of the curvature at finitely many doublings put every hot end above
+the last cold setting of the base side plus the sum of their gains. One function of the
+setting and the side that has the twelve laws of `SoftLaws` and is analytic in the setting
+has a hot end and a slope of at least `N / 41` at the last cold setting of its side `N`; and
+one function with the doubling at the level `1/75` and two derivatives in the setting has a
+hot end and the slope `0` at every last cold setting, so by these two laws a bound of the
+slope there, with no bound of the curvature ahead, excludes no hot end (4.3). If the cold
+boxes stop for good, they stop at one setting `β_s`:
 the last cold settings rise strictly to it, every box is hot from it on, and the reciprocals
-of the slopes on the way to it have a finite sum (4.4).
+of the slopes on the way to it have a finite sum (4.4). Between two settings the comparison of
+one side rises by at most their distance times twice the mean of `S` in the box of half the
+length at the upper setting less its mean in the box of the full length at the lower one, and
+by at least the same with the two settings exchanged; the sums of such terms over a mesh
+enclose the rise and tend to it (4.6). From a cold box of side `N₀`, some setting at or above
+a threshold `β_uv` has a cold box exactly when one such upper sum, at one side of at least
+`32 · N₀`, over a step that reaches `β_uv`, is below `1/84`; cold boxes exist beyond every
+bound exactly when that holds for every threshold; and, for a compact connected simple Lie
+group, where `n` doublings of a base side do not reach `β_uv`, the slope of the comparison
+exceeds `n/(1200 · (β_uv − b_0))` at a setting of one of them, `b_0` being the last cold
+setting of the base side (4.6). The upper sums are bounded here only through the count of the
+squares; that bound doubles a cold box of side `N` over a forward step of
+`1/(115200 · d · N⁴)` (4.6).
 
 *For every carrier whose surviving nulls stay few, in the sense of 4.6.* If at each setting one
 disc holds, at infinitely many sides, a number of surviving nulls below every multiple of
@@ -2185,11 +4090,124 @@ beyond every bound of the dial; this second count is needed only at the hot ends
 the settings from which on no box is cold. In both cases, for a compact connected simple Lie group, the
 last cold settings of the ladder, at which the gap of 2.9 holds, rise beyond every bound. The
 sides may be of any kind, the discs may differ from setting to setting, and nulls that cancel
-between the two boxes are not counted. Moreover, once a coarse-scale one-step coldness law holds
-above a threshold `B₀` (with coupling step within `C_β / y²` of `T(y)` and coarse defect step
-within `7/720`, or the polymer transfer bound `68 A² + C_bd (2 C₂ / y^(3/2))`), one single cold
-box above the explicit threshold is equivalent to unbounded cold boxes along the dial and
-anchors the entire diverging cold two-loop chain (4.6).
+between the two boxes are not counted. Moreover, once a coarse-scale additive-loss coldness step holds
+above a threshold `B₀`—either the uniform coarse step `A(β_f; b N) ≤ A(β_c; N) + 7/720` across
+the dial (4.6) or the fixed-length RG polymer step
+`A(y′; 2 N) ≤ A(y; N) + C_bd · (2 C₂ / y^{3/2})` with `|y′ − T(y)| ≤ C_β / y²`
+(`GroundedSection5RGPolymerStep4D`, 8.5)—one single cold box above the explicit threshold is
+equivalent to unbounded cold boxes along the dial and anchors the entire diverging cold two-loop
+chain (4.6, 8.5).
+The uniform coarse step may be asked at any colder setting `β_c ∈ [0, β_f − Δ]`, one shift
+`Δ > 0`, and with the loss `131/6300`, and two inequalities between the coarse Boltzmann weights
+of one block step give it: with them the mass gap of 2.9 holds along last cold settings that
+rise beyond every bound (4.6, 6.2).
+For the stapled kernel that budget is the slope at tilt zero, a difference of two means of the
+logarithm of the ratio under the wave of the colder setting, plus half of a bound of the
+curvature of the tilt, a difference of two variances (4.6, 6.11).
+Where the energies of the two inequalities are sums of terms of single slices, the first-order
+part of the loss, a difference of the means of the energies of the two boxes, is at most the
+sum of the suprema of the terms times `2 (e^A − 1)`, `A` the comparison of the colder box, and
+at the ratio four of the walk it costs the sum of the suprema divided by `3500` (4.6, 6.7).
+Asked at a depth `j` of the colder box, where its comparison is at most `(68/700)^{2^{j+1}}/68`,
+the same step has no cap on that sum: the sum enters the budget only times that number, below
+`10⁻⁶⁶` at the depth five (4.6).
+Where the energies are sums of terms on two slices, of either sign, the first-order part is at
+most six times the sum of the suprema times `e^{43 a} − 1`, `a` the reading of the colder box of
+half the side; the walk holds that reading too, at most `(68/700)^{2^j}/68` at the depth `j`,
+and the sum of the suprema enters the budget only times `516` of that number (4.6, 6.7).
+Where the energy is one function of a slice read at every slice of each box, the step has no
+second-order part: `1 − e^{−A}` of the hotter box, with the two constants taken off `A`, is at
+most `1 − e^{−A}` of the colder box times `e^{2s}`, `s` the supremum of the energy on the box
+of half the length; at a depth `j` that supremum may be `2.33 · 2^j` (4.6).
+For the stapled kernel the slope at tilt zero is the shift of the mean of the coarse effective
+action between the two boxes less the colder setting times the slope of the wave's own
+comparison; that second part is paid at a depth, and each of these budgets is asked only
+where the colder box reads at most `(68/700)^{2^{j+1}}/68` (4.6, 6.7).
+Where the logarithm of the factor of the stapled step lies, at every configuration of the two
+coarse boxes, between a constant plus a sum of terms on two slices, the slope at tilt zero is at
+most the difference of the constants plus six times the sum of the suprema times `e^{43 r} − 1`,
+`r` the reading of the colder box of half the side, and the second-order part of the step is
+half a bound of the curvature of the tilt, with both boxes read from their means (4.6).
+The same two statements hold where the energies are sums of terms of slabs of at most `N`
+layers that are unchanged by the re-basings, each term of the half box with two copies on the
+full box: a square with a time side or a loop is such a term, and the first-order part of the
+step is again at most six times the sum of the suprema times `e^{43 r} − 1`; for any two
+energies the slope at tilt zero of the stapled step is at most the difference of the constants
+plus twice the mean of the energy of the half box less the mean of the energy of the full box
+(4.6, 6.7).
+On the weights of the wave and for any block step, the second-order part of the step may be
+taken as half a bound of twice the variance of the energy of the half box less the variance of
+the energy of the full box, each along its own tilt; with energies that are sums of terms of
+slabs the slope at tilt zero is paid by the depth (4.6).
+Along the tilt of the stapled step the slope may be asked relative to the comparison `D` of the
+tilted boxes: at most a rate times `(e^D − 1) log(1/(1 − e^{−D}))` at the tilts where `D > 0` and
+`1 − e^{−D} ≤ 1/46`. Then the logarithm of `1/(1 − e^{−A})` falls over the step by at most the
+factor `e^{−I}`, `I` any number above the integral of the rate over the tilt, and at a depth `j`
+every continuous rate `r ≥ 0` with `e^{∫ r} < 2^j + 1` is paid (4.6).
+The same law holds for any two energies that bound the two coarse weights, from above on the
+half box and from below on the full box, after any further common block steps, at settings
+`β_c ≥ 0` and `β_f ≥ 0`: the comparison
+of the two tilted weights starts at the comparison of the colder boxes, ends above the
+comparison of the hotter boxes less the two constants, and moves at the shift of the mean of
+the energy between the two tilted boxes; a bound of that shift by `r` times the same relative
+size, `e^r < 2^j + 1`, is paid at the depth `j` (4.6).
+The step of the walk at a depth may be asked along one schedule of settings that starts in the
+cold window and passes every bound: between consecutive settings of the schedule alone, at a
+depth that may depend on the stage. The steps from terms of slabs and the relative law of the
+shift of the mean give the three conclusions in that form where every setting of the schedule
+is at least zero (4.6).
+The step needs no block kernel: the wave of the coarse box read on the fine box through the
+path block map has the total of the coarse box, and along the tilt from it to the wave of the
+fine box the comparison runs from `A(β_c; N)` to `A(β_f; 2N)` with equality at both ends, for
+`β_c ≥ 0` and `β_f ≥ 0`; its
+speed is the shift of the mean of `β_f S(U) − β_c S(B(U))` between the two tilted fine boxes,
+and the relative law pays it at a depth (4.6).
+Along a schedule the cold box of the stage `k` has the side
+`M₀ · 2048^k · 2^{J(0) + ⋯ + J(k − 1)}`, and the step is asked at one box at each stage; with
+depths at most `J̄` on a schedule of constant difference `Δ` the side of the cold box is at most
+exponential in the setting, at the rate `(11 + J̄) log 2 / Δ` (4.6).
+Along a schedule of settings `b(k) ≥ 0` the three conclusions follow from one explicit tilt at
+each stage, with no block kernel: from the wave of the coarse boxes at one setting of the
+schedule, read on the
+boxes of twice the side, to the wave of those boxes at the next setting, with the shift of the
+mean at most a rate times the relative size, `e^r < 2^j + 1` at the depth `j` of the stage, or
+at most `Λ (e^{D} − 1)` with `Λ` up to `2.33 · 2^{j + 1}` (4.6).
+Where a box of the side `M` reads at most `r ≤ 1/86` at a setting `β ≥ 0`, the correlations of
+functions of slices that are unchanged by the re-basings fall like `(86 r)^{g/M}` in the time
+distance `g` on the torus of the spatial sides `4M`; at every stage of a schedule of settings
+`b(k) ≥ 0` the base is `43/350` on every such torus with `M ≥ 32 · S(k)` (4.6).
+At every stage of such a schedule the cold box of the stage gives the rate `log 2 / (64 S(k))`
+of clustering on every larger cubic torus, along all four knobs, by the statement of 2.9 (4.6).
+The path block map does not read the fine squares: under any weight that reads the fine
+configuration through it alone, a fine square has the law of one turn drawn from the volume of
+the group. So the slope of the read tilt at tilt zero is `−b · A′(b; N)` for every hotter
+setting, and for `b ≥ 0`, `β ≥ 0` the step along the read tilt asks one bound `w` of its
+curvature, a difference of
+two variances, with `w/2` under `1/45` less a first-order part that the reading of the coarse
+box pays at a depth (4.6).
+The bound of that curvature is asked only at the tilts at which the two tilted boxes read at
+most `1/44`: the comparison along the tilt cannot reach a bar above the bound of the second
+order, so a tilt at which the tilted boxes read more does not enter the premise (4.6).
+The relative bound of the step, for settings `b ≥ 0` and `β ≥ 0`, may be asked along any broken
+path of weights on the two fine boxes that joins the coarse wave read on them to their own wave:
+the rates of the legs add, the
+straight tilt is the path of one leg, the segments of the plane of the two settings are legs,
+and the sum of the rates may be as large as `log(2^j + 1)` at the depth `j` (4.6).
+The bound of the curvature of the read tilt is asked only at the cold tilts at which the
+comparison of the two tilted boxes rises: a slope that is not positive asks nothing of its
+derivative, so the tilts at which the comparison falls or stands do not enter the premise (4.6).
+The two inequalities may be asked after any further common block steps, with the energies and
+the means of the coarser boxes, or in the one-sided form, twice the logarithm of the mean of the
+ratio on the half box less the mean of its logarithm on the full box at most `131/6300`; that
+loss does not rise with the depth (4.6).
+Where both boxes are read from their means, the half box enters the budget beyond its constant
+through `ε_half²` times a bound of the variance of its energy along the tilt from `C_half` to
+`C_half e^{ε_half (E_half − m_half)}`, or through `ε_half² c_half²` with `c_half` a bound of
+`|E_half − m_half|`: no supremum stands in an exponent (4.6).
+With the two inequalities written with one sign and the exponential mean kept on both boxes,
+the budget is the two constants and a bound, over the tilt from `C` to `C e^{E}` on each box, of
+twice the mean of the energy on the half box less its mean on the full box; the variances of
+the two boxes enter only as their difference (4.6).
 
 *What the wave did.* Cancellation is the one way a wave can fail to total, and a null is a
 complete cancellation. On the dial the wave is positive and cannot cancel (3.2). Off the dial a
@@ -2207,21 +4225,51 @@ nothing else (4.5, 4.6).
 |---|---|
 | `coldSet`, `carrier_defect_le_sq`, `carrier_cold_side_one`, `carrier_defect_lipschitz`, `carrier_cold_persists`, `carrier_isOpen_coldSet`, `carrier_cold_on_Iic_iff_bounded_side`, `carrier_first_noncold` | `ColdSetStructure4D` |
 | `carrier_far` | `SwapDefectEnlargement` |
-| `defectSlope`, `hasDerivAt_swapDefect4D`, `hasDerivAt_log_wilsonPartition4D` | `SwapDefectSlope4D` |
+| `defectSlope`, `hasDerivAt_swapDefect4D`, `hasDerivAt_log_wilsonPartition4D`, `meanActionHalf`, `meanActionFull`, `log_wilsonPartition4D_tangent`, `swapDefect4D_double_of_le_seventy_five` | `SwapDefectSlope4D` |
 | `forty_mul_swapDefect4D_le_half_rpow` | `OneColdBoxGivesOneClusteringRateOnEveryLargerTorus4D` |
 | `swapDefect4D_double_le_sq_of_le_one_fortyfifth`, `swapDefect4D_sixteen_le_cold_of_le_one_fortyfifth`, `swapDefect4D_double_le_sq_of_le_one_sixtieth` | `OptimalFourDimSymBoxContraction4D` |
 | `defectCurvature_le_two_mul_fortyeight_sq`; `sqrt_lip_of_curvature`, `slope_zero`, `wilson_slope_and_sqrt`, `wider_interval`, `one_lt_of_cold_below_not_cold`, `last_cold_step`; `compact_geometric`, `diameter_bound`, `real_jet`, `all_order_decay`, `actionResponse`, `response_eq`, `growing_orders` | `ColdSublevelSuperExpSlopeAndFeynmanHellmann4D` |
 | `trivialZeroFreeLogPair` | `ZeroFreeStripFourthPowerAndNonColdZeroAccumulation4D` |
 | `le_lastColdOf`, `lastColdOf_le_far`, `lastColdOf_rung_monotone`, `lastColdOf_mem`, `lastColdOf_pos` | `SimpleLieMatrixReduction4D` |
-| `UnboundedCold`, `unboundedCold_iff_tendsto_lastColdOf`, `unboundedCold_iff_tendsto_lastColdScheduleOf` | `UnboundedColdCouplings4D` |
+| `UnboundedCold`, `unboundedCold_iff_tendsto_lastColdOf`, `unboundedCold_iff_tendsto_lastColdScheduleOf`, `analyticControl` | `UnboundedColdCouplings4D` |
+| `SoftLaws` | `LastColdRateControl` |
 | `sublevel_le_lastColdOf_double`, `one_div_seventy_five_le_at_lastColdOf_double`, `lastColdOf_lt_double`, `exists_sublevel_slope_gt_inv_step`, `unboundedCold_iff_compact_ceiling_divergent_slopes`, `unboundedCold_of_continuous_envelope_linear_slopes`, `sharp_critical_coupling_of_not_unboundedCold` | `FiniteCeilingCriticalPointAndBoundedCouplingUNB4D` |
 | `finite_sides_free_of_zeros_at_first_noncold`, `exists_zero_at_all_large_sides_at_first_noncold` | `ColdBoxesAtUnboundedCouplingsOrZerosAccumulatingAtTheFirstCouplingThatIsNotCold4D` |
 | `exists_exponent_of_slitDisc` | `AbsenceOfZerosOfThePartitionFunctionsAloneGivesColdBoxesAtUnboundedCouplings4D` |
 | `IsTerminalHotBoundary`, `isTerminalHotBoundary_sSup`, `not_unboundedCold_iff_exists_terminal`, `unboundedCold_of_terminal_sparse_survivors`, `HasCumulantRadius`, `part_ne_zero_on_ball_iff_hasCumulantRadius`, `unboundedCold_of_uniform_cumulant_radius`, `UnboundedColdCriterion4D`, `unboundedCold_of_criterion` | `CurrentStateToMillennium4D` |
 | `entire_ne_zero_iff_cumulantRadius`, `iteratedDeriv_real_of_complex` | `HardPartsProved4D` |
 | `anchor_of_one_cold_box`, `coldSequence_of_one_cold_box_and_sandwich`, `exists_coldCoupling_gt`, `compactWindowColdGainHyp_iff_exists_coldCoupling_ge`, `everyGroup_freeLanding_iff_one_cold_coupling` | `OneColdBoxAboveTheThresholdIsTheAnchorOfTheTarget4D` |
+| `swapDefect4D_sub_le_mixed_means`, `mixed_means_le_swapDefect4D_sub`, `swapDefect4D_sub_eq_integral_defectSlope`, `swapDefect4D_eq_integral_defectSlope`, `swapDefect4D_sub_le_of_defectSlope_le`, `upperMeanSum`, `lowerMeanSum`, `node_nonneg`, `meanSums_enclose`, `upperMeanSum_sub_lowerMeanSum`, `lowerMeanSum_le_upperMeanSum`, `abs_meanActionHalf_le`, `abs_meanActionFull_le`, `upperMeanSum_sub_lowerMeanSum_le`, `exists_meanSums_width_lt`, `sub_lt_iff_exists_upperMeanSum_lt`, `lt_sub_iff_exists_lt_lowerMeanSum`, `tendsto_upperMeanSum`, `tendsto_lowerMeanSum`, `upperMeanSum_zero_step`, `lowerMeanSum_zero_step`, `carrier_upperMeanSum_le`, `cold_double_of_upperMeanSum_add_le`, `cold_double_of_upperMeanSum`, `cold_double_of_base_box_and_upperMeanSum`, `cold_double_of_base_box_and_defectSlope_le`, `cold_ladder_of_upperMeanSums`, `carrier_cold_double_of_step_le`, `onePartStep`, `onePartStep_nonneg`, `carrier_cold_ladder_of_onePartSteps`, `sum_onePartStep`, `lastColdOf_add_le_double_of_upperMeanSum`, `lastColdOf_dyadic_ge_of_upperMeanSums`, `exists_side_swapDefect4D_lt`, `CouplingInterpolationBound`, `interpolationBound_mono`, `exists_coldCoupling_ge_of_interpolationBound`, `interpolationBound_of_coldCoupling_ge`, `exists_coldCoupling_ge_iff_interpolationBound`, `interpolationBound_iff_of_levels`, `interpolationBound_of_defectSlope_le`, `unboundedCold_iff_forall_interpolationBound`, `exists_coldCoupling_ge_iff_interpolationBound_from_zero`, `unboundedCold_iff_forall_interpolationBound_from_zero`, `simple_exists_coldCoupling_ge_iff_interpolationBound`, `simple_unboundedCold_iff_forall_interpolationBound`, `su2_exists_coldCoupling_ge_iff_interpolationBound`, `su2_step_gt_of_firstSizeCondition`, `anchor_of_interpolationBound`, `anchor_iff_interpolationBound`, `freeLanding_iff_interpolationBound`, `sandwichRoute_of_interpolationBound`, `groundedTheory_of_interpolationBound_and_sandwich`, `completeTheory_of_interpolationBound_and_sandwich`, `wall1GroundedColdRoute_of_interpolationBound`, `exists_band_slope_gt_of_lastColdOf_lt`, `exists_band_slope_gt_of_not_interpolationBound` | `CouplingInterpolationBoundsAndTheBridgeFromTheColdWindowToTheTwoLoopThreshold4D` |
+| `SandwichRoute`, `FieldStatements`, `TowerStatement` | `ClayMasterAssembly4D` |
 | `su2_unboundedCold_of_coarse_step`, `simple_unboundedCold_of_coarse_step`, `simple_gap_along_lastCold_and_tendsto_of_coarse_step` | `FinishLineOnEveryReducedFormAtOnceWithTheEntryBoxFromDecimation4D` |
+| `farSide`, `le_farSide`, `unboundedCold_of_step_below_far_cold_couplings`, `unboundedCold_of_coarse_step_below`, `simple_unboundedCold_of_coarse_step_below`, `simple_gap_along_lastCold_and_tendsto_of_coarse_step_below`, `simple_gap_along_lastCold_and_tendsto_of_relative_bounds` | `GapAlongTheLastColdCouplingsFromTwoBoundsOfTheCoarseWeightsAtAColderCoupling4D` |
+| `pushWeight_mul_pos`, `integral_mul_log_le_integral_pushWeight_mul_log`, `log_mean_loss_le_of_further_common_kernels`, `simple_gap_along_lastCold_and_tendsto_of_log_mean_at_a_depth`, `simple_gap_along_lastCold_and_tendsto_of_relative_bounds_at_a_depth`, `exp_le_one_add_add_sq_mul_exp_abs`, `log_mean_exp_centred_le`, `comparison_step_le_of_relative_bounds_and_centred_exp_moment`, `comparison_step_le_of_relative_bounds_and_centred_variance`, `simple_gap_along_lastCold_and_tendsto_of_centred_relative_bounds_at_a_depth`, `simple_gap_along_lastCold_and_tendsto_of_centred_variance_at_a_depth`, `comparison_step_le_of_doubly_centred_relative_bounds`, `comparison_step_le_of_doubly_centred_relative_bounds_and_variance`, `simple_gap_along_lastCold_and_tendsto_of_doubly_centred_relative_bounds_at_a_depth`, `simple_gap_along_lastCold_and_tendsto_of_doubly_centred_variance_at_a_depth` | `GapFromTheOneSidedFormsAtADepthAndTheFallOfTheirLossWithTheDepth4D` |
+| `le_taylor_two_of_deriv2_le`, `var_form`, `var_shift_real`, `tiltMom`, `tiltVar`, `continuous_tiltMom_integrand`, `hasDerivAt_tiltMom`, `tiltMom_zero_pos`, `hasDerivAt_log_tiltMom_zero`, `hasDerivAt_tiltMean`, `log_tiltMom_zero_le`, `tiltVar_le_sq_of_abs_le`, `tiltVar_sub_const`, `log_mean_exp_centred_le_of_tiltVar`, `log_mean_exp_centred_le_half_sq`, `comparison_step_le_of_doubly_centred_relative_bounds_and_tiltVar`, `comparison_step_le_of_doubly_centred_relative_bounds_and_range`, `simple_gap_along_lastCold_and_tendsto_of_doubly_centred_tiltVar_at_a_depth`, `simple_gap_along_lastCold_and_tendsto_of_doubly_centred_range_at_a_depth`, `simple_gap_along_lastCold_and_tendsto_of_doubly_centred_tiltVar_where_cold_at_a_depth` | `SecondOrderPartOfTheCentredStepThroughTheVarianceAlongTheTilt4D` |
+| `sub_le_of_deriv_le_on_unit`, `tiltMean`, `tiltMom_zero_at_zero`, `tiltMom_zero_at_one`, `tiltMean_zero`, `log_tiltMom_zero_hasDerivAt`, `tiltMean_hasDerivAt`, `tiltVar_nonneg`, `tiltMean_mono`, `two_log_ymExpect_exp_centred_le_of_tiltVar`, `two_log_tiltMom_sub_le_of_meanShift`, `two_log_tiltMom_sub_le_of_curvature`, `comparison_step_le_of_weight_bounds_and_two_exp_means`, `comparison_step_le_of_envelopes_and_two_exp_means`, `comparison_step_le_of_envelopes_and_tilt_mean_shift`, `comparison_step_le_of_envelopes_slope_and_curvature`, `comparison_step_le_of_energy_bounds_and_tilt_mean_shift`, `twoSliceTermStep_of_tiltVar`, `sliceTermStep_of_tiltVar`, `simple_gap_along_lastCold_and_tendsto_of_tilt_mean_shift_at_a_depth`, `simple_gap_along_lastCold_and_tendsto_of_tilt_mean_shift_where_cold_at_a_depth` | `StepFromExponentialMeansOnBothBoxesAndTheShiftOfTheMeanAlongTheTilt4D` |
+| `envDefect`, `envDefect_zero`, `envDefect_one`, `hasDerivAt_envDefect`, `one_sub_exp_neg_envDefect_le_mul_exp`, `one_sub_exp_neg_envDefect_le_rpow`, `one_sub_exp_neg_envDefect_le_rpow_of_rate`, `envDefect_zero_eq_swapDefect4D`, `comparison_step_sub_le_envDefect_one`, `comparison_step_mul_law_of_tilt_mean_shift`, `comparison_step_rpow_law_of_relative_shift`, `swapDefect4D_le_of_relative_shift`, `swapDefect4D_le_of_energy_bounds_and_relative_shift`, `simple_gap_along_lastCold_and_tendsto_of_relative_shift_where_cold_at_a_depth` | `RelativeRateOfTheShiftOfTheMeanAlongTheTiltOfTwoEnergies4D` |
+| `tiltPairCurvature`, `hasDerivAt_tiltPairSlope`, `tiltPairSlope_le_zero_add_of_curvature`, `logPairDefect_tilt_le_of_curvature`, `pairCurvatureAt`, `pairDefect_le_of_firstWeight_and_curvature`, `swapDefect4D_blocked_le_of_firstWeight_and_curvature`, `simple_gap_along_lastCold_and_tendsto_of_tiltZeroSlopeBound_below`, `simple_gap_along_lastCold_and_tendsto_of_stapled_slope_and_curvature_below`, `simple_gap_along_lastCold_and_tendsto_of_blocked_slope_and_curvature_below` | `GapAlongTheLastColdCouplingsFromTheSlopeAtTiltZeroAndTheCurvatureOfTheTilt4D` |
+| `boxFull4D_two_mul_eq_cons4`, `comparison_step_le_of_energy_bounds`, `comparison_step_le_of_slice_terms`, `exp_sub_one_le_one_div_seven_thousand`, `simple_unboundedCold_of_doubled_step_below`, `simple_gap_along_lastCold_and_tendsto_of_slice_terms` | `StepOfTheComparisonFromSliceTermsWithTheFirstOrderPartPaid4D` |
+| `deepBar`, `deepBar_zero`, `deepBar_pos`, `deepBar_le`, `deepBar_succ`, `deepBar_one`, `deepBar_four_lt`, `deepBar_six_lt`, `exp_sub_one_le_two_mul`, `deepSide`, `le_deepSide`, `swapDefect4D_deep`, `unboundedCold_of_step_below_deep_cold_couplings`, `simple_unboundedCold_of_deep_step_below`, `SliceTermStep`, `swapDefect4D_le_of_sliceTermStep`, `simple_gap_along_lastCold_and_tendsto_of_sliceTermStep_at_a_depth` | `WalkAtADepthThatIsAFunctionOfTheSideAndTheSliceTermStep4D` |
+| `exp_fortythree_mul_sub_one_le`, `box_twoSliceFn_family_mean_shift_of_le`, `comparison_step_le_of_twoSlice_terms`, `unboundedCold_of_step_below_two_deep_cold_couplings`, `simple_unboundedCold_of_two_deep_step_below`, `TwoSliceTermStep`, `swapDefect4D_le_of_twoSliceTermStep`, `simple_gap_along_lastCold_and_tendsto_of_twoSliceTermStep_where_cold_at_a_depth`, `simple_gap_along_lastCold_and_tendsto_of_twoSliceTermStep_at_a_depth` | `StepOfTheComparisonFromTermsOnTwoSlicesWithTheFirstOrderPartPaid4D` |
+| `one_sub_exp_neg_le_mul_exp_of_deriv_le`, `mul_exp_neg_le_one_sub_exp_neg_of_le_deriv`, `le_two_mul_of_one_sub_exp_neg_le`, `sliceEnergy`, `sliceTiltDefect`, `sliceTiltDefect_zero`, `tiltGram`, `tiltIns`, `poly_integral_prod_eq_trace_pow`, `poly_integral_prod_mul_eq_trace`, `tilted_slice_shift_abs_le`, `hasDerivAt_sliceTiltDefect`, `abs_sliceTiltSlope_le`, `one_sub_exp_neg_sliceTiltDefect_le`, `mul_exp_neg_le_one_sub_exp_neg_sliceTiltDefect`, `comparison_step_le_of_slice_potential`, `comparison_step_mul_law_of_slice_potential`, `comparison_step_le_of_slice_potential_of_cold`, `simple_gap_along_lastCold_and_tendsto_of_slice_potential`, `simple_gap_along_lastCold_and_tendsto_of_slice_potential_at_a_depth` | `MultiplicativeLawOfTheComparisonUnderASliceEnergyAtEverySlice4D` |
+| `effShift`, `polymerRem_stapled_eq`, `continuous_coarseEffAction_stapled`, `continuous_wilsonAction4D_eff`, `ymExpect4D_polymerRem_stapled`, `tiltSlope_zero_eq_effShift_sub`, `tiltSlope_zero_le_effShift_add`, `effShift_sub_le_tiltSlope_zero`, `swapDefect4D_le_of_effShift_and_curvature`, `simple_gap_along_lastCold_and_tendsto_of_deep_step_below`, `simple_gap_along_lastCold_and_tendsto_of_sliceTermStep_where_cold_at_a_depth`, `simple_gap_along_lastCold_and_tendsto_of_tiltZeroSlopeBound_where_cold_at_a_depth`, `simple_gap_along_lastCold_and_tendsto_of_effShift_and_curvature_where_cold_at_a_depth` | `EffectiveActionInTheSlopeAtTiltZeroAndBudgetsWhereTheColderBoxIsDeepCold4D` |
+| `ymExpect4D_polymerRem_stapled_congr_coarse`, `continuous_polymerRem_stapled`, `tiltSlope_zero_le_of_twoSlice_sandwich`, `swapDefect4D_le_of_twoSlice_sandwich_and_curvature`, `StapledTwoSliceSandwich`, `swapDefect4D_le_of_stapledTwoSliceSandwich`, `simple_gap_along_lastCold_and_tendsto_of_stapledTwoSliceSandwich_where_cold_at_a_depth` | `SlopeAtTiltZeroOfTheStapledStepFromTermsOnTwoSlicesAndTheStepWithTheCurvature4D` |
+| `abs_two_mul_mean_sub_mean_of_slab_terms`, `comparison_step_le_of_slab_terms`, `tiltSlope_zero_le_of_energy_sandwich`, `swapDefect4D_le_of_energy_sandwich_and_curvature`, `tiltSlope_zero_le_of_slab_sandwich`, `swapDefect4D_le_of_slab_sandwich_and_curvature`, `SlabTermStep`, `swapDefect4D_le_of_slabTermStep`, `slabTermStep_of_tiltVar`, `StapledSlabSandwich`, `swapDefect4D_le_of_stapledSlabSandwich`, `simple_gap_along_lastCold_and_tendsto_of_slabTermStep_where_cold_at_a_depth`, `simple_gap_along_lastCold_and_tendsto_of_stapledSlabSandwich_where_cold_at_a_depth` | `StepOfTheComparisonFromTermsOfSlabsWithTheFirstOrderPartPaid4D` |
+| `tiltMean_wilson_zero`, `comparison_step_le_of_energy_bounds_slope_and_curvature`, `comparison_step_le_of_slab_terms_and_curvature`, `SlabTermCurvatureStep`, `swapDefect4D_le_of_slabTermCurvatureStep`, `simple_gap_along_lastCold_and_tendsto_of_slabTermCurvatureStep_where_cold_at_a_depth` | `StepFromTermsOfSlabsWithTheCurvatureOfTheTiltOfTheTwoEnergies4D` |
+| `unboundedCold_of_two_deep_step_along_schedule`, `simple_unboundedCold_of_two_deep_step_along_schedule`, `simple_gap_along_lastCold_and_tendsto_of_two_deep_step_along_schedule`, `simple_gap_along_lastCold_and_tendsto_of_slabTermStep_along_schedule`, `simple_gap_along_lastCold_and_tendsto_of_slabTermCurvatureStep_along_schedule`, `simple_gap_along_lastCold_and_tendsto_of_stapledSlabSandwich_along_schedule`, `RelativeShiftStep`, `swapDefect4D_le_of_relativeShiftStep`, `simple_gap_along_lastCold_and_tendsto_of_relativeShiftStep_along_schedule` | `WalkAtADepthAlongOneScheduleOfCouplingsAndTheStepsFromTermsOfSlabs4D` |
+| `pathFirst`, `pathSecond`, `pathBlockConf_apply`, `pathFirst_injective`, `pathSecond_ne_pathFirst`, `liftField`, `liftField_pathFirst`, `liftField_pathSecond`, `pathBlockConf_liftField_mul`, `coarseRead`, `readEnergy`, `coarseRead_pos`, `exp_readEnergy_mul_coarseRead`, `exp_tilt_readEnergy_mul_coarseRead`, `continuous_coarseRead`, `continuous_readEnergy`, `map_pathBlockConf_linkHaar4D`, `integral_comp_pathBlockConf`, `integral_coarseRead`, `integral_exp_readEnergy_mul_coarseRead`, `readDefect`, `readShift`, `hasDerivAt_readDefect`, `readDefect_zero`, `readDefect_one`, `one_sub_exp_neg_swapDefect4D_le_mul_exp_of_readShift`, `one_sub_exp_neg_swapDefect4D_le_rpow_of_readShift`, `swapDefect4D_le_of_readShift`, `simple_gap_along_lastCold_and_tendsto_of_readShift_where_cold_at_a_depth` | `StepAlongTheTiltFromTheCoarseWeightReadOnTheFineBoxToTheFineWeight4D` |
+| `stageSide`, `stageSide_zero`, `stageSide_succ`, `stageSide_succ_eq`, `stageSide_eq`, `le_stageSide`, `stageSide_le_of_depth_le`, `stageSide_le_two_pow`, `swapDefect4D_stageSide_le`, `swapDefect4D_le_of_thirtytwo_stageSide_le`, `unboundedCold_of_step_at_the_stage_sides`, `simple_swapDefect4D_stageSide_le`, `simple_exists_cold_side_le_two_pow`, `simple_gap_along_lastCold_and_tendsto_of_step_at_the_stage_sides`, `simple_gap_along_lastCold_and_tendsto_of_slabTermStep_at_the_stage_sides`, `simple_gap_along_lastCold_and_tendsto_of_slabTermCurvatureStep_at_the_stage_sides`, `simple_gap_along_lastCold_and_tendsto_of_stapledSlabSandwich_at_the_stage_sides`, `simple_gap_along_lastCold_and_tendsto_of_relativeShiftStep_at_the_stage_sides` | `ColdSideOfEveryStageOfTheWalkAlongAScheduleAndTheStepAskedAtOneBoxAtEachStage4D` |
+| `ReadShiftStep`, `ReadShiftFirstOrderStep`, `swapDefect4D_le_of_readShiftStep`, `swapDefect4D_le_of_readShift_first_order`, `swapDefect4D_le_of_readShiftFirstOrderStep`, `simple_gap_along_lastCold_and_tendsto_of_readShiftStep_at_the_stage_sides`, `simple_gap_along_lastCold_and_tendsto_of_readShiftFirstOrderStep_at_the_stage_sides` | `StepAlongTheReadTiltAtTheOneBoxOfEachStageOfASchedule4D` |
+| `box_two_slab_cluster_of_le`, `carrier_two_slab_cluster_at_the_stage_sides`, `simple_two_slab_cluster_at_the_stage_sides` | `DecayOfCorrelationsFromTheReadingOfABoxAndAtEveryStageOfASchedule4D` |
+| `carrier_axis_slabSum_cluster_at_the_stage_sides`, `simple_axis_slabSum_cluster_at_the_stage_sides` | `ClusteringAlongEveryAxisAtEveryStageOfAScheduleFromTheColdBoxOfTheStage4D` |
+| `pathFirst_ne_of_odd`, `pathSecond_ne_of_odd`, `pathBlockConf_linkMul_of_odd`, `exists_unread_link_of_square`, `integral_hol_mul_comp_pathBlockConf`, `integral_plaqSum_mul_comp_pathBlockConf`, `tiltMean_readEnergy_zero`, `readShift_zero`, `readShift_zero_eq_neg_mul_deriv`, `readCurv`, `hasDerivAt_readShift`, `swapDefect4D_le_of_readCurv`, `swapDefect4D_le_of_readCurv_of_half_box`, `ReadCurvStep`, `swapDefect4D_le_of_readCurvStep`, `simple_gap_along_lastCold_and_tendsto_of_readCurvStep_at_the_stage_sides` | `FineSquaresUnderTheBlockFieldAndTheSlopeOfTheReadTiltAtTiltZero4D` |
+| `le_second_order_of_second_deriv_le`, `le_second_order_of_second_deriv_le_where_le`, `swapDefect4D_le_of_readCurv_where_cold`, `swapDefect4D_le_of_readCurv_where_cold_of_half_box`, `ReadCurvStepWhereCold`, `readCurvStepWhereCold_of_forall`, `swapDefect4D_le_of_readCurvStepWhereCold`, `simple_gap_along_lastCold_and_tendsto_of_readCurvStepWhereCold_at_the_stage_sides` | `CurvatureOfTheReadTiltAskedOnlyAtTheColdTilts4D` |
+| `pairDefect`, `LegRate`, `WeightPath`, `one_sub_exp_neg_pairDefect_le_rpow_of_weightPath`, `mixWeight`, `mixEnergy`, `mixWeight_pos`, `exp_mixEnergy_mul_mixWeight`, `mixWeight_zero_right`, `mixWeight_zero_left`, `continuous_mixEnergy`, `continuous_mixWeight`, `integral_mixWeight_pos`, `weightPath_mix_leg`, `ReadPathStep`, `readPathStep_of_readShiftStep`, `readPathStep_of_mix_path`, `swapDefect4D_le_of_readPathStep`, `simple_gap_along_lastCold_and_tendsto_of_readPathStep_at_the_stage_sides` | `StepAlongABrokenPathOfWeightsOnTheFineBoxesWithTheRatesOfItsLegsAdded4D` |
+| `slope_le_of_second_deriv_le_where_pos`, `le_second_order_of_second_deriv_le_where_rising`, `le_second_order_of_second_deriv_le_where_le_and_rising`, `swapDefect4D_le_of_readCurv_where_cold_and_rising`, `swapDefect4D_le_of_readCurv_where_cold_and_rising_of_slope_nonneg`, `swapDefect4D_le_of_readCurv_where_cold_and_rising_of_half_box`, `ReadCurvStepWhereRising`, `readCurvStepWhereRising_of_whereCold`, `swapDefect4D_le_of_readCurvStepWhereRising`, `simple_gap_along_lastCold_and_tendsto_of_readCurvStepWhereRising_at_the_stage_sides` | `CurvatureOfTheReadTiltAskedOnlyWhereTheComparisonRises4D` |
+| `relRate`, `relRate_pos`, `barW`, `barB`, `hasDerivAt_barW_comp`, `hasDerivAt_barB_comp`, `one_sub_exp_neg_le_rpow_of_deriv_lt_rate_mul_relRate`, `one_sub_exp_neg_le_rpow_of_deriv_le_relRate`, `le_of_one_sub_exp_neg_le_one_div_46`, `RelativeSlopeRateAtCold`, `RelativeSlopeBoundAtCold`, `relativeSlopeRateAtCold_mono`, `one_sub_exp_neg_swapDefect4D_le_rpow_of_relativeSlopeRateAtCold`, `exp_neg_mul_log_le_log_of_relativeSlopeRateAtCold`, `one_sub_exp_neg_swapDefect4D_le_rpow_of_relativeSlopeBoundAtCold`, `swapDefect4D_le_of_relativeSlopeRateAtCold`, `swapDefect4D_le_of_relativeSlopeBoundAtCold`, `deepBar_succ_rpow_le`, `simple_gap_along_lastCold_and_tendsto_of_relative_rate_where_cold_at_a_depth`, `simple_gap_along_lastCold_and_tendsto_of_relative_rate_integral_where_cold_at_a_depth`, `simple_gap_along_lastCold_and_tendsto_of_relative_slope_where_cold_at_a_depth` | `RelativeSlopeAlongTheTiltOfTheStapledStepAndRatesPaidByADepth4D` |
+| `swapDefect4D_le_taylor_of_curvature_forward`, `swapDefect4D_double_le_bar_of_slope_and_curvature`, `lastColdOf_add_le_double_of_slope_at_bar_and_curvature`, `slope_or_curvature_large_of_failed_gain`, `lastColdOf_dyadic_ge_of_slope_at_bar_and_curvature`, `lastColdOf_test_ladders_ge_of_slope_at_bar_and_curvature`, `unboundedCold_of_log_slope_at_bar_and_logSq_curvature`, `unboundedCold_of_envelope_vorticityShift`, `hasDerivAt_scaling_comparison_at_level`, `scalingModelDefect`, `scalingModelDefect_le_bar_iff`, `hasDerivAt_scalingModelDefect`, `hasDerivAt_scalingModelDefect_at_bar`, `hasDerivAt_twoLoopSpacing`, `asympFreeModel_slope_at_bar_and_on_the_band`, `unboundedCold_asympFreeModel`, `criticalModelDefect`, `criticalModelDefect_le_bar_iff`, `criticalModel_isGreatest_cold`, `not_unboundedCold_criticalModel`, `hasDerivAt_criticalModel_at_lastCold`, `criticalModel_reciprocal_slopes_le`, `le_taylor_of_hasDerivAt_of_le`, `isGreatest_lastColdOf`, `unboundedCold_of_log_slope_and_logSq_curvature_of_doubling`, `HotFrom`, `not_unboundedCold_of_hotFrom`, `exists_hotFrom_iff_not_unboundedCold`, `exists_isGreatest_cold_of_hotFrom`, `lastColdOf_lt_of_hotFrom`, `lastColdOf_add_sum_gains_lt_of_hotFrom`, `lastColdOf_test_ladders_lt_of_hotFrom`, `frequently_slope_or_curvature_gt_of_hotFrom`, `swapDefect4D_frequently_slope_or_curvature_gt_of_hotFrom`, `lastColdOf_frequently_slope_or_curvature_gt_of_hotFrom`, `frequently_band_slope_gt_envelope_of_hotFrom`, `frequently_vorticityShift_gt_envelope_of_hotFrom`, `criticalModel_hotFrom`, `criticalModel_double_of_le_seventy_five`, `criticalModel_eventually_slope_at_lastCold_gt`, `analyticControlLastCold`, `analyticControlLastCold_pos`, `analyticControlLastCold_lt_one`, `analyticControlLastCold_pow`, `analyticControl_eq_of_nonneg`, `analyticControl_isGreatest_lastCold`, `analyticControl_hotFrom_one`, `hasDerivAt_analyticControl`, `deriv_analyticControl_at_lastCold_ge`, `analyticControl_eventually_slope_at_lastCold_gt`, `analyticControl_eventually_slope_at_lastCold_gt_envelope`, `analyticControl_counterexample`, `flatBarModelDefect`, `flatBarModelSlope`, `flatBarModelCurvature`, `hasDerivAt_flatBarModelDefect`, `hasDerivAt_flatBarModelSlope`, `flatBarModel_double_of_le_seventy_five`, `flatBarModel_hotFrom`, `flatBarModel_isGreatest_cold`, `flatBarModelSlope_at_lastCold`, `flatBarModel_frequently_curvature_gt` | `MultiscaleUVRGBlockPolymerEngine4D` |
 | `exists_first_noncold_with_zeros_at_all_large_sides`, `mem_coldSet_of_zeros_away_from_every_coupling`, `eventually_le_lastColdOf_of_mem_coldSet`, `eventually_le_lastColdScheduleOf_of_mem_coldSet`, `tendsto_lastColdOf_of_zeros_away_from_every_coupling`, `tendsto_lastColdScheduleOf_of_zeros_away_from_every_coupling`; `all_sides_on_disc`, `all_sides_at_first_failure`, `every_coupling_of_arbitrary_frequent_sides`, `tendsto_lastColdOf_of_zero_free_discs_at_frequent_sides`, `tendsto_lastColdScheduleOf_of_zero_free_discs_at_frequent_sides`; the count: `survives`, `survivorCount`, `survivorCount_eq_zero_of_no_zero`, `survivors_finite`, `strip_zeros`, `logDeriv_bound`, `regularized_ratio`, `wilson_logDeriv`, `wilson_regular`, `real_sub_zero_ge`, `weight_real_ge`, `cold_of_few_survivors`, `survivors_of_not_cold`, `survivors_at_first_failure`, `every_coupling_of_sparse_survivors`, `tendsto_lastColdOf_of_sparse_survivors`, `tendsto_lastColdScheduleOf_of_sparse_survivors`; `disc_of_diameter`, `annulus_bound`, `small_on_large_disc`, `rate_of_floor`, `split_pow`, `exists_far_interval`, `exists_far_point`, `zeros_finite`, `weight_ge_of_proj`, `ratio_along_segment`, `ratio_along_path`, `norm_ratio_real`, `path_step`, `pow_le_pow_const`, `rpow_log_div`, `cold_point_of_linearly_few_survivors`, `linearly_many_survivors_of_bounded_cold`, `unboundedCold_of_linearly_sparse_survivors`, `tendsto_lastColdOf_of_linearly_sparse_survivors`, `tendsto_lastColdScheduleOf_of_linearly_sparse_survivors`; `contourMoment`, `moment_formula`, `hankel_rank`, `contour_rank`, `ratio_poles`, `wilson_poles`, `survivor_rank`; the failed doubling: `response`, `response_eq_defectSlope`, `failed_step`, `failed_step_slope` | `ZerosAtTheFirstCouplingWithNoColdBoxAndTheLastColdCouplingsOfTheLadder4D` |
+| `gammaFinite_reflection`, `gammaReal_reflection`, `gammaOne_reflection`, `amp4Finite_eq_gamma_prod`, `tendsto_amp4Finite_placeOne`, `theorem_C4_common_poles_and_zeros`, `theorem_S_five_finite`, `theorem_S_five_one`, `theorem_Z_five_finite`, `theorem_Z_five_one`, `card_total_strata6`, `amp6Finite_pointCount`, `mobius_star_triangle_jacobian`, `edgeG_mobius_and_family`, `theorem_G_four_move_gamma_identity`, `theoremG_convergence_witness`, `theoremG_vanishes_on_family_F`, `planeC1_embeds_in_F`, `theoremG_slice_A_zero`, `theoremG_S3_invariance`, `kg2_kg3_kg4_P1_matches_236_trees`, `kf1_F1_nonsplit_classO_zero`, `koff_OFF1_disagrees`, `clearedDivDiff_polynomial_eq_zero`, `ramanujan_691_divides_clearedDivDiff_11`, `genus1Count_indep_le_10_and_cusp_at_11`, `genus1Count_11_at_5_and_7` | `KampyleAdelicAmplitudes` |
 
 ---
 
@@ -2420,6 +4468,42 @@ whose entries between steps of different knobs are zero:
 The inverse of a matrix that keeps the knob of the step keeps it
 (`inv_lorentzBlockDiag_of_lorentzBlockDiag`), and the trace of the product of a matrix that
 keeps the knob with one that always changes it is zero.
+
+*The gradient of a function that the re-basing of the ball does not change has no divergence.*
+
+**Proven** (`gaugeTransform4D_siteGauge_expUnitary`, `sum_frobInnerC_gaugeDirection`,
+`frobInnerC_covDiv_eq_zero_of_gaugeInvariant`, `covDiv_skew`,
+`covGaugeFixForm_eq_zero_of_gaugeInvariant`,
+`totalCurlForm_eq_bochner_add_weitzenbock_of_gaugeInvariant`). Take an arrangement `U` of
+unitary matrices on a box with every side at least 2, a position `x` and a skew-Hermitian
+matrix `A`. Re-base the ball at the one position `x` by `exp(tA)`, and nowhere else. The
+arrangement moves to `U · exp(t Y)`, step by step, with
+
+    Y(e) = U(e)* · A · U(e)   on the steps that leave x,
+    Y(e) = −A                 on the steps that arrive at x,
+    Y(e) = 0                  on the other steps        (`gaugeDirection`).
+
+For every field `X` of matrices on the steps,
+
+    Σ_e ⟨X(e), Y(e)⟩  =  ⟨ div(x), A ⟩ ,
+
+`div` the divergence of `X` above. Call `X` the gradient of a real function `φ` of the
+arrangement at `U` when, along every field `Y` of skew-Hermitian matrices, the derivative at
+`t = 0` of `φ(U · exp(t Y))` is `Σ_e ⟨X(e), Y(e)⟩` (`IsLinkGradient`). If `X` is the gradient of
+`φ` at `U` and `φ` does not change when the ball is re-based at `x` by `exp(tA)`, for every
+real `t`, then
+
+    ⟨ div(x), A ⟩ = 0 .
+
+If moreover `X` has skew-Hermitian values, and `φ` does not change under the re-basing at any
+one position by the exponential of any skew-Hermitian matrix, then `div(x)` is itself
+skew-Hermitian and is orthogonal to itself at every position:
+
+    G = 0 ,        Σ_p q_curl = B + W .
+
+For the gradient of a function that reads closed loops only, the curl channel is the sum of
+the squares `B` and the form `W`, with no term for the fixing of a basing. No basing is fixed
+in the statement or in its proof: the derivative of a constant is zero.
 
 ### 5.5 The third channel is the mark of turns that do not commute
 
@@ -2661,6 +4745,21 @@ entries `±1/√2` are a frame of a Lie subalgebra with the constant `1`: they a
 `1 × 1` matrix `(i)` is a frame with the constant `0`, since its only commutator is zero
 (`u1LieSubalgebraFrame`). The constant is zero exactly where the count of this subsection is
 zero: for a family of generators that commute.
+
+**Proven** (`tracelessSkew`, `exists_colorFrame`, `exists_lieSubalgebraFrame_of_dim`). A frame
+exists in every dimension: for every `n` there are a number `k` and matrices `X₁, …, X_k` that
+are a frame of the traceless skew-Hermitian `n × n` matrices (`ColorFrame`). The traceless
+skew-Hermitian matrices are a real subspace (`tracelessSkew`); a basis of it that is orthonormal
+for `⟨·, ·⟩` reproduces each of its members from its inner products; and every traceless matrix
+`Z` is
+
+    Z = ½ · (Z − Z*) − (i/2) · ( i · (Z + Z*) ) ,
+
+where `Z − Z*` and `i · (Z + Z*)` are traceless and skew-Hermitian. So every statement of this
+subsection that takes a frame holds, in every dimension, for a frame that exists; and for every
+`n` there is a frame of a Lie subalgebra of `n × n` matrices with the constant `2n`
+(`exists_lieSubalgebraFrame_of_dim`). The frame of the Lie algebra of a group with a faithful
+carrier, with the constant of the carrier, is in 5.14.
 
 **Proven** (`sum_frobNormSq_ad_and_trace_ad_sq`). For a frame of a Lie subalgebra with the
 constant `c` and an element `X = Σ_c x_c · T_c` of its real span, with `[A, B] = A B − B A`:
@@ -3562,7 +5661,11 @@ fine plaquette is farther than `ε` from one, and its Wilson deficit, which is h
 distance from one, exceeds `ε² / 2`; or a coarse link has stapled deficit above `a τ²`. The
 Wilson character lies between `−d` and `d`, so the stapled action of a coarse link lies between
 `−a d` and `a d`, the normalizing integral of its kernel is at least `exp(−a d)`, and its
-kernel is at most `exp(2 a d)` times the exponential of minus its deficit.
+kernel is at most `exp(2 a d)` times the exponential of minus its deficit. In (l) the
+normalizing integral is bounded below by the Haar mass of a small ball at every fine field,
+and the same integrand is bounded with `linkKerCap(a, r)`, a constant of the carrier times a
+power of `a`, in the place of `exp(2 a d)` for each coarse link
+(`blockIntegrand_le_chartComplementCap_of_not_mem_chartSet`).
 
 *(i) The chart set of the smooth background between two chart sets of the block background,
 and the complement of the chart set under the Peierls bound.*
@@ -3817,38 +5920,177 @@ Independently, for every fine gauge transformation `g : Site4D N_f → G` and ev
 background `U`, there is an orthogonal matrix `Q` (`Qᵀ Q = 1`) with `Qᵀ H_{g·U} Q = H_U`, so
 `det H_{g·U} = det H_U` exactly.
 
-**Proven** (`setIntegral_compl_chartSet_wilson_le_peierls`,
-`stepStapledWeight_wilson_log_ratio_sandwich_of_gradBound`). Integrating the pointwise
-bound of (h) outside the chart set over the probability measure `nonTreeHaar4D G N_c N_f`
-gives, for `a > 0`, `β ≥ 0`, every `ε ≥ 0`, `τ ≥ 0`, a coarse field `V` whose quarter-angle
-shifts are at most `s ≤ 1/10`, and `0 < r_f` at most the chart radius with
-`20 τ + 3 ε + (27/2) s < r_f / 2`,
+**Proven** (`stepStapledWeight_wilson_eq_chartSet_add_compl`,
+`stepStapledWeight_wilson_log_ratio_le_max_compl_ratio`,
+`stepStapledWeight_wilson_log_ratio_sandwich_relative`). Write
+`W_full(V) = stepStapledWeight G wilsonPlaq a (exp(−β S_W)) V` for the genuine block weight of
+the step, `I_block(V)` for the integral of the block integrand
+`stapledBlockKer_a(extendTreeOne W, V) · exp(−β S_W(extendTreeOne W))` over the chart set
+`S_cov(r_f, V)` against the probability measure `nonTreeHaar4D G N_c N_f`, and `I_comp(V)` for
+its integral over the complement of the chart set. For every faithful carrier, every `a`,
+every `β`, every coarse field `V` and every `r_f ≤ haarChartRadius`, tree-gauge Fubini gives
 
 ```
-∫ over S_cov(r_f, V)ᶜ of stapledBlockKer_a(extendTreeOne W, V) · exp(−β S_W(extendTreeOne W))
-    ≤   exp(2 a d |L_c|) · exp(−min(β ε² / 2, a τ²))   =:   C_peierls ,
+W_full(V)   =   I_block(V) + I_comp(V) ,          I_comp(V)  ≥  0 ,
 ```
 
-with `|L_c|` the number of coarse links.
+and for every pair of coarse fields `V₁`, `V₂` with `I_block(V₁) > 0` and `I_block(V₂) > 0`,
+both weights are strictly positive and
 
-Combining tree-gauge Fubini, the chart-restricted sandwich above, this complement bound, and
-the log-ratio complement bridge of (j) yields the full single-step effective-action sandwich on
-the genuine block RG weight `W_full(V) = stepStapledWeight G wilsonPlaq a (exp(−β S_W)) V`:
-both `W_full(V)` and `W_full(1)` are strictly positive, and
+```
+| log(W_full(V₁) / W_full(V₂)) − log(I_block(V₁) / I_block(V₂)) |
+    ≤   max( I_comp(V₁) / I_block(V₁) ,  I_comp(V₂) / I_block(V₂) ) .
+```
+
+For a compact connected simple Lie group with a faithful carrier, at the constant `C_J` and
+under the conditions of the chart-restricted sandwich above with
+`r_f ≤ faithfulChartExtRadius F`, `W_full(V)` and `W_full(1)` are strictly positive and
 
 ```
 | log(W_full(V) / W_full(1)) − (−β S_W(V) − (1/2) (log det H_V − log det H_1)) |
-    ≤   (E_tot_g + E_tot_1) + (−log(1 − δ_tail)) + C_peierls / I_block(V) + C_peierls / I_block(1) .
+    ≤   (E_tot_g + E_tot_1) + (−log(1 − δ_tail))
+        + max( I_comp(V) / I_block(V) ,  I_comp(1) / I_block(1) ) .
 ```
 
-The display holds for a compact connected simple Lie group with a faithful carrier, at the
-constant `C_J` of the sandwich above, under the conditions of that sandwich, `r_f` at most the
-chart radius, and `20 τ + 3 ε + (81/4) √(2 δ_V) < r_f / 2`. The two terms `C_peierls / I_block`
-bound the ratios of the integral over the complement of the chart set to the integral over the
-chart set, at `V` and at the unit field, by the second statement of (j).
+The complement of the chart set enters the sandwich through the two ratios of the integral
+over the complement to the integral over the chart set, at `V` and at the unit field. The
+display takes no `ε`, no `τ` and no bound of the shifts among its conditions.
+
+**Proven** (`stapledLinkNorm_ge_haarBumpMass_mul_exp_stapledLinkAct`,
+`stapledLinkKer_le_linkKerCap`, `stapledBlockKer_le_pow_linkKerCap`,
+`haarBumpMass_ge_half_inv_pow`, `linkKerCap_le_two_mul_pow_mul_exp`,
+`linkKerCap_at_inverse_scale_le`). The normalizer of a link kernel is bounded below by the
+Haar mass of a small ball at every fine field. For every faithful carrier, every fine field
+`U`, every coarse link `ℓ`, every `v₀` in the group, `a ≥ 0` and `r > 0`,
+
+```
+stapledLinkNorm_a(U, ℓ)   ≥   haarBumpMass(r) · exp( stapledLinkAct_a(U, ℓ, v₀) − a (√(4 d) r + r² / 2) ) ,
+```
+
+because on the ball of radius `r` around `v₀` each of the 192 terms of the stapled action
+falls by at most `√(4 d) r + r² / 2`. With
+`linkKerCap(a, r) = haarBumpMass(r)⁻¹ · exp(a (√(4 d) r + r² / 2))`,
+
+```
+stapledLinkKer_a(U, ℓ, v)  ≤  linkKerCap(a, r) ,          stapledBlockKer_a(U, V)  ≤  linkKerCap(a, r)^{|L_c|}
+```
+
+for every fine field `U`, every `v` and every coarse field `V`, with no condition on `U`; here
+`|L_c|` is the number of coarse links. For a natural `M ≥ 1` with `32 d² < r² M²` the counting
+bound of the small ball gives `haarBumpMass(r) ≥ (1/2) M^{−2 d²}`, so
+`linkKerCap(a, r) ≤ 2 M^{2 d²} exp(a (√(4 d) r + r² / 2))`. At the radius
+`r = 1 / (a (√(4 d) + 1))`, for `a ≥ 1` and `32 d² (a (√(4 d) + 1))² < M²`, the exponent is at
+most one and
+
+```
+linkKerCap(a, 1 / (a (√(4 d) + 1)))   ≤   2 e · M^{2 d²} .
+```
+
+The cap of one link kernel is a constant of the carrier times a power of `a` with exponent
+`2 d²`; it holds no factor exponential in `a`.
+
+**Proven** (`blockIntegrand_le_chartComplementCap_of_not_mem_chartSet`,
+`setIntegral_compl_chartSet_wilson_le_chartComplementCap`,
+`setIntegral_compl_chartSet_wilson_le_peierls`,
+`stepStapledWeight_wilson_log_ratio_sandwich_of_gradBound`). For `a > 0`, `β ≥ 0`, `ε ≥ 0`,
+`τ > 0` with `12 ε ≤ τ`, every `r > 0`, a coarse field `V` whose quarter-angle shifts are at
+most `s ≤ 1/10`, and `0 < r_f ≤ faithfulChartExtRadius F` with
+`20 τ + 3 ε + (27/2) s < r_f / 2`, the block integrand at every field outside the chart set,
+and so its integral over the complement, obey
+
+```
+I_comp(V)   ≤   linkKerCap(a, r)^{|L_c|} · exp(−β ε² / 2)
+              + linkKerCap(a, r)^{|L_c| − 1} · haarBumpMass(τ / 2)⁻¹ · exp(−a τ² / 2)
+            =:  chartComplementCap(a, β, ε, τ, r) .
+```
+
+The first term is the case of a fine plaquette farther than `ε` from one: there the Wilson
+weight is at most `exp(−β ε² / 2)` and the block kernel is at most `linkKerCap^{|L_c|}`. The
+second is the other case of the dichotomy of (h), every fine plaquette within `ε` of one and a
+coarse link with stapled deficit above `a τ²`: there the normalizer of that link is at least
+`haarBumpMass(τ / 2) · exp(a (d − 36 ε² − τ² / 4))`, its kernel is at most
+`haarBumpMass(τ / 2)⁻¹ · exp(−a τ² / 2)`, and each of the other `|L_c| − 1` kernels is at most
+`linkKerCap(a, r)`. The same integral is at most
+`exp(2 a d |L_c|) · exp(−min(β ε² / 2, a τ²))` for `ε ≥ 0`, `τ ≥ 0` under the same condition
+on `r_f` (`setIntegral_compl_chartSet_wilson_le_peierls`), and
+`stepStapledWeight_wilson_log_ratio_sandwich_of_gradBound` is the sandwich above with that
+constant divided by `I_block(V)` and by `I_block(1)` in the place of the two ratios, under
+`20 τ + 3 ε + (81/4) √(2 δ_V) < r_f / 2`. In `chartComplementCap` the factor of a coarse link
+is `linkKerCap(a, r)` in the place of `exp(2 a d)`.
+
+**Proven** (`stepStapledNonChartTail_eq_sum_exactNonChartSector`,
+`setIntegral_compl_chartSet_wilson_le_sum_exactNonChartSector_add_roughCap`). The complement is
+split cell by cell. For a fine weight `W_cut` that is continuous, nonnegative, gauge invariant
+and supported on fields with every plaquette deficit at most `2 δ_f`, with `a ≥ 0`, `δ_f > 0`
+and `144 √δ_f ≤ r_w ≤ faithfulChartExtRadius F`, the tail of (i) is the sum of the exact sectors
+of (c),
+
+```
+stepStapledNonChartTail[W_cut](r_w, V)   =   Σ over nonempty Ω ⊆ Site4D N_c of  stepStapledExactNonChartSector[W_cut](Ω, V) ,
+```
+
+the sector of `Ω` being the integral over the fields in which the cells of `Ω` are out of their
+charts and every other cell is in its chart. For the Wilson weight itself at `β ≥ 0`, the same
+`a`, `δ_f` and `r_w`, a coarse field `V` whose quarter-angle shifts are at most `s ≤ 1/10`,
+`0 < r_f ≤ faithfulChartExtRadius F` with `3 r_w + 27 s < r_f`, every `r > 0`, and the cut
+weight `W_cut = coarseSmallFieldCutoff(δ_f) · exp(−β S_W)`,
+
+```
+I_comp(V)   ≤   Σ over nonempty Ω of  stepStapledExactNonChartSector[W_cut](Ω, V)
+              + linkKerCap(a, r)^{|L_c|} · exp(−β δ_f) ,
+
+∫ over V of  stepStapledExactNonChartSector[W_cut](Ω, V)
+    ≤   ( 4 · haarBumpMass(r_w / 12)⁻¹ · exp(−a r_w² / 40) )^{|Ω|} · ∫ W_cut ,
+```
+
+the second for every set `Ω` of coarse cells. Each cell out of its chart costs one factor
+`4 · haarBumpMass(r_w / 12)⁻¹ · exp(−a r_w² / 40)`, with no factor of the coarse volume, and
+the part of the Wilson weight that the cutoff removes is at most `exp(−β δ_f)` at every fine
+field.
+
+**Proven** (`covSmoothQuarter_chartIntegral_absolute_bounds_of_gradBound`,
+`stepStapledWeight_wilson_log_ratio_sandwich_closedForm`). The chart integrals lie between
+closed expressions, and with them the two ratios of the sandwich are closed expressions. Write
+`Z_pref = freeLinkPartition(a)^{−|L_c|} · haarChartConst^{|NonTree|}`, `n = |I| · m` for the
+number of fluctuation coordinates, and `G_V = (2π)^{n/2} · (det H_V)^{−1/2}`,
+`G_1 = (2π)^{n/2} · (det H_1)^{−1/2}`. For a compact connected simple Lie group with a faithful
+carrier, at a group-dependent constant `C_J > 0` and under the conditions of the chart-restricted
+sandwich above,
+`Z_pref > 0` and
+
+```
+Z_pref · exp(−β S_W(V) − E_tot_g) · (1 − δ_tail) · G_V   ≤   I_block(V)   ≤   Z_pref · exp(−β S_W(V) + E_tot_g) · G_V ,
+
+Z_pref · exp(−E_tot_1) · (1 − δ_tail) · G_1              ≤   I_block(1)   ≤   Z_pref · exp(E_tot_1) · G_1 .
+```
+
+Write `L_V` and `L_1` for the two left sides; both are strictly positive. With
+`r_f ≤ faithfulChartExtRadius F`, `ε ≥ 0`, `τ > 0`, `12 ε ≤ τ`, `r > 0`, a bound `s ≤ 1/10` of
+the quarter-angle shifts of `V`, and `20 τ + 3 ε + (27/2) s < r_f / 2`,
+
+```
+| log(W_full(V) / W_full(1)) − (−β S_W(V) − (1/2) (log det H_V − log det H_1)) |
+    ≤   (E_tot_g + E_tot_1) + (−log(1 − δ_tail))
+        + max( chartComplementCap(a, β, ε, τ, r) / L_V ,  chartComplementCap(a, β, ε, τ, r) / L_1 ) .
+```
+
+Every term on the right is a closed expression of `a`, `β`, the radii, the Haar masses of the
+two small balls, the free link partition, the chart constant and the two determinants.
+
+**Proven** (`coarseBoltzmann4D_stapled_eq_exp_mul_stepStapledWeight_and_polymerRem`). For every
+faithful carrier `F` of dimension `d`, every sharpness `a`, every fine and coarse setting `β, b`,
+and every coarse configuration `V`, the stapled coarse Boltzmann weight `coarseBoltzmann4D` equals
+`exp(β d |Plaquette4D N_f|) · W_full(V)`. Consequently, wherever `W_full(V) > 0` and
+`W_full(1) > 0`, their log-ratios coincide identically and the shifted tilt remainder satisfies
+
+    polymerRem(V) − polymerRem(1)  =  log(W_full(V) / W_full(1)) + b · S_W(V) ,
+
+joining the closed-form step-weight sandwich above directly to the tilt remainder `polymerRem`.
 
 *(m) The intra-block fibre chain, exact Schur Gaussian pushforward, Möbius cluster activities,
 sharp Combes–Thomas decay, and cell-wise volume-free non-chart `L¹` bounds.*
+
+*Intra-cell tree gauge, Walsh–Bloch curl floor, and doubled-cover log-determinant decay.*
 
 **Proven** (`nonTree_plaq_stapled_quadratic_coercive`, `chartPullback_log_det_cancels_jacobian`,
 `hasDerivAt_log_coarseBoltzmann4D_stapled_oneParam`, `nielsenHughes_spin1_minus_orbital_eq_11_div_3`,
@@ -3858,19 +6100,43 @@ sharp Combes–Thomas decay, and cell-wise volume-free non-chart `L¹` bounds.*
 `covariant_walsh_fiber_curl_ge_two_normSq`, `stapledBlockKer_hessian_walsh_coercive`,
 `nonTreeHessMat_spectral_bounds`, `doubled_cover_nonTreeHess_log_det_diff_le`,
 `simpleLie_curved_nonTreeHess_log_det_diff_le`, `concrete_nonTreeHess_bochner_swap_le`).
-(i) In intra-cell tree gauge (`49` dynamical non-tree links per `2⁴` cell), the plaquette-plus-stapled
-quadratic form is uniformly coercive across every torus size (`min(1/46208, a/32)`), the
-exponential-chart pullback cancels the Haar Jacobian determinant identically, and the
-Nielsen–Hughes spin-1 minus orbital balance equals `11/3`.
-(ii) Under the exact 2-sheet covering `boxFull4D L_c → boxHalf4D L_c`, the Wilson action doubles
-identically (`coverSite4D_wilsonAction4D_eq_two_mul`), every cyclic block matrix trace below the
-wrapping length `L_c` doubles identically so its doubled-cover log-determinant difference decays
-exponentially as `2 |γ| q^{L_c} / (1 − q)`, and the curved Haar quadratic well enhances fibre
-coercivity directly.
-(iii) On the `192`-path stapled link kernel, the BCH wire expansion cancels internal path
-dispersion and normalizers in density ratios, while 4D torus Walsh–Bloch Plancherel analysis
-establishes the covariant Walsh fibre curl floor and full spectral bounds on `nonTreeHessMat`
-together with its correlated Bochner Gaussian swap bound.
+(i) *Intra-cell coercivity and Jacobian cancellation.* Fix a spanning tree inside each `2⁴` cell
+(leaving `49` dynamical non-tree links per cell) and extend a non-tree field `W` by zero on tree
+links to `W̃`. For every stapling strength `a > 0` and every coarse box `Nc` (`Nf = 2 Nc`),
+
+    min(1 / 46208, a / 32) · Σ_w ‖W w‖²  ≤  Σ_p ‖curl(W̃)(p)‖² + a · Σ_ℓ ‖stapledAvg(W̃)(ℓ)‖²
+
+(`nonTree_plaq_stapled_quadratic_coercive`), with constants independent of the box size. Pulling
+back through the exponential chart cancels the Haar Jacobian determinant identically
+(`chartPullback_log_det_cancels_jacobian`), the one-parameter stapled coarse Boltzmann weight is
+differentiable in closed form (`hasDerivAt_log_coarseBoltzmann4D_stapled_oneParam`), and the
+Nielsen–Hughes paramagnetic minus diamagnetic balance equals `11/3`
+(`nielsenHughes_spin1_minus_orbital_eq_11_div_3`).
+(ii) *Doubled-cover symmetry and cyclic log-determinant decay.* Under the 2-sheet covering
+`boxFull4D L_c → boxHalf4D L_c`, the Wilson action doubles identically
+(`coverSite4D_wilsonAction4D_eq_two_mul`). For any Hermitian cyclic local block operator
+`Q_half = c (1 − K_half)` on `ℤ/L_c × γ` and its cover `Q_full = c (1 − K_full)` on
+`ℤ/(2 L_c) × γ` with eigenvalues of `K` in `[−q, q]` (`0 ≤ q < 1`) and `c > 0`, every power
+trace `Tr(K^n)` of order `n < L_c` doubles identically between the two covers, leaving only
+wrapping loops of length at least `L_c`:
+
+    |2 log det Q_half − log det Q_full|  ≤  2 |γ| q^{L_c} / (1 − q)
+
+(`doubled_cover_log_det_diff_le`). On curved fields the Haar quadratic well enhances fibre
+coercivity directly (`nonTree_curved_haar_enhanced_coercive`) and combines with Peierls control
+to bound `swapDefect4D` (`smallField_fibre_and_peierls_swapDefect_le`).
+(iii) *BCH wire weld and Walsh–Bloch Plancherel floor.* On the `192`-path stapled link kernel,
+the quadratic BCH wire expansion cancels internal path dispersion and normalisers in density
+ratios (`stapledLinkKer_bch_quadratic_wire_weld`). A 4D torus Walsh–Bloch Plancherel decomposition
+(`torus_bloch_walsh_plancherel`) establishes the covariant Walsh fibre curl floor of `2 Σ_e ‖X e‖_F²`
+(`covariant_walsh_fiber_curl_ge_two_normSq`), yields Walsh coercivity of the stapled block Hessian
+(`stapledBlockKer_hessian_walsh_coercive`), and fixes full lower and upper spectral bounds on
+`nonTreeHessMat` (`nonTreeHessMat_spectral_bounds`), delivering exponential doubled-cover
+log-determinant decay on flat and curved simple-Lie `nonTreeHessMat`
+(`doubled_cover_nonTreeHess_log_det_diff_le`, `simpleLie_curved_nonTreeHess_log_det_diff_le`)
+together with the correlated Bochner Gaussian swap bound (`concrete_nonTreeHess_bochner_swap_le`).
+
+*Combes–Thomas Chebyshev decay and Brascamp–Lieb variance bounds.*
 
 **Proven** (`dressedBoltzmann4D_pullbackConfig4D_eq_sq`, `matrix_inv_exp_decay_beta_uniform`,
 `nonTreeFlatHessian4D_coercive`, `nonTreeHessMat_inv_exp_decay`,
@@ -3879,14 +6145,34 @@ together with its correlated Bochner Gaussian swap bound.
 `brascampLieb_interval_var_le`, `holley_stroock_var_le`, `symm_matrix_inv_exp_decay_arcosh`,
 `parity_reaches_demkoMossSmithRate`, `quadFormMat_nonTreeHessMat_ge_sharpCoercivity`,
 `nonTreeHessMat_inv_sharp_decay`, `sharpSchurCoarseMat_offDiag_exp_decay`).
-(i) Under the 2-sheet covering, Symanzik- and patch-dressed Boltzmann weights square identically
-(`dressedBoltzmann4D_pullbackConfig4D_eq_sq`), while `nonTreeHessMat` has cell range `1` and
-exponential Combes–Thomas inverse decay in `cellInfDist`, yielding exponential two-point decay
-and Brascamp–Lieb / Holley–Stroock variance inequalities.
-(ii) Symmetric `arcosh` Combes–Thomas bounds with exact `(-1)^n` parity splitting reach the full
-Demko–Moss–Smith Chebyshev rate `log((√c_hi + √c_lo) / (√c_hi − √c_lo))` on range-`1` matrices,
-paired with the sparse `24 + 25 a` upper bound and sharp coercivity of `nonTreeHessMat` to give
-sharp exponential off-diagonal decay of both `nonTreeHessMat⁻¹` and `sharpSchurCoarseMat`.
+(i) *Dressed 2-sheet squaring, range-1 decay, and variance bounds.* Under the 2-sheet covering,
+Symanzik- and patch-dressed Boltzmann weights square identically
+(`dressedBoltzmann4D_pullbackConfig4D_eq_sq`). Because `nonTreeHessMat` has cell range `1` and is
+uniformly coercive (`nonTreeFlatHessian4D_coercive`), exponential conjugation gives β-uniform
+off-diagonal inverse decay in `cellInfDist` (`matrix_inv_exp_decay_beta_uniform`,
+`nonTreeHessMat_inv_exp_decay`), yielding exponential two-point decay and concrete stapled step
+and swap bounds (`concrete_nonTree_smallField_and_peierls_swapDefect_le`,
+`stapledStepBound_of_concrete_nonTreeHess_decomp`, `concrete_nonTree_bochner_two_point_exp_decay`).
+For a `C²` potential on `[a_lo, b_hi]` with `u′′ ≥ c_bl > 0`, and for any two densities satisfying
+`m_lo w₁ ≤ w₂ ≤ M_hi w₁` (`m_lo > 0`), the Brascamp–Lieb and Holley–Stroock inequalities give
+
+    Var_{e^{−u}}(f)  ≤  c_bl⁻¹ · ⟨(f′)²⟩_{e^{−u}} ,        Var_{w₂}(F)  ≤  (M_hi / m_lo) · Var_{w₁}(F)
+
+(`brascampLieb_interval_var_le`, `holley_stroock_var_le`).
+(ii) *Sharp `arcosh` rate reaching Demko–Moss–Smith.* For a symmetric range-`1` matrix `H` with
+spectrum in `[c_lo, c_hi]` (`0 < c_lo < c_hi`), symmetric exponential conjugation with `(-1)^n`
+parity splitting satisfies `(cosh κ − 1)(c_hi − c_lo) ≤ 2(c_lo − δ)` for every `0 ≤ κ` strictly
+below the Chebyshev rate
+
+    κ_DMS(c_lo, c_hi)  =  log( (√c_hi + √c_lo) / (√c_hi − √c_lo) )
+
+(`symm_matrix_inv_exp_decay_arcosh`, `parity_reaches_demkoMossSmithRate`). Paired with the sparse
+`24 + 25 a` upper bound and sharp coercivity of `nonTreeHessMat`
+(`quadFormMat_nonTreeHessMat_ge_sharpCoercivity`), this gives sharp exponential off-diagonal
+decay of both `nonTreeHessMat⁻¹` (`nonTreeHessMat_inv_sharp_decay`) and `sharpSchurCoarseMat`
+(`sharpSchurCoarseMat_offDiag_exp_decay`).
+
+*Schur Gaussian pushforward, Möbius cluster activities, and curved-fibre sandwiches.*
 
 **Proven** (`schurCoarseMat_gaussian_integral_pushforward`, `schurCoarseMat_offDiag_exp_decay`,
 `schurStepMat_plaquette_sandwich`, `mobiusCluster_sum_eq_log_ratio`,
@@ -3896,19 +6182,108 @@ sharp exponential off-diagonal decay of both `nonTreeHessMat⁻¹` and `sharpSch
 `curved_nonTree_schur_integral_two_sided_sandwich`, `schurDressedTube_oneStep_of_curved_decomp`,
 `schurSaddle_sharp_sup_le`, `sharpNonTree_reblock_banach_half_contract`,
 `gaussianSchur_sharp_pinned_banach_and_wrap_bounds`).
-(i) Completing the square on the `49 |Nc|` non-tree links produces the exact closed-form coarse
-Schur matrix `schurCoarseMat` and its exact multi-component Gaussian pushforward integral, with
-`Nc`-uniform `ℓ^∞` saddle bounds (`schurSaddle_sharp_sup_le`), plaquette sandwich inequalities
-across iterated Schur steps, and strict Banach polymer reblocking half-contraction at radius
-`417`.
-(ii) For every strictly positive weight `W` on `Link4D N → G`, the exact Möbius inversion
-activities `mobiusClusterActivity W Γ V` satisfy locality, vanishing on unit sites, and the
-exact identity `∑_Γ mobiusClusterActivity W Γ V = log(W V / W 1)` (`mobiusCluster_sum_eq_log_ratio`),
-giving the exact extracted patch-plus-wrap decomposition (`extractedDecomposition_exact`) and
-pinned Banach and wrapping bounds.
-(iii) On the curved compact-group `nonTreeHaar4D` integral, `curved_nonTree_schur_integral_two_sided_sandwich`
-brackets the curved blocked integral between explicit multiples of the multi-component Schur
-Gaussian pushforward and transfers a curved decomposition directly to a one-step dressed tube.
+(i) *Exact Schur completion and Banach polymer reblocking.* Completing the square over the
+`49 |Nc|` non-tree links produces the closed-form coarse Schur matrix `schurCoarseMat`, its exact
+single- and multi-component Gaussian pushforward (`schurCoarseMat_gaussian_integral_pushforward`,
+`multicomp_schurCoarseMat_gaussian_pushforward`), exponential off-diagonal decay
+(`schurCoarseMat_offDiag_exp_decay`), iterated plaquette sandwiches
+(`schurStepMat_plaquette_sandwich`), and doubled-cover Gaussian log-ratio decay
+(`multicomp_doubled_cover_gaussZ_log_ratio_le`). Whenever the coarse field obeys `|B ℓ| ≤ r_c`,
+the Schur saddle satisfies an `Nc`-uniform `ℓ^∞` bound `|φ_*(i)| ≤ C_sad(a) · r_c`
+(`schurSaddle_sharp_sup_le`). At blocking radius `417`, the sharp Combes–Thomas rate satisfies
+`416 · (κ_sharp / 2) ≥ log 2`, giving strict Banach reblocking half-contraction
+
+    ‖reblock(417, K_old)‖_{κ_sharp / 2}  ≤  ½ · ‖K_old‖_{κ_sharp / 2}
+
+(`reblockPolymerActivity_banach_contract_general`, `sharpNonTree_reblock_banach_half_contract`)
+and sharp pinned Banach and wrapping bounds (`gaussianSchur_pinned_banach_and_wrap_bounds`,
+`gaussianSchur_sharp_pinned_banach_and_wrap_bounds`).
+(ii) *Exact Möbius cluster activities.* For every strictly positive weight `W` on `Link4D N → G`,
+the Möbius inversion activities `mobiusClusterActivity W Γ V` depend only on links in `Γ`, vanish
+whenever `V` is the identity on a site of `Γ` (`mobiusCluster_locality_and_shift`), and sum
+identically to the log-ratio on every site subset `T` and on the whole box:
+
+    Σ_{Γ ⊆ T} mobiusClusterActivity W Γ V  =  log(W(V|_T) / W(1)) ,        Σ_Γ mobiusClusterActivity W Γ V  =  log(W V / W 1)
+
+(`mobiusCluster_sum_eq_log_ratio`), giving the exact extracted patch-plus-wrap decomposition
+(`extractedDecomposition_exact`).
+(iii) *Curved compact-group sandwich.* On the `nonTreeHaar4D` integral,
+`curved_nonTree_schur_integral_two_sided_sandwich` brackets the curved blocked integral between
+explicit multiples of the multi-component Schur Gaussian pushforward and transfers a curved
+decomposition directly into a one-step dressed tube (`schurDressedTube_oneStep_of_curved_decomp`).
+
+*The Schur form on the half box and on the full box of one side.*
+
+**Proven** (`jointIntraBlockQuad_pull`, `two_mul_jointIntraBlockQuad_meanFluct_le`,
+`quadFormMat_schurCoarseMat_pullField`, `two_mul_quadFormMat_schurCoarseMat_meanField_le`,
+`quadFormMat_schurCoarseMat_pullField_meanField_le`, `sum_pullField_schurCoarseMat_pullField`,
+`abs_two_mul_log_gaussian_blockWeight_sub_log_pullField_le`,
+`gaussian_blockWeight_le_exp_mul_meanField_sq`). The coarse lattices of one block step are the
+boxes `half N` and `full N` of one side `N`, and the second covers the first twice. Write
+`S_half` and `S_full` for the quadratic forms of `schurCoarseMat` on the two boxes at one
+sharpness `a > 0`, `B̃` for the periodic image on `full N` of a real field `B` of `half N`, and
+`⟨B′⟩` for the mean of a real field `B′` of `full N` over the two sites above each site of
+`half N`. Then
+
+    S_full(B̃)  =  2 · S_half(B),        2 · S_half(⟨B′⟩)  ≤  S_full(B′)
+
+for every `B` and every `B′`, with no decay of the fluctuations in the hypotheses, and the
+periodic image of `⟨B′⟩` has at most the Schur form of `B′`. The joint quadratic action of a
+fluctuation and a field, the sum of the squared curls of the fine plaquettes and `a` times the
+sum of the squared departures of the field from the stapled averages, doubles at periodic
+images (`jointIntraBlockQuad_pull`), and twice its value on `half N` at the means of a
+fluctuation and of a field of `full N` is at most its value on `full N`
+(`two_mul_jointIntraBlockQuad_meanFluct_le`): every cell value, curl, stapled path and stapled
+average of a mean is the mean, and the square of the mean of two numbers is at most the mean of
+their squares. The Schur form is the least value of the joint action over the fluctuations: the
+periodic image of the minimiser of `half N` bounds `S_full(B̃)` from above, and the mean of the
+minimiser of `full N` gives the second relation, which at `B′ = B̃` is the bound from below. So
+the weight `exp(−(β/2) S)` of `full N` at a periodic image is the square of the weight of
+`half N` at every `β` (`exp_schur_pullField_eq_sq`), and for `β ≥ 0` its value at any field is
+at most that square at the mean (`exp_schur_le_exp_schur_meanField_sq`): among the fields of
+`full N` with one mean, the periodic one carries the largest weight. In bilinear form,
+
+    Σ_{i,j} B̃₁(i) · S_full(i, j) · B̃₂(j)  =  2 · Σ_{i,j} B₁(i) · S_half(i, j) · B₂(j),
+
+so the Schur matrix of `half N` is the Schur matrix of `full N` summed over the lifts of its
+two links. With the Gaussian totals `Z` of the fluctuations on the two boxes
+(`multicomp_doubled_cover_gaussZ_log_ratio_le`), the Gaussian weight of the block step,
+`W(B) = Z^d · exp(−(β/2) Σ_c S(B_c))` for `d` real components, obeys at every side `N ≥ 3` and
+every `β > 0`, with `θ = nonTreeContractionFactor a` and `η_N = 784 d N³ θ^N / (1 − θ)`,
+
+    | 2 log W_half(B) − log W_full(B̃) |  ≤  η_N,        W_full(B′)  ≤  e^{η_N} · W_half(⟨B′⟩)²
+
+for every `B` and every `B′`. Here `0 < θ < 1` and `η_N` tends to zero as the side grows
+(`nonTreeContractionFactor_bounds`, `nonTreeHess_log_det_error_tendsto_zero`). Both doublings
+of 6.2 at periodic images, `W_half(B)² ≤ e^ω · W_full(B̃)` and `W_full(B̃) ≤ e^ω · W_half(B)²`,
+therefore hold for this weight with `ω = η_N` (`gaussian_blockWeight_sq_le_exp_mul_pullField`,
+`gaussian_blockWeight_pullField_le_exp_mul_sq`), and the weight of `full N` at a field that is
+no periodic image is bounded by the weight of `half N` at its mean.
+
+*Principal-submatrix excision, block Schur log-determinants, and inverse-kernel convexity.*
+
+**Proven** (`excised_principal_submat_coercive_and_blockSchur_logDet`,
+`integral_one_div_line_defect_eq_and_le_and_lt`, `gapEquation_line_multiplier_lt`,
+`gapEquation_line_ratio_lt_of_matched_ends`). Two general matrix and kernel identities govern
+excision, Schur elimination, and linear interpolation of inverse kernels:
+(i) Restricting a symmetric sum `H₀ + Δ` to any small-field index subset `S` (`excisedSubmat`)
+preserves symmetry, strict coercivity `(1 − η) c₀` on `S`, and `det((H₀ + Δ)_{SS}) > 0` under a
+global floor `c₀ > 0` on `H₀` and an `S × S` relative bound `|vᵀ Δ_{SS} v| ≤ η c₀ ‖v‖²` (`0 ≤ η < 1`)
+alone, unaffected by entries outside `S × S`. For any symmetric block matrix
+`M = fromBlocks A B Bᵀ D` with coercive `D ≥ c_D I` (`c_D > 0`) and coercive `M ≥ c_M I`
+(`c_M > 0`), the Schur complement `S_A = A − B D⁻¹ Bᵀ` is symmetric and positive definite, obeys
+`S_A ⪯ A`, `det M = det S_A · det D`, and `log det S_A ≤ log det A`.
+(ii) On any finite measure space, for measurable kernels `X, Y ≥ c > 0` and `0 ≤ t ≤ 1`,
+
+    (1 − t) ∫ X⁻¹ + t ∫ Y⁻¹ − ∫ ((1 − t) X + t Y)⁻¹  =  ∫ t(1 − t)(X − Y)² / (X Y ((1 − t) X + t Y))  ≥  0
+
+(strict for `0 < t < 1` whenever `μ{X ≠ Y} > 0`). Consequently, along a straight line of kernels
+`(1 − t) A₀ + t A₁` whose endpoints solve the gap equation `∫ (A_i + λ_i)⁻¹ = 1` with
+`A_i + λ_i ≥ c > 0` and `μ{A₀ + λ₀ ≠ A₁ + λ₁} > 0`, every interior solution `λ` satisfies
+`λ < (1 − t) λ₀ + t λ₁`, and when `λ_i = m₂ Z_i` (`Z_i > 0`) share one ratio `m₂`, the interior
+ratio obeys `λ / ((1 − t) Z₀ + t Z₁) < m₂`.
+
+*Cell-wise volume-free non-chart `L¹` tails, kept coarse kernels, and Fejér Nyquist suppression.*
 
 **Proven** (`stepStapledWeight_eq_nonTreeChart_add_tail`, `stepStapledNonChartTail_l1_le`,
 `threeZone_chartBootstrap_l1_le`, `coarseBlockBg_plaquetteHolonomy_eq`,
@@ -3917,54 +6292,1279 @@ Gaussian pushforward and transfers a curved decomposition directly to a one-step
 `stepStapledRegionNonChartTail_l1_le`, `swapDefect4D_eq_su2FatKeptCoarse`,
 `swapDefect4D_eq_unitKeptCoarse`, `fejerCellFormSq4D_bounds_and_nyquist_kill`,
 `multiscale_twoLoop_polymer_epsTr_transfer_weld`).
-(i) The full block weight decomposes identically as `stepStapledChartPart + stepStapledNonChartTail`,
-with the global non-chart `L¹` bound
-`∫ stepStapledNonChartTail ≤ 4 |Site4D Nc| (haarBumpMass(r_w/12))⁻¹ exp(−a r_w²/40) ∫ W_cut`,
-and cell-wise and region-wise volume-free non-chart `L¹` bounds
-(`stepStapledMultiCellNonChartTail_l1_le`, `stepStapledRegionNonChartTail_l1_le`,
+(i) *Chart/tail split and volume-free regional tails.* The full block weight splits identically as
+`stepStapledChartPart + stepStapledNonChartTail` (`stepStapledWeight_eq_nonTreeChart_add_tail`),
+with global non-chart `L¹` bound
+
+    ∫ stepStapledNonChartTail  ≤  4 |Site4D Nc| · (haarBumpMass(r_w / 12))⁻¹ · exp(−a r_w² / 40) · ∫ W_cut
+
+(`stepStapledNonChartTail_l1_le`), together with cell-wise and region-wise volume-free non-chart
+`L¹` bounds (`stepStapledMultiCellNonChartTail_l1_le`, `stepStapledRegionNonChartTail_l1_le`,
 `umcp3_multiCell_polymer_peierls_to_fine_zone_l1_le`).
-(ii) Evaluating `coarseBlockBg` reproduces every coarse plaquette and Symanzik `1 × 2` rectangle
-holonomy identically, and any two-sided chart-part saddle sandwich feeds directly through
-`chartSaddle_sandwich_to_threeZone_l1` and `threeZone_chartBootstrap_l1_le` into the three-zone
-`L¹` match.
-(iii) On the `L = 2` even sublattice, the Bessel-normalized singularity-free `SU(2)` fat-staple
-kernel and the universal compact-group unit-holonomy kept kernel push `swapDefect4D` forward
-with zero kernel error (`swapDefect4D_eq_su2FatKeptCoarse`, `swapDefect4D_eq_unitKeptCoarse`);
-the hypercubic Fejér fat-block form factor preserves IR stiffness (`= 1` at `p = 0`) and kills
-the Nyquist corner `(π, π, π, π)` identically for every even blocking factor, driving the
-`M_c⁴`-free multiscale two-loop `ε_tr` polymer transfer weld.
+(ii) *Background holonomy reproduction and three-zone bootstrap.* Evaluating `coarseBlockBg`
+reproduces every coarse plaquette and Symanzik `1 × 2` rectangle holonomy identically
+(`coarseBlockBg_plaquetteHolonomy_eq`, `coarseBlockBg_symanzikRectAction_eq`), and any two-sided
+chart-part saddle sandwich feeds directly through `chartSaddle_sandwich_to_threeZone_l1` and
+`threeZone_chartBootstrap_l1_le` into the three-zone `L¹` match.
+(iii) *Zero-error kept coarse kernels and Fejér Nyquist kill.* On the `L = 2` even sublattice,
+both the Bessel-normalised singularity-free `SU(2)` fat-staple kernel and the universal
+compact-group unit-holonomy kept kernel push `swapDefect4D` forward with zero kernel error
+(`swapDefect4D_eq_su2FatKeptCoarse`, `swapDefect4D_eq_unitKeptCoarse`). The hypercubic Fejér
+fat-block form factor obeys
+
+    0 ≤ F_L(p) ≤ 1 ,        F_L(0) = 1 ,        F_{2m+2}(π, π, π, π) = 0
+
+(`fejerCellFormSq4D_bounds_and_nyquist_kill`), preserving IR stiffness while killing the Nyquist
+corner identically for every even blocking factor and driving the `M_c⁴`-free multiscale two-loop
+`ε_tr` polymer transfer weld (`multiscale_twoLoop_polymer_epsTr_transfer_weld`).
+
+*Sharp plaquette cross-pairing and curved-fibre coercivity.*
 
 **Proven** (`two_mul_abs_plaqCrossPairing_le_sqrt2_add_one`,
 `two_mul_plaqCrossPairing_sharp_witness`, `onePlaq_sqrt_curvature_bound`,
 `lattice6_plaquette_sqrt_curvature_bound`, `task6_corrected_sqrt_thresholds`,
-`task6_corrected_sqrt_thresholds_with_gauge`, `task6_fibre_floor_at_one_millionth`,
-`logZ_taylor`, `logZ_rectangle`, `fibre_weight`, `score_obs`, `tilt_score`, `pushLog_taylor`,
-`pushLog_mixed`, `iterated_mixed`, `tilt_sum`, `tilt_center`, `radius_le`, `boxSum_error`,
-`density_sandwich`, `chart_integral_sandwich`, `cos_on_two_links`, `cos_para_color`,
-`six_with_cos`, `off_floor_with_cos`, `trace_product_nn`, `trace_cos_nonpos`, `pos_of_floor`,
-`determinant_with_cos`).
-(i) For any four `ℝ³` tangent vectors and unit axis `u`, the plaquette cross-pairing obeys the
-sharp bound `2 |∑_{i<j} ⟨u, z_i × z_j⟩| ≤ (√2 + 1) ∑ ‖z_l‖²` (`cot(π/8) = √2 + 1`, attained by
-an explicit `ℝ[√2]` witness), giving the 6-plaquettes-per-link square-root curvature bound
-`6 (√2 + 1) √(2 ε_sf)` and the curved-fibre coercivity floor `> 1 / 18` at `ε_sf = 10⁻⁶` and
-gauge-rescaled `10⁻⁶ / M_gauge²`.
-(ii) Uniform log-partition Taylor and rectangular mixed-difference bounds (`logZ_taylor`,
-`logZ_rectangle`) apply directly to the score-tilted fibre weight (`pushLog_taylor`,
-`pushLog_mixed`) and to the logarithm of the iterated stapled weight at every depth `r + 1`
-(`iterated_mixed`), while `k`-mesh moment sums approximate `log (ymExpect4D (exp ∘ T))` to
-within `radius³ / (2 k²)` (`tilt_sum`, `tilt_center`, `boxSum_error`).
-(iii) On any open exponential product ball `{X | ∀ e, ‖X e‖ < r}` (`r ≤ 1/10`), the full
-Wilson weight times the product Haar density obeys a period-independent two-sided sandwich
-against the curved quadratic-plus-Jacobian exponent `approxLog ± radiusError · squareSum`
-pointwise and under every weighted measure (`density_sandwich`, `chart_integral_sandwich`).
-(iv) On any periodic box with periods `≥ 3`, the cosine part `C` of the curved Wilson Hessian
-is colour-orthogonal to the paramagnetic part `P` on every pair of distinct links of a
-plaquette (`cos_para_color`), preserving the six-pair cross-direction floor
-`(3 c_R / 2) ∑_p energy F U p ≤ ∑_{i,j} (sectorOff direction M i j)²` for the full curved
-Hessian `M = K + W + C + P` (`six_with_cos`, `off_floor_with_cos`); for every symmetric
-direction-preserving `K` with `a I ≤ K, M ≤ b I` (`a > 0`), `Tr(K⁻¹ W) = 0`, `Tr(K⁻¹ C) ≤ 0`,
-and `(3 c_R / (8 b²)) ∑_p energy F U p − (1/2) Tr(K⁻¹ P) ≤ (1/2)(log det K − log det M)`
-(`trace_cos_nonpos`, `determinant_with_cos`).
+`task6_corrected_sqrt_thresholds_with_gauge`, `task6_fibre_floor_at_one_millionth`).
+For any four vectors `z₀, z₁, z₂, z₃ ∈ ℝ³` and any vector `u ∈ ℝ³` with `‖u‖² ≤ 1`, the plaquette
+cross-pairing satisfies the sharp inequality
+
+    2 · |Σ_{i < j} ⟨u, z_i × z_j⟩|  ≤  (√2 + 1) · Σ_{l = 0}³ ‖z_l‖²
+
+(`two_mul_abs_plaqCrossPairing_le_sqrt2_add_one`), where `cot(π/8) = √2 + 1` is attained on an
+explicit `ℝ[√2]` witness (`two_mul_plaqCrossPairing_sharp_witness`). Summing the six plaquettes
+incident on each link yields the square-root curvature bound `6 (√2 + 1) √(2 ε_sf)`
+(`onePlaq_sqrt_curvature_bound`, `lattice6_plaquette_sqrt_curvature_bound`) and preserves a
+curved-fibre coercivity floor strictly above `1 / 18` at `ε_sf = 10⁻⁶` and at the gauge-rescaled
+threshold `10⁻⁶ / M_gauge²` (`task6_corrected_sqrt_thresholds`,
+`task6_corrected_sqrt_thresholds_with_gauge`, `task6_fibre_floor_at_one_millionth`).
+
+*Log-partition rectangular differences, `k`-mesh tilt sums, and open product-ball chart sandwiches.*
+
+**Proven** (`logZ_taylor`, `logZ_rectangle`, `fibre_weight`, `score_obs`, `tilt_score`,
+`pushLog_taylor`, `pushLog_mixed`, `iterated_mixed`, `tilt_sum`, `tilt_center`, `radius_le`,
+`boxSum_error`, `density_sandwich`, `chart_integral_sandwich`).
+(i) Uniform log-partition Taylor and rectangular mixed-difference bounds (`logZ_taylor`,
+`logZ_rectangle`) apply directly to the score-tilted fibre weight (`fibre_weight`, `score_obs`,
+`tilt_score`, `pushLog_taylor`, `pushLog_mixed`) and to the logarithm of the iterated stapled
+weight at every depth `r + 1` (`iterated_mixed`). Dividing the tilt interval into `k ≥ 1` equal
+steps yields a finite moment sum (`tilt_sum`, `tilt_center`, `radius_le`) approximating the
+top-rung remainder log-expectation to quadratic order in `1/k`:
+
+    |log(ymExpect4D (exp ∘ T)) − boxSum_k|  ≤  radius³ / (2 k²)
+
+(`boxSum_error`).
+(ii) On any open exponential product ball `{X | ∀ e, ‖X e‖ < r}` with `r ≤ 1/10`, the full Wilson
+weight times the product Haar density is bracketed pointwise and under every weighted integral by
+the curved quadratic-plus-Jacobian exponent `approxLog ± radiusError · squareSum` with constants
+independent of the box periods (`density_sandwich`, `chart_integral_sandwich`).
+
+*Cosine-paramagnetic colour orthogonality and curved determinant lower bounds.*
+
+**Proven** (`cos_on_two_links`, `cos_para_color`, `six_with_cos`, `off_floor_with_cos`,
+`trace_product_nn`, `trace_cos_nonpos`, `pos_of_floor`, `determinant_with_cos`).
+On any periodic box with periods at least `3`, the cosine part `C` of the curved Wilson Hessian
+is colour-orthogonal to the paramagnetic part `P` on every pair of distinct links of a plaquette
+(`cos_on_two_links`, `cos_para_color`), preserving the six-pair cross-direction floor for the
+full curved Hessian `M = K + W + C + P` (`six_with_cos`, `off_floor_with_cos`):
+
+    (3 c_R / 2) · Σ_p energy F U p  ≤  Σ_{i, j} (sectorOff direction M i j)² .
+
+For every symmetric direction-preserving `K` with `a I ≤ K, M ≤ b I` (`a > 0`), `Tr(K⁻¹ W) = 0`
+and `Tr(K⁻¹ C) ≤ 0` (`trace_product_nn`, `trace_cos_nonpos`, `pos_of_floor`), giving the curved
+log-determinant lower bound
+
+    (3 c_R / (8 b²)) · Σ_p energy F U p − ½ Tr(K⁻¹ P)  ≤  ½ (log det K − log det M)
+
+(`determinant_with_cos`).
+
+*(n) The forest interpolation of a covariance, the gas of polymers with a pinned bound, the cut
+of a geometric hierarchy of cluster weights at a length of the order of the logarithm of the
+side, the integral of `exp(−R)` under an involution that keeps the measure, and the expansion of
+a Gaussian weight in the couplings between blocks to every depth, with the bounds of its cluster
+activities by the row sums of the couplings and of the partition function of the coupled blocks,
+the connected expansion of its logarithm, the comparison of the blocks of a double cover with
+twice the blocks of its base, local weights near one as a gas of clusters of plaquettes, and
+the closed sets of plaquettes of weights with integral one in every coordinate.*
+
+**Proven** (`bkar_ultrametric_interp_posSemidef_and_nonPsd_foil`,
+`bkar_single_root_peeling_ftc`, `bkar_cluster_peeling_eq_partition_and_hardCore_polymer_sum`,
+`bkar_pinned_kp_depth_bound_volume_independent`,
+`bkar_doubled_cover_short_exact_cancel_and_sfbl4_discharge`,
+`bkar_massless_zero_decay_volume_divergence_foil`,
+`bkar_su2_su3_u1_smallField_cluster_and_sfbl4_weld_4D`).
+(i) For equivalence relations `R_j` on a finite set and weights `w_j ≥ 0` with `Σ_j w_j ≤ 1`,
+write `E_R` for the matrix with the entry `1` at the pairs that `R` relates and `0` elsewhere.
+Each `E_{R_j}` is positive semidefinite; the layered matrix
+
+    (1 − Σ_j w_j) · 1 + Σ_j w_j · E_{R_j}
+
+is positive semidefinite, has the diagonal `1` and entries in `[0, 1]`; and its entrywise
+product with a positive semidefinite covariance `C` is positive semidefinite, has the diagonal
+of `C`, and vanishes at every pair of distinct points that no `R_j` relates. A symmetric
+`3 × 3` matrix with the diagonal `1` and entries in `[0, 1]` that is not positive semidefinite
+is exhibited, so positivity is a property of the layered form and not of the range of the
+entries.
+(ii) If `F(0) = Z_U · Z_{Uᶜ}`, `F′(t) = Σ_{u ∈ U, w ∈ Uᶜ} D_{uw}(t)` on `[0, 1]` and every
+`D_{uw}` is integrable on `[0, 1]`, then
+`F(1) = Z_U · Z_{Uᶜ} + Σ_{u ∈ U, w ∈ Uᶜ} ∫₀¹ D_{uw}(t) dt`. If `Z(∅) = 1` and every nonempty
+`T ⊆ S` has a point `v₀` with `Z(T) = Σ_{X ∋ v₀} A(X) · Z(T ∖ X)`, then `Z(S)` is the sum over
+the partitions of `S` of the products of `A` over the parts; and with `A({b}) = Z_b > 0`,
+
+    Z(S) / Π_{b ∈ S} Z_b  =  Σ over families of pairwise disjoint X ⊆ S with |X| ≥ 2 of  Π_X ( A(X) / Π_{b ∈ X} Z_b ) .
+
+(iii) If for every point `b` the sum over the sets `X ∋ b` with `|X| ≥ 2` of `|K(X)| · e^{a|X|}`
+is at most `a`, then at every depth the majorant of the cluster expansion at a set `X₀` is at
+most `|K(X₀)| · e^{a|X₀|}`. And `Σ_{m=2}^{M} C_tree (η S)^{m−1} e^{a m} ≤ a` whenever
+`η S e^{a} ≤ 1/2` and `2 C_tree (η S) e^{2a} ≤ a`. Neither bound holds a factor of the number
+of points.
+(iv) The full box of the side `L_c` covers the half box twice: a set of sites of the half box
+has two lifts, they are disjoint, and the lift is injective. For every compact connected simple
+Lie group and every `δ > 0` there is `C_peierls > 0` such that, for every side `L_c`, every
+`β ≥ 1` with `8 L_c⁴ C_peierls e^{−(δ/2)β} ≤ 1/2`, and every family of local matrices `K` on a
+finite set of `g` colours whose cyclic matrices at the lengths `L_c` and `2 L_c` are symmetric
+with eigenvalues at most `q < 1` in absolute value: IF the logarithm of the small-field coarse
+integral of the half box and of the full box is, each, minus half the logarithm of the
+determinant of `c · (1 − K_cyc)` plus a sum over short clusters plus a sum over wrapping
+clusters, where a lifted short cluster has the value of the cluster it lifts and the wrapping
+clusters through each site sum to at most `C_rem e^{−κ L_c}` in absolute value, THEN twice the
+sum over the short clusters of the half box equals the sum over the short clusters of the full
+box, the wrapping sums are at most `8 L_c⁴ C_rem e^{−κ L_c}` and `16 L_c⁴ C_rem e^{−κ L_c}`, and
+
+    swapDefect4D(β, 2 L_c)  ≤  2 g · q^{L_c} / (1 − q) + 32 L_c⁴ C_rem e^{−κ L_c} + 32 L_c⁴ C_peierls e^{−(δ/2) β} .
+
+With `κ = 0` the sum of a constant over the sites of the full box exceeds every bound at some
+side (`bkar_massless_zero_decay_volume_divergence_foil`): the decay of the wrapping clusters is
+what the bound uses.
+
+**Proven** (`kpTailCutoffLogVol`, `kpTruncatedPatchPotential`,
+`kpTruncatedClusterSplit_uniform_patch_and_tail`, `kpCutoffZero_volume_collapse_foil`,
+`exp_sub_one_abs_le_two_mul_abs`, `umst4c_pureExponent_weakenedStepRecord_of_kpTail`,
+`umst4c_additive_wall_eliminated_by_truncated_patch`,
+`kpTruncatedPatch_mandatoryCover_exitTube_projection`, `kpTruncatedPatch_hotWilson_exclusion`,
+`kpTruncatedPatch_scoped_poincare_cold_bridge`, `l3Line_twoLoop_sweetSpot_step_closure_4D`,
+`tcpe_su2_and_su3_anchor_and_candor`). Let
+
+    K_*(M₀, A, ρ, ε) = max( 2, ⌈ log( 16 M₀⁴ A / (ε (1 − ρ)) + 1 ) / ( − log ρ ) ⌉ ) ,
+
+and for cluster weights `w_k` on patches let `Φ_K = Σ_{k=1}^{K} w_k`.
+(i) For `A ≥ 0`, `0 < ρ < 1`, `ε > 0`, `K_s ≥ K_*(M₀, A, ρ, ε)`, weights with
+`|w_k| ≤ A ρ^k` for `1 ≤ k ≤ K_s`, and tails with `|tail_x| ≤ Σ_{K_s < k ≤ K_max} A ρ^k` at
+every site of the half box and of the full box of the side `M₀`: `K_s ≥ 2`,
+`|Φ_{K_s}| ≤ A ρ / (1 − ρ)` at every patch, the sum of the tails over the sites of the half box
+is at most `ε` in absolute value, and over the sites of the full box at most `2 ε`. The bound
+of `Φ_{K_s}` holds no factor of the side. For comparison, `8 M₀⁴ · (A ρ) ≤ ε` forces
+`ρ ≤ ε / (8 A M₀⁴)`, while `16 M₀⁴ · A ρ^{K_* + 1} / (1 − ρ) ≤ ε` holds at every `0 < ρ < 1` and
+every side (`kpCutoffZero_volume_collapse_foil`).
+(ii) Let the theory of the two boxes be the Wilson theory at `β_bare ≥ 0` blocked along a list
+of positive sharpnesses, positive on both boxes, and let its densities at the side `M₀` be
+`z` and `z²` times the dressed weight at `(β_eff, c_rect)`, `|c_rect| ≤ C_rect`, of the patch
+action of `Φ_{K_s}` plus the sum of the tails, with continuous gauge-invariant weights under
+`|w_k| ≤ A ρ^k` and continuous tails under the bound of (i). If `K_s ≥ K_*(M₀, A, ρ, 1/2560)`,
+the record of the weakened step holds with the tails in the exponent:
+`WeakenedStepRecordAt G F K_s (A ρ / (1 − ρ)) C_rect (1/2560) 0 M₀ S β_eff`. If
+`K_s ≥ K_*(M₀, A, ρ, 1/10240)`, it holds with the tails as an additive term bounded in mean:
+`WeakenedStepRecordAt G F K_s (A ρ / (1 − ρ)) C_rect 0 (1/5120) M₀ S β_eff`. Both hold at every
+`0 < ρ < 1`.
+(iii) From a record of the second kind with `K_s ≥ 2` and `β_eff` in the exit window, there is
+a `CoupledL1SchurTheory` with that theory of the two boxes inside
+`MandatoryCoverWrappingExitTube G K_s (max |β_floor| |β_target|) C_rect (A ρ / (1 − ρ))`; and
+there is `β_hot` such that the Wilson theory at every bare coupling above `β_hot` has no record
+of the second kind at any coupling of the exit window.
+(iv) For positive `Z_dh`, `Z_df` and `Z_Sh = Z_dh + E_h`, `Z_Sf = Z_df + E_f` with
+`|E_h| ≤ η Z_dh`, `|E_f| ≤ 2 η Z_df`, `0 ≤ η ≤ 1/5120`: if `2 log Z_dh − log Z_df ≤ δ`, then
+`Z_Sh > 0`, `Z_Sf > 0` and `2 log Z_Sh − log Z_Sf ≤ δ + 8 η`.
+(v) For `c₁ > 0`, `β ≥ 1`, `|R₃| ≤ c₁ / 4`, and `|c₂| ≤ c₁ / 40` or `c₂ ≥ 0`:
+`c₁ / 2 ≤ β − (β − c₁ − c₂ / β + R₃)`. At `M₀ = 2`, `A = 1`, `ρ = 1/2`, `ε = 1/10240` the cut
+`K_*` is at least `2`, the tail bound of (i) holds, and the exclusion of (iii) holds for
+`SUNGroup 3` and `SUNGroup 2` (`tcpe_su2_and_su3_anchor_and_candor`).
+
+**Proven** (`involutionEvenOdd_symm_and_add`, `evenOdd_logCosh_symmetrization`,
+`evenOdd_logCosh_jensen_le`, `real_log_cosh_nonneg_and_le_half_sq`,
+`real_log_cosh_ge_half_sq_sub_twelfth_pow4`, `evenOdd_logCosh_twoLoop_cumulant_bound`,
+`evenOdd_logCosh_twoLoop_beta_expansion`,
+`isProbabilityMeasure_and_negPreserving_gaussianDomainMeasure`,
+`gaussian_oneLoop_and_nonGaussian_effAction_upper_bound`, `measurePreserving_linkInv4D`,
+`all_sun_haar_evenOdd_logCosh_jensen_weld`). Let `ι` be a map with `ι(ι(x)) = x`, and for a real
+function `R` let `R_e(x) = (R(x) + R(ι x)) / 2` and `R_o(x) = (R(x) − R(ι x)) / 2`
+(`involutionEvenPart`, `involutionOddPart`); then `R_e ∘ ι = R_e`, `R_o ∘ ι = −R_o` and
+`R = R_e + R_o`.
+(i) If `ι` keeps the measure `μ` and `exp(−R)` is integrable,
+
+    ∫ exp(−R) dμ  =  ∫ exp( −R_e + log cosh R_o ) dμ .
+
+For a probability measure `μ` kept by `ι`, with `exp(−R)`, `R_e` and `log cosh R_o` integrable,
+`∫ exp(−R) dμ > 0` and
+
+    − log ∫ exp(−R) dμ  ≤  ∫ R_e dμ − ∫ log cosh R_o dμ  ≤  ∫ R_e dμ .
+
+(ii) For every real `t`: `0 ≤ log cosh t ≤ t² / 2`, with `log cosh t = 0` exactly at `t = 0`;
+`t² / 2 − t⁴ / 12 ≤ log cosh t`; and `|t| − log 2 ≤ log cosh t`. So, with `R_o` measurable and
+`R_o²`, `R_o⁴` integrable, `log cosh R_o` is integrable and
+
+    − log ∫ exp(−R) dμ  ≤  ∫ R_e dμ − ½ ∫ R_o² dμ + (1/12) ∫ R_o⁴ dμ ;
+
+and for `β > 0` and `R = β^{−1/2} C₃ + β^{−1} C₄ + R_hi` with `C₃ ∘ ι = −C₃`, `C₄ ∘ ι = C₄`,
+`R_hi ∘ ι = R_hi`,
+
+    − log ∫ exp(−R) dμ  ≤  β^{−1} ( ∫ C₄ dμ − ½ ∫ C₃² dμ ) + (12 β²)^{−1} ∫ C₃⁴ dμ + ∫ R_hi dμ .
+
+(iii) For a symmetric real matrix `H` whose form is at least `c ‖v‖²`, `c > 0`, and a
+measurable set `S` of vectors with `−v ∈ S` for every `v ∈ S` and positive Gaussian mass
+`Z_S(H) = ∫_S exp(−½ vᵀ H v) dv` (`gaussianDomainZ`): the measure on `S` of density
+`Z_S(H)⁻¹ exp(−½ vᵀ H v)` (`gaussianDomainMeasure`) is a probability measure kept by `v ↦ −v`,
+and the Gaussian mass of the whole space and of every cube of positive radius is positive. For
+two such matrices `H₀`, `H₁` and a function `R` with the integrability of (i) for the measure
+`γ` of `H₁` on `S`: `− log ( Z(H₁) / Z(H₀) ) = ½ ( log det H₁ − log det H₀ )`, and
+
+    − log ( ∫_S exp(−½ φᵀ H₁ φ − R(φ)) dφ / Z(H₀) )
+        ≤  ½ ( log det H₁ − log det H₀ ) − log ( Z_S(H₁) / Z(H₁) ) + ∫ R_e dγ − ∫ log cosh R_o dγ .
+
+(iv) The inversion of every link variable, `(ι U)(e) = U(e)⁻¹` (`linkInv4D`), is an involution
+that keeps the product Haar measure of a compact group on a box
+(`measurePreserving_linkInv4D`). For `SUNGroup n`, `n ≥ 2`, `β > 0`, and continuous `C₃` (odd
+under the inversion), `C₄` and `R_hi` (even), the two bounds of (i) and (ii) hold for the product
+Haar measure (`all_sun_haar_evenOdd_logCosh_jensen_weld`).
+
+**Proven** (`quadFormMat_add_smul`, `abs_quadFormMat_le`, `integrable_exp_neg_mul_sum_sq`,
+`hasDerivAt_integral_gaussWeight_line`, `coercive_line_nhds`, `integral_gaussWeight_line_ftc`,
+`quadFormMat_eq_two_mul_cross_sum`, `integral_gaussWeight_line_ftc_cross`,
+`quadFormMat_eq_add_of_block`, `integral_gaussWeight_of_block`,
+`gaussWeight_first_peeling_step`). The derivative that (ii) of the first block takes as a
+hypothesis, and the identity it concludes, are theorems for the integrals of this section. Let
+`H` and `Δ` be real matrices on a finite set of indices, write `q_A(v) = vᵀ A v`, and let `G` be
+a bounded measurable function of `v`.
+(i) `q_{H + tΔ} = q_H + t · q_Δ`, and `|q_Δ(v)| ≤ ( Σ_{i,j} |Δ_ij| ) · ‖v‖²`. If
+`c ‖v‖² ≤ q_{H + tΔ}(v)` for the `t` of a ball around `t₀`, with `c > 0`, then
+`v ↦ G(v) · (−½ q_Δ(v)) · exp(−½ q_{H + t₀Δ}(v))` is integrable, and it is the derivative at
+`t₀`:
+
+    d/dt ∫ G(v) exp(−½ q_{H + tΔ}(v)) dv  =  ∫ G(v) · (−½ q_Δ(v)) · exp(−½ q_{H + t₀Δ}(v)) dv     at t = t₀ .
+
+(ii) If `c ‖v‖² ≤ q_H(v)` and `c ‖v‖² ≤ q_{H + Δ}(v)`, then `(c/2) ‖v‖² ≤ q_{H + tΔ}(v)` for
+every `t` within `c / (2 (M + 1))` of a point of `[0, 1]`, `M = Σ_{i,j} |Δ_ij|`; and for `c > 0`
+
+    ∫ G exp(−½ q_{H + Δ}) dv  =  ∫ G exp(−½ q_H) dv + ∫₀¹ ∫ G(v) · (−½ q_Δ(v)) · exp(−½ q_{H + tΔ}(v)) dv dt .
+
+(iii) If `Δ` is symmetric and its nonzero entries join a set `U` of indices to a disjoint set
+`Uᶜ`, then `q_Δ(v) = 2 Σ_{u ∈ U, w ∈ Uᶜ} v_u Δ_uw v_w`, and the last term of (ii) is
+
+    − ∫₀¹ ∫ G(v) · ( Σ_{u ∈ U, w ∈ Uᶜ} v_u Δ_uw v_w ) · exp(−½ q_{H + tΔ}(v)) dv dt .
+
+(iv) If `H` has no entry between `U` and its complement, then `q_H(v)` is the sum of the forms
+of the two diagonal blocks of `H` at the restrictions of `v` to `U` and to the complement; and
+for any function `G₁` of the coordinates of `U` and any function `G₂` of the other coordinates,
+
+    ∫ G₁ G₂ exp(−½ q_H) dv  =  ( ∫ G₁ exp(−½ q_{H_U}) ) · ( ∫ G₂ exp(−½ q_{H_{Uᶜ}}) )  =  Z_U · Z_{Uᶜ} .
+
+(v) So for such an `H`, a symmetric `Δ` with every nonzero entry between `U` and its
+complement, the two lower bounds of (ii) with `c > 0`, and a bounded measurable product
+`G₁ G₂`:
+
+    ∫ G₁ G₂ exp(−½ q_{H + Δ}) dv  =  Z_U · Z_{Uᶜ} − ∫₀¹ ∫ G₁ G₂ · ( Σ_{u ∈ U, w ∈ Uᶜ} v_u Δ_uw v_w ) · exp(−½ q_{H + tΔ}) dv dt
+
+(`gaussWeight_first_peeling_step`). Switching on the couplings between `U` and its complement
+adds, to the product of the two uncoupled integrals, one term for each coupled pair. The line
+runs in the form `H` and not in its inverse, so the derivative is taken under the integral and
+no integration by parts enters.
+
+**Proven** (`one_add_pow_mul_exp_neg_le`, `polyBound_mul_form_pow`,
+`integrable_gaussWeight_of_polyBound`, `abs_integral_gaussWeight_le_of_polyBound`,
+`continuous_integral_gaussWeight_path`, `hasDerivAt_integral_gaussWeight_line_poly`,
+`hasDerivAt_integral_gaussWeight_line_pow`, `integral_gaussWeight_line_ftc_poly`,
+`integral_gaussWeight_line_ftc_cross_poly`, `gaussWeight_first_peeling_step_poly`). In (v) the
+term of the coupled pairs has the integrand `G₁ G₂ · ( Σ v_u Δ_uw v_w )`, which grows like
+`‖v‖²` when `G₁ G₂` is bounded. The statements of the preceding block hold for every measurable
+`G` of polynomial growth, `|G(v)| ≤ B (1 + ‖v‖²)^k`, so the step applies to its own term of the
+coupled pairs.
+(i) For `c > 0`, `s ≥ 0` and every `n`,
+
+    (1 + s)ⁿ · exp(−(c/2) s)  ≤  n! · (4/c)ⁿ · e^{c/4} · exp(−(c/4) s) .
+
+If `c ‖v‖² ≤ q_K(v)` with `c > 0`, then `G · exp(−½ q_K)` is integrable, and
+
+    | ∫ G exp(−½ q_K) dv |  ≤  B · k! (4/c)^k e^{c/4} · ∫ exp(−(c/4) ‖v‖²) dv .
+
+Along a continuous family `x ↦ K(x)` of matrices, `x` in a first countable space, whose forms
+have one lower bound `c ‖v‖²`, `c > 0`, the integral `∫ G exp(−½ q_{K(x)}) dv` is continuous in
+`x`.
+(ii) With `M = Σ_{i,j} |Δ_ij|`, for every `j`,
+`|G(v) · (−½ q_Δ(v))^j| ≤ B (M/2)^j (1 + ‖v‖²)^{k+j}`. If `c ‖v‖² ≤ q_{H + tΔ}(v)` for the `t` of
+a ball around `t₀`, with `c > 0`, then for every `j`
+
+    d/dt ∫ G · (−½ q_Δ)^j · exp(−½ q_{H + tΔ}) dv  =  ∫ G · (−½ q_Δ)^{j+1} · exp(−½ q_{H + t₀Δ}) dv     at t = t₀ .
+
+The integral has derivatives of every order along the line, each one the integral with the next
+power of `−½ q_Δ`.
+(iii) The identities (ii), (iii) and (v) of the preceding block hold for such a `G`, and for a
+measurable product `G₁ G₂` of polynomial growth. The integrand
+`G₁ G₂ · ( Σ_{u ∈ U, w ∈ Uᶜ} v_u Δ_uw v_w )` of the term of the coupled pairs is measurable and
+at most `B (M/2) (1 + ‖v‖²)^{k+1}` in absolute value.
+
+**Proven** (`quadFormMat_scaleCross`, `coercive_scaleCross`, `coercive_pinchId`,
+`act_bound_and_continuous`, `peeling_identity`, `partFn_peel_at`, `polymerAct_singleton`,
+`partFn_cluster_expansion`). The step is carried to every depth, and what it gives is the
+hypothesis of the cluster identity (ii) of the first block of this part. Let a map `blk` send
+every coordinate to its block, the blocks forming a finite ordered set. Give every block `b` a
+measurable function `g_b` of polynomial growth of the coordinates of `b` (`BlockFactors`). Let
+`H` be a symmetric matrix with `c ‖v‖² ≤ q_H(v)`, `0 < c ≤ 1`, and entries of absolute value at
+most `Λ`, `Λ ≥ 1` (`Adm`). For a set `T` of blocks let `H_T` be `H` on the coordinates of `T`
+and the identity on the others (`pinchId`), and put
+
+    Z(T)  =  ∫ ( Π_{b ∈ T} g_b(v) ) · exp(−½ q_{H_T}(v)) dv  /  ∫ exp(−½ ‖v‖²) dv        (`partFn`),
+
+so that `Z(∅) = 1`.
+(i) *The scale of the entries between a set and its complement.* For a set `U` of coordinates
+and a number `t`, let `K^{U,t}` keep the entries of `K` between two coordinates on one side of
+`U` and multiply by `t` the entries between the two sides (`scaleCross`). Then
+
+    q_{K^{U,t}}  =  (1 − t) · q_{K^{U,0}} + t · q_K ,
+
+and `q_{K^{U,0}}(v)` is `q_K` at `v` with its coordinates outside `U` set to zero plus `q_K` at
+`v` with its coordinates in `U` set to zero. So for `0 ≤ t ≤ 1` a lower bound `c ‖v‖²` of `q_K`
+is a lower bound of `q_{K^{U,t}}`, and for `c ≤ 1` it is a lower bound of the form of the matrix
+that is `K` on `U` and the identity outside. The lower bound is kept along the whole expansion
+by convexity of the form in `t`.
+(ii) *The activity.* `act(n, X, F, K, Y)` is defined by recursion on `n`. For `n = 0` or
+`Y = ∅` it is `∫ F exp(−½ q_{K_X}) dv / ∫ exp(−½ ‖v‖²) dv` (`stopVal`). Otherwise it is
+
+    Σ_{b ∈ Y} Σ_{u} Σ_{w} ( −K_uw ) · ∫₀¹ act( n − 1, X ∪ {b}, F · v_u v_w · g_b, K^{X,t}, Y ∖ {b} ) dt ,
+
+`u` running over the coordinates of the blocks of the cluster `X`, `w` over the coordinates of
+the block `b`, and `K^{X,t}` the matrix of (i) for the coordinates of `X`. Each link from the
+cluster to a new block contributes the entry `−K_uw`, the factor `v_u v_w g_b` under the
+integral, and an integral over the scale of the entries between the cluster and the rest. For
+every `n`, `X`, `Y` and every measurable `F` of polynomial growth, the activity is bounded on
+the matrices `K` with the bounds of `Adm`, and continuous along every continuous path
+`t ↦ K(t)` of them; the integrals over `t` are integrals of continuous functions.
+(iii) *The identity at every depth.* Let `X` and `R` be disjoint sets of blocks, `R` of at most
+`n` blocks, `F` a measurable function of polynomial growth of the coordinates of `X`, and `K` a
+matrix with the bounds of `Adm` that equals `H_R` at every pair of coordinates outside `X` and
+has no entry between a coordinate of `X` and a coordinate outside `X ∪ R`. Then
+
+    ∫ F · ( Π_{b ∈ R} g_b ) · exp(−½ q_K) dv  /  ∫ exp(−½ ‖v‖²) dv  =  Σ_{Y ⊆ R} act(n, X, F, K, Y) · Z(R ∖ Y) .
+
+(iv) *The partition function from its least block.* The activity of a cluster `X`
+(`polymerAct`) is `act` at the least block `v₀` of `X`, with `F = g_{v₀}`, the matrix `H_X`,
+`Y = X ∖ {v₀}`, and `n` the number of all blocks. For a set `T` of blocks with least block `v₀`,
+
+    Z(T)  =  Σ_{X ⊆ T, v₀ ∈ X} polymerAct(X) · Z(T ∖ X) ,
+
+and `polymerAct({b}) = Z({b})`.
+(v) *The cluster expansion.* For every set `S` of blocks with `Z({b}) > 0` for each `b` of `S`,
+
+    Z(S)  =  Σ over the partitions P of S of  Π_{X ∈ P} polymerAct(X) ,
+
+    Z(S) / Π_{b ∈ S} Z({b})  =  Σ over families of pairwise disjoint X ⊆ S with |X| ≥ 2 of  Π_X ( polymerAct(X) / Π_{b ∈ X} Z({b}) ) .
+
+These are the two conclusions of the cluster identity of the first block, whose hypotheses are
+`Z(∅) = 1`, the identity (iv), the value at one block, and the positivity. For the Gaussian
+integrals of this section the activities are the iterated integrals of (ii), and the expansion
+holds under the bounds on `H`, the growth of the `g_b`, and `Z({b}) > 0`.
+
+**Proven** (`abs_stopVal_le_of_blockDom`, `blockDom_pairFactor`, `superR_insert_link`,
+`sum_mul_linkInt`, `scaleCross_bounds`, `sum_abs_act_succ_le`, `sum_pow_card_mul_abs_act_le`,
+`sum_pow_card_mul_abs_act_le_superR`, `sum_pow_card_mul_abs_act_root_le`,
+`sum_pow_card_mul_abs_polymerAct_le`). The activities are bounded, summed over all the clusters
+grown from one cluster, by a quantity that holds no count of the blocks. For a block `a` write
+`‖v_a‖²` for the sum of the squares of the coordinates of `a` (`bsq`) and `d_a` for the number
+of those coordinates. Let the factors satisfy `|g_b(v)| ≤ B_b (1 + ‖v_b‖²)^{k_b}`, and put
+
+    C_a(n)  =  n! · (4/c)ⁿ · e^{c/4} · (2/c)^{d_a/2}        (`blockC`),        C_a(n + 1)  =  (4/c)(n + 1) · C_a(n) .
+
+(i) *The value at which the expansion stops.* If `|F(v)| ≤ β Π_{a ∈ X} (1 + ‖v_a‖²)^{m_a}`
+(`BlockDom`) and `K` has the bounds of `Adm`, then
+
+    | ∫ F exp(−½ q_{K_X}) dv  /  ∫ exp(−½ ‖v‖²) dv |  ≤  β · Π_{a ∈ X} C_a(m_a) .
+
+The form of `K_X` is at least `c` times the square norm of the coordinates of `X` plus the
+square norm of the others. On each block of `X`, half of the decay pays for the power, by
+`(1 + s)ⁿ e^{−(c/2)s} ≤ n! (4/c)ⁿ e^{c/4} e^{−(c/4)s}`. What is left is a product of functions
+of the single coordinates, with the rate `c/4` on `X` and `1/2` outside, and its integral
+divided by the normalisation is `(2/c)^{1/2}` to the number of the coordinates of `X`
+(`integral_exp_neg_diag`, `gauss_ratio_eq`).
+(ii) *A link.* If `F` is bounded on `X` with the exponents `m` and the constant `β`, then the
+factor `F · v_u v_w · g_b` of a link from a coordinate `u` of the block `a` of `X` to a
+coordinate `w` of a new block `b` is bounded on `X ∪ {b}` with the constant `β B_b`, the
+exponent `m_a + 1` at `a`, the exponent `k_b + 1` at `b` and the exponents `m` at the other
+blocks, since `|v_u| ≤ 1 + ‖v_a‖²` and `|v_w| ≤ 1 + ‖v_b‖²`.
+(iii) *The bound of a cluster.* For `0 < μ < 1`, scales `0 ≤ τ_a ≤ 1` and exponents `m` put
+
+    R(X, m, τ)  =  Π_{a ∈ X} C_a(m_a) · (1 − μ τ_a)^{−(m_a + 1)}        (`superR`),
+
+so that `R(X, m, 0) = Π_{a ∈ X} C_a(m_a)`. After a link that leaves the block `a` at the scale
+`t`, with the scale `1` at the new block `b`,
+
+    R(X ∪ {b}, m′, τ′)  =  C_b(k_b + 1) (1 − μ)^{−(k_b + 2)} · (4/c)(m_a + 1)(1 − μ t τ_a)^{−1} · R(X, m, tτ) ,
+
+and `d/dt R(X, m, tτ) = R(X, m, tτ) · Σ_{a ∈ X} (m_a + 1) μ τ_a (1 − μ t τ_a)^{−1}`. So
+
+    Σ_{a ∈ X} μ τ_a · ∫₀¹ (m_a + 1)(1 − μ t τ_a)^{−1} R(X, m, tτ) dt  =  R(X, m, τ) − R(X, m, 0) .
+
+The sum over the block that a link leaves, which grows with the cluster, is the derivative of
+the bound in the scale, and the integral over the scale in the definition of the activity
+turns it into a difference.
+(iv) *The sum over the clusters grown from one cluster.* Let `J` be a matrix with nonnegative
+entries and, with `b(w)` the block of the coordinate `w`, let for every block `a`
+
+    Σ_{u in a} Σ_w J_uw · B_{b(w)} · C_{b(w)}(k_{b(w)} + 1) · (1 − μ)^{−(k_{b(w)} + 2)}  ≤  D        (`linkWt`).
+
+Let `x ≥ 0` with `x (4/c) D ≤ μ`. Let `X` be a cluster, `W` a set of at most `n` blocks
+disjoint from `X`, `F` measurable, of polynomial growth and bounded on `X` with the exponents
+`m` and the constant `β`, and `K` a matrix with the bounds of `Adm` such that
+`|K_uw| ≤ τ_{b(u)} J_uw` for `u` in `X` and `w` outside `X`, and `|K_uw| ≤ J_uw` for `u`, `w`
+in two different blocks outside `X`. Then
+
+    Σ_{Y ⊆ W} x^{|Y|} · | act(n, X, F, K, Y) |
+        ≤  | stopVal(X, F, K) | + β · ( x (4/c) D / μ ) · ( R(X, m, τ) − R(X, m, 0) )  ≤  β · R(X, m, τ) .
+
+The proof is by induction on `n`. The recursion of the activity, summed over `Y`, gives the
+value at which the expansion stops plus, for each link `(b, u, w)`, `|K_uw| · x` times the
+integral over the scale of the same sum for the cluster `X ∪ {b}`, the set `W ∖ {b}` and the
+matrix `K^{X,t}` (`sum_abs_act_succ_le`). The two bounds on the entries hold for `K^{X,t}` and
+the cluster `X ∪ {b}` with the scales `tτ` on `X` and `1` at `b` (`scaleCross_bounds`). The
+induction hypothesis with (i), (ii) and the first formula of (iii) bounds the integrand; the
+row sums bound the sum over `b` and `w`; and the sum over the block of `u` is the last formula
+of (iii).
+(v) *The clusters grown from one block.* For a matrix `H` with the bounds of `Adm` take
+`J_uw = |H_uw|` for `u`, `w` in different blocks and `J_uw = 0` otherwise (`offBlock`). Then
+for a block `b₀` and a set `W` of at most `n` blocks without `b₀`
+
+    Σ_{Y ⊆ W} x^{|Y|} · | act(n, {b₀}, g_{b₀}, H, Y) |
+        ≤  | Z({b₀}) | + B_{b₀} · ( x (4/c) D / μ ) · C_{b₀}(k_{b₀}) · ( (1 − μ)^{−(k_{b₀} + 1)} − 1 ) ,
+
+and for a set `W` of blocks greater than `b₀` the same bound holds for
+`Σ_{Y ⊆ W} x^{|Y|} |polymerAct({b₀} ∪ Y)|`. The right side does not depend on `W` or on the
+number of the blocks; the couplings between the blocks enter it through `D`.
+
+**Proven** (`eq_of_sum_bkarPartitions_eq`, `partFn_peel_root`, `polymerAct_eq_rootAct`,
+`sum_nonempty_pow_card_mul_abs_act_root_le`, `pinned_sum_kpAct_le`, `kpMajorant_kpAct_le`). The
+activity of a cluster is the same from whichever of its blocks it is grown, and the sum of the
+activities of the clusters through one block satisfies the hypothesis of the criterion (iii) of
+the first block of this part.
+(i) *Uniqueness.* Let `A`, `A′` be two functions of the sets of blocks such that, for every
+subset `T` of `S`, the sums over the partitions `P` of `T` of `Π_{X ∈ P} A(X)` and of
+`Π_{X ∈ P} A′(X)` agree. Then `A = A′` on every nonempty subset of `S`: the partition of `T`
+into one part gives `A(T)`, and the parts of every other partition are proper subsets of `T`.
+(ii) *The partition function from any of its blocks.* For a set `T` of blocks and any block
+`r` of `T`, with `n` the number of all blocks,
+
+    Z(T)  =  Σ_{X ⊆ T, r ∈ X} A_r(X) · Z(T ∖ X) ,        A_r(X)  =  act(n, {r}, g_r, H, X ∖ {r})        (`rootAct`),
+
+by the identity at every depth (`peeling_identity`) at the cluster `{r}`.
+(iii) *The block from which a cluster is grown.* If `Z({b}) > 0` for the blocks `b` of `X`,
+then `polymerAct(X) = A_r(X)` for every block `r` of `X`. The function that is `A_r` on the
+sets that hold `r` and `polymerAct` on the others satisfies the hypotheses of the cluster
+identity, by (ii) at the sets that hold `r` and by the identity at the least block at the
+others; so its sums over the partitions are the partition functions, as are those of
+`polymerAct`, and (i) applies.
+(iv) *The sum through one block.* Put `K(X) = polymerAct(X) / Π_{b ∈ X} Z({b})` (`kpAct`). Let
+`z > 0` with `Z({b}) ≥ z` for every block `b`, let `a` be a real number, let the row sums of
+(iv) of the preceding block for `J = offBlock` be at most `D`, and let
+`(e^a / z)(4/c) D ≤ μ < 1`. Then for every block `b`
+
+    Σ_{X ∋ b, |X| ≥ 2} | K(X) | · e^{a |X|}
+        ≤  (e^a / z) · B_b · ( (e^a / z)(4/c) D / μ ) · C_b(k_b) · ( (1 − μ)^{−(k_b + 1)} − 1 ) .
+
+By (iii) every cluster through `b` is grown from `b`; `Π_{b′ ∈ X} Z({b′}) ≥ z^{|X|}`; and (v)
+of the preceding block applies with `x = e^a / z` and `W` the set of all blocks but `b`.
+(v) *The majorant.* If moreover `a ≥ 0` and the right side of (iv) is at most `a` for every
+block `b`, then at every depth `k` and every cluster `X₀` the majorant of the criterion (iii)
+of the first block of this part, for the weights `K`, is at most `|K(X₀)| · e^{a |X₀|}`
+(`kpMajorant_kpAct_le`). The hypothesis of that criterion holds for the activities of the
+Gaussian weight whenever the row sums `D` of the couplings between the blocks satisfy the two
+inequalities, and neither inequality involves the number of the blocks. Together,
+`partFn_cluster_expansion`, `pinned_sum_kpAct_le`, `kpMajorant_kpAct_le`, and
+`bkar_pinned_kp_depth_bound_volume_independent` close the volume-free cluster-expansion chain
+from any Gaussian block weight whose off-block coupling row sum `D` (`linkWt` at `J = offBlock`)
+and single-block floor `Z({b}) ≥ z` satisfy `(e^a / z)(4/c) D ≤ μ < 1` and the bound of (iv) at
+most `a`; feeding the curved-saddle Wilson block step of 5.13(l) into this cluster expansion
+therefore reduces directly to verifying those off-block row-sum bounds for the curved block
+Hessian `H` together with `Z({b}) ≥ z`.
+
+**Proven** (`ratio_bounds_of_pinned_sum`, `exp_bounds_of_pinned_sum`,
+`partFn_eq_single_mul_add_sum`, `partRatio_rec`, `partRatio_bounds`,
+`partFn_pos_and_exp_bounds`, `partFn_one_block_bounds`). Under the two inequalities of (iv) and
+(v) of the preceding block the partition function of every set of blocks is positive and lies
+within a factor `e^{±a}` for each block of the product of the partition functions of the single
+blocks.
+(i) *A recursion with a pinned sum.* Let `ζ`, `K` be real functions of the sets of blocks of a
+finite type and `a ≥ 0`, with `ζ(∅) = 1`, with
+
+    ζ(T)  =  ζ(T ∖ {b}) + Σ_{X ⊆ T, b ∈ X, |X| ≥ 2} K(X) · ζ(T ∖ X)        for every block b of every T ,
+
+and with `Σ_{X ∋ b, |X| ≥ 2} |K(X)| e^{a |X|} ≤ a` for every block `b`. Then for every `T`
+
+    ζ(T) > 0 ,      e^{−a} ζ(T ∖ {b})  ≤  ζ(T)  ≤  e^{a} ζ(T ∖ {b})   (b ∈ T) ,      e^{−a |T|}  ≤  ζ(T)  ≤  e^{a |T|} .
+
+The proof is an induction on the number of the blocks of `T`. The lower bounds for the sets of
+at most `n` blocks give `ζ(U ∖ Y) ≤ e^{a |Y|} ζ(U)` for `Y ⊆ U` and `|U| ≤ n`, one block of `Y`
+at a time. With `U = T ∖ {b}` and `Y = X ∖ {b}`, each term of the sum is at most
+`e^{−a} ζ(T ∖ {b}) · |K(X)| e^{a |X|}` in absolute value, so the sum is at most
+`a e^{−a} ζ(T ∖ {b})`; and `a e^{−a} ≤ 1 − e^{−a}`, `1 + a e^{−a} ≤ e^{a}`.
+(ii) *The recursion of the partition functions.* If `Z({b}) > 0` for every block, then for
+every block `b` of `T`
+
+    Z(T)  =  Z({b}) · Z(T ∖ {b}) + Σ_{X ⊆ T, b ∈ X, |X| ≥ 2} polymerAct(X) · Z(T ∖ X) ,
+
+by (ii) and (iii) of the preceding block with the term of the cluster `{b}` set apart. So
+`ζ(T) = Z(T) / Π_{b ∈ T} Z({b})` (`partRatio`) and `K = kpAct` satisfy the recursion of (i).
+(iii) *The bounds.* With the hypotheses of (iv) and (v) of the preceding block, for every set
+`T` of blocks and every block `b` of `T`,
+
+    Z(T) > 0 ,        e^{−a |T|} Π_{b′ ∈ T} Z({b′})  ≤  Z(T)  ≤  e^{a |T|} Π_{b′ ∈ T} Z({b′}) ,
+    e^{−a} Z({b}) Z(T ∖ {b})  ≤  Z(T)  ≤  e^{a} Z({b}) Z(T ∖ {b}) .
+
+The logarithm of the partition function of the coupled blocks differs from the sum of the
+logarithms of the partition functions of the single blocks by at most `a` for each block, for
+every number of blocks.
+
+**Proven** (`sum_mob_powerset`, `mob_eq_of_sum_powerset`, `mob_congr`, `mob_restrict`, `mob_mul`,
+`mob_eq_zero_of_additive_split`, `mob_image`, `Dom.abs_le`, `Dom.sum`, `Dom.mul`, `Dom.smul`,
+`Dom.of_hasSum`, `Dom.inv_one_add`, `Dom.log_one_add`). The coefficients of a function of the
+finite sets of blocks, and the relation by which the coefficients of one function bound those
+of another.
+(i) *The coefficients.* For a real function `F` of the finite sets of blocks put
+
+    F̂(X)  =  Σ_{Y ⊆ X} (−1)^{|X ∖ Y|} F(Y)        (`mob`).
+
+Then `F(S) = Σ_{X ⊆ S} F̂(X)` for every `S`, and `F̂` is the only function with this property.
+`F̂(X)` is a function of the values of `F` on the subsets of `X`; the coefficients of
+`S ↦ F(S ∩ A)` are those of `F` at the subsets of `A` and zero at the other sets; and
+
+    (F · G)^(W)  =  Σ_{X ∪ Y = W} F̂(X) · Ĝ(Y) .
+
+If `X` is the union of two nonempty disjoint sets `X₁`, `X₂` and `F(Y) = F(Y ∩ X₁) + F(Y ∩ X₂)`
+on the subsets of `X`, then `F̂(X) = 0`. If `f` is an injective map of the blocks and
+`F′(f(Y)) = F(Y)` on the subsets of `X`, then the coefficient of `F′` at `f(X)` is `F̂(X)`.
+(ii) *Domination.* For `λ ≥ 1` write `G ≪ F` when `|Ĝ(X)| λ^{|X|} ≤ F̂(X)` at every `X` (`Dom`).
+Then `|G(S)| ≤ F(S)` at every set, and the relation passes to sums, to products, to powers, and
+to multiples `c G ≪ d F` with `|c| ≤ d`; for the product, `λ^{|X ∪ Y|} ≤ λ^{|X|} λ^{|Y|}`.
+(iii) *Power series.* If `v ≪ u`, `|c_n| ≤ d_n`, and the series `Σ_n c_n v(S)^{e_n}`,
+`Σ_n d_n u(S)^{e_n}` converge at every set `S` to `P(S)`, `Q(S)`, then `P ≪ Q`: a coefficient is
+a finite combination of values, so the bound of the partial sums passes to the limit. In
+particular, when `v ≪ u` and `u < 1` at every set,
+
+    1 / (1 + v)  ≪  1 / (1 − u) ,        log(1 + v)  ≪  −log(1 − u) .
+
+**Proven** (`PinnedRec.ratioFn_eq`, `quotFn_insert`, `quotFn_singleton`, `dom_single`,
+`dom_log_ratio`, `sum_conn_powerset`, `sum_conn_filter_mem`, `conn_image`,
+`conn_eq_zero_of_mul_split`, `abs_conn_mul_pow_le`, `sum_abs_conn_le`). The connected
+coefficients of the logarithm of a recursion with a pinned sum are bounded by those of a second
+recursion whose activities have the opposite sign.
+(i) *The connected coefficients.* Let `ζ`, `K` satisfy the recursion with the pinned sum of
+`ratio_bounds_of_pinned_sum` at an exponent `a` (`PinnedRec ζ K a`), and let `Φ` be the
+coefficients of `log ζ` (`conn`). Then
+
+    log ζ(S)  =  Σ_{X ⊆ S} Φ(X) ,        Σ_{X ⊆ S, b ∈ X} Φ(X)  =  log ζ(S) − log ζ(S ∖ {b}) .
+
+`Φ(X)` is a function of the values of `ζ` on the subsets of `X`. It is carried by an injective
+map of the blocks that carries those values, and `Φ(X) = 0` when `X` is the union of two
+nonempty disjoint sets `X₁`, `X₂` with `ζ > 0` and `ζ(Y) = ζ(Y ∩ X₁) ζ(Y ∩ X₂)` on the subsets
+of `X`.
+(ii) *The ratio as a function of the environment.* Put `q(Y, A, S) = ζ(S ∩ A) / ζ((S ∩ A) ∪ Y)`
+for `Y ⊆ S` and `q(Y, A, S) = 0` otherwise (`quotFn`). For `b ∉ A` and every `S`,
+
+    ζ((S ∩ A) ∪ {b}) / ζ(S ∩ A)  =  1 + Σ_{∅ ≠ Y ⊆ A} K(Y ∪ {b}) · q(Y, A ∖ Y, S) ,
+    q(Y ∪ {y}, A, S)  =  q({y}, A, S) · q(Y, A ∪ {y}, S) .
+
+(iii) *The second pair.* Let `ζ⁻`, `K⁻` satisfy the recursion with the pinned sum at an exponent
+`a⁻`, let `λ ≥ 1`, and let `|K(X)| λ^{|X| − 1} ≤ −K⁻(X)` for every `X`. Then for every `b ∉ A`,
+as functions of `S`,
+
+    q({b}, A, ·)  ≪  λ · q⁻({b}, A, ·) ,
+    1_{b ∈ S} · log( ζ((S ∩ A) ∪ {b}) / ζ(S ∩ A) )  ≪  λ · 1_{b ∈ S} · ( −log( ζ⁻((S ∩ A) ∪ {b}) / ζ⁻(S ∩ A) ) ) .
+
+The proof is an induction on the number of the blocks of `A`: the two displays of (ii) for both
+pairs, the domination of sums and products, and the two series of (iii) of the preceding
+statement, where `u = 1 − ζ⁻((S ∩ A) ∪ {b}) / ζ⁻(S ∩ A) < 1` because the ratios of `ζ⁻` are at
+least `e^{−a⁻}`.
+(iv) *The bound.* With `Φ⁻` the connected coefficients of `ζ⁻`: for every nonempty `X`, and for
+every block `b` of every set `S`,
+
+    |Φ(X)| λ^{|X|}  ≤  λ · ( −Φ⁻(X) ) ,        Σ_{X ⊆ S, b ∈ X} |Φ(X)| λ^{|X|}  ≤  λ a⁻ .
+
+The first follows from (iii) at `A` the set of all blocks but `b`, where the function on the
+left is `log ζ(S) − log ζ(S ∖ {b})` and its coefficient at a set `X` that holds `b` is `Φ(X)`.
+The second sums the first by the second display of (i) for `ζ⁻`, whose right side taken with
+the opposite sign, `log ζ⁻(S ∖ {b}) − log ζ⁻(S)`, is at most `a⁻`.
+
+**Proven** (`polymerZ_clique_removal`, `polymerZ_clustersIn_rec`, `hcZ_empty`, `hcZ_rec`,
+`eq_hcZ_of_rec`, `sum_abs_conn_mul_pow_le`, `sum_abs_conn_card_ge_le`,
+`partFn_connected_expansion`). The second pair exists for every choice of activities, and the
+connected expansion of the logarithm of the partition function of the coupled blocks follows,
+with the sums of its coefficients through one block bounded with no count of the blocks.
+(i) *The gas of clusters.* In the total `Ξ` of 3.8, a set `B` of pieces of `Λ` that exclude one
+another pairwise is taken out together:
+
+    Ξ(Λ)  =  Ξ(Λ ∖ B) + Σ_{γ ∈ B} z(γ) · Ξ( Λ without the pieces that γ excludes ) .
+
+Take for pieces the sets of at least two blocks, two of which exclude one another when they are
+equal or meet, so that the families that enter the total are the families of pairwise disjoint
+subsets of at least two blocks, and let `Ξ_K(T)` be the real part of the total of the pieces
+inside `T` with the real activities `K` (`hcZ`). The pieces through one block exclude one
+another pairwise, so `Ξ_K(∅) = 1` and `Ξ_K` satisfies the recursion at every block of every
+set; and every function `ζ` with `ζ(∅) = 1` and that recursion is `Ξ_K`.
+(ii) *The bound from the activities alone.* Let `ζ(∅) = 1`, let `ζ` satisfy the recursion with
+the activities `K` at every block, let `λ ≥ 1`, `a⁻ ≥ 0`, and
+
+    Σ_{X ∋ b, |X| ≥ 2} |K(X)| λ^{|X| − 1} e^{a⁻ |X|}  ≤  a⁻        for every block b.
+
+Then for every set `S`, every block `b` of `S` and every `n`,
+
+    Σ_{X ⊆ S, b ∈ X} |Φ(X)| λ^{|X|}  ≤  λ a⁻ ,        Σ_{X ⊆ S, b ∈ X, |X| ≥ n} |Φ(X)|  ≤  λ a⁻ / λⁿ .
+
+The second pair of (iii) of the preceding statement is `Ξ` with the activities
+`−|K(X)| λ^{|X| − 1}`.
+(iii) *The coupled blocks of the Gaussian weight.* Let the hypotheses of `pinned_sum_kpAct_le`
+hold at the exponent `a⁻ + log λ`, with `λ ≥ 1`, `a⁻ ≥ 0`, and let the right side of its display
+be at most `a⁻` for every block. Then for every set `T` of blocks
+
+    log Z(T)  =  Σ_{b ∈ T} log Z({b}) + Σ_{X ⊆ T} Φ(X) ,
+
+with `Φ` the connected coefficients of `Z(T) / Π_{b ∈ T} Z({b})` (`partRatio`), and the two
+bounds of (ii) hold for `Φ`.
+
+**Proven** (`sum_le_sum_through_blocks`, `sum_abs_card_ge_le`, `log_sub_two_mul_log_eq`,
+`abs_log_sub_two_mul_log_le`). The comparison of a system with its double, from the connected
+coefficients.
+(i) *The difference of the logarithms.* Let `ζ_h`, `ζ_f` be functions of the sets of blocks of
+two finite types, with connected coefficients `Φ_h`, `Φ_f`; let `π` map the blocks of the second
+type to those of the first; and let `G` be a family of sets of the second type with
+`Φ_f(Y) = Φ_h(π(Y))` for every `Y` of `G`. With `n(X)` the number of the sets of `G` whose image
+is `X`, and `V_h`, `V_f` the sets of all the blocks,
+
+    log ζ_f(V_f) − 2 log ζ_h(V_h)  =  Σ_{Y ∉ G} Φ_f(Y) + Σ_X ( n(X) − 2 ) · Φ_h(X) .
+
+(ii) *The bound.* Let `n₀ ≥ 1`. Let every set `X` of the first type have `Φ_h(X) = 0`, or
+`n(X) = 2`, or at least `n₀` blocks and `n(X) ≤ 2`; let every set `Y` outside `G` have
+`Φ_f(Y) = 0` or at least `n₀` blocks; and let the sums of `|Φ_h|` and of `|Φ_f|` over the sets of
+at least `n₀` blocks through one block be at most `ε_h` and `ε_f`. Then
+
+    | log ζ_f(V_f) − 2 log ζ_h(V_h) |  ≤  |V_f| · ε_f + 2 |V_h| · ε_h :
+
+a sum of nonnegative terms over nonempty sets is at most the sum, over the blocks, of the sums
+over the sets through the block. With (ii) of the preceding statement, `ε = λ a⁻ / λ^{n₀}` for
+each of the two systems.
+
+**Proven** (`partFn_union_of_uncoupled`, `partRatio_union_of_uncoupled`,
+`conn_partRatio_eq_zero_of_uncoupled`). For the Gaussian weight, the partition function of two
+sets of blocks with no entry of the form between their coordinates is a product, and the
+connected coefficient of their union is zero.
+(i) *The product.* Let `Y₁`, `Y₂` be disjoint sets of blocks with `H_uw = H_wu = 0` for every
+coordinate `u` of a block of `Y₁` and every coordinate `w` of a block of `Y₂`. Then
+
+    Z(Y₁ ∪ Y₂)  =  Z(Y₁) · Z(Y₂) ,
+
+and the same holds for the ratio `Z(T) / Π_{b ∈ T} Z({b})`: the matrix on the blocks of
+`Y₁ ∪ Y₂` has no entry between the coordinates of `Y₁` and the others, and the integral of the
+product of a function of the one and a function of the others against its weight is the product
+of the two integrals (`integral_gaussWeight_fullSpace_split`).
+(ii) *The coefficient.* If `X` is the union of two nonempty disjoint sets of blocks with no
+entry of the form between their coordinates, and the ratio is positive on the subsets of `X`,
+then `Φ(X) = 0`.
+
+**Proven** (`quadFormMat_copyMat`, `integral_copyMat`, `gaussNorm_copy`, `partFn_image_of_copy`,
+`conn_partRatio_image_of_copy`, `abs_log_partFn_sub_two_mul_log_partFn_le`). The partition
+functions and the connected coefficients of the blocks of a Gaussian weight are carried to one
+of two copies of the coordinates.
+(i) *Two copies of the coordinates.* Let the coordinates `I′` be two copies of the coordinates
+`I` (`e : I ⊕ I ≃ I′`), write `w₀`, `w₁` for the parts of a vector `w` on the two copies, and
+let `K ⊕ 1` be the matrix that is `K` on the first copy and the identity on the second, with no
+entry between them (`copyMat`). Then for every function `F` of the vectors on `I`
+
+    q_{K ⊕ 1}(w)  =  q_K(w₀) + |w₁|² ,        ∫ F(w₀) e^{−q_{K ⊕ 1}(w)/2} dw  =  ( ∫ F(v) e^{−q_K(v)/2} dv ) · N_I ,
+
+with `N_I` the integral of `e^{−|v|²/2}` over the vectors on `I` (`gaussNorm`); and
+`N_{I′} = N_I²`.
+(ii) *The blocks.* Let `s` be an injective map of the blocks of a system on `I` to the blocks of
+a system on `I′`, and `Y` a set of blocks of the first system. If the block of every coordinate
+of the first copy is the image under `s` of its block, the blocks of the coordinates of the
+second copy lie outside `s(Y)`, `g′_{s(b)}(w) = g_b(w₀)` for the blocks `b` of `Y`, and the
+entries of the form `H′` between the coordinates of the first copy in the blocks of `Y` are
+those of `H`, then
+
+    Z′(s(Y))  =  Z(Y) ;
+
+and under the same hypotheses on a set `X`, the connected coefficient of the ratio of the
+second system at `s(X)` is that of the first system at `X`.
+(iii) *Two systems.* Let the partition functions of all the blocks and of every single block of
+two systems `h` and `f` be positive, and let the sum of `log Z_f({b})` over the blocks of `f` be
+twice the sum of `log Z_h({b})` over the blocks of `h`. If the ratios of the two systems satisfy
+the hypotheses of `abs_log_sub_two_mul_log_le` with the bounds `ε_h`, `ε_f`, then
+
+    | log Z_f(V_f) − 2 log Z_h(V_h) |  ≤  |V_f| ε_f + 2 |V_h| ε_h .
+
+**Proven** (`SlabCover`, `inDom_add_iff`, `SlabCover.eq_of_inDom`,
+`SlabCover.eq_liftIn_or_eq_image_tau`, `SlabCover.card_filter_image_eq_two`,
+`SlabCover.card_filter_image`, `mem_windowSets_of_linked`,
+`card_ge_of_linked_of_notMem_windowSets`, `exists_copyEquiv`). A double cover with slabs: the
+sets inside one window, the two lifts of a linked set, and the linked sets outside the windows.
+*The cover.* The blocks `F` of the cover lie over the blocks `B` of the base by a map `π` onto
+`B`; a map `τ` of `F` with `π ∘ τ = π` exchanges the two blocks over a block of the base, and two
+blocks with one image are equal or exchanged by `τ`. Every block `v` of the cover lies in a slab
+`σ(v)`, a residue modulo `2n`, and every block `x` of the base in a slab `σ_B(x)`, a residue
+modulo `n`, with `σ(τ v) = σ(v) + n` and `σ_B(π v)` the residue of `σ(v)` modulo `n`
+(`SlabCover`). A *window* is the `n − 1` slabs after a slab; `W` is the family of the sets of
+blocks of the cover inside one window (`windowSets`). A set of blocks is *linked* by a relation
+when no proper nonempty part of it is unrelated to the rest (`Linked`).
+(i) *One sheet.* For `n > 0`, of a slab and the slab `n` further on exactly one lies among the
+`n` slabs from a slab `c` on, and `π` is injective on the blocks in those `n` slabs.
+(ii) *The two lifts.* Let `n > 0` and let related blocks of the base lie in equal or
+neighbouring slabs. A nonempty linked set `X` of blocks of the base that misses a slab is the
+image under `π` of exactly two sets of `W`,
+
+    #{ Y ∈ W : π(Y) = X }  =  2 ,
+
+the blocks over `X` in the window after a slab over the missed one and their image under `τ`.
+A set of blocks of the base that meets every slab holds at least `n` blocks and is the image of
+no set of `W`.
+(iii) *Outside the windows.* Let `n > 0` and let related blocks of the cover lie in equal or
+neighbouring slabs. A linked set of fewer than `n` blocks of the cover lies inside one window:
+the set misses a slab, and the blocks within the distance `j` of the nearest block after that
+slab are all of the set or more than `j` blocks. So a linked set outside `W` holds at least `n`
+blocks.
+(iv) *Two copies.* If a property `D` of the points of a cover holds at exactly one of `v`, `τ v`
+for every `v`, the cover is two copies of its base, `e : B ⊕ B ≃ F`: the first copy is the set
+where `D` holds, and the second copy is its image under `τ`.
+
+**Proven** (`linked_of_conn_partRatio_ne_zero`, `CoordCover`, `exists_copies`,
+`partFn_and_conn_of_window`, `abs_log_partFn_cover_sub_two_mul_log_partFn_base_le`,
+`abs_log_partFn_cover_sub_two_mul_log_partFn_base_le_of_pinned_sums`). The logarithm of the
+partition function of the Gaussian blocks of a double cover with slabs is twice that of the
+blocks of its base, up to an amount that decreases geometrically in the number of the slabs.
+*The two systems.* A system `h` of blocks `V_h` on the coordinates `I_h` and a system `f` of
+blocks `V_f` on the coordinates `I_f`. The blocks of `f` are a double cover with slabs of the
+blocks of `h`, by `π` and `τ`, and the coordinates of `f` lie over the coordinates of `h` by
+maps `π_I`, `τ_I` that follow `π` and `τ` on the blocks (`CoordCover`). The factor of a block
+`v` of `f` is the factor of `π v` at the vector that it reads: `g^f_v(w) = g^h_{π v}(w′)`
+whenever `w′(π_I i) = w(i)` at the coordinates `i` of `v`. The entries of the form of `f`
+between the coordinates of the blocks of one window are those of `h`,
+`H^f_{ij} = H^h_{π_I i, π_I j}`, and an entry of either form between two blocks is zero unless
+their slabs are equal or neighbours.
+(i) *Linked sets.* Two blocks are coupled when an entry of the form between their coordinates
+is not zero (`Coupled`). If the ratio of a system is positive on the subsets of `X` and
+`Φ(X) ≠ 0`, then `X` is linked by the couplings.
+(ii) *Inside one window.* For `n > 0` and a set `Y` of blocks of `f` inside one window,
+
+    Z_f(Y)  =  Z_h(π(Y)) ,        Φ_f(Y)  =  Φ_h(π(Y)) .
+
+(iii) *The comparison.* Let `n ≥ 2` and let the partition functions of all the sets of blocks
+of the two systems be positive. If the sums of `|Φ_h|` and of `|Φ_f|` over the sets of at least
+`n` blocks through one block are at most `ε_h` and `ε_f`, then
+
+    | log Z_f(V_f) − 2 log Z_h(V_h) |  ≤  |V_f| ε_f + 2 |V_h| ε_h .
+
+(iv) *From the pinned sums.* If each of the two systems satisfies the hypotheses of
+`partFn_connected_expansion`, with the constants `λ_h`, `a_h` and `λ_f`, `a_f` in the places of
+`λ`, `a⁻`, then
+
+    | log Z_f(V_f) − 2 log Z_h(V_h) |  ≤  |V_f| λ_f a_f / λ_fⁿ + 2 |V_h| λ_h a_h / λ_hⁿ .
+
+(v) *The torus.* The torus of `2n` slabs, `ℤ/2n × W`, with the reduction of the slab modulo `n`
+for `π` and the shift by `n` slabs for `τ`, is a double cover with slabs of the torus
+`ℤ/n × W` for every `n` and every set `W` of blocks of the other directions; and its
+coordinates `ℤ/2n × J` lie over the coordinates `ℤ/n × J` of the base when the block of a
+coordinate is its slab with a block of the other directions (`slabCover_torus`,
+`coordCover_torus`).
+
+**Proven** (`linked_of_conn_ne_zero`, `conn_of_window`, `abs_log_cover_sub_two_mul_log_base_le`,
+`log_cover_sub_two_mul_log_base_eq`, `hcZ_congr`, `hcZ_image`,
+`hcZ_union_of_no_cluster_across`, `hcZ_union_of_unrelated`,
+`abs_log_hcZ_cover_sub_two_mul_log_hcZ_base_le`). The same comparison for every gas of clusters
+on a double cover with slabs, with no Gaussian weight in its hypotheses.
+(i) *Functions of the sets of blocks.* Let `n > 0`, let `ζ_h` and `ζ_f` be positive functions of
+the sets of blocks of the base and of the cover, each a product over two disjoint sets with no
+related blocks, with `ζ_h(∅) = 1` and `ζ_f(Y) = ζ_h(π(Y))` for the sets `Y` inside one window,
+and let related blocks lie in equal or neighbouring slabs. Then a set at which the connected
+coefficient of either function is not zero is linked, the coefficient of a set inside one
+window is that of its image in the base, and, if the sums of the absolute values of the
+coefficients of `ζ_h` and of `ζ_f` over the sets of at least `n` blocks through one block are at
+most `ε_h` and `ε_f`,
+
+    | log ζ_f(V_f) − 2 log ζ_h(V_h) |  ≤  |V_f| ε_f + 2 |V_h| ε_h .
+
+With the same hypotheses on `ζ_h` and the equality inside every window, and with no bound on
+the coefficients, the difference is the sum of the coefficients of the sets that do not fit
+inside one window:
+
+    log ζ_f(V_f) − 2 log ζ_h(V_h)  =  Σ_{Y outside W} Φ_f(Y) − 2 Σ_{X meets every slab} Φ_h(X) ,
+
+so every set inside one window cancels against its image, whatever the number of its blocks.
+(ii) *The gas of clusters.* The total `Ξ_K(T)` of the gas of clusters of `T` with the
+activities `K` (`hcZ`) depends on the activities of the subsets of `T` only; for an injective
+map `s` of the blocks, `Ξ_{K′}(s(T)) = Ξ_{K′ ∘ s}(T)`; and for two disjoint sets such that every
+cluster that meets both has the activity zero,
+
+    Ξ_K(X₁ ∪ X₂)  =  Ξ_K(X₁) · Ξ_K(X₂) ,
+
+so the total is a product over two disjoint sets with no related blocks when the activities
+vanish at the sets that are not linked.
+(iii) *The comparison.* Let `n > 0`, let related blocks lie in equal or neighbouring slabs, let
+the activities `K_h` of the base and `K_f` of the cover vanish at the sets that are not linked,
+and let `K_f(Y) = K_h(π(Y))` for the sets `Y` inside one window. If at every block `b`
+
+    Σ_{X ∋ b, |X| ≥ 2}  |K(X)| λ^{|X| − 1} e^{a |X|}  ≤  a
+
+with `λ_h ≥ 1`, `a_h ≥ 0` for `K_h` and `λ_f ≥ 1`, `a_f ≥ 0` for `K_f`, then
+
+    | log Ξ_{K_f}(V_f) − 2 log Ξ_{K_h}(V_h) |  ≤  |V_f| λ_f a_f / λ_fⁿ + 2 |V_h| λ_h a_h / λ_hⁿ .
+
+**Proven** (`integral_mul_of_disjoint`, `LocalWeights.setZ_empty`, `LocalWeights.setZ_pos`,
+`LocalWeights.setZ_union_of_unrelated`, `setZ_of_window`,
+`log_integral_cover_sub_two_mul_log_integral_base_eq`,
+`abs_log_integral_cover_sub_two_mul_log_integral_base_le`, `slabCover_links`,
+`plaqCover_links`, `swapDefect4D_eq_sum_conn`, `abs_swapDefect4D_le`). The comparison of the two
+boxes of the Wilson lattice is, at every coupling, a sum over the sets of links that do not fit
+inside one window.
+(i) *Local weights.* Let every coordinate of a finite set `ι` take its values in a space `E`
+with one probability measure `ν`, and let every plaquette `p` of a finite set have a nonempty set
+`supp p` of coordinates and a weight `w_p`, a positive bounded measurable function of the
+coordinates of `supp p` (`LocalWeights`). The *total* of a set `T` of coordinates is
+
+    Z(T)  =  ∫ Π_{p : supp p ⊆ T} w_p(U) dν^ι(U)        (`setZ`).
+
+Then `Z(∅) = 1`, `Z(T) > 0`, `Z(ι)` is the integral of the product of all the weights, and
+
+    Z(T₁ ∪ T₂)  =  Z(T₁) · Z(T₂)
+
+for two disjoint sets such that no plaquette holds a coordinate of each: against the product
+measure, the integral of the product of a measurable function of the coordinates of `S` and a
+measurable function of the coordinates of a disjoint set `T` is the product of the integrals.
+(ii) *The cover.* Let the coordinates `ι_f` of a second system be a double cover with slabs of
+the coordinates `ι_h` of the first, `n > 0`, let its plaquettes lie over the plaquettes of the
+first in the same way (`PlaqCover`), let the weight of a plaquette of the cover be the weight of
+its image at the vector that it reads, and let the coordinates of one plaquette lie in equal or
+neighbouring slabs. Then `Z_f(Y) = Z_h(π(Y))` for the sets `Y` inside one window, and with
+`Φ_h`, `Φ_f` the connected coefficients of the totals,
+
+    log ∫ Π_p w^f_p  −  2 log ∫ Π_q w^h_q  =  Σ_{Y outside W} Φ_f(Y) − 2 Σ_{X meets every slab} Φ_h(X) ;
+
+the difference is at most `|ι_f| ε_f + 2 |ι_h| ε_h` in absolute value when the sums of `|Φ_h|`
+and `|Φ_f|` over the sets of at least `n` coordinates through one coordinate are at most `ε_h`
+and `ε_f`.
+(iii) *The Wilson lattice.* For `L > 0` the links of the box `(2L, 2L, 2L, 2L)` are a double
+cover with slabs of the links of the box `(L, 2L, 2L, 2L)`: `π` reduces the first coordinate of
+the site of a link modulo `L`, `τ` shifts it by `L`, and the slab of a link is the first
+coordinate of its site. The plaquettes follow, and the four links of a plaquette lie in equal or
+neighbouring slabs. For a continuous `s` on the compact group, with the weights
+`w_p(U) = exp(β s(U_p))` and the Haar probability measure on every link, the partition function
+of a box is the total of all its links, and for every `β` and every `L > 0`
+
+    A(β; L)  =  2 Σ_{X meets every slab} Φ^half(X) − Σ_{Y outside W} Φ^full(Y)        (`swapDefect4D_eq_sum_conn`),
+
+with `Φ^half`, `Φ^full` the connected coefficients of the totals of the sets of links of the two
+boxes at the coupling `max(β, 0)`: every set of links inside one window cancels against its
+image, at every coupling. If the sums of `|Φ^half|` and `|Φ^full|` over the sets of at least `L`
+links through one link are at most `ε_h` and `ε_f`, then
+
+    | A(β; L) |  ≤  #links(2L, 2L, 2L, 2L) · ε_f + 2 · #links(L, 2L, 2L, 2L) · ε_h .
+
+**Proven** (`total_rec`, `sum_activity_prodWt_mul_pow_le`, `setZ_eq_total`, `setZ_rec`,
+`setZ_eq_hcZ`, `abs_activity_mayerWt_le`, `sum_abs_conn_setZ_card_ge_le`,
+`abs_log_integral_cover_sub_two_mul_log_integral_base_le_of_near_one`,
+`card_filter_mem_plaqLinks_le`, `abs_swapDefect4D_le_of_small_coupling`,
+`abs_swapDefect4D_le_two_pow`, `swapDefect4D_le_one_eightieth_of_small_coupling`). Local weights
+near one are a gas of clusters of plaquettes, the connected coefficients of their totals have
+sums that fall geometrically in the size of the sets, and at small coupling the comparison of
+the two boxes of the Wilson lattice is at most `64 L⁴ / 2^L`.
+(i) *Clusters of plaquettes.* Let every plaquette have a support of at least two coordinates.
+A *cluster* is a nonempty set `C` of plaquettes with no proper nonempty part whose supports are
+disjoint from the supports of the rest (`Conn`), and `𝒞(X)` is the set of the clusters whose
+supports have the union `X` (`clustersOf`). For a weight `φ` of the sets of plaquettes with
+`φ(C ∪ Q′) = φ(C) φ(Q′)` whenever the supports of `C` are disjoint from the supports of `Q′`, put
+
+    Z_φ(T)  =  Σ_{Q inside T} φ(Q) ,        K_φ(X)  =  Σ_{C ∈ 𝒞(X)} φ(C)        (`total`, `activity`),
+
+the first sum over the sets `Q` of plaquettes with every support inside `T`. Then for every set
+`T` of coordinates and every coordinate `b`
+
+    Z_φ(T)  =  Z_φ(T ∖ {b})  +  Σ_{X ⊆ T, b ∈ X, |X| ≥ 2} K_φ(X) · Z_φ(T ∖ X)        (`total_rec`).
+
+A set of plaquettes inside `T` that holds a plaquette through `b` is, in exactly one way, a
+cluster whose supports hold `b` together with a set of plaquettes inside `T` minus the supports
+of that cluster: the cluster is the least part of the set that holds its plaquettes through `b`
+and every plaquette of the set whose support meets its supports (`comp`, `conn_comp`,
+`comp_union`).
+(ii) *The sum of the activities through one coordinate.* For numbers `x_p ≥ 0` and the weight
+`φ(Q) = Π_{p ∈ Q} x_p` the totals are products, `Z(T) = Π_{p inside T} (1 + x_p)`
+(`total_prodWt`), and the recursion, read on these products, bounds the activities with no count
+of the clusters. For `ε_p ≥ 0`, `Ω ≥ 1` and `κ ≥ 0`, with `K_ε` the activities of the products
+of the `ε_p`:
+
+    Σ_{p ∋ c} ε_p (Ω e^κ)^{|supp p|}  ≤  κ   at every coordinate c
+        ⟹    Σ_{X ∋ b, |X| ≥ 2} K_ε(X) Ω^{|X|}  ≤  κ   at every coordinate b
+                                                        (`sum_activity_prodWt_mul_pow_le`).
+
+The steps: with `x_p = ε_p (Ω e^κ)^{|supp p|}`, `K_ε(X) (Ω e^κ)^{|X|} ≤ K_x(X)`, because the
+supports of a cluster of `𝒞(X)` have at least `|X|` coordinates in all; the product over the
+plaquettes through `b` is at most `e^κ`; the product over the plaquettes that avoid `b` and meet
+`X` is at most `e^{κ(|X| − 1)}`; and the recursion at the set of all the coordinates gives
+`Σ_X K_x(X) e^{−κ(|X| − 1)} ≤ e^κ − 1`, so the sum of the claim is at most `1 − e^{−κ}`.
+(iii) *Local weights near one.* For local weights `w_p` on a product of probability spaces, as
+in part (i) of the statement before this one, the weight `φ(Q) = ∫ Π_{p ∈ Q} (w_p − 1)` is a
+product over two sets of plaquettes with disjoint supports, and `Z(T) = Z_φ(T)`
+(`setZ_eq_total`). So the totals satisfy the recursion with the activities `K = K_φ`, and they
+are the gas of clusters with these activities (`setZ_rec`, `setZ_eq_hcZ`). If
+`|w_p − 1| ≤ ε_p`, then `|K(X)| ≤ K_ε(X)`, and for `λ ≥ 1`, `a ≥ 0` with
+
+    Σ_{p ∋ c} ε_p (λ e^{a} e^{λ a})^{|supp p|}  ≤  λ a        at every coordinate c
+
+the connected coefficients `Φ` of the totals satisfy, at every coordinate `b` and every `n`,
+
+    Σ_{X ∋ b, |X| ≥ n} |Φ(X)|  ≤  λ a / λⁿ        (`sum_abs_conn_setZ_card_ge_le`).
+
+For such weights on a double cover with `n` slabs and on its base, as in part (ii) of the
+statement before this one,
+
+    | log ∫ Π_p w^f_p  −  2 log ∫ Π_q w^h_q |  ≤  ( |ι_f| + 2 |ι_h| ) · λ a / λⁿ .
+
+(iv) *The Wilson lattice at small coupling.* A plaquette has at least two and at most four
+links, and at most six plaquettes hold a given link (`two_le_card_plaqLinks`,
+`card_plaqLinks_le`, `card_filter_mem_plaqLinks_le`). For a continuous `s` with `|s| ≤ C` the
+weights `exp(max(β, 0) s)` are within `exp(max(β, 0) C) − 1` of one, and for
+`λ ≥ 1`, `a ≥ 0` with `6 (e^{max(β, 0) C} − 1) (λ e^{a} e^{λ a})⁴ ≤ λ a`, at every side `L > 0`,
+
+    | A(β; L) |  ≤  ( #links(2L, 2L, 2L, 2L) + 2 · #links(L, 2L, 2L, 2L) ) · λ a / λ^L
+                                                        (`abs_swapDefect4D_le_of_small_coupling`).
+
+With `λ = 2` and `a = 1/4`: if `192 e³ (e^{max(β, 0) C} − 1) ≤ 1`, then at every side `L > 0`
+
+    | A(β; L) |  ≤  64 L⁴ / 2^L        (`abs_swapDefect4D_le_two_pow`),
+
+and if `β C ≤ 1/4000`, every box of a side `L ≥ 33` is cold: `A(β; L) ≤ 1/80`
+(`swapDefect4D_le_one_eightieth_of_small_coupling`).
+
+**Proven** (`lintegral_prod_le`, `abs_integral_prod_le`, `abs_mayerWt_le_prod_meanPow`,
+`sum_abs_conn_setZ_card_ge_le_of_meanPow`, `integral_eq_integral_integral_update`,
+`mayerWt_eq_zero_of_not_twiceCovered`, `two_mul_card_unionSupp_le`,
+`sum_abs_conn_setZ_card_ge_le_of_meanOne_meanPow`, `integral_plaquetteHolonomy4D_update`,
+`meanOne_nWeight`, `mayerWt_nWeight_eq_zero_of_not_twiceCovered`, `meanPow_nWeight`,
+`abs_swapDefect4D_le_of_meanPow`, `abs_swapDefect4D_le_two_pow_of_meanPow`, `haarMeanPow_le`,
+`swapDefect4D_le_one_eightieth_of_coupling_le`). The Mayer weights of local weights are at most
+products of power means (Finner's inequality); they are zero on every set of plaquettes that is
+not twice covered when every weight has integral one in each of its coordinates; and for the
+Wilson lattice the comparison of the two boxes is at most `(128/5) L⁴ / 2^L` when the sixth
+power mean of the normalized weight of one plaquette against one is at most `1/340`.
+(i) *Finner's inequality.* Take one probability measure `ν` at every coordinate of a finite
+set, measurable functions `h_q ≥ 0` of the coordinates of the sets `S_q`, `q ∈ C`, and exponents
+`p_q > 0` with `Σ_{q : i ∈ S_q} 1/p_q ≤ 1` at every coordinate `i`. Then
+
+    ∫ Π_{q ∈ C} h_q  ≤  Π_{q ∈ C} ( ∫ h_q^{p_q} )^{1/p_q}        (`lintegral_prod_le`).
+
+The steps: for every set `s` of coordinates the integral over the coordinates of `s`, the
+others fixed, satisfies the same inequality (`lmarginal_prod_le`), by induction on `s`. One more
+coordinate `i` is integrated with Hölder's inequality for the factors through `i`, the constant
+`1` taking the rest of the exponent (`lintegral_prod_rpow_le_of_sum_le_one`), and the factors
+that do not hold `i` are constant in it (`lintegral_prod_rpow_le_of_const_off`). For real
+functions `f_q` and a whole number `m > 0` such that every coordinate lies in at most `m` of the
+sets `S_q`:
+
+    | ∫ Π_{q ∈ C} f_q |  ≤  Π_{q ∈ C} ( ∫ |f_q|^m )^{1/m}        (`abs_integral_prod_le`).
+
+(ii) *The Mayer weights in power means.* For local weights `w_p` with every coordinate in at
+most `m` supports put `M_m(p) = (∫ |w_p − 1|^m)^{1/m}` (`meanPow`). Then
+
+    | ∫ Π_{p ∈ Q} (w_p − 1) |  ≤  Π_{p ∈ Q} M_m(p)        (`abs_mayerWt_le_prod_meanPow`)
+
+for every set `Q` of plaquettes, and the bound of the tails of part (iii) of the statement
+before this one holds with `M_m(p)` in the place of the bound `ε_p` of `|w_p − 1|`
+(`sum_abs_conn_setZ_card_ge_le_of_meanPow`).
+(iii) *Closed sets of plaquettes.* Let every weight have integral one in each coordinate of its
+support, the other coordinates fixed (`MeanOne`). A set `Q` of plaquettes is *twice covered*
+when every coordinate of its supports lies in at least two supports of plaquettes of `Q`
+(`TwiceCovered`). Then
+
+    ∫ Π_{p ∈ Q} (w_p − 1)  =  0        for every Q that is not twice covered
+                                        (`mayerWt_eq_zero_of_not_twiceCovered`).
+
+A coordinate `i` in the support of exactly one plaquette `p₀` of `Q` is integrated first, and
+the integral of `w_{p₀} − 1` over it is zero; the integral of a function against the product
+measure is the integral of its integral over the value at `i`, because the map that puts the
+value `e` at `i` carries the product of the product measure and `ν` to the product measure
+(`map_update_prod`, `integral_eq_integral_integral_update`). A twice covered set has
+`2 |X| ≤ Σ_{p ∈ Q} |supp p|` for the union `X` of its supports (`two_mul_card_unionSupp_le`), so
+for `ω ≥ 1` and numbers `ε_p ≥ 0` that bound the Mayer weights the activities satisfy
+`|K(X)| ω^{2|X|} ≤ K_x(X)` with `x_p = ε_p ω^{|supp p|}` (`abs_activity_mayerWt_mul_pow_le`). For
+`λ ≥ 1`, `a ≥ 0`, `ω ≥ 1` with `λ e^{a} ≤ ω²` and
+
+    Σ_{p ∋ c} M_m(p) (ω e^{λ a})^{|supp p|}  ≤  λ a        at every coordinate c
+
+the connected coefficients of the totals satisfy, at every coordinate `b` and every `n`,
+
+    Σ_{X ∋ b, |X| ≥ n} |Φ(X)|  ≤  λ a / λⁿ        (`sum_abs_conn_setZ_card_ge_le_of_meanOne_meanPow`).
+
+(iv) *The Wilson lattice.* On a torus with no side `1` the four links of a plaquette are
+different, and for a link `ℓ` of `p` the Haar integral over the value at `ℓ` of a function of
+the holonomy of `p` is the Haar integral of the function: the holonomy is `a e c` or `a e⁻¹ c`
+in the value `e` at `ℓ` (`integral_plaquetteHolonomy4D_update`). So the normalized weights
+
+    ŵ_p(U)  =  e^{β s(U_p)} / ∫_G e^{β s}        (`nWeight`, `haarMean`)
+
+have integral one in each link of `p` (`meanOne_nWeight`), the Mayer weight of a set of
+plaquettes is zero unless every link of its plaquettes lies in at least two of them
+(`mayerWt_nWeight_eq_zero_of_not_twiceCovered`), and the sixth power mean of every `ŵ_p`
+against one is
+
+    M₆(β)  =  ( ∫_G | e^{β s} / ∫_G e^{β s} − 1 |⁶ )^{1/6}        (`haarMeanPow`, `meanPow_nWeight`).
+
+The two boxes have `96 L⁴` and `48 L⁴` plaquettes, so the normalization cancels in `A(β; L)`.
+For `λ ≥ 1`, `a ≥ 0`, `ω ≥ 1` with `λ e^{a} ≤ ω²` and `6 M₆(max(β, 0)) (ω e^{λ a})⁴ ≤ λ a`, at
+every side `L ≥ 2`,
+
+    | A(β; L) |  ≤  ( #links(2L, 2L, 2L, 2L) + 2 · #links(L, 2L, 2L, 2L) ) · λ a / λ^L
+                                                        (`abs_swapDefect4D_le_of_meanPow`).
+
+With `λ = 2`, `a = 1/10` and `ω = 3/2`: if `340 M₆(max(β, 0)) ≤ 1`, then at every side `L ≥ 2`
+
+    | A(β; L) |  ≤  (128/5) L⁴ / 2^L        (`abs_swapDefect4D_le_two_pow_of_meanPow`).
+
+For `β ≥ 0` and `|s| ≤ C` the power means satisfy `M_m(β) ≤ e^{2βC} − 1` (`haarMeanPow_le`), and
+if `β C ≤ 1/700`, every box of a side `L ≥ 31` is cold: `A(β; L) ≤ 1/80`
+(`swapDefect4D_le_one_eightieth_of_coupling_le`).
+
+*The regime of the bound and the comparison of two boxes.* The scales of the expansion multiply
+the entries of the form `H` itself between a cluster and the other blocks (`scaleCross`), so the
+condition `(e^a / z)(4/c) D ≤ μ < 1`, in which `D` bounds the row sums of `|H_uw|` between
+different blocks with the weights `linkWt`, is a condition of weak coupling between the blocks:
+it holds when those entries are small against the lower bound `c` of the form, as for stiff or
+weakly coupled blocks, and for a form whose entries between neighbouring blocks are of the size
+of `c`, as for the nearest-neighbour Laplacian of a lattice, it asks for blocks that have first
+been stiffened by stapling the links within them, or for a blocking of the covariance with thick
+collars. The bounds of `partFn_pos_and_exp_bounds` compare `log Z(T)` with
+`Σ_{b ∈ T} log Z({b})` within `a |T|`, an amount proportional to the number of the blocks, so the
+difference `2 log Z_half − log Z_full` of two boxes, in which the terms proportional to the
+volume cancel, is taken with the connected expansion of `partFn_connected_expansion` (the
+expansion of Mayer and Ursell, summed over the clusters with the same blocks): the coefficients
+of the sets that an injective map carries from the half box to the full box with their values
+of `ζ` are equal (`conn_image`; for the Gaussian weight on two copies of the coordinates,
+`conn_partRatio_image_of_copy`) and cancel as in
+`bkar_doubled_cover_short_exact_cancel_and_sfbl4_discharge`, the coefficient of a set that
+splits into two parts with no entry of the form between them is zero
+(`conn_partRatio_eq_zero_of_uncoupled`), and the sums through one block of
+the coefficients of the sets of at least `n` blocks are at most `λ a⁻ / λⁿ`
+(`sum_abs_conn_card_ge_le`), so that the difference is at most the number of the blocks of the
+two boxes times that amount once the sets that are not carried hold at least `n` blocks
+(`abs_log_sub_two_mul_log_le`). For the blocks of a double cover with slabs both counts hold:
+a linked set of blocks of the base that misses a slab has exactly two lifts inside the windows,
+and a linked set of the cover outside the windows holds at least `n` blocks, which gives
+`abs_log_partFn_cover_sub_two_mul_log_partFn_base_le_of_pinned_sums`. For local weights on a
+product of probability spaces the same two counts hold with no Gaussian weight: the weights
+enter through `ε_p ≥ |w_p − 1|` alone, the condition
+`Σ_{p ∋ c} ε_p (λ e^{a} e^{λ a})^{|supp p|} ≤ λ a` is one inequality at each coordinate, and a
+system of weights that meets it at some scale, on the links or on any coordinates that carry
+the two boxes as a double cover with `n` slabs, has `|2 log Z_half − log Z_full|` at most
+`(|ι_f| + 2 |ι_h|) λ a / λⁿ`
+(`abs_log_integral_cover_sub_two_mul_log_integral_base_le_of_near_one`).
+
+*(o) The inverse of a form of finite range as a sum of squares of finite range, one for each
+doubling of the scale; the Gaussian measure of the inverse as a convolution over the scales;
+and the field of one scale on independent coordinates.*
+
+The matrix of this part is any real symmetric matrix `H` whose form lies between `c > 0` and
+`b` times the sum of the squares; at the lattice it is the matrix of the flat form of the
+non-tree links of part (m). No statement of this part holds an integral of the wave.
+
+**Proven** (`dyadicPoly_zero`, `dyadicPoly_succ`, `dyadicPoly_eval_sin_sq`,
+`X_mul_sum_dyadicPoly_sq_add`, `dyadicKernel_zero`, `dyadicKernel_succ`,
+`dyadicKernel_isSymm`, `mul_sum_dyadicKernel_sq_add`). *The polynomials of the doubling.*
+Define polynomials `t_j` of one variable `X`, with real coefficients, by
+
+    t_0 = 1 ,        t_{j+1} = 4 · t_j · (1 − X · t_j)        (`dyadicPoly`).
+
+Then for every `N`
+
+    X · Σ_{j<N} 4^{−j} · t_j²  +  4^{−N} · t_N  =  1 ,
+
+and at `X = sin² φ` the product `X · t_j` is `sin²(2^j · φ)`: the recursion is the doubling
+of an angle. For a real square matrix `A` put `T_j = t_j(A)` (`dyadicKernel`). Then `T_0 = 1`,
+`T_{j+1} = 4 · T_j · (1 − A · T_j)`, every `T_j` is symmetric when `A` is, and for every `N`
+
+    A · Σ_{j<N} 4^{−j} · T_j²  +  4^{−N} · T_N  =  1 .
+
+The steps. Adding the term `j = N` to the sum changes the left side by
+`X · 4^{−N} · t_N² + 4^{−N−1} · t_{N+1} − 4^{−N} · t_N`, which is zero by the recursion. The
+identity of the matrices is the identity of the polynomials, read at `A`; no hypothesis is
+placed on `A`.
+
+**Proven** (`dyadicRemainder_zero`, `inv_eq_sum_dyadicSlice_add_dyadicRemainder`,
+`dyadicRemainder_eq_dyadicSlice_add_dyadicRemainder`, `dyadicSlice_isSymm`,
+`dotProduct_dyadicSlice_mulVec`, `dyadicSlice_posSemidef`, `dyadicSlice_form_bounds`,
+`dyadicRemainder_form_bounds`, `dyadicRemainder_isSymm`, `dyadicRemainder_posSemidef`,
+`dyadicKernel_apply_eq_zero_of_lt_dist`, `dyadicSlice_apply_eq_zero_of_lt_dist`,
+`dyadic_finite_range_decomposition_of_inverse`). *The slices of the inverse.* For a real
+square matrix `H`, a number `b ≠ 0` and `T_j = t_j(H / b)` put
+
+    C_j  =  (b · 4^j)⁻¹ · T_j²        (`dyadicSlice`),
+    R_N  =  4^{−N} · H⁻¹ · T_N        (`dyadicRemainder`).
+
+(i) *The sum.* For every invertible `H` and every `N`,
+
+    H⁻¹  =  C_0 + C_1 + … + C_{N−1} + R_N ,        R_0 = H⁻¹ ,        R_N = C_N + R_{N+1} .
+
+(ii) *Every slice is a square.* For a symmetric `H`, every `C_j` is symmetric and
+
+    vᵀ C_j v  =  (b · 4^j)⁻¹ · Σ_i ( (T_j v)_i )²        for every vector  v ;
+
+so for `b > 0` the form of `C_j` is never negative, with no hypothesis on the form of `H`.
+(iii) *The sizes.* Let `H` be symmetric with `0 ≤ vᵀ H v ≤ b · Σ_i v_i²` for every `v`, and
+`b > 0`. Then for every `j` and every `v`
+
+    vᵀ C_j v  ≤  (4^j / b) · Σ_i v_i² ,        (H v)ᵀ C_j (H v)  ≤  (b / 4^j) · Σ_i v_i² .
+
+If moreover `c · Σ_i v_i² ≤ vᵀ H v` for every `v`, with `c > 0`, then `H` is invertible,
+every `R_N` is symmetric, and
+
+    0  ≤  vᵀ R_N v  ≤  ( b / (c² · 4^N) ) · Σ_i v_i² .
+
+(iv) *The range.* Let `d` be a real function of two indices with `d(x, x) = 0` and
+`d(x, z) ≤ d(x, y) + d(y, z)`, and let `H_{xy} = 0` wherever `d(x, y) > r`, with `r ≥ 0`.
+Then
+
+    (T_j)_{xy} = 0   wherever   d(x, y) > (2^j − 1) · r ,
+    (C_j)_{xy} = 0   wherever   d(x, y) > (2^{j+1} − 2) · r .
+
+So the inverse of a symmetric matrix of the range `r` whose form lies between `c > 0` and `b`
+times the sum of the squares is, for every `N`, a sum of `N` squares of symmetric matrices
+and a remainder: the square of the scale `2^j` has the range `(2^{j+1} − 2) · r` and a form of
+at most `4^j / b` times the sum of the squares, and the remainder has a form of at most
+`b / (c² · 4^N)` times the sum of the squares
+(`dyadic_finite_range_decomposition_of_inverse`).
+
+The steps. (i) is the identity of the matrices at `A = H / b`, multiplied by `H⁻¹`. In (ii)
+`C_j` is `(b · 4^j)⁻¹` times the square of the symmetric matrix `T_j`. The bounds of (iii)
+use no eigenvalue. Say that a polynomial `p` has a form that is never negative when
+`vᵀ p(A) v ≥ 0` for every `v`. For a symmetric `A` with `0 ≤ vᵀ A v ≤ Σ_i v_i²` the
+polynomials `1`, `X` and `1 − X` have such a form; so has the sum of two polynomials that
+have one; and so has `q · m · q`, for every polynomial `q`, when `m` has one: its form at `v`
+is the form of `m` at `q(A) v`. By the recursion, `t_j`, `X · t_j`, `1 − X · t_j`,
+`4^j − t_j`, `4^j · (4^j · t_j − t_j²)` and `X · t_j − (X · t_j)²` are sums of such
+products, and the bounds are read from the forms of the last five at `A = H / b`. In (iv)
+the product of a matrix of the range `ρ` and a matrix of the range `ρ′` has the range
+`ρ + ρ′`, by the triangle inequality; so the ranges `ρ_j` of the `T_j` have `ρ_0 = 0` and
+`ρ_{j+1} = 2 · ρ_j + r`, and `C_j` has the range `2 · ρ_j`.
+
+**Proven** (`nonTreeHessMat_inv_dyadic_finite_range_decomposition`). *At the flat form of the
+non-tree links.* Let `H = β · nonTreeHessMat Nc a`, with `a, β > 0`. The matrix
+`nonTreeHessMat Nc a` is the matrix of the flat form of part (m) on the non-tree links of the
+cells of a coarse box `Nc`: the sum of the squared curls around the plaquettes plus `a` times
+the sum of the squared stapled means at the coarse links. An index is a cell together with
+one of its `49` non-tree links, and `d` is the distance of the cells of two indices, the
+largest of the cyclic distances of their four coordinates (`cellInfDist`); in it the matrix
+has the range `1`. With
+
+    b  =  β · (3072 + 400 · a) ,        c  =  β · min(1/46208, a/32) ,
+
+the matrix `H` is invertible, (i), (ii) and (iii) above hold at every `N` and every `j`, and
+the slice `C_j` vanishes at two indices whose cells are farther apart than `2^{j+1} − 2`. No
+constant of the statement holds a side of the coarse box.
+
+**Proven** (`multivariateGaussian_zero_add_eq_conv`, `dyadicSliceGaussian_zero`,
+`dyadicSliceGaussian_succ`, `dyadicSliceGaussian_eq`,
+`multivariateGaussian_dyadicRemainder_eq_conv`,
+`multivariateGaussian_inv_eq_dyadicSliceGaussian_conv`,
+`integral_multivariateGaussian_dyadicRemainder`). *The Gaussian measure of the inverse, scale
+by scale.* A **field** is a real function of the indices. For a symmetric matrix `S` whose
+form is never negative write `γ_S` for the centred Gaussian measure on the fields with the
+covariance `S`.
+(i) For two such matrices, `γ_{S₁ + S₂} = γ_{S₁} ∗ γ_{S₂}`, the convolution of the two
+measures, which is the law of the sum of two independent fields: the characteristic
+functions of the two sides are equal.
+(ii) Let `H` be symmetric with `c · Σ_i v_i² ≤ vᵀ H v ≤ b · Σ_i v_i²` for every `v`, with
+`c, b > 0`, and let `C_j`, `R_N` be its slices and its remainders at `b`. Then for every `N`
+
+    γ_{R_N}  =  γ_{C_N} ∗ γ_{R_{N+1}} ,        γ_{H⁻¹}  =  Γ_N ∗ γ_{R_N} ,
+
+where `Γ_0` is the unit mass at the field zero and `Γ_{N+1} = Γ_N ∗ γ_{C_N}`
+(`dyadicSliceGaussian`); for a symmetric `H` and `b > 0`, `Γ_N` is the Gaussian measure of
+the covariance `C_0 + … + C_{N−1}`. So the Gaussian measure of the covariance `H⁻¹` is the
+law of a sum of `N + 1` independent fields: one for each of the scales `2^0, …, 2^{N−1}`, and
+one for the remainder.
+(iii) *The step of one scale.* For a real function `F` of the field and a field `ψ` put
+
+    (S_N F)(ψ)  =  ∫ F(ψ + ζ) dγ_{C_N}(ζ)        (`dyadicFluctuationStep`).
+
+Under the hypotheses of (ii), for every `F` that is integrable against `γ_{R_N}`,
+
+    ∫ F dγ_{R_N}  =  ∫ S_N F dγ_{R_{N+1}} .
+
+With `R_0 = H⁻¹` this is the first step of an integral against the Gaussian measure of the
+covariance `H⁻¹`. The statement is one step: the integrability of `S_N F` against
+`γ_{R_{N+1}}`, which the next step asks, is not stated here.
+
+**Proven** (`mem_rangeNbhd`, `mulVec_apply_eq_of_eq_on_rangeNbhd`,
+`integral_mul_mulVec_of_separated`, `localWeights_comp_mulVec`). *A field of finite range on
+independent coordinates.* Let every index carry a real coordinate with one probability
+measure `ν`, as in part (n), let `d` be a real function of two indices, and let `B` be a real
+matrix with `B_{xy} = 0` wherever `d(x, y) > ρ`. The field of the coordinates `ξ` is `B ξ`.
+For a set `S` of indices write `S^ρ` for the set of the indices `y` with `d(x, y) ≤ ρ` for
+some `x` of `S` (`rangeNbhd`).
+(i) The value of `B ξ` at an index of `S` is a function of the coordinates of `ξ` in `S^ρ`.
+(ii) Let `d` be symmetric with the triangle inequality, and let `d(x, y) > 2ρ` for every `x`
+of `S` and every `y` of `T`. Let `F₁` and `F₂` be measurable real functions of a field, the
+first a function of its values on `S` and the second a function of its values on `T`. Then
+
+    ∫ F₁(B ξ) · F₂(B ξ) dν^I(ξ)  =  ∫ F₁(B ξ) dν^I(ξ) · ∫ F₂(B ξ) dν^I(ξ) .
+
+(iii) Let `ρ ≥ 0` and `d(x, x) = 0`. If the weights `w_p` are local weights of the field with
+the supports `supp p`, in the sense of part (n) (`LocalWeights`), then the weights
+`ξ ↦ w_p(B ξ)` are local weights of the coordinates with the supports `(supp p)^ρ`.
+
+The steps. In (ii) the sets `S^ρ` and `T^ρ` have no index in common, and against the product
+measure a function of the coordinates of one set and a function of the coordinates of a
+disjoint set are independent (`integral_mul_of_disjoint`, part (n)).
+
+**Proven** (`map_pi_gaussianReal_mulVec_eq_multivariateGaussian`, `dyadicFieldKernel_isSymm`,
+`dyadicFieldKernel_mul_self`, `dyadicFieldKernel_apply_eq_zero_of_lt_dist`,
+`map_pi_gaussianReal_dyadicFieldKernel_eq`, `integral_multivariateGaussian_dyadicSlice_eq`,
+`integral_mul_multivariateGaussian_dyadicSlice_of_separated`,
+`dyadicFluctuationStep_mul_of_separated`,
+`integral_prod_multivariateGaussian_dyadicSlice_eq_setZ`, `localWeights_dyadicFieldKernel`,
+`integral_mul_multivariateGaussian_nonTreeHessMat_dyadicSlice_of_separated`). *The field of
+one scale.* Let `g` be the standard Gaussian measure on the line.
+(i) For a symmetric matrix `B`, the law of `B ξ` at independent coordinates `ξ` with the
+measure `g` is `γ_{B · B}`.
+(ii) For a symmetric `H` and `b > 0` put
+
+    B_j  =  (b · 4^j)^{−1/2} · T_j        (`dyadicFieldKernel`),        T_j = t_j(H / b) .
+
+Then `B_j` is symmetric and `B_j · B_j = C_j`; so `γ_{C_j}` is the law of `B_j ξ`, and for
+every measurable real function `F` of the field
+
+    ∫ F dγ_{C_j}  =  ∫ F(B_j ξ) dg^I(ξ) .
+
+If `H_{xy} = 0` wherever `d(x, y) > r`, with `r ≥ 0` and `d` as in (iv) of the statement on
+the slices, then `(B_j)_{xy} = 0` wherever `d(x, y) > (2^j − 1) · r`.
+(iii) *Independence at twice the range.* Let `H`, `d` and `r` be as in the last sentence of
+(ii), let moreover `d` be symmetric, and let `d(x, y) > 2 · (2^j − 1) · r` for every `x` of
+`S` and every `y` of `T`. Then for `F₁`, `F₂` as in (ii) of the statement before this one,
+
+    ∫ F₁ · F₂ dγ_{C_j}  =  ∫ F₁ dγ_{C_j} · ∫ F₂ dγ_{C_j} ,
+    S_j(F₁ · F₂)(ψ)  =  (S_j F₁)(ψ) · (S_j F₂)(ψ)        at every field  ψ :
+
+the step of the scale `2^j` is multiplicative on functions of the field on two sets that are
+farther apart than twice the range of that scale.
+(iv) *Weights.* For a symmetric `H`, `b > 0` and finitely many measurable weights `w_p` of
+the field, the integral of their product against `γ_{C_j}` is the total `Z(I)` of all the
+indices (`setZ`, part (n)) for the weights `ξ ↦ w_p(B_j ξ)` of the coordinates with the
+measure `g`. And, with `H`, `d` and `r` as in the last sentence of (ii), local weights of the
+field with the supports `supp p` give the local weights `ξ ↦ w_p(B_j ξ)` of the coordinates,
+with the supports `(supp p)^ρ` at `ρ = (2^j − 1) · r`.
+(v) *At the flat form of the non-tree links.* For `H = β · nonTreeHessMat Nc a` with `a ≥ 0`,
+`β > 0` and `b = β · (3072 + 400 · a)`: against `γ_{C_j}`, measurable functions `F₁`, `F₂`
+of the field on two sets of indices whose cells are farther apart than `2 · (2^j − 1)` are
+independent, as in (iii).
+
+*What this part says, and what it does not.* Its statements hold no integral of the wave:
+the first three are on a real square matrix, the fourth on centred Gaussian measures, the
+fifth on a product of one probability measure over the indices, the sixth on a product of
+the standard Gaussian measure. At the lattice their matrix is the matrix of the flat form of
+the non-tree links, whose inverse part (m) bounds entry by entry. The block Hessian
+`curvedQuadHessMat` of parts (d) to (l), the matrix of the second order of the block
+integral at a background, is not taken apart here, and no statement of this part joins the
+slices to the comparison of the block integral with the Gaussian integral of that matrix.
+The weights of the field of the scale `2^j` are local weights of the coordinates on supports
+that hold every index within `(2^j − 1) · r` of a support of the field; the condition of part
+(n) for the tails of the connected coefficients has the number of the coordinates of a
+support in an exponent, and no bound of connected coefficients is drawn here.
 
 ### 5.14 At the arrangements of every group with a faithful carrier
 
@@ -3979,6 +7579,155 @@ configuration), the arrangement `ρ(U)` has
 
 and the second order of the deficit of every square, for the further turn that any `v` gives,
 is `q_curl + q_cos + q_para`, as in 5.2.
+
+**Proven** (`sum_bracket_pair_eq_killingBilinear`, `carrierBasis_isFrobOrthonormal`,
+`carrierBasis_span`, `frobInner_carrierBasis`, `carrierBasis_bracket`, `carrierBasis_killing`,
+`carrierFrame`, `keepsSpan_carrierFrame`, `keepsSpan_carrierFrame_inv`). Let `G` be a group
+with a faithful carrier `ρ` of dimension `d`, let `𝔤` be its Lie algebra of skew-Hermitian
+`d × d` matrices (`lieAlg`) and `m` its real dimension. There is a family `T₁, …, T_m` in `𝔤`
+(`carrierBasis`) with `⟨T_a, T_b⟩ = δ_ab` such that every `w` of `𝔤` is `Σ_a ⟨T_a, w⟩ · T_a`.
+Every commutator `T_a T_b − T_b T_a` is a real combination of the family, and
+
+    Σ_{a,b} ⟨T_a T_b − T_b T_a, T_c⟩ · ⟨T_a T_b − T_b T_a, T_e⟩ = c_R · δ_ce ,
+
+with `c_R > 0` the constant of the carrier. So the family is a frame of a Lie subalgebra, in
+the sense of 5.6, with the constant `c_R` (`carrierFrame`). The steps. For a skew-Hermitian `X`
+and any `Y`, `Z`: `⟨X Y − Y X, Z⟩ = −⟨Y, X Z − Z X⟩`. So the sum over `b` is the expansion of
+`⟨T_a T_c − T_c T_a, T_a T_e − T_e T_a⟩` in the family, the first commutator being a member of
+`𝔤`; and the sum of these over `a` is the form of the carrier at `T_c`, `T_e`, which is
+`c_R · ⟨T_c, T_e⟩` (`sum_bracket_pair_eq_killingBilinear`, stated for every real subspace of
+skew-Hermitian matrices closed under the commutator). For every turn `g` of `G` the matrix
+`ρ(g)`, and its inverse, keep the span of the frame, since `ρ(g) X ρ(g)*` lies in `𝔤` for every
+`X` of `𝔤` (`keepsSpan_carrierFrame`, `keepsSpan_carrierFrame_inv`).
+
+**Proven** (`plaquetteHolonomy4D_carrierField`, `wilsonHessMatPara_sq_sum_carrier`,
+`wilsonHessMatPara_logDet_le_carrier`, `energy_carrierField`, `off_floor_with_cos_carrier`,
+`determinant_with_cos_carrier`). So the count of 5.6 and the bounds under a determinant hold at
+every configuration `U` of turns of `G`, on a box with every side at least 3, with the frame of
+the carrier and no hypothesis on the generators. The turn of the ball around a square, for the
+arrangement `ρ(U)`, is `ρ` of the turn of the ball for `U`
+(`plaquetteHolonomy4D_carrierField`); let `S_p` be its skew part and `π` the projection on
+`𝔤`. Then
+
+    Σ_{i,j} (H_para)_{ij}² = 3 c_R · Σ_p ⟨π(S_p), π(S_p)⟩ ;
+
+for every symmetric matrix `B` such that the forms of `B` and of `B + H_para` lie between
+`c₀ > 0` and `Λ` times the sum of the squares,
+
+    ½ ( log det (B + H_para) − log det B ) ≤ ½ Tr( B⁻¹ H_para ) − ( 3 c_R / (4 Λ²) ) · Σ_p ⟨π(S_p), π(S_p)⟩ ;
+
+for every matrix `K` that keeps the knob, the entries of `M = K + H_W + H_cos + H_para` between
+steps of different knobs satisfy
+
+    ( 3 c_R / 2 ) · Σ_p ⟨π(S_p), π(S_p)⟩ ≤ Σ_{i,j} (M_⊥)_{ij}² ;
+
+and if moreover `K` is symmetric and the forms of `K` and of `M` lie between `a > 0` and `b`
+times the sum of the squares,
+
+    det K > 0,    det M > 0,    Tr( K⁻¹ H_W ) = 0,    Tr( K⁻¹ H_cos ) ≤ 0,
+    ( 3 c_R / (8 b²) ) · Σ_p ⟨π(S_p), π(S_p)⟩ − ½ Tr( K⁻¹ H_para ) ≤ ½ ( log det K − log det M ) .
+
+These are the statements of 5.6, 5.8 and 5.13 (m) for a frame kept by every coupler, at the
+frame of the carrier: they hold for every group with a faithful carrier, with its own constant
+`c_R`.
+
+*The deficit and the slope of the comparison in two terms.*
+
+**Proven** (`deficit_eq_half_sin_add_half_cos`, `frobNormSqC_projLie_le`, `quartRem_nonneg`,
+`plaqSum_eq_dim_sub_para_sub_quart`, `paraEnergy_eq_hessPara`,
+`deficit_eq_hessPara_add_quartRem`, `defectSlope_eq_paraSlope_add_quartSlope`,
+`paraSlope_eq_hessPara`). The deficit of a square, and with it the slope of the comparison, is
+the sum of a term that the third channel carries and a term that is never negative. For a
+unitary matrix `V` of size `d` write `S(V) = ½ (V − V*)` and `C(V) = ½ (V + V*)`. Then
+
+    d − Re Tr V  =  ½ ⟨S(V), S(V)⟩ + ½ ⟨1 − C(V), 1 − C(V)⟩ .
+
+Let `G` have a faithful carrier. At a configuration `U` on any box let `S_p` and `C_p` be these
+two parts of the turn of the ball around the square `p`, and `π` the projection on `𝔤`. Put
+
+    E(U) = Σ_p ⟨π(S_p), π(S_p)⟩ ,
+    R(U) = ½ Σ_p ( ⟨S_p, S_p⟩ − ⟨π(S_p), π(S_p)⟩ ) + ½ Σ_p ⟨1 − C_p, 1 − C_p⟩        (`paraEnergy`, `quartRem`).
+
+The projection does not increase the square, so `R(U) ≥ 0`. With `P` the number of squares of
+the box and `Σ_p s(U_p)` the sum of the readings of the squares,
+
+    Σ_p s(U_p)  =  d · P − ½ E(U) − R(U) .
+
+On a box with every side at least 3, `E(U) = (3 c_R)⁻¹ · Σ_{i,j} (H_para)_{ij}²` by the count
+above, so
+
+    d · P − Σ_p s(U_p)  =  (6 c_R)⁻¹ · Σ_{i,j} (H_para)_{ij}² + R(U) .
+
+The total deficit of the box is a fixed multiple of the sum of the squares of the entries of
+`H_para`, plus the remainder `R`. The full box has twice the squares of the half box, so the
+constant `d · P` drops out of the slope `A′` of 4.1: for every setting `β` and every side `L`,
+
+    A′(β; L)  =  ( ⟨½ E⟩_full − 2 ⟨½ E⟩_half ) + ( ⟨R⟩_full − 2 ⟨R⟩_half )        (`paraSlope`, `quartSlope`),
+
+the means at the setting `β` in the full and in the half box of the side `L`. For `L ≥ 3` the
+first bracket is `(6 c_R)⁻¹ · ( ⟨Σ (H_para)²⟩_full − 2 ⟨Σ (H_para)²⟩_half )`.
+
+**Proven** (`defectSlope_eq_vorticityShift`, `defectSlope_nonneg_at_lastColdOf`,
+`defectSlope_and_vorticityShift_have_one_sign`, `vorticityShift_nonneg_at_lastColdOf`,
+`vorticityShift_eq_paraSlope_add_quartSlope`). Let `(G, L)` be a compact connected simple Lie
+group. The **vorticity shift** of a side `N` at a setting `β` is twice the sum, over the
+couplers of the half box, of the mean of the squared curl of the force at the coupler (the sum
+of its squares over the pairs of members of the frame of `𝔤`, `linkVorticitySqOnGroup`), less
+that sum for the full box (`vorticityShift`). For `N ≥ 2` and every real `β`,
+
+    A′(β; N)  =  β d / ( 4 c_K · dim 𝔤 ) · vorticityShift(β; N) ,
+
+`c_K` the constant of the Killing form of the carrier. So for `β > 0` the slope and the
+vorticity shift are positive together, negative together and zero together. At the last cold
+setting of every side `N ≥ 1` the slope is not negative, since the comparison is `1/80` there
+and above `1/80` at every higher setting; and for `N ≥ 2` the vorticity shift is not negative
+there. If the carrier is faithful, then for `N ≥ 2` the multiple `β d / (4 c_K · dim 𝔤)` of the
+vorticity shift is the sum of the two brackets of the preceding block, with `c_R = c_K`.
+
+**Proven** (`su2_one_sub_cosPart`, `su2_frobNormSqC_one_sub_cosPart`,
+`mem_lieAlg_of_skew_traceless`, `quartRem_eq_quarter_sum_sq`, `paraEnergy_of_det_one`,
+`defectSlope_of_det_one`, `su2_defectSlope_eq_para_add_quartic`). For a faithful carrier of
+dimension `2` whose matrices have determinant `1`, both terms are functions of the readings of
+the squares. For a unitary `2 × 2` matrix `V` of determinant `1`, the matrix `1 − C(V)` is
+`(1 − Re V₀₀)` times the identity, and
+
+    ⟨1 − C(V), 1 − C(V)⟩  =  ½ (2 − Re Tr V)² .
+
+The algebra `𝔤` of a faithful carrier of dimension `2` holds every skew-Hermitian `2 × 2`
+matrix of trace zero: its members are skew-Hermitian and of trace zero, three real coordinates
+tell such matrices apart, and its dimension is at least `3`. So `π(S_p) = S_p`, and at every
+configuration, with `χ_p = s(U_p)`,
+
+    E(U) = Σ_p ( 2 − χ_p² / 2 ) ,        R(U) = ¼ Σ_p ( 2 − χ_p )² ,
+
+square by square `2 − χ_p = (1 − χ_p²/4) + ¼ (2 − χ_p)²`. For every setting and every side,
+
+    A′(β; L)  =  ( ⟨Σ_p (1 − χ_p²/4)⟩_full − 2 ⟨Σ_p (1 − χ_p²/4)⟩_half )
+                   + ( ⟨¼ Σ_p (2 − χ_p)²⟩_full − 2 ⟨¼ Σ_p (2 − χ_p)²⟩_half ) .
+
+This is the slope of the comparison of SU(2) in its defining representation
+(`su2_defectSlope_eq_para_add_quartic`).
+
+*Heat-kernel universality, non-toral spatial twists, and the quantitative admissibility gate.*
+While the present proof works directly with the single-plaquette Wilson action across faithful
+carriers, a closely allied desired structural goal is uniform, bulk-transition-free ultraviolet
+control across every compact connected simple Lie group and central quotient under Fegan's
+heat-kernel action `K_t^G` (`UniversalHeatKernelTwist`). On every member of the twenty-six-group
+concrete simple roster (audited against the Freudenthal–de Vries strange-formula sum
+`freudenthal_de_vries_conc26_sum`), Fegan's Jacobian stays unimodal with an explicit `π²`
+coset-image gap on the half-radius small-field ball `|X|_{a=2} ≤ π/(2√2)` while refusing the
+`SO(3)` cut locus (`fegan_jacobian_half_radius_sandwich`, `half_radius_coset_image_gap_ge_pi_sq`,
+`so3_cut_locus_image_gap_zero`). For isolating zero modes on compactified spatial tori
+`T³_Ω × ℝ`, non-toral twists kill the centralizer `𝔤^Ω = {0}` on `24` of the `26` concrete
+groups—including every exceptional type `G₂, F₄, E₆, E₇, E₈`—beside the sharp Kac–Smilga residual
+floor `dim 𝔤^Ω ≥ 1` on `SO(9)` (`twist_dichotomy_conc26_and_exceptionals`,
+`so9_residual_centralizer_min_eq_one`). Combined with the one-loop asymptotic-freedom criterion,
+the indefiniteness of span-2 Symanzik reflections, and the Bhanot–Creutz secondary minimum at `π`
+(`one_loop_asymptotic_freedom_criterion`, `symanzik_temporal_span2_indefinite_reflection_form`,
+`bhanot_creutz_mixed_action_secondary_minimum_at_pi`), these conditions form a purely quantitative
+gate that admits every four-dimensional Fegan simple gauge theory while refuting all eleven
+counter-models across dimension, matter screening, and bulk-coexistence pathologies
+(`heatKernel4D_all26_admitted`, `qf13_countermodel_gate_exact`).
 
 ### 5.15 What Section 5 establishes
 
@@ -4069,8 +7818,84 @@ cutoffs, non-tree chart localisation, volume-free local cell polymer partitions,
 quarter-angle nonlinear relaxation, stapled-kernel normalisation, the exponential-volume
 rank-`m` product-ball tail, general curved-gradient pullback (`‖covCurvGrad‖_F ≤ η_g`),
 large-gauge spectral transport against `coarseBlockBg`, exact gauge invariance of `det H_U`,
-and the full Peierls-complement log-ratio sandwich on `stepStapledWeight` assemble the
-single-step curved-saddle block RG machinery (5.13).
+the full Peierls-complement log-ratio sandwich on `stepStapledWeight` linked identically to
+`coarseBoltzmann4D` and `polymerRem`, principal-submatrix excision with block Schur
+`log det S_A ≤ log det A`, and strict convexity of the gap-equation multiplier along a line of
+kernels assemble the single-step curved-saddle block RG machinery (5.13).
+On the two boxes of one side the Schur form of the full box at a periodic image is twice that of
+the half box, at any field it is at least twice that of the half box at the mean of the field
+over the two sites above each site, and the Gaussian weight of the block step doubles at
+periodic images up to a factor that tends to one as the side grows (5.13).
+
+*The expansion in the couplings of a Gaussian weight, the deficit in two terms, and the
+gradient without divergence (5.4, 5.13, 5.14).* For a Gaussian weight whose form is bounded
+below, with a measurable factor of polynomial growth on every block of coordinates, switching
+on the entries of the form between a cluster of blocks and the rest is carried to every depth.
+The partition function of a set of blocks is the sum, over the partitions of the set, of the
+products of the activities of the parts; the activities are iterated integrals over the scales
+of the entries, bounded on the admitted forms and continuous along their paths; and the lower
+bound of the form is kept at every scale by convexity (5.13). The absolute values of the
+activities of the clusters grown from one block, summed with a weight `x` to the number of the
+further blocks, are at most the partition function of the block plus a multiple of the
+weighted row sum `D` of the entries of the form between the blocks, and the bound holds no
+count of the blocks; the activity of a cluster is the same from whichever of its blocks it is
+grown; and the sum over the clusters through one block that the criterion of the gas of
+polymers asks is at most a multiple of `D` (5.13). When that sum is at most the exponent `a`
+of its weight, the partition function of every set of blocks is positive, and its logarithm
+differs from the sum of the logarithms of the partition functions of the single blocks by at
+most `a` for each block (5.13). The logarithm of the partition function is the sum, over the
+subsets of the set of blocks, of connected coefficients; the sums of their absolute values over
+the sets through one block, with a weight `λ` to the number of the blocks, are bounded with no
+count of the blocks, by comparison with the gas of clusters whose activities have the opposite
+sign; and the coefficients are carried by the injective maps of the blocks that carry the
+partition functions (5.13). For the Gaussian blocks of a double cover with slabs, whose
+factors and forms are those of the base inside every window, the logarithm of the partition
+function of the cover is twice that of the base up to the number of the blocks times an amount
+that decreases geometrically in the number of the slabs, and the same holds for every gas of
+clusters whose activities vanish at the sets that are not linked, are those of the base inside
+every window, and have pinned sums (5.13). For the Wilson lattice itself, with no expansion,
+the comparison `A(β; L)` of the two boxes is at every coupling twice the sum of the connected
+coefficients of the totals of the half box over the sets of links that meet every slab, minus
+the sum of those of the full box over the sets of links outside the windows (5.13). Local
+weights within `ε_p` of one are a gas of clusters of plaquettes, with activities bounded by
+those of the numbers `ε_p`; under the condition
+`Σ_{p ∋ c} ε_p (λ e^{a} e^{λ a})^{|supp p|} ≤ λ a` at every coordinate the sums of the connected
+coefficients of their totals over the sets of at least `n` coordinates through one coordinate
+are at most `λ a / λⁿ`, and for the Wilson lattice with `β · sup |s| ≤ 1/4000` the comparison of
+the two boxes is at most `64 L⁴ / 2^L` at every side, so that every box of a side `L ≥ 33` is
+cold (5.13). The Mayer weights of local weights are at most products of power means, by
+Finner's inequality, and they are zero on every set of plaquettes that is not twice covered
+when the weights have integral one in each of their coordinates; for the Wilson lattice, with
+the weights divided by the Haar integral of `exp(β s)` and `M₆` the sixth power mean of one
+plaquette against one, `340 M₆ ≤ 1` gives the comparison at most `(128/5) L⁴ / 2^L` at every
+side `L ≥ 2`, and `β · sup |s| ≤ 1/700` gives a cold box at every side `L ≥ 31` (5.13). The total
+deficit of a box is
+a fixed multiple of the sum of
+the squares of the entries of the third channel plus a remainder
+that is never negative, and the slope of the comparison is the corresponding sum of two
+differences of means; for a carrier of dimension `2` with matrices of determinant `1`, and so
+for SU(2), both terms are polynomials in the readings of the squares (5.14). The gradient of a
+function that the re-basing of the ball does not change has no divergence, and for it the curl
+channel is the sum of squares `B` plus the form `W`, with no basing fixed (5.4).
+
+*The inverse of a form of finite range, one scale at a time (5.13).* The inverse of a
+symmetric matrix `H` whose form lies between `c > 0` and `b` times the sum of the squares is,
+for every `N`, the sum of `N` slices and a remainder. The slice of the scale `2^j` is the
+square of a symmetric matrix, a polynomial in `H` that the doubling of an angle gives; its
+form is at most `4^j / b` times the sum of the squares; and where `H` has the range `r` in a
+distance of the indices, it has the range `(2^{j+1} − 2) · r`. The form of the remainder is
+at most `b / (c² · 4^N)` times the sum of the squares. The Gaussian measure of the covariance
+`H⁻¹` is the convolution of the Gaussian measures of the slices and of the remainder, and
+the integral of an integrable function against the Gaussian measure of a remainder is the
+integral, against the Gaussian measure of the next remainder, of its integral over the field
+of one slice. The field of the slice of the scale `2^j` is a matrix of the range `(2^j − 1) · r`
+applied to independent standard Gaussian coordinates: functions of that field on two sets
+farther apart than twice that range are independent, the step of that scale is
+multiplicative on them, and local weights of the field are local weights of the coordinates
+on supports widened by that range. At the matrix of the flat form of the non-tree links,
+with `b = β · (3072 + 400 · a)` and `c = β · min(1/46208, a/32)`, no constant holds a side of
+the box. These statements hold no integral of the wave, and they do not take apart the block
+Hessian (5.13).
 
 *What the wave did.* The wave weighs an arrangement by the deficits of its squares, and the
 deficit of a square is read from one turn of the ball. To the second order of a further turn
@@ -4146,16 +7971,18 @@ it presses the logarithm down.
 | `posDef_logDet_and_trace_bounds_of_form_sandwich` | `CurvedGaussianDetEvaluationAndOddTaylorFlow4D` |
 | `curvedQuadHessMat_smallLink_logDet_and_trace_bounds`, `frobNorm_smoothBackground_sub_one_le_of_links_near_one`, `curvedQuadHessMat_smoothBackground_logDet_and_trace_bounds` | `TraceTermsOfTheBlockHessianAtBackgroundsWithEveryLinkNearOne4D` |
 | `covSmoothQuarter_normalized_stapledSaddle_pullback_of_gradBound`, `covSmoothQuarter_effectiveAction_detRatio_rankMTail_of_gradBound`, `curvedQuadHessMat_twoBg_spectral_sandwich`, `curvedQuadHessMat_smoothBg_vs_coarseBlockBg_linearTransport_detRatio`, `curvedQuadHessMat_smoothBg_vs_coarseBlockBg_logDet_and_trace_bounds`, `curvedQuadHessMat_gaugeTransform_det_eq`, `setIntegral_compl_chartSet_wilson_le_peierls`, `stepStapledWeight_wilson_log_ratio_sandwich_of_gradBound` | `CurvedBlockIntegralFullStepAndLargeGaugeSpectral4D` |
+| `stapledLinkNorm_ge_haarBumpMass_mul_exp_stapledLinkAct`, `stapledLinkKer_le_linkKerCap`, `stapledBlockKer_le_pow_linkKerCap`, `haarBumpMass_ge_half_inv_pow`, `linkKerCap_le_two_mul_pow_mul_exp`, `linkKerCap_at_inverse_scale_le`, `blockIntegrand_le_chartComplementCap_of_not_mem_chartSet`, `setIntegral_compl_chartSet_wilson_le_chartComplementCap`, `stepStapledWeight_wilson_eq_chartSet_add_compl`, `stepStapledWeight_wilson_log_ratio_le_max_compl_ratio`, `stepStapledNonChartTail_eq_sum_exactNonChartSector`, `setIntegral_compl_chartSet_wilson_le_sum_exactNonChartSector_add_roughCap`, `stepStapledWeight_wilson_log_ratio_sandwich_relative`, `covSmoothQuarter_chartIntegral_absolute_bounds_of_gradBound`, `stepStapledWeight_wilson_log_ratio_sandwich_closedForm` | `BlockStepComplementWithSmallBallNormalizerAndCellwiseTail4D` |
 | `curvedQuadHessMat_isSymm_and_quadForm_eq`, `covSmoothQuarter_normalized_effectiveAction_detRatio_sandwich`, `posDef_logDet_oddTaylor_upper_bound`, `posDef_linearTransport_half_thirdOrder_bound`, `linearTransport_jensen_freeEnergy_upper_bound` | `CurvedGaussianDetEvaluationAndOddTaylorFlow4D` |
 | `nonTree_plaq_stapled_quadratic_coercive`, `chartPullback_log_det_cancels_jacobian`, `hasDerivAt_log_coarseBoltzmann4D_stapled_oneParam`, `nielsenHughes_spin1_minus_orbital_eq_11_div_3` | `OneLoopBackgroundDetShift4D` |
 | `coverSite4D_wilsonAction4D_eq_two_mul`, `doubled_cover_log_det_diff_le`, `nonTree_curved_haar_enhanced_coercive`, `smallField_fibre_and_peierls_swapDefect_le` | `SmallFieldBrascampLiebFibre4D` |
 | `stapledLinkKer_bch_quadratic_wire_weld`, `torus_bloch_walsh_plancherel`, `covariant_walsh_fiber_curl_ge_two_normSq`, `stapledBlockKer_hessian_walsh_coercive` | `CovariantStapledHessianWeld4D` |
-| `nonTreeHessMat_spectral_bounds`, `doubled_cover_nonTreeHess_log_det_diff_le`, `simpleLie_curved_nonTreeHess_log_det_diff_le`, `concrete_nonTreeHess_bochner_swap_le` | `IntraBlockFibreWeld4D` |
+| `nonTreeHessMat_spectral_bounds`, `doubled_cover_nonTreeHess_log_det_diff_le`, `simpleLie_curved_nonTreeHess_log_det_diff_le`, `concrete_nonTreeHess_bochner_swap_le`, `nonTreeContractionFactor_bounds`, `nonTreeHess_log_det_error_tendsto_zero` | `IntraBlockFibreWeld4D` |
 | `dressedBoltzmann4D_pullbackConfig4D_eq_sq`, `matrix_inv_exp_decay_beta_uniform`, `nonTreeFlatHessian4D_coercive` | `DressedBlockedTheory4D` |
 | `nonTreeHessMat_inv_exp_decay`, `concrete_nonTree_smallField_and_peierls_swapDefect_le`, `stapledStepBound_of_concrete_nonTreeHess_decomp`, `concrete_nonTree_bochner_two_point_exp_decay`, `brascampLieb_interval_var_le`, `holley_stroock_var_le` | `IntraBlockHessianDecay4D` |
 | `symm_matrix_inv_exp_decay_arcosh`, `parity_reaches_demkoMossSmithRate`, `quadFormMat_nonTreeHessMat_ge_sharpCoercivity`, `nonTreeHessMat_inv_sharp_decay`, `sharpSchurCoarseMat_offDiag_exp_decay` | `SharpNonTreeCombesThomas4D` |
 | `schurCoarseMat_gaussian_integral_pushforward`, `schurCoarseMat_offDiag_exp_decay`, `schurStepMat_plaquette_sandwich`, `mobiusCluster_sum_eq_log_ratio`, `mobiusCluster_locality_and_shift`, `extractedDecomposition_exact`, `reblockPolymerActivity_banach_contract_general`, `gaussianSchur_pinned_banach_and_wrap_bounds` | `BlockedWeightSchurExtraction4D` |
 | `multicomp_schurCoarseMat_gaussian_pushforward`, `multicomp_doubled_cover_gaussZ_log_ratio_le`, `curved_nonTree_schur_integral_two_sided_sandwich`, `schurDressedTube_oneStep_of_curved_decomp` | `CurvedSchurSaddlePushforward4D` |
+| `jointIntraBlockQuad_pull`, `two_mul_jointIntraBlockQuad_meanFluct_le`, `quadFormMat_schurCoarseMat_pullField`, `two_mul_quadFormMat_schurCoarseMat_meanField_le`, `quadFormMat_schurCoarseMat_pullField_meanField_le`, `exp_schur_pullField_eq_sq`, `exp_schur_le_exp_schur_meanField_sq`, `sum_pullField_schurCoarseMat_pullField`, `abs_two_mul_log_gaussian_blockWeight_sub_log_pullField_le`, `gaussian_blockWeight_sq_le_exp_mul_pullField`, `gaussian_blockWeight_pullField_le_exp_mul_sq`, `gaussian_blockWeight_le_exp_mul_meanField_sq` | `SchurFormOfTheBlockStepAtThePeriodicImageOfAHalfBoxField4D` |
 | `schurSaddle_sharp_sup_le`, `sharpNonTree_reblock_banach_half_contract`, `gaussianSchur_sharp_pinned_banach_and_wrap_bounds` | `SharpSchurPolymerContraction4D` |
 | `stepStapledWeight_eq_nonTreeChart_add_tail`, `stepStapledNonChartTail_l1_le`, `threeZone_chartBootstrap_l1_le` | `NonTreeChartLocalizationAndSaddleSplit4D` |
 | `coarseBlockBg_plaquetteHolonomy_eq`, `coarseBlockBg_symanzikRectAction_eq`, `chartSaddle_sandwich_to_threeZone_l1` | `CoarseBlockBackgroundActionAndChartCutoff4D` |
@@ -4169,6 +7996,37 @@ it presses the logarithm down.
 | `density_sandwich`, `chart_integral_sandwich` | `WilsonChart` |
 | `cos_on_two_links`, `cos_para_color`, `six_with_cos`, `off_floor_with_cos` | `WilsonCosine` |
 | `trace_product_nn`, `trace_cos_nonpos`, `pos_of_floor`, `determinant_with_cos` | `WilsonDeterminant` |
+| `bkarEquivIndicatorMat`, `bkarLayeredInterpMat`, `bkarWeakenedCov`, `bkar_ultrametric_interp_posSemidef_and_nonPsd_foil`, `bkar_single_root_peeling_ftc`, `bkarPartitions`, `bkarHardCoreConfigs`, `bkar_cluster_peeling_eq_partition_and_hardCore_polymer_sum`, `bkarPolymerSystem`, `bkar_pinned_kp_depth_bound_volume_independent`, `bkarLiftClusterHalfToFull`, `bkar_doubled_cover_short_exact_cancel_and_sfbl4_discharge`, `bkar_massless_zero_decay_volume_divergence_foil`, `bkar_su2_su3_u1_smallField_cluster_and_sfbl4_weld_4D` | `BrydgesKennedyForestFormulaAndSmallFieldCluster4D` |
+| `kpTailCutoffLogVol`, `kpTruncatedPatchPotential`, `kpTruncatedClusterSplit_uniform_patch_and_tail`, `kpCutoffZero_volume_collapse_foil`, `exp_sub_one_abs_le_two_mul_abs`, `umst4c_pureExponent_weakenedStepRecord_of_kpTail`, `umst4c_additive_wall_eliminated_by_truncated_patch`, `kpTruncatedPatch_mandatoryCover_exitTube_projection`, `kpTruncatedPatch_hotWilson_exclusion`, `kpTruncatedPatch_scoped_poincare_cold_bridge`, `l3Line_twoLoop_sweetSpot_step_closure_4D`, `tcpe_su2_and_su3_anchor_and_candor` | `TruncatedClusterPatchExponentiationAndUMSTDischarge4D` |
+| `involutionEvenPart`, `involutionOddPart`, `involutionEvenOdd_symm_and_add`, `evenOdd_logCosh_symmetrization`, `evenOdd_logCosh_jensen_le`, `real_log_cosh_nonneg_and_le_half_sq`, `real_log_cosh_ge_half_sq_sub_twelfth_pow4`, `evenOdd_logCosh_twoLoop_cumulant_bound`, `evenOdd_logCosh_twoLoop_beta_expansion`, `gaussianDomainZ`, `gaussianDomainMeasure`, `isProbabilityMeasure_and_negPreserving_gaussianDomainMeasure`, `gaussian_oneLoop_and_nonGaussian_effAction_upper_bound`, `linkInv4D`, `measurePreserving_linkInv4D`, `all_sun_haar_evenOdd_logCosh_jensen_weld` | `EvenOddLogCoshJensenAndTwoLoopCumulantBound4D` |
+| `real_smul_eq_complex_smul`, `sum_bracket_pair_eq_killingBilinear`, `carrierBasis`, `carrierBasis_isFrobOrthonormal`, `carrierBasis_span`, `frobInner_carrierBasis`, `carrierBasis_bracket`, `carrierBasis_killing`, `carrierFrame`, `carrierFrame_T`, `keepsSpan_carrierFrame`, `keepsSpan_carrierFrame_inv`, `carrierField`, `plaquetteHolonomy4D_carrierField`, `wilsonHessMatPara_sq_sum_carrier`, `wilsonHessMatPara_logDet_le_carrier`, `carrierEnergy`, `energy_carrierField`, `off_floor_with_cos_carrier`, `determinant_with_cos_carrier`, `tracelessSkew`, `exists_colorFrame`, `exists_lieSubalgebraFrame_of_dim` | `FrameOfAFaithfulCarrierAndParamagneticWholeField4D` |
+| `quadFormMat_add_smul`, `abs_quadFormMat_le`, `quadFormMat_diagonal_const`, `integrable_exp_neg_mul_sum_sq`, `mul_exp_neg_le`, `continuous_quadFormMat`, `hasDerivAt_gaussWeight_line_pointwise`, `hasDerivAt_integral_gaussWeight_line_of_bound`, `hasDerivAt_integral_gaussWeight_line`, `coercive_line_nhds`, `integral_gaussWeight_line_ftc`, `quadFormMat_eq_two_mul_cross_sum`, `integral_gaussWeight_line_ftc_cross`, `restrictIn`, `restrictOut`, `quadFormMat_eq_add_of_block`, `integral_gaussWeight_of_block`, `gaussWeight_first_peeling_step`, `polyGaussConst`, `polyGaussConst_nonneg`, `one_add_pow_mul_exp_neg_le`, `poly_mul_weight_le`, `nonneg_of_polyBound`, `polyBound_mul_form`, `integrable_gaussWeight_of_polyBound`, `abs_integral_gaussWeight_le_of_polyBound`, `continuousAt_integral_gaussWeight_path`, `continuous_integral_gaussWeight_path`, `hasDerivAt_integral_gaussWeight_line_of_polyBound`, `hasDerivAt_integral_gaussWeight_line_poly`, `polyBound_mul_form_pow`, `hasDerivAt_integral_gaussWeight_line_pow`, `integral_gaussWeight_line_ftc_poly`, `integral_gaussWeight_line_ftc_cross_poly`, `gaussWeight_first_peeling_step_poly` | `GaussianWeightAlongALineOfFormsAndTheFirstPeelingStep4D` |
+| `DepOn`, `pairFactor`, `clamp01`, `maskTo`, `scaleCross`, `pinchId`, `PolyGrowth`, `Adm`, `quadFormMat_scaleCross_zero`, `quadFormMat_scaleCross`, `coercive_scaleCross`, `quadFormMat_pinchId`, `coercive_pinchId`, `adm_scaleCross`, `adm_pinchId`, `gaussNorm`, `gaussNorm_pos`, `integral_gaussWeight_fullSpace_split`, `coords`, `BlockFactors`, `stopVal`, `partFn`, `act`, `act_zero`, `act_succ`, `linkSum`, `partFn_empty`, `abs_stopVal_le`, `continuous_stopVal_path`, `act_bound_and_continuous`, `act_congr_matrix`, `pairInt`, `linkSumAt`, `peeling_identity`, `polymerAct`, `partFn_peel_at`, `polymerAct_singleton`, `partFn_cluster_expansion` | `GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D` |
+| `deficit_eq_half_sin_add_half_cos`, `frobNormSqC_projLie_le`, `su2_one_sub_cosPart`, `su2_frobNormSqC_one_sub_cosPart`, `trace_unitarySinPart_of_det_one`, `su2Coords`, `eq_zero_of_skew_traceless_of_su2Coords`, `plaqSin`, `plaqCosDefect`, `paraEnergy`, `quartRem`, `quartRem_nonneg`, `wilsonPlaq_eq_dim_sub`, `plaqSum_eq_dim_sub_para_sub_quart`, `paraEnergy_eq_hessPara`, `deficit_eq_hessPara_add_quartRem`, `projLie_carrierFrame_of_mem`, `mem_lieAlg_of_skew_traceless`, `plaqSin_mem_lieAlg_of_det_one`, `quartRem_eq_quarter_sum_sq`, `paraEnergy_of_det_one`, `continuous_paraEnergy`, `continuous_quartRem`, `paraSlope`, `quartSlope`, `defectSlope_eq_paraSlope_add_quartSlope`, `paraSlope_eq_hessPara`, `vorticityShift_eq_paraSlope_add_quartSlope`, `defectSlope_of_det_one`, `su2_defectSlope_eq_para_add_quartic`, `siteGauge`, `gaugeDirection`, `gaugeDirection_skew`, `gaugeTransform4D_siteGauge_expUnitary`, `IsLinkGradient`, `sum_frobInnerC_gaugeDirection`, `frobInnerC_covDiv_eq_zero_of_gaugeInvariant`, `covDiv_skew`, `covGaugeFixForm_eq_zero_of_gaugeInvariant`, `totalCurlForm_eq_bochner_add_weitzenbock_of_gaugeInvariant` | `ParamagneticAndQuarticSplitOfTheSlopeAndDivergenceOfInvariantGradients4D` |
+| `bsq`, `sum_coords_eq_sum_blocks`, `prod_coords_eq_prod_blocks`, `BlockDom`, `linkExp`, `prod_insert_linkExp`, `blockDom_pairFactor`, `prod_pow_mul_exp_le`, `blockC`, `blockC_succ`, `superR`, `superR_zero`, `superR_zero_le`, `superR_insert_link`, `superR_hasDerivAt`, `linkInt`, `superR_ftc`, `sum_mul_linkInt`, `linkWt`, `link_integral_le`, `sharp_le_weak`, `offBlock`, `integral_exp_neg_diag`, `integrable_exp_neg_diag`, `gaussNorm_eq_prod`, `gauss_ratio_eq`, `blockDom_mul_weight_le`, `abs_stopVal_le_of_blockDom`, `scaleCross_bounds`, `sum_abs_act_succ_le`, `ActBound`, `actBound_link`, `actBound_zero`, `actBound_succ`, `actBound_all`, `sum_pow_card_mul_abs_act_le`, `sum_pow_card_mul_abs_act_le_superR`, `sum_pow_card_mul_abs_act_root_le`, `polymerAct_insert_eq`, `sum_pow_card_mul_abs_polymerAct_le` | `GaussianClusterActivitiesBoundedByTheRowSumsOfTheCouplings4D` |
+| `mem_bkarPartitions`, `singleton_mem_bkarPartitions`, `subset_of_mem_bkarPartitions`, `ssubset_of_mem_bkarPartitions`, `eq_of_sum_bkarPartitions_eq`, `act_empty`, `sum_nonempty_pow_card_mul_abs_act_root_le`, `rootAct`, `partFn_peel_root`, `rootAct_singleton`, `polymerAct_eq_rootAct`, `kpAct`, `pinned_sum_kpAct_le`, `kpMajorant_kpAct_le` | `GaussianClusterActivityFromAnyBlockAndThePinnedSum4D` |
+| `mul_exp_neg_le_one_sub`, `one_add_mul_exp_neg_le`, `removal_le`, `step_bounds`, `ratio_bounds_of_pinned_sum`, `exp_bounds_of_pinned_sum`, `partRatio`, `partFn_eq_single_mul_add_sum`, `partRatio_rec`, `partRatio_bounds`, `partFn_pos_and_exp_bounds`, `partFn_one_block_bounds` | `GaussianPartitionFunctionOfCoupledBlocksAgainstTheProductOfTheBlocks4D` |
+| `mob`, `mob_insert`, `sum_mob_powerset`, `mob_eq_of_sum_powerset`, `mob_congr`, `mob_add`, `mob_smul`, `mob_neg`, `mob_sub`, `mob_sum`, `mob_const`, `ind`, `mob_ind`, `mob_restrict`, `mob_mul`, `mob_eq_zero_of_additive_split`, `mob_image`, `Dom`, `Dom.coeff_nonneg`, `Dom.abs_le`, `Dom.congr`, `Dom.mono_right`, `Dom.add`, `Dom.sum`, `Dom.smul`, `Dom.smul_of_le`, `Dom.mul`, `dom_const`, `dom_ind`, `Dom.pow`, `Dom.of_hasSum`, `Dom.inv_one_add`, `Dom.log_one_add` | `MoebiusCoefficientsOfFunctionsOfSetsAndTheirDomination4D` |
+| `PinnedRec`, `PinnedRec.pos`, `PinnedRec.lower`, `PinnedRec.upper`, `PinnedRec.ratio_bounds`, `ratioFn`, `quotFn`, `quotFn_empty`, `quotFn_singleton`, `quotFn_insert`, `PinnedRec.ratioFn_eq`, `dom_ratio_sub_one`, `dom_single_of_dom_ratio`, `dom_quotFn_of_single`, `dom_single`, `dom_log_ratio`, `conn`, `sum_conn_powerset`, `sum_conn_filter_mem`, `conn_image`, `conn_eq_zero_of_mul_split`, `mob_log_sub_log_erase`, `abs_conn_mul_pow_le`, `neg_conn_nonneg`, `sum_abs_conn_le` | `ConnectedCoefficientsOfTheLogarithmOfARecursionWithAPinnedSum4D` |
+| `polymerZ_clique_removal`, `blockIncompat`, `clustersIn`, `mem_clustersIn`, `polymerZ_clustersIn_rec`, `hcZ`, `hcZ_empty`, `hcZ_rec`, `eq_hcZ_of_rec`, `sum_abs_conn_mul_pow_le`, `sum_abs_conn_card_ge_le`, `partFn_connected_expansion` | `HardCoreGasOfBlockActivitiesAndTheConnectedExpansionOfTheGaussianBlocks4D` |
+| `sum_le_sum_through_blocks`, `sum_abs_card_ge_le`, `log_sub_two_mul_log_eq`, `abs_log_sub_two_mul_log_le` | `ComparisonOfASystemWithItsDoubleFromTheConnectedCoefficients4D` |
+| `partFn_union_of_uncoupled`, `partRatio_union_of_uncoupled`, `conn_partRatio_eq_zero_of_uncoupled` | `ConnectedCoefficientsOfTheGaussianBlocksVanishAtUncoupledUnions4D` |
+| `pull₀`, `pull₁`, `copyMat`, `copyMat_one`, `quadFormMat_copyMat`, `integral_copyMat`, `gaussNorm_copy`, `partFn_image_of_copy`, `conn_partRatio_image_of_copy`, `abs_log_partFn_sub_two_mul_log_partFn_le` | `GaussianBlocksCarriedToACopyOfTheCoordinates4D` |
+| `int_eq_of_intCast_eq`, `SlabCover`, `InWin`, `InDom`, `inDom_add_iff`, `SlabCover.eq_of_inDom`, `Near`, `Linked`, `windowSets`, `liftIn`, `SlabCover.eq_liftIn_or_eq_image_tau`, `SlabCover.card_filter_image_eq_two`, `card_ge_of_meets_every_slab`, `SlabCover.filter_image_eq_empty_of_meets_every_slab`, `SlabCover.card_filter_image`, `mem_windowSets_of_linked`, `card_ge_of_linked_of_notMem_windowSets`, `exists_copyEquiv` | `LinkedSetsOfADoubleCoverWithSlabsAndTheirTwoLifts4D` |
+| `Coupled`, `conn_empty`, `linked_of_conn_partRatio_ne_zero`, `CoordCover`, `exists_copies`, `partFn_and_conn_of_window`, `abs_log_partFn_cover_sub_two_mul_log_partFn_base_le`, `abs_log_partFn_cover_sub_two_mul_log_partFn_base_le_of_pinned_sums`, `red`, `eq_or_eq_add_of_red_eq`, `torusProj`, `torusSwap`, `slabCover_torus`, `coordCover_torus` | `GaussianBlocksOfADoubleCoverWithSlabsAgainstTwiceTheBase4D` |
+| `linked_of_conn_ne_zero`, `exists_section_of_window`, `conn_of_window`, `abs_log_cover_sub_two_mul_log_base_le`, `log_cover_sub_two_mul_log_base_eq`, `hcZ_congr`, `hcZ_image`, `hcZ_union_of_no_cluster_across`, `hcZ_union_of_unrelated`, `abs_log_hcZ_cover_sub_two_mul_log_hcZ_base_le` | `GasOfClustersOnADoubleCoverWithSlabsAgainstTwiceTheBase4D` |
+| `extend`, `integral_mul_of_disjoint`, `LocalWeights`, `weightIn`, `setZ`, `LocalWeights.setZ_empty`, `LocalWeights.setZ_pos`, `setZ_univ`, `LocalWeights.setZ_union_of_unrelated` | `SystemsOfLocalWeightsOnAProductOfProbabilitySpaces4D` |
+| `integral_comp_first_copy`, `near_proj`, `tau_tau`, `not_near_of_window_of_tau`, `PlaqCover`, `setZ_of_window`, `log_integral_cover_sub_two_mul_log_integral_base_eq`, `abs_log_integral_cover_sub_two_mul_log_integral_base_le` | `LocalWeightsOfADoubleCoverWithSlabsAgainstTwiceTheBase4D` |
+| `redSite`, `swapSite`, `redLink`, `swapLink`, `slabFull`, `slabHalf`, `slabCover_links`, `plaqLinks`, `redPlaq`, `swapPlaq`, `plaqCover_links`, `near_of_mem_plaqLinks`, `plaqWeight`, `localWeights_plaq`, `plaqWeight_redPlaq`, `wilsonPartition4D_eq_integral_prod`, `swapDefect4D_eq_sum_conn`, `abs_swapDefect4D_le` | `SwapDefectOfTheWilsonLatticeAsASumOverTheSetsOfLinksOutsideTheWindows4D` |
+| `unionSupp`, `Conn`, `Closed`, `comp`, `closed_comp`, `conn_comp`, `comp_union`, `plaqIn`, `clustersOf`, `total`, `activity`, `total_rec`, `prodWt`, `total_prodWt`, `sum_activity_prodWt_mul_pow_le` | `ClustersOfPlaquettesAndTheRecursionOfAMultiplicativeWeightOfTheirSets4D` |
+| `mayerWt`, `mayerWt_union`, `setZ_eq_total`, `setZ_rec`, `setZ_eq_hcZ`, `abs_activity_mayerWt_le`, `sum_abs_activity_mayerWt_le`, `sum_abs_conn_setZ_card_ge_le`, `abs_log_integral_cover_sub_two_mul_log_integral_base_le_of_near_one` | `LocalWeightsNearOneAsAGasOfClustersAndTheTailsOfTheirConnectedCoefficients4D` |
+| `unshiftSite`, `card_planes_through`, `two_le_card_plaqLinks`, `card_plaqLinks_le`, `card_filter_mem_plaqLinks_le`, `abs_exp_sub_one_le`, `exp_window`, `abs_swapDefect4D_le_of_small_coupling`, `card_link4D_full`, `card_link4D_half`, `abs_swapDefect4D_le_two_pow`, `swapDefect4D_le_one_eightieth_of_small_coupling` | `SwapDefectOfTheWilsonLatticeAtSmallCouplingFromTheGasOfClusters4D` |
+| `lintegral_prod_rpow_le_of_sum_le_one`, `lintegral_prod_rpow_le_of_const_off`, `lmarginal_eq_of_agree`, `lmarginal_prod_le`, `lintegral_prod_le`, `abs_integral_prod_le` | `FinnerInequalityOnAProductOfProbabilitySpaces4D` |
+| `abs_activity_mayerWt_le_of_bound`, `sum_abs_activity_mayerWt_le_of_bound`, `sum_abs_conn_setZ_card_ge_le_of_bound`, `meanPow`, `integrable_abs_sub_one_pow`, `abs_mayerWt_le_prod_meanPow`, `sum_abs_conn_setZ_card_ge_le_of_meanPow`, `abs_log_integral_cover_sub_two_mul_log_integral_base_le_of_meanPow` | `MayerWeightsOfLocalWeightsInMeanPowersAndTheTailsOfTheirConnectedCoefficients4D` |
+| `map_update_prod`, `integral_eq_integral_integral_update`, `MeanOne`, `TwiceCovered`, `mayerWt_eq_zero_of_single`, `mayerWt_eq_zero_of_not_twiceCovered`, `two_mul_card_unionSupp_le`, `abs_activity_mayerWt_mul_pow_le`, `sum_abs_activity_mayerWt_le_of_meanOne`, `sum_abs_conn_setZ_card_ge_le_of_meanOne`, `sum_abs_conn_setZ_card_ge_le_of_meanOne_meanPow` | `ClosedClustersOfLocalWeightsWithConditionalMeanOne4D` |
+| `integral_mul_mul`, `integral_mul_inv_mul`, `integral_plaquetteHolonomy4D_update`, `haarMean`, `nWeight`, `localWeights_nWeight`, `meanOne_nWeight`, `mayerWt_nWeight_eq_zero_of_not_twiceCovered`, `haarMeanPow`, `meanPow_nWeight`, `integral_prod_nWeight`, `log_integral_prod_nWeight`, `abs_swapDefect4D_le_of_meanPow`, `abs_swapDefect4D_le_two_pow_of_meanPow`, `haarMeanPow_le`, `mul_pow_four_le_two_pow_of_le`, `swapDefect4D_le_one_eightieth_of_coupling_le` | `SwapDefectOfTheWilsonLatticeFromTheSixthPowerMeanOfTheNormalizedWeight4D` |
+| `coarseBoltzmann4D_stapled_eq_exp_mul_stepStapledWeight_and_polymerRem`, `excisedSubmat`, `zeroExtendVec`, `excised_principal_submat_coercive_and_blockSchur_logDet`, `integral_one_div_line_defect_eq_and_le_and_lt`, `gapEquation_line_multiplier_lt`, `gapEquation_line_ratio_lt_of_matched_ends`, `vorticityShift`, `defectSlope_eq_vorticityShift`, `defectSlope_nonneg_at_lastColdOf`, `defectSlope_and_vorticityShift_have_one_sign`, `vorticityShift_nonneg_at_lastColdOf`, `dyadicPoly`, `dyadicPoly_zero`, `dyadicPoly_succ`, `dyadicPoly_eval_sin_sq`, `X_mul_sum_dyadicPoly_sq_add`, `dyadicKernel`, `dyadicKernel_zero`, `dyadicKernel_succ`, `dyadicKernel_isSymm`, `mul_sum_dyadicKernel_sq_add`, `dyadicSlice`, `dyadicRemainder`, `dyadicRemainder_zero`, `inv_eq_sum_dyadicSlice_add_dyadicRemainder`, `dyadicRemainder_eq_dyadicSlice_add_dyadicRemainder`, `dyadicSlice_isSymm`, `dotProduct_dyadicSlice_mulVec`, `dyadicSlice_form_bounds`, `dyadicRemainder_form_bounds`, `dyadicKernel_apply_eq_zero_of_lt_dist`, `dyadicSlice_apply_eq_zero_of_lt_dist`, `dyadicSlice_posSemidef`, `dyadicRemainder_isSymm`, `dyadicRemainder_posSemidef`, `dyadic_finite_range_decomposition_of_inverse`, `nonTreeHessMat_inv_dyadic_finite_range_decomposition`, `multivariateGaussian_zero_add_eq_conv`, `dyadicSliceGaussian`, `dyadicSliceGaussian_zero`, `dyadicSliceGaussian_succ`, `dyadicSliceGaussian_eq`, `multivariateGaussian_dyadicRemainder_eq_conv`, `multivariateGaussian_inv_eq_dyadicSliceGaussian_conv`, `dyadicFluctuationStep`, `integral_multivariateGaussian_dyadicRemainder`, `rangeNbhd`, `mem_rangeNbhd`, `mulVec_apply_eq_of_eq_on_rangeNbhd`, `integral_mul_mulVec_of_separated`, `localWeights_comp_mulVec`, `map_pi_gaussianReal_mulVec_eq_multivariateGaussian`, `dyadicFieldKernel`, `dyadicFieldKernel_isSymm`, `dyadicFieldKernel_mul_self`, `dyadicFieldKernel_apply_eq_zero_of_lt_dist`, `map_pi_gaussianReal_dyadicFieldKernel_eq`, `integral_multivariateGaussian_dyadicSlice_eq`, `integral_mul_multivariateGaussian_dyadicSlice_of_separated`, `dyadicFluctuationStep_mul_of_separated`, `integral_prod_multivariateGaussian_dyadicSlice_eq_setZ`, `localWeights_dyadicFieldKernel`, `integral_mul_multivariateGaussian_nonTreeHessMat_dyadicSlice_of_separated` | `MultiscaleUVRGBlockPolymerEngine4D` |
+| `freudenthal_de_vries_conc26_sum`, `fegan_jacobian_half_radius_sandwich`, `half_radius_coset_image_gap_ge_pi_sq`, `so3_cut_locus_image_gap_zero`, `twist_dichotomy_conc26_and_exceptionals`, `so9_residual_centralizer_min_eq_one`, `one_loop_asymptotic_freedom_criterion`, `symanzik_temporal_span2_indefinite_reflection_form`, `bhanot_creutz_mixed_action_secondary_minimum_at_pi`, `heatKernel4D_all26_admitted`, `qf13_countermodel_gate_exact` | `UniversalHeatKernelTwist` |
 
 ---
 
@@ -4380,6 +8238,618 @@ A part of the logarithm of the total that is proportional to the number of squar
 is twice as large for the second box as for the first, and the comparison does not see it. A
 step of one scale is asked for the logarithm of the total of each of the two boxes at the
 doubled side, up to such a part and up to a remainder whose sum along the chain is finite.
+
+**Proven** (`comparison_step_le_of_remainder`, `abs_comparison_step_le_of_remainder`,
+`comparison_step_le_of_blockField_means`, `abs_comparison_step_le_of_blockField_means`). Let `s`
+be continuous, `y, y′ ≥ 0` settings and `N ≥ 1` a side. Let `R_half` and `R_full` be functions
+on the configurations of the boxes `half N` and `full N` with
+
+    Z(y′; half 2N) = ∫ w_y(U) · R_half(U) dU,        Z(y′; full 2N) = ∫ w_y(U) · R_full(U) dU,
+
+each integral over the configurations of its box of the side `N`, and let `U ↦ Ũ` be a map
+from the configurations of the box `half N` to those of the box `full N`. If
+
+    R_half(U)² ≤ e^ω · R_full(Ũ),        R_full(Ũ) ≤ e^o · R_full(U′)
+
+for every configuration `U` of the first box and every configuration `U′` of the second, then
+
+    A( y′ ; 2N ) ≤ A( y ; N ) + o + ω .
+
+If also `R_half > 0`, `R_full(Ũ) ≤ e^ω · R_half(U)²` and `R_full(U′) ≤ e^o · R_full(Ũ)` for
+every `U` and `U′`, then
+
+    | A( y′ ; 2N ) − A( y ; N ) | ≤ o + ω .
+
+When `R_full(Ũ) = R_half(U)²` at every `U`, the first bound holds with `ω = 0`
+(`comparison_step_le_of_remainder_of_sq`). Both bounds hold as well with, in the place of the
+configurations of the two boxes and of the wave `w_y`, two spaces with weights `W ≥ 0` whose
+integrals are `Z(y; half N)` and `Z(y; full N)`, functions `ρ` for which the integrals of
+`W ρ` are `Z(y′; half 2N)` and `Z(y′; full 2N)`, and any map from the first space to the
+second.
+
+The factor `R` is what a step of one scale leaves beside the wave of the setting `y`. The
+first inequality sets the factor of the first box against the factor of the second box at one
+configuration only, the image `Ũ`. For the configuration of the second box that repeats `U` in
+both halves, a part of the logarithm of the factor that is proportional to the number of
+squares is twice as large at `Ũ` as at `U`, and it leaves the inequality. The second
+inequality ranges over the configurations of the second box. The bounds read the factor alone:
+the box of the side `N` at the setting `y` enters through its two totals, and the proof uses
+no estimate of the first box by itself and no number `κ`. The general form is the one for
+further common steps of the two lattices: the spaces are then the block averages of the
+configurations, and `ρ` is the mean of the factor at a given block average.
+
+**Proven** (`comparison_step_le_of_decoration`, `comparison_step_le_of_polymerRem`,
+`abs_comparison_step_le_of_polymerRem`). Let `s` be continuous, `y, y′ ≥ 0` and `N ≥ 1`. For a
+continuous block kernel `K` of unit integral, from the configurations of a box of the side
+`2N` to those of the box of the side `N`, write `D_K(V)` for its coarse Boltzmann weight at the
+setting `y′` (`coarseBoltzmann4D`) divided by the wave `w_y(V)` (`decoration`). Then
+
+    ∫ w_y(V) · D_K(V) dV = Z(y′; ·)        (`integral_wilson_mul_decoration`),
+
+the total of the box of the side `2N`. Let `K_half` and `K_full` be such kernels on the two
+boxes, with `D_half` and `D_full`, and `V ↦ Ṽ` a map from the configurations of the box
+`half N` to those of the box `full N`. If
+
+    D_half(V)² ≤ e^ω · D_full(Ṽ),        D_full(Ṽ) ≤ e^o · D_full(V′)
+
+for every `V` and `V′`, then `A(y′; 2N) ≤ A(y; N) + o + ω`. For the soft block kernels of two
+continuous block maps (`softBlockKer`), with `polymerRem = log D`: if
+
+    | 2 · polymerRem_half(V) − polymerRem_full(Ṽ) | ≤ ω,        | polymerRem_full(Ṽ) − polymerRem_full(V′) | ≤ o
+
+for every `V` and `V′`, then
+
+    | A( y′ ; 2N ) − A( y ; N ) | ≤ o + ω ,
+
+and `2 · polymerRem_half(V) ≤ ω + polymerRem_full(Ṽ)` with
+`polymerRem_full(Ṽ) ≤ o + polymerRem_full(V′)` gives `A(y′; 2N) ≤ A(y; N) + o + ω`.
+
+The step of the comparison is read from the tilt remainder `polymerRem` of 5.13: from how
+nearly it doubles at the configurations that repeat one half in the other, and from its range
+over the configurations of the second box.
+
+**Proven** (`integral_pushWeight`, `comparison_step_le_of_common_kernel`,
+`abs_comparison_step_le_of_common_kernel`). Let `s` be continuous, `y, y′ ≥ 0`, `N ≥ 1`, and
+`K_half`, `K_full` continuous block kernels of unit integral from the two boxes of the side
+`2N` to the two boxes of the side `N`. A continuous kernel `Q` of unit integral carries a
+continuous function `F` of the finer configurations to a function of the coarser ones with the
+same integral,
+
+    (Q F)(V) = ∫ Q(U, V) · F(U) dU,        ∫ (Q F)(V) dV = ∫ F(U) dU        (`pushWeight`, `integral_pushWeight`).
+
+Let `Q_half`, `Q_full ≥ 0` be continuous kernels of unit integral from the configurations of the
+two boxes of the side `N` to those of two coarser boxes, write `C_K` for the coarse Boltzmann
+weight of `K` at the setting `y′` and `C_Q` for that of `Q` at the setting `y`, and let
+`ρ_half`, `ρ_full` be functions on the coarser configurations with
+
+    ( Q C_K )(V) = C_Q(V) · ρ(V)
+
+on each box. Let `V ↦ Ṽ` be a map from the coarser configurations of the first box to those of
+the second. If
+
+    ρ_half(V)² ≤ e^ω · ρ_full(Ṽ),        ρ_full(Ṽ) ≤ e^o · ρ_full(V′)
+
+for every `V` and `V′`, then `A(y′; 2N) ≤ A(y; N) + o + ω`; and with `ρ_half > 0`,
+`ρ_full(Ṽ) ≤ e^ω · ρ_half(V)²` and `ρ_full(V′) ≤ e^o · ρ_full(Ṽ)` as well,
+`| A(y′; 2N) − A(y; N) | ≤ o + ω`.
+
+The kernel `Q` is applied to both lattices: to the wave of the setting `y` on the box of the
+side `N`, and to the coarse weight that the step of one scale leaves there; `ρ` is the ratio of
+the two coarse weights that result. The statement asks of `Q` that it is continuous,
+non-negative and of unit integral, so the two numbers `o` and `ω` may be read after a further
+block step of both lattices, or after several.
+
+**Proven** (`pushWeight_compKer`, `coarseBoltzmann4D_compKer`,
+`bounds_of_the_coarse_weights_of_compKer`, `ratio_bounds_of_compKer`). Let `Q` and `Q₂` be
+continuous kernels, `Q` from the configurations of a box to those of a coarser box and `Q₂`
+from those to the configurations of a third box. Their composite, first `Q` and then `Q₂`,
+
+    (Q₂Q)(U, V′) = ∫ Q(U, V) · Q₂(V, V′) dV        (`compKer`)
+
+is continuous, it is non-negative when `Q` and `Q₂` are, and it is of unit integral when they
+are (`continuous_compKer`, `compKer_nonneg`, `integral_compKer`). The pushforward by the
+composite is the pushforward by `Q₂` of the pushforward by `Q`, and the coarse Boltzmann weight
+of the composite is the pushforward by `Q₂` of the coarse Boltzmann weight of `Q`:
+
+    ( (Q₂Q) F )(V′) = ( Q₂ (Q F) )(V′),        C_{Q₂Q}(V′) = ( Q₂ C_Q )(V′).
+
+Let `K` be a continuous block kernel, `Q, Q₂ ≥ 0`, and `ρ` the ratio after `Q`,
+`( Q C_K )(V) = C_Q(V) · ρ(V)`, with `a ≤ ρ(V) ≤ b` for every `V`. Then for every `V′`
+
+    a · C_{Q₂Q}(V′) ≤ ( (Q₂Q) C_K )(V′) ≤ b · C_{Q₂Q}(V′),
+
+and at every `V′` with `C_{Q₂Q}(V′) > 0` every `ρ′` with
+`( (Q₂Q) C_K )(V′) = C_{Q₂Q}(V′) · ρ′` has `a ≤ ρ′ ≤ b`.
+
+The composite of the common kernel with a further one is again a kernel of the statement
+before, and the ratio of the two coarse weights after it takes its values between the same two
+bounds. A bound of the range of the ratio at one depth of common block steps holds at every
+greater depth: the number `o` does not grow when the two lattices are carried further down
+together.
+
+**Proven** (`sq_mean_le_of_cutoffs`, `comparison_step_le_of_cutoffs`,
+`comparison_step_le_of_common_kernel_of_cutoffs`). With the kernels `K`, `Q` and the ratios
+`ρ_half`, `ρ_full ≥ 0` of the two coarse weights as before, let `χ_half`, `χ_full` be continuous
+functions of the coarser configurations with values in `[0, 1]`, and let `c_half > 0`,
+`ε_full < 1` and `c` be real. If
+
+    ∫ (Q C_K)(V) dV ≤ c_half · ∫ χ_half(V) · (Q C_K)(V) dV        on the first box,
+    (1 − ε_full) · ∫ C_Q(V) dV ≤ ∫ χ_full(V) · C_Q(V) dV          on the second box,
+
+and `ρ_half(V)² ≤ e^c · ρ_full(V′)` for every `V` with `χ_half(V) ≠ 0` and every `V′` with
+`χ_full(V′) ≠ 0`, then
+
+    A(y′; 2N) ≤ A(y; N) + c + 2 log c_half − log(1 − ε_full).
+
+The first integral is the total of the half box of the side `2N` at the setting `y′`, and the
+second the total of the full box of the side `N` at the setting `y`: the first condition says
+that `χ_half` keeps at least the part `1/c_half` of the first total, the second that `χ_full`
+keeps at least the part `1 − ε_full` of the second. Each of the two is a statement on one
+lattice alone. The bound of the ratio is asked only on the configurations that the two cut-offs
+keep; outside them nothing is asked of `ρ_half`, and of `ρ_full` only that it is not negative.
+The general form holds on any two measure spaces with non-negative weights
+(`sq_mean_le_of_cutoffs`).
+
+**Proven** (`sq_ratio_le_of_doubling`, `comparison_step_le_of_doubling_of_each_lattice`).
+Write, on each of the two coarser boxes, `P = Q C_K` for the coarse weight that the box of the
+side `2N` at the setting `y′` leaves there and `C = C_Q` for the one that the box of the side `N`
+at the setting `y` leaves, with `K_full ≥ 0` and `C > 0`; the ratio is `ρ = P / C`. Let `V ↦ Ṽ`
+be a map from the coarser configurations of the first box to those of the second, and let the
+two cut-offs satisfy the two conditions before. If, for every `V` with `χ_half(V) ≠ 0` and every
+`V′` with `χ_full(V′) ≠ 0`,
+
+    P_half(V)² ≤ e^{ω₁} · P_full(Ṽ),
+    C_full(Ṽ) ≤ e^{ω₂} · C_half(V)²,
+    P_full(Ṽ) · C_full(V′) ≤ e^o · P_full(V′) · C_full(Ṽ),
+
+then
+
+    A(y′; 2N) ≤ A(y; N) + ω₁ + ω₂ + o + 2 log c_half − log(1 − ε_full).
+
+The first condition is the doubling of the lattice of the side `2N` at the setting `y′`: its
+coarse weight on the half box, squared, against its coarse weight on the full box at the image
+of the configuration. The second is the doubling of the lattice of the side `N` at the setting
+`y`, from the other side. Each concerns one lattice, as the two cut-off conditions do. The third
+is the range of the ratio on the full box, between an image and any configuration that the
+cut-off keeps; it is the one condition that compares the two lattices.
+
+**Proven** (`decoration_pullback_mul_sq`, `comparison_step_le_of_coarse_doubling_at_pullbacks`,
+`comparison_step_le_of_doubling_at_pullbacks`). Take for the map `V ↦ Ṽ` the periodic image: the
+configuration of the box `full N` that repeats a configuration of the box `half N` along its
+short side. The wave at the periodic image is the square of the wave
+(`coverSite4D_wilsonAction4D_eq_two_mul`), so, with `C_K = w_y · D_K` the coarse Boltzmann
+weight at the setting `y′`,
+
+    D_full(Ṽ) · C_K,half(V)² = C_K,full(Ṽ) · D_half(V)².
+
+The doubling of `D` at periodic images is therefore the doubling of the coarse Boltzmann weight
+alone: if
+
+    C_K,half(V)² ≤ e^ω · C_K,full(Ṽ),        D_full(Ṽ) ≤ e^o · D_full(V′)
+
+for every `V` and `V′`, then `A(y′; 2N) ≤ A(y; N) + o + ω`. After further kernels
+`Q_half, Q_full ≥ 0` of unit integral to the two boxes of a side `M`, with `P = Q C_K` and
+`C = C_Q > 0` as before, if
+
+    P_half(V)² ≤ e^{ω₁} · P_full(Ṽ),
+    C_full(Ṽ) ≤ e^{ω₂} · C_half(V)²,
+    P_full(Ṽ) · C_full(V′) ≤ e^o · P_full(V′) · C_full(Ṽ)
+
+for every `V` and `V′`, then `A(y′; 2N) ≤ A(y; N) + ω₁ + ω₂ + o`, with no cut-off.
+For the Gaussian weight of the block step of the stapled kernel the doubling at periodic images
+holds on both sides at every real field, with `ω = 784 d N³ θ^N / (1 − θ)`, which tends to zero
+as the side grows, and the weight of the full box at any field is at most `e^ω` times the
+square of the weight of the half box at the mean of the field over the two sites above each
+site (5.13).
+
+**Proven** (`integral_mul_log_le`, `mul_log_le_integral_mul_mul_log`,
+`comparison_step_le_of_means_of_log`, `comparison_step_le_of_means_of_log_of_common_kernel`).
+The step also follows from two means of the logarithm of the ratio, with no bound at single
+configurations and no cut-off. For a weight `W ≥ 0` and a ratio `ρ > 0` with `∫ W > 0`,
+`∫ W ρ > 0` and the two integrands below integrable,
+
+    ∫ W log ρ / ∫ W ≤ log ( ∫ W ρ / ∫ W ) ≤ ∫ W ρ log ρ / ∫ W ρ,
+
+the concavity of the logarithm, read once with the weight `W` and once with the weight `W ρ`.
+On the two coarser boxes, with continuous ratios `ρ_half, ρ_full > 0` and `P = C · ρ`,
+
+    A(y′; 2N) ≤ A(y; N) + 2 · ∫ P_half log ρ_half / Z_half(y′; 2N) − ∫ C_full log ρ_full / Z_full(y; N),
+
+`Z_half(y′; 2N)` and `Z_full(y; N)` the totals of the box `half 2N` at `y′` and of the box
+`full N` at `y`. The first mean is taken with the coarse weight that the lattice of the side
+`2N` leaves on the half box, the second with the one that the lattice of the side `N` leaves on
+the full box. With no further kernel the same holds with `D_half` and `D_full` in the place of
+the ratios, the coarse Boltzmann weight of the half box and the wave of the full box as the
+weights (`comparison_step_le_of_means_of_log_decoration`). The difference between each mean and
+the logarithm of the mean is the relative entropy of the two normalised weights of that box.
+
+**Proven** (`one_sub_mul_integral_le_integral_energyCut`, `wilson_energyCut_part`,
+`simple_wilson_energyCut_part`, `comparison_step_le_of_energy_cutoffs`). The two cut-off
+conditions hold for cut-offs of an energy. For a weight `W ≥ 0`, an energy `E` with
+`∫ E W ≤ m ∫ W` and a level `t > 0`,
+
+    (1 − m / t) · ∫ W ≤ ∫ max(0, 1 − E / t) · W.
+
+For the wave at a setting `β` the energy is the total deficit `Δ(U) = Σ_p (s₁ − s(U_p))` over
+the squares `p` of the box, `n` in number. If the mean of `exp(θ (s₁ − s(U_p)))` is at most `B`
+at every square, for a `θ > 0`, the mean of `Δ` is at most `n · log B / θ`
+(`ymExpect4D_le_log_div_of_exp_moment`, `integral_totalDeficit_mul_wilson_le`), so
+
+    (1 − n · (log B / θ) / t) · Z(β) ≤ ∫ max(0, 1 − Δ / t) · w_β.
+
+For every compact connected simple Lie group with its plaquette function, on every box of four
+even sides and at every `β ≥ 1`, this holds with `s₁ = d`, `θ = β` and `B = c_d · β^{16 d²}`,
+`d` the dimension of the representation and `c_d = (3d)^{32 d²} e^{384}`
+(`simple_exp_plaquette_deficit_le_evenBox`). For the step, let `s ≤ s₁` and
+`K_half, K_full ≥ 0`, let `E_half ≥ 0` be a continuous energy of the configurations of the box
+`half N` whose mean under the coarse Boltzmann weight at `y′` is at most `m_half`, and take
+levels `t_half > m_half`, `t_half > 0` and `t_full > n (log B / θ)`, `t_full > 0`, with `n` and
+`B` those of the box `full N` at `y`. If
+`D_half(V)² ≤ e^c · D_full(V′)` wherever `E_half(V) < t_half` and `Δ(V′) < t_full`, then
+
+    A(y′; 2N) ≤ A(y; N) + c + 2 log( t_half / (t_half − m_half) ) − log( 1 − n (log B / θ) / t_full ).
+
+**Proven** (`one_sub_mul_integral_le_integral_expCut`,
+`one_sub_sum_mul_integral_le_integral_prod`, `wilson_class_expCut_part`,
+`wilson_classes_expCut_part`). Taken class by class, the cut-off loses a part of the total that
+is exponentially small in the number of squares. For a weight `W ≥ 0` with
+`∫ exp(θ E) W ≤ M ∫ W`,
+
+    (1 − M e^{−θ t}) · ∫ W ≤ ∫ max(0, 1 − e^{θ (E − t)}) · W,
+
+and a finite product of cut-offs with values in `[0, 1]`, each keeping the part `1 − ε_i` of
+`∫ W`, keeps the part `1 − Σ_i ε_i`. On a box whose four half sides are even take a class of
+squares: a plane `(a, b)` and the parities of the two other coordinates of the site. Let `Y` be
+a set of sites of the class and `Δ_Y(U) = Σ_{x ∈ Y} (s(1) − s(U_p(x)))`, `p(x)` the square of the
+plane at `x`. For `s` continuous, a class function with `s(u⁻¹) = s(u)`, greatest at `1`, an
+open `O ∋ 1` with `s(a b c⁻¹ d⁻¹) ≥ m_O` for `a, b, c, d ∈ O`, and `0 ≤ θ ≤ β`,
+
+    (1 − K^{|Y|} e^{−θ t}) · Z(β) ≤ ∫ max(0, 1 − e^{θ (Δ_Y − t)}) · w_β,        K = Haar(O)^{−16} · e^{24 β (s(1) − m_O)},
+
+by the joint large-field bound of the class (`ymExpect4D_planeClass_set_exp_deficit_le`). For
+finitely many classes `i`, with sets `Y_i` and levels `t_i`, the product of the cut-offs keeps
+the part `1 − Σ_i K^{|Y_i|} e^{−θ t_i}`; at the levels `t_i = 2 |Y_i| log K / θ` the part lost
+is `Σ_i K^{−|Y_i|}`.
+
+**Proven** (`integral_mul_coarseBoltzmann4D`, `coarse_expCut_part`,
+`comparison_step_le_of_coarse_expCut`). On the lattice whose weight is a coarse Boltzmann weight
+the cut-off is a function of the coarse configuration, and the part it keeps is read from the
+kernel and from the finer lattice. For a continuous kernel `K` and a continuous `F` of the
+coarse configurations,
+
+    ∫ F(V) · C_K(V) dV = ∫ w_β(U) · ( ∫ K(U, V) · F(V) dV ) dU.
+
+Let `K ≥ 0` have unit integral, `E` be a continuous energy of the coarse configurations and `g`
+a continuous function of the fine configurations with `∫ K(U, V) e^{θ E(V)} dV ≤ g(U)` at every
+`U`. If `∫ g · w_β ≤ M · Z(β)` on the fine lattice, then
+
+    (1 − M e^{−θ t}) · Z(β) ≤ ∫ max(0, 1 − e^{θ (E − t)}) · C_K.
+
+For the step, take `K_half, K_full ≥ 0`, such `E_half`, `g`, `θ_half > 0` and `M_half` on the
+box `half 2N` at `y′` with `M_half e^{−θ_half t_half} < 1`, and a continuous cut-off `χ_full`
+with values in `[0, 1]` that keeps the part `1 − ε_full` of the total of the box `full N` at
+`y`. If `D_half(V)² ≤ e^c · D_full(V′)` wherever `E_half(V) < t_half` and `χ_full(V′) ≠ 0`, then
+
+    A(y′; 2N) ≤ A(y; N) + c − 2 log( 1 − M_half e^{−θ_half t_half} ) − log( 1 − ε_full ).
+
+The cut-off of the box `full N` is supplied by the product of the cut-offs of the classes of
+squares above; on the finer lattice a function `g` that is a constant times the exponential of
+the deficit of a class of squares is bounded by the same large-field bound
+(`integral_exp_classDeficit_mul_wilson_le`).
+
+**Proven** (`deficit_plaquette_mul_le`, `classDeficit_le_of_relDeficit`, `linkMoment_eq`,
+`integral_softBlockKer_mul_exp_relDeficit`, `integral_softBlockKer_mul_exp_classDeficit_le`,
+`coarse_class_expCut_part`). The condition on the kernel holds for the soft block kernel of
+every block map `B`, with the deficit of a class of squares as the energy. That kernel is the
+product over the coarse links `ℓ` of the density `exp(a · s(B(U)_ℓ⁻¹ V_ℓ)) / ∫ exp(a · s)`:
+given the fine configuration `U`, the coarse configuration is `V_ℓ = B(U)_ℓ · X_ℓ` with group
+elements `X_ℓ` that are independent over the links. Let `s` be a class function with
+`s(u⁻¹) = s(u)`, greatest at `1`, with
+
+    s(1) − s(x y) ≤ 2 (s(1) − s(x)) + 2 (s(1) − s(y)),
+
+as the plaquette function of every unitary carrier is (`carrier_le_one`,
+`carrier_deficit_mul_le`). The square of four products `w_i x_i` is a product of four
+conjugates of the `x_i` and of their inverses with the square of the `w_i`, so its deficit is
+at most twice the deficit of the square of the `w_i` plus eight times the sum of the deficits
+of the `x_i` (on a lattice: `plaqVal_deficit_le_of_relDeficit`). Write
+`δ_ℓ(W, V) = s(1) − s(W_ℓ⁻¹ V_ℓ)` (`relDeficit`; it is non-negative, `relDeficit_nonneg`; its
+sum over the links is `linkDeficit`) and `Δ_Y` for the deficit of the squares of a plane at
+the sites of a set `Y`. Every link lies on at most two squares of a plane
+(`sum_class_links_le`), so
+
+    Δ_Y(V) ≤ 2 · Δ_Y(W) + 16 · Σ_ℓ δ_ℓ(W, V).
+
+The exponential moment of the deficit of one of the `X_ℓ` (`linkMoment`) is
+
+    m_a(c) = ∫ exp(a · s(x)) · e^{c (s(1) − s(x))} dx / ∫ exp(a · s) = e^{c s(1)} · ∫ exp((a − c) · s) / ∫ exp(a · s);
+
+it is at least `1` for `c ≥ 0` (`one_le_linkMoment`), and the density about any centre has the
+same moment (`integral_softLinkKer_mul_exp_deficit`). For every block map, every `U` and every
+weight `c_ℓ` of the links,
+
+    ∫ K(U, V) · exp( Σ_ℓ c_ℓ · δ_ℓ(B(U), V) ) dV = ∏_ℓ m_a(c_ℓ),
+
+and for `θ ≥ 0`, with `n` the number of the coarse links,
+
+    ∫ K(U, V) · e^{θ Δ_Y(V)} dV ≤ e^{2 θ Δ_Y(B(U))} · m_a(16 θ)^n.
+
+For a continuous block map, if `∫ e^{2 θ Δ_Y(B(U))} · w_β(U) dU ≤ M · Z(β)` on the fine lattice,
+then
+
+    (1 − m_a(16 θ)^n · M · e^{−θ t}) · Z(β) ≤ ∫ max(0, 1 − e^{θ (Δ_Y − t)}) · C_K.
+
+The last two statements hold for the plaquette function of every continuous unitary
+representation (`carrier_integral_softBlockKer_mul_exp_classDeficit_le`,
+`carrier_coarse_class_expCut_part`).
+
+**Proven** (`deficit_pathLoop_le`, `classDeficit_pathBlockConf_le`,
+`integral_exp_classDeficit_pathBlockConf_mul_wilson_le`, `pathBlock_coarse_expCut_part`,
+`pathBlock_coarse_classes_expCut_part`). For the soft kernel of the path block map and one
+block step, the two cut-off conditions of `comparison_step_le_of_cutoffs` hold with no condition
+left on the kernel or on the finer lattice. The path
+block map `W(U)` reads, at a coarse link, the product of the two fine links of its direction
+that leave the doubled site (`pathBlockConf`); its soft kernel is the product over the coarse
+links `ℓ` of `exp(a · s(W_ℓ⁻¹ V_ℓ)) / ∫ exp(a · s)` (`softBlockKer`). Let `s` be a class function
+with `s(u⁻¹) = s(u)`, greatest at `1`, with `s(1) − s(xy) ≤ 2 (s(1) − s(x)) + 2 (s(1) − s(y))`;
+the plaquette function of every unitary representation is one (`deficit_mul_le`). A square of
+`W(U)` is the loop of side two of the fine lattice. That loop is a product of four conjugates
+of the four fine squares it encloses (`pathLoop_eq`), so
+
+    s(1) − s(loop) ≤ 4 · Σ_{four fine squares q} ( s(1) − s(U_q) ).
+
+The four fine squares of a plane at the doubled sites and their neighbours in the plane have
+even coordinates outside the plane, so each of the four families lies in one class of the joint
+large-field bound. On a fine lattice whose sides are multiples of four, with `Δ_Y` the deficit
+of the squares of a plane at a set `Y` of coarse sites and `0 ≤ 32 θ ≤ β`,
+
+    ∫ exp( 2 θ · Δ_Y(W(U)) ) · w_β(U) dU ≤ K^{|Y|} · Z(β),
+
+by `exp(x₁ + x₂ + x₃ + x₄) ≤ (e^{4x₁} + e^{4x₂} + e^{4x₃} + e^{4x₄}) / 4` and the bound of each
+family. With the conditional moment of the kernel (`coarse_class_expCut_part`), for every level
+`t`,
+
+    (1 − m_a(16 θ)^n · K^{|Y|} · e^{−θ t}) · Z(β) ≤ ∫ max(0, 1 − e^{θ (Δ_Y(V) − t)}) · C_K(V) dV,
+
+`n` the number of coarse links, `m_a(c) = e^{c s(1)} ∫ e^{(a − c) s} / ∫ e^{a s}` the moment of the
+link kernel (`linkMoment`) and `C_K` the coarse Boltzmann weight of the kernel. For finitely
+many classes `i`, with sets `Y_i` and levels `t_i`, the product of the cut-offs keeps the part
+`1 − Σ_i m_a(16 θ)^n K^{|Y_i|} e^{−θ t_i}`. The same holds for the plaquette function of every
+unitary representation of dimension `d`, with `K = Haar({d − s < ε})^{−16} · e^{384 β ε}`
+(`carrier_pathBlock_coarse_expCut_part`).
+
+**Proven** (`classDeficit_pathBlockConf_le_fineSquares`,
+`integral_softBlockKer_pathBlockConf_mul_exp_classDeficit_le`, `integral_compKer_mul_le`,
+`integral_towerKer_mul_exp_classDeficit_le`, `tower_coarse_class_expCut_part`,
+`tower_coarse_classes_expCut_part`). Through several block steps the conditional moment is
+taken at every configuration of the finer lattice, and the steps compose. The four families
+of fine squares of a class `Y` form one set `Y⁺` (`fineSquares`): they are pairwise disjoint,
+so `|Y⁺| = 4 |Y|` (`card_fineSquares`), the coordinates of its sites outside the plane are even
+(`fineSquares_val_mod_two`), and its deficit is the sum over `Y` of the deficits of the four
+fine squares (`classDeficit_fineSquares`); hence `Δ_Y(W(U)) ≤ 4 · Δ_{Y⁺}(U)`. For one step, at
+every fine configuration `U` and every `θ ≥ 0`,
+
+    ∫ K(U, V) · e^{θ Δ_Y(V)} dV ≤ m_a(16 θ)^n · e^{8 θ Δ_{Y⁺}(U)}.
+
+A bound of this kind passes through a kernel that precedes it. For continuous kernels
+`Q, Q₂ ≥ 0`, a continuous `F ≥ 0` and a continuous `g` with `∫ Q₂(U′, V) F(V) dV ≤ g(U′)` at
+every `U′`, the composite kernel `(Q Q₂)(U, V) = ∫ Q(U, U′) Q₂(U′, V) dU′` has, at every `U`,
+
+    ∫ (Q Q₂)(U, V) · F(V) dV ≤ ∫ Q(U, U′) · g(U′) dU′.
+
+Take lattices `N₀, N₁, …` with `N_{j+1} = 2 N_j`, the composite `T_J` of the soft kernels of the
+path block map from `N_{J+1}` down to `N₀`, with the stiffness `a_j` at the step that lands on
+`N_j` (`towerKer`; it is continuous, non-negative and of unit integral: `continuous_towerKer`,
+`towerKer_nonneg`, `integral_towerKer`), the classes `Y₀ = Y`, `Y_{j+1} = Y_j⁺` (`towerSquares`;
+`4^j |Y|` sites at the lattice `N_j`, `card_towerSquares`), and the constant
+
+    c_J = ∏_{j ≤ J} m_{a_j}(16 · 8^j θ)^{n_j}        (`towerConst`, `towerConst_nonneg`),
+
+`n_j` the number of links of `N_j`. Then at every configuration `U` of `N_{J+1}`,
+
+    ∫ T_J(U, V) · e^{θ Δ_Y(V)} dV ≤ c_J · e^{8^{J+1} θ Δ_{Y_{J+1}}(U)},
+
+and, when the sides of `N_{J+1}` are multiples of four and `8^{J+1} θ ≤ β`, for every level `t`,
+
+    (1 − c_J · K^{4^{J+1} |Y|} · e^{−θ t}) · Z(β; N_{J+1}) ≤ ∫ max(0, 1 − e^{θ (Δ_Y(V) − t)}) · C_{T_J}(V) dV;
+
+for finitely many classes the product of the cut-offs keeps one minus the sum of the parts
+lost. With `J = 0` this is the statement of one step with `8 θ ≤ β` in the place of `32 θ ≤ β`
+and `K^{4 |Y|}` in the place of `K^{|Y|}`. The part kept is positive only for a level
+`t > 32^{J+1} |Y| log K / β`, and for a unitary representation of dimension `d` the deficit `Δ_Y`
+is at most `2d |Y|`: a cut-off with a positive part kept vanishes at some configuration only
+when `32^{J+1} log K < 2 d β`.
+
+**Proven** (`comparison_step_le_of_relative_bounds`,
+`comparison_step_le_of_relative_bounds_of_bounded_energies`,
+`comparison_step_le_of_one_bulk_constant`, `comparison_step_le_of_relative_bounds_of_decoration`).
+The step also follows from two inequalities, each on one box, with no cut-off, no bound of the
+ratio at pairs of configurations and no map between the two boxes. Let `P` and `C` be the two
+coarse weights on each coarser box as before, all positive, and `E_half`, `E_full` continuous
+energies of the coarser configurations. If, at every `V` and every `V′`,
+
+    P_half(V) ≤ e^{κ_half + ε_half E_half(V)} · C_half(V),        e^{κ_full − ε_full E_full(V′)} · C_full(V′) ≤ P_full(V′),
+
+then
+
+    A(y′; 2N) ≤ A(y; N) + 2 κ_half − κ_full + 2 ε_half ⟨E_half⟩_P + ε_full ⟨E_full⟩_C,
+
+with `⟨E_half⟩_P = ∫ P_half E_half / Z_half(y′; 2N)` and
+`⟨E_full⟩_C = ∫ C_full E_full / Z_full(y; N)`. It is the bound by the two means of the
+logarithm of the ratio, with
+`log ρ_half ≤ κ_half + ε_half E_half` and `κ_full − ε_full E_full ≤ log ρ_full`
+(`comparison_step_le_of_relative_bounds_of_ratio`). For `ε_half, ε_full ≥ 0` and energies with
+`E_half ≤ B_half`, `E_full ≤ B_full` the two means are replaced by the two bounds; a deficit of
+squares is such an energy. With one constant `k` and a number `v`, for
+`κ_half = k v + ε_half v` and `κ_full = 2 k v − 2 ε_full v`,
+
+    A(y′; 2N) ≤ A(y; N) + 2 ε_half v + 2 ε_full v + 2 ε_half ⟨E_half⟩_P + ε_full ⟨E_full⟩_C :
+
+a constant of the two weights proportional to the number of sites, the same on the two boxes,
+is not in the loss, the box `full` having twice the sites of the box `half`. With no further
+kernel the same holds for `D_half` and `D_full`, the means taken with the coarse Boltzmann
+weight of the box `half N` at `y′` and with the wave of the box `full N` at `y`.
+Asked at `y′ = β_f` and at one colder setting `0 ≤ y = β_c ≤ β_f − Δ`, with a loss of at most
+`131/6300`, these two inequalities give cold boxes beyond every bound, last cold settings that
+tend to infinity and the mass gap of 2.9 along them, for every compact connected simple Lie
+group (4.6, `simple_gap_along_lastCold_and_tendsto_of_relative_bounds`).
+
+**Proven** (`comparison_step_eq`, `comparison_step_eq_of_common_kernel`,
+`comparison_step_eq_of_decoration`, `comparison_step_le_of_log_mean_of_common_kernel`,
+`comparison_step_ge_of_log_mean_of_common_kernel`,
+`comparison_step_le_of_relative_bounds_and_exp_moment`,
+`comparison_step_le_of_one_bulk_constant_and_exp_moment`). The step is an identity, and every
+mean in it is taken with the coarse weights of the side `N`. On each coarser box the integral of
+`C` is the total of the box of the side `N` at `y`, and the integral of `C · ρ` is the total of
+the box of the side `2N` at `y′` (`totals_of_common_kernel`). With `⟨F⟩ = ∫ C F / ∫ C` on each
+box, and with no condition on the sign of `ρ`,
+
+    A(y′; 2N) = A(y; N) + 2 log ⟨ρ_half⟩ − log ⟨ρ_full⟩
+
+(`comparison_step_eq` for two general measures). With no further kernel the two means are the
+means at the setting `y`, on the boxes `half N` and `full N`, of `D_half` and `D_full`; that
+form of the identity holds for any two sides (`swapDefect4D_decoration_eq`), and each of the two
+means is the total of a box at `y′` over the total of a box at `y`, the same for every block
+kernel (`ymExpect4D_decoration`): the step with the loss `2 ε_half + ε_full` holds exactly when,
+for one constant `Z₀ > 0`, the mean of `D_half` is at most `Z₀ e^{ε_half}` and the mean of
+`D_full` is at least `Z₀² e^{−ε_full}` (`swapDefect4D_le_iff_decoration_means`), and a kernel
+enters through a bound of its decoration. The
+concavity of the logarithm on one box alone gives the two one-sided forms: for `Q_full ≥ 0` and
+`ρ_full > 0` continuous in the first, for `Q_half ≥ 0` and `ρ_half > 0` continuous in the second,
+
+    A(y′; 2N) ≤ A(y; N) + 2 log ⟨ρ_half⟩ − ⟨log ρ_full⟩,        A(y′; 2N) ≥ A(y; N) + 2 ⟨log ρ_half⟩ − log ⟨ρ_full⟩
+
+(`comparison_step_le_of_log_mean_sub_mean_of_log`,
+`comparison_step_ge_of_mean_of_log_sub_log_mean` for two general measures). The first is the
+bound by the two means of the logarithm less twice the relative entropy of the normalised weight
+`P_half` with respect to `C_half`. The two inequalities between the weights,
+`P_half ≤ e^{κ_half + ε_half E_half} · C_half` and `e^{κ_full − ε_full E_full} · C_full ≤ P_full`,
+give, with `Q_full ≥ 0` and no condition on the signs of `C_half`, `P_half`, `K_half`, `Q_half`,
+
+    A(y′; 2N) ≤ A(y; N) + 2 κ_half − κ_full + 2 log ⟨e^{ε_half E_half}⟩ + ε_full ⟨E_full⟩
+
+(`comparison_step_le_of_weight_bounds` for two general measures): the mean of `E_half` with the
+coarse weight of the side `2N` is replaced by the logarithm of a mean with the coarse weight of
+the side `N`. The upper inequality is integrated as it stands
+(`integral_le_exp_mul_integral_exp_mul`); the lower one is integrated against the tangent of the
+exponential at the mean of `E_full` (`exp_mean_mul_integral_le_integral`). With one constant `k`
+and a number `v`, `κ_half = k v + ε_half v` and `κ_full = 2 k v − 2 ε_full v`, the loss is
+`2 ε_half v + 2 ε_full v + 2 log ⟨e^{ε_half E_half}⟩ + ε_full ⟨E_full⟩`.
+Asked at `y′ = β_f` and at one colder setting `0 ≤ y = β_c ≤ β_f − Δ`, after any further common
+kernels, the first one-sided form with a loss of at most `131/6300`, or the two inequalities
+with `2 κ_half − κ_full + 2 log ⟨e^{ε_half E_half}⟩ + ε_full ⟨E_full⟩ ≤ 131/6300`, gives cold
+boxes beyond every bound, last cold settings that tend to infinity and the mass gap of 2.9 along
+them, for every compact connected simple Lie group; under one more pair of common kernels with
+`R_full ≥ 0` the loss `2 log ⟨ρ_half⟩ − ⟨log ρ_full⟩` does not rise (4.6,
+`simple_gap_along_lastCold_and_tendsto_of_log_mean_at_a_depth`,
+`log_mean_loss_le_of_further_common_kernels`).
+Read from the mean of `E_half`, the first of the two inequalities has the constant
+`κ_half + ε_half ⟨E_half⟩`, and what the half box then adds to the budget beyond twice that
+constant is `2 log ⟨e^{ε_half (E_half − m)}⟩`, `m = ⟨E_half⟩`, which for `|E_half − m| ≤ c` is at
+most `2 ε_half² e^{|ε_half| c} ⟨(E_half − m)²⟩` (4.6, `log_mean_exp_centred_le`).
+
+**Proven** (`abs_blockStep_le`, `blockStep_latticeCov_sub_bounds`,
+`abs_iterate_succ_latticeCov_sub_le`, `abs_blockStep_iterate_latticeCov_sub_le`,
+`softStep_fixedPointCov`, `eq_fixedPointCov_of_fixed`, `block_averages_of_latLaplacian4`).
+The Gaussian field of the lattice Laplacian. In `d` dimensions let a Gaussian field on the unit
+lattice have the covariance `f(k)` at the momentum `k`. Its average over the blocks of `2^d`
+sites, with the factor `2^(−(d+2)/2)`, is a Gaussian field on the lattice of twice the spacing,
+and in the units of that lattice its covariance is
+
+    (R f)(k) = (1/4) · Σ_{l ∈ {0,1}^d} ∏_μ cos²( (k_μ + 2π l_μ)/4 ) · f( (k + 2π l)/2 )        (`blockStep`),
+
+the sum over the `2^d` momenta of the fine lattice that the average carries to `k`. The weights
+of the sum add up to one (`sum_aliasWeight`), so on every set of momenta closed under
+`k ↦ (k + 2π l)/2`
+
+    | f | ≤ M   gives   | R f | ≤ M/4,        | f − g | ≤ M   gives   | R^J f − R^J g | ≤ M / 4^J.
+
+Let `Ĉ(k) = ( Σ_μ 4 sin²(k_μ/2) )⁻¹` be the covariance of the lattice Laplacian (`latticeCov`;
+in four dimensions the inverse of `latLaplacian4 1`). At every momentum where the symbol
+`Σ_μ 4 sin²(k_μ/2)` is not zero, that is, at every `k` outside `2π ℤ^d`
+(`lapSymbol_eq_zero_iff`),
+
+    −3/16 ≤ (R Ĉ)(k) − Ĉ(k) ≤ 1/8,        | (R^{J+1} Ĉ)(k) − (R^J Ĉ)(k) | ≤ (3/16) / 4^J   for every J.
+
+The limit `C_∞(k)` of `(R^J Ĉ)(k)` exists (`fixedPointCov`, `tendsto_iterate_latticeCov`), and
+
+    | (R^J Ĉ)(k) − C_∞(k) | ≤ 1 / 4^(J+1),        (R C_∞)(k) = C_∞(k).
+
+Every covariance `g` with `| g − Ĉ | ≤ M` outside `2π ℤ^d` has the same limit,
+`| (R^J g)(k) − C_∞(k) | ≤ (M + 1/4) / 4^J` (`abs_iterate_sub_fixedPointCov_le`), and `C_∞` is
+the only fixed point of `R` within a bounded distance of `Ĉ`. With a soft block kernel of the
+variance `κ` the step is `R f + κ`, and the same statements hold with `3/16 + |κ|` in the place
+of `3/16`. The bounds do not depend on the dimension, and they hold at every real momentum, so
+on every periodic box with the same constants.
+
+The two lattices of the step of the comparison stand `J` and `J + 1` block steps above one
+coarse lattice. For the Gaussian field of the lattice Laplacian the covariances that the two
+leave on the coarse lattice are `R^J Ĉ` and `R^{J+1} Ĉ`, and they differ by at most
+`(3/16) / 4^J` at every momentum: each common block step divides the difference by four.
+
+**Proven** (`lowCov_le_blockStep_lowCov`, `lowCov_le_iterate`, `lowCov_le_fixedPointCov`,
+`zoneFloor_le_lowCov`, `abs_blockLaplacian_succ_sub_le`,
+`abs_blockLaplacian_sub_fixedPointLaplacian_le`, `block_laplacian_of_latLaplacian4`). The floor
+of the covariances, and the Laplacian of the block-averaged field. With `sinc x = sin x / x`, let
+
+    L(k) = ∏_μ sinc²(k_μ/2) / Σ_μ k_μ²        (`lowCov`).
+
+The block step does not lower it, `L ≤ R L` at every momentum: the term of `l = 0` of `R L` is
+`L`, by `sinc x = cos(x/2) · sinc(x/2)`, and the other terms are `≥ 0`. Outside `2π ℤ^d`,
+`L ≤ Ĉ`. So for every `J`, for the sharp kernel and for every soft kernel of a variance `κ ≥ 0`,
+
+    L(k) ≤ (R^J Ĉ)(k),        L(k) ≤ C_∞(k),
+
+and on the Brillouin zone `|k_μ| ≤ π`, outside `k = 0`,
+
+    L(k) ≥ (2/π)^(2d) / (d π²)        (`zoneFloor`).
+
+The quadratic form of the field after `J` block averages is the inverse covariance,
+`D_J(k) = (R^J Ĉ)(k)⁻¹` (`blockLaplacian`), and `D_∞(k) = C_∞(k)⁻¹` (`fixedPointLaplacian`). For
+`0 < m ≤ L(k)`
+
+    | D_{J+1}(k) − D_J(k) | ≤ (3/16 + κ) / m² / 4^J,        | D_J(k) − D_∞(k) | ≤ (4/3)(3/16 + κ) / m² / 4^J.
+
+In four dimensions, on the Brillouin zone and for the sharp kernel, with
+`m₄ = (2/π)^8 / (4π²)`,
+
+    (R^J Ĉ)(k) ≥ m₄,        | D_J(k) − D_∞(k) | ≤ (1/4) / m₄² / 4^J        for every J.
+
+The block-averaged lattice Laplacian converges to its fixed-point form at the rate `4^(−J)`,
+with one constant on the whole Brillouin zone and on every periodic box. The quadratic forms of
+the two lattices of the step, taken `J` and `J + 1` block steps above one coarse lattice, differ
+at every momentum of the zone by at most `(3/16) / m₄² / 4^J`.
+
+**Proven** (`prolongL_planeWave`, `blockSumL_planeWave`, `blockCov_planeWave`,
+`hasSymbolOn_iterate`, `negLapL_planeWave`, `block_averages_of_a_green_operator`). The block
+average on lattice fields. Fields are complex functions on `ℤ^d`. The block sum `S` adds a field
+over the `2^d` sites `2x′ + e`, `e ∈ {0,1}^d`, of the block of the coarse site `x′`; its
+transpose `Sᵀ` gives the fine site `x` the value of the coarse field at `⌊x/2⌋`; and for a
+linear operator `G` on the fine fields
+
+    blockCov G = 2^(−(d+2)) · S ∘ G ∘ Sᵀ
+
+is the operator of the covariance of the block average of a field with the covariance operator
+`G`. On the plane wave `e_k(x) = exp(i k·x)`,
+
+    Sᵀ e_k = Σ_{l ∈ {0,1}^d} a_l(k) · e_{(k + 2π l)/2},        S e_p = ∏_μ (1 + e^{i p_μ}) · e_{2p},
+
+with `a_l(k) = ∏_μ (1 + e^{−i (k_μ + 2π l_μ)/2}) / 2`. If `G e_p = g(p) · e_p` at the `2^d`
+momenta `p = (k + 2π l)/2`, then
+
+    (blockCov G) e_k = (R g)(k) · e_k.
+
+On a set of momenta closed under `k ↦ (k + 2π l)/2`, an operator with the symbol `g` has, after
+`J` block averages, the symbol `R^J g`. The lattice Laplacian
+`(−Δψ)(x) = Σ_μ ( 2ψ(x) − ψ(x + e_μ) − ψ(x − e_μ) )` multiplies `e_p` by `Σ_μ 4 sin²(p_μ/2)`. So
+for every linear `G` with `G(−Δ e_p) = e_p` at the momenta `p` outside `2π ℤ^d`, every `J` and
+every `k` outside `2π ℤ^d`,
+
+    (blockCov^J G) e_k = (R^J Ĉ)(k) · e_k,        | (R^J Ĉ)(k) − C_∞(k) | ≤ 1 / 4^(J+1).
+
+The step `R` on covariances in momentum space is the block average of the operators on the
+fields of the lattice. Of `G` nothing is used beyond linearity and its action on the plane
+waves of the momenta outside `2π ℤ^d`.
 
 **Proven** (`polymer_swapDefect_volume_free_and_perturbation_bound`). Let `a > 0`, `M ≥ 0`,
 `ε ≥ 0`, `N ≥ 1`. Let the logarithms of the two totals be sums over the sites of the two boxes
@@ -4987,6 +9457,251 @@ is the continuity of the comparison in the setting, at sides that grow with the 
 far more slowly than the sides of an orbit. On the sides of an orbit, a step is asked for the
 power and the factor of 6.2.
 
+*The step of the setting from the moments of the action.*
+
+The change of the comparison over one step of the setting is enclosed, from both sides, by
+sums of the first four moments of the action at the nodes of a division of the step. The
+moments may be taken on the restricted fields of 6.2, at a cost that does not grow with the
+number of nodes.
+
+**Proven** (`eolj_split`, `replica_lower`, `replica_two`, `replica_four`, `gain_lower`,
+`replica_sq_le_four`, `eolj2d_ceiling`, `gain_ceiling`, `gain_zero_of_variance`). Let `μ` be a
+probability measure on a compact space with a countable base, `X` a continuous real function
+and `h` a real number. Take two independent copies `x`, `x′`, write `mₙ` for the mean of
+`(X(x) − X(x′))ⁿ` (`replicaMoment`), and put
+
+    gain(h)  =  max( 0, (h²/8) · m₂ − (h⁴/192) · m₄ )        (`gain`).
+
+Then
+
+    h · ∫ X dμ + gain(h)  ≤  log ∫ exp(h X) dμ .
+
+Here `m₂ = 2 Var(X)` and `m₄ = 2 μ₄ − 8 μ₃ μ₁ + 6 μ₂²` in the moments `μⱼ = ∫ Xʲ dμ`, so the
+gain is a function of the first four moments of `X` (`momentGain`). If `|h X| ≤ 1` everywhere,
+then `gain(h) ≥ (5/48) h² m₂ = (5/24) h² Var(X)`. Always `m₂² ≤ m₄` and `gain(h) ≤ 3/4`; and
+`gain(h) = 0` as soon as `h² Var(X) ≥ 12`.
+
+The steps. The exchange of the two copies keeps the product measure. It negates
+`O = (h/2)(X(x) − X(x′))` and keeps `Q = (h/2)(X(x) + X(x′))`, and `O + Q = h X(x)`. For a
+function `O + Q` split in this way by an involution that keeps the measure,
+`∫ Q + ½ ∫ O² − (1/12) ∫ O⁴ ≤ log ∫ exp(O + Q)`, which is the display without the maximum; the
+bound with gain zero is the convexity of the exponential. The value `3/4` is the largest value
+of `m/2 − m²/12` over `m ≥ 0`.
+
+**Proven** (`mesh_tel`, `mesh_encloses`, `mesh_width`, `mesh_abs`, `subdivisions_le`). Let `z`
+be a real function of the setting. For every setting `t` let `m(t)` be a sequence of moments,
+and write `g(m, u)` for the gain of the preceding block as a function of the moments. Suppose
+that for all `t` and `u`
+
+    u · m₁(t) + g(m(t), u)  ≤  z(t + u) − z(t)  ≤  u · m₁(t + u) − g(m(t + u), u) .
+
+Divide the step from `y` to `y + h` into `n ≥ 1` equal parts, with the nodes `tᵢ = y + i h/n`.
+Then
+
+    Σ_{i<n} ( (h/n) m₁(tᵢ) + g(m(tᵢ), h/n) )  ≤  z(y + h) − z(y)  ≤  Σ_{i<n} ( (h/n) m₁(tᵢ₊₁) − g(m(tᵢ₊₁), h/n) )
+
+(`lower`, `upper`). If `|m₁(t)| ≤ B` for every `t`, the two sums differ by at most
+`2 |h/n| B`, and `|z(y + h) − z(y)| ≤ |h| B`. With `n = ⌈2 |h| B / η⌉ + 1` parts
+(`subdivisions`) the two sums differ by at most `η`. The difference of the two sums without
+their gains telescopes to `(h/n)(m₁(y + h) − m₁(y))`, and the gains only bring the two sums
+closer. No bound on a derivative of `m₁` enters.
+
+**Proven** (`path_forward`, `path_backward`, `path_mesh`, `path_variance_gain`,
+`moments_are_integrals`, `frozen_partition`, `frozen_cost`, `frozen_box`). For a finite nonzero
+measure `ν` on a compact space and a continuous `X`, the function `z(t) = log ∫ exp(t X) dν`
+and the moments of `X` for the measure of density `exp(t X)` satisfy the two inequalities of
+the preceding block; if `|X| ≤ B` and `|u| B ≤ 1`, the gain at `u` is at least
+`(5/24) u² Var_t(X)`. Now fix a faithful carrier, a box, numbers `ε > 0`, `k`, and a radius `r`
+that does not change with the setting. Let `ν` be the product Haar measure restricted to the
+event `E(r, k)` of 6.2 and `X = S`, the sum of the characters of the squares. Its moments at
+the setting `t` are the moments of `S` on the restricted fields,
+
+    ∫_{E(r,k)} exp(t S) · Sʲ dU  /  ∫_{E(r,k)} exp(t S) dU ,
+
+and `∫_{E(r,k)} exp(t S) dU = (1 − u(t)) · Z(t)`, `u(t)` the Wilson probability of the complement
+at the setting `t`. Let `y > 0`, `n ≥ 1`, `u(y) ≤ δ`, `u(y + h) ≤ δ`, `δ ≤ 1/2`, and let `B` be at
+least `6 d` times the number of sites of the box. With the two sums of the preceding block for
+these moments,
+
+    lower − 2δ  ≤  log Z(y + h) − log Z(y)  ≤  upper + 2δ ,        upper − lower  ≤  2 |h/n| B .
+
+The fields outside the event are charged at the two ends of the step only: the cost `2δ` is
+the same for every number of nodes.
+
+**Proven** (`signed_muv7`, `eventual_direct`, `eventual_cold_step`, `eventual_last_cold`). Take
+the two boxes of the comparison at the side `L`. Let `y > 0`, `y + h ≥ 0`, `n ≥ 1`; let the four
+probabilities of the complement of `E(r, k)`, on the half and on the full box, at `y` and at
+`y + h`, be at most `δ ≤ 1/2`; and let `B` be at least `6 d` times the number of sites of each
+box. Put `directHigh = 2 · upper_half − lower_full` and `directLow = 2 · lower_half − upper_full`.
+Then
+
+    directLow − 6δ  ≤  A(y + h; L) − A(y; L)  ≤  directHigh + 6δ ,        directHigh − directLow  ≤  3 · ( 2 |h/n| B ) .
+
+Now fix `M ≥ 1`, `ε, s, q > 0`, the number `k` and the bounds `δⱼ` of 6.2, and at the rung `j`
+take the side `Nⱼ = 2^j · M`, the radius `r(y)` of the start of the step, and the number of
+parts `n = ⌈2 |h| Hⱼ / δⱼ⌉ + 1`, `Hⱼ` as in the response bounds above. Write `Uⱼ(y, h)` for
+`directHigh` with these choices (`directEstimate`). From one rung on, for every `y ≥ s j` and
+every `h ≥ 0`,
+
+    Uⱼ(y, h) − 9 δⱼ  ≤  A(y + h; Nⱼ) − A(y; Nⱼ)  ≤  Uⱼ(y, h) + 6 δⱼ ,
+
+and if the box of side `Nⱼ` is cold at `y` and `Uⱼ(y, h) + 6 δⱼ ≤ 1/1200`, then the box of side
+`2 Nⱼ` is cold at `y + h`. For a compact connected simple Lie group with a faithful carrier,
+from one rung on: if the last cold setting `y` of the side `Nⱼ` is at least `s j` and
+`Uⱼ(y, T(y) − y) + 6 δⱼ ≤ 1/1200`, then `T(y)` is at most the last cold setting of the side
+`2 Nⱼ`: the step of two loops from the last cold setting of a side lands at or below the last
+cold setting of the doubled side.
+The quantity `Uⱼ` is a finite sum of moments of the action on the restricted fields at the
+nodes of the step.
+
+*The step of the tilt at tilt zero.*
+
+**Proven** (`carrierTwoLoopStep_eq_add_caswellJonesDyadicIncrement`,
+`tiltSlope_zero_twoLoopStep_eq_sameCoupling_add_defectSlope_add_condFluctDress`, `rem_as_log`,
+`shift_eq_signed_response`, `fibre_lower`, `fibre_upper`, `sparse_fibre`, `signed_muv6f`). Write
+`Δ₂(y) = T(y) − y = c₁ log 2 + (51/121) c₁² log 2 / y` for the increment of the step of two
+loops. For a faithful carrier, every strength `a` of the staple, every setting `y` and every
+side `L`, the signed mean of 6.2 at tilt zero satisfies
+
+    S(0) from y to T(y)  =  S(0) from y to y  +  shift(a, y, L) ,
+    shift(a, y, L)  =  Δ₂(y) · A′(y; L) + dress(a, y, L) ,
+
+where `S(0)` from `b` to `β` is `tiltSlope` at the coarse setting `b`, the fine setting `β` and
+the side `L`, and `dress` is twice the mean on the half box less the mean on the full box, at
+the setting `y`, of the integral over `β′` from `y` to `T(y)` of the mean of the action of the
+fine field in the fibre over the coarse field less the action of the coarse field. For a coarse
+field `V` let `φ(t, V)` be the logarithm of the integral over the fine fields of the staple
+kernel times `exp(t S)` (`fibreLog`), and `mⱼ(t, V)` the mean of `Sʲ` in the fibre at the
+setting `t` (`moment`). Then
+
+    shift(a, y, L)  =  2 ⟨ φ(T(y), ·) − φ(y, ·) ⟩_half − ⟨ φ(T(y), ·) − φ(y, ·) ⟩_full ,
+
+the two means at the setting `y` on the half and the full box of side `L`, with the fibres in
+the boxes of side `2L`; and in every fibre the exchange of two copies of the fine field gives
+both inequalities of the block on a division of the step,
+
+    u · m₁(t, V) + g(m(t, V), u)  ≤  φ(t + u, V) − φ(t, V)  ≤  u · m₁(t + u, V) − g(m(t + u, V), u) .
+
+Let `y > 0`, `n ≥ 1`; let the probability of the complement of `E(r(y), k)` at the setting `y`
+be at most `δ ≤ 1/2` on the half and on the full box of side `L`; and let `B` be at least `6 d`
+times the number of sites of the half and of the full box of side `2L`. Let `signedLow` be twice
+the mean on the restricted fields of the half box of the lower sum of the fibre, less the mean
+on the restricted fields of the full box of the upper sum, and `signedHigh` the same with lower
+and upper exchanged. Then, with `u = Δ₂(y)`,
+
+    signedLow − 6 |u| B δ  ≤  shift(a, y, L)  ≤  signedHigh + 6 |u| B δ ,        signedHigh − signedLow  ≤  3 · ( 2 |u/n| B ) .
+
+**Proven** (`eventually_fixed_escape`, `increment_range`, `shiftError_summable`,
+`eventual_muv6f`, `orbit_muv6f`). For `y ≥ 4 c₁`, `0 < Δ₂(y) ≤ 2 c₁`. Fix `M ≥ 1` and
+`ε, s, q > 0`. Let `k` be the count of 6.2 with `q + 8 log 2` in the place of `q`, put
+`dⱼ = (2M)⁴ · 486^k · exp(−q j)`, and at the rung `j` take the number of parts
+`n = ⌈2 |Δ₂(y)| · 16 Hⱼ / dⱼ⌉ + 1`. Write `estimateⱼ(a, y)` for `signedHigh` at the side `Nⱼ`
+with these choices, and
+
+    errⱼ  =  3 dⱼ + 192 c₁ · eⱼ ,
+
+`eⱼ` the error of the response bounds above. Then `Σⱼ errⱼ < ∞`, and from one rung on, for every
+strength `a` and every setting `y ≥ s j`,
+
+    | shift(a, y, Nⱼ) − estimateⱼ(a, y) |  ≤  errⱼ .
+
+On the orbit `yⱼ = Tʲ(x)` of every seed `x > 0`, with `s = c₁ log 2` and any strengths `aⱼ` of
+the staple, one for each rung,
+
+    Σⱼ | ( S(0) from yⱼ to T(yⱼ) − S(0) from yⱼ to yⱼ ) − estimateⱼ(aⱼ, yⱼ) |  <  ∞ ,
+
+both signed means at the side `Nⱼ`. The change of the signed mean at tilt zero over the step of
+two loops is, up to a sequence with finite sum, a sum of moments of the action in the fibres
+over the restricted coarse fields.
+
+**Proven** (`eventual_doubled`, `orbit_doubled`). Write `U′ⱼ(y, h)` for the estimate of the
+direct step at the base side `2M`, that is at the side `2 Nⱼ`, and `δ′ⱼ` for the bound `δⱼ` of
+6.2 at the base side `2M`. Put `Ũⱼ(y, h) = Aₛ(y; 2 Nⱼ) + U′ⱼ(y, h)`, the restricted comparison of
+6.2 at the doubled side plus the estimate of the step at that side (`doubledEstimate`). From one
+rung on, for every `y ≥ s j` and every `h ≥ 0`,
+
+    Ũⱼ(y, h) − 13 δ′ⱼ  ≤  A(y + h; 2 Nⱼ)  ≤  Ũⱼ(y, h) + 10 δ′ⱼ ,
+
+and on the orbit of every seed `x > 0`, with `s = c₁ log 2`,
+
+    Σⱼ | A(yⱼ₊₁; Nⱼ₊₁) − Ũⱼ(yⱼ, Δ₂(yⱼ)) |  <  ∞ .
+
+The reading of the doubled box at the next setting of the orbit is, up to a sequence with
+finite sum, the restricted comparison at the present setting plus a sum of moments on the
+restricted fields.
+
+*The variance of the action of SU(2).*
+
+**Proven** (`symmetric_turn`, `ratio_mean`, `ratio_sq_mean`, `test_product_far`, `total_second`,
+`action_total_pair`, `variance_lower_of_mean`, `variance_lower`, `tangent_separation`,
+`su2_tangent_separation`). Let the group be SU(2) with the character of its defining
+representation, take a box with all four sides at least `2` and `V` sites, and let `S` be the
+sum of the characters of its squares. If `β ≥ 1` and `⟨S⟩ ≥ 6V`, a mean of at least one for
+each square, then
+
+    Var(S)  ≥  V / (192 β²) .
+
+There is a setting `b ≥ 1`, the same for every such box, with `Var(S) ≥ V / (192 β²)` at every
+`β ≥ b`; and for every `y ≥ b` and every `h > 0`,
+
+    h ⟨S⟩_y + V h² / (384 (y + h)²)  ≤  log Z(y + h) − log Z(y)  ≤  h ⟨S⟩_{y+h} − V h² / (384 (y + h)²) .
+
+Both tangents at the ends of a step of the setting miss the change of `log Z` by a term
+proportional to the number of sites. Combined with `gain_zero_of_variance` above, this extensive
+floor `Var(S) ≥ V / (192 β²)` shows why a single-step exchange bound loses its quadratic gain
+(`gain(h) = 0`) once `h² V / (192 β²) ≥ 12`, forcing the mesh count
+`n = ⌈2 |h| Hⱼ / δⱼ⌉ + 1` in `eventual_direct` (and `n = ⌈2 |Δ₂(y)| · 16 Hⱼ / dⱼ⌉ + 1` in
+`eventual_muv6f`) to grow with `Hⱼ / δⱼ` so each sub-increment `h / n` stays small enough to
+control both the mesh width `2 |h/n| B` and the fourth-moment term.
+
+The steps. Turn one coupler `e` by the diagonal rotation of angle `θ`, and by the angle `−θ`.
+Each turn multiplies the Wilson weight by a ratio of mean `1`, and
+
+    2 S(U) − S(U turned by −θ) − S(U turned by θ)  =  2 (1 − cos θ) · Σ of the characters of the six squares on e .
+
+Let `τ_e` be `2` less the sum of the two ratios, a function of mean zero, and `τ = Σ_e τ_e`.
+Then `⟨(S − m) · τ⟩ = 8 (1 − cos θ) ⟨S⟩` for every number `m`, since every square lies on four
+couplers. For `24 β (1 − cos θ) ≤ 1` the mean of the square of a ratio is at most `3`, by
+comparing two turns by `θ` with one turn by `2θ`; the product `τ_e τ_f` has mean zero unless `f`
+is one of at most `24` couplers near `e`; so `⟨τ²⟩ ≤ 192` times the number of couplers, which is
+`4V`. Take `θ` with `24 β (1 − cos θ) = 1`. The inequality of Cauchy and Schwarz gives
+`(⟨S⟩ / (3β))² ≤ 768 V · Var(S)`, and `⟨S⟩ ≥ 6V` gives the bound. The mean of at least one for
+each square holds from a setting on, the same for every box, by the lower bound of the Wilson
+weight of a small ball (`WeakCouplingFloor4D`). The two tangent bounds are Taylor's formula for
+`log Z`, whose second derivative is `Var(S)`, with the lower bound of the variance on the whole
+step.
+
+*The cold orbit from one cold box and the tests.*
+
+**Proven** (`coldRoute_of_cold_rung_and_moment_tests`, `moment_test_of_rise`,
+`rise_le_of_slope_le`, `moment_test_of_slope_le`, `coldRoute_of_cold_rung_and_slope_bounds`).
+Fix a faithful carrier, `M ≥ 1` and `x, ε, q > 0`. Let `yⱼ` be the orbit of the step of two
+loops from `x`, `hⱼ = Δ₂(yⱼ) = yⱼ₊₁ − yⱼ`, `s = c₁ log 2`, and `k`, `δⱼ`, `Nⱼ = 2^j · M`, `Uⱼ`
+as in the block on the direct step. There is a rung `J` such that for every `j₀ ≥ J`:
+(i) If the box of the side `N_{j₀}` is cold at `y_{j₀}`, and `Uⱼ(yⱼ, hⱼ) + 6 δⱼ ≤ 1/1200` at
+every rung `j ≥ j₀`, then the cold route `Wall1GroundedColdRoute4D` of 8.5 holds for the
+carrier. The proof applies the direct step at each rung `j ≥ j₀`, with `yⱼ ≥ s j` and
+`hⱼ ≥ 0`, so that the box of the side `Nⱼ` is cold at `yⱼ` for every `j ≥ j₀`, and takes the
+orbit from the start `y_{j₀}` with the base side `N_{j₀}` as the cold orbit of the route.
+(ii) At every rung `j ≥ J`, for `y ≥ s j` and `h ≥ 0`, the test `Uⱼ(y, h) + 6 δⱼ ≤ 1/1200`
+follows from
+
+    A(y + h; Nⱼ) − A(y; Nⱼ) + 15 δⱼ  ≤  1/1200 ,
+
+the rise over the step of the comparison at the fixed side `Nⱼ`, by the lower bound
+`Uⱼ − 9 δⱼ ≤ A(y + h; Nⱼ) − A(y; Nⱼ)` of the direct step.
+(iii) For a side `N ≥ 1`, a setting `y > 0` and `h ≥ 0`: if the slope `A′(t; N)` of the
+comparison in the setting is at most `S` for `y ≤ t ≤ y + h`, then
+`A(y + h; N) − A(y; N) ≤ S h`. So the test at the rung `j` follows from a number `Sⱼ` with
+
+    A′(t; Nⱼ)  ≤  Sⱼ   for   yⱼ ≤ t ≤ yⱼ₊₁ ,        Sⱼ hⱼ + 15 δⱼ  ≤  1/1200 .
+
+(iv) If the box of the side `N_{j₀}` is cold at `y_{j₀}` and such a number `Sⱼ` exists at every
+rung `j ≥ j₀`, the cold route `Wall1GroundedColdRoute4D` holds for the carrier.
+The slope `A′(t; N)` is the paramagnetic term plus the quartic term of 5.14
+(`defectSlope_eq_paraSlope_add_quartSlope`). By 8.5 (ii), for a simply connected group the cold
+route and the two statements on the layers give the conclusions listed there.
+
 ### 6.5 Neighbouring orbits keep half of their distance
 
 **Proven** (`uniform_separation`). Let `a > 0`, `0 < b ≤ a²`, and let `q` satisfy `2 q² ≤ b`
@@ -5080,6 +9795,257 @@ density on the pairs of configurations of two opposite slices of the torus with 
 the time knob, and the comparison of the side `2N` measures how far `w` is from a product of a
 function of `x` and a function of `z`. For a product `w = C · f ⊗ g` with `∫ f² = ∫ g² = 1`,
 `H = C²`, `F = C⁴`, and the comparison is zero.
+
+**Proven** (`wilson_slice_mean_le_exp_mul`, `wilson_slice_shift_abs_le`,
+`wilson_slice_family_shift_abs_le`, `swapDefect_slice_mean_le_exp_mul`,
+`swapDefect_slice_shift_abs_le`, `swapDefect_slice_family_shift_abs_le`). *The mean of a
+function of one slice moves between the two boxes by at most its supremum times `e^A − 1`.*
+Let `o` be a continuous function of the configuration of one slice, unchanged by the re-basings
+of the slice, and read it at any slice of a torus. Write `⟨o⟩_n` for its mean under the wave on
+the torus with `n` stops on the time knob and the slice `M`, and
+`A = 2 · log Z(β; L, M) − log Z(β; 2L, M)` for the comparison of the tori with `L` and `2L`
+stops. For every `β ≥ 0`, every slice `M` and every even `L`: if `o ≥ 0`, then
+
+    ⟨o⟩_{2L} ≤ e^{A} · ⟨o⟩_L,
+
+and if `0 ≤ o ≤ c`, then
+
+    | ⟨o⟩_{2L} − ⟨o⟩_L | ≤ c · (e^{A} − 1).
+
+For finitely many such functions `o_i` with `0 ≤ o_i ≤ c_i`, each read at two slices of the
+torus with `2L` stops and at one slice of the torus with `L` stops,
+
+    | Σ_i ( ⟨o_i⟩_{2L} + ⟨o_i⟩′_{2L} − 2 · ⟨o_i⟩_L ) | ≤ 2 · (Σ_i c_i) · (e^{A} − 1) :
+
+(number of terms) times (supremum) times the comparison. With `L = 2N` and
+`M = (4N, 4N, 4N)` the two tori are the half box and the full box of the side `2N` and
+`A = A(β; 2N)`. The bound is linear in `e^A − 1` and holds no covariance. At a cold box,
+`A ≤ 1/80`, the factor `e^A − 1` is below `0.0126`; where the box reads at most `1/700` it is
+below `0.00143`.
+
+The steps. In the truncated model the mean of `o` on the torus with `n` stops is a ratio of
+traces, `tr(Y · G^{n−1}) / tr(G^n)` (`polyExpect_slice_eq_trace`), with `G` the matrix of one
+layer in the modes of the slice and `Y` the matrix of `o` in the same modes. Both are positive
+semidefinite, and so is `c · G − Y`, the matrix of `c − o` (`insGram_const_sub`). A positive
+semidefinite matrix is `Rᵀ R` (`exists_transpose_mul_self_of_posSemidef`), and for
+`G = Rᵀ R`, `Y = Bᵀ B`,
+
+    tr(Y · G^{4j+3}) ≤ tr(G^{2j+2}) · tr(Y · G^{2j+1})        (`trace_gram_mul_pow_le`),
+
+one use of the inequality between the sum of the squares of the entries of a product of two
+matrices and the product of the two sums, at `(R Rᵀ)^{j+1}` and `(R Rᵀ)^j R Bᵀ`, after the
+powers of `Rᵀ R` are read on `R Rᵀ` (`transpose_mul_self_pow_succ`,
+`trace_transpose_mul_self_pow`, `trace_gram_mul_pow_succ`, `transpose_pow_mul_mul_pow_mul`,
+`trace_transpose_mul_self_nonneg`, `trace_gram_mul_pow_nonneg`). The same holds for positive
+semidefinite `G`, `Y` (`trace_mul_pow_le_of_posSemidef`,
+`trace_mul_pow_nonneg_of_posSemidef`, `trace_pow_double_le_sq`), and with it for `c · G − Y`,
+
+    | tr(Y G^{4j+3}) / tr(G^{4j+4}) − tr(Y G^{2j+1}) / tr(G^{2j+2}) | ≤ c · ( tr(G^{2j+2})² / tr(G^{4j+4}) − 1 )
+
+(`abs_trace_shift_le`, with `mean_le_real` and `shift_real`; `poly_slice_mean_le` and
+`poly_slice_shift_abs_le` in the truncated model). The ratio `tr(G^L)² / tr(G^{2L})` tends to
+`e^A` as the degree grows (`tendsto_trace_sq_div_trace_double`). Against whole layers the
+upward bound holds for a symmetric `G` and every positive semidefinite insertion,
+`tr(Y G^{4h}) ≤ tr(G^{2h}) · tr(Y G^{2h})` (`trace_mul_pow_even_le_of_posSemidef`). In the
+first-order part of the one-sided form of 6.2, a term that is a function of one slice is
+bounded by this statement.
+
+**Proven** (`wilson_layerMean_shift_le`, `wilson_layerMean_le_exp_mul`,
+`wilson_layerTerm_shift_le`, `wilson_layerTerm_le_exp_mul`, `mul_meanAction_shift_eq`,
+`mul_slope_le_of_quarter`, `neg_le_mul_slope_of_half`, `defectSlope_le_of_quarter_box`,
+`neg_le_defectSlope_of_half_box`, `tiltSlope_zero_shift_le_of_quarter_box`). *The mean of one
+layer of squares moves between the boxes, in both directions, by the comparisons; and so the
+slope of the comparison in the setting is bounded from both sides.* A layer of a torus is the
+squares of one slice together with the squares that stand on the links of that slice and
+reach the next slice. Write `m(n)` for the mean, under the wave on the torus with `n` stops on
+the time knob and the slice `M`, of the sum over one layer of the variables `β · (d + 1 + s)`
+of its squares (`layerTerm`, `layerMean`; it is the layer mean of the squared form,
+`layerMean_eq_meanE`). With `c` the number of squares of a layer, `0 ≤ m(n) ≤ c · β · (2d + 1)`
+(`layerTerm_nonneg_and_le`, `layerMean_nonneg`, `layerMean_le`). Write
+`A(n) = 2 · log Z(β; n, M) − log Z(β; 2n, M)` for the comparison of the tori with `n` and `2n`
+stops. For every `β ≥ 0`, every slice `M` and every `h ≥ 1`:
+
+    m(4h) ≤ e^{A(2h)} · m(2h),        m(2h) − m(4h) ≤ ( e^{A(h)} − 1 ) · m(h).
+
+The first is the upward bound of the statement before, for both kinds of squares. The second
+is the other direction: the mean on the torus with `2h` stops exceeds the mean on the torus
+with `4h` stops by at most `e^{A(h)} − 1` times the mean on the torus with `h` stops, `A(h)`
+the comparison of the tori with `h` and `2h` stops. With `S` the sum of `s` over all squares,
+
+    β · ( 2 ⟨S⟩_{2h} − ⟨S⟩_{4h} )  =  4h · ( m(2h) − m(4h) ),
+
+and the left side is `β` times the derivative of `A(2h)` in the setting, so
+
+    − 4h · ( e^{A(2h)} − 1 ) · m(2h)  ≤  β · ( 2 ⟨S⟩_{2h} − ⟨S⟩_{4h} )  ≤  4h · ( e^{A(h)} − 1 ) · m(h).
+
+At the side `2N`, with `M = (4N, 4N, 4N)` and `β > 0`, the slope of 4.1 is that derivative;
+with `c` the number of squares of one layer and `A₀(β; N)` the comparison of the quarter box,
+`N` stops, with the half box, `2N` stops,
+
+    − 4N (2d+1) c · ( e^{A(β; 2N)} − 1 )  ≤  A′(β; 2N)  ≤  4N (2d+1) c · ( e^{A₀(β; N)} − 1 ).
+
+Both bounds are linear in `e^A − 1` of a comparison and hold no covariance. Their factor
+`4N (2d+1) c` is `2d + 1` times the number of squares of the full box, of the order of `N⁴`:
+the bounds are small where the comparison is small against `N⁻⁴`. In the slope at tilt zero of
+the stapled step from the side `4N` at `b + δ` to the side `2N` at `b` (6.11), the term
+`δ · A′(b; 2N)` is at most `δ · 4N (2d+1) c · (e^{A₀(b; N)} − 1)`.
+
+The steps. A square of the slice enters the trace as an insertion `Y` in the place of one
+layer, `tr(Y G^{n−1})`, and a square that stands on a link as a diagonal weight `D ≥ 0`
+against whole layers, `tr(D G^n)` (`stepMat_oneStep_inr`, `stepMat_oneStep_inl`,
+`layerDiag_posSemidef`, `stepSlice_nonneg`, `trace_mul_mul_pow_pred`,
+`trace_gramSlice_pow_pos`). For positive semidefinite `T`, `Y` and `k ≤ h`,
+
+    tr(Y T^{2h−k}) / tr(T^{2h}) − tr(Y T^{4h−k}) / tr(T^{4h}) ≤ ( tr(T^h)² / tr(T^{2h}) − 1 ) · tr(Y T^{h−k}) / tr(T^h)
+
+(`trace_shift_reverse_le`; `poly_step_shift_reverse_le` and `poly_step_mean_le` in the
+truncated model). On the eigenvectors of `T` the traces are sums `Σ y_i λ_i^n` with weights
+`y_i ≥ 0` (`exists_spectral_weights`, `pow_of_spectral`), and with `a_i = λ_i^h`,
+`Z₁ = Σ a_i`, `Z₂ = Σ a_i²`, `Z₄ = Σ a_i⁴` the bound is, index by index,
+
+    ( a_i Z₄ − a_i³ Z₂ ) · Z₁ ≤ ( Z₁² − Z₂ ) · Z₄        (`excited_weight_scalar`):
+
+an index with `2 a_i ≤ Z₁` has `a_i Z₁ ≤ Z₁² − Z₂`, and an index with `2 a_i > Z₁` is the
+largest, with `Z₄ ≤ a_i² Z₂` (`sum_sq_le_sq_sum`, `shift_reverse_real`). No box is asked to be
+cold. At the boxes the slope is read from the means of `S` by
+`defectSlope_eq_meanAction_shift`.
+
+**Proven** (`wilson_twoSliceFn_mean_shift`, `wilson_sliceFn_mean_shift`,
+`wilson_twoSliceFn_family_mean_shift`, `quarterBox_twoSliceFn_mean_shift`,
+`box_twoSliceFn_mean_shift`, `box_twoSliceFn_mean_shift_of_le`,
+`wilson_slab_term_mean_shift`). *The mean of a function of two slices, and of every function of
+a slab of layers, is the same on all long tori up to three times its supremum times `e^A − 1`
+of a shorter comparison.* Let `Φ` be a continuous function of the configurations of two
+slices, unchanged by the re-basings of each, with `|Φ| ≤ C`, and read it at a slice of a torus
+and at the slice `n + 1` stops later (`pairAt`). Write `⟨Φ⟩_L` for its mean under the wave on
+the torus with `L` stops on the time knob and the slice `M`, and
+`A(N) = 2 · log Z(β; N, M) − log Z(β; 2N, M)` for the comparison of the tori with `N` and `2N`
+stops. For every `β ≥ 0`, every slice `M`, every `N ≥ 1` and any two tori with
+`L₁ ≥ N + n + 1` and `L₂ ≥ N + n + 1` stops, at any places of the two tori,
+
+    | ⟨Φ⟩_{L₂} − ⟨Φ⟩_{L₁} | ≤ 3 · C · ( e^{A(N)} − 1 ).
+
+No sign of `Φ` is asked and no parity of the numbers of stops, and the constant is the
+supremum of `Φ` itself. For a function `o` of one slice with `|o| ≤ C`, of either sign, the
+same holds on any two tori with at least `N + 1` stops (`wilson_sliceFn_mean_shift`); the
+statement for one slice above asks `0 ≤ o` and the tori with `L` and `2L` stops, `L` even, and
+has the comparison of that pair. For finitely many such functions `Φ_i` with suprema `C_i`,
+each read at two places of the torus with `L₂` stops and at one place of the torus with `L₁`
+stops,
+
+    | Σ_i ( ⟨Φ_i⟩_{L₂} + ⟨Φ_i⟩′_{L₂} − 2 · ⟨Φ_i⟩_{L₁} ) | ≤ 6 · (Σ_i C_i) · ( e^{A(N)} − 1 )
+
+(`wilson_twoSliceFn_family_mean_shift`).
+
+A function of a slab. Let `F` be a continuous function of the links of the layers between a
+slice and the slice `n + 1` stops later, the links of the two slices included. Against
+everything outside those layers it is a function of the two boundary slices, its mean over the
+inner links at given boundary slices (`slabTwoSliceFn`), and its mean on the torus is the mean
+of that function read at the two slices (`ymExpect4D_slab_eq_pairAt`). Take two such functions
+on two tori with `L₁`, `L₂ ≥ N + n + 1` stops, the first unchanged by the re-basings and bounded
+by `C`, and ask that they have one function of the boundary slices. Then their means differ by
+at most `3 · C · (e^{A(N)} − 1)` (`wilson_slab_term_mean_shift`).
+
+At the boxes. With `M = (4N, 4N, 4N)`, `L₁ = 2N` and `L₂ = 4N` the two tori are the half box
+and the full box of the side `2N`. For `n + 1 ≤ N` the bound holds with `A₀(β; N)`, the
+comparison of the quarter box, `N` stops, with the half box (`quarterBox_twoSliceFn_mean_shift`).
+That comparison is at most the box function `q0_4d` of the reading `A(β; N)` of the side `N`,
+where `q1_3d` of that reading is at most `log 2` (`box_twoSliceFn_mean_shift`), and for
+`0 ≤ A ≤ 1/40` the two box functions are linear, `q1_3d A ≤ 11 · A` and `q0_4d A ≤ 43 · A`
+(`q0_4d_le_mul`). So where the box of the side `N` reads at most `a ≤ 1/40`,
+
+    | ⟨Φ⟩_full − ⟨Φ⟩_half | ≤ 3 · C · ( e^{43 a} − 1 )        (`box_twoSliceFn_mean_shift_of_le`).
+
+Where that box reads at most `1/700` the factor `e^{43 a} − 1` is below `0.0634`, and where it
+reads at most `68/490000` it is below `0.006`.
+
+The steps. In the truncated model the mean of a sum of products `Σ_i f_i(x) · g_i(y)` of
+functions of one slice, at a place of the torus with `L` stops, is a ratio of traces,
+`tr(B · G^s) / tr(G^L)` with `n + 2 + s = L`, `G` the matrix of one layer in the modes of the
+slice and `B = Σ_i Y_i G^n Y′_i` the block of the sum, `Y_i`, `Y′_i` the matrices of `f_i`, `g_i`
+(`polyExpect_pairAt`, `integral_poly_pairAt`, `pairAt_tensorSum`, `slabFn_meanList_at`). The
+block is bounded against `G` with the supremum `C` of the sum, not the sum of the suprema of
+its terms: `(uᵀ B v)² ≤ (C · l^{n+1})² · (uᵀ G u) · (vᵀ G v)` at every bound `l` of the top
+level of `G` (`twoSlice_GBound`). On the eigenvectors of `G`, with the levels `λ_i`, the top
+level `λ₀`, the ratios `x_i = λ_i / λ₀` and `H` the block in that frame divided by `λ₀`, the
+diagonal has `|H_ii| ≤ C · λ₀^{n+1} · x_i`, and
+
+    tr(B G^s) / tr(G^{n+2+s}) = λ₀^{−(n+1)} · ( Σ_i H_ii x_i^s ) / ( Σ_i x_i^{n+2+s} ).
+
+Off the top level the numerator is at most `C · λ₀^{n+1}` times the sum of `x_i^{s+1}`, and the
+denominator is one plus the sum of `x_i^{n+2+s}`. Both sums are at most the sum `r(N)` of
+`x_i^N` over the excited levels once `s + 1 ≥ N`, and `r(N) ≤ η` where
+`tr(G^N)² ≤ (1 + η) · tr(G^{2N})`, since `r(2N) ≤ r(N)` (`mean_shift_of_frame`,
+`mean_shift_block`; in the weights alone `abs_frame_mean_sub_le`, with `sum_diag_eq` and
+`abs_excited_le`). Two quotients `(q + E)/(1 + ρ)` with `|q| ≤ c`, `|E| ≤ c · η` and
+`0 ≤ ρ ≤ η` differ by at most `3 · c · η` (`abs_div_sub_div_le`); the constant `3` is reached to
+the first order in `η`. The statement at every truncation is `poly_twoSlice_mean_shift`, and
+`η` tends to `e^{A(N)} − 1` as the degree grows (`wilson_twoSlice_mean_shift`). A continuous
+function of two slices that is unchanged by the re-basings of each is a uniform limit of such
+sums (`exists_tensorSum_near`), which gives the statement for `Φ` (`continuous_pairAt`,
+`abs_pairAt_le`, `abs_pairAt_sub_le`). The comparison on the right is of fewer stops than the
+tori because the `n` middle layers of the block may pass through the top level: its diagonal is
+of the order `λ₀^{n+1} · λ_i`, and the weight of the excited levels that enters is the one at
+`L − n − 1` stops. In the first-order part of the one-sided form of 6.2 and in the slope at
+tilt zero of 6.11, a term that is a function of a slab of layers is bounded by this statement.
+
+**Proven** (`slabTwoSliceFn_pullConfig`, `wilson_slabTerm_mean_shift`,
+`box_slabTerm_mean_shift_of_le`, `box_slabTerm_family_mean_shift_of_le`, `carried_local`,
+`carried_gauge`). *The function of the two boundary slices of a slab of layers does not depend
+on the torus around the slab, so the statement above holds for every function of a slab with
+no premise on the two functions.* Take the layers between the slice at the stop `a` and the
+slice at the stop `a + w` of a torus with `L` stops on the time knob, `w + 1 ≤ L`, the links of
+the two slices included, and a stop `a′` of a torus with `L′` stops over the same slice,
+`w + 1 ≤ L′`. The stops `a + k`, `k < L`, are carried to the stops `a′ + k` (`timeMap`,
+`timeMap_add_natCast`, `timeMap_self`, `inSeg_timeMap`, `inSeg_succ_timeMap`), and with them
+the sites, the links and the squares (`siteMap`, `linkMap`, `plaqMap`, `siteMap_cons`,
+`plaqMap_inl`, `plaqMap_inr`). A configuration of the second torus is read on the first along
+the carried links (`pullConfig`, `pullConfig_apply`, `continuous_pullConfig`), and a function
+`F` of the links of the slab is carried to the second torus as `F ∘ pull`. The carried function
+reads only the links of the slab at `a′`, and it is unchanged by the re-basings of the second
+torus if `F` is unchanged by those of the first (`carried_local`, `carried_gauge`, with
+`pullConfig_gaugeTransform4D` and `siteMap_shift_of_slabClosed`). For every continuous reading
+of a square and every setting, at all boundary slices `V_a`, `V_b`,
+
+    Φ_{F ∘ pull}(V_a, V_b)  =  Φ_F(V_a, V_b)        (`slabTwoSliceFn_pullConfig`),
+
+`Φ_F` the function of the two boundary slices of `F`: its mean over the inner links at given
+boundary slices, with the weight of the squares that read an inner link.
+
+Both sides are ratios of integrals over the inner links. The inner links of the two slabs
+correspond one to one (`interiorEquiv`, from `slabInterior_linkMap`, `slabClosed_linkMap`,
+`slabClosed_of_slabInterior`, `inSeg_time_of_slabClosed`, `slabInterior_linkMap_iff` and the
+way back `timeMap_timeMap`, `siteMap_siteMap`, `linkMap_linkMap`), and the product of the Haar
+measures of the inner links is carried with them. The squares that read an inner link are the
+squares with a time side at a stop `a + k`, `k < w`, and the squares of the slices strictly
+between the two boundary slices (`plaqReads_cases`); they correspond one to one
+(`plaqReads_plaqMap`, `plaqMap_plaqMap`). The reading of a carried square in a configuration of
+the second torus is the reading of the square in the configuration read on the first torus,
+since the map of sites commutes with every shift such a square reads (`holonomy_plaqMap`,
+`holonomy_plaqMap_inl`, `holonomy_plaqMap_inr`, `siteMap_shift_succ`, `siteMap_shift_zero`).
+With given inner links and the boundary slices `V_a`, `V_b`, the configuration of the second
+torus read on the first is, on the slab, the configuration of the first torus with the same
+slices and inner links (`pullConfig_patchLinks_twoSliceConfig`), so `F` reads the same on both.
+
+The means. For `β ≥ 0`, tori with `L₁ ≥ N + n + 1` and `L₂ ≥ N + n + 1` stops, and a continuous
+function `F` of the links of a slab of `n + 1` layers of the first torus, unchanged by the
+re-basings, with `|F| ≤ C`, at any places of the two slabs,
+
+    | ⟨F ∘ pull⟩_{L₂} − ⟨F⟩_{L₁} | ≤ 3 · C · ( e^{A(N)} − 1 )        (`wilson_slabTerm_mean_shift`):
+
+the statement above (`wilson_slab_term_mean_shift`) with its premise supplied. At the boxes of
+the side `2N`, for `n + 1 ≤ N`, where the box of the side `N` reads at most `r ≤ 1/40`, the
+mean of `F` on the half box and the mean of its copy on the full box differ by at most
+`3 · C · (e^{43 r} − 1)` (`box_slabTerm_mean_shift_of_le`), and for finitely many such functions
+`F_i` with suprema `C_i`, each carried to two slabs of the full box,
+
+    | Σ_i ( ⟨F_i ∘ pull⟩_full + ⟨F_i ∘ pull′⟩_full − 2 · ⟨F_i⟩_half ) | ≤ 6 · (Σ_i C_i) · ( e^{43 r} − 1 )
+
+(`box_slabTerm_family_mean_shift_of_le`). A square with a time side, a loop, and every function
+of the links between `n + 2` consecutive slices that is unchanged by the re-basings is such a
+term; a function of two slices is the case that reads no inner link. For the energies
+`E_half = Σ_i F_i` on the half box and `E_full = Σ_i (F_i ∘ pull + F_i ∘ pull′)` on the full
+box the left side is `|2 ⟨E_half⟩ − ⟨E_full⟩|`, the first-order part of the step of 4.6.
 
 ### 6.8 Three tests of the weight, each giving a cold box
 
@@ -5329,6 +10295,47 @@ cold-tilt sandwich, free-landing crossover carrying lifts directly to `Unbounded
 evaluates to `log 2 > 1/80` at its bulk coexistence point while retaining `UnboundedCold` and
 free-landing carrying.
 
+**Proven** (`swapDefect4D_le_of_tiltZeroSlopeBound`,
+`swapDefect4D_step_between_of_tiltSlope_zero_and_tiltCurvature`,
+`tiltZeroSlopeBound_of_endpointSlope_and_curvature`,
+`tiltZeroSlopeBound_of_endpointSlopeAndCurvatureAtLastCold`,
+`tiltSlope_zero_nonpos_of_uvColdTiltSandwich`,
+`not_uvColdTiltSandwich_of_tiltSlope_zero_pos`,
+`oneSided_matching_of_tiltZeroSlopeBounds`, `matchingRoute_of_tiltZeroSlopeRoute`,
+`sum_range_invSq_along_twoLoopOrbit_le`,
+`tiltZeroSlopeRoute_of_slopes_and_invSq_curvature`,
+`simple_tiltZeroSlopeRoute_of_bounds_along_orbit`,
+`groundedTheory_of_tiltZeroSlopeRoute`, `completeTheory_of_tiltZeroSlopeRoute`,
+`clayStatements4D_of_tiltZeroSlopeRoute_per_group`).
+At tilt `τ = 0`, twice the Wilson mean of `remHalf` minus the Wilson mean of `remFull` equals
+`tiltSlope` at `0`, reducing the tilted comparison step to the single endpoint `τ = 0` plus half
+of a curvature bound of either sign:
+(i) For any continuous plaquette function, `b, β ≥ 0`, and sharpness `a`, if
+`−c_lo ≤ tiltCurvature ≤ c_hi` on `[0, 1]`, then
+
+    A(b; L) + tiltSlope(0) − ½ c_lo  ≤  A(β; 2 L)  ≤  A(b; L) + tiltSlope(0) + ½ c_hi
+
+(`swapDefect4D_step_between_of_tiltSlope_zero_and_tiltCurvature`), and `TiltZeroSlopeBound`
+(`tiltSlope(0) + ½ c_hi ≤ δ`) gives `A(β; 2 L) ≤ A(b; L) + δ` directly
+(`swapDefect4D_le_of_tiltZeroSlopeBound`), strictly subsuming `EndpointSlopeAndCurvatureAtLastCold`
+and refuting `UVColdTiltTwoLoopSandwichAboveHyp` whenever `tiltSlope(0) > 0` for every sharpness
+at a single side above `β_uv` (`not_uvColdTiltSandwich_of_tiltSlope_zero_pos`).
+Asked at every setting `β ≥ 1/(24 d)` and every side `L ≥ 32 · 13728` with one colder setting
+`b ≤ β − Δ` and `δ = 131/6300`, `TiltZeroSlopeBound` gives cold boxes beyond every bound, last
+cold settings that tend to infinity and the mass gap of 2.9 along them, for every compact
+connected simple Lie group and with no sum of the losses over the steps
+(4.6, `simple_gap_along_lastCold_and_tendsto_of_tiltZeroSlopeBound_below`).
+(ii) Along the two-loop orbit of a seed `x₀ > 0` on a base side `M > 0`, `TiltZeroSlopeBound`
+steps whose losses have partial sums bounded by `Δ` with `A(x₀; M) + Δ ≤ 1/80` (`TiltZeroSlopeRoute`,
+discharged from `O(1/y²)` tilt curvature past rung `k₀` and summable tilt-`0` slopes via
+`sum_range_invSq_along_twoLoopOrbit_le`, and anchored unconditionally on every `M ≥ 13728`,
+`0 < x₀ ≤ 1/(24 d)` with partial-sum budget `31/2800` via
+`simple_tiltZeroSlopeRoute_of_bounds_along_orbit`) feed directly into `MatchingRoute`,
+`GroundedYangMills4D` (`groundedTheory_of_tiltZeroSlopeRoute`), `ClayCompleteYangMills4D`
+(`completeTheory_of_tiltZeroSlopeRoute`), and—per group with Layer 2A, Layer 3A, and Layer 3B
+clauses—`ClayYangMillsUniformCarrierStatement4D` and `ClayYangMillsStatement4D`
+(`clayStatements4D_of_tiltZeroSlopeRoute_per_group`).
+
 **Proven** (`trace_compress_mul_self_le`, `polyAxis0Defect_le_of_isometry`,
 `polyAxis0Defect_le_of_isometry_dominates`, `polyAxis0Defect_le_of_unit_wave_share`,
 `vorticity_force_identity`, `simple_defectSlope_eq_vorticity`,
@@ -5391,11 +10398,15 @@ cancellation `|meanMatching| ≤ ε n⁴` and preserving coldness `D (T y) (2 n)
 `grounded_of_wall1_and_clauses`).
 (i) The two-wall continuum assembly (`FinalCurrentStateToClayStandard4D`,
 `TwoWallsToClayStandard4D`, `TwoWallsAtTheWilsonComparison4D`) proves unconditionally that
-every Wall-1 route (`PowerTolerantOrbitStep4D`, `Section5PolymerTransferStep4D`,
-`SignedWindow` handoff, `ColdOrbit`, or `SummableTwoLoopColdChain`) yields a diverging cold
-two-loop chain with strictly positive finite continuum box length `ℓ_* > 0` (and is equivalent
-to `UnifiedColdRoute4D` and to the existence of a `ColdSequenceWithSummableTwoLoopSteps` at
-Wilson's comparison), and that along any transfer chain `A (y m) (2^m M) → 0`.
+every constructor of `Wall1WeakCouplingColdRoute4D` (`PowerTolerantOrbitStep4D`,
+`Section5PolymerTransferStep4D`, `SignedWindow` handoff, `ColdOrbit`, or
+`SummableTwoLoopColdChain`) yields a diverging cold two-loop chain with strictly positive finite
+continuum box length `ℓ_* > 0` (and is equivalent to `UnifiedColdRoute4D` and to the existence of
+a `ColdSequenceWithSummableTwoLoopSteps` at Wilson's comparison), and that along any quadratic
+transfer chain `A (y m) (2^m M) → 0`. Because a finite physical length keeps any genuine scaling
+comparison strictly positive (shown immediately below via `asympFreeModel_refutes_section5_step`),
+the quadratic `68 A²` branch `Section5PolymerTransferStep4D` is superseded on scaling models by
+the additive-loss routes `TiltZeroSlopeRoute` (above) and `GroundedSection5RGPolymerStep4D` (8.5).
 (ii) On the correlator side, OS semigroup contraction `‖P_t x‖ ≤ ‖x‖` is derived purely from
 symmetry, the semigroup law, and orbit boundedness (`os_contraction_of_symm_bounded`);
 continuum Schwinger functions `S₂, S₄` are constructed explicitly as telescoping RG Cauchy
@@ -5408,6 +10419,32 @@ Ursell floor—paired with an explicit complex-Hilbert-space model (`limitDataOn
 `clayStandard_nonempty`) and sharp kill-switch refutations of terminal-hot (`U(1)`) and free
 Gaussian models (`kill_switch_terminal_hot_refutes_wall1`,
 `kill_switch_gaussian_refutes_wall2`).
+
+**Proven** (`geom_contraction_uniform_bound`, `geom_contraction_tendsto_zero`,
+`multiscale_uv_rg_inductive_contraction`,
+`multiscale_uv_rg_and_cold_anchor_imply_clay_standard_4D`,
+`length_tendsto_of_invSq_steps`, `section5_chain_reading_tendsto_zero_at_finite_length`,
+`section5_step_at_the_zero_function`, `asympFreeModel_refutes_section5_step`,
+`asympFreeModel_wall1_holds_and_section5_fails`, `asympFreeModel_admits_no_multiscaleUVRGStep`,
+`clayStandard_of_root1368_nonempty`).
+Inductive contraction along a `MultiscaleUVRGStep4D` yields geometric decay to `0` and feeds an
+anchored cold box into `ClayStandardYangMills4D` (`multiscale_uv_rg_inductive_contraction`,
+`multiscale_uv_rg_and_cold_anchor_imply_clay_standard_4D`), while finite-length scaling sharpens
+the separation between routes:
+(i) For any `c₁ > 0`, `C ≥ 0`, and diverging sequence `y_m → ∞` obeying
+`|y_{m+1} − twoLoopStep c₁ (y_m)| ≤ C / y_m²`, the physical scale
+`2^m · twoLoopSpacing c₁ (y_m)` converges to a strictly positive limit `L > 0`
+(`length_tendsto_of_invSq_steps`); along any chain built from `Section5PolymerTransferStep4D`
+and an anchor above threshold, `(2^m M′) · twoLoopSpacing c₁ (y_m) → L > 0` simultaneously with
+`A(y_m; 2^m M′) → 0` (`section5_chain_reading_tendsto_zero_at_finite_length`).
+(ii) While the zero function witnesses non-vacuity of `Section5PolymerTransferStep4D`
+(`section5_step_at_the_zero_function`), the scaling model `asympFreeModelDefect c₁` obeys
+`Wall1WeakCouplingColdRoute4D` (via its cold orbit) yet refutes `Section5PolymerTransferStep4D`
+and `MultiscaleUVRGStep4D` at every choice of constants—because a finite-length limit bounds
+`asympFreeModelDefect` strictly away from `0` (`asympFreeModel_refutes_section5_step`,
+`asympFreeModel_wall1_holds_and_section5_fails`, `asympFreeModel_admits_no_multiscaleUVRGStep`).
+Likewise, the abstract structure `ClayStandardYangMills4D c₁ ℓ` is inhabited for all `c₁, ℓ > 0`
+directly on the complex Hilbert-space model (`clayStandard_of_root1368_nonempty`).
 
 ### 6.12 A control on two states
 
@@ -5444,6 +10481,76 @@ some base side `2^r · M₀`; with `ρ_j = 1 − η_j` and `K_j = e^(κ_j)` it i
 cold box above an explicit setting gives a cold sequence with summable steps; and that loss is
 at most three times the remainder with which the logarithm of the total of each of the two boxes
 of the comparison follows the doubling, a part proportional to the number of squares set aside.
+It is also at most `o + ω` when the total of each box of the doubled side is the integral of
+the wave of the setting `y` times a factor over the configurations of the box of the side `N`,
+the square of the factor of the first box is at most `e^ω` times the factor of the second box
+at the image of the configuration, and the factor of the second box at an image is at most
+`e^o` times its value at every configuration; for a continuous block kernel of unit integral
+the factor is the exponential of the tilt remainder `polymerRem` of 5.13, and after a common
+kernel of the two lattices it is the ratio of their two coarse weights (6.2).
+A further common kernel keeps the two bounds of that ratio, so its range at one depth of common
+block steps bounds its range at every greater depth (6.2).
+The bounds of the ratio are needed only on the coarse configurations kept by two cut-offs, each
+of which keeps most of the total of one of the two lattices (6.2).
+The bound of the ratio there follows from the doubling of the coarse weight of each lattice at
+the images of the half box and from the range of the ratio on the full box (6.2).
+At the periodic images of the half box the wave is the square, and the three conditions give
+the step with no cut-off; two means of the logarithm of the ratio give it with no bound at
+single configurations (6.2).
+The cut-off of an energy at a level `t` keeps the part `1 − m / t` of a total whose mean energy
+is `m`, and the exponential cut-offs of the classes of squares lose a part exponentially small
+in the number of squares, by the large-field bounds of the wave (6.2).
+On the lattice whose weight is a coarse Boltzmann weight the part a cut-off keeps follows from
+the conditional moment of the kernel and the large-field bound of the finer lattice (6.2).
+For the soft block kernel of every block map the conditional moment of the deficit of a class
+of squares is at most the exponential of twice that deficit at the blocked configuration times
+a product of moments of single links (6.2).
+For the soft kernel of the path block map the moment on the finer lattice is proved as well: the
+loop of side two is a product of four conjugates of the fine squares it encloses, and the cut-off
+conditions of the step with no further kernel hold with no condition left on the kernel or on
+the finer lattice (6.2).
+Through `J + 1` steps of the path block map the conditional moment composes at every
+configuration of the finest lattice, with the rate `8^{J+1} θ` there and `4^{J+1}` fine squares
+for each coarse square; the cut-off part it gives lies below the largest deficit while
+`32^{J+1} log K < 2 d β` (6.2).
+Two inequalities between the two coarse weights, each on one box and relative to an energy, with
+the means of the two energies, give the step with no cut-off and no map between the boxes; a
+constant proportional to the number of sites, the same on the two boxes, is not in the loss (6.2).
+Asked with a loss of at most `131/6300` at one colder setting, these two inequalities give the
+mass gap of 2.9 along last cold settings that tend to infinity (4.6).
+The step is an identity: the comparison at `(y′, 2N)` is the comparison at `(y, N)` plus twice the
+logarithm of the mean of the ratio on the half box less the logarithm of its mean on the full box,
+both means with the coarse weights of the side `N`; the concavity of the logarithm on one box alone
+bounds it from each side, and the two inequalities between the weights give the step with the
+logarithm of an exponential mean under the weight of the side `N` in the place of the mean of the
+energy under the weight of the side `2N` (6.2).
+Asked after any further common block steps at one colder setting, the upper one-sided form with
+a loss of at most `131/6300` gives the mass gap of 2.9 along last cold settings that tend to
+infinity, and its loss does not rise with the depth (4.6).
+The mean of a function of one slice moves between the half box and the full box by at most its
+supremum times `e^A − 1`, linear in the comparison, and a finite family of such terms by at most
+twice the sum of their suprema times `e^A − 1` (6.7).
+The mean of one layer of squares on the half box exceeds its mean on the full box by at most
+`e^A − 1` of the comparison of the quarter box with the half box, times its mean on the quarter
+box; with the upward bound, the slope of the comparison in the setting lies between
+`−4N (2d+1) c (e^{A} − 1)` at the half box and `4N (2d+1) c (e^{A₀} − 1)` at the quarter box (6.7).
+The mean of a function of two slices, and of a function of a slab of layers through its
+function of the two boundary slices, is the same on any two tori long enough up to three times
+its supremum times `e^A − 1`, `A` the comparison at the number of stops left free beside the
+slab; between the half box and the full box that is at most `3 C (e^{43 a} − 1)` where the box
+of half the side reads at most `a ≤ 1/40` (6.7).
+The function of the two boundary slices of a slab of layers is the same on every torus that
+holds the slab, so that bound holds for every function of the links of a slab that is
+unchanged by the re-basings, read on one torus and carried to another: a square with a time
+side, a loop, any term of at most `N` layers; for a family of such terms on the half box, each
+with two copies on the full box, the sum of the shifts is at most six times the sum of the
+suprema times `e^{43 a} − 1` (6.7).
+For the Gaussian field of the lattice Laplacian the covariances of the two lattices after `J`
+common block steps differ by at most `(3/16) / 4^J` at every momentum, in every dimension (6.2).
+Every one of those covariances is at least `∏ sinc²(k_μ/2) / Σ k_μ²`, and the quadratic forms,
+their inverses, converge to the fixed-point form at the rate `4^(−J)` on the Brillouin zone (6.2).
+The step on covariances is the block average of operators on lattice fields: on plane waves,
+`2^(−(d+2)) · S G Sᵀ` has the symbol `R g` when `G` has the symbol `g` (6.2).
 An explicit two-state pair shows that a side-independent perturbation bound on the comparison
 cannot follow from coldness and the doubling law alone; conversely, whenever the logarithms of
 the two totals decompose into a common bulk term plus exponentially decaying remainders, or
@@ -5506,6 +10613,21 @@ pair of slices, at most `1/27` of the sum of its two products (6.9). Passed alon
 that the orbit reaches cold, these tests give a cold sequence with summable steps, and so does
 the test of the reference slices alone (6.10).
 
+*For every faithful carrier, with no hypothesis, from the moments of the action.* The change of
+the comparison over one step of the setting lies between two finite sums of the first four
+moments of the action at the nodes of a division of the step. The moments may be taken on the
+restricted fields of 6.2 with a radius fixed at the start of the step, and the fields outside
+the restriction are charged at the two ends of the step only. The change of the signed mean at
+tilt zero over the step of two loops lies between two such sums of the moments in the fibres
+over the restricted coarse fields. Along every orbit the sums give the reading of the doubled
+box at the next setting, and the change of the signed mean, up to sequences with finite sum;
+and from one rung on, a step of a cold box whose upper sum is at most `1/1200` less six times
+the bound of the restriction ends at a cold doubled box. Along the orbit of the step of two
+loops, a cold box at one late rung and that test at every later rung give the cold route of
+8.5, and the test at a rung follows from a bound of the slope of the comparison at the fixed
+side on the step. For SU(2) the variance of the action is at least the number of sites over
+`192 β²` from a setting on, the same for every box (6.4).
+
 *For every compact connected simple Lie group whose carrier is injective, from one of five
 hypotheses and the four statements on the fields.* The tests of the reference slices along the
 orbit, the slice tests along the orbit, cold orbits on every finite stretch, the width test, and
@@ -5513,9 +10635,13 @@ cold boxes beyond every bound with the step of one scale each give a cold sequen
 four statements on the fields at a length `ℓ > 0`, each gives a grounded theory whose gap is
 `log(20/17)/ℓ` (6.11). Each of the five hypotheses of 6.2 for the comparison, with the same four
 statements, gives the same (6.11). Equally, a finite Wilson step cost along a single doubling
-orbit gives a cold orbit directly (6.2), and every all-scales wall reduces by a single-schedule
-equivalence to the one-step coldness of one fixed two-loop schedule or one cold box above the
-UV threshold (6.2, 6.11).
+orbit gives a cold orbit directly (6.2), tilt-`0` slope bounds with bounded curvature partial sums
+along one orbit feed directly through `MatchingRoute` to `GroundedYangMills4D`,
+`ClayCompleteYangMills4D`, and `ClayYangMillsStatement4D` (6.11), `O(1/y²)` two-loop step chains
+preserve a finite positive physical length and separate `Wall1WeakCouplingColdRoute4D` from
+`Section5PolymerTransferStep4D` on `asympFreeModelDefect` (6.11), and every all-scales wall
+reduces by a single-schedule equivalence to the one-step coldness of one fixed two-loop schedule
+or one cold box above the UV threshold (6.2, 6.11).
 
 *What the wave did.* The comparison of a doubled side is a statement about one torus: the
 weight between its two opposite slices is, or is not, close to a product. Where it is close to
@@ -5526,7 +10652,7 @@ one of them reads tells anything of what the other reads; and that is what a col
 
 The declarations in `SparseWilson4D` belong to the namespace `Aperanton.SparseWilson`.
 
-| Names | Module of `Aperanton/` in the verification folder |
+| Names | Module of `LEAN/aperanton/Aperanton/` |
 |---|---|
 | `FaithfulGaugeCarrier`, `hKilling_prop`, `FaithfulGaugeCarrier.ofSimpleLieGroup` | `CompactSimpleGaugeData4D` |
 | `faithfulOneLoopSlope`, `faithfulTwoLoopBetaSchedule` | `GroundedYangMillsSimplyConnected4D` |
@@ -5542,6 +10668,31 @@ The declarations in `SparseWilson4D` belong to the namespace `Aperanton.SparseWi
 | `section5Threshold`, `Section5RGPolymerStep4D`, `sum_rpow_neg_three_halves_le`, `coldChain_of_single_anchor_and_rgStep` | `TwoWallsToClayMillennium4D` |
 | `coldSequence_of_anchor_and_rgStep`, `section5RGPolymerStep_of_step` | `TwoWallsToClayMillenniumAtTheWilsonComparison4D` |
 | `abs_comparison_step_le_of_logTotal_step`, `coldSequence_of_anchor_and_logTotal_step` | `ComparisonStepFromTheLogarithmsOfTheTwoTotals4D` |
+| `comparison_step_le_of_remainder`, `abs_comparison_step_le_of_remainder`, `comparison_step_le_of_remainder_of_sq`, `comparison_step_le_of_blockField_means`, `comparison_step_ge_of_blockField_means`, `abs_comparison_step_le_of_blockField_means`, `sq_mean_le_exp_mul_mean`, `mean_le_exp_mul_sq_mean` | `ComparisonStepFromTheMeansOfTheSteppedWeightOverTheBlockFields4D` |
+| `integral_wilson_mul_decoration`, `comparison_step_le_of_decoration`, `comparison_step_le_of_polymerRem`, `abs_comparison_step_le_of_polymerRem` | `ComparisonStepFromThePolymerRemainderOfABlockKernel4D` |
+| `pushWeight`, `integral_pushWeight`, `coarseBoltzmann4D_nonneg`, `comparison_step_le_of_common_kernel`, `abs_comparison_step_le_of_common_kernel` | `ComparisonStepAfterACommonBlockKernel4D` |
+| `compKer`, `continuous_pushWeight`, `compKer_nonneg`, `integral_compKer`, `continuous_compKer`, `pushWeight_compKer`, `coarseBoltzmann4D_compKer`, `pushWeight_le_mul_pushWeight`, `mul_pushWeight_le_pushWeight`, `bounds_of_pushWeight_of_ratio`, `bounds_of_the_coarse_weights_of_compKer`, `ratio_bounds_of_compKer` | `BoundsOfTheRatioOfTheCoarseWeightsUnderAFurtherCommonKernel4D` |
+| `sq_mean_le_of_cutoffs`, `exp_cutoff_constant`, `comparison_step_le_of_cutoffs`, `comparison_step_le_of_common_kernel_of_cutoffs` | `ComparisonStepWithCutOffsOfTheCoarseConfigurations4D` |
+| `sq_ratio_le_of_doubling`, `pushWeight_nonneg`, `comparison_step_le_of_doubling_of_each_lattice` | `ComparisonStepFromTheDoublingOfEachLatticeAndTheRangeOfTheRatio4D` |
+| `decoration_pullback_mul_sq`, `decoration_sq_le_of_coarse_sq_le`, `comparison_step_le_of_coarse_doubling_at_pullbacks`, `comparison_step_le_of_doubling_at_pullbacks` | `ComparisonStepAtPulledBackConfigurations4D` |
+| `log_le_log_add_div_sub_one`, `integral_mul_log_le`, `mul_log_le_integral_mul_mul_log`, `two_mul_log_mean_sub_log_mean_le`, `comparison_step_le_of_means_of_log`, `comparison_step_le_of_means_of_log_decoration`, `comparison_step_le_of_means_of_log_of_common_kernel` | `ComparisonStepFromTheMeansOfTheLogarithmOfTheRatio4D` |
+| `energyCut`, `one_sub_mul_integral_le_integral_energyCut`, `integral_le_mul_integral_energyCut`, `ymExpect4D_le_log_div_of_exp_moment`, `totalDeficit`, `integral_totalDeficit_mul_wilson_le`, `wilson_energyCut_part`, `simple_wilson_energyCut_part`, `comparison_step_le_of_energy_cutoffs`, `expCut`, `one_sub_mul_integral_le_integral_expCut`, `one_sub_sum_le_prod_of_mem`, `one_sub_sum_mul_integral_le_integral_prod`, `classDeficit`, `integral_exp_classDeficit_mul_wilson_le`, `wilson_class_expCut_part`, `wilson_classes_expCut_part` | `EnergyCutOffPartsOfTheComparisonStepFromTheLargeFieldBound4D` |
+| `integral_mul_coarseBoltzmann4D`, `coarse_expCut_part`, `comparison_step_le_of_coarse_expCut` | `CutOffPartOfTheBlockedWeightFromTheConditionalMomentOfTheKernel4D` |
+| `relDeficit`, `linkDeficit`, `linkMoment`, `deficit_plaquette_mul_le`, `relDeficit_nonneg`, `plaqVal_deficit_le_of_relDeficit`, `sum_class_links_le`, `classDeficit_le_of_relDeficit`, `integral_softLinkKer_mul_exp_deficit`, `linkMoment_eq`, `one_le_linkMoment`, `integral_softBlockKer_mul_exp_relDeficit`, `integral_softBlockKer_mul_exp_classDeficit_le`, `coarse_class_expCut_part`, `carrier_le_one`, `carrier_deficit_mul_le`, `carrier_integral_softBlockKer_mul_exp_classDeficit_le`, `carrier_coarse_class_expCut_part` | `ConditionalMomentOfTheSoftBlockKernelOnAClassOfSquares4D` |
+| `pathLoop_eq`, `deficit_pathLoop_le`, `dblSite4D_shift_shift`, `val_dblSite4D`, `dblSite4D_injective`, `dblShift`, `deficit_plaqVal_pathBlockConf_le`, `classDeficit_pathBlockConf_le`, `integral_exp_classDeficit_dblShift_mul_wilson_le`, `integral_exp_le_of_four`, `integral_exp_classDeficit_pathBlockConf_mul_wilson_le`, `pathBlock_coarse_expCut_part`, `pathBlock_coarse_classes_expCut_part`, `carrier_pathBlock_coarse_expCut_part` | `SquaresOfThePathBlockMapAndTheCutOffPartOfTheBlockedLattice4D` |
+| `fineSquares`, `towerSquares`, `towerKer`, `towerConst`, `card_fineSquares`, `fineSquares_val_mod_two`, `classDeficit_fineSquares`, `classDeficit_pathBlockConf_le_fineSquares`, `integral_softBlockKer_pathBlockConf_mul_exp_classDeficit_le`, `integral_compKer_mul_le`, `card_towerSquares`, `continuous_towerKer`, `towerKer_nonneg`, `integral_towerKer`, `towerConst_nonneg`, `integral_towerKer_mul_exp_classDeficit_le`, `tower_coarse_class_expCut_part`, `tower_coarse_classes_expCut_part` | `ConditionalMomentThroughATowerOfPathBlockKernels4D` |
+| `integral_mul_le_of_le_add`, `sub_le_integral_mul_of_sub_le`, `comparison_step_le_of_relative_bounds_of_ratio`, `comparison_step_le_of_relative_bounds`, `comparison_step_le_of_relative_bounds_of_bounded_energies`, `comparison_step_le_of_one_bulk_constant`, `comparison_step_le_of_relative_bounds_of_decoration` | `StepOfTheComparisonFromRelativeBoundsOfTheTwoCoarseWeightsAndTwoMeans4D` |
+| `integral_le_exp_mul_integral_exp_mul`, `exp_mean_mul_integral_le_integral`, `comparison_step_eq`, `comparison_step_le_of_log_mean_sub_mean_of_log`, `comparison_step_ge_of_mean_of_log_sub_log_mean`, `comparison_step_le_of_weight_bounds`, `totals_of_common_kernel`, `comparison_step_eq_of_common_kernel`, `comparison_step_le_of_log_mean_of_common_kernel`, `comparison_step_ge_of_log_mean_of_common_kernel`, `comparison_step_eq_of_decoration`, `comparison_step_le_of_relative_bounds_and_exp_moment`, `comparison_step_le_of_one_bulk_constant_and_exp_moment` | `IdentityOfTheStepOfTheComparisonAndItsOneSidedFormsAtTheSideN4D` |
+| `ymExpect4D_decoration`, `swapDefect4D_decoration_eq`, `swapDefect4D_le_iff_decoration_means` | `CovariantSoftBlockStep4D` |
+| `simple_gap_along_lastCold_and_tendsto_of_relative_bounds` | `GapAlongTheLastColdCouplingsFromTwoBoundsOfTheCoarseWeightsAtAColderCoupling4D` |
+| `simple_gap_along_lastCold_and_tendsto_of_log_mean_at_a_depth`, `simple_gap_along_lastCold_and_tendsto_of_relative_bounds_at_a_depth`, `log_mean_loss_le_of_further_common_kernels`, `log_mean_exp_centred_le` | `GapFromTheOneSidedFormsAtADepthAndTheFallOfTheirLossWithTheDepth4D` |
+| `mean_le_real`, `shift_real`, `transpose_mul_self_pow_succ`, `trace_transpose_mul_self_pow`, `trace_gram_mul_pow_succ`, `transpose_pow_mul_mul_pow_mul`, `trace_transpose_mul_self_nonneg`, `trace_gram_mul_pow_le`, `trace_gram_mul_pow_nonneg`, `exists_transpose_mul_self_of_posSemidef`, `trace_mul_pow_le_of_posSemidef`, `trace_mul_pow_nonneg_of_posSemidef`, `trace_pow_double_le_sq`, `trace_mul_pow_even_le_of_posSemidef`, `abs_trace_shift_le`, `insGram_const_sub`, `polyExpect_slice_eq_trace`, `poly_slice_mean_le`, `poly_slice_shift_abs_le`, `tendsto_trace_sq_div_trace_double`, `wilson_slice_mean_le_exp_mul`, `wilson_slice_shift_abs_le`, `swapDefect_slice_mean_le_exp_mul`, `swapDefect_slice_shift_abs_le`, `wilson_slice_family_shift_abs_le`, `swapDefect_slice_family_shift_abs_le` | `LinearShiftOfTheMeanOfASliceFunctionBetweenTheHalfAndTheFullBox4D` |
+| `sum_sq_le_sq_sum`, `excited_weight_scalar`, `shift_reverse_real`, `pow_of_spectral`, `exists_spectral_weights`, `trace_mul_mul_pow_pred`, `trace_shift_reverse_le`, `trace_gramSlice_pow_pos`, `stepSlice_nonneg`, `layerDiag_posSemidef`, `stepMat_oneStep_inr`, `stepMat_oneStep_inl`, `poly_step_shift_reverse_le`, `poly_step_mean_le`, `layerTerm`, `layerMean`, `layerMean_eq_meanE`, `layerTerm_nonneg_and_le`, `layerMean_nonneg`, `layerMean_le`, `wilson_layerTerm_shift_le`, `wilson_layerTerm_le_exp_mul`, `wilson_layerMean_shift_le`, `wilson_layerMean_le_exp_mul`, `mul_meanAction_shift_eq`, `mul_slope_le_of_quarter`, `neg_le_mul_slope_of_half`, `defectSlope_eq_meanAction_shift`, `defectSlope_le_of_quarter_box`, `neg_le_defectSlope_of_half_box`, `tiltSlope_zero_shift_le_of_quarter_box` | `ShiftOfTheMeanOfALayerOfPlaquettesAndTheSlopeOfTheComparison4D` |
+| `q0_4d_le_mul`, `abs_div_sub_div_le`, `sum_diag_eq`, `abs_excited_le`, `abs_frame_mean_sub_le`, `mean_shift_of_frame`, `mean_shift_block`, `pairAt`, `continuous_pairAt`, `abs_pairAt_le`, `abs_pairAt_sub_le`, `slabFn_meanList_at`, `pairAt_tensorSum`, `integral_poly_pairAt`, `polyExpect_pairAt`, `poly_twoSlice_mean_shift`, `wilson_twoSlice_mean_shift`, `wilson_twoSliceFn_mean_shift`, `wilson_sliceFn_mean_shift`, `quarterBox_twoSliceFn_mean_shift`, `box_twoSliceFn_mean_shift`, `box_twoSliceFn_mean_shift_of_le`, `wilson_twoSliceFn_family_mean_shift`, `ymExpect4D_slab_eq_pairAt`, `wilson_slab_term_mean_shift` | `ShiftOfTheMeanOfAFunctionOfTwoSlicesBetweenTwoLongCircles4D` |
+| `timeMap`, `timeMap_add_natCast`, `timeMap_self`, `inSeg_timeMap`, `inSeg_succ_timeMap`, `timeMap_timeMap`, `siteMap`, `siteMap_cons`, `siteMap_siteMap`, `siteMap_shift_succ`, `siteMap_shift_zero`, `linkMap`, `plaqMap`, `pullConfig`, `pullConfig_apply`, `continuous_pullConfig`, `slabInterior_linkMap`, `slabClosed_linkMap`, `slabClosed_of_slabInterior`, `inSeg_time_of_slabClosed`, `linkMap_linkMap`, `slabInterior_linkMap_iff`, `plaqMap_inl`, `plaqMap_inr`, `plaqReads_cases`, `plaqReads_plaqMap`, `plaqMap_plaqMap`, `holonomy_plaqMap_inl`, `holonomy_plaqMap_inr`, `holonomy_plaqMap`, `interiorEquiv`, `siteMap_shift_of_slabClosed`, `pullConfig_gaugeTransform4D`, `carried_local`, `carried_gauge`, `pullConfig_patchLinks_twoSliceConfig`, `slabTwoSliceFn_pullConfig`, `wilson_slabTerm_mean_shift`, `box_slabTerm_mean_shift_of_le`, `box_slabTerm_family_mean_shift_of_le` | `ShiftOfTheMeanOfATermOfASlabBetweenTwoLongCirclesWithTheSlabCarriedOver4D` |
+| `lapSymbol`, `latticeCov`, `blockStep`, `softStep`, `fixedPointCov`, `sum_aliasWeight`, `abs_blockStep_le`, `abs_iterate_sub_iterate_le`, `alias_mean_bounds`, `blockStep_latticeCov_sub_bounds`, `abs_iterate_succ_latticeCov_sub_le`, `tendsto_iterate_latticeCov`, `abs_iterate_latticeCov_sub_fixedPointCov_le`, `abs_blockStep_iterate_latticeCov_sub_le`, `softStep_fixedPointCov`, `abs_iterate_sub_fixedPointCov_le`, `eq_fixedPointCov_of_fixed`, `lapSymbol_eq_zero_iff`, `block_averages_of_latLaplacian4` | `BlockAveragesOfTheLatticeLaplacianConvergeToTheFixedPointForm4D` |
+| `lowCov`, `zoneFloor`, `blockLaplacian`, `fixedPointLaplacian`, `sinc_eq_cos_mul_sinc_half`, `two_div_pi_le_sinc`, `lowCov_le_blockStep_lowCov`, `lowCov_le_latticeCov`, `lowCov_le_iterate`, `lowCov_le_fixedPointCov`, `zoneFloor_le_lowCov`, `abs_inv_sub_inv_le`, `abs_blockLaplacian_succ_sub_le`, `abs_blockLaplacian_sub_fixedPointLaplacian_le`, `abs_blockLaplacian_sub_le_of_zone`, `block_laplacian_of_latLaplacian4` | `FloorOfTheBlockAveragedCovariancesAndTheBlockAveragedLaplacian4D` |
+| `wave1_half`, `planeWave`, `blockSumL`, `prolongL`, `blockCov`, `prolongL_planeWave`, `blockSumL_planeWave`, `blockCov_planeWave`, `HasSymbolOn`, `hasSymbolOn_iterate`, `negLapL`, `negLapL_planeWave`, `hasSymbolOn_latticeCov_of_green`, `block_averages_of_a_green_operator` | `BlockAverageOfALatticeOperatorOnPlaneWaves4D` |
 | `polymer_swapDefect_volume_free_and_perturbation_bound`, `swapDefect_spectral_deriv_identity_and_bound`, `naive_volume_free_cold_perturbation_false`, `coldSequence_of_iterated_rg_bulk_cancel_and_fixed_base` | `VolumeFreeComparisonPerturbationAndBulkCancellation4D` |
 | `twoLoopSpacing`, `twoLoopOrbit_explicit_schedule`, `twoLoop_physical_length_converges`, `asympFreeModelDefect`, `existsColdOrbit_asymptotically_free_model` | `ColdBoxesAlongTheOrbitAtEverySize4D` |
 | `coldSequence_of_powerTolerantStep`, `existsColdOrbit_of_powerTolerantStep`, `seq_le_of_powerTolerantStep`, `iterated_doubling_le`, `unboundedCold_of_coldAlongTheOrbit_of_comparison`, `doubly_exp_coldness_of_comparison`, `no_cold_orbit_of_terminal_hot`, `coldSequence_of_summableScalingViolation`, `exp_neg_two_mul_le_one_sub`, `exp_neg_two_sum_le_prod_one_sub`, `twoLoopOrbit_le_linear`, `capacity_le`, `window_side_le`, `window_rungs_finite` | `ColdOrbitOfTheWilsonComparison4D` |
@@ -5562,9 +10713,14 @@ The declarations in `SparseWilson4D` belong to the namespace `Aperanton.SparseWi
 | `actionScale`, `scale_one`, `rate`, `responseBound`, `response_summable`, `slope`, `curvature`, `action_moments`, `signed_le`, `simultaneous_response` | `SparseWilson4D` |
 | `step_upper`, `sparse_contact` | `SparseWilson4D` |
 | `orbit_obstruction` | `SparseWilson4D` |
+| `replicaMoment`, `gain`, `eolj_split`, `replica_lower`, `secondDiff`, `fourthDiff`, `momentGain`, `raw`, `replica_two`, `replica_four`, `gain_lower`, `node`, `lower`, `upper`, `mesh_tel`, `mesh_encloses`, `mesh_width`, `mesh_abs`, `subdivisions`, `subdivisions_le`, `fibreLog`, `moment`, `amplitude`, `fibre_lower`, `fibre_upper`, `sparse_encloses`, `sparse_fibre`, `dress`, `shift`, `rem_as_log`, `shift_eq_signed_response`, `signedLow`, `signedHigh`, `signed_muv6f`, `fixed_escape`, `eventually_fixed_escape`, `increment_range`, `shiftError`, `shiftError_summable`, `count`, `estimate`, `eventual_muv6f`, `orbit_muv6f`, `pathLog`, `pathMoment`, `path_forward`, `path_backward`, `path_mesh`, `path_variance_gain`, `frozen`, `sparseMoments`, `moments_are_integrals`, `frozen_partition`, `frozen_cost`, `frozen_box`, `directLow`, `directHigh`, `signed_muv7`, `directEstimate`, `eventual_direct`, `eventual_cold_step`, `eventual_last_cold`, `doubledEstimate`, `eventual_doubled`, `orbit_doubled`, `eolj2d_ceiling`, `replica_sq_le_four`, `gain_ceiling`, `gain_zero_of_variance` | `SparseWilsonResponse4D` |
+| `turn`, `ratio`, `test`, `ratio_mean`, `test_pair`, `action_turn`, `symmetric_turn`, `doubled_bound`, `ratio_sq_mean`, `test_sq_mean`, `nearby_card`, `test_product_far`, `total_second`, `action_total_pair`, `variance_lower_of_mean`, `variance_lower`, `tangent_separation`, `su2_tangent_separation` | `SU2WilsonVariance4D` |
+| `twoLoopOrbitOf_eq_twoLoopOrbit`, `twoLoopOrbit_of_twoLoopOrbit`, `twoLoopOrbit_mul_log_le`, `caswellJonesDyadicIncrement_nonneg_of_pos`, `twoLoopOrbit_succ_eq_add_increment`, `coldRoute_of_cold_rung_and_moment_tests`, `moment_test_of_rise`, `rise_le_of_slope_le`, `moment_test_of_slope_le`, `coldRoute_of_cold_rung_and_slope_bounds` | `ColdOrbitFromTheMomentTestsAndTheSlopeFormOfTheTest4D` |
+| `MultiscaleUVRGStep4D`, `geom_contraction_uniform_bound`, `geom_contraction_tendsto_zero`, `multiscale_uv_rg_inductive_contraction`, `multiscale_uv_rg_and_cold_anchor_imply_clay_standard_4D`, `length_tendsto_of_invSq_steps`, `section5_chain_reading_tendsto_zero_at_finite_length`, `section5_step_at_the_zero_function`, `asympFreeModel_refutes_section5_step`, `asympFreeModel_wall1_holds_and_section5_fails`, `asympFreeModel_admits_no_multiscaleUVRGStep`, `clayStandard_of_root1368_nonempty`, `TiltZeroSlopeBound`, `swapDefect4D_le_of_tiltZeroSlopeBound`, `swapDefect4D_step_between_of_tiltSlope_zero_and_tiltCurvature`, `tiltZeroSlopeBound_of_endpointSlope_and_curvature`, `tiltZeroSlopeBound_of_endpointSlopeAndCurvatureAtLastCold`, `tiltSlope_zero_nonpos_of_uvColdTiltSandwich`, `not_uvColdTiltSandwich_of_tiltSlope_zero_pos`, `TiltZeroSlopeRoute`, `oneSided_matching_of_tiltZeroSlopeBounds`, `matchingRoute_of_tiltZeroSlopeRoute`, `carrierTwoLoopStep_eq_add_caswellJonesDyadicIncrement`, `tiltSlope_zero_twoLoopStep_eq_sameCoupling_add_defectSlope_add_condFluctDress`, `sum_range_invSq_along_twoLoopOrbit_le`, `tiltZeroSlopeRoute_of_slopes_and_invSq_curvature`, `simple_tiltZeroSlopeRoute_of_bounds_along_orbit`, `groundedTheory_of_tiltZeroSlopeRoute`, `completeTheory_of_tiltZeroSlopeRoute`, `clayStatements4D_of_tiltZeroSlopeRoute_per_group` | `MultiscaleUVRGBlockPolymerEngine4D` |
 | `ReducedFormsAtScheduleOnLargeTori`, `groundedGap_of_one_cold_twoLoop_schedule_and_reduced_forms`, `reducedFormsAtSchedule_of_along`, `ReducedFormsAtScheduleOnLargeTori.mono`, `simple_groundedGap_of_oneSided_matching_and_reduced_forms`, `sun_groundedGap_of_oneSided_matching_and_reduced_forms` | `FinishLineOnEveryReducedFormAtOnceWithTheEntryBoxFromDecimation4D` |
 | `groundedTheory_of_one_cold_box_and_sandwich` | `OneColdBoxAboveTheThresholdIsTheAnchorOfTheTarget4D` |
 | `hasDerivAt_tiltSlope_eq_two_expVar_sub_expVar`, `stapledStep_and_reverse_of_bulkCancelled_tiltCurvature`, `compactWindowColdTiltFreeLanding_of_bulkCancelled_slack90`, `lastColdOf_double_twoLoop_sandwich_of_endpoint_defects`, `simplyConnected_twoStage_endpoint_unboundedCold_hasymp_and_clayComplete4D`, `casimir_mismatch_refutes_twoLoop_invSq_steps_and_uvColdTiltSandwich` | `BulkCancelledTiltCurvatureAndEndpointTwoStageWeld4D` |
+| `simple_gap_along_lastCold_and_tendsto_of_tiltZeroSlopeBound_below`, `hasDerivAt_tiltPairSlope`, `logPairDefect_tilt_le_of_curvature` | `GapAlongTheLastColdCouplingsFromTheSlopeAtTiltZeroAndTheCurvatureOfTheTilt4D` |
 | `lastColdOf_add_le_double_of_stapledStep`, `unboundedCold_of_forwardStepOnChain`, `unboundedCold_of_forwardStepAtLastCold_at_every_side`, `unboundedCold_of_one_cold_box_and_forward_clause`, `unboundedCold_of_endpointSlope_and_tiltCurvature_at_every_side` | `ForwardStepAtTheLastColdCouplingsGivesColdBoxesAtUnboundedCouplings4D` |
 | `uvColdTiltTwoLoopSandwichAbove_of_firstWeight_and_singleBoxVar`, `freeLandingCarry_of_exactLandingCarry`, `simplyConnected_twoStage_freeLanding_unboundedCold_hasymp_and_clayComplete4D`, `all20_universalCover_freeLanding_unboundedCold_and_transmutation`, `twoPhaseCoexistenceDefect_at_bulk_eq_log_two_gt_bar80` | `FreeLandingColdCrossoverAndBulkCoexistenceFoil4D` |
 | `trace_compress_mul_self_le`, `polyAxis0Defect_le_of_isometry`, `polyAxis0Defect_le_of_isometry_dominates`, `polyAxis0Defect_le_of_unit_wave_share` | `ComparisonOfABoxReadThroughAnIsometryOfItsWaveSpace4D` |
@@ -5839,7 +10995,8 @@ bound `hUrsell4_lb` directly without any auxiliary quotient group.
 `selfDualSq_sub_antiSelfDualSq`, `two_pontryagin_abs_le`, `pontryagin_axisReflect`,
 `selfDualSq_axisReflect`, `antiSelfDualSq_axisReflect`,
 `twoHalvesDensity_reflection_invariant_iff`, `interpolatingDensity_eq`,
-`interpolatingDensity_eq_sixSq`, `interpolatingDensity_ge`).
+`interpolatingDensity_eq_sixSq`, `interpolatingDensity_ge`,
+`interpolatingDensity_reflection_invariant_iff`).
 (i) Along any dynamically centered Duhamel interpolation (`E_t[φ_t i] = 0` for every `t`), the
 Leibniz subtraction cancels every disconnected one-site contact term identically and rewrites
 every truncated covariance pair into macroscopically separated covariances whenever `2 ≤ n`
@@ -5856,8 +11013,15 @@ planar-square 4-point scale holds across every compact connected simple Lie grou
 (`selfDualSq_add_antiSelfDualSq`, `selfDualSq_sub_antiSelfDualSq`, `two_pontryagin_abs_le`);
 any single axis reflection exchanges the two halves and reverses the Pontryagin density, so a
 weighted density `a selfDualSq F + b antiSelfDualSq F` is reflection-invariant for all `F` if
-and only if `a = b` (`twoHalvesDensity_reflection_invariant_iff`), with the explicit
-interpolating density lower bound `interpolatingDensity_ge`.
+and only if `a = b` (`twoHalvesDensity_reflection_invariant_iff`), and the one-parameter
+interpolating density `interpolatingDensity ε g F` (with `interpolatingDensity_eq`,
+`interpolatingDensity_eq_sixSq`, and `interpolatingDensity_ge`) is axis-reflection-invariant if
+and only if `ε = g` (`interpolatingDensity_reflection_invariant_iff`). This sharp biconditional
+also pins down a desired structural criterion in classifying gapped four-dimensional gauge
+theories: chiral self-dual Yang–Mills (`ε → 0`) preserves spin-1 paramagnetism yet breaks bivector
+reflection symmetry and decouples opposite-chirality dipoles, showing that coupled `(F⁺, F⁻)`
+reflection invariance stands alongside non-Abelian simplicity and asymptotic freedom as an
+indispensable requirement.
 
 ### 7.5 Osterwalder–Schrader reconstruction to Wightman quantum field theory
 
@@ -6004,7 +11168,7 @@ sufficient for consistency (7.5).
 | `onePt_latticeMixedSiteCorr_and_schwinger_eq_origin`, `onePt_schwinger_tube_and_vac_orthog_from_lattice`, `reflPair_cover_to_quotient_floor`, `intrinsic_faithfulTwoLoop_hUrsell4_lb_of_iterStapled` | `MCLU4aAndUrsellBridge` |
 | `hasDerivAt_duhamelDynCentered_prod_and_ftc`, `duhamelDynTruncCovPair_anchor_eq_macroCov`, `frozenMean_twoPoint_offset_eq_sq` | `DynamicCenteredDuhamelFTC4D` |
 | `hypercubic_B4_dim4_curvature_form_o4_isotropic`, `frobenius_sq_ortho_conj_invariant`, `chiral_dual_pontryagin_violates_reflection_foil`, `dim6_cellAveraged_dyadic_contraction_le`, `pureUV_dim6_anisotropy_tendsto_zero`, `cellAveraged_symanzik_cauchy_summable_bound`, `thinLink_kline_linear_perimeter_diverges_foil`, `pureUV_movingOctave_af_and_nonAbelian_ursell4_pos`, `abelian_planarSquare_commutator_eq_one` | `PureUVCellAveragedSymanzikIsotropyAndUrsell4D` |
-| `selfDualSq_add_antiSelfDualSq`, `selfDualSq_sub_antiSelfDualSq`, `two_pontryagin_abs_le`, `pontryagin_axisReflect`, `selfDualSq_axisReflect`, `antiSelfDualSq_axisReflect`, `twoHalvesDensity_reflection_invariant_iff`, `interpolatingDensity_eq`, `interpolatingDensity_eq_sixSq`, `interpolatingDensity_ge` | `TwoHalvesOfATwoFormAndAxisReflection4D` |
+| `selfDualSq_add_antiSelfDualSq`, `selfDualSq_sub_antiSelfDualSq`, `two_pontryagin_abs_le`, `pontryagin_axisReflect`, `selfDualSq_axisReflect`, `antiSelfDualSq_axisReflect`, `twoHalvesDensity_reflection_invariant_iff`, `interpolatingDensity_eq`, `interpolatingDensity_eq_sixSq`, `interpolatingDensity_ge`, `interpolatingDensity_reflection_invariant_iff` | `TwoHalvesOfATwoFormAndAxisReflection4D` |
 
 ---
 
@@ -6068,6 +11232,24 @@ Duhamel covariance and bad-event tails, vanishing centred variance of the quarti
 difference `cubeQuarticDefectField`, and `O(1)` `L²` spectator moments) implies the exact
 Layer-3A transfer at `Δβ_1loop = hasenfratzOneLoopShift`, unifying all twenty families in
 `all20_universalCover_layer3A_master_dichotomy`.
+
+*Centre–fundamental-group Pontryagin duality and local–global automorphic transfers.* Because the
+`9 + 1 + 10` Layer-3A classification is governed entirely by the finite centre `Z(G)` and
+fundamental group `π₁(G)` across central quotients, it meets directly one of the desired
+cornerstones of the gauge–Langlands programme: exhibiting the exact dual exchange of centre and
+fundamental group together with explicit local and global Hecke transfers. On the root-datum
+quotient `RootDatumQuotient r`, the rational Kottwitz pairing satisfies its exact right-hand
+integrality criterion (`kottwitzPairQ_eq_pairQ`, `kottwitzPairQ_integral_right_iff`) and induces
+genuine group isomorphisms `π₁(ᴸG) ≃+ Z(G)∨` and `Z(ᴸG) ≃+ π₁(G)∨`—not merely an equality of
+cardinalities (`centreCharactersDual`, `centreCharactersDual_apply`, `pi1CharactersDual`,
+`pi1CharactersDual_apply` in `LanglandsCentreDualityRootDatum`). Accompanying this duality in the
+library are the local `GL_n(ℚ_p)` Hermite-normal-form coset law and Tamagawa–Satake power-series
+reciprocity (`hnf_exp_one_entry_zero`, `hnfFreeCount_eq_sum_sub_choose`,
+`tamagawa_satake_powerSeries_reciprocity` in `SatakeGLn`), the `(p + 1)`-regular Bruhat–Tits tree
+involutions and Chebyshev sphere-operator recurrence (`btStep_involutive`,
+`btSphere_product_laws`, `btHecke_eq_heckeSeq` in `BruhatTitsTreeHecke`), and the unconditional
+cuspidal weight-8 Jacquet–Langlands transfer matching Hurwitz quaternion theta coefficients to the
+unique cusp form `η(z)⁸ η(2z)⁸` (`hurwitz_transfer`, `hurwitzTheta8Coeff_eq` in `HurwitzTransfer`).
 
 ### 8.3 The complete Jaffe–Witten Clay target and its eleven anti-vacuity refutations
 
@@ -6224,6 +11406,46 @@ simply-connected covers, require zero Layer-3A hypothesis on the nine cyclic-cen
 simply-connected families, and deliver both `ClayYangMillsUniformCarrierStatement4D` and
 `ClayYangMillsStatement4D`.
 
+**Proven** (`faithfulOneLoopSlope_pos_bridge`, `swapDefect4D_nonneg_of_carrier`,
+`swapDefect4D_double68_of_carrier`, `coldOrbit_of_grounded_power_tolerant_step`,
+`groundedColdChain_of_single_anchor_and_rgStep`, `groundedColdChain_of_wall1`,
+`transmutation_and_unboundedCold_of_groundedColdChain`, `clayComplete4D_of_groundedColdChain`,
+`clayComplete4D_of_exact_repaired_wall1_chain`, `clayComplete4D_of_repaired_wall1`,
+`clayComplete4D_of_lastCold_and_repaired_rgStep`, `not_wall1Grounded_of_terminal_hot`).
+A direct two-import bridge connects every repaired Wall-1 route and the last-cold summable-step
+route straight into `ClayCompleteYangMills4D`:
+(i) For any faithful carrier `F`, nonnegativity and the fixed-coupling doubling law
+`A(y; 2 N) ≤ 68 A(y; N)²` of `swapDefect4D` are discharged directly from
+`interfaceICrit_swapDefect4D_char` (`swapDefect4D_nonneg_of_carrier`,
+`swapDefect4D_double68_of_carrier`). For moving couplings, `GroundedSection5RGPolymerStep4D` uses
+the repaired fixed-length additive-loss step
+
+    |y′ − twoLoopStepOf F y|  ≤  C_β / y²,        A(y′; 2 N)  ≤  A(y; N) + C_bd · (2 C₂ / y^{3/2})
+
+under the active Kotecký–Preiss condition `2 C₂ / y^{3/2} < κ_KP`, rather than the quadratic
+`68 A²` moving-coupling step `Section5PolymerTransferStep4D` refuted on scaling comparisons in
+6.11. Every constructor of `Wall1GroundedColdRoute4D F`—power-tolerant UV orbit
+(`GroundedPowerTolerantOrbitStep4D`), single-anchor fixed-length RG polymer step
+(`GroundedSection5RGPolymerStep4D`), finite crossover handoff, cold orbit, or direct summable
+two-loop cold chain—produces a `GroundedSummableTwoLoopColdChain F` (`groundedColdChain_of_wall1`),
+yielding `UnboundedCold`, convergence of `twoLoopRGInvariant`, unique dimensional transmutation
+`∃! Λ > 0`, and a cold `faithfulTwoLoopBetaSchedule`
+(`transmutation_and_unboundedCold_of_groundedColdChain`).
+(ii) For any simply-connected compact connected simple Lie group `(G, L)` with faithful carrier
+`F_sc`, any `Wall1GroundedColdRoute4D F_sc` (or exact all-rung summable cold chain) together with
+`CoverSpanningCutSetLayer2AHyp` and `Layer3BIdentityCoverClusterFreeAtLatticeLimitHyp` yields
+`UnboundedCold`, unique `Λ > 0`, `GroundedYangMills4D G L`, `ClayCompleteYangMills4D G L`, and
+`ClayCompleteFaithfulYangMills4D G F_faith` (`clayComplete4D_of_groundedColdChain`,
+`clayComplete4D_of_exact_repaired_wall1_chain`, `clayComplete4D_of_repaired_wall1`).
+(iii) Equivalently, if `dyadicLastColdSchedule G L M₀` enters above the active Kotecký–Preiss
+threshold at a single anchor index `m_anchor` and obeys the repaired two-loop step
+`|L(m + 1) − twoLoopStepOf F_sc (L m)| ≤ C_β / (L m)²` whenever `β_uv₀ ≤ L m` and
+`2 C₂ / (L m)^{3/2} < κ_KP`, then the same two layer hypotheses yield `UnboundedCold`, unique
+`Λ > 0`, `GroundedYangMills4D G L`, `ClayCompleteYangMills4D G L`, and
+`ClayCompleteFaithfulYangMills4D G F_faith` (`clayComplete4D_of_lastCold_and_repaired_rgStep`),
+while any terminal hot boundary above `1/80` refutes `Wall1GroundedColdRoute4D F` outright
+(`not_wall1Grounded_of_terminal_hot`).
+
 ### 8.6 What Section 8 establishes
 
 The twenty compact connected simple Lie families partition cleanly into nine cyclic-centre
@@ -6239,7 +11461,11 @@ positivity, and `38` of the `54` Layer-3B clauses hold unconditionally across th
 three-law class of tuned free base towers (8.4), reducing the complete Clay statement across
 all twenty families to one cold faithful two-loop schedule per simply-connected cover together
 with the four reduced short-distance clauses of Section 7, the thirteen dynamical clauses of
-Layer-3B, and the cover-to-target bridges on `Spin(4k)` and the ten central quotients (8.5).
+Layer-3B, and the cover-to-target bridges on `Spin(4k)` and the ten central quotients; a thin
+two-import bridge links every repaired Wall-1 cold route and single-anchor summable two-loop steps
+along `dyadicLastColdSchedule` directly into `UnboundedCold`, unique transmuted `Λ > 0`,
+`GroundedYangMills4D`, `ClayCompleteYangMills4D`, and `ClayCompleteFaithfulYangMills4D`, paired
+with a terminal-hot refutation (8.5).
 
 ### 8.7 Where each name stands
 
@@ -6253,6 +11479,11 @@ Layer-3B, and the cover-to-target bridges on `Spin(4k)` and the ten central quot
 | `CurvatureChannelTag4D`, `tagWickPhase`, `minkowskiTrace_wickPhase_eq_neg_euclidSum`, `covarLorentz_mat_vs_invMat_refutation`, `displacedPlaqMonomial`, `displacedPlaqMonomial_gauge_inv`, `pathHolonomy4D_gaugeTransform`, `closedLoopPolyCombo`, `closedLoopPolyCombo_gauge_inv`, `latticeCurvQuadRaw_gauge_inv_and_symm`, `su3_closedLoop_imTrace_nontrivial`, `integrable_offDiag2_mul_radial`, `oneLoopBetaSlope4D_su2_eq_su2OneLoopStep_div_log2`, `MultiChannelCurvatureFieldSystem4D`, `vacuum_and_mean_cluster_full_of_jw1`, `ShortDistanceAsymptoticFreedomClause4D`, `ConservedContinuumStressTensorClause4D`, `ShortDistanceWilsonOPEClause4D`, `ForwardTubeHolomorphyClause4D`, `ClayCompleteYangMills4D`, `ClayCompleteFaithfulYangMills4D`, `ClayYangMillsStatement4D`, `ClayYangMillsUniformCarrierStatement4D`, `ClayFaithfulYangMillsStatement4D`, `clayYangMillsUniformCarrier_implies_statement4D`, `clayYangMillsStatement4D_implies_grounded_exists`, `clayFaithfulStatement_implies_statement4D`, `jw2_c_beta_log_pos_and_twoLoop_eq_51_121`, `lambdaYM_unique_and_twoLoop_ratio`, `jw4_scalar_identity_af_implies_t7_div`, `zeroPseudoscalar_refused_by_jw1`, `oneScalarCopy_refused_by_jw1_parity`, `zeroWightmanMixed_refused_by_jw1`, `deadPolyTower_refused_by_jw1`, `finiteRankChannelTower_refused_by_jw1`, `freePowerLaw_r_neg8_refused_by_jw2`, `nonConservedStress_and_quantumTraceAnomaly_jw3`, `poincare_diag_deriv_re_eq_zero_and_real_without_I_refused`, `gaussianWick_and_zeroIdentityOPE_refused`, `zeroOPECorrelator_refused_by_jw4`, `discontinuousDegenerateTube_refused_by_cp10`, `clayComplete_U_poincare_strong_continuous`, `clayComplete_wightmanFieldOp_covariant_domain`, `clayComplete_equalTime_exponential_cluster`, `clayComplete_refutes_gff_by_ursell4_and_af_log`, `clayComplete_admits_wilsonCutoffOPE`, `g2_classical_tier_and_spin4k_cp9_witnesses`, `u2_refused_by_cp9_faithful` | `ClayCompleteJaffeWittenTarget4D` |
 | `clayComplete4D_of_subExpMGF_fourLayer_at`, `layer3BSubExpMGFAtSchedule_of_freeBaseTowerClass_at`, `clayComplete4D_of_one_cold_twoLoop_schedule_and_reduced_forms`, `clayStatements4D_of_one_cold_schedule_per_group` | `FinishLineOnEveryReducedFormAtOnceWithTheEntryBoxFromDecimation4D` |
 | `completeTheory_of_one_cold_box_and_sandwich`, `clayStatements4D_of_one_cold_box_per_group` | `OneColdBoxAboveTheThresholdIsTheAnchorOfTheTarget4D` |
+| `twoLoopStepOf`, `twoLoopOrbitOf`, `section5ThresholdOf`, `faithfulOneLoopSlope_pos_bridge`, `swapDefect4D_nonneg_of_carrier`, `swapDefect4D_double68_of_carrier`, `GroundedSection5RGPolymerStep4D`, `GroundedPowerTolerantOrbitStep4D`, `GroundedSummableTwoLoopColdChain`, `Wall1GroundedColdRoute4D`, `coldOrbit_of_grounded_power_tolerant_step`, `groundedColdChain_of_single_anchor_and_rgStep`, `groundedColdChain_of_wall1`, `transmutation_and_unboundedCold_of_groundedColdChain`, `clayComplete4D_of_groundedColdChain`, `clayComplete4D_of_exact_repaired_wall1_chain`, `clayComplete4D_of_repaired_wall1`, `clayComplete4D_of_lastCold_and_repaired_rgStep`, `not_wall1Grounded_of_terminal_hot` | `RepairedWall1ClayCompleteBridge4D` |
+| `kottwitzPairQ_eq_pairQ`, `kottwitzPairQ_integral_right_iff`, `centreCharactersDual`, `centreCharactersDual_apply`, `pi1CharactersDual`, `pi1CharactersDual_apply` | `LanglandsCentreDualityRootDatum` |
+| `hnf_exp_one_entry_zero`, `hnfFreeCount_eq_sum_sub_choose`, `tamagawa_satake_powerSeries_reciprocity` | `SatakeGLn` |
+| `btStep_involutive`, `btSphere_product_laws`, `btHecke_eq_heckeSeq` | `BruhatTitsTreeHecke` |
+| `hurwitz_transfer`, `hurwitzTheta8Coeff_eq` | `HurwitzTransfer` |
 
 ---
 

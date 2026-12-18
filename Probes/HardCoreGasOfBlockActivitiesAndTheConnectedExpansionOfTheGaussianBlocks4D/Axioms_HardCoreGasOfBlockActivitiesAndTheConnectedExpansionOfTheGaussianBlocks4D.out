@@ -1,0 +1,37 @@
+'Aperanton.HardCoreGasOfBlockActivitiesAndTheConnectedExpansionOfTheGaussianBlocks4D.polymerZ_clique_removal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HardCoreGasOfBlockActivitiesAndTheConnectedExpansionOfTheGaussianBlocks4D.blockIncompat_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HardCoreGasOfBlockActivitiesAndTheConnectedExpansionOfTheGaussianBlocks4D.blockIncompat_refl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HardCoreGasOfBlockActivitiesAndTheConnectedExpansionOfTheGaussianBlocks4D.mem_clustersIn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HardCoreGasOfBlockActivitiesAndTheConnectedExpansionOfTheGaussianBlocks4D.mem_closedNbr_blockIncompat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HardCoreGasOfBlockActivitiesAndTheConnectedExpansionOfTheGaussianBlocks4D.polymerZ_clustersIn_rec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HardCoreGasOfBlockActivitiesAndTheConnectedExpansionOfTheGaussianBlocks4D.hcZ_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HardCoreGasOfBlockActivitiesAndTheConnectedExpansionOfTheGaussianBlocks4D.hcZ_rec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HardCoreGasOfBlockActivitiesAndTheConnectedExpansionOfTheGaussianBlocks4D.eq_hcZ_of_rec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HardCoreGasOfBlockActivitiesAndTheConnectedExpansionOfTheGaussianBlocks4D.sum_abs_conn_mul_pow_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HardCoreGasOfBlockActivitiesAndTheConnectedExpansionOfTheGaussianBlocks4D.sum_abs_conn_card_ge_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HardCoreGasOfBlockActivitiesAndTheConnectedExpansionOfTheGaussianBlocks4D.partFn_connected_expansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

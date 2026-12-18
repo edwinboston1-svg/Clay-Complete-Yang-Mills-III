@@ -1,0 +1,7 @@
+'Aperanton.ClusteringAlongEveryAxisAtEveryStageOfAScheduleFromTheColdBoxOfTheStage4D.carrier_axis_slabSum_cluster_at_the_stage_sides' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClusteringAlongEveryAxisAtEveryStageOfAScheduleFromTheColdBoxOfTheStage4D.simple_axis_slabSum_cluster_at_the_stage_sides' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

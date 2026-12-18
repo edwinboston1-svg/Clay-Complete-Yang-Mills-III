@@ -1,0 +1,19 @@
+'Aperanton.StepOfTheComparisonFromSliceTermsWithTheFirstOrderPartPaid4D.boxFull4D_two_mul_eq_cons4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepOfTheComparisonFromSliceTermsWithTheFirstOrderPartPaid4D.comparison_step_le_of_energy_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepOfTheComparisonFromSliceTermsWithTheFirstOrderPartPaid4D.comparison_step_le_of_slice_terms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepOfTheComparisonFromSliceTermsWithTheFirstOrderPartPaid4D.exp_sub_one_le_one_div_seven_thousand' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepOfTheComparisonFromSliceTermsWithTheFirstOrderPartPaid4D.simple_unboundedCold_of_doubled_step_below' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepOfTheComparisonFromSliceTermsWithTheFirstOrderPartPaid4D.simple_gap_along_lastCold_and_tendsto_of_slice_terms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

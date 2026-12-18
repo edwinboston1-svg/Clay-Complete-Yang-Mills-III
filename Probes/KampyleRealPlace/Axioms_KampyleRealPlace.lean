@@ -1,0 +1,45 @@
+import Aperanton.KampyleRealPlace
+
+set_option autoImplicit false
+
+#print axioms Aperanton.KampyleRealPlace.gammaReal_eq_Gammaℝ_div
+#print axioms Aperanton.KampyleRealPlace.gammaReal_ofReal
+#print axioms Aperanton.KampyleRealPlace.gammaInf_pos
+#print axioms Aperanton.KampyleRealPlace.sin_add_sin_add_sin
+#print axioms Aperanton.KampyleRealPlace.beta_sum_eq_gammaInf
+#print axioms Aperanton.KampyleRealPlace.lintegral_Ioo_beta
+#print axioms Aperanton.KampyleRealPlace.lintegral_three_pieces
+#print axioms Aperanton.KampyleRealPlace.lintegral_Ioi_one
+#print axioms Aperanton.KampyleRealPlace.lintegral_Iio_zero
+#print axioms Aperanton.KampyleRealPlace.lintegral_beta_line
+#print axioms Aperanton.KampyleRealPlace.lintegral_two_centres
+#print axioms Aperanton.KampyleRealPlace.lintegral_three_centres
+#print axioms Aperanton.KampyleRealPlace.measurable_sixLegInf
+#print axioms Aperanton.KampyleRealPlace.sixLegInf_nonneg
+#print axioms Aperanton.KampyleRealPlace.lintegral_theorem_G_real
+#print axioms Aperanton.KampyleRealPlace.realDomain_witness
+#print axioms Aperanton.KampyleRealPlace.nineGammaInf_nonneg
+#print axioms Aperanton.KampyleRealPlace.integrable_sixLegInf_G
+#print axioms Aperanton.KampyleRealPlace.integral_theorem_G_real
+#print axioms Aperanton.KampyleRealPlace.continuousAt_gammaInf
+#print axioms Aperanton.KampyleRealPlace.gammaInf_one
+#print axioms Aperanton.KampyleRealPlace.tendsto_integral_theorem_G_real_zero
+#print axioms Aperanton.KampyleRealPlace.gammaReal_mul_riemannZeta
+#print axioms Aperanton.KampyleRealPlace.gammaInf_mul_riemannZeta
+#print axioms Aperanton.KampyleRealPlace.euler_halves
+#print axioms Aperanton.KampyleRealPlace.nineGammaInf_eq_prod
+#print axioms Aperanton.KampyleRealPlace.sum_nineArgs
+#print axioms Aperanton.KampyleRealPlace.nineArgs_mem_Ioo
+#print axioms Aperanton.KampyleRealPlace.sixLeg_reciprocity
+#print axioms Aperanton.KampyleRealPlace.tendsto_prod_gammaFinite_atTop
+#print axioms Aperanton.KampyleRealPlace.tendsto_prod_gammaFinite_zero
+#print axioms Aperanton.KampyleRealPlace.gammaFinite_half
+#print axioms Aperanton.KampyleRealPlace.realDomain_chan_pos
+#print axioms Aperanton.KampyleRealPlace.theorem_G_every_place
+#print axioms Aperanton.KampyleRealPlace.genus1BarEleven_ge
+#print axioms Aperanton.KampyleRealPlace.one_add_inv_le_volume
+#print axioms Aperanton.KampyleRealPlace.tendsto_prod_genus1BarEleven_atTop
+#print axioms Aperanton.KampyleRealPlace.abs_cuspTerm_le
+#print axioms Aperanton.KampyleRealPlace.summable_abs_cuspTerm
+#print axioms Aperanton.KampyleRealPlace.multipliable_one_sub_cuspTerm
+#print axioms Aperanton.KampyleRealPlace.one_sub_cuspTerm_pos

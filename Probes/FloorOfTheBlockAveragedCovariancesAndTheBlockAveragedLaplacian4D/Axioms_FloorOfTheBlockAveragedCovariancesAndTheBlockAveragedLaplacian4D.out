@@ -1,0 +1,61 @@
+'Aperanton.FloorOfTheBlockAveragedCovariancesAndTheBlockAveragedLaplacian4D.sinc_eq_cos_mul_sinc_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FloorOfTheBlockAveragedCovariancesAndTheBlockAveragedLaplacian4D.sinc_sq_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FloorOfTheBlockAveragedCovariancesAndTheBlockAveragedLaplacian4D.sin_eq_mul_sinc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FloorOfTheBlockAveragedCovariancesAndTheBlockAveragedLaplacian4D.two_div_pi_le_sinc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FloorOfTheBlockAveragedCovariancesAndTheBlockAveragedLaplacian4D.abs_inv_sub_inv_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FloorOfTheBlockAveragedCovariancesAndTheBlockAveragedLaplacian4D.div_le_div_of_le_of_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FloorOfTheBlockAveragedCovariancesAndTheBlockAveragedLaplacian4D.lowCov_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FloorOfTheBlockAveragedCovariancesAndTheBlockAveragedLaplacian4D.lapSymbol_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FloorOfTheBlockAveragedCovariancesAndTheBlockAveragedLaplacian4D.lapSymbol_le_sum_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FloorOfTheBlockAveragedCovariancesAndTheBlockAveragedLaplacian4D.lowCov_le_latticeCov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FloorOfTheBlockAveragedCovariancesAndTheBlockAveragedLaplacian4D.zoneFloor_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FloorOfTheBlockAveragedCovariancesAndTheBlockAveragedLaplacian4D.zoneFloor_le_lowCov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FloorOfTheBlockAveragedCovariancesAndTheBlockAveragedLaplacian4D.lowCov_le_blockStep_lowCov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FloorOfTheBlockAveragedCovariancesAndTheBlockAveragedLaplacian4D.lowCov_le_iterate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FloorOfTheBlockAveragedCovariancesAndTheBlockAveragedLaplacian4D.lowCov_le_fixedPointCov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FloorOfTheBlockAveragedCovariancesAndTheBlockAveragedLaplacian4D.abs_blockLaplacian_succ_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FloorOfTheBlockAveragedCovariancesAndTheBlockAveragedLaplacian4D.abs_blockLaplacian_sub_fixedPointLaplacian_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FloorOfTheBlockAveragedCovariancesAndTheBlockAveragedLaplacian4D.abs_blockLaplacian_sub_le_of_zone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FloorOfTheBlockAveragedCovariancesAndTheBlockAveragedLaplacian4D.zoneFloor_fin_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FloorOfTheBlockAveragedCovariancesAndTheBlockAveragedLaplacian4D.block_laplacian_of_latLaplacian4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

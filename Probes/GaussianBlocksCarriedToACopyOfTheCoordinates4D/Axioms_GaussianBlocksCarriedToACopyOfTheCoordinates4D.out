@@ -1,0 +1,34 @@
+'Aperanton.GaussianBlocksCarriedToACopyOfTheCoordinates4D.copyMat_inl_inl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianBlocksCarriedToACopyOfTheCoordinates4D.copyMat_inl_inr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianBlocksCarriedToACopyOfTheCoordinates4D.copyMat_inr_inl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianBlocksCarriedToACopyOfTheCoordinates4D.copyMat_inr_inr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianBlocksCarriedToACopyOfTheCoordinates4D.copyMat_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianBlocksCarriedToACopyOfTheCoordinates4D.quadFormMat_copyMat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianBlocksCarriedToACopyOfTheCoordinates4D.integral_copyMat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianBlocksCarriedToACopyOfTheCoordinates4D.gaussNorm_copy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianBlocksCarriedToACopyOfTheCoordinates4D.partFn_image_of_copy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianBlocksCarriedToACopyOfTheCoordinates4D.conn_partRatio_image_of_copy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianBlocksCarriedToACopyOfTheCoordinates4D.abs_log_partFn_sub_two_mul_log_partFn_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

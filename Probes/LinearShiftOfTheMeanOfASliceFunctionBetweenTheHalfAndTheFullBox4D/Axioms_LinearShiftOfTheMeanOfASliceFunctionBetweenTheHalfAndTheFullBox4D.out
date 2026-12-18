@@ -1,0 +1,79 @@
+'Aperanton.LinearShiftOfTheMeanOfASliceFunctionBetweenTheHalfAndTheFullBox4D.mean_le_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinearShiftOfTheMeanOfASliceFunctionBetweenTheHalfAndTheFullBox4D.shift_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinearShiftOfTheMeanOfASliceFunctionBetweenTheHalfAndTheFullBox4D.transpose_mul_self_pow_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinearShiftOfTheMeanOfASliceFunctionBetweenTheHalfAndTheFullBox4D.trace_transpose_mul_self_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinearShiftOfTheMeanOfASliceFunctionBetweenTheHalfAndTheFullBox4D.trace_gram_mul_pow_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinearShiftOfTheMeanOfASliceFunctionBetweenTheHalfAndTheFullBox4D.transpose_pow_mul_mul_pow_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinearShiftOfTheMeanOfASliceFunctionBetweenTheHalfAndTheFullBox4D.trace_transpose_mul_self_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinearShiftOfTheMeanOfASliceFunctionBetweenTheHalfAndTheFullBox4D.trace_gram_mul_pow_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinearShiftOfTheMeanOfASliceFunctionBetweenTheHalfAndTheFullBox4D.trace_gram_mul_pow_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinearShiftOfTheMeanOfASliceFunctionBetweenTheHalfAndTheFullBox4D.exists_transpose_mul_self_of_posSemidef' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinearShiftOfTheMeanOfASliceFunctionBetweenTheHalfAndTheFullBox4D.trace_mul_pow_le_of_posSemidef' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinearShiftOfTheMeanOfASliceFunctionBetweenTheHalfAndTheFullBox4D.trace_mul_pow_nonneg_of_posSemidef' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinearShiftOfTheMeanOfASliceFunctionBetweenTheHalfAndTheFullBox4D.trace_pow_double_le_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinearShiftOfTheMeanOfASliceFunctionBetweenTheHalfAndTheFullBox4D.trace_mul_pow_even_le_of_posSemidef' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinearShiftOfTheMeanOfASliceFunctionBetweenTheHalfAndTheFullBox4D.abs_trace_shift_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinearShiftOfTheMeanOfASliceFunctionBetweenTheHalfAndTheFullBox4D.insGram_const_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinearShiftOfTheMeanOfASliceFunctionBetweenTheHalfAndTheFullBox4D.polyExpect_slice_eq_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinearShiftOfTheMeanOfASliceFunctionBetweenTheHalfAndTheFullBox4D.poly_slice_mean_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinearShiftOfTheMeanOfASliceFunctionBetweenTheHalfAndTheFullBox4D.poly_slice_shift_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinearShiftOfTheMeanOfASliceFunctionBetweenTheHalfAndTheFullBox4D.tendsto_trace_sq_div_trace_double' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinearShiftOfTheMeanOfASliceFunctionBetweenTheHalfAndTheFullBox4D.wilson_slice_mean_le_exp_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinearShiftOfTheMeanOfASliceFunctionBetweenTheHalfAndTheFullBox4D.wilson_slice_shift_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinearShiftOfTheMeanOfASliceFunctionBetweenTheHalfAndTheFullBox4D.swapDefect_slice_mean_le_exp_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinearShiftOfTheMeanOfASliceFunctionBetweenTheHalfAndTheFullBox4D.swapDefect_slice_shift_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinearShiftOfTheMeanOfASliceFunctionBetweenTheHalfAndTheFullBox4D.wilson_slice_family_shift_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinearShiftOfTheMeanOfASliceFunctionBetweenTheHalfAndTheFullBox4D.swapDefect_slice_family_shift_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,37 @@
+'Aperanton.TiltCurvatureCovarianceCancellationAndZeroTiltSlope4D.canonicalCellObs_sum_eq_and_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltCurvatureCovarianceCancellationAndZeroTiltSlope4D.expVar_const_add_finsetSum_eq_double_sum_expCov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltCurvatureCovarianceCancellationAndZeroTiltSlope4D.remHalf_and_remFull_canonicalCell_expVar_decomp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltCurvatureCovarianceCancellationAndZeroTiltSlope4D.bilinear_shiftInvariant_bulk_cov_cancellation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltCurvatureCovarianceCancellationAndZeroTiltSlope4D.card_oddSeamBlocks4D_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltCurvatureCovarianceCancellationAndZeroTiltSlope4D.one_sub_pow_mul_nat_pow_mul_geom_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltCurvatureCovarianceCancellationAndZeroTiltSlope4D.abs_tiltCurvature_le_inv_sq_of_cov_decay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltCurvatureCovarianceCancellationAndZeroTiltSlope4D.scoreboard_hstep_and_window_of_cov_decay_and_slope0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltCurvatureCovarianceCancellationAndZeroTiltSlope4D.hasDerivAt_polymerRem_fineCoupling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltCurvatureCovarianceCancellationAndZeroTiltSlope4D.polymerRem_shift_eq_sameCoupling_add_plaqSum_add_condFluctIntegral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltCurvatureCovarianceCancellationAndZeroTiltSlope4D.tiltSlope_zero_shift_eq_sameCoupling_add_defectSlope_add_condFluctDress' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltCurvatureCovarianceCancellationAndZeroTiltSlope4D.defectSlope_eq_neg_twPlaqDeficit_and_canonicalFineField_four_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

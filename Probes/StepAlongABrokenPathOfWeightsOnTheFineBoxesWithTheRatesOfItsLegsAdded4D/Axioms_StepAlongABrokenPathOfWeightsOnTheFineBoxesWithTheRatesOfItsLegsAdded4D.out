@@ -1,0 +1,40 @@
+'Aperanton.StepAlongABrokenPathOfWeightsOnTheFineBoxesWithTheRatesOfItsLegsAdded4D.one_sub_exp_neg_pairDefect_le_rpow_of_weightPath' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepAlongABrokenPathOfWeightsOnTheFineBoxesWithTheRatesOfItsLegsAdded4D.mixWeight_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepAlongABrokenPathOfWeightsOnTheFineBoxesWithTheRatesOfItsLegsAdded4D.exp_mixEnergy_mul_mixWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepAlongABrokenPathOfWeightsOnTheFineBoxesWithTheRatesOfItsLegsAdded4D.mixWeight_zero_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepAlongABrokenPathOfWeightsOnTheFineBoxesWithTheRatesOfItsLegsAdded4D.mixWeight_zero_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepAlongABrokenPathOfWeightsOnTheFineBoxesWithTheRatesOfItsLegsAdded4D.continuous_mixEnergy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepAlongABrokenPathOfWeightsOnTheFineBoxesWithTheRatesOfItsLegsAdded4D.continuous_mixWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepAlongABrokenPathOfWeightsOnTheFineBoxesWithTheRatesOfItsLegsAdded4D.integral_mixWeight_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepAlongABrokenPathOfWeightsOnTheFineBoxesWithTheRatesOfItsLegsAdded4D.weightPath_mix_leg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepAlongABrokenPathOfWeightsOnTheFineBoxesWithTheRatesOfItsLegsAdded4D.readPathStep_of_readShiftStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepAlongABrokenPathOfWeightsOnTheFineBoxesWithTheRatesOfItsLegsAdded4D.readPathStep_of_mix_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepAlongABrokenPathOfWeightsOnTheFineBoxesWithTheRatesOfItsLegsAdded4D.swapDefect4D_le_of_readPathStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepAlongABrokenPathOfWeightsOnTheFineBoxesWithTheRatesOfItsLegsAdded4D.simple_gap_along_lastCold_and_tendsto_of_readPathStep_at_the_stage_sides' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

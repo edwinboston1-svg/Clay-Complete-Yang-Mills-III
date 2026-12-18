@@ -1,0 +1,40 @@
+'Aperanton.ComparisonStepFromTheMeansOfTheSteppedWeightOverTheBlockFields4D.integrable_of_zero_lt_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComparisonStepFromTheMeansOfTheSteppedWeightOverTheBlockFields4D.weighted_integral_le_of_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComparisonStepFromTheMeansOfTheSteppedWeightOverTheBlockFields4D.le_weighted_integral_of_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComparisonStepFromTheMeansOfTheSteppedWeightOverTheBlockFields4D.sq_mean_le_exp_mul_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComparisonStepFromTheMeansOfTheSteppedWeightOverTheBlockFields4D.mean_le_exp_mul_sq_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComparisonStepFromTheMeansOfTheSteppedWeightOverTheBlockFields4D.two_mul_log_sub_log_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComparisonStepFromTheMeansOfTheSteppedWeightOverTheBlockFields4D.two_mul_log_sub_log_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComparisonStepFromTheMeansOfTheSteppedWeightOverTheBlockFields4D.comparison_step_le_of_blockField_means' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComparisonStepFromTheMeansOfTheSteppedWeightOverTheBlockFields4D.comparison_step_ge_of_blockField_means' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComparisonStepFromTheMeansOfTheSteppedWeightOverTheBlockFields4D.abs_comparison_step_le_of_blockField_means' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComparisonStepFromTheMeansOfTheSteppedWeightOverTheBlockFields4D.comparison_step_le_of_remainder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComparisonStepFromTheMeansOfTheSteppedWeightOverTheBlockFields4D.abs_comparison_step_le_of_remainder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComparisonStepFromTheMeansOfTheSteppedWeightOverTheBlockFields4D.comparison_step_le_of_remainder_of_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

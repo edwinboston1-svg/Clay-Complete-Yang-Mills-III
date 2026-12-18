@@ -1,0 +1,49 @@
+'Aperanton.WalkAtADepthThatIsAFunctionOfTheSideAndTheSliceTermStep4D.deepBar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalkAtADepthThatIsAFunctionOfTheSideAndTheSliceTermStep4D.deepBar_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalkAtADepthThatIsAFunctionOfTheSideAndTheSliceTermStep4D.deepBar_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalkAtADepthThatIsAFunctionOfTheSideAndTheSliceTermStep4D.deepBar_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalkAtADepthThatIsAFunctionOfTheSideAndTheSliceTermStep4D.deepBar_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalkAtADepthThatIsAFunctionOfTheSideAndTheSliceTermStep4D.deepBar_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalkAtADepthThatIsAFunctionOfTheSideAndTheSliceTermStep4D.deepBar_four_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalkAtADepthThatIsAFunctionOfTheSideAndTheSliceTermStep4D.deepBar_six_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalkAtADepthThatIsAFunctionOfTheSideAndTheSliceTermStep4D.exp_sub_one_le_two_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalkAtADepthThatIsAFunctionOfTheSideAndTheSliceTermStep4D.deepSide' depends on axioms: [propext]
+'Aperanton.WalkAtADepthThatIsAFunctionOfTheSideAndTheSliceTermStep4D.le_deepSide' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.WalkAtADepthThatIsAFunctionOfTheSideAndTheSliceTermStep4D.swapDefect4D_deep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalkAtADepthThatIsAFunctionOfTheSideAndTheSliceTermStep4D.unboundedCold_of_step_below_deep_cold_couplings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalkAtADepthThatIsAFunctionOfTheSideAndTheSliceTermStep4D.simple_unboundedCold_of_deep_step_below' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalkAtADepthThatIsAFunctionOfTheSideAndTheSliceTermStep4D.SliceTermStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalkAtADepthThatIsAFunctionOfTheSideAndTheSliceTermStep4D.swapDefect4D_le_of_sliceTermStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalkAtADepthThatIsAFunctionOfTheSideAndTheSliceTermStep4D.simple_gap_along_lastCold_and_tendsto_of_sliceTermStep_at_a_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

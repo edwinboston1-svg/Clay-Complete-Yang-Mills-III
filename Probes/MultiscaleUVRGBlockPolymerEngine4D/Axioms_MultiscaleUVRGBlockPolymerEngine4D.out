@@ -1,0 +1,479 @@
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.coarseBoltzmann4D_stapled_eq_exp_mul_stepStapledWeight_and_polymerRem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.excised_principal_submat_coercive_and_blockSchur_logDet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.geom_contraction_uniform_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.geom_contraction_tendsto_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.multiscale_uv_rg_inductive_contraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.multiscale_uv_rg_and_cold_anchor_imply_clay_standard_4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.length_tendsto_of_invSq_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.section5_chain_reading_tendsto_zero_at_finite_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.section5_step_at_the_zero_function' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.asympFreeModel_refutes_section5_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.asympFreeModel_wall1_holds_and_section5_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.asympFreeModel_admits_no_multiscaleUVRGStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.clayStandard_of_root1368_nonempty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.integral_one_div_line_defect_eq_and_le_and_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.gapEquation_line_multiplier_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.gapEquation_line_ratio_lt_of_matched_ends' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.swapDefect4D_le_of_tiltZeroSlopeBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.swapDefect4D_step_between_of_tiltSlope_zero_and_tiltCurvature' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.tiltZeroSlopeBound_of_endpointSlope_and_curvature' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.tiltZeroSlopeBound_of_endpointSlopeAndCurvatureAtLastCold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.tiltSlope_zero_nonpos_of_uvColdTiltSandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.not_uvColdTiltSandwich_of_tiltSlope_zero_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.oneSided_matching_of_tiltZeroSlopeBounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.matchingRoute_of_tiltZeroSlopeRoute' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.carrierTwoLoopStep_eq_add_caswellJonesDyadicIncrement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.tiltSlope_zero_twoLoopStep_eq_sameCoupling_add_defectSlope_add_condFluctDress' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.sum_range_invSq_along_twoLoopOrbit_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.tiltZeroSlopeRoute_of_slopes_and_invSq_curvature' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.simple_tiltZeroSlopeRoute_of_bounds_along_orbit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.groundedTheory_of_tiltZeroSlopeRoute' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.completeTheory_of_tiltZeroSlopeRoute' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.clayStatements4D_of_tiltZeroSlopeRoute_per_group' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.defectSlope_eq_vorticityShift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.defectSlope_nonneg_at_lastColdOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.defectSlope_and_vorticityShift_have_one_sign' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.vorticityShift_nonneg_at_lastColdOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.swapDefect4D_le_taylor_of_curvature_forward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.swapDefect4D_double_le_bar_of_slope_and_curvature' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.lastColdOf_add_le_double_of_slope_at_bar_and_curvature' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.slope_or_curvature_large_of_failed_gain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.lastColdOf_dyadic_ge_of_slope_at_bar_and_curvature' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.lastColdOf_test_ladders_ge_of_slope_at_bar_and_curvature' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.unboundedCold_of_log_slope_at_bar_and_logSq_curvature' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.unboundedCold_of_envelope_vorticityShift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.hasDerivAt_scaling_comparison_at_level' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.scalingModelDefect_le_bar_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.hasDerivAt_scalingModelDefect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.hasDerivAt_scalingModelDefect_at_bar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.hasDerivAt_twoLoopSpacing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.asympFreeModel_slope_at_bar_and_on_the_band' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.unboundedCold_asympFreeModel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.criticalModelDefect_le_bar_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.criticalModel_isGreatest_cold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.not_unboundedCold_criticalModel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.hasDerivAt_criticalModel_at_lastCold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.criticalModel_reciprocal_slopes_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.heatBath4D_inverseSquare_threshold_bracket' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.heatBath4D_inverseSquare_threshold_lt_of_powerLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.heatBath4D_inverseSquare_threshold_lt_of_powerLaw_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.exists_side_heatBath4D_inverseSquare_threshold_lt_of_powerLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.heatBath4D_inverseSquare_threshold_lt_of_logLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.lt_rpow_of_threshold_lt_powerLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.le_heatBath4D_inverseSquare_threshold_of_invSq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.le_heatBath4D_inverseSquare_threshold_of_powerLaw_ge_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.exists_side_threshold_lt_invSq_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.heatBath4D_inverseSquare_threshold_gt_on_small_sides' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.gap_le_one_of_state_moved_by_one_projection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.heatBath4D_box_gap_lt_threshold_of_single_link_state' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.sixtyFour_le_of_threshold_lt_of_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.heatBath4D_gap_of_box_gap_powerLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.fencedWindow_gap_pos_of_patch_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.fencedWindow_gap_pos_of_patch_floor_powerLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.fencedWindow_patch_side_ge_of_gap_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.window_dressedCutMid_poincare_of_fenced_roughSet_patch_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.dirichlet_gap_lt_share_of_threshold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.threshold_lt_quotient_of_gradient_share' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.quotient_lt_threshold_of_commutator_free_mode' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.faithfulCarrier_adSq_mulVec_self_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.faithfulCarrier_adSq_det_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.faithfulCarrier_adSq_exists_eigenvalue_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.su2ZeroMode_potential_collinear_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.le_taylor_of_hasDerivAt_of_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.isGreatest_lastColdOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.unboundedCold_of_log_slope_and_logSq_curvature_of_doubling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.not_unboundedCold_of_hotFrom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.exists_hotFrom_iff_not_unboundedCold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.exists_isGreatest_cold_of_hotFrom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.lastColdOf_lt_of_hotFrom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.lastColdOf_add_sum_gains_lt_of_hotFrom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.lastColdOf_test_ladders_lt_of_hotFrom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.frequently_slope_or_curvature_gt_of_hotFrom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.swapDefect4D_frequently_slope_or_curvature_gt_of_hotFrom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.lastColdOf_frequently_slope_or_curvature_gt_of_hotFrom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.frequently_band_slope_gt_envelope_of_hotFrom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.frequently_vorticityShift_gt_envelope_of_hotFrom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.criticalModel_hotFrom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.criticalModel_double_of_le_seventy_five' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.criticalModel_eventually_slope_at_lastCold_gt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.analyticControlLastCold_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.analyticControlLastCold_lt_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.analyticControlLastCold_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.analyticControl_eq_of_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.analyticControl_isGreatest_lastCold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.analyticControl_hotFrom_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.hasDerivAt_analyticControl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.deriv_analyticControl_at_lastCold_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.analyticControl_eventually_slope_at_lastCold_gt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.analyticControl_eventually_slope_at_lastCold_gt_envelope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.analyticControl_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.hasDerivAt_flatBarModelDefect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.hasDerivAt_flatBarModelSlope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.flatBarModel_double_of_le_seventy_five' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.flatBarModel_hotFrom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.flatBarModel_isGreatest_cold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.flatBarModelSlope_at_lastCold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.flatBarModel_frequently_curvature_gt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.dyadicPoly_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.dyadicPoly_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.dyadicPoly_eval_sin_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.X_mul_sum_dyadicPoly_sq_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.dyadicKernel_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.dyadicKernel_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.dyadicKernel_isSymm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.mul_sum_dyadicKernel_sq_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.dyadicRemainder_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.inv_eq_sum_dyadicSlice_add_dyadicRemainder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.dyadicRemainder_eq_dyadicSlice_add_dyadicRemainder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.dyadicSlice_isSymm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.dotProduct_dyadicSlice_mulVec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.dyadicSlice_form_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.dyadicRemainder_form_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.dyadicKernel_apply_eq_zero_of_lt_dist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.dyadicSlice_apply_eq_zero_of_lt_dist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.dyadicSlice_posSemidef' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.dyadicRemainder_isSymm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.dyadicRemainder_posSemidef' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.dyadic_finite_range_decomposition_of_inverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.nonTreeHessMat_inv_dyadic_finite_range_decomposition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.multivariateGaussian_zero_add_eq_conv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.dyadicSliceGaussian_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.dyadicSliceGaussian_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.dyadicSliceGaussian_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.multivariateGaussian_dyadicRemainder_eq_conv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.multivariateGaussian_inv_eq_dyadicSliceGaussian_conv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.integral_multivariateGaussian_dyadicRemainder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.mem_rangeNbhd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.mulVec_apply_eq_of_eq_on_rangeNbhd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.integral_mul_mulVec_of_separated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.localWeights_comp_mulVec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.map_pi_gaussianReal_mulVec_eq_multivariateGaussian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.dyadicFieldKernel_isSymm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.dyadicFieldKernel_mul_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.dyadicFieldKernel_apply_eq_zero_of_lt_dist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.map_pi_gaussianReal_dyadicFieldKernel_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.integral_multivariateGaussian_dyadicSlice_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.integral_mul_multivariateGaussian_dyadicSlice_of_separated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.integral_prod_multivariateGaussian_dyadicSlice_eq_setZ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.localWeights_dyadicFieldKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.integral_mul_multivariateGaussian_nonTreeHessMat_dyadicSlice_of_separated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiscaleUVRGBlockPolymerEngine4D.dyadicFluctuationStep_mul_of_separated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

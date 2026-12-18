@@ -1,0 +1,297 @@
+'Aperanton.KampyleAdelicAmplitudes.gammaFinite_reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.gammaFiniteC_reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.gammaReal_reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.gammaOne_reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.gammaOneR_reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.gammaFinite_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.gammaFiniteC_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.gammaOne_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.gammaOneR_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.gammaReal_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.gammaFiniteQ_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.gammaOneQ_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.amp4Finite_pointCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.amp4Finite_eq_gamma_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.amp4One_eq_gamma_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.tendsto_sub_one_div_rpow_sub_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.tendsto_amp4Finite_placeOne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.zero_mem_poleSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.one_mem_zeroSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.poleSet_finite_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.poleSetPrime_inter_poleSetPrime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.poleSetPrime_inter_poleSetReal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.theorem_C4_common_poles_and_zeros' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.gammaFinite_eq_zero_iff_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.card_allChan5' does not depend on any axioms
+'Aperanton.KampyleAdelicAmplitudes.card_trees5' does not depend on any axioms
+'Aperanton.KampyleAdelicAmplitudes.amp5Finite_pointCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.theorem_S_five_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.theorem_S_five_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.theorem_Z_five_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.theorem_Z_five_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.ka1_four_leg_p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.ka2_four_leg_p3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.ka3_five_leg_hidden_zero_p2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.ka4_five_leg_placeOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.ka5_five_leg_slice_p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.card_chan6' does not depend on any axioms
+'Aperanton.KampyleAdelicAmplitudes.card_strata6_2' depends on axioms: [propext]
+'Aperanton.KampyleAdelicAmplitudes.card_strata6_3' depends on axioms: [propext]
+'Aperanton.KampyleAdelicAmplitudes.card_total_strata6' depends on axioms: [propext]
+'Aperanton.KampyleAdelicAmplitudes.list_sum_map_mul_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.amp6Finite_pointCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.ka8_ka9_star_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.ka10_symmetric_point_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.kg2_kg3_kg4_P1_matches_236_trees' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.kg7_P2_matches_236_trees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.kf1_F1_nonsplit_classO_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.koff_OFF1_disagrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.mobius_star_triangle_jacobian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.edgeG_mobius_and_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.theorem_G_four_move_gamma_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.theorem_G_all_five_stars_mobius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.theoremG_convergence_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.theoremG_vanishes_on_family_F' depends on axioms: [propext, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.planeC1_embeds_in_F' depends on axioms: [propext, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.theoremG_slice_A_zero' depends on axioms: [propext, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.theoremG_S3_invariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.clearedDivDiff_polynomial_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.clearedDivDiff_dvd_of_modEq_poly' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.ramanujan_691_divides_clearedDivDiff_11' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.genus1Coeffs_length_and_lead' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.genus1Count_explicit_1_to_4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.genus1Count_indep_le_10_and_cusp_at_11' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.genus1Count_11_at_5_and_7' depends on axioms: [propext]
+'Aperanton.KampyleAdelicAmplitudes.list_range_map_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.mulSubX_length' depends on axioms: [propext, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.mulSubX_getD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.evalCoeffs_mulSubX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.evalCoeffs_genus1Coeffs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.momentSum_eq_birchMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.genus1PairSum_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.genus1Count_explicit_5_to_11' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.genus1Count_polynomial_le_ten' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.genus1ElevenPoly_natDegree_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.genus1Count_eleven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.ramanujan_dvd_of_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.clearedDivDiff_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.genus1Eleven_of_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.ramanujan_691_window_of_primes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.genus1Eleven_modEq_polynomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.abs_tauZ_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.tauZ_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.tauZ_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.tauZ_eleven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.tauZ_thirteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.tauZ_seventeen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.tauZ_nineteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.tauZ_twentythree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.tauZ_twentynine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.tauNodes_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.tauWeights_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.tauWeights_tau' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.tauWeights_annihilate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.natDegree_le_six_of_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.natDegree_le_six_of_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.tauZ_not_polynomial_on_primes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.genus1Eleven_not_polynomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.genus1Eleven_not_polynomial_rat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.pairs6_eq' does not depend on any axioms
+'Aperanton.KampyleAdelicAmplitudes.triples6_eq' does not depend on any axioms
+'Aperanton.KampyleAdelicAmplitudes.strata6_2_eq' depends on axioms: [propext]
+'Aperanton.KampyleAdelicAmplitudes.strata6_3_eq' depends on axioms: [propext]
+'Aperanton.KampyleAdelicAmplitudes.pairs7_eq' does not depend on any axioms
+'Aperanton.KampyleAdelicAmplitudes.triples7_eq' does not depend on any axioms
+'Aperanton.KampyleAdelicAmplitudes.strata7_2a_eq' depends on axioms: [propext]
+'Aperanton.KampyleAdelicAmplitudes.strata7_2b_eq' depends on axioms: [propext]
+'Aperanton.KampyleAdelicAmplitudes.strata7_3_eq' depends on axioms: [propext]
+'Aperanton.KampyleAdelicAmplitudes.strata7_4_eq' depends on axioms: [propext]
+'Aperanton.KampyleAdelicAmplitudes.card_strata7' depends on axioms: [propext]
+'Aperanton.KampyleAdelicAmplitudes.tree5_split' depends on axioms: [propext, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.tree6_split' depends on axioms: [propext, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.tree7_splitA' depends on axioms: [propext, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.tree7_splitB' depends on axioms: [propext, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.tree6_triangle_star' depends on axioms: [propext, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.rpow_ne_one_of_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.pairs6_lt' does not depend on any axioms
+'Aperanton.KampyleAdelicAmplitudes.triples6_lt' does not depend on any axioms
+'Aperanton.KampyleAdelicAmplitudes.strata6_2_lt' depends on axioms: [propext]
+'Aperanton.KampyleAdelicAmplitudes.strata6_3_lt' depends on axioms: [propext]
+'Aperanton.KampyleAdelicAmplitudes.tree6_congr' depends on axioms: [propext, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.tendsto_tree6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.map_tree6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.tree6_smul' depends on axioms: [propext, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.formEval_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.formEval_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.formEval_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.formEval_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.form7_unit' depends on axioms: [propext]
+'Aperanton.KampyleAdelicAmplitudes.form7_rel' depends on axioms: [propext]
+'Aperanton.KampyleAdelicAmplitudes.relG_lt' does not depend on any axioms
+'Aperanton.KampyleAdelicAmplitudes.form7_lin' depends on axioms: [propext]
+'Aperanton.KampyleAdelicAmplitudes.form7_sum3' depends on axioms: [propext]
+'Aperanton.KampyleAdelicAmplitudes.form7_sum2' depends on axioms: [propext]
+'Aperanton.KampyleAdelicAmplitudes.triangle_star_at_place' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.theoremG_trees_generic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.eventually_affine_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.theoremG_trees_forms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.chan6OfEdge_edgeG' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.theorem_G_trees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.theorem_G_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.theorem_G_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.theorem_F_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.theorem_F_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.relS6_lt' does not depend on any axioms
+'Aperanton.KampyleAdelicAmplitudes.tree6_split_at_place' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.relS6_chan6OfEdge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.theorem_S_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.theorem_Z_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.amp4Finite_eq_tree4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.amp4One_eq_tree4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.amp5Finite_eq_tree5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.amp5One_eq_tree5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.theorem_S_six_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.theorem_S_six_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.theorem_Z_six_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.theorem_Z_six_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.ratZpow_eq_zpow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.ratZpow_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.gammaFiniteQ_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.gammaOneQ_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.range25_eq' does not depend on any axioms
+'Aperanton.KampyleAdelicAmplitudes.amp6FiniteR6Q_eq_tree6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.amp6OneQ_eq_tree6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.tree6_ratCast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.chan6OfGInt_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.theorem_G_236_trees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.theorem_G_236_trees_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.theorem_F_236_trees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.getD_serOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.PolyLE.const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.PolyLE.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.PolyLE.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.PolyLE.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.PolyLE.const_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.PolyLE.sub_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.PolyLE.list_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.PolyLE.eq_of_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.eval_foldl_polyOfList' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.eval_polyOfList' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.natDegree_foldl_polyOfList' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.natDegree_polyOfList' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.polyLE_evalList' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.Graded.const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.graded_serOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.Graded.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.Graded.smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.Graded.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.Graded.pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.Graded.smul_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.Graded.foldl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.polyLE_vertexN' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.polyLE_treeCoeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.graded_uStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.graded_uSer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.uSer_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.palZero_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.mbarZero_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.polyLE_vertexS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.graded_serA1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.graded_serA0pp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.graded_serAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.graded_serLoop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.graded_serF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.Graded.comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.polyLE_mbarOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.polyLE_g1Poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.palOne_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.serComp_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.mbarOne_g1Poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.getD_serMul_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.getD_serOne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.list_sum_map_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.getD_serPow_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.getD_zero_foldl_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.uStep_getD_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.uSer_getD_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.getD_serF_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.sum_range_single_eleven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.mbarOne_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.mbarOne_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.genus1Count_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.mbarOne_genus1Count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.stableGraphSum_of_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.genus1BarElevenPoly_natDegree_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.evalList_palOne_eleven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.genus1BarEleven_of_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.ramanujan_691_window_bar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.genus1BarEleven_not_polynomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.tree5_pointCount' depends on axioms: [propext, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.tree6_pointCount' depends on axioms: [propext, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.tree7_pointCount' depends on axioms: [propext, Quot.sound]
+'Aperanton.KampyleAdelicAmplitudes.mbarZero_eq_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

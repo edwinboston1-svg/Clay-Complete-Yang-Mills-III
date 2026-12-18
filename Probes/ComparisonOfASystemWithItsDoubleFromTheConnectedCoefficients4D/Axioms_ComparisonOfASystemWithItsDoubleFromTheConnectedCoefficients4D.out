@@ -1,0 +1,13 @@
+'Aperanton.ComparisonOfASystemWithItsDoubleFromTheConnectedCoefficients4D.sum_le_sum_through_blocks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComparisonOfASystemWithItsDoubleFromTheConnectedCoefficients4D.sum_abs_card_ge_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComparisonOfASystemWithItsDoubleFromTheConnectedCoefficients4D.log_sub_two_mul_log_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComparisonOfASystemWithItsDoubleFromTheConnectedCoefficients4D.abs_log_sub_two_mul_log_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

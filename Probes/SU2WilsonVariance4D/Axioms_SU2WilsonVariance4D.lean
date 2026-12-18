@@ -1,0 +1,41 @@
+import Aperanton.SU2WilsonVariance4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.SU2RotationVariance.cs
+#print axioms Aperanton.SU2RotationVariance.av_add
+#print axioms Aperanton.SU2RotationVariance.av_sub
+#print axioms Aperanton.SU2RotationVariance.av_mul
+#print axioms Aperanton.SU2RotationVariance.av_const
+#print axioms Aperanton.SU2RotationVariance.av_sum
+#print axioms Aperanton.SU2RotationVariance.av_mono
+#print axioms Aperanton.SU2RotationVariance.ct
+#print axioms Aperanton.SU2RotationVariance.cr
+#print axioms Aperanton.SU2RotationVariance.cq
+#print axioms Aperanton.SU2RotationVariance.turn_back
+#print axioms Aperanton.SU2RotationVariance.back_integral
+#print axioms Aperanton.SU2RotationVariance.ratio_mean
+#print axioms Aperanton.SU2RotationVariance.test_pair
+#print axioms Aperanton.SU2RotationVariance.action_turn
+#print axioms Aperanton.SU2RotationVariance.symmetric_turn
+#print axioms Aperanton.SU2RotationVariance.ratio_formula
+#print axioms Aperanton.SU2RotationVariance.doubled_bound
+#print axioms Aperanton.SU2RotationVariance.ratio_sq_mean
+#print axioms Aperanton.SU2RotationVariance.test_sq_mean
+#print axioms Aperanton.SU2RotationVariance.test_product_le
+#print axioms Aperanton.SU2RotationVariance.nearby_card
+#print axioms Aperanton.SU2RotationVariance.turn_comm
+#print axioms Aperanton.SU2RotationVariance.ratio_far
+#print axioms Aperanton.SU2RotationVariance.test_product_far
+#print axioms Aperanton.SU2RotationVariance.total_cont
+#print axioms Aperanton.SU2RotationVariance.total_second
+#print axioms Aperanton.SU2RotationVariance.cp
+#print axioms Aperanton.SU2RotationVariance.action_test_pair
+#print axioms Aperanton.SU2RotationVariance.action_total_pair
+#print axioms Aperanton.SU2RotationVariance.av_centered_sq
+#print axioms Aperanton.SU2RotationVariance.square_test
+#print axioms Aperanton.SU2RotationVariance.choose_angle
+#print axioms Aperanton.SU2RotationVariance.variance_lower_of_mean
+#print axioms Aperanton.SU2RotationVariance.variance_lower
+#print axioms Aperanton.SU2RotationVariance.tangent_separation
+#print axioms Aperanton.SU2RotationVariance.su2_tangent_separation

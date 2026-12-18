@@ -1,0 +1,70 @@
+'Aperanton.RelativeSlopeAlongTheTiltOfTheStapledStepAndRatesPaidByADepth4D.relRate_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeSlopeAlongTheTiltOfTheStapledStepAndRatesPaidByADepth4D.barW_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeSlopeAlongTheTiltOfTheStapledStepAndRatesPaidByADepth4D.barW_lt_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeSlopeAlongTheTiltOfTheStapledStepAndRatesPaidByADepth4D.barW_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeSlopeAlongTheTiltOfTheStapledStepAndRatesPaidByADepth4D.barW_eq_rpow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeSlopeAlongTheTiltOfTheStapledStepAndRatesPaidByADepth4D.log_barW' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeSlopeAlongTheTiltOfTheStapledStepAndRatesPaidByADepth4D.hasDerivAt_barW_comp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeSlopeAlongTheTiltOfTheStapledStepAndRatesPaidByADepth4D.barB_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeSlopeAlongTheTiltOfTheStapledStepAndRatesPaidByADepth4D.exp_neg_barB' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeSlopeAlongTheTiltOfTheStapledStepAndRatesPaidByADepth4D.hasDerivAt_barB_comp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeSlopeAlongTheTiltOfTheStapledStepAndRatesPaidByADepth4D.one_sub_exp_neg_le_rpow_of_deriv_lt_rate_mul_relRate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeSlopeAlongTheTiltOfTheStapledStepAndRatesPaidByADepth4D.one_sub_exp_neg_le_rpow_of_deriv_le_relRate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeSlopeAlongTheTiltOfTheStapledStepAndRatesPaidByADepth4D.le_of_one_sub_exp_neg_le_one_div_46' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeSlopeAlongTheTiltOfTheStapledStepAndRatesPaidByADepth4D.relativeSlopeRateAtCold_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeSlopeAlongTheTiltOfTheStapledStepAndRatesPaidByADepth4D.one_sub_exp_neg_swapDefect4D_le_rpow_of_relativeSlopeRateAtCold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeSlopeAlongTheTiltOfTheStapledStepAndRatesPaidByADepth4D.exp_neg_mul_log_le_log_of_relativeSlopeRateAtCold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeSlopeAlongTheTiltOfTheStapledStepAndRatesPaidByADepth4D.one_sub_exp_neg_swapDefect4D_le_rpow_of_relativeSlopeBoundAtCold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeSlopeAlongTheTiltOfTheStapledStepAndRatesPaidByADepth4D.swapDefect4D_le_of_relativeSlopeRateAtCold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeSlopeAlongTheTiltOfTheStapledStepAndRatesPaidByADepth4D.swapDefect4D_le_of_relativeSlopeBoundAtCold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeSlopeAlongTheTiltOfTheStapledStepAndRatesPaidByADepth4D.deepBar_succ_rpow_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeSlopeAlongTheTiltOfTheStapledStepAndRatesPaidByADepth4D.simple_gap_along_lastCold_and_tendsto_of_relative_rate_where_cold_at_a_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeSlopeAlongTheTiltOfTheStapledStepAndRatesPaidByADepth4D.simple_gap_along_lastCold_and_tendsto_of_relative_rate_integral_where_cold_at_a_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeSlopeAlongTheTiltOfTheStapledStepAndRatesPaidByADepth4D.simple_gap_along_lastCold_and_tendsto_of_relative_slope_where_cold_at_a_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

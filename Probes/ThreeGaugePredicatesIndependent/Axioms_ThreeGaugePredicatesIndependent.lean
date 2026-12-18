@@ -1,0 +1,16 @@
+import Aperanton.ThreeGaugePredicatesIndependent
+
+set_option autoImplicit false
+
+#print axioms Aperanton.ThreeGaugePredicates.P2_iff
+#print axioms Aperanton.ThreeGaugePredicates.P3_iff
+#print axioms Aperanton.ThreeGaugePredicates.su2_centre
+#print axioms Aperanton.ThreeGaugePredicates.carrier_P1
+#print axioms Aperanton.ThreeGaugePredicates.u2Model_fails_P1_only
+#print axioms Aperanton.ThreeGaugePredicates.chiralModel_fails_P2_only
+#print axioms Aperanton.ThreeGaugePredicates.n4Model_fails_P3_only
+#print axioms Aperanton.ThreeGaugePredicates.n4Model_beta_zero
+#print axioms Aperanton.ThreeGaugePredicates.ymModel_all
+#print axioms Aperanton.ThreeGaugePredicates.independence
+#print axioms Aperanton.ThreeGaugePredicates.simple_types_pass
+#print axioms Aperanton.ThreeGaugePredicates.extended_diagrams_positive

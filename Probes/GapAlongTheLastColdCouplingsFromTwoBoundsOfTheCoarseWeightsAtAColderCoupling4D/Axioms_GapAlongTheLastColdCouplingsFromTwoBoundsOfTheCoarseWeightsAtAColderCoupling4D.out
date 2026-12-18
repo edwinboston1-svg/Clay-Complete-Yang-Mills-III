@@ -1,0 +1,17 @@
+'Aperanton.GapAlongTheLastColdCouplingsFromTwoBoundsOfTheCoarseWeightsAtAColderCoupling4D.le_farSide' depends on axioms: [propext]
+'Aperanton.GapAlongTheLastColdCouplingsFromTwoBoundsOfTheCoarseWeightsAtAColderCoupling4D.unboundedCold_of_step_below_far_cold_couplings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GapAlongTheLastColdCouplingsFromTwoBoundsOfTheCoarseWeightsAtAColderCoupling4D.unboundedCold_of_coarse_step_below' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GapAlongTheLastColdCouplingsFromTwoBoundsOfTheCoarseWeightsAtAColderCoupling4D.simple_unboundedCold_of_coarse_step_below' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GapAlongTheLastColdCouplingsFromTwoBoundsOfTheCoarseWeightsAtAColderCoupling4D.simple_gap_along_lastCold_and_tendsto_of_coarse_step_below' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GapAlongTheLastColdCouplingsFromTwoBoundsOfTheCoarseWeightsAtAColderCoupling4D.simple_gap_along_lastCold_and_tendsto_of_relative_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

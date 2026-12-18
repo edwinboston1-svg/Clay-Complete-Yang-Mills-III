@@ -1,0 +1,10 @@
+'Aperanton.ComparisonStepFromTheDoublingOfEachLatticeAndTheRangeOfTheRatio4D.sq_ratio_le_of_doubling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComparisonStepFromTheDoublingOfEachLatticeAndTheRangeOfTheRatio4D.pushWeight_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComparisonStepFromTheDoublingOfEachLatticeAndTheRangeOfTheRatio4D.comparison_step_le_of_doubling_of_each_lattice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

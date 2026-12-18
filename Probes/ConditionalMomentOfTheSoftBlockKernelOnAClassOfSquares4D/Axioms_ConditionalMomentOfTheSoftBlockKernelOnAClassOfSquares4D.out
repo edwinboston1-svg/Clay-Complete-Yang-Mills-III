@@ -1,0 +1,46 @@
+'Aperanton.ConditionalMomentOfTheSoftBlockKernelOnAClassOfSquares4D.deficit_plaquette_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalMomentOfTheSoftBlockKernelOnAClassOfSquares4D.relDeficit_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalMomentOfTheSoftBlockKernelOnAClassOfSquares4D.plaqVal_deficit_le_of_relDeficit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalMomentOfTheSoftBlockKernelOnAClassOfSquares4D.sum_class_links_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalMomentOfTheSoftBlockKernelOnAClassOfSquares4D.classDeficit_le_of_relDeficit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalMomentOfTheSoftBlockKernelOnAClassOfSquares4D.integral_softLinkKer_mul_exp_deficit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalMomentOfTheSoftBlockKernelOnAClassOfSquares4D.linkMoment_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalMomentOfTheSoftBlockKernelOnAClassOfSquares4D.one_le_linkMoment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalMomentOfTheSoftBlockKernelOnAClassOfSquares4D.integral_softBlockKer_mul_exp_relDeficit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalMomentOfTheSoftBlockKernelOnAClassOfSquares4D.integral_softBlockKer_mul_exp_classDeficit_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalMomentOfTheSoftBlockKernelOnAClassOfSquares4D.coarse_class_expCut_part' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalMomentOfTheSoftBlockKernelOnAClassOfSquares4D.carrier_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalMomentOfTheSoftBlockKernelOnAClassOfSquares4D.carrier_deficit_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalMomentOfTheSoftBlockKernelOnAClassOfSquares4D.carrier_integral_softBlockKer_mul_exp_classDeficit_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalMomentOfTheSoftBlockKernelOnAClassOfSquares4D.carrier_coarse_class_expCut_part' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

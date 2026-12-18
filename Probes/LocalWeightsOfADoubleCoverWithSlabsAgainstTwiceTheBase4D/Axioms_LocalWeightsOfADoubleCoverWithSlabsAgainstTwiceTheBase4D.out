@@ -1,0 +1,23 @@
+'Aperanton.LocalWeightsOfADoubleCoverWithSlabsAgainstTwiceTheBase4D.integral_comp_first_copy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalWeightsOfADoubleCoverWithSlabsAgainstTwiceTheBase4D.near_proj' depends on axioms: [propext, Quot.sound]
+'Aperanton.LocalWeightsOfADoubleCoverWithSlabsAgainstTwiceTheBase4D.tau_tau' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalWeightsOfADoubleCoverWithSlabsAgainstTwiceTheBase4D.not_near_of_window_of_tau' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalWeightsOfADoubleCoverWithSlabsAgainstTwiceTheBase4D.mem_wrapSets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalWeightsOfADoubleCoverWithSlabsAgainstTwiceTheBase4D.setZ_of_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalWeightsOfADoubleCoverWithSlabsAgainstTwiceTheBase4D.log_integral_cover_sub_two_mul_log_integral_base_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalWeightsOfADoubleCoverWithSlabsAgainstTwiceTheBase4D.abs_log_integral_cover_sub_two_mul_log_integral_base_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

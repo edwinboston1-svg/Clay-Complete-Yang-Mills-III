@@ -1,0 +1,153 @@
+'Aperanton.ParamagneticAndQuarticSplitOfTheSlopeAndDivergenceOfInvariantGradients4D.unitaryGroup_mul_conjTranspose_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticAndQuarticSplitOfTheSlopeAndDivergenceOfInvariantGradients4D.unitaryGroup_conjTranspose_mul_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticAndQuarticSplitOfTheSlopeAndDivergenceOfInvariantGradients4D.frobInnerC_one_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticAndQuarticSplitOfTheSlopeAndDivergenceOfInvariantGradients4D.trace_one_re' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticAndQuarticSplitOfTheSlopeAndDivergenceOfInvariantGradients4D.trace_conjTranspose_re' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticAndQuarticSplitOfTheSlopeAndDivergenceOfInvariantGradients4D.frobInnerC_zero_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticAndQuarticSplitOfTheSlopeAndDivergenceOfInvariantGradients4D.skew_sub_of_skew' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticAndQuarticSplitOfTheSlopeAndDivergenceOfInvariantGradients4D.skew_conj_of_skew' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticAndQuarticSplitOfTheSlopeAndDivergenceOfInvariantGradients4D.skew_conj_inv_of_skew' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticAndQuarticSplitOfTheSlopeAndDivergenceOfInvariantGradients4D.frobInnerC_conj_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticAndQuarticSplitOfTheSlopeAndDivergenceOfInvariantGradients4D.deficit_eq_half_sin_add_half_cos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticAndQuarticSplitOfTheSlopeAndDivergenceOfInvariantGradients4D.frobNormSqC_projLie_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticAndQuarticSplitOfTheSlopeAndDivergenceOfInvariantGradients4D.su2_one_sub_cosPart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticAndQuarticSplitOfTheSlopeAndDivergenceOfInvariantGradients4D.su2_frobNormSqC_one_sub_cosPart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticAndQuarticSplitOfTheSlopeAndDivergenceOfInvariantGradients4D.trace_unitarySinPart_of_det_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticAndQuarticSplitOfTheSlopeAndDivergenceOfInvariantGradients4D.eq_zero_of_skew_traceless_of_coords' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticAndQuarticSplitOfTheSlopeAndDivergenceOfInvariantGradients4D.su2Coords_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticAndQuarticSplitOfTheSlopeAndDivergenceOfInvariantGradients4D.eq_zero_of_skew_traceless_of_su2Coords' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticAndQuarticSplitOfTheSlopeAndDivergenceOfInvariantGradients4D.quartRem_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticAndQuarticSplitOfTheSlopeAndDivergenceOfInvariantGradients4D.wilsonPlaq_eq_dim_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticAndQuarticSplitOfTheSlopeAndDivergenceOfInvariantGradients4D.plaqSum_eq_dim_sub_para_sub_quart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticAndQuarticSplitOfTheSlopeAndDivergenceOfInvariantGradients4D.paraEnergy_eq_hessPara' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticAndQuarticSplitOfTheSlopeAndDivergenceOfInvariantGradients4D.deficit_eq_hessPara_add_quartRem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticAndQuarticSplitOfTheSlopeAndDivergenceOfInvariantGradients4D.projLie_carrierFrame_of_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticAndQuarticSplitOfTheSlopeAndDivergenceOfInvariantGradients4D.mem_lieAlg_of_skew_traceless' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticAndQuarticSplitOfTheSlopeAndDivergenceOfInvariantGradients4D.plaqSin_mem_lieAlg_of_det_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticAndQuarticSplitOfTheSlopeAndDivergenceOfInvariantGradients4D.quartRem_eq_quarter_sum_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticAndQuarticSplitOfTheSlopeAndDivergenceOfInvariantGradients4D.paraEnergy_of_det_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticAndQuarticSplitOfTheSlopeAndDivergenceOfInvariantGradients4D.continuous_frobInnerC' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticAndQuarticSplitOfTheSlopeAndDivergenceOfInvariantGradients4D.continuous_projLie' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticAndQuarticSplitOfTheSlopeAndDivergenceOfInvariantGradients4D.continuous_repMatrix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticAndQuarticSplitOfTheSlopeAndDivergenceOfInvariantGradients4D.continuous_plaqSin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticAndQuarticSplitOfTheSlopeAndDivergenceOfInvariantGradients4D.continuous_plaqCosDefect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticAndQuarticSplitOfTheSlopeAndDivergenceOfInvariantGradients4D.continuous_paraEnergy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticAndQuarticSplitOfTheSlopeAndDivergenceOfInvariantGradients4D.continuous_quartRem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticAndQuarticSplitOfTheSlopeAndDivergenceOfInvariantGradients4D.card_plaquette4D_boxFull_eq_two_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticAndQuarticSplitOfTheSlopeAndDivergenceOfInvariantGradients4D.ymExpect4D_plaqSum_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticAndQuarticSplitOfTheSlopeAndDivergenceOfInvariantGradients4D.defectSlope_eq_paraSlope_add_quartSlope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticAndQuarticSplitOfTheSlopeAndDivergenceOfInvariantGradients4D.paraSlope_eq_hessPara' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticAndQuarticSplitOfTheSlopeAndDivergenceOfInvariantGradients4D.vorticityShift_eq_paraSlope_add_quartSlope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticAndQuarticSplitOfTheSlopeAndDivergenceOfInvariantGradients4D.defectSlope_of_det_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticAndQuarticSplitOfTheSlopeAndDivergenceOfInvariantGradients4D.su2_defectSlope_eq_para_add_quartic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticAndQuarticSplitOfTheSlopeAndDivergenceOfInvariantGradients4D.gaugeDirection_skew' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticAndQuarticSplitOfTheSlopeAndDivergenceOfInvariantGradients4D.shiftSite4D_ne_self' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ParamagneticAndQuarticSplitOfTheSlopeAndDivergenceOfInvariantGradients4D.gaugeTransform4D_siteGauge_expUnitary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticAndQuarticSplitOfTheSlopeAndDivergenceOfInvariantGradients4D.incomingField_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticAndQuarticSplitOfTheSlopeAndDivergenceOfInvariantGradients4D.sum_frobInnerC_gaugeDirection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticAndQuarticSplitOfTheSlopeAndDivergenceOfInvariantGradients4D.frobInnerC_covDiv_eq_zero_of_gaugeInvariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticAndQuarticSplitOfTheSlopeAndDivergenceOfInvariantGradients4D.covDiv_skew' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticAndQuarticSplitOfTheSlopeAndDivergenceOfInvariantGradients4D.covGaugeFixForm_eq_zero_of_gaugeInvariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ParamagneticAndQuarticSplitOfTheSlopeAndDivergenceOfInvariantGradients4D.totalCurlForm_eq_bochner_add_weitzenbock_of_gaugeInvariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

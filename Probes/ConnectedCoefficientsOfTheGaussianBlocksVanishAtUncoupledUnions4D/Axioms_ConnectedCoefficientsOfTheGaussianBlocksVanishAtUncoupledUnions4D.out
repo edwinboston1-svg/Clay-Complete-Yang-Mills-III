@@ -1,0 +1,10 @@
+'Aperanton.ConnectedCoefficientsOfTheGaussianBlocksVanishAtUncoupledUnions4D.partFn_union_of_uncoupled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConnectedCoefficientsOfTheGaussianBlocksVanishAtUncoupledUnions4D.partRatio_union_of_uncoupled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConnectedCoefficientsOfTheGaussianBlocksVanishAtUncoupledUnions4D.conn_partRatio_eq_zero_of_uncoupled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

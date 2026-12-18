@@ -1,0 +1,22 @@
+'Aperanton.StepOfTheComparisonFromRelativeBoundsOfTheTwoCoarseWeightsAndTwoMeans4D.integral_mul_le_of_le_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepOfTheComparisonFromRelativeBoundsOfTheTwoCoarseWeightsAndTwoMeans4D.sub_le_integral_mul_of_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepOfTheComparisonFromRelativeBoundsOfTheTwoCoarseWeightsAndTwoMeans4D.comparison_step_le_of_relative_bounds_of_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepOfTheComparisonFromRelativeBoundsOfTheTwoCoarseWeightsAndTwoMeans4D.comparison_step_le_of_relative_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepOfTheComparisonFromRelativeBoundsOfTheTwoCoarseWeightsAndTwoMeans4D.comparison_step_le_of_relative_bounds_of_bounded_energies' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepOfTheComparisonFromRelativeBoundsOfTheTwoCoarseWeightsAndTwoMeans4D.comparison_step_le_of_one_bulk_constant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepOfTheComparisonFromRelativeBoundsOfTheTwoCoarseWeightsAndTwoMeans4D.comparison_step_le_of_relative_bounds_of_decoration' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

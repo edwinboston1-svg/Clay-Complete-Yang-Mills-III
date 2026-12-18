@@ -1,0 +1,9 @@
+'Aperanton.ExceptionalCompactLieGroups4D.f4Rep26_spin9Gen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExceptionalCompactLieGroups4D.exists_f4CompactGroup_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExceptionalCompactLieGroups4D.f4Rep26_map_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExceptionalCompactLieGroups4D.det_exp_eq_one_of_trace_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

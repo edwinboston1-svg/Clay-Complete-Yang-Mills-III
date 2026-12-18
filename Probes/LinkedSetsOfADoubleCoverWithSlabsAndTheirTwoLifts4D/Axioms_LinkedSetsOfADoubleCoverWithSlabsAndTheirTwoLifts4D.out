@@ -1,0 +1,76 @@
+'Aperanton.LinkedSetsOfADoubleCoverWithSlabsAndTheirTwoLifts4D.int_eq_of_intCast_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinkedSetsOfADoubleCoverWithSlabsAndTheirTwoLifts4D.intCast_self_eq_zero' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.LinkedSetsOfADoubleCoverWithSlabsAndTheirTwoLifts4D.natCast_add_natCast_eq_zero' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.LinkedSetsOfADoubleCoverWithSlabsAndTheirTwoLifts4D.natCast_ne_zero_of_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinkedSetsOfADoubleCoverWithSlabsAndTheirTwoLifts4D.InWin.inDom' depends on axioms: [propext, Quot.sound]
+'Aperanton.LinkedSetsOfADoubleCoverWithSlabsAndTheirTwoLifts4D.InDom.not_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinkedSetsOfADoubleCoverWithSlabsAndTheirTwoLifts4D.exists_offset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinkedSetsOfADoubleCoverWithSlabsAndTheirTwoLifts4D.inDom_add_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinkedSetsOfADoubleCoverWithSlabsAndTheirTwoLifts4D.SlabCover.eq_of_inDom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinkedSetsOfADoubleCoverWithSlabsAndTheirTwoLifts4D.Near.symm' depends on axioms: [propext, Quot.sound]
+'Aperanton.LinkedSetsOfADoubleCoverWithSlabsAndTheirTwoLifts4D.SlabCover.offset_sub_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinkedSetsOfADoubleCoverWithSlabsAndTheirTwoLifts4D.SlabCover.exists_lift_inWin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinkedSetsOfADoubleCoverWithSlabsAndTheirTwoLifts4D.mem_windowSets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinkedSetsOfADoubleCoverWithSlabsAndTheirTwoLifts4D.mem_liftIn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinkedSetsOfADoubleCoverWithSlabsAndTheirTwoLifts4D.liftIn_mem_windowSets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinkedSetsOfADoubleCoverWithSlabsAndTheirTwoLifts4D.SlabCover.image_liftIn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinkedSetsOfADoubleCoverWithSlabsAndTheirTwoLifts4D.SlabCover.image_tau_mem_windowSets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinkedSetsOfADoubleCoverWithSlabsAndTheirTwoLifts4D.SlabCover.image_image_tau' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinkedSetsOfADoubleCoverWithSlabsAndTheirTwoLifts4D.SlabCover.liftIn_ne_image_tau' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinkedSetsOfADoubleCoverWithSlabsAndTheirTwoLifts4D.SlabCover.eq_liftIn_or_eq_image_tau' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinkedSetsOfADoubleCoverWithSlabsAndTheirTwoLifts4D.SlabCover.card_filter_image_eq_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinkedSetsOfADoubleCoverWithSlabsAndTheirTwoLifts4D.card_ge_of_meets_every_slab' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinkedSetsOfADoubleCoverWithSlabsAndTheirTwoLifts4D.SlabCover.filter_image_eq_empty_of_meets_every_slab' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinkedSetsOfADoubleCoverWithSlabsAndTheirTwoLifts4D.SlabCover.card_filter_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinkedSetsOfADoubleCoverWithSlabsAndTheirTwoLifts4D.mem_windowSets_of_linked' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinkedSetsOfADoubleCoverWithSlabsAndTheirTwoLifts4D.card_ge_of_linked_of_notMem_windowSets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinkedSetsOfADoubleCoverWithSlabsAndTheirTwoLifts4D.exists_copyEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

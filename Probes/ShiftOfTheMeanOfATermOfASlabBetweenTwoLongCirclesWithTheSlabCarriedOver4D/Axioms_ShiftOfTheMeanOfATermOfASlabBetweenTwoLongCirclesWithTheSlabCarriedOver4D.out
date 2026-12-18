@@ -1,0 +1,97 @@
+'Aperanton.ShiftOfTheMeanOfATermOfASlabBetweenTwoLongCirclesWithTheSlabCarriedOver4D.timeMap' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ShiftOfTheMeanOfATermOfASlabBetweenTwoLongCirclesWithTheSlabCarriedOver4D.timeMap_add_natCast' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ShiftOfTheMeanOfATermOfASlabBetweenTwoLongCirclesWithTheSlabCarriedOver4D.timeMap_self' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ShiftOfTheMeanOfATermOfASlabBetweenTwoLongCirclesWithTheSlabCarriedOver4D.inSeg_timeMap' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ShiftOfTheMeanOfATermOfASlabBetweenTwoLongCirclesWithTheSlabCarriedOver4D.inSeg_succ_timeMap' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ShiftOfTheMeanOfATermOfASlabBetweenTwoLongCirclesWithTheSlabCarriedOver4D.timeMap_timeMap' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ShiftOfTheMeanOfATermOfASlabBetweenTwoLongCirclesWithTheSlabCarriedOver4D.siteMap' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ShiftOfTheMeanOfATermOfASlabBetweenTwoLongCirclesWithTheSlabCarriedOver4D.siteMap_cons' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ShiftOfTheMeanOfATermOfASlabBetweenTwoLongCirclesWithTheSlabCarriedOver4D.siteMap_siteMap' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ShiftOfTheMeanOfATermOfASlabBetweenTwoLongCirclesWithTheSlabCarriedOver4D.siteMap_shift_succ' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ShiftOfTheMeanOfATermOfASlabBetweenTwoLongCirclesWithTheSlabCarriedOver4D.siteMap_shift_zero' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ShiftOfTheMeanOfATermOfASlabBetweenTwoLongCirclesWithTheSlabCarriedOver4D.linkMap' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ShiftOfTheMeanOfATermOfASlabBetweenTwoLongCirclesWithTheSlabCarriedOver4D.plaqMap' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ShiftOfTheMeanOfATermOfASlabBetweenTwoLongCirclesWithTheSlabCarriedOver4D.pullConfig' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ShiftOfTheMeanOfATermOfASlabBetweenTwoLongCirclesWithTheSlabCarriedOver4D.pullConfig_apply' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ShiftOfTheMeanOfATermOfASlabBetweenTwoLongCirclesWithTheSlabCarriedOver4D.continuous_pullConfig' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftOfTheMeanOfATermOfASlabBetweenTwoLongCirclesWithTheSlabCarriedOver4D.slabInterior_linkMap' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ShiftOfTheMeanOfATermOfASlabBetweenTwoLongCirclesWithTheSlabCarriedOver4D.slabClosed_linkMap' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ShiftOfTheMeanOfATermOfASlabBetweenTwoLongCirclesWithTheSlabCarriedOver4D.slabClosed_of_slabInterior' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ShiftOfTheMeanOfATermOfASlabBetweenTwoLongCirclesWithTheSlabCarriedOver4D.inSeg_time_of_slabClosed' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ShiftOfTheMeanOfATermOfASlabBetweenTwoLongCirclesWithTheSlabCarriedOver4D.linkMap_linkMap' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ShiftOfTheMeanOfATermOfASlabBetweenTwoLongCirclesWithTheSlabCarriedOver4D.slabInterior_linkMap_iff' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ShiftOfTheMeanOfATermOfASlabBetweenTwoLongCirclesWithTheSlabCarriedOver4D.plaqMap_inl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftOfTheMeanOfATermOfASlabBetweenTwoLongCirclesWithTheSlabCarriedOver4D.plaqMap_inr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftOfTheMeanOfATermOfASlabBetweenTwoLongCirclesWithTheSlabCarriedOver4D.plaqReads_cases' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftOfTheMeanOfATermOfASlabBetweenTwoLongCirclesWithTheSlabCarriedOver4D.plaqReads_plaqMap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftOfTheMeanOfATermOfASlabBetweenTwoLongCirclesWithTheSlabCarriedOver4D.plaqMap_plaqMap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftOfTheMeanOfATermOfASlabBetweenTwoLongCirclesWithTheSlabCarriedOver4D.holonomy_plaqMap_inl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftOfTheMeanOfATermOfASlabBetweenTwoLongCirclesWithTheSlabCarriedOver4D.holonomy_plaqMap_inr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftOfTheMeanOfATermOfASlabBetweenTwoLongCirclesWithTheSlabCarriedOver4D.holonomy_plaqMap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftOfTheMeanOfATermOfASlabBetweenTwoLongCirclesWithTheSlabCarriedOver4D.interiorEquiv' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ShiftOfTheMeanOfATermOfASlabBetweenTwoLongCirclesWithTheSlabCarriedOver4D.siteMap_shift_of_slabClosed' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ShiftOfTheMeanOfATermOfASlabBetweenTwoLongCirclesWithTheSlabCarriedOver4D.pullConfig_gaugeTransform4D' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ShiftOfTheMeanOfATermOfASlabBetweenTwoLongCirclesWithTheSlabCarriedOver4D.carried_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftOfTheMeanOfATermOfASlabBetweenTwoLongCirclesWithTheSlabCarriedOver4D.carried_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftOfTheMeanOfATermOfASlabBetweenTwoLongCirclesWithTheSlabCarriedOver4D.pullConfig_patchLinks_twoSliceConfig' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftOfTheMeanOfATermOfASlabBetweenTwoLongCirclesWithTheSlabCarriedOver4D.slabTwoSliceFn_pullConfig' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftOfTheMeanOfATermOfASlabBetweenTwoLongCirclesWithTheSlabCarriedOver4D.wilson_slabTerm_mean_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftOfTheMeanOfATermOfASlabBetweenTwoLongCirclesWithTheSlabCarriedOver4D.box_slabTerm_mean_shift_of_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftOfTheMeanOfATermOfASlabBetweenTwoLongCirclesWithTheSlabCarriedOver4D.box_slabTerm_family_mean_shift_of_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,25 @@
+'Aperanton.MayerWeightsOfLocalWeightsInMeanPowersAndTheTailsOfTheirConnectedCoefficients4D.abs_activity_mayerWt_le_of_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MayerWeightsOfLocalWeightsInMeanPowersAndTheTailsOfTheirConnectedCoefficients4D.sum_abs_activity_mayerWt_le_of_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MayerWeightsOfLocalWeightsInMeanPowersAndTheTailsOfTheirConnectedCoefficients4D.sum_abs_conn_setZ_card_ge_le_of_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MayerWeightsOfLocalWeightsInMeanPowersAndTheTailsOfTheirConnectedCoefficients4D.meanPow_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MayerWeightsOfLocalWeightsInMeanPowersAndTheTailsOfTheirConnectedCoefficients4D.integrable_abs_sub_one_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MayerWeightsOfLocalWeightsInMeanPowersAndTheTailsOfTheirConnectedCoefficients4D.abs_mayerWt_le_prod_meanPow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MayerWeightsOfLocalWeightsInMeanPowersAndTheTailsOfTheirConnectedCoefficients4D.sum_abs_conn_setZ_card_ge_le_of_meanPow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MayerWeightsOfLocalWeightsInMeanPowersAndTheTailsOfTheirConnectedCoefficients4D.abs_log_integral_cover_sub_two_mul_log_integral_base_le_of_meanPow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

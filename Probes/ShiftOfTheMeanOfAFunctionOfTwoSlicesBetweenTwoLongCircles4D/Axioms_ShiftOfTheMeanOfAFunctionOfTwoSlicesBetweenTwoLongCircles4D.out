@@ -1,0 +1,76 @@
+'Aperanton.ShiftOfTheMeanOfAFunctionOfTwoSlicesBetweenTwoLongCircles4D.abs_div_sub_div_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftOfTheMeanOfAFunctionOfTwoSlicesBetweenTwoLongCircles4D.q0_4d_le_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftOfTheMeanOfAFunctionOfTwoSlicesBetweenTwoLongCircles4D.sum_diag_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftOfTheMeanOfAFunctionOfTwoSlicesBetweenTwoLongCircles4D.abs_excited_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftOfTheMeanOfAFunctionOfTwoSlicesBetweenTwoLongCircles4D.abs_frame_mean_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftOfTheMeanOfAFunctionOfTwoSlicesBetweenTwoLongCircles4D.mean_shift_of_frame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftOfTheMeanOfAFunctionOfTwoSlicesBetweenTwoLongCircles4D.mean_shift_block' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftOfTheMeanOfAFunctionOfTwoSlicesBetweenTwoLongCircles4D.pairAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftOfTheMeanOfAFunctionOfTwoSlicesBetweenTwoLongCircles4D.continuous_pairAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftOfTheMeanOfAFunctionOfTwoSlicesBetweenTwoLongCircles4D.abs_pairAt_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftOfTheMeanOfAFunctionOfTwoSlicesBetweenTwoLongCircles4D.abs_pairAt_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftOfTheMeanOfAFunctionOfTwoSlicesBetweenTwoLongCircles4D.slabFn_meanList_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftOfTheMeanOfAFunctionOfTwoSlicesBetweenTwoLongCircles4D.pairAt_tensorSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftOfTheMeanOfAFunctionOfTwoSlicesBetweenTwoLongCircles4D.integral_poly_pairAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftOfTheMeanOfAFunctionOfTwoSlicesBetweenTwoLongCircles4D.polyExpect_pairAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftOfTheMeanOfAFunctionOfTwoSlicesBetweenTwoLongCircles4D.poly_twoSlice_mean_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftOfTheMeanOfAFunctionOfTwoSlicesBetweenTwoLongCircles4D.wilson_twoSlice_mean_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftOfTheMeanOfAFunctionOfTwoSlicesBetweenTwoLongCircles4D.wilson_twoSliceFn_mean_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftOfTheMeanOfAFunctionOfTwoSlicesBetweenTwoLongCircles4D.wilson_sliceFn_mean_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftOfTheMeanOfAFunctionOfTwoSlicesBetweenTwoLongCircles4D.quarterBox_twoSliceFn_mean_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftOfTheMeanOfAFunctionOfTwoSlicesBetweenTwoLongCircles4D.box_twoSliceFn_mean_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftOfTheMeanOfAFunctionOfTwoSlicesBetweenTwoLongCircles4D.box_twoSliceFn_mean_shift_of_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftOfTheMeanOfAFunctionOfTwoSlicesBetweenTwoLongCircles4D.wilson_twoSliceFn_family_mean_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftOfTheMeanOfAFunctionOfTwoSlicesBetweenTwoLongCircles4D.ymExpect4D_slab_eq_pairAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftOfTheMeanOfAFunctionOfTwoSlicesBetweenTwoLongCircles4D.wilson_slab_term_mean_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

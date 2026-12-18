@@ -1,0 +1,70 @@
+'Aperanton.ConnectedCoefficientsOfTheLogarithmOfARecursionWithAPinnedSum4D.PinnedRec.pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConnectedCoefficientsOfTheLogarithmOfARecursionWithAPinnedSum4D.PinnedRec.lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConnectedCoefficientsOfTheLogarithmOfARecursionWithAPinnedSum4D.PinnedRec.upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConnectedCoefficientsOfTheLogarithmOfARecursionWithAPinnedSum4D.PinnedRec.ratio_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConnectedCoefficientsOfTheLogarithmOfARecursionWithAPinnedSum4D.union_singleton_eq_insert' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConnectedCoefficientsOfTheLogarithmOfARecursionWithAPinnedSum4D.quotFn_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConnectedCoefficientsOfTheLogarithmOfARecursionWithAPinnedSum4D.quotFn_singleton' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConnectedCoefficientsOfTheLogarithmOfARecursionWithAPinnedSum4D.quotFn_insert' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConnectedCoefficientsOfTheLogarithmOfARecursionWithAPinnedSum4D.PinnedRec.ratioFn_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConnectedCoefficientsOfTheLogarithmOfARecursionWithAPinnedSum4D.dom_ratio_sub_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConnectedCoefficientsOfTheLogarithmOfARecursionWithAPinnedSum4D.dom_single_of_dom_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConnectedCoefficientsOfTheLogarithmOfARecursionWithAPinnedSum4D.dom_quotFn_of_single' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConnectedCoefficientsOfTheLogarithmOfARecursionWithAPinnedSum4D.dom_single' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConnectedCoefficientsOfTheLogarithmOfARecursionWithAPinnedSum4D.dom_log_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConnectedCoefficientsOfTheLogarithmOfARecursionWithAPinnedSum4D.sum_conn_powerset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConnectedCoefficientsOfTheLogarithmOfARecursionWithAPinnedSum4D.sum_conn_filter_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConnectedCoefficientsOfTheLogarithmOfARecursionWithAPinnedSum4D.conn_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConnectedCoefficientsOfTheLogarithmOfARecursionWithAPinnedSum4D.conn_eq_zero_of_mul_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConnectedCoefficientsOfTheLogarithmOfARecursionWithAPinnedSum4D.ind_mul_log_ratioFn_univ_erase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConnectedCoefficientsOfTheLogarithmOfARecursionWithAPinnedSum4D.mob_log_sub_log_erase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConnectedCoefficientsOfTheLogarithmOfARecursionWithAPinnedSum4D.abs_conn_mul_pow_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConnectedCoefficientsOfTheLogarithmOfARecursionWithAPinnedSum4D.neg_conn_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConnectedCoefficientsOfTheLogarithmOfARecursionWithAPinnedSum4D.sum_abs_conn_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

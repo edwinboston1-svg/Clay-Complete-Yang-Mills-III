@@ -1,0 +1,89 @@
+'Aperanton.HilbertSchmidtSlopeAndTwoPointWeld4D.sq_div_le_div' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HilbertSchmidtSlopeAndTwoPointWeld4D.purity_factor_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HilbertSchmidtSlopeAndTwoPointWeld4D.exp_one_div_seventyFive_sub_one_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HilbertSchmidtSlopeAndTwoPointWeld4D.slope_sq_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HilbertSchmidtSlopeAndTwoPointWeld4D.slope_le_of_cov_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HilbertSchmidtSlopeAndTwoPointWeld4D.frobenius_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HilbertSchmidtSlopeAndTwoPointWeld4D.trace_pow_six_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HilbertSchmidtSlopeAndTwoPointWeld4D.meanK_eq_block' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HilbertSchmidtSlopeAndTwoPointWeld4D.pairK_eq_block' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HilbertSchmidtSlopeAndTwoPointWeld4D.poly_reflected_cov_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HilbertSchmidtSlopeAndTwoPointWeld4D.wilson_reflected_cov_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HilbertSchmidtSlopeAndTwoPointWeld4D.wilsonPartition4D_three_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HilbertSchmidtSlopeAndTwoPointWeld4D.purity_factor_le_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HilbertSchmidtSlopeAndTwoPointWeld4D.stepAt' depends on axioms: [propext]
+'Aperanton.HilbertSchmidtSlopeAndTwoPointWeld4D.stepAt_length' depends on axioms: [propext, Quot.sound]
+'Aperanton.HilbertSchmidtSlopeAndTwoPointWeld4D.getD_replicate_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HilbertSchmidtSlopeAndTwoPointWeld4D.getD_stepAt_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HilbertSchmidtSlopeAndTwoPointWeld4D.getD_stepAt_of_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HilbertSchmidtSlopeAndTwoPointWeld4D.oneStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.HilbertSchmidtSlopeAndTwoPointWeld4D.layerPlaq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.HilbertSchmidtSlopeAndTwoPointWeld4D.layerSlab' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.HilbertSchmidtSlopeAndTwoPointWeld4D.layerSlab_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HilbertSchmidtSlopeAndTwoPointWeld4D.meanWord_layerSlab' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HilbertSchmidtSlopeAndTwoPointWeld4D.wordIdx_stepAt_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HilbertSchmidtSlopeAndTwoPointWeld4D.wordIdx_stepAt_of_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HilbertSchmidtSlopeAndTwoPointWeld4D.plaqMono_stepAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HilbertSchmidtSlopeAndTwoPointWeld4D.stepAt_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.HilbertSchmidtSlopeAndTwoPointWeld4D.stepAt_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.HilbertSchmidtSlopeAndTwoPointWeld4D.expect_stepAt_time' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HilbertSchmidtSlopeAndTwoPointWeld4D.continuous_plaqVar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HilbertSchmidtSlopeAndTwoPointWeld4D.sum_plaquette_eq_sum_layer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HilbertSchmidtSlopeAndTwoPointWeld4D.mul_expect_plaqSum_eq_layer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HilbertSchmidtSlopeAndTwoPointWeld4D.sq_mul_defectSlope_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HilbertSchmidtSlopeAndTwoPointWeld4D.unboundedCold_of_layer_reflected_covariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

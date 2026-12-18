@@ -1,0 +1,64 @@
+'Aperanton.StepAlongTheTiltFromTheCoarseWeightReadOnTheFineBoxToTheFineWeight4D.pathBlockConf_apply' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.StepAlongTheTiltFromTheCoarseWeightReadOnTheFineBoxToTheFineWeight4D.pathFirst_injective' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.StepAlongTheTiltFromTheCoarseWeightReadOnTheFineBoxToTheFineWeight4D.pathSecond_ne_pathFirst' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.StepAlongTheTiltFromTheCoarseWeightReadOnTheFineBoxToTheFineWeight4D.liftField_pathFirst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepAlongTheTiltFromTheCoarseWeightReadOnTheFineBoxToTheFineWeight4D.liftField_pathSecond' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepAlongTheTiltFromTheCoarseWeightReadOnTheFineBoxToTheFineWeight4D.pathBlockConf_liftField_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepAlongTheTiltFromTheCoarseWeightReadOnTheFineBoxToTheFineWeight4D.coarseRead_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepAlongTheTiltFromTheCoarseWeightReadOnTheFineBoxToTheFineWeight4D.exp_readEnergy_mul_coarseRead' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepAlongTheTiltFromTheCoarseWeightReadOnTheFineBoxToTheFineWeight4D.exp_tilt_readEnergy_mul_coarseRead' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepAlongTheTiltFromTheCoarseWeightReadOnTheFineBoxToTheFineWeight4D.continuous_coarseRead' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepAlongTheTiltFromTheCoarseWeightReadOnTheFineBoxToTheFineWeight4D.continuous_readEnergy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepAlongTheTiltFromTheCoarseWeightReadOnTheFineBoxToTheFineWeight4D.map_pathBlockConf_linkHaar4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepAlongTheTiltFromTheCoarseWeightReadOnTheFineBoxToTheFineWeight4D.integral_comp_pathBlockConf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepAlongTheTiltFromTheCoarseWeightReadOnTheFineBoxToTheFineWeight4D.integral_coarseRead' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepAlongTheTiltFromTheCoarseWeightReadOnTheFineBoxToTheFineWeight4D.integral_exp_readEnergy_mul_coarseRead' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepAlongTheTiltFromTheCoarseWeightReadOnTheFineBoxToTheFineWeight4D.hasDerivAt_readDefect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepAlongTheTiltFromTheCoarseWeightReadOnTheFineBoxToTheFineWeight4D.readDefect_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepAlongTheTiltFromTheCoarseWeightReadOnTheFineBoxToTheFineWeight4D.readDefect_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepAlongTheTiltFromTheCoarseWeightReadOnTheFineBoxToTheFineWeight4D.one_sub_exp_neg_swapDefect4D_le_mul_exp_of_readShift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepAlongTheTiltFromTheCoarseWeightReadOnTheFineBoxToTheFineWeight4D.one_sub_exp_neg_swapDefect4D_le_rpow_of_readShift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepAlongTheTiltFromTheCoarseWeightReadOnTheFineBoxToTheFineWeight4D.swapDefect4D_le_of_readShift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepAlongTheTiltFromTheCoarseWeightReadOnTheFineBoxToTheFineWeight4D.simple_gap_along_lastCold_and_tendsto_of_readShift_where_cold_at_a_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

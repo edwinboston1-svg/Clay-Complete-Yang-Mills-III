@@ -49,6 +49,15 @@
     `tempered_lt_lines5`, `tempered_lt_planes5`: for `q > 0`, `q ≠ 1` the degrees are above the
     bounds.  `lines5_one`, `planes5_one`: at `q = 1` they are equal to them (`5` and `10`).
     `tree_degree_sub`: for `q ≥ 0`, `q + 1 - 2 √q = (√q - 1)²` (rank one).
+    The third and the fourth operators (page `DOCS/III-HEXAPYLON-THE-SIX-GATES-PREREGISTRATION.md`,
+    G4-a, G4-b): `heckeThree q z = q³ e₃(z)`, `heckeFour q z = q² e₄(z)`; `norm_heckeThree_le`,
+    `norm_heckeFour_le` (`10 q³`, `5 q²`); `heckeFour_eq_conj`, `heckeThree_eq_conj`: at
+    parameters of modulus one and of product one the fourth value is the conjugate of the first and
+    the third of the second; `heckeThree_trivialParam`, `heckeFour_trivialParam` (`planes5 q`,
+    `lines5 q`).  The Levi of type `(3, 2)`: `leviParam s = (s², 1, s⁻², s, s⁻¹)` at `q = s²`,
+    `leviParam_prod`, `hecke_leviParam` (the four values are `s² lines5 s`, `s³ planes5 s`,
+    `s³ planes5 s`, `s² lines5 s`), `lines5_levi_sub`, `planes5_levi_sub`, `levi_between` (for
+    `s > 0`, `s ≠ 1` the four values are above the four bounds and below the four degrees).
   Part 4.  `fourierS3` is six times the Fourier matrix of the symmetric group on three letters
     (eight labels).  `fourierS3_symm`: it is symmetric.  `fourierS3_sq`: its square is `36` times
     the unit matrix.  `fourierS3_first_row_sq`: the squares of its first row add to `36`.
@@ -435,6 +444,260 @@ theorem planes5_one : planes5 1 = 10 := by unfold planes5; norm_num
 theorem tree_degree_sub {q : ℝ} (hq : 0 ≤ q) : q + 1 - 2 * Real.sqrt q = (Real.sqrt q - 1) ^ 2 := by
   have h := Real.sq_sqrt hq
   nlinarith [h]
+
+/-! ### The third and the fourth coloured operators, and the Levi of type `(3, 2)` -/
+
+/-- The ordered triples `i < j < k` of five indices. -/
+def triples5 : Finset (Fin 5 × Fin 5 × Fin 5) :=
+  Finset.univ.filter fun t ↦ t.1 < t.2.1 ∧ t.2.1 < t.2.2
+
+theorem triples5_card : triples5.card = 10 := by decide
+
+/-- The value of the third coloured operator at the parameters `z`. -/
+noncomputable def heckeThree (q : ℝ) (z : Fin 5 → ℂ) : ℂ :=
+  (q : ℂ) ^ 3 * ∑ t ∈ triples5, z t.1 * z t.2.1 * z t.2.2
+
+/-- The value of the fourth coloured operator at the parameters `z`. -/
+noncomputable def heckeFour (q : ℝ) (z : Fin 5 → ℂ) : ℂ :=
+  (q : ℂ) ^ 2 * ∑ i, ∏ k ∈ Finset.univ.erase i, z k
+
+theorem sum_pairs5 (z : Fin 5 → ℂ) :
+    ∑ p ∈ pairs5, z p.1 * z p.2 =
+      z 0 * z 1 + z 0 * z 2 + z 0 * z 3 + z 0 * z 4 + z 1 * z 2 + z 1 * z 3 + z 1 * z 4 +
+        z 2 * z 3 + z 2 * z 4 + z 3 * z 4 := by
+  have hp : pairs5 = {(0, 1), (0, 2), (0, 3), (0, 4), (1, 2), (1, 3), (1, 4), (2, 3), (2, 4),
+      (3, 4)} := by decide
+  rw [hp]
+  repeat rw [Finset.sum_insert (by decide)]
+  rw [Finset.sum_singleton]
+  ring
+
+theorem sum_triples5 (z : Fin 5 → ℂ) :
+    ∑ t ∈ triples5, z t.1 * z t.2.1 * z t.2.2 =
+      z 0 * z 1 * z 2 + z 0 * z 1 * z 3 + z 0 * z 1 * z 4 + z 0 * z 2 * z 3 + z 0 * z 2 * z 4 +
+        z 0 * z 3 * z 4 + z 1 * z 2 * z 3 + z 1 * z 2 * z 4 + z 1 * z 3 * z 4 +
+        z 2 * z 3 * z 4 := by
+  have ht : triples5 = {(0, 1, 2), (0, 1, 3), (0, 1, 4), (0, 2, 3), (0, 2, 4), (0, 3, 4),
+      (1, 2, 3), (1, 2, 4), (1, 3, 4), (2, 3, 4)} := by decide
+  rw [ht]
+  repeat rw [Finset.sum_insert (by decide)]
+  rw [Finset.sum_singleton]
+  ring
+
+theorem sum_prod_erase5 (z : Fin 5 → ℂ) :
+    ∑ i, ∏ k ∈ Finset.univ.erase i, z k =
+      z 1 * z 2 * z 3 * z 4 + z 0 * z 2 * z 3 * z 4 + z 0 * z 1 * z 3 * z 4 +
+        z 0 * z 1 * z 2 * z 4 + z 0 * z 1 * z 2 * z 3 := by
+  have e0 : Finset.univ.erase (0 : Fin 5) = {1, 2, 3, 4} := by decide
+  have e1 : Finset.univ.erase (1 : Fin 5) = {0, 2, 3, 4} := by decide
+  have e2 : Finset.univ.erase (2 : Fin 5) = {0, 1, 3, 4} := by decide
+  have e3 : Finset.univ.erase (3 : Fin 5) = {0, 1, 2, 4} := by decide
+  have e4 : Finset.univ.erase (4 : Fin 5) = {0, 1, 2, 3} := by decide
+  rw [Fin.sum_univ_five, e0, e1, e2, e3, e4]
+  repeat rw [Finset.prod_insert (by decide)]
+  simp only [Finset.prod_singleton]
+  ring
+
+/-- At parameters of modulus one the third value has norm at most `10 q³`. -/
+theorem norm_heckeThree_le {q : ℝ} (hq : 0 ≤ q) {z : Fin 5 → ℂ} (hz : ∀ i, ‖z i‖ = 1) :
+    ‖heckeThree q z‖ ≤ 10 * q ^ 3 := by
+  unfold heckeThree
+  rw [norm_mul, norm_pow, Complex.norm_real, Real.norm_of_nonneg hq]
+  have h : ‖∑ t ∈ triples5, z t.1 * z t.2.1 * z t.2.2‖ ≤ 10 := by
+    calc ‖∑ t ∈ triples5, z t.1 * z t.2.1 * z t.2.2‖
+        ≤ ∑ t ∈ triples5, ‖z t.1 * z t.2.1 * z t.2.2‖ := norm_sum_le _ _
+      _ = ∑ t ∈ triples5, (1 : ℝ) :=
+          Finset.sum_congr rfl fun t _ ↦ by rw [norm_mul, norm_mul, hz, hz, hz, mul_one, mul_one]
+      _ = 10 := by rw [Finset.sum_const, triples5_card]; norm_num
+  calc q ^ 3 * ‖∑ t ∈ triples5, z t.1 * z t.2.1 * z t.2.2‖ ≤ q ^ 3 * 10 :=
+        mul_le_mul_of_nonneg_left h (pow_nonneg hq 3)
+    _ = 10 * q ^ 3 := by ring
+
+/-- At parameters of modulus one the fourth value has norm at most `5 q²`. -/
+theorem norm_heckeFour_le {q : ℝ} (hq : 0 ≤ q) {z : Fin 5 → ℂ} (hz : ∀ i, ‖z i‖ = 1) :
+    ‖heckeFour q z‖ ≤ 5 * q ^ 2 := by
+  unfold heckeFour
+  rw [norm_mul, norm_pow, Complex.norm_real, Real.norm_of_nonneg hq]
+  have h : ‖∑ i, ∏ k ∈ Finset.univ.erase i, z k‖ ≤ 5 := by
+    calc ‖∑ i, ∏ k ∈ Finset.univ.erase i, z k‖ ≤ ∑ i, ‖∏ k ∈ Finset.univ.erase i, z k‖ :=
+          norm_sum_le _ _
+      _ = ∑ _i : Fin 5, (1 : ℝ) :=
+          Finset.sum_congr rfl fun i _ ↦ by
+            rw [norm_prod]
+            exact Finset.prod_eq_one fun k _ ↦ hz k
+      _ = 5 := by simp
+  calc q ^ 2 * ‖∑ i, ∏ k ∈ Finset.univ.erase i, z k‖ ≤ q ^ 2 * 5 :=
+        mul_le_mul_of_nonneg_left h (pow_nonneg hq 2)
+    _ = 5 * q ^ 2 := by ring
+
+/-- A number of modulus one times its conjugate is one. -/
+theorem mul_conj_of_norm_one {w : ℂ} (hw : ‖w‖ = 1) : w * (starRingEnd ℂ) w = 1 := by
+  rw [Complex.mul_conj, Complex.normSq_eq_norm_sq, hw]
+  norm_num
+
+/-- Among five numbers of product one, the product of three is the conjugate of the product of
+the other two, when these two have modulus one. -/
+theorem three_eq_conj_two {a b c d e : ℂ} (hd : ‖d‖ = 1) (he : ‖e‖ = 1)
+    (hP : a * b * c * d * e = 1) : a * b * c = (starRingEnd ℂ) d * (starRingEnd ℂ) e := by
+  have h3 := mul_conj_of_norm_one hd
+  have h4 := mul_conj_of_norm_one he
+  linear_combination (-(a * b * c) * (e * (starRingEnd ℂ) e)) * h3 + (-(a * b * c)) * h4 +
+    ((starRingEnd ℂ) d * (starRingEnd ℂ) e) * hP
+
+/-- **THE FOURTH OPERATOR IS THE CONJUGATE OF THE FIRST**, at parameters of modulus one and of
+product one. -/
+theorem heckeFour_eq_conj {q : ℝ} {z : Fin 5 → ℂ} (hz : ∀ i, ‖z i‖ = 1) (hP : ∏ i, z i = 1) :
+    heckeFour q z = (starRingEnd ℂ) (heckeOne q z) := by
+  unfold heckeFour heckeOne
+  rw [map_mul, map_pow, Complex.conj_ofReal, map_sum]
+  congr 1
+  refine Finset.sum_congr rfl fun i _ ↦ ?_
+  have h1 : z i * ∏ k ∈ Finset.univ.erase i, z k = 1 := by
+    rw [Finset.mul_prod_erase _ _ (Finset.mem_univ i), hP]
+  have h2 := mul_conj_of_norm_one (hz i)
+  have hzi : z i ≠ 0 := norm_ne_zero_iff.mp (by rw [hz i]; exact one_ne_zero)
+  exact mul_left_cancel₀ hzi (h1.trans h2.symm)
+
+/-- **THE THIRD OPERATOR IS THE CONJUGATE OF THE SECOND**, at parameters of modulus one and of
+product one. -/
+theorem heckeThree_eq_conj {q : ℝ} {z : Fin 5 → ℂ} (hz : ∀ i, ‖z i‖ = 1) (hP : ∏ i, z i = 1) :
+    heckeThree q z = (starRingEnd ℂ) (heckeTwo q z) := by
+  have hP' : z 0 * z 1 * z 2 * z 3 * z 4 = 1 := by rw [← hP, Fin.prod_univ_five]
+  have e012 := three_eq_conj_two (hz 3) (hz 4) (a := z 0) (b := z 1) (c := z 2) hP'
+  have e013 := three_eq_conj_two (hz 2) (hz 4) (a := z 0) (b := z 1) (c := z 3)
+    (by rw [← hP']; ring)
+  have e014 := three_eq_conj_two (hz 2) (hz 3) (a := z 0) (b := z 1) (c := z 4)
+    (by rw [← hP']; ring)
+  have e023 := three_eq_conj_two (hz 1) (hz 4) (a := z 0) (b := z 2) (c := z 3)
+    (by rw [← hP']; ring)
+  have e024 := three_eq_conj_two (hz 1) (hz 3) (a := z 0) (b := z 2) (c := z 4)
+    (by rw [← hP']; ring)
+  have e034 := three_eq_conj_two (hz 1) (hz 2) (a := z 0) (b := z 3) (c := z 4)
+    (by rw [← hP']; ring)
+  have e123 := three_eq_conj_two (hz 0) (hz 4) (a := z 1) (b := z 2) (c := z 3)
+    (by rw [← hP']; ring)
+  have e124 := three_eq_conj_two (hz 0) (hz 3) (a := z 1) (b := z 2) (c := z 4)
+    (by rw [← hP']; ring)
+  have e134 := three_eq_conj_two (hz 0) (hz 2) (a := z 1) (b := z 3) (c := z 4)
+    (by rw [← hP']; ring)
+  have e234 := three_eq_conj_two (hz 0) (hz 1) (a := z 2) (b := z 3) (c := z 4)
+    (by rw [← hP']; ring)
+  unfold heckeThree heckeTwo
+  rw [map_mul, map_pow, Complex.conj_ofReal, sum_triples5, sum_pairs5]
+  simp only [map_add, map_mul]
+  linear_combination ((q : ℂ) ^ 3) *
+    (e012 + e013 + e014 + e023 + e024 + e034 + e123 + e124 + e134 + e234)
+
+/-- At the parameters of the constant function the third value is the number of planes: the
+number of the subspaces of dimension three is the number of those of dimension two. -/
+theorem heckeThree_trivialParam {q : ℝ} (hq : q ≠ 0) :
+    heckeThree q (trivialParam q) = ((planes5 q : ℝ) : ℂ) := by
+  have hq' : (q : ℂ) ≠ 0 := by exact_mod_cast hq
+  obtain ⟨e0, e1, e2, e3, e4⟩ := trivialParam_values q
+  unfold heckeThree planes5
+  rw [sum_triples5, e0, e1, e2, e3, e4]
+  push_cast
+  field_simp
+  ring
+
+/-- At the parameters of the constant function the fourth value is the number of lines: the
+number of the subspaces of dimension four is the number of those of dimension one. -/
+theorem heckeFour_trivialParam {q : ℝ} (hq : q ≠ 0) :
+    heckeFour q (trivialParam q) = ((lines5 q : ℝ) : ℂ) := by
+  have hq' : (q : ℂ) ≠ 0 := by exact_mod_cast hq
+  obtain ⟨e0, e1, e2, e3, e4⟩ := trivialParam_values q
+  unfold heckeFour lines5
+  rw [sum_prod_erase5, e0, e1, e2, e3, e4]
+  push_cast
+  field_simp
+
+/-- The parameters of the trivial representation of the Levi of type `(3, 2)` at `q = s²`:
+`s², 1, s⁻²` on the block of three and `s, s⁻¹` on the block of two. -/
+noncomputable def leviParam (s : ℝ) : Fin 5 → ℂ :=
+  ![(s : ℂ) ^ 2, 1, ((s : ℂ)⁻¹) ^ 2, (s : ℂ), (s : ℂ)⁻¹]
+
+theorem leviParam_values (s : ℝ) :
+    leviParam s 0 = (s : ℂ) ^ 2 ∧ leviParam s 1 = 1 ∧ leviParam s 2 = ((s : ℂ)⁻¹) ^ 2 ∧
+    leviParam s 3 = (s : ℂ) ∧ leviParam s 4 = (s : ℂ)⁻¹ :=
+  ⟨rfl, rfl, rfl, rfl, rfl⟩
+
+/-- The parameters of the Levi have product one. -/
+theorem leviParam_prod {s : ℝ} (hs : s ≠ 0) : ∏ i, leviParam s i = 1 := by
+  have hs' : (s : ℂ) ≠ 0 := by exact_mod_cast hs
+  obtain ⟨e0, e1, e2, e3, e4⟩ := leviParam_values s
+  rw [Fin.prod_univ_five, e0, e1, e2, e3, e4]
+  field_simp
+
+/-- **THE FOUR VALUES AT THE LEVI OF TYPE `(3, 2)`** (the column that was not guessed): at
+`q = s²` they are `s² · lines5 s`, `s³ · planes5 s`, `s³ · planes5 s`, `s² · lines5 s`: the values
+of the constant function at `s`, the square root of `q`. -/
+theorem hecke_leviParam {s : ℝ} (hs : s ≠ 0) :
+    heckeOne (s ^ 2) (leviParam s) = ((s ^ 2 * lines5 s : ℝ) : ℂ) ∧
+    heckeTwo (s ^ 2) (leviParam s) = ((s ^ 3 * planes5 s : ℝ) : ℂ) ∧
+    heckeThree (s ^ 2) (leviParam s) = ((s ^ 3 * planes5 s : ℝ) : ℂ) ∧
+    heckeFour (s ^ 2) (leviParam s) = ((s ^ 2 * lines5 s : ℝ) : ℂ) := by
+  have hs' : (s : ℂ) ≠ 0 := by exact_mod_cast hs
+  obtain ⟨e0, e1, e2, e3, e4⟩ := leviParam_values s
+  refine ⟨?_, ?_, ?_, ?_⟩
+  · unfold heckeOne lines5
+    rw [Fin.sum_univ_five, e0, e1, e2, e3, e4]
+    push_cast
+    field_simp
+    ring
+  · unfold heckeTwo planes5
+    rw [sum_pairs5, e0, e1, e2, e3, e4]
+    push_cast
+    field_simp
+    ring
+  · unfold heckeThree planes5
+    rw [sum_triples5, e0, e1, e2, e3, e4]
+    push_cast
+    field_simp
+    ring
+  · unfold heckeFour lines5
+    rw [sum_prod_erase5, e0, e1, e2, e3, e4]
+    push_cast
+    field_simp
+    ring
+
+theorem lines5_levi_sub (s : ℝ) :
+    lines5 (s ^ 2) - s ^ 2 * lines5 s =
+      (s - 1) ^ 2 * (s ^ 2 + s + 1) * (s ^ 4 + s ^ 3 + s ^ 2 + s + 1) := by
+  unfold lines5
+  ring
+
+theorem planes5_levi_sub (s : ℝ) :
+    planes5 (s ^ 2) - s ^ 3 * planes5 s =
+      (s - 1) ^ 2 * (s ^ 2 + s + 1) * (s ^ 4 + s ^ 3 + s ^ 2 + s + 1) * (s ^ 4 + s ^ 2 + 1) := by
+  unfold planes5
+  ring
+
+/-- **THE LEVI OF TYPE `(3, 2)` BREAKS ALL FOUR BOUNDS AND STAYS BELOW ALL FOUR DEGREES.** For
+`s > 0`, `s ≠ 1` and `q = s²`: its two values are above the bounds `5 q²`, `10 q³` of the
+parameters of modulus one, and below the degrees `lines5 q`, `planes5 q` of the constant
+function. -/
+theorem levi_between {s : ℝ} (hs : 0 < s) (h1 : s ≠ 1) :
+    5 * (s ^ 2) ^ 2 < s ^ 2 * lines5 s ∧ s ^ 2 * lines5 s < lines5 (s ^ 2) ∧
+      10 * (s ^ 2) ^ 3 < s ^ 3 * planes5 s ∧ s ^ 3 * planes5 s < planes5 (s ^ 2) := by
+  have h0 : s - 1 ≠ 0 := sub_ne_zero.mpr h1
+  have h2 : 0 < (s - 1) ^ 2 := by positivity
+  have hl := tempered_lt_lines5 hs h1
+  have hp := tempered_lt_planes5 hs h1
+  have hs2 : 0 < s ^ 2 := by positivity
+  have hs3 : 0 < s ^ 3 := by positivity
+  refine ⟨?_, ?_, ?_, ?_⟩
+  · have := mul_lt_mul_of_pos_left hl hs2
+    nlinarith [this]
+  · have h3 : 0 < (s - 1) ^ 2 * (s ^ 2 + s + 1) * (s ^ 4 + s ^ 3 + s ^ 2 + s + 1) := by
+      positivity
+    have := lines5_levi_sub s
+    linarith
+  · have := mul_lt_mul_of_pos_left hp hs3
+    nlinarith [this]
+  · have h3 : 0 < (s - 1) ^ 2 * (s ^ 2 + s + 1) * (s ^ 4 + s ^ 3 + s ^ 2 + s + 1) *
+        (s ^ 4 + s ^ 2 + 1) := by positivity
+    have := planes5_levi_sub s
+    linarith
 
 end Building
 

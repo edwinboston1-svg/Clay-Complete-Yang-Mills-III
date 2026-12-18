@@ -1,0 +1,151 @@
+'Aperanton.GaussianClusterActivitiesBoundedByTheRowSumsOfTheCouplings4D.bsq_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianClusterActivitiesBoundedByTheRowSumsOfTheCouplings4D.mem_coords_singleton' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianClusterActivitiesBoundedByTheRowSumsOfTheCouplings4D.sq_le_bsq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianClusterActivitiesBoundedByTheRowSumsOfTheCouplings4D.abs_coord_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianClusterActivitiesBoundedByTheRowSumsOfTheCouplings4D.sum_coords_eq_sum_blocks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianClusterActivitiesBoundedByTheRowSumsOfTheCouplings4D.prod_coords_eq_prod_blocks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianClusterActivitiesBoundedByTheRowSumsOfTheCouplings4D.sum_sq_coords' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianClusterActivitiesBoundedByTheRowSumsOfTheCouplings4D.factorBound_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianClusterActivitiesBoundedByTheRowSumsOfTheCouplings4D.linkExp_new' does not depend on any axioms
+'Aperanton.GaussianClusterActivitiesBoundedByTheRowSumsOfTheCouplings4D.linkExp_old' does not depend on any axioms
+'Aperanton.GaussianClusterActivitiesBoundedByTheRowSumsOfTheCouplings4D.linkExp_other' does not depend on any axioms
+'Aperanton.GaussianClusterActivitiesBoundedByTheRowSumsOfTheCouplings4D.prod_insert_linkExp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianClusterActivitiesBoundedByTheRowSumsOfTheCouplings4D.blockDom_pairFactor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianClusterActivitiesBoundedByTheRowSumsOfTheCouplings4D.prod_pow_mul_exp_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianClusterActivitiesBoundedByTheRowSumsOfTheCouplings4D.blockC_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianClusterActivitiesBoundedByTheRowSumsOfTheCouplings4D.blockC_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianClusterActivitiesBoundedByTheRowSumsOfTheCouplings4D.oneSubMul_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianClusterActivitiesBoundedByTheRowSumsOfTheCouplings4D.mul_le_one_of_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianClusterActivitiesBoundedByTheRowSumsOfTheCouplings4D.one_le_inv_oneSubMul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianClusterActivitiesBoundedByTheRowSumsOfTheCouplings4D.superR_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianClusterActivitiesBoundedByTheRowSumsOfTheCouplings4D.superR_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianClusterActivitiesBoundedByTheRowSumsOfTheCouplings4D.superR_zero_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianClusterActivitiesBoundedByTheRowSumsOfTheCouplings4D.superR_insert_link' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianClusterActivitiesBoundedByTheRowSumsOfTheCouplings4D.hasDerivAt_invOneSub_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianClusterActivitiesBoundedByTheRowSumsOfTheCouplings4D.superR_hasDerivAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianClusterActivitiesBoundedByTheRowSumsOfTheCouplings4D.continuous_superR_clamp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianClusterActivitiesBoundedByTheRowSumsOfTheCouplings4D.continuous_linkIntegrand' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianClusterActivitiesBoundedByTheRowSumsOfTheCouplings4D.linkInt_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianClusterActivitiesBoundedByTheRowSumsOfTheCouplings4D.superR_ftc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianClusterActivitiesBoundedByTheRowSumsOfTheCouplings4D.sum_mul_linkInt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianClusterActivitiesBoundedByTheRowSumsOfTheCouplings4D.linkWt_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianClusterActivitiesBoundedByTheRowSumsOfTheCouplings4D.link_integral_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianClusterActivitiesBoundedByTheRowSumsOfTheCouplings4D.sharp_le_weak' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianClusterActivitiesBoundedByTheRowSumsOfTheCouplings4D.integral_exp_neg_diag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianClusterActivitiesBoundedByTheRowSumsOfTheCouplings4D.integrable_exp_neg_diag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianClusterActivitiesBoundedByTheRowSumsOfTheCouplings4D.sum_sq_maskTo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianClusterActivitiesBoundedByTheRowSumsOfTheCouplings4D.prod_exp_neg_diag_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianClusterActivitiesBoundedByTheRowSumsOfTheCouplings4D.gaussNorm_eq_prod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianClusterActivitiesBoundedByTheRowSumsOfTheCouplings4D.gauss_ratio_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianClusterActivitiesBoundedByTheRowSumsOfTheCouplings4D.blockDom_mul_weight_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianClusterActivitiesBoundedByTheRowSumsOfTheCouplings4D.abs_stopVal_le_of_blockDom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianClusterActivitiesBoundedByTheRowSumsOfTheCouplings4D.scaleCross_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianClusterActivitiesBoundedByTheRowSumsOfTheCouplings4D.sum_abs_act_succ_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianClusterActivitiesBoundedByTheRowSumsOfTheCouplings4D.actBound_link' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianClusterActivitiesBoundedByTheRowSumsOfTheCouplings4D.actBound_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianClusterActivitiesBoundedByTheRowSumsOfTheCouplings4D.actBound_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianClusterActivitiesBoundedByTheRowSumsOfTheCouplings4D.actBound_all' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianClusterActivitiesBoundedByTheRowSumsOfTheCouplings4D.sum_pow_card_mul_abs_act_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianClusterActivitiesBoundedByTheRowSumsOfTheCouplings4D.sum_pow_card_mul_abs_act_le_superR' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianClusterActivitiesBoundedByTheRowSumsOfTheCouplings4D.sum_pow_card_mul_abs_act_root_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianClusterActivitiesBoundedByTheRowSumsOfTheCouplings4D.polymerAct_insert_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianClusterActivitiesBoundedByTheRowSumsOfTheCouplings4D.sum_pow_card_mul_abs_polymerAct_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

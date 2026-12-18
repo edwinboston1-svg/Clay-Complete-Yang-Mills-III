@@ -77,6 +77,7 @@
 122	imported by the main module	SwapDefectSublevelSlopeAll4D	
 123	imported by the main module	OneRotationDistribution4D	
 124	imported by the main module	SecondMomentColdBand4D	
+125	cited, not imported by the main module	TransferPositiveCoupling4D	
 126	imported by the main module	GroundProjection	
 127	imported by the main module	OSGroundProjection	
 129	imported by the main module	SwapDefectLogSlope4D	declaration general_coldWithARate_of_log_slope
@@ -103,10 +104,11 @@
 150	imported by the main module	BochnerUnitaryGroup	
 151	imported by the main module	OSEnergyRealTime4D	
 152	imported by the main module	OffDiagMomentumMeasure4D	
-153	imported by the main module	HeckeSatakeRankOne	imported by HeckeLevelOne
+153	imported by the main module	HeckeSatakeRankOne	
 154	imported by the main module	OffDiagMomentumControl4D	
-158	imported by the main module	HeckeEulerProduct	imported by DiscriminantEigen
-160	imported by the main module	HeckeSigmaEigen	imported by DiscriminantEigen
+155	cited, not imported by the main module	LanglandsCentreDuality	
+158	imported by the main module	HeckeEulerProduct	
+160	imported by the main module	HeckeSigmaEigen	
 161	imported by the main module	OffDiagEuclideanForm4D	
 162	imported by the main module	StripExpMoment	
 163	imported by the main module	OffDiagRadialBump4D	
@@ -114,83 +116,86 @@
 165	imported by the main module	OffDiagSpectralCone4D	
 166	imported by the main module	OffDiagBumpSector4D	
 167	imported by the main module	OffDiagBumpSectorControl4D	
-168	imported by the main module	HeckeLevelOne	imported by QIntegral
-169	imported by the main module	DiscriminantEigen	imported by QIntegral
+168	imported by the main module	HeckeLevelOne	
+169	imported by the main module	DiscriminantEigen	
 170	imported by the main module	OffDiagBumpShellMass4D	
 171	imported by the main module	OffDiagWaveGapless4D	
 172	imported by the main module	OffDiagTimeSpaceRot4D	
-174	imported by the main module	SymmetricJet	imported by MollifiedCurve
-175	imported by the main module	SymmetricJetGroup	imported by SymmetricCurves
-176	imported by the main module	MollifiedCurve	imported by ClayMillenniumSpecNavierStokes3D
+174	imported by the main module	SymmetricJet	
+175	imported by the main module	SymmetricJetGroup	
+176	imported by the main module	MollifiedCurve	
 177	imported by the main module	SymmetricCurves	
 179	imported by the main module	OffDiagTimeGapWall4D	
-180	imported by the main module	MellinKernel	imported by ClayMillenniumSpecNavierStokes3D
-181	imported by the main module	MellinDoubling	imported by MellinWordContinuity
-182	imported by the main module	MellinInversion	imported by MellinContinuation
+180	imported by the main module	MellinKernel	
+181	imported by the main module	MellinDoubling	
+182	imported by the main module	MellinInversion	
 183	imported by the main module	MellinContinuation	
-184	imported by the main module	MellinComplexWords	imported by MellinComplexSemigroup
-185	imported by the main module	MellinComplexSemigroup	imported by MellinTranslations
-186	imported by the main module	MellinTranslations	imported by MellinAverages
-187	imported by the main module	MellinAverages	imported by MellinTransContinuity
-188	imported by the main module	MellinWindows	imported by MellinDecay
-189	imported by the main module	MellinDecay	imported by MellinTube
+184	imported by the main module	MellinComplexWords	
+185	imported by the main module	MellinComplexSemigroup	
+186	imported by the main module	MellinTranslations	
+187	imported by the main module	MellinAverages	
+188	imported by the main module	MellinWindows	
+189	imported by the main module	MellinDecay	
 190	imported by the main module	MellinTube	
 191	imported by the main module	MellinTubeReal	
-192	imported by the main module	DeltaLaw	imported by QIntegral
-194	imported by the main module	TwistDegree	imported by GaussValuation
-195	imported by the main module	ReductionOfPoints	imported by GaussValuation
-196	imported by the main module	GaussValuation	imported by L2GoodReduction
-197	imported by the main module	DeuringLattice	imported by FrobeniusDescentAndDeuringLaw
-198	imported by the main module	EvaluationValuation	imported by WeierstrassAddition
+192	imported by the main module	DeltaLaw	
+193	cited, not imported by the main module	RamanujanCongruence	
+194	imported by the main module	TwistDegree	
+195	imported by the main module	ReductionOfPoints	
+196	imported by the main module	GaussValuation	
+197	imported by the main module	DeuringLattice	
+198	imported by the main module	EvaluationValuation	
 199	imported by the main module	OffDiagWordGrowth4D	
 200	imported by the main module	OffDiagLetterAdjoint4D	
 201	imported by the main module	MellinWordContinuity	
 202	imported by the main module	OffDiagTimeGapLimit4D	
 203	imported by the main module	OffDiagTimeGapCarrier4D	
-204	imported by the main module	QIntegral	imported by JNorm
-205	imported by the main module	JNorm	imported by SingularModulus
-206	imported by the main module	SingularModulus	imported by LatticeEisenstein
-207	imported by the main module	LatticeEisenstein	imported by SingularLattice
-208	imported by the main module	SingularLattice	imported by L2GoodReduction
-209	imported by the main module	SingularLatticeIndex	imported by CMModularIntegrality
-210	imported by the main module	WeierstrassAddition	imported by WeierstrassIsogenySum
-211	imported by the main module	WeierstrassIsogenySum	imported by WeierstrassIsogenyValues
-212	imported by the main module	WeierstrassIsogenyValues	imported by WeierstrassIsogeny
-213	imported by the main module	WeierstrassIsogeny	imported by FrobeniusDescentAndDeuringLaw
-214	imported by the main module	WeierstrassUniformization	imported by WeierstrassIsogenyDegree
-215	imported by the main module	WeierstrassIsogenyDegree	imported by WeierstrassIsogenyComposition
-216	imported by the main module	WeierstrassIsogenyComposition	imported by ReductionOfComposition
-217	imported by the main module	EichlerBridgeTwelve	imported by EichlerSelbergTwelve
-218	imported by the main module	PopaZagierCones	imported by PopaZagierAlgebra
-219	imported by the main module	PopaZagierAlgebra	imported by EichlerSelbergTwelve
-220	imported by the main module	EichlerSelbergTwelve	imported by HasseBound
+204	imported by the main module	QIntegral	
+205	imported by the main module	JNorm	
+206	imported by the main module	SingularModulus	
+207	imported by the main module	LatticeEisenstein	
+208	imported by the main module	SingularLattice	
+209	imported by the main module	SingularLatticeIndex	
+210	imported by the main module	WeierstrassAddition	
+211	imported by the main module	WeierstrassIsogenySum	
+212	imported by the main module	WeierstrassIsogenyValues	
+213	imported by the main module	WeierstrassIsogeny	
+214	imported by the main module	WeierstrassUniformization	
+215	imported by the main module	WeierstrassIsogenyDegree	
+216	imported by the main module	WeierstrassIsogenyComposition	
+217	imported by the main module	EichlerBridgeTwelve	
+218	imported by the main module	PopaZagierCones	
+219	imported by the main module	PopaZagierAlgebra	
+220	imported by the main module	EichlerSelbergTwelve	
 221	imported by the main module	CentreFluxSwapSplit4D	
 222	imported by the main module	SliceTransferDeriv4D	
 223	imported by the main module	CentreFluxBounds4D	
 224	imported by the main module	OffDiagOSWightmanWeld4D	
 225	imported by the main module	HotOrbitAndSoftBlock4D	
 226	imported by the main module	BalabanDefectDescent4D	
-227	imported by the main module	L2GoodReduction	imported by ComplexValuationPlace
-228	imported by the main module	TwistComposition	imported by WeierstrassIsogenyComposition
-229	imported by the main module	HasseBound	imported by FrobeniusDescentAndDeuringLaw
-230	imported by the main module	DeuringGroupoidMass	imported by DeuringTarget
+227	imported by the main module	L2GoodReduction	
+228	imported by the main module	TwistComposition	
+229	imported by the main module	HasseBound	
+230	imported by the main module	DeuringGroupoidMass	
 231	imported by the main module	CentreFluxSectorTrace4D	
 233	imported by the main module	CentreFluxSU2Sectors4D	
 234	imported by the main module	ClusterTraceInequality	
 235	imported by the main module	SeamResolventControl4D	
+236	cited, not imported by the main module	AffineNodeUniversalDet	
 238	imported by the main module	FiniteGroupColdControl4D	
 239	imported by the main module	PerturbativeUVDriftCone4D	
 240	imported by the main module	CrossoverClusterBridge4D	
 243	imported by the main module	OSBoostForwardCone4D	
 244	imported by the main module	SpatialForwardTubeUnsmear4D	
-245	imported by the main module	EndomorphismRankTwo	imported by FrobeniusDescentAndDeuringLaw
-246	imported by the main module	CMModularIntegrality	imported by FrobeniusDescentAndDeuringLaw
-254	imported by the main module	KatagogeTwoIsogenyDescent	imported by ClayMillenniumSpecBSD
-255	imported by the main module	KatagogeLindReichardtTunnell	imported by ClayMillenniumSpecBSD
-256	imported by the main module	TrytaneManinSymbolsBSD	imported by ClayMillenniumSpecBSD
+245	imported by the main module	EndomorphismRankTwo	
+246	imported by the main module	CMModularIntegrality	
+247	cited, not imported by the main module	BirchKampyleMoments	
+254	imported by the main module	KatagogeTwoIsogenyDescent	
+255	imported by the main module	KatagogeLindReichardtTunnell	
+256	imported by the main module	TrytaneManinSymbolsBSD	
 257	imported by the main module	CentreFluxSlab4D	
-259	imported by the main module	DeuringTarget	imported by FrobeniusDescentAndDeuringLaw
-260	imported by the main module	ReductionOfComposition	imported by ReductionOfValues
+259	imported by the main module	DeuringTarget	
+260	imported by the main module	ReductionOfComposition	
 261	imported by the main module	Hurwitz24CellSphericalDesign	
 262	imported by the main module	SymanzikImprovedPropagator4D	name
 263	imported by the main module	OSUnitarySymmetryAndO4Bridge	
@@ -201,24 +206,24 @@
 268	imported by the main module	BufferedDirichletCollar13	
 269	imported by the main module	MaassSelbergHankelCollar	
 270	imported by the main module	ConnectedSU2AdjointCollarWeld	
-272	imported by the main module	ReductionSqueeze	imported by CMPointReduction
-273	imported by the main module	CMPointReduction	imported by CMPointInseparable
-274	imported by the main module	RatFuncDerivative	imported by ReductionOfValues
-275	imported by the main module	CMPointInseparable	imported by ReductionOfLatticeMaps
+272	imported by the main module	ReductionSqueeze	
+273	imported by the main module	CMPointReduction	
+274	imported by the main module	RatFuncDerivative	
+275	imported by the main module	CMPointInseparable	
 276	imported by the main module	CliffordOverlapIndex4D	
 277	imported by the main module	ThetaVacuumAndPredictiveGlueballs	
 278	imported by the main module	SchwingerCauchyAndComputedMask4D	
 280	cited, not imported by the main module	CrossoverContractReading4D	
-281	imported by the main module	ComplexValuationPlace	imported by FrobeniusDescentAndDeuringLaw
+281	imported by the main module	ComplexValuationPlace	
 282	imported by the main module	FrobeniusDescentAndDeuringLaw	
 283	imported by the main module	GroundedContinuumSynthesis4D	
 284	imported by the main module	MasterSynthesis	
-285	imported by the main module	ClayMillenniumSpecBSD	imported by BSDHeegnerKolyvaginCanonicalHeight
-286	imported by the main module	BSDHeegnerKolyvaginCanonicalHeight	imported by Lane3ClayBSDClosure
+285	imported by the main module	ClayMillenniumSpecBSD	
+286	imported by the main module	BSDHeegnerKolyvaginCanonicalHeight	
 287	imported by the main module	Lane3ClayBSDClosure	
-288	imported by the main module	ReductionOfValues	imported by MapsOfACurve
-289	imported by the main module	ClayMillenniumSpecNavierStokes3D	imported by VortexStretchingCKNAndSelfSimilar3D
-290	imported by the main module	VortexStretchingCKNAndSelfSimilar3D	imported by Lane4ClayNavierStokesClosure
+288	imported by the main module	ReductionOfValues	
+289	imported by the main module	ClayMillenniumSpecNavierStokes3D	
+290	imported by the main module	VortexStretchingCKNAndSelfSimilar3D	
 291	imported by the main module	Lane4ClayNavierStokesClosure	
 292	imported by the main module	WeightedGramBlocks	
 293	imported by the main module	OffDiagGapMeshLimit4D	
@@ -229,35 +234,35 @@
 298	imported by the main module	RenormalizedCubeUVBounds4D	
 299	imported by the main module	ContinuumUrsell4NonVanishing4D	
 300	imported by the main module	ConditionedFibreCAP4D	
-301	imported by the main module	CMFpDescent	imported by CMFpTwistTrace
-302	imported by the main module	CMFpTwistTrace	imported by CMFpOrbitSep
-303	imported by the main module	CMFpOrbitSep	imported by CMFpStabBound
+301	imported by the main module	CMFpDescent	
+302	imported by the main module	CMFpTwistTrace	
+303	imported by the main module	CMFpOrbitSep	
 304	imported by the main module	CMFpStabBound	
-305	imported by the main module	MapsOfACurve	imported by ReductionOfLatticeMaps
+305	imported by the main module	MapsOfACurve	
 306	imported by the main module	WeightedSliceTrace4D	
-307	imported by the main module	ReductionOfLatticeMaps	imported by MapsOfTwoCurves
+307	imported by the main module	ReductionOfLatticeMaps	
 308	imported by the main module	PlaquetteWordTrace4D	
-309	imported by the main module	MapsOfTwoCurves	imported by KernelHomothety
+309	imported by the main module	MapsOfTwoCurves	
 310	imported by the main module	HopfLiouvilleBianchi4D	
-313	imported by the main module	BSD389a1RankTwoCert	imported by WeierstrassRationalReduction
-314	imported by the main module	NavierStokesLeiLinCritical3D	imported by NavierStokesKatoFujitaAndLeiLinPDE3D
-315	imported by the main module	FrobeniusOnTheModel	imported by ScalingLift
-316	imported by the main module	TraceOfTheModel	imported by DeuringLiftAtEveryTrace
-317	imported by the main module	KernelHomothety	imported by ScalingLift
-318	imported by the main module	ReducedFormUnique	imported by ReducedFormLattices
-319	imported by the main module	Lane2LanglandsLawAtClosure	imported by DeuringLiftAtEveryTrace
-320	imported by the main module	ScalingLift	imported by DeuringLiftAtEveryTrace
-321	imported by the main module	ReducedFormLattices	imported by DeuringLiftAtEveryTrace
-322	imported by the main module	EichlerPeriodWeightK	imported by HeckePeriodEquivariance
+313	imported by the main module	BSD389a1RankTwoCert	
+314	imported by the main module	NavierStokesLeiLinCritical3D	
+315	imported by the main module	FrobeniusOnTheModel	
+316	imported by the main module	TraceOfTheModel	
+317	imported by the main module	KernelHomothety	
+318	imported by the main module	ReducedFormUnique	
+319	imported by the main module	Lane2LanglandsLawAtClosure	
+320	imported by the main module	ScalingLift	
+321	imported by the main module	ReducedFormLattices	
+322	imported by the main module	EichlerPeriodWeightK	
 323	imported by the main module	DeuringLiftAtEveryTrace	
-324	imported by the main module	HeckeEigenNonvanishing	imported by PeriodIndependence
-326	imported by the main module	SymmetricPowerAction	imported by SymmetricPowerTrace
-327	imported by the main module	HeckePeriodEquivariance	imported by PeriodIndependence
-328	imported by the main module	PeriodIndependence	imported by ConjugateForm
+324	imported by the main module	HeckeEigenNonvanishing	
+326	imported by the main module	SymmetricPowerAction	
+327	imported by the main module	HeckePeriodEquivariance	
+328	imported by the main module	PeriodIndependence	
 329	imported by the main module	ActionVarianceFloor4D	
-330	imported by the main module	SymmetricPowerTrace	imported by PeriodSpace
-331	imported by the main module	ConjugateForm	imported by TraceFormulaLevelOne
-332	imported by the main module	PeriodSpace	imported by TraceFormulaLevelOne
+330	imported by the main module	SymmetricPowerTrace	
+331	imported by the main module	ConjugateForm	
+332	imported by the main module	PeriodSpace	
 333	imported by the main module	TraceFormulaLevelOne	
 340	imported by the main module	GroundedScheduleBundleEmpty4D	
 342	imported by the main module	WordVarianceCluster4D	
@@ -478,6 +483,7 @@
 588	imported by the main module	QuotientSheetInvariantAndCurvedBridge4D	
 589	imported by the main module	MultiChannelGoodEventAndContinuumSynthesis4D	
 590	imported by the main module	UVSignedPerm384AndLayer2ASynthesis4D	
+591	cited, not imported by the main module	TaperedTypicalOutsideAndCoareaDrift4D	
 592	imported by the main module	QuotientCurvedCollarAndDuhamelClosure4D	
 593	imported by the main module	EvenParityJacobianAndFirstCrossingWeld4D	
 595	imported by the main module	UnimodalCoverAndWeakenedStepTransition4D	
@@ -567,6 +573,7 @@
 705	imported by the main module	WeitzenbockLatticeGreenTent4D	
 707	imported by the main module	IdentityCoverWardOPEAndCenteringDischarge4D	
 708	cited, not imported by the main module	ThickTubeSpreadJensenAndSectorContraction4D	root 708
+709	cited, not imported by the main module	ExactAxis0DefectFeynmanHellmannAndTwoLoopRung4D	
 712	imported by the main module	IdentityCoverBallCondOPETaylorAndWardAnomaly4D	
 713	imported by the main module	MovingOctaveAsymptoticFreedomAndTreeCumulant4D	
 714	imported by the main module	All20FamiliesLayer3ATransferMasterWeld4D	
@@ -595,7 +602,7 @@
 746	imported by the main module	IdentityCoverLatticeWardAnomalyAndShortDistDischarge4D	
 747	imported by the main module	IteratedDressedDescentAndPostBulkWindowUNB4D	
 756	imported by the main module	CoarseSymanzikKPMatchAndSelfResettingUNB4D	declaration unboundedCold_of_selfResettingStep_without_summability; root 756
-757	cited, not imported by the main module	Stride5OneLoopResetAndLocalCubePeierlsDischarge4D	preprint 5.13 and 6.2
+757	cited, not imported by the main module	Stride5OneLoopResetAndLocalCubePeierlsDischarge4D	
 758	imported by the main module	IdentityCoverNonPrimaryReflAsympAnd18ChannelWeld4D	
 759	imported by the main module	IdentityCoverVarianceFloorsAndContinuumSO4Discharge4D	
 760	imported by the main module	IdentityCoverContinuumSO4AndSpectralGapMasterWeld4D	
@@ -622,6 +629,8 @@
 788	imported by the main module	IdentityCoverSpecSO4LatticeLimitCorrelatorWeld4D	
 790	cited, not imported by the main module	WindowRecordOfColdBoxAndUnboundedColdIff4D	
 791	imported by the main module	CrossingFormsPrimitiveLayer3BCorrelatorClayWeld4D	
+792	cited, not imported by the main module	HilbertSchmidtThermalShift4D	
+793	cited, not imported by the main module	HilbertSchmidtSlopeAndTwoPointWeld4D	
 796	imported by the main module	PairLawChainFormAndOneStepSlope4D	
 797	imported by the main module	RayleighRatesAtLastColdUnboundedCold4D	
 798	imported by the main module	OneSidedRayleighRatesUnboundedCold4D	declaration unboundedCold_iff_oneSidedRates_at_lastCold
@@ -772,6 +781,7 @@
 959	imported by the main module	EndpointHoleRemovalAndPuncturedEquipartitionPeierls4D	
 960	imported by the main module	UVScoreboardSeamFastCoolAndTwoLoopRung4D	declaration fastCoolSchedule_tendsto_S5_holds_and_refutes_S4_and_S6
 961	imported by the main module	FinishLineFourStructuresFromStatementsAlongReadSchedules4D	root 961
+962	cited, not imported by the main module	TiltCurvatureCovarianceCancellationAndZeroTiltSlope4D	
 965	imported by the main module	TouchSplitBufferedChartEquipartitionAndBottleneckBumpMGF4D	
 966	imported by the main module	DyadicRadixFourStructuresPyramidWeldAndFixedEtaPocket4D	
 967	imported by the main module	FinishLineFromRungTermsOfThePyramid4D	
@@ -1120,6 +1130,104 @@
 1392	cited, not imported by the main module	VolumeFreeComparisonPerturbationAndBulkCancellation4D	root 1392
 1393	cited, not imported by the main module	TraceTermsOfTheBlockHessianAtBackgroundsWithEveryLinkNearOne4D	root 1393
 1394	cited, not imported by the main module	CurvedBlockIntegralFullStepAndLargeGaugeSpectral4D	root 1394
+1395	cited, not imported by the main module	BlockStepComplementWithSmallBallNormalizerAndCellwiseTail4D	root 1395
+1396	cited, not imported by the main module	BrydgesKennedyForestFormulaAndSmallFieldCluster4D	root 1396
+1397	cited, not imported by the main module	TruncatedClusterPatchExponentiationAndUMSTDischarge4D	root 1397
+1398	cited, not imported by the main module	EvenOddLogCoshJensenAndTwoLoopCumulantBound4D	root 1398
+1399	cited, not imported by the main module	FrameOfAFaithfulCarrierAndParamagneticWholeField4D	root 1399
+1400	cited, not imported by the main module	MultiscaleUVRGBlockPolymerEngine4D	root 1400
+1401	cited, not imported by the main module	GaussianWeightAlongALineOfFormsAndTheFirstPeelingStep4D	root 1401
+1402	cited, not imported by the main module	GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D	root 1402
+1403	cited, not imported by the main module	SparseWilson4D	root 1403
+1404	cited, not imported by the main module	SU2WilsonVariance4D	root 1404
+1405	cited, not imported by the main module	SparseWilsonResponse4D	root 1405
+1406	cited, not imported by the main module	RepairedWall1ClayCompleteBridge4D	root 1406
+1407	cited, not imported by the main module	CrossoverColdWindowKantorovichEngine4D	root 1407
+1408	cited, not imported by the main module	ParamagneticAndQuarticSplitOfTheSlopeAndDivergenceOfInvariantGradients4D	root 1408
+1409	cited, not imported by the main module	GaussianClusterActivitiesBoundedByTheRowSumsOfTheCouplings4D	root 1409
+1410	cited, not imported by the main module	GaussianClusterActivityFromAnyBlockAndThePinnedSum4D	root 1410
+1411	cited, not imported by the main module	ColdOrbitFromTheMomentTestsAndTheSlopeFormOfTheTest4D	root 1411
+1412	cited, not imported by the main module	GaussianPartitionFunctionOfCoupledBlocksAgainstTheProductOfTheBlocks4D	root 1412
+1413	cited, not imported by the main module	KampyleAdelicAmplitudes	root 1413
+1414	cited, not imported by the main module	MoebiusCoefficientsOfFunctionsOfSetsAndTheirDomination4D	root 1414
+1415	cited, not imported by the main module	ConnectedCoefficientsOfTheLogarithmOfARecursionWithAPinnedSum4D	root 1415
+1416	cited, not imported by the main module	HardCoreGasOfBlockActivitiesAndTheConnectedExpansionOfTheGaussianBlocks4D	root 1416
+1417	cited, not imported by the main module	ComparisonOfASystemWithItsDoubleFromTheConnectedCoefficients4D	root 1417
+1418	cited, not imported by the main module	ConnectedCoefficientsOfTheGaussianBlocksVanishAtUncoupledUnions4D	root 1418
+1419	cited, not imported by the main module	GaussianBlocksCarriedToACopyOfTheCoordinates4D	root 1419
+1420	cited, not imported by the main module	LinkedSetsOfADoubleCoverWithSlabsAndTheirTwoLifts4D	root 1420
+1421	cited, not imported by the main module	GaussianBlocksOfADoubleCoverWithSlabsAgainstTwiceTheBase4D	root 1421
+1422	cited, not imported by the main module	GasOfClustersOnADoubleCoverWithSlabsAgainstTwiceTheBase4D	root 1422
+1423	cited, not imported by the main module	SystemsOfLocalWeightsOnAProductOfProbabilitySpaces4D	root 1423
+1424	cited, not imported by the main module	LocalWeightsOfADoubleCoverWithSlabsAgainstTwiceTheBase4D	root 1424
+1425	cited, not imported by the main module	SwapDefectOfTheWilsonLatticeAsASumOverTheSetsOfLinksOutsideTheWindows4D	root 1425
+1426	cited, not imported by the main module	CouplingInterpolationBoundsAndTheBridgeFromTheColdWindowToTheTwoLoopThreshold4D	root 1426
+1427	cited, not imported by the main module	ClustersOfPlaquettesAndTheRecursionOfAMultiplicativeWeightOfTheirSets4D	root 1427
+1428	cited, not imported by the main module	LocalWeightsNearOneAsAGasOfClustersAndTheTailsOfTheirConnectedCoefficients4D	root 1428
+1429	cited, not imported by the main module	SwapDefectOfTheWilsonLatticeAtSmallCouplingFromTheGasOfClusters4D	root 1429
+1430	cited, not imported by the main module	FinnerInequalityOnAProductOfProbabilitySpaces4D	root 1430
+1431	cited, not imported by the main module	MayerWeightsOfLocalWeightsInMeanPowersAndTheTailsOfTheirConnectedCoefficients4D	root 1431
+1432	cited, not imported by the main module	ClosedClustersOfLocalWeightsWithConditionalMeanOne4D	root 1432
+1433	cited, not imported by the main module	SwapDefectOfTheWilsonLatticeFromTheSixthPowerMeanOfTheNormalizedWeight4D	root 1433
+1434	cited, not imported by the main module	LanglandsDualBionAsymmetry	root 1434
+1435	cited, not imported by the main module	LusztigFourierUniversal	root 1435
+1436	cited, not imported by the main module	StandardModelGroupInSU5	root 1436
+1437	cited, not imported by the main module	GarlandLinkGapAndNonAbelianCone	root 1437
+1438	cited, not imported by the main module	SlabOfCommutingProjectors	root 1438
+1439	cited, not imported by the main module	ThreeGaugePredicatesIndependent	root 1439
+1440	cited, not imported by the main module	ComparisonStepFromTheMeansOfTheSteppedWeightOverTheBlockFields4D	root 1440
+1441	cited, not imported by the main module	ComparisonStepFromThePolymerRemainderOfABlockKernel4D	root 1441
+1442	cited, not imported by the main module	ComparisonStepAfterACommonBlockKernel4D	root 1442
+1443	cited, not imported by the main module	BoundsOfTheRatioOfTheCoarseWeightsUnderAFurtherCommonKernel4D	root 1443
+1444	cited, not imported by the main module	BlockAveragesOfTheLatticeLaplacianConvergeToTheFixedPointForm4D	root 1444
+1445	cited, not imported by the main module	FloorOfTheBlockAveragedCovariancesAndTheBlockAveragedLaplacian4D	root 1445
+1446	cited, not imported by the main module	ComparisonStepWithCutOffsOfTheCoarseConfigurations4D	root 1446
+1447	cited, not imported by the main module	BlockAverageOfALatticeOperatorOnPlaneWaves4D	root 1447
+1448	cited, not imported by the main module	ComparisonStepFromTheDoublingOfEachLatticeAndTheRangeOfTheRatio4D	root 1448
+1449	cited, not imported by the main module	ComparisonStepAtPulledBackConfigurations4D	root 1449
+1450	cited, not imported by the main module	ComparisonStepFromTheMeansOfTheLogarithmOfTheRatio4D	root 1450
+1451	cited, not imported by the main module	EnergyCutOffPartsOfTheComparisonStepFromTheLargeFieldBound4D	root 1451
+1452	cited, not imported by the main module	CutOffPartOfTheBlockedWeightFromTheConditionalMomentOfTheKernel4D	root 1452
+1453	cited, not imported by the main module	ConditionalMomentOfTheSoftBlockKernelOnAClassOfSquares4D	root 1453
+1454	cited, not imported by the main module	SquaresOfThePathBlockMapAndTheCutOffPartOfTheBlockedLattice4D	root 1454
+1455	cited, not imported by the main module	ConditionalMomentThroughATowerOfPathBlockKernels4D	root 1455
+1456	cited, not imported by the main module	StepOfTheComparisonFromRelativeBoundsOfTheTwoCoarseWeightsAndTwoMeans4D	root 1456
+1457	cited, not imported by the main module	IdentityOfTheStepOfTheComparisonAndItsOneSidedFormsAtTheSideN4D	root 1457
+1458	cited, not imported by the main module	GapAlongTheLastColdCouplingsFromTwoBoundsOfTheCoarseWeightsAtAColderCoupling4D	root 1458
+1459	cited, not imported by the main module	SchurFormOfTheBlockStepAtThePeriodicImageOfAHalfBoxField4D	root 1459
+1460	cited, not imported by the main module	GapFromTheOneSidedFormsAtADepthAndTheFallOfTheirLossWithTheDepth4D	root 1460
+1461	cited, not imported by the main module	LinearShiftOfTheMeanOfASliceFunctionBetweenTheHalfAndTheFullBox4D	root 1461
+1462	cited, not imported by the main module	GapAlongTheLastColdCouplingsFromTheSlopeAtTiltZeroAndTheCurvatureOfTheTilt4D	root 1462
+1463	cited, not imported by the main module	StepOfTheComparisonFromSliceTermsWithTheFirstOrderPartPaid4D	root 1463
+1464	cited, not imported by the main module	KampylePadicIntegrals	root 1464
+1465	cited, not imported by the main module	KampyleRealPlace	root 1465
+1466	cited, not imported by the main module	F4Spin9DoorOnThe26	root 1466
+1467	cited, not imported by the main module	ShiftOfTheMeanOfALayerOfPlaquettesAndTheSlopeOfTheComparison4D	root 1467
+1468	cited, not imported by the main module	WalkAtADepthThatIsAFunctionOfTheSideAndTheSliceTermStep4D	root 1468
+1469	cited, not imported by the main module	CovarianceThroughTheSecondMomentOfTheSliceMeanAndFarHessianKernelEntries4D	root 1469
+1470	cited, not imported by the main module	MultiplicativeLawOfTheComparisonUnderASliceEnergyAtEverySlice4D	root 1470
+1471	cited, not imported by the main module	EffectiveActionInTheSlopeAtTiltZeroAndBudgetsWhereTheColderBoxIsDeepCold4D	root 1471
+1472	cited, not imported by the main module	RelativeSlopeAlongTheTiltOfTheStapledStepAndRatesPaidByADepth4D	root 1472
+1473	cited, not imported by the main module	ShiftOfTheMeanOfAFunctionOfTwoSlicesBetweenTwoLongCircles4D	root 1473
+1474	cited, not imported by the main module	SecondOrderPartOfTheCentredStepThroughTheVarianceAlongTheTilt4D	root 1474
+1475	cited, not imported by the main module	StepOfTheComparisonFromTermsOnTwoSlicesWithTheFirstOrderPartPaid4D	root 1475
+1476	cited, not imported by the main module	SlopeAtTiltZeroOfTheStapledStepFromTermsOnTwoSlicesAndTheStepWithTheCurvature4D	root 1476
+1477	cited, not imported by the main module	StepFromExponentialMeansOnBothBoxesAndTheShiftOfTheMeanAlongTheTilt4D	root 1477
+1478	cited, not imported by the main module	ShiftOfTheMeanOfATermOfASlabBetweenTwoLongCirclesWithTheSlabCarriedOver4D	root 1478
+1479	cited, not imported by the main module	RelativeRateOfTheShiftOfTheMeanAlongTheTiltOfTwoEnergies4D	root 1479
+1480	cited, not imported by the main module	StepOfTheComparisonFromTermsOfSlabsWithTheFirstOrderPartPaid4D	root 1480
+1481	cited, not imported by the main module	StepFromTermsOfSlabsWithTheCurvatureOfTheTiltOfTheTwoEnergies4D	root 1481
+1482	cited, not imported by the main module	WalkAtADepthAlongOneScheduleOfCouplingsAndTheStepsFromTermsOfSlabs4D	root 1482
+1483	cited, not imported by the main module	StepAlongTheTiltFromTheCoarseWeightReadOnTheFineBoxToTheFineWeight4D	root 1483
+1484	cited, not imported by the main module	ColdSideOfEveryStageOfTheWalkAlongAScheduleAndTheStepAskedAtOneBoxAtEachStage4D	root 1484
+1485	cited, not imported by the main module	StepAlongTheReadTiltAtTheOneBoxOfEachStageOfASchedule4D	root 1485
+1486	cited, not imported by the main module	DecayOfCorrelationsFromTheReadingOfABoxAndAtEveryStageOfASchedule4D	root 1486
+1487	cited, not imported by the main module	ClusteringAlongEveryAxisAtEveryStageOfAScheduleFromTheColdBoxOfTheStage4D	root 1487
+1488	cited, not imported by the main module	FineSquaresUnderTheBlockFieldAndTheSlopeOfTheReadTiltAtTiltZero4D	root 1488
+1489	cited, not imported by the main module	CurvatureOfTheReadTiltAskedOnlyAtTheColdTilts4D	root 1489
+1490	cited, not imported by the main module	StepAlongABrokenPathOfWeightsOnTheFineBoxesWithTheRatesOfItsLegsAdded4D	root 1490
+1491	cited, not imported by the main module	CurvatureOfTheReadTiltAskedOnlyWhereTheComparisonRises4D	root 1491
+-	cited, not imported by the main module	AffineNodeDeterminant	
 -	cited, not imported by the main module	AffineNodeEdgeForm	
 -	imported by the main module	BlockedWitnessTransport	
 -	imported by the main module	BondMoveDecimation4D	
@@ -1224,7 +1332,6 @@
 -	imported by the main module	SliceTimeContinuity4D	
 -	imported by the main module	SliceVolumeDatum4D	
 -	imported by the main module	SliceVolumeSpace4D	
--	cited, not imported by the main module	SparseWilson4D	preprint 6.2 and 6.4
 -	imported by the main module	SpinTelegraphWitness	
 -	imported by the main module	SU2HotWitness	
 -	imported by the main module	SwapDefectAnalytic4D	

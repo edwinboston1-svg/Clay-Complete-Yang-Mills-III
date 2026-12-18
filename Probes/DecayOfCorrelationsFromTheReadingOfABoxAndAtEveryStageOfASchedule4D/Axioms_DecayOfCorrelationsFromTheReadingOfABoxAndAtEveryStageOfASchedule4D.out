@@ -1,0 +1,10 @@
+'Aperanton.DecayOfCorrelationsFromTheReadingOfABoxAndAtEveryStageOfASchedule4D.box_two_slab_cluster_of_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfCorrelationsFromTheReadingOfABoxAndAtEveryStageOfASchedule4D.carrier_two_slab_cluster_at_the_stage_sides' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfCorrelationsFromTheReadingOfABoxAndAtEveryStageOfASchedule4D.simple_two_slab_cluster_at_the_stage_sides' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

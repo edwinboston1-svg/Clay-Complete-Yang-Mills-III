@@ -1,10 +1,10 @@
 # ClayMasterAssembly4D: the verification folder
 
 Main file: `Aperanton/ClayMasterAssembly4D.lean` (Lean 4.35.0, Mathlib at the revision pinned in
-`lake-manifest.json`). Library commit: `c7e30cbd82e885a0e7221cc0450163de875ceb9a`, 2026-12-16.
+`lake-manifest.json`). Library commit: `34962d47d5d239c024e6e0e91e058c4f24a2ea34`, 2026-12-18.
 The main file is the library's file as of commit `8fe940b75e1997b5697f10452d5dea5f543e1365`.
 
-The [index](INDEX.md) links all 1,246 Lean modules. Its first table lists the 246 files
+The [index](INDEX.md) links all 1,353 Lean modules. Its first table lists the 353 files
 beyond the first 1,000 shown on GitHub.
 
 The [sparse Wilson comparison](Aperanton/SparseWilson4D.lean) accompanies Sections 6.2
@@ -18,25 +18,25 @@ below).
 
 ## 1. What is in the folder
 
-* `Aperanton/`: 1,246 library modules. 914 are the main module and every library module it
-  imports, down to Mathlib. 332 more are the modules cited beside the main file that it does not
+* `Aperanton/`: 1,353 library modules. 914 are the main module and every library module it
+  imports, down to Mathlib. 439 more are the modules cited beside the main file that it does not
   import, with their imports; among them are the roots entered after the main file (section 4).
   `MODULES.tab.txt` lists every module with its root line in the library and its place.
 * `Aperanton.lean`: the root file. It imports the main module, then the cited modules.
 * `lakefile.toml`, `lean-toolchain`, `lake-manifest.json`: the package files of the library.
 * `Probes/`: for each module that has one, the axiom probe `Axioms_<Module>.lean` and its
-  record `Axioms_<Module>.out` (1,210 files).
+  record `Axioms_<Module>.out` (1,410 files).
 * `records/`: the records of the five entries of the main module (the root builds, the probe
   runs, the compiles of the text alone before the entries).
 * `The mass gap of four-dimensional Yang-Mills theory from the Wilson lattice - Edwin Boston III - 2026-12-12.md`:
-  the preprint, as its text stood on 2026-12-16. Each statement it marks **Proven** names the
+  the preprint, as its text stood on 2026-12-18. Each statement it marks **Proven** names the
   Lean declarations that state it.
 * `MANIFEST.sha256.txt`: every file with its SHA-256, its size and, for a library file, its git
   blob at the library commit above. `SHA256SUMS`: the same digests in the form `sha256sum -c`
   reads.
 
-The library files and probes come from the pinned revision above. `SparseWilson4D` and its
-probe are published here alongside that revision. The module list follows both `import` and
+Every file under `Aperanton/` and `Probes/` and the three package files are byte for byte the
+files of the library at the commit above. The module list follows both `import` and
 `public import` declarations. The main assembly file is unchanged.
 
 ## 2. How to verify
@@ -44,7 +44,7 @@ probe are published here alongside that revision. The module list follows both `
 1. Install `elan` (the Lean toolchain manager). The file `lean-toolchain` selects Lean 4.35.0.
 2. In this folder: `lake exe cache get` (the compiled files of Mathlib at the pinned revision).
 3. `lake build Aperanton.ClayMasterAssembly4D` compiles the main module and the 913 library
-   modules it imports. `lake build` compiles all 1,246.
+   modules it imports. `lake build` compiles all 1,353.
 4. The axioms: `lake env lean Probes/ClayMasterAssembly4D/Axioms_ClayMasterAssembly4D.lean`.
    Compare the output with `Probes/ClayMasterAssembly4D/Axioms_ClayMasterAssembly4D.out`:
    58 statements; 57 depend on `propext`, `Classical.choice`, `Quot.sound` and one
@@ -89,11 +89,11 @@ above is the build of record.
 
 ## 4. The roots entered after the main file
 
-The library's root file has 1,394 lines at the commit above; the main file is root 1264. The
-130 modules of the roots 1265 to 1394 are in this folder with their imports and their probes.
+The library's root file has 1,491 lines at the commit above; the main file is root 1264. The
+227 modules of the roots 1265 to 1491 are in this folder with their imports and their probes.
 Each probe record `Probes/<Module>/Axioms_<Module>.out` lists the axioms of every statement of
-its module; for the roots 1338 to 1394 every statement depends on `propext`,
-`Classical.choice` and `Quot.sound` only.
+its module; for the roots 1338 to 1491 (3,365 statements in 154 modules) every statement
+depends on `propext`, `Classical.choice` and `Quot.sound` only.
 
 The roots entered on 2026-12-15:
 
@@ -173,7 +173,85 @@ statements with every hypothesis they take, and the table below lists the module
 Root 1319 (`covSmoothQuarter_stapledPath_reduction_of_gradBound`,
 `covSmoothQuarter_stapledWireDeficit_eighth_le_of_gradBound`) and root 1321
 (`curvedQuadHessMat_quadForm_exists`, `posDef_logDet_and_trace_bounds_of_form_sandwich`) carry
-statements added on 2026-12-15 and 2026-12-16.
+statements added on 2026-12-15 and 2026-12-16. Root 1377
+(`AffineNodeDeletionAndRankFourBuildingHecke`) carries 22 declarations added on 2026-12-17: the
+values of the third and the fourth coloured operators at five parameters (`heckeThree`,
+`heckeFour`), of norm at most `10 q³` and `5 q²` at parameters of modulus one
+(`norm_heckeThree_le`, `norm_heckeFour_le`), and the parameters `s², 1, s⁻², s, s⁻¹` of the
+trivial representation of the Levi of type `(3, 2)` at `q = s²` (`leviParam`): for `s > 0`,
+`s ≠ 1` its two values are above those two bounds and below the degrees `lines5 q`, `planes5 q`
+of the constant function (`levi_between`).
+
+The roots entered after those, to 2026-12-18 (1395 to 1491). Each module's header states its
+statements with every hypothesis they take, and the table below lists the modules. The roots
+1483, 1485 and 1488 to 1491 are on one step of the comparison between two scales. For a
+continuous reading `s` of a square, `S(U)` is the sum of `s` over the squares of a box, and the
+weight of the box at the setting `β` is `exp (β S(U))`. The half box of the side `N` has `N`
+sites on one axis and `2N` on the other three, the full box has `2N` on every axis, and for
+`β ≥ 0` the comparison `A(β; N)` is twice the logarithm of the total of the half box less the
+logarithm of the total of the full box (`swapDefect4D`). `B` is the path block map, which reads
+a configuration of a box of the doubled sides on the box itself (`pathBlockConf`);
+`δ(j) = (68/700)^(2^j) / 68` (`deepBar`) and `θ(x) = (exp x − 1) log (1 / (1 − exp (−x)))`
+(`relRate`).
+
+* 1483 `StepAlongTheTiltFromTheCoarseWeightReadOnTheFineBoxToTheFineWeight4D`: for every
+  continuous `F`, `∫ F(B(U)) dU = ∫ F(V) dV` (`integral_comp_pathBlockConf`), so the weight
+  `exp (b S(B(U)))` on the fine box has the total of the coarse box at `b`
+  (`integral_coarseRead`). Let `D(t)` be the comparison of the weights
+  `exp (t β S(U) + (1 − t) b S(B(U)))` on the two fine boxes of the side `2N` (`readDefect`).
+  Then `D(0) = A(b; N)` for `b ≥ 0`, `D(1) = A(β; 2N)` for `β ≥ 0`, and `D′(t)` is twice the
+  mean of `E(U) = β S(U) − b S(B(U))` on the tilted half box less its mean on the tilted full
+  box (`readDefect_zero`, `readDefect_one`, `hasDerivAt_readDefect`). For `b ≥ 0`, `β ≥ 0`,
+  `0 < w < 1` with `A(b; N) ≤ w`, and `r < r′`, `r′ ≥ 0`, with `w ^ exp (−r′) ≤ 1/46`: if
+  `D′(t) ≤ r θ(D(t))` at every `t` of `[0, 1)` with `D(t) > 0` and `1 − exp (−D(t)) ≤ 1/46`,
+  then `A(β; 2N) ≤ 1/45` (`swapDefect4D_le_of_readShift`).
+* 1485 `StepAlongTheReadTiltAtTheOneBoxOfEachStageOfASchedule4D`: `ReadShiftStep` at a depth `j`
+  is the statement that some `r ≥ 0` with `exp r < 2^j + 1` has `D′(t) ≤ r θ(D(t))` at those
+  `t`. For `b ≥ 0`, `β ≥ 0`, with it `A(b; N) ≤ δ(j + 1)` gives `A(β; 2N) ≤ 1/45`
+  (`swapDefect4D_le_of_readShiftStep`). Along a schedule: let the group be compact, connected
+  and simple, `s` the reading of its carrier, of dimension `d`, `M ≥ 1` and `a_UV > 0`. Let
+  `J(k)` be any depths, `S(0) = 13728`, `S(k + 1) = 2048 · 2^(J(k)) · S(k)` (`stageSide`),
+  `K_k = 2^(J(k)) · 32 · S(k)`, and let the settings `b(k) ≥ 0` have `b(0) ≤ 1/(24 d)` and
+  pass every bound. If at every stage `k`, whenever `A(b(k); K_k) ≤ δ(J(k))` and
+  `A(b(k); 2 K_k) ≤ δ(J(k) + 1)`, `ReadShiftStep` holds from `b(k)` to `b(k + 1)` at the depth
+  `J(k)` and the side `2 K_k`, then there are boxes with `A ≤ 1/80` at settings beyond every
+  bound (`UnboundedCold`), the last cold settings of the ladder tend to infinity, and the
+  time-slice datum of 2.9 of the preprint has the mass gap `(13/80) / (M · a_UV)` along them
+  (`simple_gap_along_lastCold_and_tendsto_of_readShiftStep_at_the_stage_sides`).
+* 1488 `FineSquaresUnderTheBlockFieldAndTheSlopeOfTheReadTiltAtTiltZero4D`: every square `p` of
+  the fine box holds a link that `B` does not read, and for continuous `f` on the group and
+  continuous `F`, `∫ f(U_p) F(B(U)) dU = (∫ f(g) dg) · (∫ F(V) dV)`
+  (`exists_unread_link_of_square`, `integral_hol_mul_comp_pathBlockConf`). So
+  `D′(0) = −b · A′(b; N)`, where `A′(b; N)` is `defectSlope`, for `b > 0` the derivative of the
+  comparison in the setting (`readShift_zero`, `readShift_zero_eq_neg_mul_deriv`). With `D″(t)`
+  twice the variance of `E` on the tilted half box less its variance on the tilted full box
+  (`readCurv`, `hasDerivAt_readShift`): for `b ≥ 0`, `β ≥ 0`, if `D″(t) ≤ w` at every `t` of
+  `[0, 1]`, then `A(β; 2N) ≤ A(b; N) − b · A′(b; N) + w/2` (`swapDefect4D_le_of_readCurv`).
+* 1489 `CurvatureOfTheReadTiltAskedOnlyAtTheColdTilts4D`: for `b ≥ 0`, `β ≥ 0`, `s₀ ≥ 0` with
+  `−b · A′(b; N) ≤ s₀`, `w ≥ 0` and a bar `h` with `A(b; N) + s₀ + w/2 < h`: if `D″(t) ≤ w` at
+  every `t` of `[0, 1]` with `D(t) ≤ h`, then `A(β; 2N) ≤ A(b; N) + s₀ + w/2`
+  (`swapDefect4D_le_of_readCurv_where_cold`).
+* 1490 `StepAlongABrokenPathOfWeightsOnTheFineBoxesWithTheRatesOfItsLegsAdded4D`: a leg goes
+  from a pair of continuous weights `(C_half, C_full)` on the two fine boxes, not negative and
+  with positive totals, to the pair `(exp (X_half) C_half, exp (X_full) C_full)` for continuous
+  `X_half`, `X_full`. With `D(t)` the comparison of the weights `exp (t X) C`, its rate is a
+  number `r′ ≥ 0` above some `r` with `D′(t) ≤ r θ(D(t))` at every `t` of `[0, 1)` with
+  `D(t) > 0` and `1 − exp (−D(t)) ≤ 1/46` (`LegRate`). A path is a finite chain of legs, and
+  its rate is the sum of the rates of its legs (`WeightPath`). Along a path of the rate `r`,
+  for `0 < w < 1`: `1 − exp (−D) ≤ w` at its first pair and `w ^ exp (−r) ≤ 1/46` give
+  `1 − exp (−D) ≤ w ^ exp (−r)` at its last pair
+  (`one_sub_exp_neg_pairDefect_le_rpow_of_weightPath`). For `b ≥ 0`, `β ≥ 0`: a path of a rate
+  `r` with `exp r ≤ 2^j + 1` from the pair of the weights `exp (b S(B(U)))` on the two fine
+  boxes of the side `2N` to the pair of their weights at `β` (`ReadPathStep`), with
+  `A(b; N) ≤ δ(j + 1)`, gives `A(β; 2N) ≤ 1/45` (`swapDefect4D_le_of_readPathStep`).
+* 1491 `CurvatureOfTheReadTiltAskedOnlyWhereTheComparisonRises4D`: the statement of root 1489
+  with the bound `D″(t) ≤ w` asked only at the `t` of `[0, 1]` with `D(t) ≤ h` and `D′(t) > 0`
+  (`swapDefect4D_le_of_readCurv_where_cold_and_rising`).
+
+The roots 1488 to 1491 each hold the statement along a schedule of root 1485, with the same
+group, settings, sides and conclusions, from their own form of the step at the one box of each
+stage (`ReadCurvStep`, `ReadCurvStepWhereCold`, `ReadPathStep`, `ReadCurvStepWhereRising`; the
+theorems named `simple_gap_along_lastCold_and_tendsto_of_…_at_the_stage_sides`).
 
 | root | module |
 |---|---|
@@ -307,4 +385,100 @@ statements added on 2026-12-15 and 2026-12-16.
 | 1392 | `VolumeFreeComparisonPerturbationAndBulkCancellation4D` |
 | 1393 | `TraceTermsOfTheBlockHessianAtBackgroundsWithEveryLinkNearOne4D` |
 | 1394 | `CurvedBlockIntegralFullStepAndLargeGaugeSpectral4D` |
-
+| 1395 | `BlockStepComplementWithSmallBallNormalizerAndCellwiseTail4D` |
+| 1396 | `BrydgesKennedyForestFormulaAndSmallFieldCluster4D` |
+| 1397 | `TruncatedClusterPatchExponentiationAndUMSTDischarge4D` |
+| 1398 | `EvenOddLogCoshJensenAndTwoLoopCumulantBound4D` |
+| 1399 | `FrameOfAFaithfulCarrierAndParamagneticWholeField4D` |
+| 1400 | `MultiscaleUVRGBlockPolymerEngine4D` |
+| 1401 | `GaussianWeightAlongALineOfFormsAndTheFirstPeelingStep4D` |
+| 1402 | `GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D` |
+| 1403 | `SparseWilson4D` |
+| 1404 | `SU2WilsonVariance4D` |
+| 1405 | `SparseWilsonResponse4D` |
+| 1406 | `RepairedWall1ClayCompleteBridge4D` |
+| 1407 | `CrossoverColdWindowKantorovichEngine4D` |
+| 1408 | `ParamagneticAndQuarticSplitOfTheSlopeAndDivergenceOfInvariantGradients4D` |
+| 1409 | `GaussianClusterActivitiesBoundedByTheRowSumsOfTheCouplings4D` |
+| 1410 | `GaussianClusterActivityFromAnyBlockAndThePinnedSum4D` |
+| 1411 | `ColdOrbitFromTheMomentTestsAndTheSlopeFormOfTheTest4D` |
+| 1412 | `GaussianPartitionFunctionOfCoupledBlocksAgainstTheProductOfTheBlocks4D` |
+| 1413 | `KampyleAdelicAmplitudes` |
+| 1414 | `MoebiusCoefficientsOfFunctionsOfSetsAndTheirDomination4D` |
+| 1415 | `ConnectedCoefficientsOfTheLogarithmOfARecursionWithAPinnedSum4D` |
+| 1416 | `HardCoreGasOfBlockActivitiesAndTheConnectedExpansionOfTheGaussianBlocks4D` |
+| 1417 | `ComparisonOfASystemWithItsDoubleFromTheConnectedCoefficients4D` |
+| 1418 | `ConnectedCoefficientsOfTheGaussianBlocksVanishAtUncoupledUnions4D` |
+| 1419 | `GaussianBlocksCarriedToACopyOfTheCoordinates4D` |
+| 1420 | `LinkedSetsOfADoubleCoverWithSlabsAndTheirTwoLifts4D` |
+| 1421 | `GaussianBlocksOfADoubleCoverWithSlabsAgainstTwiceTheBase4D` |
+| 1422 | `GasOfClustersOnADoubleCoverWithSlabsAgainstTwiceTheBase4D` |
+| 1423 | `SystemsOfLocalWeightsOnAProductOfProbabilitySpaces4D` |
+| 1424 | `LocalWeightsOfADoubleCoverWithSlabsAgainstTwiceTheBase4D` |
+| 1425 | `SwapDefectOfTheWilsonLatticeAsASumOverTheSetsOfLinksOutsideTheWindows4D` |
+| 1426 | `CouplingInterpolationBoundsAndTheBridgeFromTheColdWindowToTheTwoLoopThreshold4D` |
+| 1427 | `ClustersOfPlaquettesAndTheRecursionOfAMultiplicativeWeightOfTheirSets4D` |
+| 1428 | `LocalWeightsNearOneAsAGasOfClustersAndTheTailsOfTheirConnectedCoefficients4D` |
+| 1429 | `SwapDefectOfTheWilsonLatticeAtSmallCouplingFromTheGasOfClusters4D` |
+| 1430 | `FinnerInequalityOnAProductOfProbabilitySpaces4D` |
+| 1431 | `MayerWeightsOfLocalWeightsInMeanPowersAndTheTailsOfTheirConnectedCoefficients4D` |
+| 1432 | `ClosedClustersOfLocalWeightsWithConditionalMeanOne4D` |
+| 1433 | `SwapDefectOfTheWilsonLatticeFromTheSixthPowerMeanOfTheNormalizedWeight4D` |
+| 1434 | `LanglandsDualBionAsymmetry` |
+| 1435 | `LusztigFourierUniversal` |
+| 1436 | `StandardModelGroupInSU5` |
+| 1437 | `GarlandLinkGapAndNonAbelianCone` |
+| 1438 | `SlabOfCommutingProjectors` |
+| 1439 | `ThreeGaugePredicatesIndependent` |
+| 1440 | `ComparisonStepFromTheMeansOfTheSteppedWeightOverTheBlockFields4D` |
+| 1441 | `ComparisonStepFromThePolymerRemainderOfABlockKernel4D` |
+| 1442 | `ComparisonStepAfterACommonBlockKernel4D` |
+| 1443 | `BoundsOfTheRatioOfTheCoarseWeightsUnderAFurtherCommonKernel4D` |
+| 1444 | `BlockAveragesOfTheLatticeLaplacianConvergeToTheFixedPointForm4D` |
+| 1445 | `FloorOfTheBlockAveragedCovariancesAndTheBlockAveragedLaplacian4D` |
+| 1446 | `ComparisonStepWithCutOffsOfTheCoarseConfigurations4D` |
+| 1447 | `BlockAverageOfALatticeOperatorOnPlaneWaves4D` |
+| 1448 | `ComparisonStepFromTheDoublingOfEachLatticeAndTheRangeOfTheRatio4D` |
+| 1449 | `ComparisonStepAtPulledBackConfigurations4D` |
+| 1450 | `ComparisonStepFromTheMeansOfTheLogarithmOfTheRatio4D` |
+| 1451 | `EnergyCutOffPartsOfTheComparisonStepFromTheLargeFieldBound4D` |
+| 1452 | `CutOffPartOfTheBlockedWeightFromTheConditionalMomentOfTheKernel4D` |
+| 1453 | `ConditionalMomentOfTheSoftBlockKernelOnAClassOfSquares4D` |
+| 1454 | `SquaresOfThePathBlockMapAndTheCutOffPartOfTheBlockedLattice4D` |
+| 1455 | `ConditionalMomentThroughATowerOfPathBlockKernels4D` |
+| 1456 | `StepOfTheComparisonFromRelativeBoundsOfTheTwoCoarseWeightsAndTwoMeans4D` |
+| 1457 | `IdentityOfTheStepOfTheComparisonAndItsOneSidedFormsAtTheSideN4D` |
+| 1458 | `GapAlongTheLastColdCouplingsFromTwoBoundsOfTheCoarseWeightsAtAColderCoupling4D` |
+| 1459 | `SchurFormOfTheBlockStepAtThePeriodicImageOfAHalfBoxField4D` |
+| 1460 | `GapFromTheOneSidedFormsAtADepthAndTheFallOfTheirLossWithTheDepth4D` |
+| 1461 | `LinearShiftOfTheMeanOfASliceFunctionBetweenTheHalfAndTheFullBox4D` |
+| 1462 | `GapAlongTheLastColdCouplingsFromTheSlopeAtTiltZeroAndTheCurvatureOfTheTilt4D` |
+| 1463 | `StepOfTheComparisonFromSliceTermsWithTheFirstOrderPartPaid4D` |
+| 1464 | `KampylePadicIntegrals` |
+| 1465 | `KampyleRealPlace` |
+| 1466 | `F4Spin9DoorOnThe26` |
+| 1467 | `ShiftOfTheMeanOfALayerOfPlaquettesAndTheSlopeOfTheComparison4D` |
+| 1468 | `WalkAtADepthThatIsAFunctionOfTheSideAndTheSliceTermStep4D` |
+| 1469 | `CovarianceThroughTheSecondMomentOfTheSliceMeanAndFarHessianKernelEntries4D` |
+| 1470 | `MultiplicativeLawOfTheComparisonUnderASliceEnergyAtEverySlice4D` |
+| 1471 | `EffectiveActionInTheSlopeAtTiltZeroAndBudgetsWhereTheColderBoxIsDeepCold4D` |
+| 1472 | `RelativeSlopeAlongTheTiltOfTheStapledStepAndRatesPaidByADepth4D` |
+| 1473 | `ShiftOfTheMeanOfAFunctionOfTwoSlicesBetweenTwoLongCircles4D` |
+| 1474 | `SecondOrderPartOfTheCentredStepThroughTheVarianceAlongTheTilt4D` |
+| 1475 | `StepOfTheComparisonFromTermsOnTwoSlicesWithTheFirstOrderPartPaid4D` |
+| 1476 | `SlopeAtTiltZeroOfTheStapledStepFromTermsOnTwoSlicesAndTheStepWithTheCurvature4D` |
+| 1477 | `StepFromExponentialMeansOnBothBoxesAndTheShiftOfTheMeanAlongTheTilt4D` |
+| 1478 | `ShiftOfTheMeanOfATermOfASlabBetweenTwoLongCirclesWithTheSlabCarriedOver4D` |
+| 1479 | `RelativeRateOfTheShiftOfTheMeanAlongTheTiltOfTwoEnergies4D` |
+| 1480 | `StepOfTheComparisonFromTermsOfSlabsWithTheFirstOrderPartPaid4D` |
+| 1481 | `StepFromTermsOfSlabsWithTheCurvatureOfTheTiltOfTheTwoEnergies4D` |
+| 1482 | `WalkAtADepthAlongOneScheduleOfCouplingsAndTheStepsFromTermsOfSlabs4D` |
+| 1483 | `StepAlongTheTiltFromTheCoarseWeightReadOnTheFineBoxToTheFineWeight4D` |
+| 1484 | `ColdSideOfEveryStageOfTheWalkAlongAScheduleAndTheStepAskedAtOneBoxAtEachStage4D` |
+| 1485 | `StepAlongTheReadTiltAtTheOneBoxOfEachStageOfASchedule4D` |
+| 1486 | `DecayOfCorrelationsFromTheReadingOfABoxAndAtEveryStageOfASchedule4D` |
+| 1487 | `ClusteringAlongEveryAxisAtEveryStageOfAScheduleFromTheColdBoxOfTheStage4D` |
+| 1488 | `FineSquaresUnderTheBlockFieldAndTheSlopeOfTheReadTiltAtTiltZero4D` |
+| 1489 | `CurvatureOfTheReadTiltAskedOnlyAtTheColdTilts4D` |
+| 1490 | `StepAlongABrokenPathOfWeightsOnTheFineBoxesWithTheRatesOfItsLegsAdded4D` |
+| 1491 | `CurvatureOfTheReadTiltAskedOnlyWhereTheComparisonRises4D` |

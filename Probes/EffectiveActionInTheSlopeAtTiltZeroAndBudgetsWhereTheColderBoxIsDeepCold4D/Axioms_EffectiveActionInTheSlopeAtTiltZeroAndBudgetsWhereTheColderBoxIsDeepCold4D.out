@@ -1,0 +1,40 @@
+'Aperanton.EffectiveActionInTheSlopeAtTiltZeroAndBudgetsWhereTheColderBoxIsDeepCold4D.effShift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveActionInTheSlopeAtTiltZeroAndBudgetsWhereTheColderBoxIsDeepCold4D.polymerRem_stapled_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveActionInTheSlopeAtTiltZeroAndBudgetsWhereTheColderBoxIsDeepCold4D.continuous_coarseEffAction_stapled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveActionInTheSlopeAtTiltZeroAndBudgetsWhereTheColderBoxIsDeepCold4D.continuous_wilsonAction4D_eff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveActionInTheSlopeAtTiltZeroAndBudgetsWhereTheColderBoxIsDeepCold4D.ymExpect4D_polymerRem_stapled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveActionInTheSlopeAtTiltZeroAndBudgetsWhereTheColderBoxIsDeepCold4D.tiltSlope_zero_eq_effShift_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveActionInTheSlopeAtTiltZeroAndBudgetsWhereTheColderBoxIsDeepCold4D.tiltSlope_zero_le_effShift_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveActionInTheSlopeAtTiltZeroAndBudgetsWhereTheColderBoxIsDeepCold4D.effShift_sub_le_tiltSlope_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveActionInTheSlopeAtTiltZeroAndBudgetsWhereTheColderBoxIsDeepCold4D.swapDefect4D_le_of_effShift_and_curvature' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveActionInTheSlopeAtTiltZeroAndBudgetsWhereTheColderBoxIsDeepCold4D.simple_gap_along_lastCold_and_tendsto_of_deep_step_below' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveActionInTheSlopeAtTiltZeroAndBudgetsWhereTheColderBoxIsDeepCold4D.simple_gap_along_lastCold_and_tendsto_of_sliceTermStep_where_cold_at_a_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveActionInTheSlopeAtTiltZeroAndBudgetsWhereTheColderBoxIsDeepCold4D.simple_gap_along_lastCold_and_tendsto_of_tiltZeroSlopeBound_where_cold_at_a_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EffectiveActionInTheSlopeAtTiltZeroAndBudgetsWhereTheColderBoxIsDeepCold4D.simple_gap_along_lastCold_and_tendsto_of_effShift_and_curvature_where_cold_at_a_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,19 @@
+'Aperanton.ComparisonStepFromThePolymerRemainderOfABlockKernel4D.integral_wilson_mul_decoration' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComparisonStepFromThePolymerRemainderOfABlockKernel4D.comparison_step_le_of_decoration' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComparisonStepFromThePolymerRemainderOfABlockKernel4D.exp_sq_eq_exp_two_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComparisonStepFromThePolymerRemainderOfABlockKernel4D.exp_le_exp_mul_exp_of_le_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComparisonStepFromThePolymerRemainderOfABlockKernel4D.comparison_step_le_of_polymerRem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComparisonStepFromThePolymerRemainderOfABlockKernel4D.abs_comparison_step_le_of_polymerRem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

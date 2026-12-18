@@ -1,0 +1,58 @@
+'Aperanton.ClustersOfPlaquettesAndTheRecursionOfAMultiplicativeWeightOfTheirSets4D.mem_unionSupp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClustersOfPlaquettesAndTheRecursionOfAMultiplicativeWeightOfTheirSets4D.subset_unionSupp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClustersOfPlaquettesAndTheRecursionOfAMultiplicativeWeightOfTheirSets4D.unionSupp_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClustersOfPlaquettesAndTheRecursionOfAMultiplicativeWeightOfTheirSets4D.mem_comp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClustersOfPlaquettesAndTheRecursionOfAMultiplicativeWeightOfTheirSets4D.comp_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClustersOfPlaquettesAndTheRecursionOfAMultiplicativeWeightOfTheirSets4D.comp_subset_of_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClustersOfPlaquettesAndTheRecursionOfAMultiplicativeWeightOfTheirSets4D.closed_comp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClustersOfPlaquettesAndTheRecursionOfAMultiplicativeWeightOfTheirSets4D.disjoint_of_notMem_comp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClustersOfPlaquettesAndTheRecursionOfAMultiplicativeWeightOfTheirSets4D.conn_comp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClustersOfPlaquettesAndTheRecursionOfAMultiplicativeWeightOfTheirSets4D.comp_union' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClustersOfPlaquettesAndTheRecursionOfAMultiplicativeWeightOfTheirSets4D.mem_plaqIn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClustersOfPlaquettesAndTheRecursionOfAMultiplicativeWeightOfTheirSets4D.mem_clustersOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClustersOfPlaquettesAndTheRecursionOfAMultiplicativeWeightOfTheirSets4D.total_rec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClustersOfPlaquettesAndTheRecursionOfAMultiplicativeWeightOfTheirSets4D.prodWt_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClustersOfPlaquettesAndTheRecursionOfAMultiplicativeWeightOfTheirSets4D.prodWt_union' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClustersOfPlaquettesAndTheRecursionOfAMultiplicativeWeightOfTheirSets4D.total_prodWt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClustersOfPlaquettesAndTheRecursionOfAMultiplicativeWeightOfTheirSets4D.one_le_total_prodWt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClustersOfPlaquettesAndTheRecursionOfAMultiplicativeWeightOfTheirSets4D.activity_prodWt_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClustersOfPlaquettesAndTheRecursionOfAMultiplicativeWeightOfTheirSets4D.sum_activity_prodWt_mul_pow_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

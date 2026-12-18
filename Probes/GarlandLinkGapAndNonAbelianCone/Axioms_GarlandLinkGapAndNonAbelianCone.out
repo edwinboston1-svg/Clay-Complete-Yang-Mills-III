@@ -1,0 +1,15 @@
+'Aperanton.GarlandCone.tri_rot_iff' does not depend on any axioms
+'Aperanton.GarlandCone.triSum_rot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GarlandCone.triSum_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GarlandCone.triSum_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GarlandCone.triSum_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GarlandCone.garland_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GarlandCone.garland_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GarlandCone.mult_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GarlandCone.garland_vanishing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GarlandCone.hol_pureGauge' depends on axioms: [propext]
+'Aperanton.GarlandCone.cone_iff' depends on axioms: [propext]
+'Aperanton.GarlandCone.sum_coneDefect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GarlandCone.exists_pureGauge_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GarlandCone.excited_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

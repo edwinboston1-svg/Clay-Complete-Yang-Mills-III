@@ -1,0 +1,49 @@
+'Aperanton.GapFromTheOneSidedFormsAtADepthAndTheFallOfTheirLossWithTheDepth4D.pushWeight_mul_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GapFromTheOneSidedFormsAtADepthAndTheFallOfTheirLossWithTheDepth4D.integral_mul_log_le_integral_pushWeight_mul_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GapFromTheOneSidedFormsAtADepthAndTheFallOfTheirLossWithTheDepth4D.log_mean_loss_le_of_further_common_kernels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GapFromTheOneSidedFormsAtADepthAndTheFallOfTheirLossWithTheDepth4D.simple_gap_along_lastCold_and_tendsto_of_log_mean_at_a_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GapFromTheOneSidedFormsAtADepthAndTheFallOfTheirLossWithTheDepth4D.simple_gap_along_lastCold_and_tendsto_of_relative_bounds_at_a_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GapFromTheOneSidedFormsAtADepthAndTheFallOfTheirLossWithTheDepth4D.exp_le_one_add_add_sq_mul_exp_abs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GapFromTheOneSidedFormsAtADepthAndTheFallOfTheirLossWithTheDepth4D.log_div_le_of_le_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GapFromTheOneSidedFormsAtADepthAndTheFallOfTheirLossWithTheDepth4D.log_mean_exp_centred_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GapFromTheOneSidedFormsAtADepthAndTheFallOfTheirLossWithTheDepth4D.comparison_step_le_of_relative_bounds_and_centred_exp_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GapFromTheOneSidedFormsAtADepthAndTheFallOfTheirLossWithTheDepth4D.comparison_step_le_of_relative_bounds_and_centred_variance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GapFromTheOneSidedFormsAtADepthAndTheFallOfTheirLossWithTheDepth4D.simple_gap_along_lastCold_and_tendsto_of_centred_relative_bounds_at_a_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GapFromTheOneSidedFormsAtADepthAndTheFallOfTheirLossWithTheDepth4D.simple_gap_along_lastCold_and_tendsto_of_centred_variance_at_a_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GapFromTheOneSidedFormsAtADepthAndTheFallOfTheirLossWithTheDepth4D.comparison_step_le_of_doubly_centred_relative_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GapFromTheOneSidedFormsAtADepthAndTheFallOfTheirLossWithTheDepth4D.comparison_step_le_of_doubly_centred_relative_bounds_and_variance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GapFromTheOneSidedFormsAtADepthAndTheFallOfTheirLossWithTheDepth4D.simple_gap_along_lastCold_and_tendsto_of_doubly_centred_relative_bounds_at_a_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GapFromTheOneSidedFormsAtADepthAndTheFallOfTheirLossWithTheDepth4D.simple_gap_along_lastCold_and_tendsto_of_doubly_centred_variance_at_a_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

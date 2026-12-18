@@ -1,0 +1,43 @@
+'Aperanton.ExactAxis0DefectFeynmanHellmannAndTwoLoopRung4D.doubledTime_swapDefect4D_le_of_bar_nine_hundred' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactAxis0DefectFeynmanHellmannAndTwoLoopRung4D.doubledTime_swapDefect4D_le_of_aW_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactAxis0DefectFeynmanHellmannAndTwoLoopRung4D.meanPlaq4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactAxis0DefectFeynmanHellmannAndTwoLoopRung4D.card_plaquette4D_cons4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactAxis0DefectFeynmanHellmannAndTwoLoopRung4D.hasDerivAt_exactAxis0Defect_and_meanPlaq_diff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactAxis0DefectFeynmanHellmannAndTwoLoopRung4D.exactAxis0Defect_sub_eq_intervalIntegral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactAxis0DefectFeynmanHellmannAndTwoLoopRung4D.exactAxis0Defect_doubleSlice4_sub_eq_intervalIntegral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactAxis0DefectFeynmanHellmannAndTwoLoopRung4D.swapDefect4D_rung_of_finiteTime_plaquette_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactAxis0DefectFeynmanHellmannAndTwoLoopRung4D.walk_of_finiteTime_plaquette_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactAxis0DefectFeynmanHellmannAndTwoLoopRung4D.twoLoopStep_cold_rung_of_plaquette_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactAxis0DefectFeynmanHellmannAndTwoLoopRung4D.unboundedCold_of_fiveStep_twoLoop_plaquette_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactAxis0DefectFeynmanHellmannAndTwoLoopRung4D.u1FundRep4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactAxis0DefectFeynmanHellmannAndTwoLoopRung4D.zero_coupling_and_smallStep_cold_dyadic8' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactAxis0DefectFeynmanHellmannAndTwoLoopRung4D.margin_and_carrier_foils' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

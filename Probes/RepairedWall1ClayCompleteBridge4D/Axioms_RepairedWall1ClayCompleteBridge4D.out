@@ -1,0 +1,36 @@
+'Aperanton.RepairedWall1ClayCompleteBridge4D.faithfulOneLoopSlope_pos_bridge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RepairedWall1ClayCompleteBridge4D.swapDefect4D_nonneg_of_carrier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RepairedWall1ClayCompleteBridge4D.swapDefect4D_double68_of_carrier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RepairedWall1ClayCompleteBridge4D.coldOrbit_of_grounded_power_tolerant_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RepairedWall1ClayCompleteBridge4D.groundedColdChain_of_single_anchor_and_rgStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RepairedWall1ClayCompleteBridge4D.groundedColdChain_of_wall1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RepairedWall1ClayCompleteBridge4D.transmutation_and_unboundedCold_of_groundedColdChain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RepairedWall1ClayCompleteBridge4D.clayComplete4D_of_groundedColdChain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RepairedWall1ClayCompleteBridge4D.clayComplete4D_of_exact_repaired_wall1_chain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RepairedWall1ClayCompleteBridge4D.clayComplete4D_of_repaired_wall1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RepairedWall1ClayCompleteBridge4D.clayComplete4D_of_lastCold_and_repaired_rgStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RepairedWall1ClayCompleteBridge4D.not_wall1Grounded_of_terminal_hot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,52 @@
+'Aperanton.BlockStepComplementWithSmallBallNormalizerAndCellwiseTail4D.stapledLinkNorm_ge_haarBumpMass_mul_exp_stapledLinkAct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepComplementWithSmallBallNormalizerAndCellwiseTail4D.linkKerCap_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepComplementWithSmallBallNormalizerAndCellwiseTail4D.stapledLinkKer_le_linkKerCap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepComplementWithSmallBallNormalizerAndCellwiseTail4D.stapledBlockKer_le_pow_linkKerCap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepComplementWithSmallBallNormalizerAndCellwiseTail4D.chartComplementCap_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepComplementWithSmallBallNormalizerAndCellwiseTail4D.blockIntegrand_le_chartComplementCap_of_not_mem_chartSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepComplementWithSmallBallNormalizerAndCellwiseTail4D.setIntegral_compl_chartSet_wilson_le_chartComplementCap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepComplementWithSmallBallNormalizerAndCellwiseTail4D.haarBumpMass_ge_half_inv_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepComplementWithSmallBallNormalizerAndCellwiseTail4D.linkKerCap_le_two_mul_pow_mul_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepComplementWithSmallBallNormalizerAndCellwiseTail4D.linkKerCap_at_inverse_scale_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepComplementWithSmallBallNormalizerAndCellwiseTail4D.stepStapledWeight_wilson_eq_chartSet_add_compl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepComplementWithSmallBallNormalizerAndCellwiseTail4D.stepStapledWeight_wilson_log_ratio_le_max_compl_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepComplementWithSmallBallNormalizerAndCellwiseTail4D.stepStapledNonChartTail_eq_sum_exactNonChartSector' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepComplementWithSmallBallNormalizerAndCellwiseTail4D.setIntegral_compl_chartSet_wilson_le_sum_exactNonChartSector_add_roughCap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepComplementWithSmallBallNormalizerAndCellwiseTail4D.stepStapledWeight_wilson_log_ratio_sandwich_relative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepComplementWithSmallBallNormalizerAndCellwiseTail4D.covSmoothQuarter_chartIntegral_absolute_bounds_of_gradBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockStepComplementWithSmallBallNormalizerAndCellwiseTail4D.stepStapledWeight_wilson_log_ratio_sandwich_closedForm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

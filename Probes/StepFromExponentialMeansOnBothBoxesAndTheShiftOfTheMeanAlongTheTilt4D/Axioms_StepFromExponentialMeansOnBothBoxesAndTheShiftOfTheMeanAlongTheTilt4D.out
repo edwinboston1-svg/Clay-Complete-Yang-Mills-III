@@ -1,0 +1,61 @@
+'Aperanton.StepFromExponentialMeansOnBothBoxesAndTheShiftOfTheMeanAlongTheTilt4D.sub_le_of_deriv_le_on_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepFromExponentialMeansOnBothBoxesAndTheShiftOfTheMeanAlongTheTilt4D.tiltMom_zero_at_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepFromExponentialMeansOnBothBoxesAndTheShiftOfTheMeanAlongTheTilt4D.tiltMom_zero_at_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepFromExponentialMeansOnBothBoxesAndTheShiftOfTheMeanAlongTheTilt4D.tiltMean_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepFromExponentialMeansOnBothBoxesAndTheShiftOfTheMeanAlongTheTilt4D.log_tiltMom_zero_hasDerivAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepFromExponentialMeansOnBothBoxesAndTheShiftOfTheMeanAlongTheTilt4D.tiltMean_hasDerivAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepFromExponentialMeansOnBothBoxesAndTheShiftOfTheMeanAlongTheTilt4D.tiltVar_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepFromExponentialMeansOnBothBoxesAndTheShiftOfTheMeanAlongTheTilt4D.tiltMean_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepFromExponentialMeansOnBothBoxesAndTheShiftOfTheMeanAlongTheTilt4D.two_log_ymExpect_exp_centred_le_of_tiltVar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepFromExponentialMeansOnBothBoxesAndTheShiftOfTheMeanAlongTheTilt4D.two_log_tiltMom_sub_le_of_meanShift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepFromExponentialMeansOnBothBoxesAndTheShiftOfTheMeanAlongTheTilt4D.two_log_tiltMom_sub_le_of_curvature' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepFromExponentialMeansOnBothBoxesAndTheShiftOfTheMeanAlongTheTilt4D.comparison_step_le_of_weight_bounds_and_two_exp_means' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepFromExponentialMeansOnBothBoxesAndTheShiftOfTheMeanAlongTheTilt4D.comparison_step_le_of_envelopes_and_two_exp_means' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepFromExponentialMeansOnBothBoxesAndTheShiftOfTheMeanAlongTheTilt4D.comparison_step_le_of_envelopes_and_tilt_mean_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepFromExponentialMeansOnBothBoxesAndTheShiftOfTheMeanAlongTheTilt4D.comparison_step_le_of_envelopes_slope_and_curvature' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepFromExponentialMeansOnBothBoxesAndTheShiftOfTheMeanAlongTheTilt4D.comparison_step_le_of_energy_bounds_and_tilt_mean_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepFromExponentialMeansOnBothBoxesAndTheShiftOfTheMeanAlongTheTilt4D.twoSliceTermStep_of_tiltVar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepFromExponentialMeansOnBothBoxesAndTheShiftOfTheMeanAlongTheTilt4D.sliceTermStep_of_tiltVar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepFromExponentialMeansOnBothBoxesAndTheShiftOfTheMeanAlongTheTilt4D.simple_gap_along_lastCold_and_tendsto_of_tilt_mean_shift_at_a_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepFromExponentialMeansOnBothBoxesAndTheShiftOfTheMeanAlongTheTilt4D.simple_gap_along_lastCold_and_tendsto_of_tilt_mean_shift_where_cold_at_a_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

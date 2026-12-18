@@ -1,0 +1,34 @@
+'Aperanton.GaussianPartitionFunctionOfCoupledBlocksAgainstTheProductOfTheBlocks4D.mul_exp_neg_le_one_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianPartitionFunctionOfCoupledBlocksAgainstTheProductOfTheBlocks4D.one_add_mul_exp_neg_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianPartitionFunctionOfCoupledBlocksAgainstTheProductOfTheBlocks4D.removal_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianPartitionFunctionOfCoupledBlocksAgainstTheProductOfTheBlocks4D.step_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianPartitionFunctionOfCoupledBlocksAgainstTheProductOfTheBlocks4D.ratio_bounds_of_pinned_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianPartitionFunctionOfCoupledBlocksAgainstTheProductOfTheBlocks4D.exp_bounds_of_pinned_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianPartitionFunctionOfCoupledBlocksAgainstTheProductOfTheBlocks4D.partFn_eq_single_mul_add_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianPartitionFunctionOfCoupledBlocksAgainstTheProductOfTheBlocks4D.partRatio_rec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianPartitionFunctionOfCoupledBlocksAgainstTheProductOfTheBlocks4D.partRatio_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianPartitionFunctionOfCoupledBlocksAgainstTheProductOfTheBlocks4D.partFn_pos_and_exp_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianPartitionFunctionOfCoupledBlocksAgainstTheProductOfTheBlocks4D.partFn_one_block_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

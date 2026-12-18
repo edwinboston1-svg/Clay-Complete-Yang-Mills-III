@@ -1,0 +1,28 @@
+'Aperanton.WalkAtADepthAlongOneScheduleOfCouplingsAndTheStepsFromTermsOfSlabs4D.unboundedCold_of_two_deep_step_along_schedule' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalkAtADepthAlongOneScheduleOfCouplingsAndTheStepsFromTermsOfSlabs4D.simple_unboundedCold_of_two_deep_step_along_schedule' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalkAtADepthAlongOneScheduleOfCouplingsAndTheStepsFromTermsOfSlabs4D.simple_gap_along_lastCold_and_tendsto_of_two_deep_step_along_schedule' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalkAtADepthAlongOneScheduleOfCouplingsAndTheStepsFromTermsOfSlabs4D.simple_gap_along_lastCold_and_tendsto_of_slabTermStep_along_schedule' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalkAtADepthAlongOneScheduleOfCouplingsAndTheStepsFromTermsOfSlabs4D.simple_gap_along_lastCold_and_tendsto_of_slabTermCurvatureStep_along_schedule' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalkAtADepthAlongOneScheduleOfCouplingsAndTheStepsFromTermsOfSlabs4D.simple_gap_along_lastCold_and_tendsto_of_stapledSlabSandwich_along_schedule' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalkAtADepthAlongOneScheduleOfCouplingsAndTheStepsFromTermsOfSlabs4D.RelativeShiftStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalkAtADepthAlongOneScheduleOfCouplingsAndTheStepsFromTermsOfSlabs4D.swapDefect4D_le_of_relativeShiftStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalkAtADepthAlongOneScheduleOfCouplingsAndTheStepsFromTermsOfSlabs4D.simple_gap_along_lastCold_and_tendsto_of_relativeShiftStep_along_schedule' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

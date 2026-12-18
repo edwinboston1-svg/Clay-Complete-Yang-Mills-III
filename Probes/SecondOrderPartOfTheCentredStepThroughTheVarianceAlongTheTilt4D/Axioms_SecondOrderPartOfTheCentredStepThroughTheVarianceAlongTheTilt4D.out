@@ -1,0 +1,55 @@
+'Aperanton.SecondOrderPartOfTheCentredStepThroughTheVarianceAlongTheTilt4D.le_taylor_two_of_deriv2_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondOrderPartOfTheCentredStepThroughTheVarianceAlongTheTilt4D.var_form' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondOrderPartOfTheCentredStepThroughTheVarianceAlongTheTilt4D.var_shift_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondOrderPartOfTheCentredStepThroughTheVarianceAlongTheTilt4D.continuous_tiltMom_integrand' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondOrderPartOfTheCentredStepThroughTheVarianceAlongTheTilt4D.hasDerivAt_tiltMom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondOrderPartOfTheCentredStepThroughTheVarianceAlongTheTilt4D.tiltMom_zero_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondOrderPartOfTheCentredStepThroughTheVarianceAlongTheTilt4D.hasDerivAt_log_tiltMom_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondOrderPartOfTheCentredStepThroughTheVarianceAlongTheTilt4D.hasDerivAt_tiltMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondOrderPartOfTheCentredStepThroughTheVarianceAlongTheTilt4D.log_tiltMom_zero_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondOrderPartOfTheCentredStepThroughTheVarianceAlongTheTilt4D.tiltVar_le_sq_of_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondOrderPartOfTheCentredStepThroughTheVarianceAlongTheTilt4D.tiltVar_sub_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondOrderPartOfTheCentredStepThroughTheVarianceAlongTheTilt4D.log_mean_exp_centred_le_of_tiltVar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondOrderPartOfTheCentredStepThroughTheVarianceAlongTheTilt4D.log_mean_exp_centred_le_half_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondOrderPartOfTheCentredStepThroughTheVarianceAlongTheTilt4D.comparison_step_le_of_doubly_centred_relative_bounds_and_tiltVar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondOrderPartOfTheCentredStepThroughTheVarianceAlongTheTilt4D.comparison_step_le_of_doubly_centred_relative_bounds_and_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondOrderPartOfTheCentredStepThroughTheVarianceAlongTheTilt4D.simple_gap_along_lastCold_and_tendsto_of_doubly_centred_tiltVar_at_a_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondOrderPartOfTheCentredStepThroughTheVarianceAlongTheTilt4D.simple_gap_along_lastCold_and_tendsto_of_doubly_centred_range_at_a_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondOrderPartOfTheCentredStepThroughTheVarianceAlongTheTilt4D.simple_gap_along_lastCold_and_tendsto_of_doubly_centred_tiltVar_where_cold_at_a_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

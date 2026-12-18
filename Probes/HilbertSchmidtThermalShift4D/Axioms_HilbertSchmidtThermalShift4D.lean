@@ -1,0 +1,21 @@
+import Aperanton.HilbertSchmidtThermalShift4D
+
+#print axioms Aperanton.HilbertSchmidtThermalShift4D.div_mul_self_of_ne
+#print axioms Aperanton.HilbertSchmidtThermalShift4D.shift_div_form
+#print axioms Aperanton.HilbertSchmidtThermalShift4D.exp_ratio_cancel
+#print axioms Aperanton.HilbertSchmidtThermalShift4D.trace_shift_sq_le
+#print axioms Aperanton.HilbertSchmidtThermalShift4D.trace_comb_mul_comb_plain
+#print axioms Aperanton.HilbertSchmidtThermalShift4D.comb_block_mul_pow_trace
+#print axioms Aperanton.HilbertSchmidtThermalShift4D.comb_block_transpose_mul_trace
+#print axioms Aperanton.HilbertSchmidtThermalShift4D.comb_trace_shift_sq_le
+#print axioms Aperanton.HilbertSchmidtThermalShift4D.slabProd
+#print axioms Aperanton.HilbertSchmidtThermalShift4D.gramSlice_transpose
+#print axioms Aperanton.HilbertSchmidtThermalShift4D.meanWord_prod
+#print axioms Aperanton.HilbertSchmidtThermalShift4D.pairWord_prod
+#print axioms Aperanton.HilbertSchmidtThermalShift4D.poly_hilbertSchmidt_shift
+#print axioms Aperanton.HilbertSchmidtThermalShift4D.tendsto_gram_pow_trace
+#print axioms Aperanton.HilbertSchmidtThermalShift4D.card_plaquette_time_mul
+#print axioms Aperanton.HilbertSchmidtThermalShift4D.exp_card_time_mul
+#print axioms Aperanton.HilbertSchmidtThermalShift4D.wilson_hilbertSchmidt_shift
+
+-- DECLARATIONS LISTED 17

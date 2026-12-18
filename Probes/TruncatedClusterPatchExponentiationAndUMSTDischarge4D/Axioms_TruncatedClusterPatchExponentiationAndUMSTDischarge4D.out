@@ -1,0 +1,31 @@
+'Aperanton.TruncatedClusterPatchExponentiationAndUMSTDischarge4D.kpTruncatedClusterSplit_uniform_patch_and_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TruncatedClusterPatchExponentiationAndUMSTDischarge4D.kpCutoffZero_volume_collapse_foil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TruncatedClusterPatchExponentiationAndUMSTDischarge4D.exp_sub_one_abs_le_two_mul_abs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TruncatedClusterPatchExponentiationAndUMSTDischarge4D.umst4c_pureExponent_weakenedStepRecord_of_kpTail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TruncatedClusterPatchExponentiationAndUMSTDischarge4D.umst4c_additive_wall_eliminated_by_truncated_patch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TruncatedClusterPatchExponentiationAndUMSTDischarge4D.kpTruncatedPatch_mandatoryCover_exitTube_projection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TruncatedClusterPatchExponentiationAndUMSTDischarge4D.kpTruncatedPatch_hotWilson_exclusion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TruncatedClusterPatchExponentiationAndUMSTDischarge4D.kpTruncatedPatch_scoped_poincare_cold_bridge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TruncatedClusterPatchExponentiationAndUMSTDischarge4D.l3Line_twoLoop_sweetSpot_step_closure_4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TruncatedClusterPatchExponentiationAndUMSTDischarge4D.tcpe_su2_and_su3_anchor_and_candor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

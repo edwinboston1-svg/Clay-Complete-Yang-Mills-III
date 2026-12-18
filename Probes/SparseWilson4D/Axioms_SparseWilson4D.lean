@@ -1,11 +1,5 @@
-/-
-Copyright (c) 2026 Edwin Boston III. All rights reserved.
-Released under Apache 2.0 license as described in the file LICENSE.
-Authors: Edwin Boston III
--/
 import Aperanton.SparseWilson4D
 
-/-! Axiom dependencies of every theorem and lemma of the sparse Wilson comparison. -/
 set_option autoImplicit false
 
 #print axioms Aperanton.SparseWilson.witness_size

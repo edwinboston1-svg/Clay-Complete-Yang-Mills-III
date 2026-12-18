@@ -1,0 +1,34 @@
+'Aperanton.HilbertSchmidtThermalShift4D.div_mul_self_of_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.HilbertSchmidtThermalShift4D.shift_div_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.HilbertSchmidtThermalShift4D.exp_ratio_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.HilbertSchmidtThermalShift4D.trace_shift_sq_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.HilbertSchmidtThermalShift4D.trace_comb_mul_comb_plain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HilbertSchmidtThermalShift4D.comb_block_mul_pow_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HilbertSchmidtThermalShift4D.comb_block_transpose_mul_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HilbertSchmidtThermalShift4D.comb_trace_shift_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HilbertSchmidtThermalShift4D.slabProd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.HilbertSchmidtThermalShift4D.gramSlice_transpose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.HilbertSchmidtThermalShift4D.meanWord_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.HilbertSchmidtThermalShift4D.pairWord_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.HilbertSchmidtThermalShift4D.poly_hilbertSchmidt_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HilbertSchmidtThermalShift4D.tendsto_gram_pow_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HilbertSchmidtThermalShift4D.card_plaquette_time_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HilbertSchmidtThermalShift4D.exp_card_time_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.HilbertSchmidtThermalShift4D.wilson_hilbertSchmidt_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

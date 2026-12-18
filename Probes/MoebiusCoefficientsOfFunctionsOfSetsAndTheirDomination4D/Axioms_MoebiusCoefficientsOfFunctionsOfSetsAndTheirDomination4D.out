@@ -1,0 +1,97 @@
+'Aperanton.MoebiusCoefficientsOfFunctionsOfSetsAndTheirDomination4D.disjoint_powerset_image_insert' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MoebiusCoefficientsOfFunctionsOfSetsAndTheirDomination4D.insert_injOn_powerset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MoebiusCoefficientsOfFunctionsOfSetsAndTheirDomination4D.mob_insert' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MoebiusCoefficientsOfFunctionsOfSetsAndTheirDomination4D.sum_mob_powerset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MoebiusCoefficientsOfFunctionsOfSetsAndTheirDomination4D.mob_eq_of_sum_powerset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MoebiusCoefficientsOfFunctionsOfSetsAndTheirDomination4D.mob_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MoebiusCoefficientsOfFunctionsOfSetsAndTheirDomination4D.mob_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MoebiusCoefficientsOfFunctionsOfSetsAndTheirDomination4D.mob_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MoebiusCoefficientsOfFunctionsOfSetsAndTheirDomination4D.mob_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MoebiusCoefficientsOfFunctionsOfSetsAndTheirDomination4D.mob_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MoebiusCoefficientsOfFunctionsOfSetsAndTheirDomination4D.mob_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MoebiusCoefficientsOfFunctionsOfSetsAndTheirDomination4D.mob_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MoebiusCoefficientsOfFunctionsOfSetsAndTheirDomination4D.mob_ind' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MoebiusCoefficientsOfFunctionsOfSetsAndTheirDomination4D.mob_restrict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MoebiusCoefficientsOfFunctionsOfSetsAndTheirDomination4D.mob_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MoebiusCoefficientsOfFunctionsOfSetsAndTheirDomination4D.mob_eq_zero_of_additive_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MoebiusCoefficientsOfFunctionsOfSetsAndTheirDomination4D.mob_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MoebiusCoefficientsOfFunctionsOfSetsAndTheirDomination4D.Dom.coeff_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MoebiusCoefficientsOfFunctionsOfSetsAndTheirDomination4D.Dom.abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MoebiusCoefficientsOfFunctionsOfSetsAndTheirDomination4D.Dom.congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MoebiusCoefficientsOfFunctionsOfSetsAndTheirDomination4D.Dom.mono_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MoebiusCoefficientsOfFunctionsOfSetsAndTheirDomination4D.Dom.add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MoebiusCoefficientsOfFunctionsOfSetsAndTheirDomination4D.Dom.sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MoebiusCoefficientsOfFunctionsOfSetsAndTheirDomination4D.Dom.smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MoebiusCoefficientsOfFunctionsOfSetsAndTheirDomination4D.Dom.smul_of_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MoebiusCoefficientsOfFunctionsOfSetsAndTheirDomination4D.Dom.mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MoebiusCoefficientsOfFunctionsOfSetsAndTheirDomination4D.dom_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MoebiusCoefficientsOfFunctionsOfSetsAndTheirDomination4D.dom_ind' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MoebiusCoefficientsOfFunctionsOfSetsAndTheirDomination4D.Dom.pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MoebiusCoefficientsOfFunctionsOfSetsAndTheirDomination4D.Dom.of_hasSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MoebiusCoefficientsOfFunctionsOfSetsAndTheirDomination4D.Dom.inv_one_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MoebiusCoefficientsOfFunctionsOfSetsAndTheirDomination4D.Dom.log_one_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

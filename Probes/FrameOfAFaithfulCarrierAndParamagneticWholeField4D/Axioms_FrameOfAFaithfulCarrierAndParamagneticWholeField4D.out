@@ -1,0 +1,55 @@
+'Aperanton.FrameOfAFaithfulCarrierAndParamagneticWholeField4D.real_smul_eq_complex_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FrameOfAFaithfulCarrierAndParamagneticWholeField4D.sum_bracket_pair_eq_killingBilinear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FrameOfAFaithfulCarrierAndParamagneticWholeField4D.carrierBasis_isFrobOrthonormal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FrameOfAFaithfulCarrierAndParamagneticWholeField4D.carrierBasis_span' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FrameOfAFaithfulCarrierAndParamagneticWholeField4D.frobInner_carrierBasis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FrameOfAFaithfulCarrierAndParamagneticWholeField4D.carrierBasis_bracket' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FrameOfAFaithfulCarrierAndParamagneticWholeField4D.carrierBasis_killing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FrameOfAFaithfulCarrierAndParamagneticWholeField4D.carrierFrame_T' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FrameOfAFaithfulCarrierAndParamagneticWholeField4D.keepsSpan_carrierFrame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FrameOfAFaithfulCarrierAndParamagneticWholeField4D.keepsSpan_carrierFrame_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FrameOfAFaithfulCarrierAndParamagneticWholeField4D.plaquetteHolonomy4D_carrierField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FrameOfAFaithfulCarrierAndParamagneticWholeField4D.wilsonHessMatPara_sq_sum_carrier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FrameOfAFaithfulCarrierAndParamagneticWholeField4D.wilsonHessMatPara_logDet_le_carrier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FrameOfAFaithfulCarrierAndParamagneticWholeField4D.energy_carrierField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FrameOfAFaithfulCarrierAndParamagneticWholeField4D.off_floor_with_cos_carrier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FrameOfAFaithfulCarrierAndParamagneticWholeField4D.determinant_with_cos_carrier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FrameOfAFaithfulCarrierAndParamagneticWholeField4D.exists_colorFrame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FrameOfAFaithfulCarrierAndParamagneticWholeField4D.exists_lieSubalgebraFrame_of_dim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

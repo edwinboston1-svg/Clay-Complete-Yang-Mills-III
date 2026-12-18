@@ -1,0 +1,22 @@
+'Aperanton.BrydgesKennedyForestFormulaAndSmallFieldCluster4D.bkar_ultrametric_interp_posSemidef_and_nonPsd_foil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BrydgesKennedyForestFormulaAndSmallFieldCluster4D.bkar_single_root_peeling_ftc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BrydgesKennedyForestFormulaAndSmallFieldCluster4D.bkar_cluster_peeling_eq_partition_and_hardCore_polymer_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BrydgesKennedyForestFormulaAndSmallFieldCluster4D.bkar_pinned_kp_depth_bound_volume_independent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BrydgesKennedyForestFormulaAndSmallFieldCluster4D.bkar_doubled_cover_short_exact_cancel_and_sfbl4_discharge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BrydgesKennedyForestFormulaAndSmallFieldCluster4D.bkar_massless_zero_decay_volume_divergence_foil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BrydgesKennedyForestFormulaAndSmallFieldCluster4D.bkar_su2_su3_u1_smallField_cluster_and_sfbl4_weld_4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

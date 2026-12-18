@@ -1,0 +1,8 @@
+import Aperanton.F4Spin9DoorOnThe26
+
+set_option autoImplicit false
+
+#print axioms Aperanton.ExceptionalCompactLieGroups4D.f4Rep26_spin9Gen
+#print axioms Aperanton.ExceptionalCompactLieGroups4D.exists_f4CompactGroup_exp
+#print axioms Aperanton.ExceptionalCompactLieGroups4D.f4Rep26_map_conj
+#print axioms Aperanton.ExceptionalCompactLieGroups4D.det_exp_eq_one_of_trace_eq_zero

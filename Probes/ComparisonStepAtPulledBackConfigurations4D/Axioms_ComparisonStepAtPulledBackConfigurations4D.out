@@ -1,0 +1,13 @@
+'Aperanton.ComparisonStepAtPulledBackConfigurations4D.decoration_pullback_mul_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComparisonStepAtPulledBackConfigurations4D.decoration_sq_le_of_coarse_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComparisonStepAtPulledBackConfigurations4D.comparison_step_le_of_coarse_doubling_at_pullbacks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComparisonStepAtPulledBackConfigurations4D.comparison_step_le_of_doubling_at_pullbacks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

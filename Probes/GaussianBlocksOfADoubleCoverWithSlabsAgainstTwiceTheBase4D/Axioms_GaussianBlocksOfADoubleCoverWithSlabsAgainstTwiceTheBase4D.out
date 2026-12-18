@@ -1,0 +1,32 @@
+'Aperanton.GaussianBlocksOfADoubleCoverWithSlabsAgainstTwiceTheBase4D.conn_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianBlocksOfADoubleCoverWithSlabsAgainstTwiceTheBase4D.linked_of_conn_partRatio_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianBlocksOfADoubleCoverWithSlabsAgainstTwiceTheBase4D.exists_copies' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianBlocksOfADoubleCoverWithSlabsAgainstTwiceTheBase4D.partFn_and_conn_of_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianBlocksOfADoubleCoverWithSlabsAgainstTwiceTheBase4D.abs_log_partFn_cover_sub_two_mul_log_partFn_base_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianBlocksOfADoubleCoverWithSlabsAgainstTwiceTheBase4D.abs_log_partFn_cover_sub_two_mul_log_partFn_base_le_of_pinned_sums' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianBlocksOfADoubleCoverWithSlabsAgainstTwiceTheBase4D.red_intCast' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.GaussianBlocksOfADoubleCoverWithSlabsAgainstTwiceTheBase4D.red_natCast_self' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.GaussianBlocksOfADoubleCoverWithSlabsAgainstTwiceTheBase4D.eq_or_eq_add_of_red_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianBlocksOfADoubleCoverWithSlabsAgainstTwiceTheBase4D.slabCover_torus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianBlocksOfADoubleCoverWithSlabsAgainstTwiceTheBase4D.coordCover_torus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

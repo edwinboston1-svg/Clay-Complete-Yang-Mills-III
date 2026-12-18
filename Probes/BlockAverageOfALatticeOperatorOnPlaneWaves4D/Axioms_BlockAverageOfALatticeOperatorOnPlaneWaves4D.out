@@ -1,0 +1,82 @@
+'Aperanton.BlockAverageOfALatticeOperatorOnPlaneWaves4D.wave1_add_int' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAverageOfALatticeOperatorOnPlaneWaves4D.wave1_add_angle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAverageOfALatticeOperatorOnPlaneWaves4D.wave1_mul_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAverageOfALatticeOperatorOnPlaneWaves4D.wave1_zero_int' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAverageOfALatticeOperatorOnPlaneWaves4D.wave1_zero_angle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAverageOfALatticeOperatorOnPlaneWaves4D.wave1_two_pi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAverageOfALatticeOperatorOnPlaneWaves4D.wave1_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAverageOfALatticeOperatorOnPlaneWaves4D.wave1_neg_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAverageOfALatticeOperatorOnPlaneWaves4D.wave1_pi_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAverageOfALatticeOperatorOnPlaneWaves4D.wave1_pi_neg_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAverageOfALatticeOperatorOnPlaneWaves4D.wave1_pi_two_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAverageOfALatticeOperatorOnPlaneWaves4D.wave1_aliasShift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAverageOfALatticeOperatorOnPlaneWaves4D.half_one_add_wave_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAverageOfALatticeOperatorOnPlaneWaves4D.two_sub_wave_sub_wave' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAverageOfALatticeOperatorOnPlaneWaves4D.wave1_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAverageOfALatticeOperatorOnPlaneWaves4D.sum_bool_prod_complex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAverageOfALatticeOperatorOnPlaneWaves4D.blockSumL_planeWave' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAverageOfALatticeOperatorOnPlaneWaves4D.prolongL_planeWave' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAverageOfALatticeOperatorOnPlaneWaves4D.planeWave_two_mul_halfMom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAverageOfALatticeOperatorOnPlaneWaves4D.acoef_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAverageOfALatticeOperatorOnPlaneWaves4D.blockCov_planeWave' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAverageOfALatticeOperatorOnPlaneWaves4D.hasSymbolOn_blockCov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAverageOfALatticeOperatorOnPlaneWaves4D.hasSymbolOn_iterate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAverageOfALatticeOperatorOnPlaneWaves4D.planeWave_add_single' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAverageOfALatticeOperatorOnPlaneWaves4D.negLapL_planeWave' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAverageOfALatticeOperatorOnPlaneWaves4D.hasSymbolOn_latticeCov_of_green' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockAverageOfALatticeOperatorOnPlaneWaves4D.block_averages_of_a_green_operator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

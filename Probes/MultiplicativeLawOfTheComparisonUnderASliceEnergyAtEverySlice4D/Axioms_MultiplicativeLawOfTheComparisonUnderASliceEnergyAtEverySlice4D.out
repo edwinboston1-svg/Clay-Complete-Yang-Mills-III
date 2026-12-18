@@ -1,0 +1,136 @@
+'Aperanton.MultiplicativeLawOfTheComparisonUnderASliceEnergyAtEverySlice4D.one_sub_exp_neg_le_mul_exp_of_deriv_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplicativeLawOfTheComparisonUnderASliceEnergyAtEverySlice4D.mul_exp_neg_le_one_sub_exp_neg_of_le_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplicativeLawOfTheComparisonUnderASliceEnergyAtEverySlice4D.mul_div_self_cancel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplicativeLawOfTheComparisonUnderASliceEnergyAtEverySlice4D.integrable_of_integral_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplicativeLawOfTheComparisonUnderASliceEnergyAtEverySlice4D.log_le_add_log_of_le_exp_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplicativeLawOfTheComparisonUnderASliceEnergyAtEverySlice4D.add_log_le_log_of_exp_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplicativeLawOfTheComparisonUnderASliceEnergyAtEverySlice4D.le_two_mul_of_one_sub_exp_neg_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplicativeLawOfTheComparisonUnderASliceEnergyAtEverySlice4D.abs_ratio_shift_le_of' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplicativeLawOfTheComparisonUnderASliceEnergyAtEverySlice4D.abs_two_mul_sum_sub_sum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplicativeLawOfTheComparisonUnderASliceEnergyAtEverySlice4D.continuous_sliceEnergy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplicativeLawOfTheComparisonUnderASliceEnergyAtEverySlice4D.prod_exp_slice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplicativeLawOfTheComparisonUnderASliceEnergyAtEverySlice4D.insAt_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplicativeLawOfTheComparisonUnderASliceEnergyAtEverySlice4D.insAt_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplicativeLawOfTheComparisonUnderASliceEnergyAtEverySlice4D.one_le_polyBoltzmann' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplicativeLawOfTheComparisonUnderASliceEnergyAtEverySlice4D.insGram_const_mul_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplicativeLawOfTheComparisonUnderASliceEnergyAtEverySlice4D.tiltGram_posSemidef' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplicativeLawOfTheComparisonUnderASliceEnergyAtEverySlice4D.tiltIns_posSemidef' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplicativeLawOfTheComparisonUnderASliceEnergyAtEverySlice4D.smul_tiltGram_sub_tiltIns_posSemidef' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplicativeLawOfTheComparisonUnderASliceEnergyAtEverySlice4D.poly_integral_prod_eq_trace_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplicativeLawOfTheComparisonUnderASliceEnergyAtEverySlice4D.poly_integral_prod_mul_eq_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplicativeLawOfTheComparisonUnderASliceEnergyAtEverySlice4D.poly_tilt_integral_eq_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplicativeLawOfTheComparisonUnderASliceEnergyAtEverySlice4D.poly_tilt_integral_mul_eq_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplicativeLawOfTheComparisonUnderASliceEnergyAtEverySlice4D.tiltGram_pow_trace_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplicativeLawOfTheComparisonUnderASliceEnergyAtEverySlice4D.polyExpect_tilt_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplicativeLawOfTheComparisonUnderASliceEnergyAtEverySlice4D.polyExpect_tilt_mul_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplicativeLawOfTheComparisonUnderASliceEnergyAtEverySlice4D.integral_boltzmann_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplicativeLawOfTheComparisonUnderASliceEnergyAtEverySlice4D.expZ_tilt_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplicativeLawOfTheComparisonUnderASliceEnergyAtEverySlice4D.expMean_tilt_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplicativeLawOfTheComparisonUnderASliceEnergyAtEverySlice4D.expMean_finsetSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplicativeLawOfTheComparisonUnderASliceEnergyAtEverySlice4D.exp_add_mul_boltzmann' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplicativeLawOfTheComparisonUnderASliceEnergyAtEverySlice4D.integral_le_exp_mul_expZ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplicativeLawOfTheComparisonUnderASliceEnergyAtEverySlice4D.exp_mul_expZ_le_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplicativeLawOfTheComparisonUnderASliceEnergyAtEverySlice4D.swapDefect4D_eq_two_log_sub_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplicativeLawOfTheComparisonUnderASliceEnergyAtEverySlice4D.sliceTiltDefect_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplicativeLawOfTheComparisonUnderASliceEnergyAtEverySlice4D.exp_sliceTiltDefect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplicativeLawOfTheComparisonUnderASliceEnergyAtEverySlice4D.hasDerivAt_sliceTiltDefect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplicativeLawOfTheComparisonUnderASliceEnergyAtEverySlice4D.tilted_slice_shift_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplicativeLawOfTheComparisonUnderASliceEnergyAtEverySlice4D.abs_sliceTiltSlope_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplicativeLawOfTheComparisonUnderASliceEnergyAtEverySlice4D.one_sub_exp_neg_sliceTiltDefect_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplicativeLawOfTheComparisonUnderASliceEnergyAtEverySlice4D.mul_exp_neg_le_one_sub_exp_neg_sliceTiltDefect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplicativeLawOfTheComparisonUnderASliceEnergyAtEverySlice4D.comparison_step_le_of_slice_potential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplicativeLawOfTheComparisonUnderASliceEnergyAtEverySlice4D.comparison_step_mul_law_of_slice_potential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplicativeLawOfTheComparisonUnderASliceEnergyAtEverySlice4D.comparison_step_le_of_slice_potential_of_cold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplicativeLawOfTheComparisonUnderASliceEnergyAtEverySlice4D.simple_gap_along_lastCold_and_tendsto_of_slice_potential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplicativeLawOfTheComparisonUnderASliceEnergyAtEverySlice4D.simple_gap_along_lastCold_and_tendsto_of_slice_potential_at_a_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

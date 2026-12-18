@@ -1,0 +1,8 @@
+import Aperanton.ComparisonStepAfterACommonBlockKernel4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.ComparisonStepAfterACommonBlockKernel4D.integral_pushWeight
+#print axioms Aperanton.ComparisonStepAfterACommonBlockKernel4D.coarseBoltzmann4D_nonneg
+#print axioms Aperanton.ComparisonStepAfterACommonBlockKernel4D.comparison_step_le_of_common_kernel
+#print axioms Aperanton.ComparisonStepAfterACommonBlockKernel4D.abs_comparison_step_le_of_common_kernel

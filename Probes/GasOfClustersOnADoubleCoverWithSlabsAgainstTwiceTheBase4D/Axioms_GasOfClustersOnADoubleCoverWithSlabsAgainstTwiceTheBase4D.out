@@ -1,0 +1,34 @@
+'Aperanton.GasOfClustersOnADoubleCoverWithSlabsAgainstTwiceTheBase4D.conn_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GasOfClustersOnADoubleCoverWithSlabsAgainstTwiceTheBase4D.linked_of_conn_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GasOfClustersOnADoubleCoverWithSlabsAgainstTwiceTheBase4D.exists_section_of_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GasOfClustersOnADoubleCoverWithSlabsAgainstTwiceTheBase4D.conn_of_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GasOfClustersOnADoubleCoverWithSlabsAgainstTwiceTheBase4D.abs_log_cover_sub_two_mul_log_base_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GasOfClustersOnADoubleCoverWithSlabsAgainstTwiceTheBase4D.log_cover_sub_two_mul_log_base_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GasOfClustersOnADoubleCoverWithSlabsAgainstTwiceTheBase4D.hcZ_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GasOfClustersOnADoubleCoverWithSlabsAgainstTwiceTheBase4D.hcZ_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GasOfClustersOnADoubleCoverWithSlabsAgainstTwiceTheBase4D.hcZ_union_of_no_cluster_across' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GasOfClustersOnADoubleCoverWithSlabsAgainstTwiceTheBase4D.hcZ_union_of_unrelated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GasOfClustersOnADoubleCoverWithSlabsAgainstTwiceTheBase4D.abs_log_hcZ_cover_sub_two_mul_log_hcZ_base_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

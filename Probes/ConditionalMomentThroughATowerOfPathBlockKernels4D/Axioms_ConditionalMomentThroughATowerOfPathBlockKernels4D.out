@@ -1,0 +1,43 @@
+'Aperanton.ConditionalMomentThroughATowerOfPathBlockKernels4D.card_fineSquares' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalMomentThroughATowerOfPathBlockKernels4D.fineSquares_val_mod_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalMomentThroughATowerOfPathBlockKernels4D.classDeficit_fineSquares' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalMomentThroughATowerOfPathBlockKernels4D.classDeficit_pathBlockConf_le_fineSquares' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalMomentThroughATowerOfPathBlockKernels4D.integral_softBlockKer_pathBlockConf_mul_exp_classDeficit_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalMomentThroughATowerOfPathBlockKernels4D.integral_compKer_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalMomentThroughATowerOfPathBlockKernels4D.card_towerSquares' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalMomentThroughATowerOfPathBlockKernels4D.continuous_towerKer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalMomentThroughATowerOfPathBlockKernels4D.towerKer_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalMomentThroughATowerOfPathBlockKernels4D.integral_towerKer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalMomentThroughATowerOfPathBlockKernels4D.towerConst_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalMomentThroughATowerOfPathBlockKernels4D.integral_towerKer_mul_exp_classDeficit_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalMomentThroughATowerOfPathBlockKernels4D.tower_coarse_class_expCut_part' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalMomentThroughATowerOfPathBlockKernels4D.tower_coarse_classes_expCut_part' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

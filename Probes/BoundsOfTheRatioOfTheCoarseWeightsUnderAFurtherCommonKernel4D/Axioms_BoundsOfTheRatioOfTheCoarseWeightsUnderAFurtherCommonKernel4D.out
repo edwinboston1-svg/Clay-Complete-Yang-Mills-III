@@ -1,0 +1,37 @@
+'Aperanton.BoundsOfTheRatioOfTheCoarseWeightsUnderAFurtherCommonKernel4D.continuous_pushWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundsOfTheRatioOfTheCoarseWeightsUnderAFurtherCommonKernel4D.compKer_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundsOfTheRatioOfTheCoarseWeightsUnderAFurtherCommonKernel4D.integral_compKer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundsOfTheRatioOfTheCoarseWeightsUnderAFurtherCommonKernel4D.continuous_compKer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundsOfTheRatioOfTheCoarseWeightsUnderAFurtherCommonKernel4D.pushWeight_compKer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundsOfTheRatioOfTheCoarseWeightsUnderAFurtherCommonKernel4D.coarseBoltzmann4D_compKer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundsOfTheRatioOfTheCoarseWeightsUnderAFurtherCommonKernel4D.pushWeight_le_mul_pushWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundsOfTheRatioOfTheCoarseWeightsUnderAFurtherCommonKernel4D.mul_pushWeight_le_pushWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundsOfTheRatioOfTheCoarseWeightsUnderAFurtherCommonKernel4D.bounds_of_pushWeight_of_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundsOfTheRatioOfTheCoarseWeightsUnderAFurtherCommonKernel4D.ratio_bounds_of_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundsOfTheRatioOfTheCoarseWeightsUnderAFurtherCommonKernel4D.bounds_of_the_coarse_weights_of_compKer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundsOfTheRatioOfTheCoarseWeightsUnderAFurtherCommonKernel4D.ratio_bounds_of_compKer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

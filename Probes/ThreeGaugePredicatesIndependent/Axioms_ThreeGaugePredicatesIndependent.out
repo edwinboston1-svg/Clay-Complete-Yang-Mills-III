@@ -1,0 +1,13 @@
+'Aperanton.ThreeGaugePredicates.P2_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ThreeGaugePredicates.P3_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ThreeGaugePredicates.su2_centre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ThreeGaugePredicates.carrier_P1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ThreeGaugePredicates.u2Model_fails_P1_only' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ThreeGaugePredicates.chiralModel_fails_P2_only' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ThreeGaugePredicates.n4Model_fails_P3_only' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ThreeGaugePredicates.n4Model_beta_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ThreeGaugePredicates.ymModel_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ThreeGaugePredicates.independence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ThreeGaugePredicates.simple_types_pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ThreeGaugePredicates.extended_diagrams_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,79 @@
+'Aperanton.EnergyCutOffPartsOfTheComparisonStepFromTheLargeFieldBound4D.energyCut_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyCutOffPartsOfTheComparisonStepFromTheLargeFieldBound4D.sub_div_le_energyCut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyCutOffPartsOfTheComparisonStepFromTheLargeFieldBound4D.energyCut_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyCutOffPartsOfTheComparisonStepFromTheLargeFieldBound4D.lt_of_energyCut_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyCutOffPartsOfTheComparisonStepFromTheLargeFieldBound4D.continuous_energyCut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyCutOffPartsOfTheComparisonStepFromTheLargeFieldBound4D.expCut_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyCutOffPartsOfTheComparisonStepFromTheLargeFieldBound4D.one_sub_exp_le_expCut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyCutOffPartsOfTheComparisonStepFromTheLargeFieldBound4D.expCut_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyCutOffPartsOfTheComparisonStepFromTheLargeFieldBound4D.lt_of_expCut_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyCutOffPartsOfTheComparisonStepFromTheLargeFieldBound4D.continuous_expCut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyCutOffPartsOfTheComparisonStepFromTheLargeFieldBound4D.one_sub_mul_integral_le_integral_energyCut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyCutOffPartsOfTheComparisonStepFromTheLargeFieldBound4D.integral_le_mul_integral_energyCut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyCutOffPartsOfTheComparisonStepFromTheLargeFieldBound4D.one_sub_mul_integral_le_integral_expCut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyCutOffPartsOfTheComparisonStepFromTheLargeFieldBound4D.one_sub_sum_le_prod_of_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyCutOffPartsOfTheComparisonStepFromTheLargeFieldBound4D.one_sub_sum_mul_integral_le_integral_prod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyCutOffPartsOfTheComparisonStepFromTheLargeFieldBound4D.ymExpect4D_le_log_div_of_exp_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyCutOffPartsOfTheComparisonStepFromTheLargeFieldBound4D.continuous_totalDeficit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyCutOffPartsOfTheComparisonStepFromTheLargeFieldBound4D.totalDeficit_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyCutOffPartsOfTheComparisonStepFromTheLargeFieldBound4D.integral_totalDeficit_mul_wilson_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyCutOffPartsOfTheComparisonStepFromTheLargeFieldBound4D.wilson_energyCut_part' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyCutOffPartsOfTheComparisonStepFromTheLargeFieldBound4D.simple_wilson_energyCut_part' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyCutOffPartsOfTheComparisonStepFromTheLargeFieldBound4D.comparison_step_le_of_energy_cutoffs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyCutOffPartsOfTheComparisonStepFromTheLargeFieldBound4D.continuous_classDeficit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyCutOffPartsOfTheComparisonStepFromTheLargeFieldBound4D.integral_exp_classDeficit_mul_wilson_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyCutOffPartsOfTheComparisonStepFromTheLargeFieldBound4D.wilson_class_expCut_part' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EnergyCutOffPartsOfTheComparisonStepFromTheLargeFieldBound4D.wilson_classes_expCut_part' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

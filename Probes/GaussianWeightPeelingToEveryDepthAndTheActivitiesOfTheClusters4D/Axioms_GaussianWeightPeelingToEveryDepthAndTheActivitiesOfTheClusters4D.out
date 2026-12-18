@@ -1,0 +1,205 @@
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.DepOn.mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.depOn_coord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.DepOn.finset_prod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.depOn_pairFactor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.clamp01_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.clamp01_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.clamp01_of_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.continuous_clamp01' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.triple_sum_reorder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.intervalIntegral_triple_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.sum_powerset_erase_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.sum_erase_powerset_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.erase_sdiff_erase_of_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.maskTo_in' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.maskTo_out' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.scaleCross_same' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.scaleCross_cross' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.pinchId_in' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.pinchId_out' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.pinchId_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.pinchId_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.one_apply_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.abs_one_apply_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.continuous_scaleCross_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.continuous_pinchId_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.depOn_extIn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.depOn_extOut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.polyGrowth_coord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.PolyGrowth.mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.PolyGrowth.finset_prod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.polyGrowth_pairFactor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.maskTo_compl_in' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.maskTo_compl_out' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.sum_sq_maskTo_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.quadFormMat_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.quadFormMat_scaleCross_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.quadFormMat_scaleCross' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.coercive_scaleCross_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.coercive_scaleCross' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.quadFormMat_pinchId' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.coercive_pinchId' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.adm_scaleCross' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.adm_pinchId' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.gaussNorm_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.integral_gaussWeight_fullSpace_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.mem_coords' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.coords_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.coords_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.sum_compl_eq_sum_blocks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.pinchId_coords_erase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.act_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.act_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.act_succ_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.act_succ_of_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.act_succ_of_ne_linkSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.partFn_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.stopVal_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.abs_stopVal_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.continuous_stopVal_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.act_bound_and_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.act_congr_matrix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.eq_pinchId_of_no_rest' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.first_term_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.pair_term_expand' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.peeling_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.partFn_peel_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.polymerAct_singleton' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianWeightPeelingToEveryDepthAndTheActivitiesOfTheClusters4D.partFn_cluster_expansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

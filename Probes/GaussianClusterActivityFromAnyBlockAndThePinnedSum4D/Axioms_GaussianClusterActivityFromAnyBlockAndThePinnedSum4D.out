@@ -1,0 +1,37 @@
+'Aperanton.GaussianClusterActivityFromAnyBlockAndThePinnedSum4D.mem_bkarPartitions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianClusterActivityFromAnyBlockAndThePinnedSum4D.singleton_mem_bkarPartitions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianClusterActivityFromAnyBlockAndThePinnedSum4D.subset_of_mem_bkarPartitions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianClusterActivityFromAnyBlockAndThePinnedSum4D.ssubset_of_mem_bkarPartitions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianClusterActivityFromAnyBlockAndThePinnedSum4D.eq_of_sum_bkarPartitions_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianClusterActivityFromAnyBlockAndThePinnedSum4D.act_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianClusterActivityFromAnyBlockAndThePinnedSum4D.sum_nonempty_pow_card_mul_abs_act_root_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianClusterActivityFromAnyBlockAndThePinnedSum4D.partFn_peel_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianClusterActivityFromAnyBlockAndThePinnedSum4D.rootAct_singleton' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianClusterActivityFromAnyBlockAndThePinnedSum4D.polymerAct_eq_rootAct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianClusterActivityFromAnyBlockAndThePinnedSum4D.pinned_sum_kpAct_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianClusterActivityFromAnyBlockAndThePinnedSum4D.kpMajorant_kpAct_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0
