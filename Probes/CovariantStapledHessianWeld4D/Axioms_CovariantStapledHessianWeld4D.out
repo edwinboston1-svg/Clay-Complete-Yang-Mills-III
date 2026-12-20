@@ -1,0 +1,25 @@
+'Aperanton.CovariantStapledHessianWeld4D.stapled_path_frob_variance_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantStapledHessianWeld4D.linStapledAvg_cell_long_trans_decomp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantStapledHessianWeld4D.stapledPathHolonomy_bch_linear_approx' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantStapledHessianWeld4D.stapledLinkKer_bch_quadratic_wire_weld' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantStapledHessianWeld4D.coarseBlochMomentum_mem_Icc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantStapledHessianWeld4D.torus_bloch_walsh_plancherel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantStapledHessianWeld4D.covariant_walsh_fiber_curl_ge_two_normSq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantStapledHessianWeld4D.stapledBlockKer_hessian_walsh_coercive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

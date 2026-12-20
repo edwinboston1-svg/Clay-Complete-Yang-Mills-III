@@ -1,0 +1,28 @@
+'Aperanton.CurvatureOfTheMoveAtWilsonsWeightAndTheCrossMomentOfTheCoarsePlaneSquares4D.ymExpect4D_hol_mul_site_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheMoveAtWilsonsWeightAndTheCrossMomentOfTheCoarsePlaneSquares4D.ymExpect4D_coarsePlaneSum_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheMoveAtWilsonsWeightAndTheCrossMomentOfTheCoarsePlaneSquares4D.ymExpect4D_coarsePlaneSum_mul_plaqSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheMoveAtWilsonsWeightAndTheCrossMomentOfTheCoarsePlaneSquares4D.tiltVar_moveEnergy_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheMoveAtWilsonsWeightAndTheCrossMomentOfTheCoarsePlaneSquares4D.hasDerivAt_wilsonPlaneDefect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheMoveAtWilsonsWeightAndTheCrossMomentOfTheCoarsePlaneSquares4D.hasDerivAt_wilsonPlaneShift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheMoveAtWilsonsWeightAndTheCrossMomentOfTheCoarsePlaneSquares4D.wilsonPlaneDefect_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheMoveAtWilsonsWeightAndTheCrossMomentOfTheCoarsePlaneSquares4D.wilsonPlaneShift_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheMoveAtWilsonsWeightAndTheCrossMomentOfTheCoarsePlaneSquares4D.moveCurv_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

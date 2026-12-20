@@ -1,0 +1,67 @@
+'Aperanton.GramOfTheRowsOfACellAndTheContractionOfTheCentredReading4D.sum_rowR_corner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramOfTheRowsOfACellAndTheContractionOfTheCentredReading4D.sum_rowR_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramOfTheRowsOfACellAndTheContractionOfTheCentredReading4D.sum_rowCoef_corner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramOfTheRowsOfACellAndTheContractionOfTheCentredReading4D.sum_rowCoef_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramOfTheRowsOfACellAndTheContractionOfTheCentredReading4D.sum_sq_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramOfTheRowsOfACellAndTheContractionOfTheCentredReading4D.cell_quadratic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramOfTheRowsOfACellAndTheContractionOfTheCentredReading4D.centredAdjR_block' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramOfTheRowsOfACellAndTheContractionOfTheCentredReading4D.sum_fine_links_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramOfTheRowsOfACellAndTheContractionOfTheCentredReading4D.sum_centredAdjR_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramOfTheRowsOfACellAndTheContractionOfTheCentredReading4D.sum_pair_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramOfTheRowsOfACellAndTheContractionOfTheCentredReading4D.duality_dir' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramOfTheRowsOfACellAndTheContractionOfTheCentredReading4D.duality_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramOfTheRowsOfACellAndTheContractionOfTheCentredReading4D.duality_trans' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramOfTheRowsOfACellAndTheContractionOfTheCentredReading4D.duality_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramOfTheRowsOfACellAndTheContractionOfTheCentredReading4D.duality_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramOfTheRowsOfACellAndTheContractionOfTheCentredReading4D.centred_duality' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramOfTheRowsOfACellAndTheContractionOfTheCentredReading4D.sum_centredReadR_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramOfTheRowsOfACellAndTheContractionOfTheCentredReading4D.sum_comm_two_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramOfTheRowsOfACellAndTheContractionOfTheCentredReading4D.centredReading_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramOfTheRowsOfACellAndTheContractionOfTheCentredReading4D.centredReading_re' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramOfTheRowsOfACellAndTheContractionOfTheCentredReading4D.centredReading_im' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramOfTheRowsOfACellAndTheContractionOfTheCentredReading4D.sum_centredReading_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

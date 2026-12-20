@@ -1,0 +1,13 @@
+'Aperanton.ColdWindowOfSU2FromTheOneLinkKantorovichStatementInAFixedGauge4D.row_lt_one_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdWindowOfSU2FromTheOneLinkKantorovichStatementInAFixedGauge4D.row_le_of_le_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdWindowOfSU2FromTheOneLinkKantorovichStatementInAFixedGauge4D.exists_rowC_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdWindowOfSU2FromTheOneLinkKantorovichStatementInAFixedGauge4D.su2ColdWindowUpTo_of_tiltKR_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

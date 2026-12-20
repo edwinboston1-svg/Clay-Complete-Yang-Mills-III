@@ -1,0 +1,10 @@
+'Aperanton.FourFineSquaresOfACoarseSquareUnderTheBlockFieldAndTheirConvolution4D.integral_two_fn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourFineSquaresOfACoarseSquareUnderTheBlockFieldAndTheirConvolution4D.integral_four_hol_mul_comp_pathBlockConf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourFineSquaresOfACoarseSquareUnderTheBlockFieldAndTheirConvolution4D.integral_exp_four_hol_mul_comp_pathBlockConf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

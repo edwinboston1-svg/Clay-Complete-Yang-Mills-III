@@ -1,0 +1,37 @@
+'Aperanton.HaarMomentsOfTheArcExcessAgainstTheFourthAndSixthPowersOfTheCoordinateOnSU24D.int_cos4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HaarMomentsOfTheArcExcessAgainstTheFourthAndSixthPowersOfTheCoordinateOnSU24D.int_cos6' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HaarMomentsOfTheArcExcessAgainstTheFourthAndSixthPowersOfTheCoordinateOnSU24D.int_half1_4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HaarMomentsOfTheArcExcessAgainstTheFourthAndSixthPowersOfTheCoordinateOnSU24D.int_half2_4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HaarMomentsOfTheArcExcessAgainstTheFourthAndSixthPowersOfTheCoordinateOnSU24D.int_half1_6' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HaarMomentsOfTheArcExcessAgainstTheFourthAndSixthPowersOfTheCoordinateOnSU24D.int_half2_6' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HaarMomentsOfTheArcExcessAgainstTheFourthAndSixthPowersOfTheCoordinateOnSU24D.int_weyl4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HaarMomentsOfTheArcExcessAgainstTheFourthAndSixthPowersOfTheCoordinateOnSU24D.haar_moment4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HaarMomentsOfTheArcExcessAgainstTheFourthAndSixthPowersOfTheCoordinateOnSU24D.integral_sc_pow4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HaarMomentsOfTheArcExcessAgainstTheFourthAndSixthPowersOfTheCoordinateOnSU24D.int_weyl6' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HaarMomentsOfTheArcExcessAgainstTheFourthAndSixthPowersOfTheCoordinateOnSU24D.haar_moment6' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HaarMomentsOfTheArcExcessAgainstTheFourthAndSixthPowersOfTheCoordinateOnSU24D.integral_sc_pow6' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

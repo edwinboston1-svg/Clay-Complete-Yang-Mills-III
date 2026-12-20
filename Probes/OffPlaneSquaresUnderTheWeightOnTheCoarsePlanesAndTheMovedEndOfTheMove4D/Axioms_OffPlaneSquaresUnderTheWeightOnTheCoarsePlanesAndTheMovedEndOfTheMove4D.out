@@ -1,0 +1,79 @@
+'Aperanton.OffPlaneSquaresUnderTheWeightOnTheCoarsePlanesAndTheMovedEndOfTheMove4D.twoOddLink_firstUnread' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OffPlaneSquaresUnderTheWeightOnTheCoarsePlanesAndTheMovedEndOfTheMove4D.twoOddLink_secondUnread' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OffPlaneSquaresUnderTheWeightOnTheCoarsePlanesAndTheMovedEndOfTheMove4D.hol_linkMul_of_twoOdd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OffPlaneSquaresUnderTheWeightOnTheCoarsePlanesAndTheMovedEndOfTheMove4D.pathBlockConf_linkMul_of_twoOdd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OffPlaneSquaresUnderTheWeightOnTheCoarsePlanesAndTheMovedEndOfTheMove4D.coarsePlaneSum_linkMul_of_twoOdd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OffPlaneSquaresUnderTheWeightOnTheCoarsePlanesAndTheMovedEndOfTheMove4D.plaqSum_eq_coarsePlaneSum_add_offPlaneSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OffPlaneSquaresUnderTheWeightOnTheCoarsePlanesAndTheMovedEndOfTheMove4D.card_plaquette4D_eq_add_offPlaneCount' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OffPlaneSquaresUnderTheWeightOnTheCoarsePlanesAndTheMovedEndOfTheMove4D.integral_hol_mul_of_offPlane' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OffPlaneSquaresUnderTheWeightOnTheCoarsePlanesAndTheMovedEndOfTheMove4D.integral_hol_mul_hol_mul_of_offPlane' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OffPlaneSquaresUnderTheWeightOnTheCoarsePlanesAndTheMovedEndOfTheMove4D.integral_offPlaneSum_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OffPlaneSquaresUnderTheWeightOnTheCoarsePlanesAndTheMovedEndOfTheMove4D.integral_offPlaneSum_mul_offPlaneSum_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OffPlaneSquaresUnderTheWeightOnTheCoarsePlanesAndTheMovedEndOfTheMove4D.tiltMean_offPlaneSum_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OffPlaneSquaresUnderTheWeightOnTheCoarsePlanesAndTheMovedEndOfTheMove4D.tiltVar_offPlaneSum_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OffPlaneSquaresUnderTheWeightOnTheCoarsePlanesAndTheMovedEndOfTheMove4D.offPlaneCount_full' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OffPlaneSquaresUnderTheWeightOnTheCoarsePlanesAndTheMovedEndOfTheMove4D.hasDerivAt_envDefect_offPlaneSum_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OffPlaneSquaresUnderTheWeightOnTheCoarsePlanesAndTheMovedEndOfTheMove4D.two_mul_tiltVar_offPlaneSum_zero_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OffPlaneSquaresUnderTheWeightOnTheCoarsePlanesAndTheMovedEndOfTheMove4D.planeDefect_eq_swapDefect4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OffPlaneSquaresUnderTheWeightOnTheCoarsePlanesAndTheMovedEndOfTheMove4D.hasDerivAt_planeDefect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OffPlaneSquaresUnderTheWeightOnTheCoarsePlanesAndTheMovedEndOfTheMove4D.hasDerivAt_planeShift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OffPlaneSquaresUnderTheWeightOnTheCoarsePlanesAndTheMovedEndOfTheMove4D.hasDerivAt_swapDefect4D_convLog' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OffPlaneSquaresUnderTheWeightOnTheCoarsePlanesAndTheMovedEndOfTheMove4D.moveShift_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OffPlaneSquaresUnderTheWeightOnTheCoarsePlanesAndTheMovedEndOfTheMove4D.moveCurv_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OffPlaneSquaresUnderTheWeightOnTheCoarsePlanesAndTheMovedEndOfTheMove4D.swapDefect4D_le_convLog_sub_planeShift_of_moveCurv_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OffPlaneSquaresUnderTheWeightOnTheCoarsePlanesAndTheMovedEndOfTheMove4D.swapDefect4D_convLog_le_add_planeShift_of_le_moveCurv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OffPlaneSquaresUnderTheWeightOnTheCoarsePlanesAndTheMovedEndOfTheMove4D.convLog_bracket_of_le_moveCurv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OffPlaneSquaresUnderTheWeightOnTheCoarsePlanesAndTheMovedEndOfTheMove4D.convLog_bracket_of_moveCurv_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

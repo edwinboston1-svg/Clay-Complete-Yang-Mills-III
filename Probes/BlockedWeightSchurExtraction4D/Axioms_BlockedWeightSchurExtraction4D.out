@@ -1,0 +1,75 @@
+'Aperanton.BlockedWeightSchurExtraction4D.stapledAvgMat_mulVec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockedWeightSchurExtraction4D.stapledAvgMat_row_sum_and_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockedWeightSchurExtraction4D.jointIntraBlockQuad_complete_square_and_min' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockedWeightSchurExtraction4D.sum_site4D_exp_torusPairDist4D_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockedWeightSchurExtraction4D.schurSaddle_sup_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BlockedWeightSchurExtraction4D.schurCoarseMat_gaussian_integral_pushforward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockedWeightSchurExtraction4D.schurCoarseMat_offDiag_exp_decay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockedWeightSchurExtraction4D.checkerboardMode4D_schur_le_two_thirds_plaq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockedWeightSchurExtraction4D.schurStepMat_mulVec_linGrad_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockedWeightSchurExtraction4D.schurStepMat_plaquette_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockedWeightSchurExtraction4D.S_cl_step_attained_cont_gauge_shift_and_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockedWeightSchurExtraction4D.S_cl_step_treeEmbed_plaq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockedWeightSchurExtraction4D.S_cl_iter_props' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BlockedWeightSchurExtraction4D.mobiusCluster_sum_eq_log_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockedWeightSchurExtraction4D.mobiusCluster_locality_and_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockedWeightSchurExtraction4D.stepSmallFieldWeight_shift_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockedWeightSchurExtraction4D.extractedDecomposition_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockedWeightSchurExtraction4D.reblockPolymerActivity_banach_contract_general' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockedWeightSchurExtraction4D.gaussianSchur_pinned_banach_and_wrap_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockedWeightSchurExtraction4D.integral_stepSmallLarge_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockedWeightSchurExtraction4D.cellPolymerBlockWeight_partition_and_wilsonProb_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockedWeightSchurExtraction4D.coarseCutoff_additive_decomposition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockedWeightSchurExtraction4D.schurDressedTube_defect_eq_and_ball_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockedWeightSchurExtraction4D.bareWilson_mem_schurUVTargetBall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockedWeightSchurExtraction4D.exists_hot_wilsonTheory_notMem_schurUVTargetBall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockedWeightSchurExtraction4D.not_unbounded_wilsonTheory_mem_schurUVTargetBall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

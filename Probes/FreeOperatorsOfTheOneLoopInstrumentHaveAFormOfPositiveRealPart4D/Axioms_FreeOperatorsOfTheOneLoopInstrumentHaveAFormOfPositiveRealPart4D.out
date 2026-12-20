@@ -1,0 +1,40 @@
+'Aperanton.FreeOperatorsOfTheOneLoopInstrumentHaveAFormOfPositiveRealPart4D.posRe_of_eigenbasis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeOperatorsOfTheOneLoopInstrumentHaveAFormOfPositiveRealPart4D.planeUs_eq_conjTranspose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeOperatorsOfTheOneLoopInstrumentHaveAFormOfPositiveRealPart4D.lamOf_complex_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeOperatorsOfTheOneLoopInstrumentHaveAFormOfPositiveRealPart4D.lamReal_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeOperatorsOfTheOneLoopInstrumentHaveAFormOfPositiveRealPart4D.posRe_opMat_c0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeOperatorsOfTheOneLoopInstrumentHaveAFormOfPositiveRealPart4D.posRe_vecOp_c0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeOperatorsOfTheOneLoopInstrumentHaveAFormOfPositiveRealPart4D.posRe_ghOp_c0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeOperatorsOfTheOneLoopInstrumentHaveAFormOfPositiveRealPart4D.logDetJet2_telescope_of_posRe' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeOperatorsOfTheOneLoopInstrumentHaveAFormOfPositiveRealPart4D.posRe_coarse_of_posRe' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeOperatorsOfTheOneLoopInstrumentHaveAFormOfPositiveRealPart4D.logDetJet2_vecOp_telescope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeOperatorsOfTheOneLoopInstrumentHaveAFormOfPositiveRealPart4D.logDetJet2_ghOp_telescope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeOperatorsOfTheOneLoopInstrumentHaveAFormOfPositiveRealPart4D.posRe_coarse_vecOp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeOperatorsOfTheOneLoopInstrumentHaveAFormOfPositiveRealPart4D.posRe_coarse_ghOp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

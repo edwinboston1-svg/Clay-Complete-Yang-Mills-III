@@ -1,0 +1,34 @@
+'Aperanton.LowerTuranBoundOfTheOneLinkIntegralsOfSU2AtTheNextLevel4D.sB_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerTuranBoundOfTheOneLinkIntegralsOfSU2AtTheNextLevel4D.six_le_sB' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerTuranBoundOfTheOneLinkIntegralsOfSU2AtTheNextLevel4D.sB_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerTuranBoundOfTheOneLinkIntegralsOfSU2AtTheNextLevel4D.hasDerivAt_sB' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerTuranBoundOfTheOneLinkIntegralsOfSU2AtTheNextLevel4D.five_hbK4_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerTuranBoundOfTheOneLinkIntegralsOfSU2AtTheNextLevel4D.kappa_hbK6_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerTuranBoundOfTheOneLinkIntegralsOfSU2AtTheNextLevel4D.six_J6_eq_at_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerTuranBoundOfTheOneLinkIntegralsOfSU2AtTheNextLevel4D.hasDerivAt_psiB_aux' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerTuranBoundOfTheOneLinkIntegralsOfSU2AtTheNextLevel4D.deriv_psiB_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerTuranBoundOfTheOneLinkIntegralsOfSU2AtTheNextLevel4D.turan_lower_next' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerTuranBoundOfTheOneLinkIntegralsOfSU2AtTheNextLevel4D.vq_lower_next' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

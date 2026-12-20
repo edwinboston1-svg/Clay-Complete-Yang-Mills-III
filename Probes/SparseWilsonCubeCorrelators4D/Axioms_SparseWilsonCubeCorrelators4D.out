@@ -1,0 +1,25 @@
+'Aperanton.SparseWilsonCubeCorrelators4D.slope_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SparseWilsonCubeCorrelators4D.cost_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SparseWilsonCubeCorrelators4D.diagonal_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SparseWilsonCubeCorrelators4D.scaled_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SparseWilsonCubeCorrelators4D.weighted_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SparseWilsonCubeCorrelators4D.scaled_cost_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SparseWilsonCubeCorrelators4D.diagonal_excision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SparseWilsonCubeCorrelators4D.schedule_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SparseWilsonCubeCorrelators4D.cube_floor_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SparseWilsonCubeCorrelators4D.pair_match_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SparseWilsonCubeCorrelators4D.wilson_match_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SparseWilsonCubeCorrelators4D.sourceError_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SparseWilsonCubeCorrelators4D.sourceError_summable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SparseWilsonCubeCorrelators4D.moment_excision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SparseWilsonCubeCorrelators4D.midpoint_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SparseWilsonCubeCorrelators4D.witness_powerset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SparseWilsonCubeCorrelators4D.escape_powerset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SparseWilsonCubeCorrelators4D.weighted_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SparseWilsonCubeCorrelators4D.annulus_integrand_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SparseWilsonCubeCorrelators4D.annulus_excision' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

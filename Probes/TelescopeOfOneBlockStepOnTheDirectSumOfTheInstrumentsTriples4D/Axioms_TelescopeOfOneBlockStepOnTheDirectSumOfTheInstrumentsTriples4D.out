@@ -1,0 +1,37 @@
+'Aperanton.TelescopeOfOneBlockStepOnTheDirectSumOfTheInstrumentsTriples4D.c0_prod' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TelescopeOfOneBlockStepOnTheDirectSumOfTheInstrumentsTriples4D.jetLog2_one' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TelescopeOfOneBlockStepOnTheDirectSumOfTheInstrumentsTriples4D.jetLog2_prod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TelescopeOfOneBlockStepOnTheDirectSumOfTheInstrumentsTriples4D.map_c0_blockDiagonal' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TelescopeOfOneBlockStepOnTheDirectSumOfTheInstrumentsTriples4D.det_c0_blockDiagonal_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TelescopeOfOneBlockStepOnTheDirectSumOfTheInstrumentsTriples4D.logDetJet2_blockDiagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TelescopeOfOneBlockStepOnTheDirectSumOfTheInstrumentsTriples4D.blockDiagonal_mulVec_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TelescopeOfOneBlockStepOnTheDirectSumOfTheInstrumentsTriples4D.reForm_blockDiagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TelescopeOfOneBlockStepOnTheDirectSumOfTheInstrumentsTriples4D.posRe_blockDiagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TelescopeOfOneBlockStepOnTheDirectSumOfTheInstrumentsTriples4D.posRe_blockDiagonal_vecOp_c0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TelescopeOfOneBlockStepOnTheDirectSumOfTheInstrumentsTriples4D.posRe_blockDiagonal_ghOp_c0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TelescopeOfOneBlockStepOnTheDirectSumOfTheInstrumentsTriples4D.sum_logDetJet2_vecOp_eq_telescope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TelescopeOfOneBlockStepOnTheDirectSumOfTheInstrumentsTriples4D.sum_logDetJet2_ghOp_eq_telescope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

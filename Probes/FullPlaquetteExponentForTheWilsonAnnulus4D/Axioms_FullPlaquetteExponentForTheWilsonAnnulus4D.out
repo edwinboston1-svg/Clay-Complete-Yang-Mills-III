@@ -1,0 +1,28 @@
+'Aperanton.FullPlaquetteExponentForTheWilsonAnnulus4D.face_exponential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FullPlaquetteExponentForTheWilsonAnnulus4D.annulus_from_faces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FullPlaquetteExponentForTheWilsonAnnulus4D.su2_annulus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FullPlaquetteExponentForTheWilsonAnnulus4D.sun_annulus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FullPlaquetteExponentForTheWilsonAnnulus4D.count_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FullPlaquetteExponentForTheWilsonAnnulus4D.retained_density' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FullPlaquetteExponentForTheWilsonAnnulus4D.annulus_radius_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FullPlaquetteExponentForTheWilsonAnnulus4D.su2_diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FullPlaquetteExponentForTheWilsonAnnulus4D.su2_all_radii' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

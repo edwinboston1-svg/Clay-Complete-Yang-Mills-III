@@ -1,0 +1,116 @@
+'Aperanton.DressedBlockedTheory4D.coverSite4D_liftSheet0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DressedBlockedTheory4D.coverSite4D_liftSheet1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DressedBlockedTheory4D.coverSite4D_offsetSite4D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DressedBlockedTheory4D.patchAt4D_pullbackConfig4D_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DressedBlockedTheory4D.rect1x2Holonomy4D_pullbackConfig4D_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DressedBlockedTheory4D.rect1x2Holonomy4D_pullbackConfig4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DressedBlockedTheory4D.sum_coverSite4D_eq_two_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DressedBlockedTheory4D.symanzikRectAction4D_pullbackConfig4D_eq_two_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DressedBlockedTheory4D.symanzikOrthogAction4D_pullbackConfig4D_eq_two_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DressedBlockedTheory4D.localPatchAction4D_pullbackConfig4D_eq_two_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DressedBlockedTheory4D.dressedBoltzmann4D_pullbackConfig4D_eq_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DressedBlockedTheory4D.dressedBoltzmann4D_localPatch_pullbackConfig4D_eq_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DressedBlockedTheory4D.abs_stapledLinkAct_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DressedBlockedTheory4D.abs_symanzikRectAction4D_update_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DressedBlockedTheory4D.abs_symanzikRectAction4D_update_sub_le_36' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DressedBlockedTheory4D.stapledBlockKer_update_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DressedBlockedTheory4D.blockWeight_update_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DressedBlockedTheory4D.blockPair_half_update_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DressedBlockedTheory4D.sharpness_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DressedBlockedTheory4D.ctRate_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DressedBlockedTheory4D.matrix_inv_exp_decay_beta_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DressedBlockedTheory4D.nonTreeBlockDist_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DressedBlockedTheory4D.nonTreeBlockDist_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DressedBlockedTheory4D.nonTreeBlockDist_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DressedBlockedTheory4D.nonTreeFlatHessian4D_coercive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DressedBlockedTheory4D.nonTreeFlatHessian4D_eq_zero_of_one_lt_dist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DressedBlockedTheory4D.nonTreeFlatHessian_banded_l1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DressedBlockedTheory4D.combesThomas_covariant_decay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DressedBlockedTheory4D.chartPullback_cancels_haarExpJacobian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DressedBlockedTheory4D.dyadicSide_eq_mul_pow' depends on axioms: [propext]
+'Aperanton.DressedBlockedTheory4D.dyadicSide_ge' depends on axioms: [propext]
+'Aperanton.DressedBlockedTheory4D.L_wrap_min_aBlockUV_ge_512_and_gauss_wrap_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DressedBlockedTheory4D.hhStepTadpole_pos_and_hasSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DressedBlockedTheory4D.betaUVFloor_ge_four_and_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DressedBlockedTheory4D.continuous_pinnedLongPolymerAction4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DressedBlockedTheory4D.pinnedLongPolymerAction4D_shift_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DressedBlockedTheory4D.continuous_treeEmbedCoarseConfig' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DressedBlockedTheory4D.boxHalf4D_double_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DressedBlockedTheory4D.boxFull4D_double_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DressedBlockedTheory4D.isOpen_smallFieldSet4D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DressedBlockedTheory4D.one_mem_smallFieldSet4D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DressedBlockedTheory4D.pos_and_abs_log_one_add_le_two_mul_abs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DressedBlockedTheory4D.additive_lf_dressedSwapDefect4D_bridge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DressedBlockedTheory4D.dressedTheoryDefect4D_eq_dressedSwapDefect4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DressedBlockedTheory4D.dressedTheoryDefect4D_bareWilson' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DressedBlockedTheory4D.dressedTheoryDefect_blockTheory_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DressedBlockedTheory4D.peierlsNucleation_kp_and_pinned_banach' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DressedBlockedTheory4D.blockTheory_step_dressedTube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DressedBlockedTheory4D.dressedTheoryDefect_blockTheoryIter_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DressedBlockedTheory4D.blockTheoryIter_mem_dressedTube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DressedBlockedTheory4D.nonTreeFlatHessian4D_eq_nonTreeHessMat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,8 @@
+import Aperanton.HaarIdentityOfTheCentredStapledKernel4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.HaarIdentityOfTheCentredStapledKernel4D.integral_gaugeTransform4D
+#print axioms Aperanton.HaarIdentityOfTheCentredStapledKernel4D.integral_centred_shift
+#print axioms Aperanton.HaarIdentityOfTheCentredStapledKernel4D.integral_centred_stapledBlockKer
+#print axioms Aperanton.HaarIdentityOfTheCentredStapledKernel4D.integral_centred_stapledBlockKer_su2

@@ -1,0 +1,10 @@
+'Aperanton.OneLinkCovarianceBoundOfSU2WithTheArcExcessByExactMoments4D.one_add_sq_add_quart_le_cosh' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLinkCovarianceBoundOfSU2WithTheArcExcessByExactMoments4D.integral_exp_sc_ge4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLinkCovarianceBoundOfSU2WithTheArcExcessByExactMoments4D.frame_bound_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

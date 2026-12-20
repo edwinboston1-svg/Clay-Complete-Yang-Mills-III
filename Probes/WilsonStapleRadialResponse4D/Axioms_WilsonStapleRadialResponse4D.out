@@ -1,0 +1,12 @@
+'Aperanton.WilsonStapleRadialResponse4D.cont_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonStapleRadialResponse4D.residual_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonStapleRadialResponse4D.residual_asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonStapleRadialResponse4D.residual_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonStapleRadialResponse4D.loss_sq_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonStapleRadialResponse4D.kernel_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonStapleRadialResponse4D.mean_residual_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonStapleRadialResponse4D.radial_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonStapleRadialResponse4D.wilson_radial_response' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

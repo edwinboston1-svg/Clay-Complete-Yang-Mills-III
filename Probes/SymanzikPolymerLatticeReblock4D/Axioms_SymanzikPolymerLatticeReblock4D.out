@@ -1,0 +1,74 @@
+'Aperanton.SymanzikPolymerLatticeReblock4D.linRectCurv4D_eq_add_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SymanzikPolymerLatticeReblock4D.curvOrthogQuad4D_eq_sum_grad_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SymanzikPolymerLatticeReblock4D.orthogSymanzikQuad4D_eq_sum_grad_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SymanzikPolymerLatticeReblock4D.orthogSymanzikQuad4D_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SymanzikPolymerLatticeReblock4D.curvRectQuad4D_eq_eight_mul_of_shift_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SymanzikPolymerLatticeReblock4D.linRectQuad4D_eq_eight_mul_of_shift_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SymanzikPolymerLatticeReblock4D.latCurv4D_const_eight_mul_and_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SymanzikPolymerLatticeReblock4D.dyadic_subdiv_plaq_marginal_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SymanzikPolymerLatticeReblock4D.dyadic_subdiv_grad_contraction_eq_quarter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SymanzikPolymerLatticeReblock4D.dyadic_tree_coupling_matrix_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SymanzikPolymerLatticeReblock4D.dressedBoltzmann4D_orthog_reparam' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SymanzikPolymerLatticeReblock4D.two_mul_torusTimeDist_div2_sharp_witness' does not depend on any axioms
+'Aperanton.SymanzikPolymerLatticeReblock4D.two_mul_coarseSpan_le_fineSpan_add_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SymanzikPolymerLatticeReblock4D.coarseSpan_add_two_le_fineSpan_of_ge_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SymanzikPolymerLatticeReblock4D.polymerBanachNorm_reblock_le_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SymanzikPolymerLatticeReblock4D.sitePolymerNorm_reblock_le_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SymanzikPolymerLatticeReblock4D.kp_lattice_reblock_step_unconditional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SymanzikPolymerLatticeReblock4D.dressedUVTube_lattice_reblock_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SymanzikPolymerLatticeReblock4D.reblockPolymer_sum_conservation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SymanzikPolymerLatticeReblock4D.shortCoord_not_contained_zmod6' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SymanzikPolymerLatticeReblock4D.shortPolymer_mem_anchorCube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SymanzikPolymerLatticeReblock4D.patchAt4D_extendPatchConfig4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SymanzikPolymerLatticeReblock4D.continuous_shortPolymerToPatch4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SymanzikPolymerLatticeReblock4D.shortPolymerToPatch4D_sum_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SymanzikPolymerLatticeReblock4D.shortPolymerToPatch4D_sup_and_osc_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

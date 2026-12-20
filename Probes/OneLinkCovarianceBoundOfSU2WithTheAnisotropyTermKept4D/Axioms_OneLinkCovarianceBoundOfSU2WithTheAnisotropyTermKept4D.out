@@ -1,0 +1,7 @@
+'Aperanton.OneLinkCovarianceBoundOfSU2WithTheAnisotropyTermKept4D.ab_cube_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLinkCovarianceBoundOfSU2WithTheAnisotropyTermKept4D.frame_bound_kept' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

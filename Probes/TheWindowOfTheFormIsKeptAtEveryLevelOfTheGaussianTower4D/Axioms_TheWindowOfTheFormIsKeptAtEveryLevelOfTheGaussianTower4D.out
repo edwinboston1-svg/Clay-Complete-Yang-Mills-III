@@ -1,0 +1,22 @@
+'Aperanton.TheWindowOfTheFormIsKeptAtEveryLevelOfTheGaussianTower4D.posRe_of_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWindowOfTheFormIsKeptAtEveryLevelOfTheGaussianTower4D.le_floor_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWindowOfTheFormIsKeptAtEveryLevelOfTheGaussianTower4D.floor_coarseOp_of_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWindowOfTheFormIsKeptAtEveryLevelOfTheGaussianTower4D.floor_tower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWindowOfTheFormIsKeptAtEveryLevelOfTheGaussianTower4D.ceiling_tower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWindowOfTheFormIsKeptAtEveryLevelOfTheGaussianTower4D.floor_rung_tower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWindowOfTheFormIsKeptAtEveryLevelOfTheGaussianTower4D.window_tower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

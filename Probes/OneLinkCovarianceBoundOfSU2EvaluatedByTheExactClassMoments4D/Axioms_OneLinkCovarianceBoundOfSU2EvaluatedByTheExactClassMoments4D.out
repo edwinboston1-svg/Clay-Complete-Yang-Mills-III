@@ -1,0 +1,28 @@
+'Aperanton.OneLinkCovarianceBoundOfSU2EvaluatedByTheExactClassMoments4D.chi_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLinkCovarianceBoundOfSU2EvaluatedByTheExactClassMoments4D.chi_tracelessRef' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLinkCovarianceBoundOfSU2EvaluatedByTheExactClassMoments4D.chi_negOne_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLinkCovarianceBoundOfSU2EvaluatedByTheExactClassMoments4D.one_add_sq_div_two_le_cosh' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLinkCovarianceBoundOfSU2EvaluatedByTheExactClassMoments4D.integral_exp_sc_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLinkCovarianceBoundOfSU2EvaluatedByTheExactClassMoments4D.exists_polar_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLinkCovarianceBoundOfSU2EvaluatedByTheExactClassMoments4D.exists_decomp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLinkCovarianceBoundOfSU2EvaluatedByTheExactClassMoments4D.bm_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLinkCovarianceBoundOfSU2EvaluatedByTheExactClassMoments4D.frame_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

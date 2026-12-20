@@ -26,7 +26,10 @@
   IV (`KDSH4`).  Concrete `SU2Group` chordal distance `su2ChordDist u v = √(qn(ρ u - ρ v))` proved
   to satisfy `IsBoundedPseudometric su2ChordDist 2` (`su2ChordDist_isBoundedPseudometric`), paired
   with genuine 4D `SU2Group` `linkHaar4D` partition positivity at `t = 305 / 2000` on `cube4 4` and
-  strict chordal-vs-geodesic `r = 0` sensitivity dominance `64 / (105 π) < 8 / (9 π)`.
+  the inequality of numbers `64 / (105 π) < 8 / (9 π)`.  The number `64 / (105 π)` is the pairing
+  of a tilt of the Haar measure with one test function, the chordal distance to the unit; the
+  response of the Haar measure to a tilt in the chordal Kantorovich norm is `1 / 4`, and
+  `64 / (105 π) < 1 / 4 < 8 / (9 π)` (Section 5 of `CrossoverColdWindowKantorovichEngine4D`).
 
   ITS STRENGTH.  Every theorem in this module is unconditional (`0` cold-box
   hypotheses).

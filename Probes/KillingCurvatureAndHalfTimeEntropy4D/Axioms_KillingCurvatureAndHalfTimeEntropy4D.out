@@ -1,0 +1,78 @@
+'Aperanton.KillingCurvatureAndHalfTimeEntropy4D.commGroup_linkMul_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KillingCurvatureAndHalfTimeEntropy4D.commGroup_mixedDiff_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KillingCurvatureAndHalfTimeEntropy4D.trPair_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KillingCurvatureAndHalfTimeEntropy4D.trPair_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.KillingCurvatureAndHalfTimeEntropy4D.exists_plaq_mixed_form' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KillingCurvatureAndHalfTimeEntropy4D.linkForceCurl_eq_neg_linkForceAlong_bracket' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KillingCurvatureAndHalfTimeEntropy4D.continuous_linkForceCurl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KillingCurvatureAndHalfTimeEntropy4D.linkForceAlong_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KillingCurvatureAndHalfTimeEntropy4D.linkForceAlong_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KillingCurvatureAndHalfTimeEntropy4D.linkForceAlong_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KillingCurvatureAndHalfTimeEntropy4D.linkForceAlong_eq_frobInner_linkForceVec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KillingCurvatureAndHalfTimeEntropy4D.frobInner_bracket_skew_first' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KillingCurvatureAndHalfTimeEntropy4D.sum_linkForceCurl_sq_eq_killingRatio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KillingCurvatureAndHalfTimeEntropy4D.vorticity_force_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KillingCurvatureAndHalfTimeEntropy4D.vorticity_sq_expect_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KillingCurvatureAndHalfTimeEntropy4D.continuous_linkVorticitySqOnGroup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KillingCurvatureAndHalfTimeEntropy4D.simple_meanAction_eq_vorticity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KillingCurvatureAndHalfTimeEntropy4D.simple_defectSlope_eq_vorticity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KillingCurvatureAndHalfTimeEntropy4D.td3_excited_weight_nonneg_and_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KillingCurvatureAndHalfTimeEntropy4D.hasDerivAt_defect_le_entropy_of_oneSided' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KillingCurvatureAndHalfTimeEntropy4D.sum_coe_finset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KillingCurvatureAndHalfTimeEntropy4D.levels_entropy_le_of_halfTime_le_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KillingCurvatureAndHalfTimeEntropy4D.q0_4d_le_of_le_seventy_five' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KillingCurvatureAndHalfTimeEntropy4D.halfTime_trace_eventually_le_seventy_five' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KillingCurvatureAndHalfTimeEntropy4D.doubled_box_halfTime_entropy_eventually_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KillingCurvatureAndHalfTimeEntropy4D.coldWithARate_of_sublevel_vorticity_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KillingCurvatureAndHalfTimeEntropy4D.unboundedCold_of_linear_vorticity_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

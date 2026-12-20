@@ -1,0 +1,40 @@
+'Aperanton.HotOrbitAndSoftBlock4D.card_fixedPairs_eq_card_mul_orbits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HotOrbitAndSoftBlock4D.card_commQuad4D_eq_card_mul_orbits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HotOrbitAndSoftBlock4D.flat_limit_ratio_eq_orbits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.HotOrbitAndSoftBlock4D.orbit_and_q8_flux_sector_pins' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HotOrbitAndSoftBlock4D.fibreCosh_step13_and_gt_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HotOrbitAndSoftBlock4D.sum_gibbsWeight_diff_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HotOrbitAndSoftBlock4D.nonsym_contraction_forgery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.HotOrbitAndSoftBlock4D.su2_conj_Dmat_arccos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.HotOrbitAndSoftBlock4D.su2_midArc_conj_integral_le_pi_haar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HotOrbitAndSoftBlock4D.continuous_alphaCons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.HotOrbitAndSoftBlock4D.GwConj_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.HotOrbitAndSoftBlock4D.GwConj_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.HotOrbitAndSoftBlock4D.continuous_GwConj_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.HotOrbitAndSoftBlock4D.continuous_GwConj_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.HotOrbitAndSoftBlock4D.nuMid_real_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.HotOrbitAndSoftBlock4D.int_conj_mid_Gw_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.HotOrbitAndSoftBlock4D.core_bound_three_halves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.HotOrbitAndSoftBlock4D.su2_exp_swapDefect_ge_three_halves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HotOrbitAndSoftBlock4D.wilsonPartition4D_soft_block_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HotOrbitAndSoftBlock4D.swapDefect4D_soft_block_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.HotOrbitAndSoftBlock4D.swapDefect4D_soft_block_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

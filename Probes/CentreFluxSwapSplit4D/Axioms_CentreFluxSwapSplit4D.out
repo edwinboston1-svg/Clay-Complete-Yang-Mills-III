@@ -1,0 +1,86 @@
+'Aperanton.CentreFluxSwapSplit4D.log_split_of_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.swapDefect_eq_neutral_add_flux' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.excited_sum_pinched_below_threshold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.flux_bracket_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.central_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.central_mul_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.central_mul_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.central_holonomy_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.plaquetteHolonomy4D_central_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.timeTwist_apply' depends on axioms: [propext, Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.timeTwist_of_ne' depends on axioms: [propext, Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.timeTwist_of_space' depends on axioms: [propext, Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.sliceField_apply' depends on axioms: [propext, Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.timeTwist_one' depends on axioms: [propext, Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.timeTwist_mul' depends on axioms: [propext, Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.timeTwist_inv' depends on axioms: [propext, Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.timeTwist_mem_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.sliceField_mem_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.plaquetteHolonomy4D_sliceField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.onTorus_shift' depends on axioms: [propext, Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.torusFlux_coboundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.torusFlux_timeTwist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.timeTwist_ne_coboundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.plaquetteHolonomy4D_refl_time' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.plaquetteHolonomy4D_refl_space' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.s_central_refl_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.s_refl_space' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.s_plaquetteHolonomy4D_refl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.timeTwist_reflPlaq0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.twBoltzmann_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.twBoltzmann_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.twBoltzmann_central_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.s_timeTwist_refl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.twRatio_refl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.boltzmann_mul_ratio_mul_ratio_refl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.not_negHalf_of_time_step' depends on axioms: [propext, Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.twRatio_timeTwist_supp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.halfObs_supp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.boltzmann_mul_halfObs_refl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.continuous_twBoltzmann' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.continuous_twRatio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.continuous_halfObs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.twPartition_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.twPartition_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.measurePreserving_link_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.twPartition_coboundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.Zt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.Zt_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.Zt_eq_of_blind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.twPartition_twoStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.Zt_posDef' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.sum_sector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.sector_zero_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.sector_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.sector_eq_zero_of_blind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.wilsonPartition4D_eq_sector_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.one_add_fluxSum_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.fluxSum_eq_zero_of_blind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.swapDefect4D_eq_neutral_add_flux' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.flux_bracket_le_of_ratio_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.swapDefect4D_eq_neutral_of_blind' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.q8Sign_central' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.q8Count_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.q8Count_twisted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentreFluxSwapSplit4D.q8_sector_arithmetic' does not depend on any axioms
+LEAN_RC=0

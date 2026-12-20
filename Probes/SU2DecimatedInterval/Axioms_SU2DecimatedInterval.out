@@ -1,0 +1,12 @@
+'Aperanton.SU2DecimatedInterval.decimated_cov_le_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SU2DecimatedInterval.abs_plaquette_shift_le_decimated_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SU2DecimatedInterval.abs_defectSlope_cons_le_decimated_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SU2DecimatedInterval.swapDefect4D_le_decimated_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SU2DecimatedInterval.cold_window_of_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

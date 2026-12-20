@@ -1,0 +1,18 @@
+import Aperanton.SU2CentredStapleCoercivity4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.SU2CentredStapleCoercivity4D.radial_deficit
+#print axioms Aperanton.SU2CentredStapleCoercivity4D.log_kernel_coercive
+#print axioms Aperanton.SU2CentredStapleCoercivity4D.ratio_global
+#print axioms Aperanton.SU2CentredStapleCoercivity4D.peak_ratio
+#print axioms Aperanton.SU2CentredStapleCoercivity4D.angular_nonneg
+#print axioms Aperanton.SU2CentredStapleCoercivity4D.log_exact
+#print axioms Aperanton.SU2CentredStapleCoercivity4D.link_mgf
+#print axioms Aperanton.SU2CentredStapleCoercivity4D.link_sandwich
+#print axioms Aperanton.SU2CentredStapleCoercivity4D.cont_dispersion
+#print axioms Aperanton.SU2CentredStapleCoercivity4D.cont_radius
+#print axioms Aperanton.SU2CentredStapleCoercivity4D.block_sandwich
+#print axioms Aperanton.SU2CentredStapleCoercivity4D.block_mgf
+#print axioms Aperanton.SU2CentredStapleCoercivity4D.centred_step
+#print axioms Aperanton.SU2CentredStapleCoercivity4D.wilson_step

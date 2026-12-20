@@ -1,0 +1,31 @@
+'Aperanton.OneLinkKantorovichStatementOfSU2AndTheColdWindowUpToThirteenHundredths4D.frame_cov_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLinkKantorovichStatementOfSU2AndTheColdWindowUpToThirteenHundredths4D.negOne_mul_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLinkKantorovichStatementOfSU2AndTheColdWindowUpToThirteenHundredths4D.negOne_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLinkKantorovichStatementOfSU2AndTheColdWindowUpToThirteenHundredths4D.cov_dir_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLinkKantorovichStatementOfSU2AndTheColdWindowUpToThirteenHundredths4D.cov_dir' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLinkKantorovichStatementOfSU2AndTheColdWindowUpToThirteenHundredths4D.cov_pr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLinkKantorovichStatementOfSU2AndTheColdWindowUpToThirteenHundredths4D.sqrt_qn_segment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLinkKantorovichStatementOfSU2AndTheColdWindowUpToThirteenHundredths4D.mean_diff_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLinkKantorovichStatementOfSU2AndTheColdWindowUpToThirteenHundredths4D.tiltKR_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLinkKantorovichStatementOfSU2AndTheColdWindowUpToThirteenHundredths4D.su2ColdWindowUpTo_thirteen_hundredths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

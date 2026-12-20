@@ -16,13 +16,24 @@
 'Aperanton.CrossoverColdWindowKantorovichEngine4D.su2ColdWindowUpTo_of_krInterdep' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
-'Aperanton.CrossoverColdWindowKantorovichEngine4D.su2_discrete_krInterdep_at_241_and_chord_w1_ceiling' depends on axioms: [propext,
+'Aperanton.CrossoverColdWindowKantorovichEngine4D.discreteDist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CrossoverColdWindowKantorovichEngine4D.su2_discrete_krInterdep_at_241' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CrossoverColdWindowKantorovichEngine4D.isAdmissiblePlaqState4' depends on axioms: [propext]
+'Aperanton.CrossoverColdWindowKantorovichEngine4D.plaqDischargingNetCharge' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
 'Aperanton.CrossoverColdWindowKantorovichEngine4D.plaq_discharging_netCharge_nonpos' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
 'Aperanton.CrossoverColdWindowKantorovichEngine4D.lemmaE6_component_degree_bound' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.CrossoverColdWindowKantorovichEngine4D.axisProj4D' does not depend on any axioms
+'Aperanton.CrossoverColdWindowKantorovichEngine4D.lat4DEdgeCount' depends on axioms: [propext,
+ Classical.choice,
  Quot.sound]
 'Aperanton.CrossoverColdWindowKantorovichEngine4D.loomisWhitney4D_card_cube_le_prod' depends on axioms: [propext,
  Classical.choice,
@@ -34,6 +45,9 @@
  Classical.choice,
  Quot.sound]
 'Aperanton.CrossoverColdWindowKantorovichEngine4D.contactCycle_total_exponent_2229_div_5000' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CrossoverColdWindowKantorovichEngine4D.betaIIIOfStandard' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
 'Aperanton.CrossoverColdWindowKantorovichEngine4D.su2_coupling_convention_and_oneLoopSlope_clearance' depends on axioms: [propext,
@@ -51,3 +65,86 @@
 'Aperanton.CrossoverColdWindowKantorovichEngine4D.crossover_engine_four_way_control_separation' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
+'Aperanton.CrossoverColdWindowKantorovichEngine4D.su2Refl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CrossoverColdWindowKantorovichEngine4D.su2AxisCoord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CrossoverColdWindowKantorovichEngine4D.su2Refl_su2Refl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CrossoverColdWindowKantorovichEngine4D.continuous_su2AxisCoord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CrossoverColdWindowKantorovichEngine4D.abs_su2AxisCoord_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CrossoverColdWindowKantorovichEngine4D.su2AxisCoord_lip_su2ChordDist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CrossoverColdWindowKantorovichEngine4D.su2AxisCoord_su2Refl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CrossoverColdWindowKantorovichEngine4D.su2ChordDist_su2Refl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CrossoverColdWindowKantorovichEngine4D.measurePreserving_su2Refl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CrossoverColdWindowKantorovichEngine4D.abs_integral_mul_le_of_su2Refl_odd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CrossoverColdWindowKantorovichEngine4D.abs_integral_mul_le_of_su2Refl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CrossoverColdWindowKantorovichEngine4D.krBounded_of_su2Refl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CrossoverColdWindowKantorovichEngine4D.krBounded_comp_su2Refl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CrossoverColdWindowKantorovichEngine4D.le_of_krBounded_comp_su2Refl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CrossoverColdWindowKantorovichEngine4D.abs_integral_axisCoord_mul_le_of_su2Refl_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CrossoverColdWindowKantorovichEngine4D.integral_su2AxisCoord_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CrossoverColdWindowKantorovichEngine4D.krBounded_haar_axisCoord_tilt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CrossoverColdWindowKantorovichEngine4D.haar_axisCoord_tilt_response_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CrossoverColdWindowKantorovichEngine4D.su2_heatBath_transverse_chordal_response' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CrossoverColdWindowKantorovichEngine4D.su2_heatBath_transverse_second_moment_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CrossoverColdWindowKantorovichEngine4D.integral_su2ChordDist_one_mul_su2AxisCoord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CrossoverColdWindowKantorovichEngine4D.chordal_response_constant_bracket' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CrossoverColdWindowKantorovichEngine4D.not_krBounded_haar_axisCoord_tilt_chordDist_pairing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CrossoverColdWindowKantorovichEngine4D.quarter_mul_rowPolynomial_lt_one_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CrossoverColdWindowKantorovichEngine4D.sqrt_two_div_seventyFive_bracket' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CrossoverColdWindowKantorovichEngine4D.quarter_mul_rowPolynomial_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CrossoverColdWindowKantorovichEngine4D.su2_quarter_mul_rowPolynomial_reach_lt_oneLoopSlope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CrossoverColdWindowKantorovichEngine4D.krInterdep_axisCoord_mean_shift_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

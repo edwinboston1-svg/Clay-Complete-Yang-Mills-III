@@ -1,0 +1,28 @@
+import Aperanton.CentreFluxEater4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.CentreFluxEater4D.eaterField_time
+#print axioms Aperanton.CentreFluxEater4D.eaterField_space
+#print axioms Aperanton.CentreFluxEater4D.plaquetteHolonomy4D_eaterField
+#print axioms Aperanton.CentreFluxEater4D.eaten_timeTwist_of_pair
+#print axioms Aperanton.CentreFluxEater4D.eaten_timeTwist_one
+#print axioms Aperanton.CentreFluxEater4D.eaten_one
+#print axioms Aperanton.CentreFluxEater4D.eaten_of_eater
+#print axioms Aperanton.CentreFluxEater4D.inv_four_of_comm
+#print axioms Aperanton.CentreFluxEater4D.inv_plaquetteHolonomy4D_of_comm
+#print axioms Aperanton.CentreFluxEater4D.not_eaten_timeTwist_of_comm
+#print axioms Aperanton.CentreFluxEater4D.tendsto_inv_mul_log_integral_exp
+#print axioms Aperanton.CentreFluxEater4D.twAction_le
+#print axioms Aperanton.CentreFluxEater4D.twAction_eq_of_eats
+#print axioms Aperanton.CentreFluxEater4D.isOpenPosMeasure_linkHaar4D
+#print axioms Aperanton.CentreFluxEater4D.continuous_twAction
+#print axioms Aperanton.CentreFluxEater4D.tendsto_log_twPartition_of_eaten
+#print axioms Aperanton.CentreFluxEater4D.inv_mul_log_sub
+#print axioms Aperanton.CentreFluxEater4D.tendsto_vortexFreeEnergy_of_eaten
+#print axioms Aperanton.CentreFluxEater4D.tendsto_vortexFreeEnergy_of_comm
+#print axioms Aperanton.CentreFluxEater4D.su2NegOne_inv
+#print axioms Aperanton.CentreFluxEater4D.su2_comm_eater
+#print axioms Aperanton.CentreFluxEater4D.charPlaq_su2_le_one
+#print axioms Aperanton.CentreFluxEater4D.su2_eaten
+#print axioms Aperanton.CentreFluxEater4D.su2_vortexFreeEnergy_sublinear

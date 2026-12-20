@@ -1,0 +1,217 @@
+'Aperanton.OSReconstructionAndJost4D.core_satisfies_os_linear_growth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.offDiagLimitLaws_satisfies_os_linear_growth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.stepI3_unique_limit_satisfies_os_linear_growth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.os_BP_W1_cone_kernel_tempered_weld' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.integrableOn_cexp_neg_mul_Ici' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.integrable_cexp_neg_I_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.projPerp_orth_and_pythagoras' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.continuousOn_laplace_integral_closed_rhp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.differentiableOn_laplace_integral_open_rhp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.laplaceContinuation_holomorphic_and_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.fourier_measure_posDef' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.continuous_lorentz_mat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.continuous_lorentz_invMat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.continuous_lorentz_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.continuous_poincare_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.continuous_poincare_Λ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.unitary_rep_continuous_of_dense_span' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.continuous_schwartzLorentzN' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.core_U_poincare_strong_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.os_BP_E2_poincare_unitary_weld' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.schwartzPoincare1_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.euclidNormSq4_mulVec_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.cptTupleMaxR_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.cptTupleMaxR_bdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.borchersVacuum_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.core_wightmanFieldOp_wellDefined' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.core_wightmanFieldOp_apply_prod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.poincare_preserves_borchersProdState' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.poincare_mem_borchersDomain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.core_wightmanFieldOp_covariant_domain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.fiberVacuum_mem_stoneDomain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.fiberFourMomentumGen_stone_hermitian_cone_and_boost_weld' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.Ico_zero_eq_iUnion_Icc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.laplace_subgap_mass_forces_atTop_blowup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.dirac_half_gap_refutes_exp_decay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.dirac_zero_excited_refutes_exp_decay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.negative_energy_blind_to_Ici_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.laplace_exp_decay_spectral_gap_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.hilbert_semigroup_to_positive_energy_spectral_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.osData_semigroup_gap_spectral_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.euclideanDatum_hasMassGap_spectral_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.osRealTime_hilbert_spectral_gap_weld' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.twoStateMassiveOSData_nonvacuous_fourier_laplace_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.ultralocalTwoStateDatum_hasMassGap_spectral_weld' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.os_BP_E5_E6_vacuum_unique_and_cluster_weld' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.gaussian_tail_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.integral_cos_mul_gaussian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.hasDerivAt_gaussSinc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.continuous_gaussSinc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.one_sub_gaussSinc_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.equalTime_exponential_cluster_of_spectral_gap_and_locality' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.core_equalTime_exponential_cluster' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.analyticAt_fieldMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.analyticAt_fieldVar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.analyticAt_latVar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.analyticAt_latVar_plaqCubeCellField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.analyticAt_latVar_plaqCellField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.isolated_zeros_of_analytic_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.finite_zeros_Icc_of_analytic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.simpleLie_finite_zeros_cube_latVar_Icc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.exists_open_subinterval_pos_of_analytic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.strictLastColdOf_properties' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.simpleLie_open_subinterval_near_strictLastColdOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.simpleLie_open_subinterval_in_cold_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.simpleLie_open_subinterval_across_lastColdOf_doubled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.grazing_polynomial_sSup_le_vs_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.const_field_latVar_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.abelian_circle_analytic_finite_zeros_cube_latVar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.minkowskiEta4C_mul_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.ComplexLorentz4.inv_mul_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.ComplexLorentz4.mul_inv_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.complexLorentzNegOne_path_connected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.minkowskiSq4C_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.complexLorentzAct_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.complexLorentzAct_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.isClosed_closedForwardCone4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.convex_closedForwardCone4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.real_mem_extendedTube_iff_isRealJostTuple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.isOpen_realJostTuple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.holo_eq_zero_on_polydisk_of_real_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.jost_pct_reversal_symmetry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.complexAdjacentSwap_ofReal_diffCoord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.bhw_step1_jost_perm_symmetry_of_euclidean_perm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.bhw_step2_wightman_spacelike_locality' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.bhw_two_point_spacelike_locality_of_complexLorentz' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.nonlocal_antisymmetric_refutes_spacelike_locality' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.wrong_signature_euclidean_has_no_spacelike_jost_cone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSReconstructionAndJost4D.timelike_point_not_realJost_and_not_extendedTube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

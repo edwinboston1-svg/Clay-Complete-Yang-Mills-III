@@ -1,0 +1,34 @@
+'Aperanton.StapledBlockReadingAtTheIdentityAndTheFloorOfItsRung4D.blockCoord1D_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockReadingAtTheIdentityAndTheFloorOfItsRung4D.blockSiteEquiv_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockReadingAtTheIdentityAndTheFloorOfItsRung4D.sum_blockCorner_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockReadingAtTheIdentityAndTheFloorOfItsRung4D.frobNormSqC_real_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockReadingAtTheIdentityAndTheFloorOfItsRung4D.frobNormSqC_sum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockReadingAtTheIdentityAndTheFloorOfItsRung4D.frobNormSqC_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockReadingAtTheIdentityAndTheFloorOfItsRung4D.sum_twoStep_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockReadingAtTheIdentityAndTheFloorOfItsRung4D.flatPart_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockReadingAtTheIdentityAndTheFloorOfItsRung4D.sum_stapledTransport_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockReadingAtTheIdentityAndTheFloorOfItsRung4D.flat_stapled_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockReadingAtTheIdentityAndTheFloorOfItsRung4D.sum_blockMean_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

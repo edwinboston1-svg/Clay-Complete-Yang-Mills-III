@@ -1,0 +1,18 @@
+import Aperanton.SU2StapledNormalizer4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.SU2StapledNormalizer4D.ratio_bound
+#print axioms Aperanton.SU2StapledNormalizer4D.peak_difference
+#print axioms Aperanton.SU2StapledNormalizer4D.peak_deriv
+#print axioms Aperanton.SU2StapledNormalizer4D.radial_response
+#print axioms Aperanton.SU2StapledNormalizer4D.ratio_over_argument_antitone
+#print axioms Aperanton.SU2StapledNormalizer4D.log_integral_sandwich
+#print axioms Aperanton.SU2StapledNormalizer4D.align
+#print axioms Aperanton.SU2StapledNormalizer4D.normalizer_eq
+#print axioms Aperanton.SU2StapledNormalizer4D.radius_le_one
+#print axioms Aperanton.SU2StapledNormalizer4D.stapled_peak_expansion
+#print axioms Aperanton.SU2StapledNormalizer4D.log_kernel_expansion
+#print axioms Aperanton.SU2StapledNormalizer4D.dispersion_eq
+#print axioms Aperanton.SU2StapledNormalizer4D.radius_nonneg
+#print axioms Aperanton.SU2StapledNormalizer4D.log_kernel_dispersion

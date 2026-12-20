@@ -1,0 +1,13 @@
+import Aperanton.FullPlaquetteExponentForTheWilsonAnnulus4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.FullPlaquetteExponentForTheWilsonAnnulus4D.face_exponential
+#print axioms Aperanton.FullPlaquetteExponentForTheWilsonAnnulus4D.annulus_from_faces
+#print axioms Aperanton.FullPlaquetteExponentForTheWilsonAnnulus4D.su2_annulus
+#print axioms Aperanton.FullPlaquetteExponentForTheWilsonAnnulus4D.sun_annulus
+#print axioms Aperanton.FullPlaquetteExponentForTheWilsonAnnulus4D.count_bound
+#print axioms Aperanton.FullPlaquetteExponentForTheWilsonAnnulus4D.retained_density
+#print axioms Aperanton.FullPlaquetteExponentForTheWilsonAnnulus4D.annulus_radius_error
+#print axioms Aperanton.FullPlaquetteExponentForTheWilsonAnnulus4D.su2_diagonal
+#print axioms Aperanton.FullPlaquetteExponentForTheWilsonAnnulus4D.su2_all_radii

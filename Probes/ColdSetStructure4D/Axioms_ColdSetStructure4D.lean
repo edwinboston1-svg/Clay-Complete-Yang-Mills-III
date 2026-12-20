@@ -1,0 +1,46 @@
+import Aperanton.ColdSetStructure4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.Psychrotes.wilsonBoltzmann4D_le_exp_mul
+#print axioms Aperanton.Psychrotes.wilsonPartition4D_le_exp_mul
+#print axioms Aperanton.Psychrotes.abs_log_wilsonPartition4D_sub_le
+#print axioms Aperanton.Psychrotes.swapDefect4D_lipschitz
+#print axioms Aperanton.Psychrotes.continuous_swapDefect4D_charPlaq
+#print axioms Aperanton.Psychrotes.measurePreserving_linkMul
+#print axioms Aperanton.Psychrotes.shiftSite4D_ne_self
+#print axioms Aperanton.Psychrotes.plaquetteHolonomy4D_linkMul
+#print axioms Aperanton.Psychrotes.integral_plaquette_translate
+#print axioms Aperanton.Psychrotes.integral_plaquette_eq_integral_haar
+#print axioms Aperanton.Psychrotes.integral_charPlaq_eq_zero
+#print axioms Aperanton.Psychrotes.carrier_plaquette_mean_zero
+#print axioms Aperanton.Psychrotes.exp_le_chord
+#print axioms Aperanton.Psychrotes.integral_action_eq_zero_of_mean_zero
+#print axioms Aperanton.Psychrotes.one_le_wilsonPartition4D_of_mean_zero
+#print axioms Aperanton.Psychrotes.wilsonPartition4D_le_cosh_of_mean_zero
+#print axioms Aperanton.Psychrotes.boxHalf4D_snd_gt_one
+#print axioms Aperanton.Psychrotes.boxFull4D_snd_gt_one
+#print axioms Aperanton.Psychrotes.carrier_defect_le_sq
+#print axioms Aperanton.Psychrotes.dyadic_decay
+#print axioms Aperanton.Psychrotes.cold_persists_of_lipschitz
+#print axioms Aperanton.Psychrotes.carrier_defect_lipschitz
+#print axioms Aperanton.Psychrotes.carrier_defect_continuous
+#print axioms Aperanton.Psychrotes.carrier_cold_side_one
+#print axioms Aperanton.Psychrotes.carrier_cold_persists
+#print axioms Aperanton.Psychrotes.carrier_coldSet_ball
+#print axioms Aperanton.Psychrotes.carrier_isOpen_coldSet
+#print axioms Aperanton.Psychrotes.carrier_first_noncold
+#print axioms Aperanton.Psychrotes.carrier_cold_on_Iic_iff_bounded_side
+#print axioms Aperanton.Psychrotes.carrier_cold_on_Iic_iff_finite_certificate
+#print axioms Aperanton.Psychrotes.carrier_mem_coldSet_iff_interfaceIBase
+#print axioms Aperanton.Psychrotes.su2Defect_eq_clay_carrier
+#print axioms Aperanton.Psychrotes.su2Defect_lipschitz
+#print axioms Aperanton.Psychrotes.su2Defect_le_sq
+#print axioms Aperanton.Psychrotes.su2_cold_below_859
+#print axioms Aperanton.Psychrotes.su2_dyadic_decay
+#print axioms Aperanton.Psychrotes.su2_cold_persists
+#print axioms Aperanton.Psychrotes.su2_isOpen_coldSet
+#print axioms Aperanton.Psychrotes.su2_first_noncold
+#print axioms Aperanton.Psychrotes.su2_cold_on_Iic_iff_bounded_side
+#print axioms Aperanton.Psychrotes.su2_cold_on_Iic_iff_finite_certificate
+#print axioms Aperanton.Psychrotes.su2_mem_coldSet_iff_interfaceIBase

@@ -1,0 +1,24 @@
+import Aperanton.SparseWilsonCubeCorrelators4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.SparseWilsonCubeCorrelators4D.slope_pos
+#print axioms Aperanton.SparseWilsonCubeCorrelators4D.cost_summable
+#print axioms Aperanton.SparseWilsonCubeCorrelators4D.diagonal_escape
+#print axioms Aperanton.SparseWilsonCubeCorrelators4D.scaled_cost
+#print axioms Aperanton.SparseWilsonCubeCorrelators4D.weighted_summable
+#print axioms Aperanton.SparseWilsonCubeCorrelators4D.scaled_cost_zero
+#print axioms Aperanton.SparseWilsonCubeCorrelators4D.diagonal_excision
+#print axioms Aperanton.SparseWilsonCubeCorrelators4D.schedule_floor
+#print axioms Aperanton.SparseWilsonCubeCorrelators4D.cube_floor_iff
+#print axioms Aperanton.SparseWilsonCubeCorrelators4D.pair_match_iff
+#print axioms Aperanton.SparseWilsonCubeCorrelators4D.wilson_match_iff
+#print axioms Aperanton.SparseWilsonCubeCorrelators4D.sourceError_nonneg
+#print axioms Aperanton.SparseWilsonCubeCorrelators4D.sourceError_summable
+#print axioms Aperanton.SparseWilsonCubeCorrelators4D.moment_excision
+#print axioms Aperanton.SparseWilsonCubeCorrelators4D.midpoint_iff
+#print axioms Aperanton.SparseWilsonCubeCorrelators4D.witness_powerset
+#print axioms Aperanton.SparseWilsonCubeCorrelators4D.escape_powerset
+#print axioms Aperanton.SparseWilsonCubeCorrelators4D.weighted_escape
+#print axioms Aperanton.SparseWilsonCubeCorrelators4D.annulus_integrand_bound
+#print axioms Aperanton.SparseWilsonCubeCorrelators4D.annulus_excision

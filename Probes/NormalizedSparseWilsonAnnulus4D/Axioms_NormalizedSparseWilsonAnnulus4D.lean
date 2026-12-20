@@ -1,0 +1,12 @@
+import Aperanton.NormalizedSparseWilsonAnnulus4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.NormalizedSparseWilsonAnnulus4D.measurable_ball
+#print axioms Aperanton.NormalizedSparseWilsonAnnulus4D.ball_bound
+#print axioms Aperanton.NormalizedSparseWilsonAnnulus4D.measurable_ball_tower
+#print axioms Aperanton.NormalizedSparseWilsonAnnulus4D.restricted_ball_estimate
+#print axioms Aperanton.NormalizedSparseWilsonAnnulus4D.restricted_mean_estimate
+#print axioms Aperanton.NormalizedSparseWilsonAnnulus4D.measurable_retained
+#print axioms Aperanton.NormalizedSparseWilsonAnnulus4D.retained_bound
+#print axioms Aperanton.NormalizedSparseWilsonAnnulus4D.annulus_change

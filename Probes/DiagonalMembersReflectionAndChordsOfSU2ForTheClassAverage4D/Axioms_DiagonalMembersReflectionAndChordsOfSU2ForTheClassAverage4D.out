@@ -1,0 +1,88 @@
+'Aperanton.DiagonalMembersReflectionAndChordsOfSU2ForTheClassAverage4D.rho_dg_explicit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiagonalMembersReflectionAndChordsOfSU2ForTheClassAverage4D.tracelessRef_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiagonalMembersReflectionAndChordsOfSU2ForTheClassAverage4D.exp_I_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiagonalMembersReflectionAndChordsOfSU2ForTheClassAverage4D.rho_dg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiagonalMembersReflectionAndChordsOfSU2ForTheClassAverage4D.rho_conj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiagonalMembersReflectionAndChordsOfSU2ForTheClassAverage4D.rho_conj_dg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiagonalMembersReflectionAndChordsOfSU2ForTheClassAverage4D.pr_of_rho' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiagonalMembersReflectionAndChordsOfSU2ForTheClassAverage4D.pr_conj_dg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiagonalMembersReflectionAndChordsOfSU2ForTheClassAverage4D.exists_conj_dg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiagonalMembersReflectionAndChordsOfSU2ForTheClassAverage4D.chi_le_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiagonalMembersReflectionAndChordsOfSU2ForTheClassAverage4D.rho_add_conjTranspose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiagonalMembersReflectionAndChordsOfSU2ForTheClassAverage4D.pr_inv'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiagonalMembersReflectionAndChordsOfSU2ForTheClassAverage4D.negOne_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiagonalMembersReflectionAndChordsOfSU2ForTheClassAverage4D.pr_negOne_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiagonalMembersReflectionAndChordsOfSU2ForTheClassAverage4D.refl_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiagonalMembersReflectionAndChordsOfSU2ForTheClassAverage4D.refl_refl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiagonalMembersReflectionAndChordsOfSU2ForTheClassAverage4D.chi_refl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiagonalMembersReflectionAndChordsOfSU2ForTheClassAverage4D.chord_refl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiagonalMembersReflectionAndChordsOfSU2ForTheClassAverage4D.refl_conj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiagonalMembersReflectionAndChordsOfSU2ForTheClassAverage4D.pr_refl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiagonalMembersReflectionAndChordsOfSU2ForTheClassAverage4D.chord_conj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiagonalMembersReflectionAndChordsOfSU2ForTheClassAverage4D.chord_le_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiagonalMembersReflectionAndChordsOfSU2ForTheClassAverage4D.chord_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiagonalMembersReflectionAndChordsOfSU2ForTheClassAverage4D.chord_dg_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiagonalMembersReflectionAndChordsOfSU2ForTheClassAverage4D.chord_conj_dg_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiagonalMembersReflectionAndChordsOfSU2ForTheClassAverage4D.measurable_conj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiagonalMembersReflectionAndChordsOfSU2ForTheClassAverage4D.measurable_conj₂' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiagonalMembersReflectionAndChordsOfSU2ForTheClassAverage4D.measurable_refl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiagonalMembersReflectionAndChordsOfSU2ForTheClassAverage4D.map_refl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,7 @@
+'Aperanton.MixedDomainFields4D.field_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.MixedDomainFields4D.field_vacuum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.MixedDomainFields4D.field_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.MixedDomainFields4D.translate_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.MixedDomainFields4D.translation_covariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.MixedDomainFields4D.spacelike_commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

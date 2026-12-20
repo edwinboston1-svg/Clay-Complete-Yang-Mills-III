@@ -1,7 +1,7 @@
 # Index of the folder
 
 The web page of a folder on GitHub lists the first 1,000 entries of the folder. `Aperanton/` holds
-1353 files, so its page ends with a notice that 353 entries were left out of the list. Every file
+1452 files, so its page ends with a notice that 452 entries were left out of the list. Every file
 is in the repository, in every clone of it and in `clay_master_assembly_4d.zip`; `SHA256SUMS` lists
 each one with its digest. This page links each file of `Aperanton/`. A file also opens by its name
 through the file finder of the repository page (the key `t`).
@@ -11,20 +11,94 @@ The folder is one Lean library: the module `Aperanton.X` is the file `Aperanton/
 
 The column *root* is the line of the module in the root file of the library (`MODULES.tab.txt`).
 
-## The 353 files of `Aperanton/` that its web page does not list
+## The 452 files of `Aperanton/` that its web page does not list
 
 | root | module |
 |---|---|
+| 1383 | [`PositiveTimeMillennium4D`](Aperanton/PositiveTimeMillennium4D.lean) |
+| 295 | [`PredictiveGlueballVindication4D`](Aperanton/PredictiveGlueballVindication4D.lean) |
+| 639 | [`PrekopaLeindlerAndHaarJacobianLogConcavity4D`](Aperanton/PrekopaLeindlerAndHaarJacobianLogConcavity4D.lean) |
+| 786 | [`PrimitiveLayer3BCorrelatorRoutes4D`](Aperanton/PrimitiveLayer3BCorrelatorRoutes4D.lean) |
+| 1060 | [`ProfileFormOfTheIntegratedSliceAtEveryRungOfTheLadder4D`](Aperanton/ProfileFormOfTheIntegratedSliceAtEveryRungOfTheLadder4D.lean) |
+| 1509 | [`PropagatorFormOfTheGaussianTelescopeAndItsCoercivityDownTheTower4D`](Aperanton/PropagatorFormOfTheGaussianTelescopeAndItsCoercivityDownTheTower4D.lean) |
+| 940 | [`PuncturedAnnulusShellRuleAndLatticeFineSliceRungStep4D`](Aperanton/PuncturedAnnulusShellRuleAndLatticeFineSliceRungStep4D.lean) |
+| 265 | [`PuncturedBrillouinSOS4D`](Aperanton/PuncturedBrillouinSOS4D.lean) |
+| 1001 | [`PuncturedFreeHoleChartEquipartitionAndFading4D`](Aperanton/PuncturedFreeHoleChartEquipartitionAndFading4D.lean) |
+| 1005 | [`PuncturedRegionStoppingTripleBound4D`](Aperanton/PuncturedRegionStoppingTripleBound4D.lean) |
+| 969 | [`PuncturedRingChartEquipartitionAndSpanningSoftBumpMGF4D`](Aperanton/PuncturedRingChartEquipartitionAndSpanningSoftBumpMGF4D.lean) |
+| 1222 | [`PureTwoLoopScheduleViolatesTheStepSandwichOfTheLastColdSchedule4D`](Aperanton/PureTwoLoopScheduleViolatesTheStepSandwichOfTheLastColdSchedule4D.lean) |
+| 1287 | [`PureUVCellAveragedSymanzikIsotropyAndUrsell4D`](Aperanton/PureUVCellAveragedSymanzikIsotropyAndUrsell4D.lean) |
+| 631 | [`PureUVCurvedFibreBakryEmeryAndWeibull4D`](Aperanton/PureUVCurvedFibreBakryEmeryAndWeibull4D.lean) |
+| 896 | [`PyramidFinestSliceIntegratedWeight4D`](Aperanton/PyramidFinestSliceIntegratedWeight4D.lean) |
+| 204 | [`QIntegral`](Aperanton/QIntegral.lean) |
+| 1498 | [`QuarterOfTheSlopeOnTheSquaresOfTheCoarsePlanesAndTheMoveOfTheSettingOntoThem4D`](Aperanton/QuarterOfTheSlopeOnTheSquaresOfTheCoarsePlanesAndTheMoveOfTheSettingOntoThem4D.lean) |
+| 557 | [`QuotientContinuumUniversality4D`](Aperanton/QuotientContinuumUniversality4D.lean) |
+| 531 | [`QuotientCoverAndUVEquiv4D`](Aperanton/QuotientCoverAndUVEquiv4D.lean) |
+| 592 | [`QuotientCurvedCollarAndDuhamelClosure4D`](Aperanton/QuotientCurvedCollarAndDuhamelClosure4D.lean) |
+| 539 | [`QuotientDatumLabelGuard4D`](Aperanton/QuotientDatumLabelGuard4D.lean) |
+| 577 | [`QuotientDuhamelAndTwoBridgeDischarge4D`](Aperanton/QuotientDuhamelAndTwoBridgeDischarge4D.lean) |
+| 572 | [`QuotientHasenfratzAndBridgeDischarge4D`](Aperanton/QuotientHasenfratzAndBridgeDischarge4D.lean) |
+| 554 | [`QuotientMonopoleAndTwistDecoupling4D`](Aperanton/QuotientMonopoleAndTwistDecoupling4D.lean) |
+| 588 | [`QuotientSheetInvariantAndCurvedBridge4D`](Aperanton/QuotientSheetInvariantAndCurvedBridge4D.lean) |
+| 565 | [`QuotientTwoBridgeCorrelator4D`](Aperanton/QuotientTwoBridgeCorrelator4D.lean) |
+| 616 | [`QuotientUrsell4AndMovingOctaveAFWeld4D`](Aperanton/QuotientUrsell4AndMovingOctaveAFWeld4D.lean) |
+| 439 | [`RGVarianceLogCancellation4D`](Aperanton/RGVarianceLogCancellation4D.lean) |
+| 532 | [`RadialTwoPointAndStressWard4D`](Aperanton/RadialTwoPointAndStressWard4D.lean) |
+| 193 | [`RamanujanCongruence`](Aperanton/RamanujanCongruence.lean) |
+| 274 | [`RatFuncDerivative`](Aperanton/RatFuncDerivative.lean) |
+| 797 | [`RayleighRatesAtLastColdUnboundedCold4D`](Aperanton/RayleighRatesAtLastColdUnboundedCold4D.lean) |
+| 386 | [`RealWeierstrassPeriodAndGaloisShaBSD`](Aperanton/RealWeierstrassPeriodAndGaloisShaBSD.lean) |
+| 361 | [`RectExpMoment`](Aperanton/RectExpMoment.lean) |
+| 321 | [`ReducedFormLattices`](Aperanton/ReducedFormLattices.lean) |
+| 318 | [`ReducedFormUnique`](Aperanton/ReducedFormUnique.lean) |
+| 260 | [`ReductionOfComposition`](Aperanton/ReductionOfComposition.lean) |
+| 307 | [`ReductionOfLatticeMaps`](Aperanton/ReductionOfLatticeMaps.lean) |
+| 195 | [`ReductionOfPoints`](Aperanton/ReductionOfPoints.lean) |
+| 288 | [`ReductionOfValues`](Aperanton/ReductionOfValues.lean) |
+| 272 | [`ReductionSqueeze`](Aperanton/ReductionSqueeze.lean) |
+| - | [`ReflectedDecayReading4D`](Aperanton/ReflectedDecayReading4D.lean) |
+| 678 | [`ReflectionPlaneGaussianDominationAndBianchi4D`](Aperanton/ReflectionPlaneGaussianDominationAndBianchi4D.lean) |
+| 883 | [`RegionBlockShellFlatReindexAndUVWindowOnlyClayWeld4D`](Aperanton/RegionBlockShellFlatReindexAndUVWindowOnlyClayWeld4D.lean) |
+| 661 | [`RegionConditionalExpectation4D`](Aperanton/RegionConditionalExpectation4D.lean) |
+| 920 | [`RegionalBlockStepDensityRatioAndConditionalWeight4D`](Aperanton/RegionalBlockStepDensityRatioAndConditionalWeight4D.lean) |
+| 901 | [`RegionalChartIntegralAtFixedExterior4D`](Aperanton/RegionalChartIntegralAtFixedExterior4D.lean) |
+| 976 | [`RegionalChartPairDeficitMeanAtAFreeHole4D`](Aperanton/RegionalChartPairDeficitMeanAtAFreeHole4D.lean) |
+| 954 | [`RegionalChartTwoLoopStepCoefficientAndLocalEquipartition4D`](Aperanton/RegionalChartTwoLoopStepCoefficientAndLocalEquipartition4D.lean) |
+| 905 | [`RegionalFourPointBufferStep4D`](Aperanton/RegionalFourPointBufferStep4D.lean) |
+| 904 | [`RegionalFourPointInnerSideStep4D`](Aperanton/RegionalFourPointInnerSideStep4D.lean) |
+| 1479 | [`RelativeRateOfTheShiftOfTheMeanAlongTheTiltOfTwoEnergies4D`](Aperanton/RelativeRateOfTheShiftOfTheMeanAlongTheTiltOfTwoEnergies4D.lean) |
+| 1472 | [`RelativeSlopeAlongTheTiltOfTheStapledStepAndRatesPaidByADepth4D`](Aperanton/RelativeSlopeAlongTheTiltOfTheStapledStepAndRatesPaidByADepth4D.lean) |
+| 1341 | [`RemainingPillarsProved4D`](Aperanton/RemainingPillarsProved4D.lean) |
+| 298 | [`RenormalizedCubeUVBounds4D`](Aperanton/RenormalizedCubeUVBounds4D.lean) |
+| 742 | [`RenyiHalfTimeFeynmanHellmannAndTruncationFreeSlope4D`](Aperanton/RenyiHalfTimeFeynmanHellmannAndTruncationFreeSlope4D.lean) |
+| 1406 | [`RepairedWall1ClayCompleteBridge4D`](Aperanton/RepairedWall1ClayCompleteBridge4D.lean) |
+| 490 | [`RescaledOffDiagShellBound4D`](Aperanton/RescaledOffDiagShellBound4D.lean) |
+| 488 | [`RescaledPythagoreanRotLimit4D`](Aperanton/RescaledPythagoreanRotLimit4D.lean) |
+| 461 | [`RescaledScheduleGroundedBridge4D`](Aperanton/RescaledScheduleGroundedBridge4D.lean) |
+| 489 | [`RescaledUrsell4LowerBound4D`](Aperanton/RescaledUrsell4LowerBound4D.lean) |
+| 364 | [`RhombusExpMoment`](Aperanton/RhombusExpMoment.lean) |
+| 1040 | [`RightMoveInTheBlockTreeGaugeAndPlaquetteFirstDifferenceFromTheCurl4D`](Aperanton/RightMoveInTheBlockTreeGaugeAndPlaquetteFirstDifferenceFromTheCurl4D.lean) |
+| 856 | [`RingIndexedChessboardAndOddSliceJointBound4D`](Aperanton/RingIndexedChessboardAndOddSliceJointBound4D.lean) |
+| 164 | [`RotationSupport4D`](Aperanton/RotationSupport4D.lean) |
+| 861 | [`RoughCellSetJointBound4D`](Aperanton/RoughCellSetJointBound4D.lean) |
+| 683 | [`RoughStoppingDomainStrongMarkov4D`](Aperanton/RoughStoppingDomainStrongMarkov4D.lean) |
+| 810 | [`RungFromOneSidedRatesNoBudget4D`](Aperanton/RungFromOneSidedRatesNoBudget4D.lean) |
+| 400 | [`RungOrbitUnboundedCold4D`](Aperanton/RungOrbitUnboundedCold4D.lean) |
+| 1157 | [`RungProxiesFromFibreRangesOfCentredRungTerms4D`](Aperanton/RungProxiesFromFibreRangesOfCentredRungTerms4D.lean) |
 | 1163 | [`RungProxiesFromTheProductOfConditionalMomentsOfTheRungTerms4D`](Aperanton/RungProxiesFromTheProductOfConditionalMomentsOfTheRungTerms4D.lean) |
 | - | [`RungSchwingerLimit`](Aperanton/RungSchwingerLimit.lean) |
 | 1288 | [`S3MeridianW1AndKeptDobrushinRow4D`](Aperanton/S3MeridianW1AndKeptDobrushinRow4D.lean) |
+| 1554 | [`SU2CentredStapleCoercivity4D`](Aperanton/SU2CentredStapleCoercivity4D.lean) |
 | 834 | [`SU2ConvexExtendedWilsonBoltzmannHerbstDipole4D`](Aperanton/SU2ConvexExtendedWilsonBoltzmannHerbstDipole4D.lean) |
+| 1507 | [`SU2DecimatedInterval`](Aperanton/SU2DecimatedInterval.lean) |
 | 838 | [`SU2FreeVarianceProxyAndTentL2BrascampLiebDipole4D`](Aperanton/SU2FreeVarianceProxyAndTentL2BrascampLiebDipole4D.lean) |
 | 356 | [`SU2HaarBesselEnclosure4D`](Aperanton/SU2HaarBesselEnclosure4D.lean) |
 | 825 | [`SU2HaarLieIBPCasimirAndWittenStein4D`](Aperanton/SU2HaarLieIBPCasimirAndWittenStein4D.lean) |
 | 381 | [`SU2HigherSpinHaarEnclosures4D`](Aperanton/SU2HigherSpinHaarEnclosures4D.lean) |
 | - | [`SU2HotWitness`](Aperanton/SU2HotWitness.lean) |
+| 1508 | [`SU2Interval2413`](Aperanton/SU2Interval2413.lean) |
 | 823 | [`SU2PinnedCharacterPositivityAndCasimirStiffness4D`](Aperanton/SU2PinnedCharacterPositivityAndCasimirStiffness4D.lean) |
+| 1520 | [`SU2StapledNormalizer4D`](Aperanton/SU2StapledNormalizer4D.lean) |
 | 1404 | [`SU2WilsonVariance4D`](Aperanton/SU2WilsonVariance4D.lean) |
 | 384 | [`SUNCompactSimpleLieGroup4D`](Aperanton/SUNCompactSimpleLieGroup4D.lean) |
 | 1161 | [`ScaleIdentityOfTwoLoopLawsAlongASequenceOfSpacings4D`](Aperanton/ScaleIdentityOfTwoLoopLawsAlongASequenceOfSpacings4D.lean) |
@@ -41,6 +115,8 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 1036 | [`SecondDifferenceCeilingAtAMinimumBoundsTheRise4D`](Aperanton/SecondDifferenceCeilingAtAMinimumBoundsTheRise4D.lean) |
 | 124 | [`SecondMomentColdBand4D`](Aperanton/SecondMomentColdBand4D.lean) |
 | 1190 | [`SecondMomentOfATwoBlockPickupAtEveryOutsideWithPockets4D`](Aperanton/SecondMomentOfATwoBlockPickupAtEveryOutsideWithPockets4D.lean) |
+| 1563 | [`SecondOrderCoefficientAtTheTopConvergesUnderAGrowingDefectBound4D`](Aperanton/SecondOrderCoefficientAtTheTopConvergesUnderAGrowingDefectBound4D.lean) |
+| 1518 | [`SecondOrderCoefficientAtTheTopOfTheGaussianTowerConverges4D`](Aperanton/SecondOrderCoefficientAtTheTopOfTheGaussianTowerConverges4D.lean) |
 | 1171 | [`SecondOrderNormOfFunctionsOfGaugeFieldsAndThePinnedBlockSensitivities4D`](Aperanton/SecondOrderNormOfFunctionsOfGaugeFieldsAndThePinnedBlockSensitivities4D.lean) |
 | 1474 | [`SecondOrderPartOfTheCentredStepThroughTheVarianceAlongTheTilt4D`](Aperanton/SecondOrderPartOfTheCentredStepThroughTheVarianceAlongTheTilt4D.lean) |
 | 1174 | [`SecondStatementInTheTheoryOwnMean4D`](Aperanton/SecondStatementInTheTheoryOwnMean4D.lean) |
@@ -53,6 +129,7 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 24 | [`Separation`](Aperanton/Separation.lean) |
 | 562 | [`SharpNonTreeCombesThomas4D`](Aperanton/SharpNonTreeCombesThomas4D.lean) |
 | 563 | [`SharpSchurPolymerContraction4D`](Aperanton/SharpSchurPolymerContraction4D.lean) |
+| 1537 | [`SharperLowerTuranBoundOfTheOneLinkIntegralsOfSU24D`](Aperanton/SharperLowerTuranBoundOfTheOneLinkIntegralsOfSU24D.lean) |
 | 850 | [`SharpnessFreeGaugeFixedFibreIdentity4D`](Aperanton/SharpnessFreeGaugeFixedFibreIdentity4D.lean) |
 | 689 | [`ShellRiccatiPotentialAndExtensiveCollarTail4D`](Aperanton/ShellRiccatiPotentialAndExtensiveCollarTail4D.lean) |
 | 1473 | [`ShiftOfTheMeanOfAFunctionOfTwoSlicesBetweenTwoLongCircles4D`](Aperanton/ShiftOfTheMeanOfAFunctionOfTwoSlicesBetweenTwoLongCircles4D.lean) |
@@ -66,6 +143,7 @@ The column *root* is the line of the module in the root file of the library (`MO
 | - | [`SignedPermGroup4D`](Aperanton/SignedPermGroup4D.lean) |
 | 1357 | [`SignedTwoLoop`](Aperanton/SignedTwoLoop.lean) |
 | 1359 | [`SignedUniform`](Aperanton/SignedUniform.lean) |
+| 1501 | [`SignedWilsonIntervals4D`](Aperanton/SignedWilsonIntervals4D.lean) |
 | 1361 | [`SignedWindow`](Aperanton/SignedWindow.lean) |
 | - | [`SimpleLieKillingCasimir4D`](Aperanton/SimpleLieKillingCasimir4D.lean) |
 | - | [`SimpleLieMatrixReduction4D`](Aperanton/SimpleLieMatrixReduction4D.lean) |
@@ -124,6 +202,8 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 635 | [`SpanningCutSetMomentLargeRadiiAndColdPairs4D`](Aperanton/SpanningCutSetMomentLargeRadiiAndColdPairs4D.lean) |
 | 80 | [`SparseExcursionOscillation`](Aperanton/SparseExcursionOscillation.lean) |
 | 1403 | [`SparseWilson4D`](Aperanton/SparseWilson4D.lean) |
+| 1543 | [`SparseWilsonCubeCorrelators4D`](Aperanton/SparseWilsonCubeCorrelators4D.lean) |
+| 1502 | [`SparseWilsonGrid4D`](Aperanton/SparseWilsonGrid4D.lean) |
 | 1405 | [`SparseWilsonResponse4D`](Aperanton/SparseWilsonResponse4D.lean) |
 | 244 | [`SpatialForwardTubeUnsmear4D`](Aperanton/SpatialForwardTubeUnsmear4D.lean) |
 | 685 | [`SpatialSectorExchangeAndNeutralDoubling4D`](Aperanton/SpatialSectorExchangeAndNeutralDoubling4D.lean) |
@@ -136,6 +216,8 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 1454 | [`SquaresOfThePathBlockMapAndTheCutOffPartOfTheBlockedLattice4D`](Aperanton/SquaresOfThePathBlockMapAndTheCutOffPartOfTheBlockedLattice4D.lean) |
 | 1436 | [`StandardModelGroupInSU5`](Aperanton/StandardModelGroupInSU5.lean) |
 | 1324 | [`StandingWaveOfTheBoxRelativeToTheUprightConfiguration4D`](Aperanton/StandingWaveOfTheBoxRelativeToTheUprightConfiguration4D.lean) |
+| 1519 | [`StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D`](Aperanton/StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.lean) |
+| 1516 | [`StapledBlockReadingAtTheIdentityAndTheFloorOfItsRung4D`](Aperanton/StapledBlockReadingAtTheIdentityAndTheFloorOfItsRung4D.lean) |
 | 1015 | [`StapledKernelBracketToSecondOrderUnderTheTransportedMove4D`](Aperanton/StapledKernelBracketToSecondOrderUnderTheTransportedMove4D.lean) |
 | 888 | [`StapledKernelCrossLipschitzAndTopLevelCondFluctFading4D`](Aperanton/StapledKernelCrossLipschitzAndTopLevelCondFluctFading4D.lean) |
 | 1070 | [`StapledKernelIsCovariantUnderTheAxisPermutations4D`](Aperanton/StapledKernelIsCovariantUnderTheAxisPermutations4D.lean) |
@@ -199,7 +281,15 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 330 | [`SymmetricPowerTrace`](Aperanton/SymmetricPowerTrace.lean) |
 | 98 | [`SympanTowerUnification`](Aperanton/SympanTowerUnification.lean) |
 | 1423 | [`SystemsOfLocalWeightsOnAProductOfProbabilitySpaces4D`](Aperanton/SystemsOfLocalWeightsOnAProductOfProbabilitySpaces4D.lean) |
+| 1572 | [`TableOfCellsOfTheOneLinkResponseOfSU2ByTheVarianceOfTheClassWeightsFirstPart4D`](Aperanton/TableOfCellsOfTheOneLinkResponseOfSU2ByTheVarianceOfTheClassWeightsFirstPart4D.lean) |
+| 1575 | [`TableOfCellsOfTheOneLinkResponseOfSU2ByTheVarianceOfTheClassWeightsFourthPart4D`](Aperanton/TableOfCellsOfTheOneLinkResponseOfSU2ByTheVarianceOfTheClassWeightsFourthPart4D.lean) |
+| 1573 | [`TableOfCellsOfTheOneLinkResponseOfSU2ByTheVarianceOfTheClassWeightsSecondPart4D`](Aperanton/TableOfCellsOfTheOneLinkResponseOfSU2ByTheVarianceOfTheClassWeightsSecondPart4D.lean) |
+| 1574 | [`TableOfCellsOfTheOneLinkResponseOfSU2ByTheVarianceOfTheClassWeightsThirdPart4D`](Aperanton/TableOfCellsOfTheOneLinkResponseOfSU2ByTheVarianceOfTheClassWeightsThirdPart4D.lean) |
+| 1541 | [`TableOfCellsOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D`](Aperanton/TableOfCellsOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.lean) |
+| 1551 | [`TableOfCellsOfTheOneLinkResponseOfSU2WithTheArcExcessByExactMomentsFirstPart4D`](Aperanton/TableOfCellsOfTheOneLinkResponseOfSU2WithTheArcExcessByExactMomentsFirstPart4D.lean) |
+| 1552 | [`TableOfCellsOfTheOneLinkResponseOfSU2WithTheArcExcessByExactMomentsSecondPart4D`](Aperanton/TableOfCellsOfTheOneLinkResponseOfSU2WithTheArcExcessByExactMomentsSecondPart4D.lean) |
 | 591 | [`TaperedTypicalOutsideAndCoareaDrift4D`](Aperanton/TaperedTypicalOutsideAndCoareaDrift4D.lean) |
+| 1513 | [`TelescopeOfOneBlockStepOnTheDirectSumOfTheInstrumentsTriples4D`](Aperanton/TelescopeOfOneBlockStepOnTheDirectSumOfTheInstrumentsTriples4D.lean) |
 | 382 | [`TemperedDistributionConeBridge4D`](Aperanton/TemperedDistributionConeBridge4D.lean) |
 | 266 | [`TempleKatoFeynmanHellmann4D`](Aperanton/TempleKatoFeynmanHellmann4D.lean) |
 | 1279 | [`TestsCarriedByDistinctPointsAreLimitsOfSumsOfSeparatedTensors4D`](Aperanton/TestsCarriedByDistinctPointsAreLimitsOfSumsOfSeparatedTensors4D.lean) |
@@ -212,6 +302,7 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 1274 | [`TheSchwingerFunctionsOfTheOutsideStatementGrowPolynomiallyAlongTimeTranslations4D`](Aperanton/TheSchwingerFunctionsOfTheOutsideStatementGrowPolynomiallyAlongTimeTranslations4D.lean) |
 | 1085 | [`TheTwoMeanSquareHypothesesAtASoftBottomRung4D`](Aperanton/TheTwoMeanSquareHypothesesAtASoftBottomRung4D.lean) |
 | 1385 | [`TheTwoTotalsNearTheDialAndAFourthPowerGain4D`](Aperanton/TheTwoTotalsNearTheDialAndAFourthPowerGain4D.lean) |
+| 1511 | [`TheWindowOfTheFormIsKeptAtEveryLevelOfTheGaussianTower4D`](Aperanton/TheWindowOfTheFormIsKeptAtEveryLevelOfTheGaussianTower4D.lean) |
 | 2 | [`TheoremT`](Aperanton/TheoremT.lean) |
 | 277 | [`ThetaVacuumAndPredictiveGlueballs`](Aperanton/ThetaVacuumAndPredictiveGlueballs.lean) |
 | 708 | [`ThickTubeSpreadJensenAndSectorContraction4D`](Aperanton/ThickTubeSpreadJensenAndSectorContraction4D.lean) |
@@ -222,6 +313,10 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 819 | [`TiltRungIsItsColdEndsBySoftLastBlocking4D`](Aperanton/TiltRungIsItsColdEndsBySoftLastBlocking4D.lean) |
 | 805 | [`TiltRungLadderCrossoverAndWeakStep4D`](Aperanton/TiltRungLadderCrossoverAndWeakStep4D.lean) |
 | 817 | [`TiltSlopeFromFirstWeightAndHalfVariance4D`](Aperanton/TiltSlopeFromFirstWeightAndHalfVariance4D.lean) |
+| 1526 | [`TiltedMeansAlongASegmentMidrangeAndWeightedTwoPointBounds`](Aperanton/TiltedMeansAlongASegmentMidrangeAndWeightedTwoPointBounds.lean) |
+| 1566 | [`TiltedMeansUnderAVarianceBoundOfTheTiltingFunction`](Aperanton/TiltedMeansUnderAVarianceBoundOfTheTiltingFunction.lean) |
+| 1568 | [`TiltedVarianceOfTheTransverseCoordinateOnAClassOfSU24D`](Aperanton/TiltedVarianceOfTheTransverseCoordinateOnAClassOfSU24D.lean) |
+| 1517 | [`TopOfTheGaussianTowerSettlesAtAGeometricRate4D`](Aperanton/TopOfTheGaussianTowerSettlesAtAGeometricRate4D.lean) |
 | 484 | [`ToronRigidityAndGraphCombesThomas4D`](Aperanton/ToronRigidityAndGraphCombesThomas4D.lean) |
 | 844 | [`ToronSmallPlaquetteCurvedStapledMidpointAndYmDipoleMGF4D`](Aperanton/ToronSmallPlaquetteCurvedStapledMidpointAndYmDipoleMGF4D.lean) |
 | 37 | [`Torus4`](Aperanton/Torus4.lean) |
@@ -307,6 +402,8 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 1389 | [`UnitBackgroundAndReferenceCoercivityOfTheBlockHessian4D`](Aperanton/UnitBackgroundAndReferenceCoercivityOfTheBlockHessian4D.lean) |
 | 32 | [`Unitary`](Aperanton/Unitary.lean) |
 | 91 | [`UniversalHeatKernelTwist`](Aperanton/UniversalHeatKernelTwist.lean) |
+| 1556 | [`VariableSharpnessOfTheStapledJet4D`](Aperanton/VariableSharpnessOfTheStapledJet4D.lean) |
+| 1584 | [`VariableSharpnessStepOfTheCentredMapOnTheInstrument4D`](Aperanton/VariableSharpnessStepOfTheCentredMapOnTheInstrument4D.lean) |
 | 1339 | [`VarianceOfTheActionKeepsTheZerosOfTheBoxTotalsOffTheRealAxisAndTheDensityReadings4D`](Aperanton/VarianceOfTheActionKeepsTheZerosOfTheBoxTotalsOffTheRealAxisAndTheDensityReadings4D.lean) |
 | 873 | [`VaryingLayerSchurModulusAndFlatBoxExteriorFading4D`](Aperanton/VaryingLayerSchurModulusAndFlatBoxExteriorFading4D.lean) |
 | - | [`VerticalCurvatureConstruct4D`](Aperanton/VerticalCurvatureConstruct4D.lean) |
@@ -341,6 +438,7 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 23 | [`Wilson`](Aperanton/Wilson.lean) |
 | 1354 | [`WilsonAccuracy`](Aperanton/WilsonAccuracy.lean) |
 | 1007 | [`WilsonActionUnderTheCoMovingMoveAtCentralTurns4D`](Aperanton/WilsonActionUnderTheCoMovingMoveAtCentralTurns4D.lean) |
+| 1586 | [`WilsonAngularVariance4D`](Aperanton/WilsonAngularVariance4D.lean) |
 | 1350 | [`WilsonBlock`](Aperanton/WilsonBlock.lean) |
 | 1386 | [`WilsonChart`](Aperanton/WilsonChart.lean) |
 | 1387 | [`WilsonCosine`](Aperanton/WilsonCosine.lean) |
@@ -354,6 +452,7 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 355 | [`WilsonSeamAndBulkInvariance4D`](Aperanton/WilsonSeamAndBulkInvariance4D.lean) |
 | 1380 | [`WilsonSixPairs`](Aperanton/WilsonSixPairs.lean) |
 | - | [`WilsonSlabCluster4D`](Aperanton/WilsonSlabCluster4D.lean) |
+| 1557 | [`WilsonStapleRadialResponse4D`](Aperanton/WilsonStapleRadialResponse4D.lean) |
 | 1352 | [`WilsonTilt`](Aperanton/WilsonTilt.lean) |
 | - | [`WilsonTimeSymmetries4D`](Aperanton/WilsonTimeSymmetries4D.lean) |
 | 1355 | [`WilsonTrace`](Aperanton/WilsonTrace.lean) |
@@ -388,6 +487,7 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 714 | [`All20FamiliesLayer3ATransferMasterWeld4D`](Aperanton/All20FamiliesLayer3ATransferMasterWeld4D.lean) |
 | 619 | [`All20FamiliesSpanningCutSetAndHlfFreeHoffB4D`](Aperanton/All20FamiliesSpanningCutSetAndHlfFreeHoffB4D.lean) |
 | 102 | [`AllCompactSimpleLieGroups`](Aperanton/AllCompactSimpleLieGroups.lean) |
+| 1588 | [`AllRadiiUnderTheRestrictedWilsonLaw4D`](Aperanton/AllRadiiUnderTheRestrictedWilsonLaw4D.lean) |
 | 630 | [`AllSUNConvexCubeEvenBrascampLiebMGF4D`](Aperanton/AllSUNConvexCubeEvenBrascampLiebMGF4D.lean) |
 | 555 | [`AllTwentySimpleFamiliesComplete4D`](Aperanton/AllTwentySimpleFamiliesComplete4D.lean) |
 | 69 | [`Anaklasis`](Aperanton/Anaklasis.lean) |
@@ -395,6 +495,7 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 75 | [`AnchorNumbers`](Aperanton/AnchorNumbers.lean) |
 | 1225 | [`AnchorOfTheSecondStatementIsAPropertyOfTheThresholdAlone4D`](Aperanton/AnchorOfTheSecondStatementIsAPropertyOfTheThresholdAlone4D.lean) |
 | 1216 | [`AnchorRefutesTheUnreachedThresholdOfTheSandwich4D`](Aperanton/AnchorRefutesTheUnreachedThresholdOfTheSandwich4D.lean) |
+| 1565 | [`AngularCompensationInTheWilsonBlock4D`](Aperanton/AngularCompensationInTheWilsonBlock4D.lean) |
 | 477 | [`AnisotropyDim6Suppression4D`](Aperanton/AnisotropyDim6Suppression4D.lean) |
 | 913 | [`AnnularFreeEnergyMixedDiffAndOneRungFourPointRatio4D`](Aperanton/AnnularFreeEnergyMixedDiffAndOneRungFourPointRatio4D.lean) |
 | 643 | [`AnnulusMeanIncrementDecomposition4D`](Aperanton/AnnulusMeanIncrementDecomposition4D.lean) |
@@ -424,6 +525,7 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 45 | [`Block`](Aperanton/Block.lean) |
 | 1447 | [`BlockAverageOfALatticeOperatorOnPlaneWaves4D`](Aperanton/BlockAverageOfALatticeOperatorOnPlaneWaves4D.lean) |
 | 1444 | [`BlockAveragesOfTheLatticeLaplacianConvergeToTheFixedPointForm4D`](Aperanton/BlockAveragesOfTheLatticeLaplacianConvergeToTheFixedPointForm4D.lean) |
+| 1535 | [`BlockCentreOfSU2FromTheTransportsOfACell4D`](Aperanton/BlockCentreOfSU2FromTheTransportsOfACell4D.lean) |
 | 1391 | [`BlockIntegralRankMTailAndLinearTransport4D`](Aperanton/BlockIntegralRankMTailAndLinearTransport4D.lean) |
 | 984 | [`BlockKernelStiffnessIsFibreVarianceWithCumulantResponses4D`](Aperanton/BlockKernelStiffnessIsFibreVarianceWithCumulantResponses4D.lean) |
 | 1097 | [`BlockRescalingOfTheMomentumKernelByDegree4D`](Aperanton/BlockRescalingOfTheMomentumKernelByDegree4D.lean) |
@@ -462,6 +564,7 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 273 | [`CMPointReduction`](Aperanton/CMPointReduction.lean) |
 | 847 | [`CanonicalCoarseChartCoverAndPeierlsWireLargeFieldMGF4D`](Aperanton/CanonicalCoarseChartCoverAndPeierlsWireLargeFieldMGF4D.lean) |
 | 924 | [`CanonicalReferencePatchCostAndFlatCollarPeierlsBound4D`](Aperanton/CanonicalReferencePatchCostAndFlatCollarPeierlsBound4D.lean) |
+| 1522 | [`CanonicalStarOfSU2AndTheOneLinkKantorovichStatement4D`](Aperanton/CanonicalStarOfSU2AndTheOneLinkKantorovichStatement4D.lean) |
 | 454 | [`CarrierSmallBallRate4D`](Aperanton/CarrierSmallBallRate4D.lean) |
 | 1246 | [`CasimirFactorOfTheOneLoopDeterminantDifference4D`](Aperanton/CasimirFactorOfTheOneLoopDeterminantDifference4D.lean) |
 | 687 | [`CentralCoverClusterAndBridgeDischarge4D`](Aperanton/CentralCoverClusterAndBridgeDischarge4D.lean) |
@@ -472,11 +575,16 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 231 | [`CentreFluxSectorTrace4D`](Aperanton/CentreFluxSectorTrace4D.lean) |
 | 257 | [`CentreFluxSlab4D`](Aperanton/CentreFluxSlab4D.lean) |
 | 221 | [`CentreFluxSwapSplit4D`](Aperanton/CentreFluxSwapSplit4D.lean) |
+| 1560 | [`CentredBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D`](Aperanton/CentredBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.lean) |
+| 1559 | [`CentredReadingIsTheDerivativeOfTheCentredPathOfSU24D`](Aperanton/CentredReadingIsTheDerivativeOfTheCentredPathOfSU24D.lean) |
+| 1544 | [`CentredStapledReadingAtTheIdentityItsRowsAndTheFloorOfItsRung4D`](Aperanton/CentredStapledReadingAtTheIdentityItsRowsAndTheFloorOfItsRung4D.lean) |
 | 83 | [`CentrelessAdjointFrustration`](Aperanton/CentrelessAdjointFrustration.lean) |
 | 85 | [`CentrelessCrossoverWeld`](Aperanton/CentrelessCrossoverWeld.lean) |
 | 1298 | [`CentrelessFluxVoidAndE8Group4D`](Aperanton/CentrelessFluxVoidAndE8Group4D.lean) |
 | 110 | [`ChromodynamicsUnification`](Aperanton/ChromodynamicsUnification.lean) |
 | - | [`ClaimZFullZoneSecular`](Aperanton/ClaimZFullZoneSecular.lean) |
+| 1529 | [`ClassAverageOnSU2AndTheCovarianceBoundInTheFrameOfTheTestDirection4D`](Aperanton/ClassAverageOnSU2AndTheCovarianceBoundInTheFrameOfTheTestDirection4D.lean) |
+| 1569 | [`ClassAverageOnSU2WithTheClassWeightsComparedByTheirVariance4D`](Aperanton/ClassAverageOnSU2WithTheClassWeightsComparedByTheirVariance4D.lean) |
 | 912 | [`ClassTowerCentredReductionAndRoughGroupRules4D`](Aperanton/ClassTowerCentredReductionAndRoughGroupRules4D.lean) |
 | 538 | [`ClassicalSpAndSpinGroups4D`](Aperanton/ClassicalSpAndSpinGroups4D.lean) |
 | 391 | [`ClayCompleteJaffeWittenTarget4D`](Aperanton/ClayCompleteJaffeWittenTarget4D.lean) |
@@ -555,6 +663,12 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 696 | [`ColdSublevelSuperExpSlopeAndFeynmanHellmann4D`](Aperanton/ColdSublevelSuperExpSlopeAndFeynmanHellmann4D.lean) |
 | 804 | [`ColdTiltTransferBetweenTwoWeightPairs4D`](Aperanton/ColdTiltTransferBetweenTwoWeightPairs4D.lean) |
 | 429 | [`ColdTubeLags4D`](Aperanton/ColdTubeLags4D.lean) |
+| 1525 | [`ColdWindowOfSU2FromTheOneLinkKantorovichStatement4D`](Aperanton/ColdWindowOfSU2FromTheOneLinkKantorovichStatement4D.lean) |
+| 1582 | [`ColdWindowOfSU2FromTheOneLinkKantorovichStatementInAFixedGauge4D`](Aperanton/ColdWindowOfSU2FromTheOneLinkKantorovichStatementInAFixedGauge4D.lean) |
+| 1542 | [`ColdWindowOfSU2UpTo142ThousandthsByTheAnisotropyTermOfTheOneLinkBound4D`](Aperanton/ColdWindowOfSU2UpTo142ThousandthsByTheAnisotropyTermOfTheOneLinkBound4D.lean) |
+| 1576 | [`ColdWindowOfSU2UpTo157ThousandthsByTheVarianceOfTheClassWeights4D`](Aperanton/ColdWindowOfSU2UpTo157ThousandthsByTheVarianceOfTheClassWeights4D.lean) |
+| 1583 | [`ColdWindowOfSU2UpTo187ThousandthsInAFixedGaugeOfTheKeptLinks4D`](Aperanton/ColdWindowOfSU2UpTo187ThousandthsInAFixedGaugeOfTheKeptLinks4D.lean) |
+| 1553 | [`ColdWindowOfSU2UpToFifteenHundredthsByExactMomentsOfTheArcExcess4D`](Aperanton/ColdWindowOfSU2UpToFifteenHundredthsByExactMomentsOfTheArcExcess4D.lean) |
 | 765 | [`CollarOnlyGoodEventDuhamelAndSpin4kSheetBridge4D`](Aperanton/CollarOnlyGoodEventDuhamelAndSpin4kSheetBridge4D.lean) |
 | 598 | [`CombesThomasLogDetAndNonlinearStepClosure4D`](Aperanton/CombesThomasLogDetAndNonlinearStepClosure4D.lean) |
 | 1024 | [`CompactCeilingPinnedMismatchEquivUnboundedColdS24D`](Aperanton/CompactCeilingPinnedMismatchEquivUnboundedColdS24D.lean) |
@@ -576,6 +690,7 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 1441 | [`ComparisonStepFromThePolymerRemainderOfABlockKernel4D`](Aperanton/ComparisonStepFromThePolymerRemainderOfABlockKernel4D.lean) |
 | 1446 | [`ComparisonStepWithCutOffsOfTheCoarseConfigurations4D`](Aperanton/ComparisonStepWithCutOffsOfTheCoarseConfigurations4D.lean) |
 | 1162 | [`CompleteTheoryClausesFromTheTwoLayersOnAColdTwoLoopSchedule4D`](Aperanton/CompleteTheoryClausesFromTheTwoLayersOnAColdTwoLoopSchedule4D.lean) |
+| 1506 | [`CompleteTheoryFromTheSparseGridMinimum4D`](Aperanton/CompleteTheoryFromTheSparseGridMinimum4D.lean) |
 | 1113 | [`ComplexCharacterSectorsOfATwistedGramFamily4D`](Aperanton/ComplexCharacterSectorsOfATwistedGramFamily4D.lean) |
 | 691 | [`ComplexCouplingStripTwoConstants4D`](Aperanton/ComplexCouplingStripTwoConstants4D.lean) |
 | 281 | [`ComplexValuationPlace`](Aperanton/ComplexValuationPlace.lean) |
@@ -616,7 +731,10 @@ The column *root* is the line of the module in the root file of the library (`MO
 | - | [`CouplingSequence`](Aperanton/CouplingSequence.lean) |
 | 827 | [`CouplingTiedStapledObsStepAndDegenerateBeds4D`](Aperanton/CouplingTiedStapledObsStepAndDegenerateBeds4D.lean) |
 | 636 | [`CouplingWeightedUR6bAndColoredSlabContraction4D`](Aperanton/CouplingWeightedUR6bAndColoredSlabContraction4D.lean) |
+| 1579 | [`CovarianceDecayOfTheDecimatedWeightOfSU2InAFixedGaugeOfTheKeptLinks4D`](Aperanton/CovarianceDecayOfTheDecimatedWeightOfSU2InAFixedGaugeOfTheKeptLinks4D.lean) |
 | 1193 | [`CovarianceOfACorePickupAndAPickupOfAnOuterBlockOfLayersDecays4D`](Aperanton/CovarianceOfACorePickupAndAPickupOfAnOuterBlockOfLayersDecays4D.lean) |
+| 1548 | [`CovarianceOfTheArcExcessWithTheCoordinateOfSU2ByExactHaarMoments4D`](Aperanton/CovarianceOfTheArcExcessWithTheCoordinateOfSU2ByExactHaarMoments4D.lean) |
+| 1531 | [`CovarianceOfTheArcExcessWithTheCoordinateUnderATiltedLawOfSU24D`](Aperanton/CovarianceOfTheArcExcessWithTheCoordinateUnderATiltedLawOfSU24D.lean) |
 | 1198 | [`CovarianceOfTheKernelForcesOfTwoCoarseLinksInOneCleanBall4D`](Aperanton/CovarianceOfTheKernelForcesOfTwoCoarseLinksInOneCleanBall4D.lean) |
 | 1469 | [`CovarianceThroughTheSecondMomentOfTheSliceMeanAndFarHessianKernelEntries4D`](Aperanton/CovarianceThroughTheSecondMomentOfTheSliceMeanAndFarHessianKernelEntries4D.lean) |
 | 733 | [`CovariantKatoDiamagneticAndGaugeInvFriedrichs4D`](Aperanton/CovariantKatoDiamagneticAndGaugeInvFriedrichs4D.lean) |
@@ -640,11 +758,16 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 992 | [`CubicCoefficientOfIntegratedSliceIsDialResponseToFineForce4D`](Aperanton/CubicCoefficientOfIntegratedSliceIsDialResponseToFineForce4D.lean) |
 | 551 | [`CubicColdBoxCriterion4D`](Aperanton/CubicColdBoxCriterion4D.lean) |
 | 560 | [`CubicColdBoxEquivalence4D`](Aperanton/CubicColdBoxEquivalence4D.lean) |
+| 1257 | [`CumulantLadderOfDialsAndTheFourPointCumulant4D`](Aperanton/CumulantLadderOfDialsAndTheFourPointCumulant4D.lean) |
 | 1363 | [`CurlChannelOfTheBoxAndBlockForm4D`](Aperanton/CurlChannelOfTheBoxAndBlockForm4D.lean) |
 | 1338 | [`CurrentStateToMillennium4D`](Aperanton/CurrentStateToMillennium4D.lean) |
 | 1074 | [`CurvatureFormIsOneNumberUnderTheSignedAxisPermutations4D`](Aperanton/CurvatureFormIsOneNumberUnderTheSignedAxisPermutations4D.lean) |
+| 1497 | [`CurvatureOfTheComparisonFromBelowAtAnEvenHalfSideAndItsAbsoluteValue4D`](Aperanton/CurvatureOfTheComparisonFromBelowAtAnEvenHalfSideAndItsAbsoluteValue4D.lean) |
+| 1494 | [`CurvatureOfTheComparisonFromTheReadingOfTheBoxOfHalfTheSide4D`](Aperanton/CurvatureOfTheComparisonFromTheReadingOfTheBoxOfHalfTheSide4D.lean) |
+| 1500 | [`CurvatureOfTheMoveAtWilsonsWeightAndTheCrossMomentOfTheCoarsePlaneSquares4D`](Aperanton/CurvatureOfTheMoveAtWilsonsWeightAndTheCrossMomentOfTheCoarsePlaneSquares4D.lean) |
 | 1489 | [`CurvatureOfTheReadTiltAskedOnlyAtTheColdTilts4D`](Aperanton/CurvatureOfTheReadTiltAskedOnlyAtTheColdTilts4D.lean) |
 | 1491 | [`CurvatureOfTheReadTiltAskedOnlyWhereTheComparisonRises4D`](Aperanton/CurvatureOfTheReadTiltAskedOnlyWhereTheComparisonRises4D.lean) |
+| 1492 | [`CurvatureOfTheReadTiltAtTiltZeroAndTwoFineSquaresUnderTheBlockField4D`](Aperanton/CurvatureOfTheReadTiltAtTiltZeroAndTwoFineSquaresUnderTheBlockField4D.lean) |
 | 350 | [`CurveBoundBSDAndRankTwoSelmer`](Aperanton/CurveBoundBSDAndRankTwoSelmer.lean) |
 | 1342 | [`CurvedBlockHessianCubicControlAndLocalBoxStability4D`](Aperanton/CurvedBlockHessianCubicControlAndLocalBoxStability4D.lean) |
 | 1394 | [`CurvedBlockIntegralFullStepAndLargeGaugeSpectral4D`](Aperanton/CurvedBlockIntegralFullStepAndLargeGaugeSpectral4D.lean) |
@@ -664,10 +787,12 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 450 | [`DefectSlopeLocalShift4D`](Aperanton/DefectSlopeLocalShift4D.lean) |
 | 390 | [`DekastylonClaySynthesis`](Aperanton/DekastylonClaySynthesis.lean) |
 | 192 | [`DeltaLaw`](Aperanton/DeltaLaw.lean) |
+| 1558 | [`DerivativeOfTheCentredPathOfSU2AtTheIdentity4D`](Aperanton/DerivativeOfTheCentredPathOfSU2AtTheIdentity4D.lean) |
 | 230 | [`DeuringGroupoidMass`](Aperanton/DeuringGroupoidMass.lean) |
 | 197 | [`DeuringLattice`](Aperanton/DeuringLattice.lean) |
 | 323 | [`DeuringLiftAtEveryTrace`](Aperanton/DeuringLiftAtEveryTrace.lean) |
 | 259 | [`DeuringTarget`](Aperanton/DeuringTarget.lean) |
+| 1528 | [`DiagonalMembersReflectionAndChordsOfSU2ForTheClassAverage4D`](Aperanton/DiagonalMembersReflectionAndChordsOfSU2ForTheClassAverage4D.lean) |
 | 981 | [`DialDerivativeOfLadderFreeEnergyIsTiltedPinnedBlock4D`](Aperanton/DialDerivativeOfLadderFreeEnergyIsTiltedPinnedBlock4D.lean) |
 | 169 | [`DiscriminantEigen`](Aperanton/DiscriminantEigen.lean) |
 | 640 | [`DisjointAnnulusJointWeibullMGF4D`](Aperanton/DisjointAnnulusJointWeibullMGF4D.lean) |
@@ -689,6 +814,7 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 217 | [`EichlerBridgeTwelve`](Aperanton/EichlerBridgeTwelve.lean) |
 | 322 | [`EichlerPeriodWeightK`](Aperanton/EichlerPeriodWeightK.lean) |
 | 220 | [`EichlerSelbergTwelve`](Aperanton/EichlerSelbergTwelve.lean) |
+| 88 | [`EnarmogeWeingartenCumulantGap`](Aperanton/EnarmogeWeingartenCumulantGap.lean) |
 | 245 | [`EndomorphismRankTwo`](Aperanton/EndomorphismRankTwo.lean) |
 | 959 | [`EndpointHoleRemovalAndPuncturedEquipartitionPeierls4D`](Aperanton/EndpointHoleRemovalAndPuncturedEquipartitionPeierls4D.lean) |
 | 1451 | [`EnergyCutOffPartsOfTheComparisonStepFromTheLargeFieldBound4D`](Aperanton/EnergyCutOffPartsOfTheComparisonStepFromTheLargeFieldBound4D.lean) |
@@ -725,6 +851,7 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 987 | [`FibreMeanSecondResponseToACoarseLinkIsAThirdCumulant4D`](Aperanton/FibreMeanSecondResponseToACoarseLinkIsAThirdCumulant4D.lean) |
 | 1364 | [`FinalCurrentStateToClayStandard4D`](Aperanton/FinalCurrentStateToClayStandard4D.lean) |
 | 462 | [`FineFibreGaussianShift4D`](Aperanton/FineFibreGaussianShift4D.lean) |
+| 1495 | [`FineSquaresOfTheCoarsePlanesUnderTheBlockFieldAndTheCoarseWeightTheyCarry4D`](Aperanton/FineSquaresOfTheCoarsePlanesUnderTheBlockFieldAndTheCoarseWeightTheyCarry4D.lean) |
 | 1488 | [`FineSquaresUnderTheBlockFieldAndTheSlopeOfTheReadTiltAtTiltZero4D`](Aperanton/FineSquaresUnderTheBlockFieldAndTheSlopeOfTheReadTiltAtTiltZero4D.lean) |
 | 894 | [`FinestSliceConditionalMeanIsOneRungMean4D`](Aperanton/FinestSliceConditionalMeanIsOneRungMean4D.lean) |
 | 961 | [`FinishLineFourStructuresFromStatementsAlongReadSchedules4D`](Aperanton/FinishLineFourStructuresFromStatementsAlongReadSchedules4D.lean) |
@@ -743,12 +870,17 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 1176 | [`FirstStatementInTheTheoryOwnMeanAndItsBridgeToTheSecond4D`](Aperanton/FirstStatementInTheTheoryOwnMeanAndItsBridgeToTheSecond4D.lean) |
 | 719 | [`FixedOctaveSmallFieldTruncationAndCoulombAF4D`](Aperanton/FixedOctaveSmallFieldTruncationAndCoulombAF4D.lean) |
 | 882 | [`FlatBoxJointConvexityLayerChainAndTwoExteriorPickup4D`](Aperanton/FlatBoxJointConvexityLayerChainAndTwoExteriorPickup4D.lean) |
+| 1512 | [`FlatFormWithThePathBlockReadingHasAFloorUniformInTheBox4D`](Aperanton/FlatFormWithThePathBlockReadingHasAFloorUniformInTheBox4D.lean) |
 | 1281 | [`FlatTestsOfTheOutsideStatementAreLimitsOfTestsCarriedByDistinctPoints4D`](Aperanton/FlatTestsOfTheOutsideStatementAreLimitsOfTestsCarriedByDistinctPoints4D.lean) |
 | 1243 | [`FloorClauseOfTheStepLawFromPositivity4D`](Aperanton/FloorClauseOfTheStepLawFromPositivity4D.lean) |
 | 1445 | [`FloorOfTheBlockAveragedCovariancesAndTheBlockAveragedLaplacian4D`](Aperanton/FloorOfTheBlockAveragedCovariancesAndTheBlockAveragedLaplacian4D.lean) |
+| 1562 | [`FloorOfTheFluctuationOperatorOfTheCentredRungOnTheInstrument4D`](Aperanton/FloorOfTheFluctuationOperatorOfTheCentredRungOnTheInstrument4D.lean) |
+| 1515 | [`FloorOfTheRungUnderABlockSumReadingPlusAFlatBoundedPart4D`](Aperanton/FloorOfTheRungUnderABlockSumReadingPlusAFlatBoundedPart4D.lean) |
 | 1 | [`FluxCore`](Aperanton/FluxCore.lean) |
 | 1305 | [`FluxSurfaceGasStarTableAndColdWindowStatement4D`](Aperanton/FluxSurfaceGasStarTableAndColdWindowStatement4D.lean) |
 | 1112 | [`FluxUnderTheDefectFromTwoSectorFactsForAnyTwistGroup4D`](Aperanton/FluxUnderTheDefectFromTwoSectorFactsForAnyTwistGroup4D.lean) |
+| 1527 | [`FoldingBoundOfACovarianceUnderAMeasurePreservingInvolution`](Aperanton/FoldingBoundOfACovarianceUnderAMeasurePreservingInvolution.lean) |
+| 1580 | [`ForestOfFrozenKeptLinksOnAnEvenBoxThatAGaugeTransformationSetsToOne4D`](Aperanton/ForestOfFrozenKeptLinksOnAnEvenBoxThatAGaugeTransformationSetsToOne4D.lean) |
 | 1104 | [`ForgettingLadderComparisonAndTheWidthFlowOfTheSlope4D`](Aperanton/ForgettingLadderComparisonAndTheWidthFlowOfTheSlope4D.lean) |
 | 1106 | [`ForgettingTheOtherHalfFirst4D`](Aperanton/ForgettingTheOtherHalfFirst4D.lean) |
 | 1327 | [`ForwardStepAtTheLastColdCouplingsGivesColdBoxesAtUnboundedCouplings4D`](Aperanton/ForwardStepAtTheLastColdCouplingsGivesColdBoxesAtUnboundedCouplings4D.lean) |
@@ -756,19 +888,24 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 1172 | [`FourClausesAreTheSummableTwoLoopStepsAndTheBridgesToTheFirstTwoStatements4D`](Aperanton/FourClausesAreTheSummableTwoLoopStepsAndTheBridgesToTheFirstTwoStatements4D.lean) |
 | 1170 | [`FourClausesFromTheSummableTwoLoopStepsByTheSharpnessZero4D`](Aperanton/FourClausesFromTheSummableTwoLoopStepsByTheSharpnessZero4D.lean) |
 | 1144 | [`FourClausesOfTheMatchingFormAndItsReducedForms4D`](Aperanton/FourClausesOfTheMatchingFormAndItsReducedForms4D.lean) |
+| 1493 | [`FourFineSquaresOfACoarseSquareUnderTheBlockFieldAndTheirConvolution4D`](Aperanton/FourFineSquaresOfACoarseSquareUnderTheBlockFieldAndTheirConvolution4D.lean) |
 | 1239 | [`FourPointFloorFailsAlongTheFastCoolingSchedule4D`](Aperanton/FourPointFloorFailsAlongTheFastCoolingSchedule4D.lean) |
 | 1230 | [`FourPointFloorFailsAtTheHaarSchedule4D`](Aperanton/FourPointFloorFailsAtTheHaarSchedule4D.lean) |
 | 1159 | [`FourStructuresOfEveryReducedMatchingFormFromTheNamedStatements4D`](Aperanton/FourStructuresOfEveryReducedMatchingFormFromTheNamedStatements4D.lean) |
+| 1496 | [`FourfoldConvolutionOfAWeightOfOneRealCharacterOnTheSquaresOfTheCoarsePlanes4D`](Aperanton/FourfoldConvolutionOfAWeightOfOneRealCharacterOnTheSquaresOfTheCoarsePlanes4D.lean) |
 | 603 | [`FourierFreeBalabanFibreGapAndCert4D`](Aperanton/FourierFreeBalabanFibreGapAndCert4D.lean) |
 | 1234 | [`FourthAndSixthStatementsFromWilsonsOwnCorrelators4D`](Aperanton/FourthAndSixthStatementsFromWilsonsOwnCorrelators4D.lean) |
 | 1399 | [`FrameOfAFaithfulCarrierAndParamagneticWholeField4D`](Aperanton/FrameOfAFaithfulCarrierAndParamagneticWholeField4D.lean) |
 | 846 | [`FreeBaseTowerClassLayer3BReduction4D`](Aperanton/FreeBaseTowerClassLayer3BReduction4D.lean) |
 | 1285 | [`FreeLandingColdCrossoverAndBulkCoexistenceFoil4D`](Aperanton/FreeLandingColdCrossoverAndBulkCoexistenceFoil4D.lean) |
+| 1510 | [`FreeOperatorsOfTheOneLoopInstrumentHaveAFormOfPositiveRealPart4D`](Aperanton/FreeOperatorsOfTheOneLoopInstrumentHaveAFormOfPositiveRealPart4D.lean) |
 | 721 | [`FreeSeamStoppingDuhamelAndTiledLoopBoltzmannMGF4D`](Aperanton/FreeSeamStoppingDuhamelAndTiledLoopBoltzmannMGF4D.lean) |
 | 702 | [`FrequentCompactWindowNeutralFluxUNB4D`](Aperanton/FrequentCompactWindowNeutralFluxUNB4D.lean) |
 | 282 | [`FrobeniusDescentAndDeuringLaw`](Aperanton/FrobeniusDescentAndDeuringLaw.lean) |
 | 315 | [`FrobeniusOnTheModel`](Aperanton/FrobeniusOnTheModel.lean) |
+| 1503 | [`FullEnergySpectrum4D`](Aperanton/FullEnergySpectrum4D.lean) |
 | 840 | [`FullMeasureAlgebraicCollarContinuumSO4RepairAndDegenerateCheck4D`](Aperanton/FullMeasureAlgebraicCollarContinuumSO4RepairAndDegenerateCheck4D.lean) |
+| 1555 | [`FullPlaquetteExponentForTheWilsonAnnulus4D`](Aperanton/FullPlaquetteExponentForTheWilsonAnnulus4D.lean) |
 | 1462 | [`GapAlongTheLastColdCouplingsFromTheSlopeAtTiltZeroAndTheCurvatureOfTheTilt4D`](Aperanton/GapAlongTheLastColdCouplingsFromTheSlopeAtTiltZeroAndTheCurvatureOfTheTilt4D.lean) |
 | 1458 | [`GapAlongTheLastColdCouplingsFromTwoBoundsOfTheCoarseWeightsAtAColderCoupling4D`](Aperanton/GapAlongTheLastColdCouplingsFromTwoBoundsOfTheCoarseWeightsAtAColderCoupling4D.lean) |
 | 17 | [`GapBound`](Aperanton/GapBound.lean) |
@@ -778,6 +915,7 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 20 | [`GaugeAction`](Aperanton/GaugeAction.lean) |
 | 849 | [`GaugeAveragedBlockKernelAndInvariantFibre4D`](Aperanton/GaugeAveragedBlockKernelAndInvariantFibre4D.lean) |
 | 383 | [`GaugeCurvatureDualAndStress4D`](Aperanton/GaugeCurvatureDualAndStress4D.lean) |
+| 1577 | [`GaugeFixingOfProductHaarIntegralsAlongARankedSetOfCoordinates`](Aperanton/GaugeFixingOfProductHaarIntegralsAlongARankedSetOfCoordinates.lean) |
 | 864 | [`GaugeFormSchurComplementAndTrilinearCochainBlockStep4D`](Aperanton/GaugeFormSchurComplementAndTrilinearCochainBlockStep4D.lean) |
 | 472 | [`GaugeInvCompositeOpRG4D`](Aperanton/GaugeInvCompositeOpRG4D.lean) |
 | 1047 | [`GaugeNullFormOnLinkFieldsHasNoMassTerm4D`](Aperanton/GaugeNullFormOnLinkFieldsHasNoMassTerm4D.lean) |
@@ -814,12 +952,14 @@ The column *root* is the line of the module in the root file of the library (`MO
 | - | [`GibbsEnergyDefectBound`](Aperanton/GibbsEnergyDefectBound.lean) |
 | - | [`GibbsEnergyDefectControl`](Aperanton/GibbsEnergyDefectControl.lean) |
 | 130 | [`GibbsLogSlopeLevels`](Aperanton/GibbsLogSlopeLevels.lean) |
+| 1578 | [`GibbsMeansAndKantorovichRowsUnderAFixingOfCoordinatesAndTheGaugeAverage`](Aperanton/GibbsMeansAndKantorovichRowsUnderAFixingOfCoordinatesAndTheGaugeAverage.lean) |
 | 1019 | [`GlobalConjugationSchurAdjointSofteningAndBandS24D`](Aperanton/GlobalConjugationSchurAdjointSofteningAndBandS24D.lean) |
 | 1232 | [`GoodEventIsEverythingAboveTwiceTheCarrierDimension4D`](Aperanton/GoodEventIsEverythingAboveTwiceTheCarrierDimension4D.lean) |
 | 949 | [`GoodRemainderPocketWeightAndConnectedBadPocketBound4D`](Aperanton/GoodRemainderPocketWeightAndConnectedBadPocketBound4D.lean) |
 | 470 | [`GradedBridgeReduction4D`](Aperanton/GradedBridgeReduction4D.lean) |
 | 787 | [`GradedDobrushinExitAndProfileStepUnboundedCold4D`](Aperanton/GradedDobrushinExitAndProfileStepUnboundedCold4D.lean) |
 | 682 | [`GradedKoteckyPreissDobrushinAndScopedExit4D`](Aperanton/GradedKoteckyPreissDobrushinAndScopedExit4D.lean) |
+| 1545 | [`GramOfTheRowsOfACellAndTheContractionOfTheCentredReading4D`](Aperanton/GramOfTheRowsOfACellAndTheContractionOfTheCentredReading4D.lean) |
 | 723 | [`GramSliceFactorizationAndDonskerVaradhanRayleigh4D`](Aperanton/GramSliceFactorizationAndDonskerVaradhanRayleigh4D.lean) |
 | 1018 | [`GramSliceGlobalAffineRateAndLowWindowUnboundedCold4D`](Aperanton/GramSliceGlobalAffineRateAndLowWindowUnboundedCold4D.lean) |
 | 716 | [`GramSliceTraceDerivativeAndRayleighSlope4D`](Aperanton/GramSliceTraceDerivativeAndRayleighSlope4D.lean) |
@@ -832,6 +972,9 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 1152 | [`GroundedTheoryWithTheGapOfTheColdBoxFromTheMatchingForm4D`](Aperanton/GroundedTheoryWithTheGapOfTheColdBoxFromTheMatchingForm4D.lean) |
 | 492 | [`GroundedYangMillsSimplyConnected4D`](Aperanton/GroundedYangMillsSimplyConnected4D.lean) |
 | 928 | [`GroupCutoffOneOnGoodCollarAndStrideGroupsJointRoughWeight4D`](Aperanton/GroupCutoffOneOnGoodCollarAndStrideGroupsJointRoughWeight4D.lean) |
+| 1536 | [`HaarIdentityOfTheCentredStapledKernel4D`](Aperanton/HaarIdentityOfTheCentredStapledKernel4D.lean) |
+| 1530 | [`HaarMomentOfTheArcExcessOverTheChordOnSU2IsOneOverTwentyPi4D`](Aperanton/HaarMomentOfTheArcExcessOverTheChordOnSU2IsOneOverTwentyPi4D.lean) |
+| 1547 | [`HaarMomentsOfTheArcExcessAgainstTheFourthAndSixthPowersOfTheCoordinateOnSU24D`](Aperanton/HaarMomentsOfTheArcExcessAgainstTheFourthAndSixthPowersOfTheCoordinateOnSU24D.lean) |
 | 430 | [`HaarVarPositive4D`](Aperanton/HaarVarPositive4D.lean) |
 | 1056 | [`HalfBoxAgainstFullBoxMeanOfABaseObservableOfTheLadder4D`](Aperanton/HalfBoxAgainstFullBoxMeanOfABaseObservableOfTheLadder4D.lean) |
 | 466 | [`HalfTimeEntropyAllCouplings4D`](Aperanton/HalfTimeEntropyAllCouplings4D.lean) |
@@ -890,6 +1033,7 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 1457 | [`IdentityOfTheStepOfTheComparisonAndItsOneSidedFormsAtTheSideN4D`](Aperanton/IdentityOfTheStepOfTheComparisonAndItsOneSidedFormsAtTheSideN4D.lean) |
 | 131 | [`InfiniteVolumeCoherent4D`](Aperanton/InfiniteVolumeCoherent4D.lean) |
 | 900 | [`InhomogeneousPlaquetteDialBlockSchurAndSixteenthTiltShare4D`](Aperanton/InhomogeneousPlaquetteDialBlockSchurAndSixteenthTiltShare4D.lean) |
+| 1561 | [`InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D`](Aperanton/InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.lean) |
 | 867 | [`IntegratedLayerCouplingContractionAndExteriorFading4D`](Aperanton/IntegratedLayerCouplingContractionAndExteriorFading4D.lean) |
 | 993 | [`IntegratedSliceLiftFormulaInEveryDirectionKernelFree4D`](Aperanton/IntegratedSliceLiftFormulaInEveryDirectionKernelFree4D.lean) |
 | 995 | [`IntegratedSliceLiftLawUnderHaarAlongAnyConfigurationFlow4D`](Aperanton/IntegratedSliceLiftLawUnderHaarAlongAnyConfigurationFlow4D.lean) |
@@ -916,7 +1060,10 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 1413 | [`KampyleAdelicAmplitudes`](Aperanton/KampyleAdelicAmplitudes.lean) |
 | 1464 | [`KampylePadicIntegrals`](Aperanton/KampylePadicIntegrals.lean) |
 | 1465 | [`KampyleRealPlace`](Aperanton/KampyleRealPlace.lean) |
+| 1521 | [`KantorovichComparisonOfTwoGibbsWeightsOnAStar4D`](Aperanton/KantorovichComparisonOfTwoGibbsWeightsOnAStar4D.lean) |
 | 1293 | [`KantorovichDobrushinAndS3Hessian4D`](Aperanton/KantorovichDobrushinAndS3Hessian4D.lean) |
+| 1524 | [`KantorovichInterdependenceOfTheDecimatedWeightOfSU2FromTheOneLinkStatement4D`](Aperanton/KantorovichInterdependenceOfTheDecimatedWeightOfSU2FromTheOneLinkStatement4D.lean) |
+| 1581 | [`KantorovichRowOfTheDecimatedWeightOfSU2OverTheLinksOutsideTheForest4D`](Aperanton/KantorovichRowOfTheDecimatedWeightOfSU2OverTheLinksOutsideTheForest4D.lean) |
 | 255 | [`KatagogeLindReichardtTunnell`](Aperanton/KatagogeLindReichardtTunnell.lean) |
 | 254 | [`KatagogeTwoIsogenyDescent`](Aperanton/KatagogeTwoIsogenyDescent.lean) |
 | 1289 | [`KeptWireFatBlockRGKernel4D`](Aperanton/KeptWireFatBlockRGKernel4D.lean) |
@@ -975,6 +1122,7 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 438 | [`LatticeStressSliceAndWard4D`](Aperanton/LatticeStressSliceAndWard4D.lean) |
 | 1090 | [`LatticeSymmetriesLeaveNoAnisotropyBelowDegreeFour4D`](Aperanton/LatticeSymmetriesLeaveNoAnisotropyBelowDegreeFour4D.lean) |
 | 1013 | [`LatticeWholeExponentDialShareAndDyadicTwoLadderWeld4D`](Aperanton/LatticeWholeExponentDialShareAndDyadicTwoLadderWeld4D.lean) |
+| 1567 | [`LawOfTheTransverseCoordinateOnTheClassOfTraceZeroOfSU24D`](Aperanton/LawOfTheTransverseCoordinateOnTheClassOfTraceZeroOfSU24D.lean) |
 | 620 | [`Layer3BCenteredRenormWeld`](Aperanton/Layer3BCenteredRenormWeld.lean) |
 | 411 | [`LayerBlockSplit4D`](Aperanton/LayerBlockSplit4D.lean) |
 | 880 | [`LayerChainConditionalMeanGlobalSlope4D`](Aperanton/LayerChainConditionalMeanGlobalSlope4D.lean) |
@@ -1014,6 +1162,7 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 1181 | [`LongitudinalStiffnessOnWavesOfItsOwnCoordinateAndTheLowestMode4D`](Aperanton/LongitudinalStiffnessOnWavesOfItsOwnCoordinateAndTheLowestMode4D.lean) |
 | - | [`LorentzForwardTube4D`](Aperanton/LorentzForwardTube4D.lean) |
 | 829 | [`LowEntropyWeibullCollarAndRiccatiFreeQuantifiedClayWeld4D`](Aperanton/LowEntropyWeibullCollarAndRiccatiFreeQuantifiedClayWeld4D.lean) |
+| 1546 | [`LowerTuranBoundOfTheOneLinkIntegralsOfSU2AtTheNextLevel4D`](Aperanton/LowerTuranBoundOfTheOneLinkIntegralsOfSU2AtTheNextLevel4D.lean) |
 | 1435 | [`LusztigFourierUniversal`](Aperanton/LusztigFourierUniversal.lean) |
 | 1304 | [`MCLU4aAndUrsellBridge`](Aperanton/MCLU4aAndUrsellBridge.lean) |
 | 269 | [`MaassSelbergHankelCollar`](Aperanton/MaassSelbergHankelCollar.lean) |
@@ -1056,6 +1205,7 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 854 | [`MidpointConvexityOnAverageMarginalDefect4D`](Aperanton/MidpointConvexityOnAverageMarginalDefect4D.lean) |
 | 697 | [`MidpointLocalShiftUnwrapping4D`](Aperanton/MidpointLocalShiftUnwrapping4D.lean) |
 | 658 | [`MixCenteredCurvatureRenormTower4D`](Aperanton/MixCenteredCurvatureRenormTower4D.lean) |
+| 1504 | [`MixedDomainFields4D`](Aperanton/MixedDomainFields4D.lean) |
 | 1039 | [`MixedSecondDifferenceOfTheIntegratedSliceIsAFibreCovariance4D`](Aperanton/MixedSecondDifferenceOfTheIntegratedSliceIsAFibreCovariance4D.lean) |
 | 1182 | [`MixedStiffnessOfTheCrossKernelIsMinusHalfTheTransverseStiffness4D`](Aperanton/MixedStiffnessOfTheCrossKernelIsMinusHalfTheTransverseStiffness4D.lean) |
 | 387 | [`ModularFormLSeriesAndBSDConductorBridge`](Aperanton/ModularFormLSeriesAndBSDConductorBridge.lean) |
@@ -1120,6 +1270,11 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 19 | [`Nonabelian`](Aperanton/Nonabelian.lean) |
 | 681 | [`NonlinearL3KLineLinkHaarBlockStep4D`](Aperanton/NonlinearL3KLineLinkHaarBlockStep4D.lean) |
 | 1075 | [`NormalizationOfTwoPositiveDensitiesOnACommonSet4D`](Aperanton/NormalizationOfTwoPositiveDensitiesOnACommonSet4D.lean) |
+| 1587 | [`NormalizedSparseWilsonAnnulus4D`](Aperanton/NormalizedSparseWilsonAnnulus4D.lean) |
+| 1533 | [`NumericalInequalityOfTheOneLinkKantorovichResponseOfSU24D`](Aperanton/NumericalInequalityOfTheOneLinkKantorovichResponseOfSU24D.lean) |
+| 1571 | [`NumericalInequalityOfTheOneLinkResponseOfSU2ByTheVarianceOfTheClassWeights4D`](Aperanton/NumericalInequalityOfTheOneLinkResponseOfSU2ByTheVarianceOfTheClassWeights4D.lean) |
+| 1540 | [`NumericalInequalityOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D`](Aperanton/NumericalInequalityOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.lean) |
+| 1550 | [`NumericalInequalityOfTheOneLinkResponseOfSU2WithTheArcExcessByExactMoments4D`](Aperanton/NumericalInequalityOfTheOneLinkResponseOfSU2WithTheArcExcessByExactMoments4D.lean) |
 | 109 | [`NympheusisUnification`](Aperanton/NympheusisUnification.lean) |
 | 99 | [`O4EuclideanRestoration`](Aperanton/O4EuclideanRestoration.lean) |
 | 243 | [`OSBoostForwardCone4D`](Aperanton/OSBoostForwardCone4D.lean) |
@@ -1191,14 +1346,23 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 367 | [`OffDiagWordTube4D`](Aperanton/OffDiagWordTube4D.lean) |
 | 134 | [`OffDiagWrap4D`](Aperanton/OffDiagWrap4D.lean) |
 | 624 | [`OffDiagZeroContactSchwingerDyson4D`](Aperanton/OffDiagZeroContactSchwingerDyson4D.lean) |
+| 1499 | [`OffPlaneSquaresUnderTheWeightOnTheCoarsePlanesAndTheMovedEndOfTheMove4D`](Aperanton/OffPlaneSquaresUnderTheWeightOnTheCoarsePlanesAndTheMovedEndOfTheMove4D.lean) |
 | 358 | [`OktastylonMasterSynthesis`](Aperanton/OktastylonMasterSynthesis.lean) |
 | 1283 | [`OneColdBoxAboveTheThresholdIsTheAnchorOfTheTarget4D`](Aperanton/OneColdBoxAboveTheThresholdIsTheAnchorOfTheTarget4D.lean) |
 | 1265 | [`OneColdBoxGivesOneClusteringRateOnEveryLargerTorus4D`](Aperanton/OneColdBoxGivesOneClusteringRateOnEveryLargerTorus4D.lean) |
+| 1532 | [`OneLinkCovarianceBoundOfSU2EvaluatedByTheExactClassMoments4D`](Aperanton/OneLinkCovarianceBoundOfSU2EvaluatedByTheExactClassMoments4D.lean) |
+| 1538 | [`OneLinkCovarianceBoundOfSU2WithTheAnisotropyTermKept4D`](Aperanton/OneLinkCovarianceBoundOfSU2WithTheAnisotropyTermKept4D.lean) |
+| 1549 | [`OneLinkCovarianceBoundOfSU2WithTheArcExcessByExactMoments4D`](Aperanton/OneLinkCovarianceBoundOfSU2WithTheArcExcessByExactMoments4D.lean) |
+| 1570 | [`OneLinkCovarianceBoundOfSU2WithTheClassWeightsComparedByTheirVariance4D`](Aperanton/OneLinkCovarianceBoundOfSU2WithTheClassWeightsComparedByTheirVariance4D.lean) |
 | 464 | [`OneLinkDobrushinColdWindow4D`](Aperanton/OneLinkDobrushinColdWindow4D.lean) |
+| 1523 | [`OneLinkIntegralOfACoverLinkInTheCanonicalFormOfSU24D`](Aperanton/OneLinkIntegralOfACoverLinkInTheCanonicalFormOfSU24D.lean) |
+| 1534 | [`OneLinkKantorovichStatementOfSU2AndTheColdWindowUpToThirteenHundredths4D`](Aperanton/OneLinkKantorovichStatementOfSU2AndTheColdWindowUpToThirteenHundredths4D.lean) |
+| 1539 | [`OneLinkKantorovichStatementOfSU2FromACovarianceBoundInTheFrame4D`](Aperanton/OneLinkKantorovichStatementOfSU2FromACovarianceBoundInTheFrame4D.lean) |
 | 479 | [`OneLinkRowColdWindow4D`](Aperanton/OneLinkRowColdWindow4D.lean) |
 | 463 | [`OneLinkSubEquipartition4D`](Aperanton/OneLinkSubEquipartition4D.lean) |
 | 1247 | [`OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D`](Aperanton/OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D.lean) |
 | 485 | [`OneLoopBackgroundDetShift4D`](Aperanton/OneLoopBackgroundDetShift4D.lean) |
+| 1505 | [`OnePhysicalTorusSequence4D`](Aperanton/OnePhysicalTorusSequence4D.lean) |
 | 123 | [`OneRotationDistribution4D`](Aperanton/OneRotationDistribution4D.lean) |
 | - | [`OneRotationRadial`](Aperanton/OneRotationRadial.lean) |
 | 915 | [`OneRungCentredReductionAndRoughStepOnLattice4D`](Aperanton/OneRungCentredReductionAndRoughStepOnLattice4D.lean) |
@@ -1236,6 +1400,7 @@ The column *root* is the line of the module in the root file of the library (`MO
 | - | [`OneStepCubeInequality4D`](Aperanton/OneStepCubeInequality4D.lean) |
 | - | [`OneStepCubeSchedule4D`](Aperanton/OneStepCubeSchedule4D.lean) |
 | - | [`OneStepCut4D`](Aperanton/OneStepCut4D.lean) |
+| 1564 | [`OneStepDefectFromTheIntertwiningDefectBetweenTheFreePropagators4D`](Aperanton/OneStepDefectFromTheIntertwiningDefectBetweenTheFreePropagators4D.lean) |
 | 1155 | [`OneStepDerivativeFromTwoReadingsWithOneDerivative4D`](Aperanton/OneStepDerivativeFromTwoReadingsWithOneDerivative4D.lean) |
 | - | [`OneStepHaarConv`](Aperanton/OneStepHaarConv.lean) |
 | - | [`OneStepInequality4D`](Aperanton/OneStepInequality4D.lean) |
@@ -1249,6 +1414,7 @@ The column *root* is the line of the module in the root file of the library (`MO
 | - | [`OneStepSlab4D`](Aperanton/OneStepSlab4D.lean) |
 | - | [`OneStepTube4D`](Aperanton/OneStepTube4D.lean) |
 | - | [`OneStepWeight4D`](Aperanton/OneStepWeight4D.lean) |
+| 1585 | [`OperatorNormOfMatricesIsALevelNormOfTheGaussianTower4D`](Aperanton/OperatorNormOfMatricesIsALevelNormOfTheGaussianTower4D.lean) |
 | 680 | [`OptimalFourDimSymBoxContraction4D`](Aperanton/OptimalFourDimSymBoxContraction4D.lean) |
 | 442 | [`OrbitSpaceCurvatureAndFoilSieve4D`](Aperanton/OrbitSpaceCurvatureAndFoilSieve4D.lean) |
 | 916 | [`OuterShellCondMeanExponentialMomentAndCoarseFieldResponse4D`](Aperanton/OuterShellCondMeanExponentialMomentAndCoarseFieldResponse4D.lean) |
@@ -1260,6 +1426,7 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 1374 | [`ParamagneticWholeFieldOfALieSubalgebraFrame4D`](Aperanton/ParamagneticWholeFieldOfALieSubalgebraFrame4D.lean) |
 | 1211 | [`ParametricJetsOfUnitaryWordsUnderOneParameterRightMoves4D`](Aperanton/ParametricJetsOfUnitaryWordsUnderOneParameterRightMoves4D.lean) |
 | 1329 | [`PartitionFunctionsFreeOfZerosNearTheRealCouplingsGiveColdBoxesAtUnboundedCouplings4D`](Aperanton/PartitionFunctionsFreeOfZerosNearTheRealCouplingsGiveColdBoxesAtUnboundedCouplings4D.lean) |
+| 1514 | [`PathBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D`](Aperanton/PathBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.lean) |
 | 533 | [`PathHomotopyUniversalCover4D`](Aperanton/PathHomotopyUniversalCover4D.lean) |
 | 497 | [`PerfectDecimation`](Aperanton/PerfectDecimation.lean) |
 | 1302 | [`PerfectDecimationBesselConcavityAndBCStarNematic4D`](Aperanton/PerfectDecimationBesselConcavityAndBCStarNematic4D.lean) |
@@ -1310,6 +1477,7 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 639 | [`PrekopaLeindlerAndHaarJacobianLogConcavity4D`](Aperanton/PrekopaLeindlerAndHaarJacobianLogConcavity4D.lean) |
 | 786 | [`PrimitiveLayer3BCorrelatorRoutes4D`](Aperanton/PrimitiveLayer3BCorrelatorRoutes4D.lean) |
 | 1060 | [`ProfileFormOfTheIntegratedSliceAtEveryRungOfTheLadder4D`](Aperanton/ProfileFormOfTheIntegratedSliceAtEveryRungOfTheLadder4D.lean) |
+| 1509 | [`PropagatorFormOfTheGaussianTelescopeAndItsCoercivityDownTheTower4D`](Aperanton/PropagatorFormOfTheGaussianTelescopeAndItsCoercivityDownTheTower4D.lean) |
 | 940 | [`PuncturedAnnulusShellRuleAndLatticeFineSliceRungStep4D`](Aperanton/PuncturedAnnulusShellRuleAndLatticeFineSliceRungStep4D.lean) |
 | 265 | [`PuncturedBrillouinSOS4D`](Aperanton/PuncturedBrillouinSOS4D.lean) |
 | 1001 | [`PuncturedFreeHoleChartEquipartitionAndFading4D`](Aperanton/PuncturedFreeHoleChartEquipartitionAndFading4D.lean) |
@@ -1320,6 +1488,7 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 631 | [`PureUVCurvedFibreBakryEmeryAndWeibull4D`](Aperanton/PureUVCurvedFibreBakryEmeryAndWeibull4D.lean) |
 | 896 | [`PyramidFinestSliceIntegratedWeight4D`](Aperanton/PyramidFinestSliceIntegratedWeight4D.lean) |
 | 204 | [`QIntegral`](Aperanton/QIntegral.lean) |
+| 1498 | [`QuarterOfTheSlopeOnTheSquaresOfTheCoarsePlanesAndTheMoveOfTheSettingOntoThem4D`](Aperanton/QuarterOfTheSlopeOnTheSquaresOfTheCoarsePlanesAndTheMoveOfTheSettingOntoThem4D.lean) |
 | 557 | [`QuotientContinuumUniversality4D`](Aperanton/QuotientContinuumUniversality4D.lean) |
 | 531 | [`QuotientCoverAndUVEquiv4D`](Aperanton/QuotientCoverAndUVEquiv4D.lean) |
 | 592 | [`QuotientCurvedCollarAndDuhamelClosure4D`](Aperanton/QuotientCurvedCollarAndDuhamelClosure4D.lean) |
@@ -1376,13 +1545,17 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 1163 | [`RungProxiesFromTheProductOfConditionalMomentsOfTheRungTerms4D`](Aperanton/RungProxiesFromTheProductOfConditionalMomentsOfTheRungTerms4D.lean) |
 | - | [`RungSchwingerLimit`](Aperanton/RungSchwingerLimit.lean) |
 | 1288 | [`S3MeridianW1AndKeptDobrushinRow4D`](Aperanton/S3MeridianW1AndKeptDobrushinRow4D.lean) |
+| 1554 | [`SU2CentredStapleCoercivity4D`](Aperanton/SU2CentredStapleCoercivity4D.lean) |
 | 834 | [`SU2ConvexExtendedWilsonBoltzmannHerbstDipole4D`](Aperanton/SU2ConvexExtendedWilsonBoltzmannHerbstDipole4D.lean) |
+| 1507 | [`SU2DecimatedInterval`](Aperanton/SU2DecimatedInterval.lean) |
 | 838 | [`SU2FreeVarianceProxyAndTentL2BrascampLiebDipole4D`](Aperanton/SU2FreeVarianceProxyAndTentL2BrascampLiebDipole4D.lean) |
 | 356 | [`SU2HaarBesselEnclosure4D`](Aperanton/SU2HaarBesselEnclosure4D.lean) |
 | 825 | [`SU2HaarLieIBPCasimirAndWittenStein4D`](Aperanton/SU2HaarLieIBPCasimirAndWittenStein4D.lean) |
 | 381 | [`SU2HigherSpinHaarEnclosures4D`](Aperanton/SU2HigherSpinHaarEnclosures4D.lean) |
 | - | [`SU2HotWitness`](Aperanton/SU2HotWitness.lean) |
+| 1508 | [`SU2Interval2413`](Aperanton/SU2Interval2413.lean) |
 | 823 | [`SU2PinnedCharacterPositivityAndCasimirStiffness4D`](Aperanton/SU2PinnedCharacterPositivityAndCasimirStiffness4D.lean) |
+| 1520 | [`SU2StapledNormalizer4D`](Aperanton/SU2StapledNormalizer4D.lean) |
 | 1404 | [`SU2WilsonVariance4D`](Aperanton/SU2WilsonVariance4D.lean) |
 | 384 | [`SUNCompactSimpleLieGroup4D`](Aperanton/SUNCompactSimpleLieGroup4D.lean) |
 | 1161 | [`ScaleIdentityOfTwoLoopLawsAlongASequenceOfSpacings4D`](Aperanton/ScaleIdentityOfTwoLoopLawsAlongASequenceOfSpacings4D.lean) |
@@ -1399,6 +1572,8 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 1036 | [`SecondDifferenceCeilingAtAMinimumBoundsTheRise4D`](Aperanton/SecondDifferenceCeilingAtAMinimumBoundsTheRise4D.lean) |
 | 124 | [`SecondMomentColdBand4D`](Aperanton/SecondMomentColdBand4D.lean) |
 | 1190 | [`SecondMomentOfATwoBlockPickupAtEveryOutsideWithPockets4D`](Aperanton/SecondMomentOfATwoBlockPickupAtEveryOutsideWithPockets4D.lean) |
+| 1563 | [`SecondOrderCoefficientAtTheTopConvergesUnderAGrowingDefectBound4D`](Aperanton/SecondOrderCoefficientAtTheTopConvergesUnderAGrowingDefectBound4D.lean) |
+| 1518 | [`SecondOrderCoefficientAtTheTopOfTheGaussianTowerConverges4D`](Aperanton/SecondOrderCoefficientAtTheTopOfTheGaussianTowerConverges4D.lean) |
 | 1171 | [`SecondOrderNormOfFunctionsOfGaugeFieldsAndThePinnedBlockSensitivities4D`](Aperanton/SecondOrderNormOfFunctionsOfGaugeFieldsAndThePinnedBlockSensitivities4D.lean) |
 | 1474 | [`SecondOrderPartOfTheCentredStepThroughTheVarianceAlongTheTilt4D`](Aperanton/SecondOrderPartOfTheCentredStepThroughTheVarianceAlongTheTilt4D.lean) |
 | 1174 | [`SecondStatementInTheTheoryOwnMean4D`](Aperanton/SecondStatementInTheTheoryOwnMean4D.lean) |
@@ -1411,6 +1586,7 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 24 | [`Separation`](Aperanton/Separation.lean) |
 | 562 | [`SharpNonTreeCombesThomas4D`](Aperanton/SharpNonTreeCombesThomas4D.lean) |
 | 563 | [`SharpSchurPolymerContraction4D`](Aperanton/SharpSchurPolymerContraction4D.lean) |
+| 1537 | [`SharperLowerTuranBoundOfTheOneLinkIntegralsOfSU24D`](Aperanton/SharperLowerTuranBoundOfTheOneLinkIntegralsOfSU24D.lean) |
 | 850 | [`SharpnessFreeGaugeFixedFibreIdentity4D`](Aperanton/SharpnessFreeGaugeFixedFibreIdentity4D.lean) |
 | 689 | [`ShellRiccatiPotentialAndExtensiveCollarTail4D`](Aperanton/ShellRiccatiPotentialAndExtensiveCollarTail4D.lean) |
 | 1473 | [`ShiftOfTheMeanOfAFunctionOfTwoSlicesBetweenTwoLongCircles4D`](Aperanton/ShiftOfTheMeanOfAFunctionOfTwoSlicesBetweenTwoLongCircles4D.lean) |
@@ -1424,6 +1600,7 @@ The column *root* is the line of the module in the root file of the library (`MO
 | - | [`SignedPermGroup4D`](Aperanton/SignedPermGroup4D.lean) |
 | 1357 | [`SignedTwoLoop`](Aperanton/SignedTwoLoop.lean) |
 | 1359 | [`SignedUniform`](Aperanton/SignedUniform.lean) |
+| 1501 | [`SignedWilsonIntervals4D`](Aperanton/SignedWilsonIntervals4D.lean) |
 | 1361 | [`SignedWindow`](Aperanton/SignedWindow.lean) |
 | - | [`SimpleLieKillingCasimir4D`](Aperanton/SimpleLieKillingCasimir4D.lean) |
 | - | [`SimpleLieMatrixReduction4D`](Aperanton/SimpleLieMatrixReduction4D.lean) |
@@ -1482,6 +1659,8 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 635 | [`SpanningCutSetMomentLargeRadiiAndColdPairs4D`](Aperanton/SpanningCutSetMomentLargeRadiiAndColdPairs4D.lean) |
 | 80 | [`SparseExcursionOscillation`](Aperanton/SparseExcursionOscillation.lean) |
 | 1403 | [`SparseWilson4D`](Aperanton/SparseWilson4D.lean) |
+| 1543 | [`SparseWilsonCubeCorrelators4D`](Aperanton/SparseWilsonCubeCorrelators4D.lean) |
+| 1502 | [`SparseWilsonGrid4D`](Aperanton/SparseWilsonGrid4D.lean) |
 | 1405 | [`SparseWilsonResponse4D`](Aperanton/SparseWilsonResponse4D.lean) |
 | 244 | [`SpatialForwardTubeUnsmear4D`](Aperanton/SpatialForwardTubeUnsmear4D.lean) |
 | 685 | [`SpatialSectorExchangeAndNeutralDoubling4D`](Aperanton/SpatialSectorExchangeAndNeutralDoubling4D.lean) |
@@ -1494,6 +1673,8 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 1454 | [`SquaresOfThePathBlockMapAndTheCutOffPartOfTheBlockedLattice4D`](Aperanton/SquaresOfThePathBlockMapAndTheCutOffPartOfTheBlockedLattice4D.lean) |
 | 1436 | [`StandardModelGroupInSU5`](Aperanton/StandardModelGroupInSU5.lean) |
 | 1324 | [`StandingWaveOfTheBoxRelativeToTheUprightConfiguration4D`](Aperanton/StandingWaveOfTheBoxRelativeToTheUprightConfiguration4D.lean) |
+| 1519 | [`StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D`](Aperanton/StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.lean) |
+| 1516 | [`StapledBlockReadingAtTheIdentityAndTheFloorOfItsRung4D`](Aperanton/StapledBlockReadingAtTheIdentityAndTheFloorOfItsRung4D.lean) |
 | 1015 | [`StapledKernelBracketToSecondOrderUnderTheTransportedMove4D`](Aperanton/StapledKernelBracketToSecondOrderUnderTheTransportedMove4D.lean) |
 | 888 | [`StapledKernelCrossLipschitzAndTopLevelCondFluctFading4D`](Aperanton/StapledKernelCrossLipschitzAndTopLevelCondFluctFading4D.lean) |
 | 1070 | [`StapledKernelIsCovariantUnderTheAxisPermutations4D`](Aperanton/StapledKernelIsCovariantUnderTheAxisPermutations4D.lean) |
@@ -1557,7 +1738,15 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 330 | [`SymmetricPowerTrace`](Aperanton/SymmetricPowerTrace.lean) |
 | 98 | [`SympanTowerUnification`](Aperanton/SympanTowerUnification.lean) |
 | 1423 | [`SystemsOfLocalWeightsOnAProductOfProbabilitySpaces4D`](Aperanton/SystemsOfLocalWeightsOnAProductOfProbabilitySpaces4D.lean) |
+| 1572 | [`TableOfCellsOfTheOneLinkResponseOfSU2ByTheVarianceOfTheClassWeightsFirstPart4D`](Aperanton/TableOfCellsOfTheOneLinkResponseOfSU2ByTheVarianceOfTheClassWeightsFirstPart4D.lean) |
+| 1575 | [`TableOfCellsOfTheOneLinkResponseOfSU2ByTheVarianceOfTheClassWeightsFourthPart4D`](Aperanton/TableOfCellsOfTheOneLinkResponseOfSU2ByTheVarianceOfTheClassWeightsFourthPart4D.lean) |
+| 1573 | [`TableOfCellsOfTheOneLinkResponseOfSU2ByTheVarianceOfTheClassWeightsSecondPart4D`](Aperanton/TableOfCellsOfTheOneLinkResponseOfSU2ByTheVarianceOfTheClassWeightsSecondPart4D.lean) |
+| 1574 | [`TableOfCellsOfTheOneLinkResponseOfSU2ByTheVarianceOfTheClassWeightsThirdPart4D`](Aperanton/TableOfCellsOfTheOneLinkResponseOfSU2ByTheVarianceOfTheClassWeightsThirdPart4D.lean) |
+| 1541 | [`TableOfCellsOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D`](Aperanton/TableOfCellsOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.lean) |
+| 1551 | [`TableOfCellsOfTheOneLinkResponseOfSU2WithTheArcExcessByExactMomentsFirstPart4D`](Aperanton/TableOfCellsOfTheOneLinkResponseOfSU2WithTheArcExcessByExactMomentsFirstPart4D.lean) |
+| 1552 | [`TableOfCellsOfTheOneLinkResponseOfSU2WithTheArcExcessByExactMomentsSecondPart4D`](Aperanton/TableOfCellsOfTheOneLinkResponseOfSU2WithTheArcExcessByExactMomentsSecondPart4D.lean) |
 | 591 | [`TaperedTypicalOutsideAndCoareaDrift4D`](Aperanton/TaperedTypicalOutsideAndCoareaDrift4D.lean) |
+| 1513 | [`TelescopeOfOneBlockStepOnTheDirectSumOfTheInstrumentsTriples4D`](Aperanton/TelescopeOfOneBlockStepOnTheDirectSumOfTheInstrumentsTriples4D.lean) |
 | 382 | [`TemperedDistributionConeBridge4D`](Aperanton/TemperedDistributionConeBridge4D.lean) |
 | 266 | [`TempleKatoFeynmanHellmann4D`](Aperanton/TempleKatoFeynmanHellmann4D.lean) |
 | 1279 | [`TestsCarriedByDistinctPointsAreLimitsOfSumsOfSeparatedTensors4D`](Aperanton/TestsCarriedByDistinctPointsAreLimitsOfSumsOfSeparatedTensors4D.lean) |
@@ -1570,6 +1759,7 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 1274 | [`TheSchwingerFunctionsOfTheOutsideStatementGrowPolynomiallyAlongTimeTranslations4D`](Aperanton/TheSchwingerFunctionsOfTheOutsideStatementGrowPolynomiallyAlongTimeTranslations4D.lean) |
 | 1085 | [`TheTwoMeanSquareHypothesesAtASoftBottomRung4D`](Aperanton/TheTwoMeanSquareHypothesesAtASoftBottomRung4D.lean) |
 | 1385 | [`TheTwoTotalsNearTheDialAndAFourthPowerGain4D`](Aperanton/TheTwoTotalsNearTheDialAndAFourthPowerGain4D.lean) |
+| 1511 | [`TheWindowOfTheFormIsKeptAtEveryLevelOfTheGaussianTower4D`](Aperanton/TheWindowOfTheFormIsKeptAtEveryLevelOfTheGaussianTower4D.lean) |
 | 2 | [`TheoremT`](Aperanton/TheoremT.lean) |
 | 277 | [`ThetaVacuumAndPredictiveGlueballs`](Aperanton/ThetaVacuumAndPredictiveGlueballs.lean) |
 | 708 | [`ThickTubeSpreadJensenAndSectorContraction4D`](Aperanton/ThickTubeSpreadJensenAndSectorContraction4D.lean) |
@@ -1580,6 +1770,10 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 819 | [`TiltRungIsItsColdEndsBySoftLastBlocking4D`](Aperanton/TiltRungIsItsColdEndsBySoftLastBlocking4D.lean) |
 | 805 | [`TiltRungLadderCrossoverAndWeakStep4D`](Aperanton/TiltRungLadderCrossoverAndWeakStep4D.lean) |
 | 817 | [`TiltSlopeFromFirstWeightAndHalfVariance4D`](Aperanton/TiltSlopeFromFirstWeightAndHalfVariance4D.lean) |
+| 1526 | [`TiltedMeansAlongASegmentMidrangeAndWeightedTwoPointBounds`](Aperanton/TiltedMeansAlongASegmentMidrangeAndWeightedTwoPointBounds.lean) |
+| 1566 | [`TiltedMeansUnderAVarianceBoundOfTheTiltingFunction`](Aperanton/TiltedMeansUnderAVarianceBoundOfTheTiltingFunction.lean) |
+| 1568 | [`TiltedVarianceOfTheTransverseCoordinateOnAClassOfSU24D`](Aperanton/TiltedVarianceOfTheTransverseCoordinateOnAClassOfSU24D.lean) |
+| 1517 | [`TopOfTheGaussianTowerSettlesAtAGeometricRate4D`](Aperanton/TopOfTheGaussianTowerSettlesAtAGeometricRate4D.lean) |
 | 484 | [`ToronRigidityAndGraphCombesThomas4D`](Aperanton/ToronRigidityAndGraphCombesThomas4D.lean) |
 | 844 | [`ToronSmallPlaquetteCurvedStapledMidpointAndYmDipoleMGF4D`](Aperanton/ToronSmallPlaquetteCurvedStapledMidpointAndYmDipoleMGF4D.lean) |
 | 37 | [`Torus4`](Aperanton/Torus4.lean) |
@@ -1665,6 +1859,8 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 1389 | [`UnitBackgroundAndReferenceCoercivityOfTheBlockHessian4D`](Aperanton/UnitBackgroundAndReferenceCoercivityOfTheBlockHessian4D.lean) |
 | 32 | [`Unitary`](Aperanton/Unitary.lean) |
 | 91 | [`UniversalHeatKernelTwist`](Aperanton/UniversalHeatKernelTwist.lean) |
+| 1556 | [`VariableSharpnessOfTheStapledJet4D`](Aperanton/VariableSharpnessOfTheStapledJet4D.lean) |
+| 1584 | [`VariableSharpnessStepOfTheCentredMapOnTheInstrument4D`](Aperanton/VariableSharpnessStepOfTheCentredMapOnTheInstrument4D.lean) |
 | 1339 | [`VarianceOfTheActionKeepsTheZerosOfTheBoxTotalsOffTheRealAxisAndTheDensityReadings4D`](Aperanton/VarianceOfTheActionKeepsTheZerosOfTheBoxTotalsOffTheRealAxisAndTheDensityReadings4D.lean) |
 | 873 | [`VaryingLayerSchurModulusAndFlatBoxExteriorFading4D`](Aperanton/VaryingLayerSchurModulusAndFlatBoxExteriorFading4D.lean) |
 | - | [`VerticalCurvatureConstruct4D`](Aperanton/VerticalCurvatureConstruct4D.lean) |
@@ -1699,6 +1895,7 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 23 | [`Wilson`](Aperanton/Wilson.lean) |
 | 1354 | [`WilsonAccuracy`](Aperanton/WilsonAccuracy.lean) |
 | 1007 | [`WilsonActionUnderTheCoMovingMoveAtCentralTurns4D`](Aperanton/WilsonActionUnderTheCoMovingMoveAtCentralTurns4D.lean) |
+| 1586 | [`WilsonAngularVariance4D`](Aperanton/WilsonAngularVariance4D.lean) |
 | 1350 | [`WilsonBlock`](Aperanton/WilsonBlock.lean) |
 | 1386 | [`WilsonChart`](Aperanton/WilsonChart.lean) |
 | 1387 | [`WilsonCosine`](Aperanton/WilsonCosine.lean) |
@@ -1712,6 +1909,7 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 355 | [`WilsonSeamAndBulkInvariance4D`](Aperanton/WilsonSeamAndBulkInvariance4D.lean) |
 | 1380 | [`WilsonSixPairs`](Aperanton/WilsonSixPairs.lean) |
 | - | [`WilsonSlabCluster4D`](Aperanton/WilsonSlabCluster4D.lean) |
+| 1557 | [`WilsonStapleRadialResponse4D`](Aperanton/WilsonStapleRadialResponse4D.lean) |
 | 1352 | [`WilsonTilt`](Aperanton/WilsonTilt.lean) |
 | - | [`WilsonTimeSymmetries4D`](Aperanton/WilsonTimeSymmetries4D.lean) |
 | 1355 | [`WilsonTrace`](Aperanton/WilsonTrace.lean) |

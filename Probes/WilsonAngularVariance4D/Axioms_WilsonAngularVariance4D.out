@@ -1,0 +1,6 @@
+'Aperanton.WilsonAngularVariance4D.susceptibility_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonAngularVariance4D.susceptibility_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonAngularVariance4D.angular_variance_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonAngularVariance4D.variance_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonAngularVariance4D.insertion_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

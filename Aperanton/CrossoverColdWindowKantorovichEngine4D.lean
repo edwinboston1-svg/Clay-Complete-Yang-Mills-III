@@ -11,7 +11,8 @@ import Aperanton.FreeLandingColdCrossoverAndBulkCoexistenceFoil4D
 
 /-!
 # Crossover Cold-Window Kantorovich–Rubinstein Metric Gateway, Zero-Computer Piece-Discharging &
-# 4D Loomis–Whitney Contact-Graph Exponent (`2229 / 5000 < 1 / 2`), and Exit-Window Compression
+# 4D Loomis–Whitney Contact-Graph Exponent (`2229 / 5000 < 1 / 2`), Exit-Window Compression,
+# and the Response of the Haar Measure of `SU(2)` to a Tilt in the Chordal Kantorovich Norm
 
 Namespace `Aperanton.CrossoverColdWindowKantorovichEngine4D`.
 
@@ -29,10 +30,9 @@ Namespace `Aperanton.CrossoverColdWindowKantorovichEngine4D`.
     `decimatedWeight χ t` (`0 ≤ t ≤ β_max`) obeying `KrInterdep (probHaar SU2Group) su2ChordDist`,
     `RangeOne C (fun x ↦ lev k x.1 / 2)`, and row sum `≤ α < 1`, proves the exponential covariance
     decay bound, the polynomial × `α^j / (1 - α)` swap-defect bound, and `SU2ColdWindowUpTo β_max`.
-  - `su2_discrete_krInterdep_at_241_and_chord_w1_ceiling`: proves that `su2_decimated_interdep`
-    instantiates `KrInterdep` on the discrete bounded metric with row sum `≤ 9973 / 10000` on
-    `[0, 241 / 2000]`, and certifies the `S³` chordal `W₁` polynomial ceiling
-    `(64 / (105 π)) * (150 * (37 / 200)²) < 999 / 1000 < 1` at `t = 37 / 200` (`2 t = 0.370`).
+  - `su2_discrete_krInterdep_at_241`: proves that `su2_decimated_interdep` instantiates
+    `KrInterdep` on the discrete bounded metric with row sum `≤ 9973 / 10000` on
+    `[0, 241 / 2000]`.
 * **`CCWK2` (Zero-computer piece-discharging `Lemma E6`, 4D Loomis–Whitney `Lemma LW4`,
   contact-graph cycle exponent `2229 / 5000 < 1 / 2`, and `SU(2)` slope clearance):**
   - `plaq_discharging_netCharge_nonpos` and `lemmaE6_component_degree_bound`: zero-computer
@@ -55,10 +55,60 @@ Namespace `Aperanton.CrossoverColdWindowKantorovichEngine4D`.
     (`heatBath4D_inverseSquare_threshold (⌈91 ξ / √c⌉ + 1) < (1/2) (c / ξ²)`), the sharp `SU(2)`
     pinned-box twist bound `1 - Z(π)/Z(0) ≤ 2 κ`, and free-landing bulk-coexistence jump tolerance.
 * **`CCWK4` (Four-way control separation):**
-  - `crossover_engine_four_way_control_separation`: separates 4D `SU(2)` (`W₁` chordal/geodesic
-    ceilings `< 1`) from `U(1)` (`> 2`), `ℤ₂` (`> 3`), `5D SU(2)` Creutz deconfinement (`> 8 > 1`),
-    massless Gaussian Dirichlet gaps (`< heatBath4D_inverseSquare_threshold n`), `SO(3)` even-spin
-    vanishing twist, and `SU(N ≥ 5)` positive secondary center-trace wells.
+  - `crossover_engine_four_way_control_separation`: inequalities of numbers and of sums. At
+    `t = 61 / 400`, for the polynomial `150 t²` of root 1288: `(1 / 4) (150 t²) < 9 / 10` (4D
+    `SU(2)`, with the response `1 / 4` of `CCWK5`), `(8 / (9 π)) (150 t²) < 99 / 100` (4D
+    `SU(2)`, the row of root 1288), `(2 / π) (150 t²) > 2` (`U(1)`), `150 t² > 3` (`ℤ₂`);
+    `18 (164 / 100) (8 / (9 π)) > 8` (`5D SU(2)`, Creutz); massless Gaussian Dirichlet gaps
+    `< heatBath4D_inverseSquare_threshold n`; the `SO(3)` even-spin vanishing twist; the
+    `SU(N ≥ 5)` positive secondary center-trace wells.
+* **`CCWK5` (The response of the Haar measure to a tilt in the chordal Kantorovich norm, by a
+  reflection):**
+  - `su2Refl`, `su2AxisCoord`, `su2Refl_su2Refl`, `su2AxisCoord_su2Refl`,
+    `su2ChordDist_su2Refl`, `measurePreserving_su2Refl`, `su2AxisCoord_lip_su2ChordDist`,
+    `continuous_su2AxisCoord`, `abs_su2AxisCoord_le_one`: the map `g ↦ -(u g⁻¹ u)` is an
+    involution of `SU2Group` that preserves the Haar measure and changes the sign of
+    `su2AxisCoord u g = χ (u⁻¹ g) / 2`; it moves `g` by the chordal distance
+    `2 |su2AxisCoord u g|`; the coordinate is continuous, lies in `[-1, 1]` and is
+    `1`-Lipschitz for the chordal distance.
+  - `abs_integral_mul_le_of_su2Refl_odd`, `abs_integral_mul_le_of_su2Refl`,
+    `krBounded_of_su2Refl`, `krBounded_comp_su2Refl`, `le_of_krBounded_comp_su2Refl`: for a
+    measurable `ψ` with `|ψ x - ψ y| ≤ su2ChordDist x y` and an integrable `f` that changes its
+    sign under the reflection, `|∫ f ψ| ≤ ∫ |su2AxisCoord u| |f|`; for an integrable `q` of
+    integral `0`, the same bound for the part of `q` that changes its sign plus the integral of
+    the absolute value of the part that does not; the bound of `KrBounded` that this gives for
+    two densities of one integral; for a density `p` and its image under the reflection the
+    bound `∫ |su2AxisCoord u| |p - p ∘ su2Refl u|`, which is the least bound when
+    `su2AxisCoord u * (p - p ∘ su2Refl u) ≥ 0`.
+  - `abs_integral_axisCoord_mul_le_of_su2Refl_symm`, `integral_su2AxisCoord_sq`,
+    `krBounded_haar_axisCoord_tilt`, `haar_axisCoord_tilt_response_ge`: under an integrable
+    weight `w ≥ 0` that the reflection leaves, `|∫ su2AxisCoord u * w * ψ| ≤
+    ∫ su2AxisCoord u ^ 2 * w`; the Haar integral of `su2AxisCoord u ^ 2` is `1 / 4`; the
+    Kantorovich norm, for the chordal distance, of the difference of the densities
+    `1 + s * su2AxisCoord u` and `1` is at most `|s| / 4`, and every bound of it is at least
+    `|s| / 4`.
+  - `su2_heatBath_transverse_chordal_response`, `su2_heatBath_transverse_second_moment_le`:
+    for a matrix `B` with `QShape B`, the weight `exp (pr B)` of a one-link law and a member
+    `u` with `pr B u = 0`, `|∫ su2AxisCoord u * exp (pr B) * ψ| ≤
+    ∫ su2AxisCoord u ^ 2 * exp (pr B) ≤ (1 / 4) ∫ exp (pr B)`.
+  - `integral_su2ChordDist_one_mul_su2AxisCoord`, `chordal_response_constant_bracket`,
+    `not_krBounded_haar_axisCoord_tilt_chordDist_pairing`: the chordal distance to the unit,
+    paired with `su2AxisCoord 1` against the Haar measure, gives `-(64 / (105 π))`;
+    `64 / (105 π) < 1 / 4 < 8 / (9 π)`; for `s ≠ 0`, `|s| * (64 / (105 π))` is not a bound of
+    the Kantorovich norm of the difference of the densities `1 + s * su2AxisCoord u` and `1`.
+  - `quarter_mul_rowPolynomial_lt_one_iff`, `sqrt_two_div_seventyFive_bracket`,
+    `quarter_mul_rowPolynomial_values`, `su2_quarter_mul_rowPolynomial_reach_lt_oneLoopSlope`:
+    statements on numbers. For `t ≥ 0`, `(1 / 4) (150 t²) < 1` exactly when `t < √(2 / 75)`,
+    a number between `0.1632` and `0.1633`; the product is `< 11 / 20` at `t = 241 / 2000`,
+    `< 9 / 10` at `61 / 400`, and `> 1` at `73 / 400`, at `37 / 200` and at `11 / (6 π²)`;
+    every `t ≥ 0` with `(1 / 4) (150 t²) < 1` is more than `11 / 500` below the one-loop slope
+    of a faithful `SU(2)` carrier whose constant is the Killing ratio. `150 t²` is the
+    polynomial of root 1288's `keptLink_w1_polynomial_row_lt_one_at_0305`; these four statements
+    name no interdependence matrix of the decimated weight.
+  - `krInterdep_axisCoord_mean_shift_le`: for every family `C` with
+    `KrInterdep (probHaar SU2Group) su2ChordDist W C`, the mean of `su2AxisCoord u` under the
+    conditional law of a site `s` moves by at most `C s t * su2ChordDist (ω t) h` when the site
+    `t ≠ s` goes from `ω t` to `h`.
 
 ## From which hypotheses
 Each statement takes the hypotheses it names and no other. `decimated_cov_le_kantorovich`,
@@ -66,9 +116,16 @@ Each statement takes the hypotheses it names and no other. `decimated_cov_le_kan
 `su2_anchor_of_krInterdep_window` take a `KrInterdep` family on `[0, β_max]` with `RangeOne` and
 row sum `≤ α < 1` as hypotheses; `su2ChordDist_biinvariant_and_inv`,
 `charPlaq_su2_lip_su2ChordDist`, `decimated_plaq_condExp_lip_su2ChordDist`,
-`su2_discrete_krInterdep_at_241_and_chord_w1_ceiling`, `CCWK2`,
+`su2_discrete_krInterdep_at_241`, `CCWK2`,
 `exitWindow_inverseSquareKnabe_and_pinnedTwist_bridge`, and `CCWK4` take no extra hypothesis beyond
-their explicit arguments.
+their explicit arguments. The statements of `CCWK5` take the hypotheses they name: a measurable
+test function with the chordal Lipschitz bound and integrable densities;
+`abs_integral_axisCoord_mul_le_of_su2Refl_symm` a weight `w ≥ 0` that the reflection leaves;
+the two statements on the one-link law `QShape B` and the equation `pr B u = 0`;
+`le_of_krBounded_comp_su2Refl` the sign condition;
+`not_krBounded_haar_axisCoord_tilt_chordDist_pairing` `s ≠ 0`;
+`su2_quarter_mul_rowPolynomial_reach_lt_oneLoopSlope` a faithful carrier whose constant is the
+Killing ratio; `krInterdep_axisCoord_mean_shift_le` a family `KrInterdep`.
 -/
 
 set_option autoImplicit false
@@ -894,67 +951,50 @@ theorem su2ColdWindowUpTo_of_krInterdep {β_max α : ℝ}
     is an exact special case of `KrInterdep`. -/
 def discreteDist {G : Type*} [DecidableEq G] (u v : G) : ℝ := if u = v then 0 else 1
 
-/-- **`CCWK1f` (`su2_discrete_krInterdep_at_241_and_chord_w1_ceiling`):**
-    1. Every total-variation `su2_decimated_interdep` at `0 ≤ t ≤ 241 / 2000` is an exact instance
-       of `KrInterdep` on `discreteDist` with row sum `≤ 9973 / 10000 < 1`;
-    2. At `t = 37 / 200` (`2 t = 37 / 100 = 0.370`), the `S³` chordal `W₁` polynomial row ceiling
-       satisfies `(64 / (105 π)) * (150 * t²) < 999 / 1000 < 1`, strictly below the geodesic
-       `8 / (9 π)` ceiling. -/
-theorem su2_discrete_krInterdep_at_241_and_chord_w1_ceiling :
-    (∀ {N : Fin 4 → ℕ} [∀ μ, NeZero (N μ)],
+/-- **`CCWK1f` (`su2_discrete_krInterdep_at_241`):**
+    Every total-variation `su2_decimated_interdep` at `0 ≤ t ≤ 241 / 2000` is an exact instance
+    of `KrInterdep` on `discreteDist` with row sum `≤ 9973 / 10000 < 1`. -/
+theorem su2_discrete_krInterdep_at_241 :
+    ∀ {N : Fin 4 → ℕ} [∀ μ, NeZero (N μ)],
       (∀ μ : Fin 4, 3 ≤ N μ) → (∀ μ : Fin 4, Even (N μ)) →
       ∀ {t : ℝ}, 0 ≤ t → t ≤ 241 / 2000 →
         KrInterdep (probHaar SU2Group) (@discreteDist SU2Group (Classical.decEq _))
           (decimatedWeight χ t : (KeptLink N → SU2Group) → ℝ) (decimC t) ∧
-        (∀ x : KeptLink N, ∑ y : KeptLink N, decimC t x y ≤ 9973 / 10000)) ∧
-    (let t : ℝ := 37 / 200
-     2 * t = 37 / 100 ∧
-     (64 / (105 * Real.pi)) * (150 * t ^ 2) < 999 / 1000 ∧
-     (999 / 1000 : ℝ) < 1) := by
-  constructor
-  · intro N _ h3 hE t ht ht1
-    classical
-    have h2 : ∀ μ : Fin 4, 2 ≤ N μ := fun μ ↦ le_trans (by norm_num) (h3 μ)
-    have hρ : IsBoundedPseudometric (@discreteDist SU2Group (Classical.decEq _)) 1 := by
-      refine ⟨fun x ↦ by simp [discreteDist], fun x y ↦ ?_, fun x y z ↦ ?_,
-        fun x y ↦ by dsimp [discreteDist]; split_ifs <;> norm_num,
-        fun x y ↦ by dsimp [discreteDist]; split_ifs <;> norm_num⟩
-      · dsimp [discreteDist]
-        by_cases h : x = y
-        · subst h; simp
-        · have h' : y ≠ x := fun hy ↦ h hy.symm
-          simp [h, h']
-      · dsimp [discreteDist]
-        by_cases hxz : x = z
-        · subst hxz; simp only [↓reduceIte]; split_ifs <;> norm_num
-        · by_cases hxy : x = y
-          · subst hxy; simp [hxz]
-          · simp [hxz, hxy]; split_ifs <;> norm_num
-    have hWD := decimated_weight (N := N) continuous_chi su2_abs_charPlaq_le t
-    have htv := su2_decimated_interdep h3 hE ht
-    refine ⟨fun x y hxy ω h ↦ ?_, fun x ↦
-      le_trans (decimC_row_le h2 hE ht x) (le_trans (alphaD_mono ht ht1) alphaD_le)⟩
-    by_cases heq : ω y = h
-    · rw [← heq, Function.update_eq_self]
-      refine ⟨by simp [discreteDist], fun ψ _ _ ↦ by simp [discreteDist]⟩
-    · have hd1 : @discreteDist SU2Group (Classical.decEq _) (ω y) h = 1 := by
-        dsimp [discreteDist]; simp only [heq, ↓reduceIte]
-      rw [hd1, mul_one]
-      have hkr := krBounded_of_tv (probHaar SU2Group) hρ
-        (Measure.cond_integrable hWD x ω)
-        (Measure.cond_integrable hWD x (Function.update ω y h))
-        (by rw [Measure.cond_integral hWD x ω, Measure.cond_integral hWD x (Function.update ω y h)])
-      rw [mul_one] at hkr
-      exact ⟨decimC_nonneg ht x y, fun ψ hψ hlip ↦ le_trans (hkr.2 ψ hψ hlip) (htv x y hxy ω h)⟩
-  · dsimp only
-    have hlo := Real.pi_gt_d4
-    have hpos := Real.pi_pos
-    refine ⟨by norm_num, ?_, by norm_num⟩
-    have heq : (64 / (105 * Real.pi)) * (150 * (37 / 200 : ℝ) ^ 2) =
-        2738 / (875 * Real.pi) := by
-      field_simp; ring
-    rw [heq, div_lt_iff₀ (by positivity)]
-    linarith
+        (∀ x : KeptLink N, ∑ y : KeptLink N, decimC t x y ≤ 9973 / 10000) := by
+  intro N _ h3 hE t ht ht1
+  classical
+  have h2 : ∀ μ : Fin 4, 2 ≤ N μ := fun μ ↦ le_trans (by norm_num) (h3 μ)
+  have hρ : IsBoundedPseudometric (@discreteDist SU2Group (Classical.decEq _)) 1 := by
+    refine ⟨fun x ↦ by simp [discreteDist], fun x y ↦ ?_, fun x y z ↦ ?_,
+      fun x y ↦ by dsimp [discreteDist]; split_ifs <;> norm_num,
+      fun x y ↦ by dsimp [discreteDist]; split_ifs <;> norm_num⟩
+    · dsimp [discreteDist]
+      by_cases h : x = y
+      · subst h; simp
+      · have h' : y ≠ x := fun hy ↦ h hy.symm
+        simp [h, h']
+    · dsimp [discreteDist]
+      by_cases hxz : x = z
+      · subst hxz; simp only [↓reduceIte]; split_ifs <;> norm_num
+      · by_cases hxy : x = y
+        · subst hxy; simp [hxz]
+        · simp [hxz, hxy]; split_ifs <;> norm_num
+  have hWD := decimated_weight (N := N) continuous_chi su2_abs_charPlaq_le t
+  have htv := su2_decimated_interdep h3 hE ht
+  refine ⟨fun x y hxy ω h ↦ ?_, fun x ↦
+    le_trans (decimC_row_le h2 hE ht x) (le_trans (alphaD_mono ht ht1) alphaD_le)⟩
+  by_cases heq : ω y = h
+  · rw [← heq, Function.update_eq_self]
+    refine ⟨by simp [discreteDist], fun ψ _ _ ↦ by simp [discreteDist]⟩
+  · have hd1 : @discreteDist SU2Group (Classical.decEq _) (ω y) h = 1 := by
+      dsimp [discreteDist]; simp only [heq, ↓reduceIte]
+    rw [hd1, mul_one]
+    have hkr := krBounded_of_tv (probHaar SU2Group) hρ
+      (Measure.cond_integrable hWD x ω)
+      (Measure.cond_integrable hWD x (Function.update ω y h))
+      (by rw [Measure.cond_integral hWD x ω, Measure.cond_integral hWD x (Function.update ω y h)])
+    rw [mul_one] at hkr
+    exact ⟨decimC_nonneg ht x y, fun ψ hψ hlip ↦ le_trans (hkr.2 ψ hψ hlip) (htv x y hxy ω h)⟩
 
 end CCWK1MetricGateway
 
@@ -1708,15 +1748,18 @@ end CCWK3AnchorAndExitWindow
 section CCWK4ControlSeparation
 
 /-- **`CCWK4` (`crossover_engine_four_way_control_separation`):**
-    Separates 4D `SU(2)` from every standard counterexample family:
-    1. 4D `SU(2)` chordal `W₁` polynomial ceiling at `t = 37 / 200` (`< 999 / 1000 < 1`) and
-       geodesic `8 / (9 π)` ceiling at `t = 61 / 400` (`< 99 / 100 < 1`);
-    2. `U(1)` (`> 2`), `ℤ₂` (`> 3`), and `5D SU(2)` Creutz deconfinement (`> 8 > 1`);
+    Inequalities of numbers and of sums:
+    1. At `t = 61 / 400`, for the polynomial `150 t²` of root 1288:
+       `(1 / 4) (150 t²) < 9 / 10` (4D `SU(2)`, with the response `1 / 4` of
+       `krBounded_haar_axisCoord_tilt`) and `(8 / (9 π)) (150 t²) < 99 / 100` (4D `SU(2)`, the
+       row of root 1288);
+    2. `(2 / π) (150 t²) > 2` (`U(1)`) and `150 t² > 3` (`ℤ₂`) at the same `t`, and
+       `18 (164 / 100) (8 / (9 π)) > 8` (`5D SU(2)`, Creutz);
     3. Massless Gaussian Dirichlet gap strictly below `heatBath4D_inverseSquare_threshold n`
        for every `n ≥ 1`;
     4. `SO(3)` even-spin vanishing twist and `SU(N ≥ 5)` positive secondary center-trace well. -/
 theorem crossover_engine_four_way_control_separation :
-    ((64 / (105 * Real.pi)) * (150 * (37 / 200 : ℝ) ^ 2) < 999 / 1000 ∧
+    ((1 / 4 : ℝ) * (150 * (61 / 400 : ℝ) ^ 2) < 9 / 10 ∧
      (8 / (9 * Real.pi)) * (150 * (61 / 400 : ℝ) ^ 2) < 99 / 100) ∧
     (2 < (2 / Real.pi) * (150 * (61 / 400 : ℝ) ^ 2) ∧
      3 < 1 * (150 * (61 / 400 : ℝ) ^ 2) ∧
@@ -1728,16 +1771,788 @@ theorem crossover_engine_four_way_control_separation :
         ∑ m ∈ s, c m * ((m : ℝ) + 1)) ∧
      (2 : ℝ) * Real.cos (2 * Real.pi / 2) = -2 ∧
      (∀ N : ℕ, 5 ≤ N → 0 < (N : ℝ) * Real.cos (2 * Real.pi / (N : ℝ)))) := by
-  have h37 := su2_discrete_krInterdep_at_241_and_chord_w1_ceiling.2
   have h305 := keptLink_w1_polynomial_row_lt_one_at_0305
   have h5d := su2_partition_pos_and_5d_creutz_foil.2
   have hdic := sun_center_trace_sign_dichotomy
-  refine ⟨⟨h37.2.1, h305.2.1⟩, ⟨h305.2.2.2.1, h305.2.2.2.2, h5d⟩, fun hn ↦ ?_,
+  refine ⟨⟨by norm_num, h305.2.1⟩, ⟨h305.2.2.2.1, h305.2.2.2.2, h5d⟩, fun hn ↦ ?_,
     ⟨pinnedBox_so3_u1_foils_50_7.1, hdic.1, hdic.2.2.2⟩⟩
   obtain ⟨_, hle, hlt⟩ := gaussianDirichlet_inverseSquare_marginality_foil hn
   exact lt_of_le_of_lt hle hlt
 
 end CCWK4ControlSeparation
+
+/-! ## Section 5 (`CCWK5`). The response of the Haar measure of `SU(2)` to a tilt in the chordal
+    Kantorovich norm, by a reflection -/
+
+section CCWK5ChordalResponseByReflection
+
+private lemma su2NegOne_mul_self_ccwk :
+    ClayYangMillsDefs.su2NegOne * ClayYangMillsDefs.su2NegOne = (1 : SU2Group) := by
+  rw [su2_ext_iff, su2_coe_mul, ClayYangMillsDefs.su2NegOne_val, su2_coe_one]
+  simp
+
+private lemma su2NegOne_comm_ccwk (g : SU2Group) :
+    ClayYangMillsDefs.su2NegOne * g = g * ClayYangMillsDefs.su2NegOne :=
+  (Subgroup.mem_center_iff.mp
+    ((ClayYangMillsDefs.su2_mem_center_iff ClayYangMillsDefs.su2NegOne).mpr (Or.inr rfl)) g).symm
+
+private lemma su2NegOne_inv_ccwk :
+    (ClayYangMillsDefs.su2NegOne)⁻¹ = ClayYangMillsDefs.su2NegOne :=
+  inv_eq_of_mul_eq_one_right su2NegOne_mul_self_ccwk
+
+private lemma chi_negOne_mul_ccwk (g : SU2Group) :
+    χ (ClayYangMillsDefs.su2NegOne * g) = -χ g := by
+  have hρ : su2FundRep.ρ ClayYangMillsDefs.su2NegOne = -1 := ClayYangMillsDefs.su2NegOne_val
+  rw [chi_eq, chi_eq, su2FundRep.ρ_mul, hρ, neg_one_mul, Matrix.neg_apply, Complex.neg_re]
+  ring
+
+/-- **`CCWK5a` (`su2Refl`).** The reflection of `SU2Group` about the member `u`:
+    `g ↦ -(u g⁻¹ u)`. In the four real coordinates of a member it is the reflection in the
+    hyperplane orthogonal to `u`. -/
+def su2Refl (u g : SU2Group) : SU2Group := ClayYangMillsDefs.su2NegOne * (u * g⁻¹ * u)
+
+/-- **`CCWK5a` (`su2AxisCoord`).** The coordinate of `g` on the axis of `u`: half of the
+    fundamental character of `u⁻¹ g`. -/
+def su2AxisCoord (u g : SU2Group) : ℝ := χ (u⁻¹ * g) / 2
+
+/-- The reflection about `u` is an involution. -/
+theorem su2Refl_su2Refl (u g : SU2Group) : su2Refl u (su2Refl u g) = g := by
+  have hz := su2NegOne_comm_ccwk
+  have hA : ∀ w : SU2Group, (ClayYangMillsDefs.su2NegOne * w)⁻¹ =
+      ClayYangMillsDefs.su2NegOne * w⁻¹ := fun w ↦ by
+    rw [_root_.mul_inv_rev, su2NegOne_inv_ccwk]
+    exact (hz w⁻¹).symm
+  have hB : ∀ w : SU2Group, u * (ClayYangMillsDefs.su2NegOne * w) * u =
+      ClayYangMillsDefs.su2NegOne * (u * w * u) := fun w ↦ by
+    rw [← mul_assoc u ClayYangMillsDefs.su2NegOne w, ← hz u,
+      mul_assoc ClayYangMillsDefs.su2NegOne u w, mul_assoc ClayYangMillsDefs.su2NegOne (u * w) u]
+  have hC : u * (u * g⁻¹ * u)⁻¹ * u = g := by group
+  unfold su2Refl
+  rw [hA, hB, hC, ← mul_assoc, su2NegOne_mul_self_ccwk, one_mul]
+
+private lemma inv_mul_su2Refl_ccwk (u g : SU2Group) :
+    u⁻¹ * su2Refl u g = ClayYangMillsDefs.su2NegOne * (u⁻¹ * g)⁻¹ := by
+  unfold su2Refl
+  rw [← mul_assoc u⁻¹ ClayYangMillsDefs.su2NegOne, ← su2NegOne_comm_ccwk u⁻¹,
+    mul_assoc ClayYangMillsDefs.su2NegOne]
+  congr 1
+  group
+
+private lemma su2ChordDist_negOne_inv_ccwk (h : SU2Group) :
+    su2ChordDist h (ClayYangMillsDefs.su2NegOne * h⁻¹) = |χ h| := by
+  have hq := qShape_rho h
+  have hneg : su2FundRep.ρ ClayYangMillsDefs.su2NegOne = -1 := ClayYangMillsDefs.su2NegOne_val
+  have hρ : su2FundRep.ρ (ClayYangMillsDefs.su2NegOne * h⁻¹) = -(su2FundRep.ρ h)ᴴ := by
+    rw [su2FundRep.ρ_mul, hneg, neg_one_mul, rho_inv]
+  have e00 : (su2FundRep.ρ h - -(su2FundRep.ρ h)ᴴ) 0 0 =
+      ((2 * (su2FundRep.ρ h 0 0).re : ℝ) : ℂ) := by
+    rw [sub_neg_eq_add, Matrix.add_apply, Matrix.conjTranspose_apply, Complex.star_def,
+      Complex.add_conj]
+  have e10 : (su2FundRep.ρ h - -(su2FundRep.ρ h)ᴴ) 1 0 = 0 := by
+    rw [sub_neg_eq_add, Matrix.add_apply, Matrix.conjTranspose_apply, hq.2, Complex.star_def,
+      map_neg, Complex.conj_conj, add_neg_cancel]
+  unfold su2ChordDist qn
+  rw [hρ, e00, e10, Complex.normSq_zero, add_zero, Complex.normSq_ofReal,
+    Real.sqrt_mul_self_eq_abs, chi_eq]
+
+/-- The coordinate on the axis of `u` is continuous. -/
+theorem continuous_su2AxisCoord (u : SU2Group) : Continuous (su2AxisCoord u) :=
+  (continuous_chi.comp (continuous_const_mul u⁻¹)).div_const 2
+
+/-- The coordinate on the axis of `u` lies in `[-1, 1]`. -/
+theorem abs_su2AxisCoord_le_one (u g : SU2Group) : |su2AxisCoord u g| ≤ 1 := by
+  unfold su2AxisCoord
+  have h := su2_abs_charPlaq_le (u⁻¹ * g)
+  rw [abs_div, abs_of_pos (by norm_num : (0 : ℝ) < 2), div_le_iff₀ (by norm_num : (0 : ℝ) < 2)]
+  linarith
+
+/-- **`CCWK5a` (`su2AxisCoord_lip_su2ChordDist`).** The coordinate on the axis of `u` is
+    `1`-Lipschitz for the chordal distance. -/
+theorem su2AxisCoord_lip_su2ChordDist (u x y : SU2Group) :
+    |su2AxisCoord u x - su2AxisCoord u y| ≤ su2ChordDist x y := by
+  unfold su2AxisCoord
+  have h := charPlaq_su2_lip_su2ChordDist (u⁻¹ * x) (u⁻¹ * y)
+  rw [(su2ChordDist_biinvariant_and_inv u⁻¹ x y).1] at h
+  rw [← sub_div, abs_div, abs_of_pos (by norm_num : (0 : ℝ) < 2),
+    div_le_iff₀ (by norm_num : (0 : ℝ) < 2)]
+  linarith
+
+/-- **`CCWK5a` (`su2AxisCoord_su2Refl`).** The reflection about `u` changes the sign of the
+    coordinate on the axis of `u`. -/
+theorem su2AxisCoord_su2Refl (u g : SU2Group) :
+    su2AxisCoord u (su2Refl u g) = -su2AxisCoord u g := by
+  unfold su2AxisCoord
+  rw [inv_mul_su2Refl_ccwk, chi_negOne_mul_ccwk, charPlaq_inv SU2Group su2FundRep]
+  ring
+
+/-- **`CCWK5a` (`su2ChordDist_su2Refl`).** The chordal distance from a member to its image under
+    the reflection about `u` is twice the absolute value of its coordinate on the axis of
+    `u`. -/
+theorem su2ChordDist_su2Refl (u g : SU2Group) :
+    su2ChordDist g (su2Refl u g) = 2 * |su2AxisCoord u g| := by
+  rw [← (su2ChordDist_biinvariant_and_inv u⁻¹ g (su2Refl u g)).1, inv_mul_su2Refl_ccwk,
+    su2ChordDist_negOne_inv_ccwk]
+  unfold su2AxisCoord
+  rw [abs_div, abs_of_pos (by norm_num : (0 : ℝ) < 2)]
+  ring
+
+/-- **`CCWK5a` (`measurePreserving_su2Refl`).** The reflection about `u` preserves the Haar
+    measure of `SU2Group`. -/
+theorem measurePreserving_su2Refl (u : SU2Group) :
+    MeasurePreserving (su2Refl u) (probHaar SU2Group) (probHaar SU2Group) := by
+  have h1 : Measurable (Inv.inv : SU2Group → SU2Group) := continuous_inv.measurable
+  have h2 : Measurable (fun g : SU2Group ↦ u * g) := measurable_const_mul u
+  have h3 : Measurable (fun g : SU2Group ↦ g * u) := measurable_mul_const u
+  have h4 : Measurable (fun g : SU2Group ↦ ClayYangMillsDefs.su2NegOne * g) :=
+    measurable_const_mul ClayYangMillsDefs.su2NegOne
+  have hcomp : su2Refl u = (fun g : SU2Group ↦ ClayYangMillsDefs.su2NegOne * g) ∘
+      ((fun g : SU2Group ↦ g * u) ∘ ((fun g : SU2Group ↦ u * g) ∘
+        (Inv.inv : SU2Group → SU2Group))) := by
+    funext g
+    rfl
+  refine ⟨?_, ?_⟩
+  · rw [hcomp]
+    exact h4.comp (h3.comp (h2.comp h1))
+  · rw [hcomp, ← Measure.map_map h4 (h3.comp (h2.comp h1)), ← Measure.map_map h3 (h2.comp h1),
+      ← Measure.map_map h2 h1, probHaar_inv SU2Group, probHaar_mul_left SU2Group u,
+      probHaar_mul_right SU2Group u, probHaar_mul_left SU2Group ClayYangMillsDefs.su2NegOne]
+
+private lemma integral_comp_su2Refl_ccwk (u : SU2Group) (f : SU2Group → ℝ)
+    (hf : AEStronglyMeasurable f (probHaar SU2Group)) :
+    ∫ g, f (su2Refl u g) ∂(probHaar SU2Group) = ∫ g, f g ∂(probHaar SU2Group) := by
+  have hmp := measurePreserving_su2Refl u
+  have h := MeasureTheory.integral_map (μ := probHaar SU2Group) hmp.measurable.aemeasurable
+    (f := f) (by rw [hmp.map_eq]; exact hf)
+  rw [hmp.map_eq] at h
+  exact h.symm
+
+private lemma integrable_comp_su2Refl_ccwk (u : SU2Group) (f : SU2Group → ℝ)
+    (hf : Integrable f (probHaar SU2Group)) :
+    Integrable (fun g ↦ f (su2Refl u g)) (probHaar SU2Group) := by
+  have hmp := measurePreserving_su2Refl u
+  have hf' : Integrable f (Measure.map (su2Refl u) (probHaar SU2Group)) := by
+    rw [hmp.map_eq]
+    exact hf
+  exact hf'.comp_measurable hmp.measurable
+
+private lemma abs_le_of_chordLip_ccwk {ψ : SU2Group → ℝ}
+    (hlip : ∀ x y, |ψ x - ψ y| ≤ su2ChordDist x y) (g : SU2Group) : |ψ g| ≤ |ψ 1| + 2 := by
+  have h1 := hlip g 1
+  have h2 := su2ChordDist_isBoundedPseudometric.2.2.2.2 g 1
+  have h3 := abs_sub_abs_le_abs_sub (ψ g) (ψ 1)
+  linarith
+
+private lemma integrable_mul_of_chordLip_ccwk {ψ f : SU2Group → ℝ} (hψ : Measurable ψ)
+    (hlip : ∀ x y, |ψ x - ψ y| ≤ su2ChordDist x y) (hf : Integrable f (probHaar SU2Group)) :
+    Integrable (fun g ↦ f g * ψ g) (probHaar SU2Group) := by
+  have hψbd : ∀ᵐ g ∂(probHaar SU2Group), ‖ψ g‖ ≤ |ψ 1| + 2 :=
+    Filter.Eventually.of_forall fun g ↦ by
+      rw [Real.norm_eq_abs]
+      exact abs_le_of_chordLip_ccwk hlip g
+  exact hf.mul_bdd hψ.aestronglyMeasurable hψbd
+
+private lemma integrable_axisCoord_abs_mul_abs_ccwk (u : SU2Group) {f : SU2Group → ℝ}
+    (hf : Integrable f (probHaar SU2Group)) :
+    Integrable (fun g ↦ |su2AxisCoord u g| * |f g|) (probHaar SU2Group) := by
+  have hm : AEStronglyMeasurable (fun g : SU2Group ↦ |su2AxisCoord u g|)
+      (probHaar SU2Group) := (continuous_su2AxisCoord u).abs.aestronglyMeasurable
+  have hb : ∀ᵐ g ∂(probHaar SU2Group), ‖|su2AxisCoord u g|‖ ≤ 1 :=
+    Filter.Eventually.of_forall fun g ↦ by
+      rw [Real.norm_eq_abs, abs_abs]
+      exact abs_su2AxisCoord_le_one u g
+  have h := hf.abs.mul_bdd hm hb
+  have hfun : (fun g ↦ |su2AxisCoord u g| * |f g|) = fun g ↦ |f g| * |su2AxisCoord u g| :=
+    funext fun g ↦ mul_comm _ _
+  rw [hfun]
+  exact h
+
+private lemma integral_mul_comp_su2Refl_of_odd_ccwk (u : SU2Group) {ψ f : SU2Group → ℝ}
+    (hfψ : Integrable (fun g ↦ f g * ψ g) (probHaar SU2Group))
+    (hodd : ∀ g, f (su2Refl u g) = -f g) :
+    Integrable (fun g ↦ f g * ψ (su2Refl u g)) (probHaar SU2Group) ∧
+      ∫ g, f g * ψ (su2Refl u g) ∂(probHaar SU2Group) =
+        -∫ g, f g * ψ g ∂(probHaar SU2Group) := by
+  have hR : ∫ g, f (su2Refl u g) * ψ (su2Refl u g) ∂(probHaar SU2Group) =
+      ∫ g, f g * ψ g ∂(probHaar SU2Group) :=
+    integral_comp_su2Refl_ccwk u (fun g ↦ f g * ψ g) hfψ.aestronglyMeasurable
+  have hRi : Integrable (fun g ↦ f (su2Refl u g) * ψ (su2Refl u g)) (probHaar SU2Group) :=
+    integrable_comp_su2Refl_ccwk u (fun g ↦ f g * ψ g) hfψ
+  have hfun2 : (fun g ↦ f g * ψ (su2Refl u g)) =
+      fun g ↦ (-1 : ℝ) * (f (su2Refl u g) * ψ (su2Refl u g)) := funext fun g ↦ by
+    have h := hodd g
+    linear_combination (ψ (su2Refl u g)) * h
+  constructor
+  · rw [hfun2]
+    exact hRi.const_mul (-1)
+  · rw [hfun2, integral_const_mul, hR]
+    ring
+
+private lemma abs_mul_sub_comp_su2Refl_le_ccwk (u : SU2Group) {ψ f : SU2Group → ℝ}
+    (hlip : ∀ x y, |ψ x - ψ y| ≤ su2ChordDist x y) (g : SU2Group) :
+    |f g * (ψ g - ψ (su2Refl u g))| ≤ 2 * (|su2AxisCoord u g| * |f g|) := by
+  have h1 : |ψ g - ψ (su2Refl u g)| ≤ 2 * |su2AxisCoord u g| :=
+    le_of_le_of_eq (hlip g (su2Refl u g)) (su2ChordDist_su2Refl u g)
+  rw [abs_mul]
+  calc |f g| * |ψ g - ψ (su2Refl u g)| ≤ |f g| * (2 * |su2AxisCoord u g|) :=
+        mul_le_mul_of_nonneg_left h1 (abs_nonneg (f g))
+    _ = 2 * (|su2AxisCoord u g| * |f g|) := by ring
+
+/-- **`CCWK5b` (`abs_integral_mul_le_of_su2Refl_odd`). THE REFLECTION INEQUALITY.** For a
+    measurable `ψ` with `|ψ x - ψ y| ≤ su2ChordDist x y` and an integrable `f` that changes its
+    sign under the reflection about `u`: the integral of `f ψ` against the Haar measure is at
+    most the integral of `|su2AxisCoord u| |f|`. The reflection carries the part of `f` on one
+    side of the hyperplane to the other side, a member `g` moving by `2 |su2AxisCoord u g|`. -/
+theorem abs_integral_mul_le_of_su2Refl_odd (u : SU2Group) {ψ f : SU2Group → ℝ}
+    (hψ : Measurable ψ) (hlip : ∀ x y, |ψ x - ψ y| ≤ su2ChordDist x y)
+    (hf : Integrable f (probHaar SU2Group)) (hodd : ∀ g, f (su2Refl u g) = -f g) :
+    |∫ g, f g * ψ g ∂(probHaar SU2Group)| ≤
+      ∫ g, |su2AxisCoord u g| * |f g| ∂(probHaar SU2Group) := by
+  have hfψ : Integrable (fun g ↦ f g * ψ g) (probHaar SU2Group) :=
+    integrable_mul_of_chordLip_ccwk hψ hlip hf
+  obtain ⟨hfψR, e⟩ := integral_mul_comp_su2Refl_of_odd_ccwk u hfψ hodd
+  have hfun3 : (fun g ↦ f g * (ψ g - ψ (su2Refl u g))) =
+      fun g ↦ f g * ψ g - f g * ψ (su2Refl u g) := funext fun g ↦ by ring
+  have hsub : ∫ g, f g * (ψ g - ψ (su2Refl u g)) ∂(probHaar SU2Group) =
+      2 * ∫ g, f g * ψ g ∂(probHaar SU2Group) := by
+    rw [hfun3, integral_sub hfψ hfψR, e]
+    ring
+  have hint := integrable_axisCoord_abs_mul_abs_ccwk u hf
+  have h3 : ∫ g, |f g * (ψ g - ψ (su2Refl u g))| ∂(probHaar SU2Group) ≤
+      ∫ g, 2 * (|su2AxisCoord u g| * |f g|) ∂(probHaar SU2Group) :=
+    integral_mono_of_nonneg (Filter.Eventually.of_forall fun g ↦ abs_nonneg _)
+      (hint.const_mul 2) (Filter.Eventually.of_forall (abs_mul_sub_comp_su2Refl_le_ccwk u hlip))
+  rw [integral_const_mul] at h3
+  have h4 : |∫ g, f g * (ψ g - ψ (su2Refl u g)) ∂(probHaar SU2Group)| ≤
+      2 * ∫ g, |su2AxisCoord u g| * |f g| ∂(probHaar SU2Group) :=
+    le_trans abs_integral_le_integral_abs h3
+  rw [hsub, abs_mul, abs_of_pos (by norm_num : (0 : ℝ) < 2)] at h4
+  exact le_of_mul_le_mul_left h4 (by norm_num)
+
+/-- **`CCWK5b` (`abs_integral_mul_le_of_su2Refl`).** For a measurable `ψ` with
+    `|ψ x - ψ y| ≤ su2ChordDist x y` and an integrable `q` of integral `0`: the integral of
+    `q ψ` is at most the integral of `|su2AxisCoord u|` times the absolute value of the part of
+    `q` that changes its sign under the reflection about `u`, plus the integral of the absolute
+    value of the part that does not. -/
+theorem abs_integral_mul_le_of_su2Refl (u : SU2Group) {ψ q : SU2Group → ℝ}
+    (hψ : Measurable ψ) (hlip : ∀ x y, |ψ x - ψ y| ≤ su2ChordDist x y)
+    (hq : Integrable q (probHaar SU2Group)) (hq0 : ∫ g, q g ∂(probHaar SU2Group) = 0) :
+    |∫ g, q g * ψ g ∂(probHaar SU2Group)| ≤
+      ∫ g, |su2AxisCoord u g| * |(q g - q (su2Refl u g)) / 2| ∂(probHaar SU2Group) +
+        ∫ g, |(q g + q (su2Refl u g)) / 2| ∂(probHaar SU2Group) := by
+  have hψbd : ∀ᵐ g ∂(probHaar SU2Group), ‖ψ g‖ ≤ |ψ 1| + 2 :=
+    Filter.Eventually.of_forall fun g ↦ by
+      rw [Real.norm_eq_abs]
+      exact abs_le_of_chordLip_ccwk hlip g
+  have hqR : Integrable (fun g ↦ q (su2Refl u g)) (probHaar SU2Group) :=
+    integrable_comp_su2Refl_ccwk u q hq
+  have hqo : Integrable (fun g ↦ (q g - q (su2Refl u g)) / 2) (probHaar SU2Group) :=
+    (hq.sub hqR).div_const 2
+  have hqe : Integrable (fun g ↦ (q g + q (su2Refl u g)) / 2) (probHaar SU2Group) :=
+    (hq.add hqR).div_const 2
+  have hodd : ∀ g, (q (su2Refl u g) - q (su2Refl u (su2Refl u g))) / 2 =
+      -((q g - q (su2Refl u g)) / 2) := fun g ↦ by
+    rw [su2Refl_su2Refl]
+    ring
+  have h1 := abs_integral_mul_le_of_su2Refl_odd u hψ hlip hqo hodd
+  have he0 : ∫ g, (q g + q (su2Refl u g)) / 2 ∂(probHaar SU2Group) =
+      ∫ _g : SU2Group, (0 : ℝ) ∂(probHaar SU2Group) := by
+    rw [integral_div, integral_add hq hqR, integral_comp_su2Refl_ccwk u q hq.aestronglyMeasurable,
+      hq0, integral_zero]
+    norm_num
+  have h2 : |∫ g, ((q g + q (su2Refl u g)) / 2 - 0) * ψ g ∂(probHaar SU2Group)| ≤
+      Measure.tv (probHaar SU2Group) (fun g ↦ (q g + q (su2Refl u g)) / 2) (fun _ ↦ 0) * 2 :=
+    Measure.abs_integral_sub_mul_le (probHaar SU2Group)
+      (fun g ↦ (q g + q (su2Refl u g)) / 2) (fun _ ↦ 0) ψ hqe (integrable_zero _ _ _) hψ he0 2
+      (fun g g' ↦ le_trans (hlip g g') (su2ChordDist_isBoundedPseudometric.2.2.2.2 g g'))
+  have hfun2 : (fun g ↦ ((q g + q (su2Refl u g)) / 2 - 0) * ψ g) =
+      fun g ↦ (q g + q (su2Refl u g)) / 2 * ψ g := funext fun g ↦ by rw [sub_zero]
+  have htv : Measure.tv (probHaar SU2Group) (fun g ↦ (q g + q (su2Refl u g)) / 2)
+      (fun _ ↦ 0) * 2 = ∫ g, |(q g + q (su2Refl u g)) / 2| ∂(probHaar SU2Group) := by
+    unfold Measure.tv
+    simp only [sub_zero]
+    ring
+  rw [hfun2, htv] at h2
+  have hio : Integrable (fun g ↦ (q g - q (su2Refl u g)) / 2 * ψ g) (probHaar SU2Group) :=
+    hqo.mul_bdd hψ.aestronglyMeasurable hψbd
+  have hie : Integrable (fun g ↦ (q g + q (su2Refl u g)) / 2 * ψ g) (probHaar SU2Group) :=
+    hqe.mul_bdd hψ.aestronglyMeasurable hψbd
+  have hfun : (fun g ↦ q g * ψ g) = fun g ↦ (q g - q (su2Refl u g)) / 2 * ψ g +
+      (q g + q (su2Refl u g)) / 2 * ψ g := funext fun g ↦ by ring
+  rw [hfun, integral_add hio hie]
+  exact le_trans (abs_add_le _ _) (add_le_add h1 h2)
+
+/-- **`CCWK5b` (`krBounded_of_su2Refl`).** For integrable `p`, `p'` of one integral and every
+    member `u`: the bound of `abs_integral_mul_le_of_su2Refl` at `q = p - p'` is a bound of the
+    Kantorovich norm of `p - p'` for the chordal distance. -/
+theorem krBounded_of_su2Refl (u : SU2Group) {p p' : SU2Group → ℝ}
+    (hp : Integrable p (probHaar SU2Group)) (hp' : Integrable p' (probHaar SU2Group))
+    (heq : ∫ g, p g ∂(probHaar SU2Group) = ∫ g, p' g ∂(probHaar SU2Group)) :
+    KrBounded (probHaar SU2Group) su2ChordDist p p'
+      (∫ g, |su2AxisCoord u g| *
+          |((p g - p' g) - (p (su2Refl u g) - p' (su2Refl u g))) / 2| ∂(probHaar SU2Group) +
+        ∫ g, |((p g - p' g) + (p (su2Refl u g) - p' (su2Refl u g))) / 2|
+          ∂(probHaar SU2Group)) := by
+  refine ⟨add_nonneg (integral_nonneg fun g ↦ mul_nonneg (abs_nonneg _) (abs_nonneg _))
+    (integral_nonneg fun g ↦ abs_nonneg _), fun ψ hψ hlip ↦ ?_⟩
+  have hq : Integrable (fun g ↦ p g - p' g) (probHaar SU2Group) := hp.sub hp'
+  have hq0 : ∫ g, (p g - p' g) ∂(probHaar SU2Group) = 0 := by
+    rw [integral_sub hp hp', heq, sub_self]
+  exact abs_integral_mul_le_of_su2Refl u hψ hlip hq hq0
+
+/-- **`CCWK5b` (`krBounded_comp_su2Refl`). A DENSITY AND ITS IMAGE UNDER THE REFLECTION.** For an
+    integrable `p` and every member `u`: the Kantorovich norm, for the chordal distance, of the
+    difference of `p` and `p ∘ su2Refl u` is at most the integral of
+    `|su2AxisCoord u| |p - p ∘ su2Refl u|`. -/
+theorem krBounded_comp_su2Refl (u : SU2Group) {p : SU2Group → ℝ}
+    (hp : Integrable p (probHaar SU2Group)) :
+    KrBounded (probHaar SU2Group) su2ChordDist p (fun g ↦ p (su2Refl u g))
+      (∫ g, |su2AxisCoord u g| * |p g - p (su2Refl u g)| ∂(probHaar SU2Group)) := by
+  refine ⟨integral_nonneg fun g ↦ mul_nonneg (abs_nonneg _) (abs_nonneg _), fun ψ hψ hlip ↦ ?_⟩
+  have hpR : Integrable (fun g ↦ p (su2Refl u g)) (probHaar SU2Group) :=
+    integrable_comp_su2Refl_ccwk u p hp
+  have hq : Integrable (fun g ↦ p g - p (su2Refl u g)) (probHaar SU2Group) := hp.sub hpR
+  have hodd : ∀ g, p (su2Refl u g) - p (su2Refl u (su2Refl u g)) =
+      -(p g - p (su2Refl u g)) := fun g ↦ by
+    rw [su2Refl_su2Refl]
+    ring
+  exact abs_integral_mul_le_of_su2Refl_odd u (f := fun g ↦ p g - p (su2Refl u g)) hψ hlip hq
+    hodd
+
+/-- **`CCWK5b` (`le_of_krBounded_comp_su2Refl`).** When `su2AxisCoord u * (p - p ∘ su2Refl u)`
+    is nonnegative at every member, every bound of the Kantorovich norm of the difference of
+    `p` and `p ∘ su2Refl u` is at least the integral of `|su2AxisCoord u| |p - p ∘ su2Refl u|`:
+    the test function is the coordinate. -/
+theorem le_of_krBounded_comp_su2Refl (u : SU2Group) {p : SU2Group → ℝ}
+    (hsign : ∀ g, 0 ≤ su2AxisCoord u g * (p g - p (su2Refl u g))) {B : ℝ}
+    (h : KrBounded (probHaar SU2Group) su2ChordDist p (fun g ↦ p (su2Refl u g)) B) :
+    ∫ g, |su2AxisCoord u g| * |p g - p (su2Refl u g)| ∂(probHaar SU2Group) ≤ B := by
+  have h1 : |∫ g, (p g - p (su2Refl u g)) * su2AxisCoord u g ∂(probHaar SU2Group)| ≤ B :=
+    h.2 (su2AxisCoord u) (continuous_su2AxisCoord u).measurable (su2AxisCoord_lip_su2ChordDist u)
+  have hfun : (fun g ↦ (p g - p (su2Refl u g)) * su2AxisCoord u g) =
+      fun g ↦ |su2AxisCoord u g| * |p g - p (su2Refl u g)| := funext fun g ↦ by
+    rw [← abs_mul, abs_of_nonneg (hsign g)]
+    ring
+  rw [hfun] at h1
+  exact le_trans (le_abs_self _) h1
+
+/-- **`CCWK5c` (`abs_integral_axisCoord_mul_le_of_su2Refl_symm`). A WEIGHT THAT THE REFLECTION
+    LEAVES.** For an integrable weight `w ≥ 0` with `w (su2Refl u g) = w g` and a measurable `ψ`
+    with `|ψ x - ψ y| ≤ su2ChordDist x y`: the integral of `su2AxisCoord u * w * ψ` is at most
+    the integral of `su2AxisCoord u ^ 2 * w`. At `ψ = su2AxisCoord u` the two are equal. -/
+theorem abs_integral_axisCoord_mul_le_of_su2Refl_symm (u : SU2Group) {ψ w : SU2Group → ℝ}
+    (hψ : Measurable ψ) (hlip : ∀ x y, |ψ x - ψ y| ≤ su2ChordDist x y)
+    (hw : Integrable w (probHaar SU2Group)) (hw0 : ∀ g, 0 ≤ w g)
+    (hsym : ∀ g, w (su2Refl u g) = w g) :
+    |∫ g, su2AxisCoord u g * w g * ψ g ∂(probHaar SU2Group)| ≤
+      ∫ g, su2AxisCoord u g ^ 2 * w g ∂(probHaar SU2Group) := by
+  have hf : Integrable (fun g ↦ su2AxisCoord u g * w g) (probHaar SU2Group) := by
+    have hm : AEStronglyMeasurable (fun g : SU2Group ↦ su2AxisCoord u g) (probHaar SU2Group) :=
+      (continuous_su2AxisCoord u).aestronglyMeasurable
+    have hb : ∀ᵐ g ∂(probHaar SU2Group), ‖su2AxisCoord u g‖ ≤ 1 :=
+      Filter.Eventually.of_forall fun g ↦ by
+        rw [Real.norm_eq_abs]
+        exact abs_su2AxisCoord_le_one u g
+    have h := hw.mul_bdd hm hb
+    have hfun : (fun g ↦ su2AxisCoord u g * w g) = fun g ↦ w g * su2AxisCoord u g :=
+      funext fun g ↦ mul_comm _ _
+    rw [hfun]
+    exact h
+  have hodd : ∀ g, su2AxisCoord u (su2Refl u g) * w (su2Refl u g) =
+      -(su2AxisCoord u g * w g) := fun g ↦ by
+    rw [su2AxisCoord_su2Refl, hsym]
+    ring
+  have h : |∫ g, su2AxisCoord u g * w g * ψ g ∂(probHaar SU2Group)| ≤
+      ∫ g, |su2AxisCoord u g| * |su2AxisCoord u g * w g| ∂(probHaar SU2Group) :=
+    abs_integral_mul_le_of_su2Refl_odd u hψ hlip hf hodd
+  have hfun : (fun g ↦ |su2AxisCoord u g| * |su2AxisCoord u g * w g|) =
+      fun g ↦ su2AxisCoord u g ^ 2 * w g := funext fun g ↦ by
+    rw [abs_mul, abs_of_nonneg (hw0 g), ← mul_assoc, abs_mul_abs_self]
+    ring
+  rw [hfun] at h
+  exact h
+
+/-- **`CCWK5c` (`integral_su2AxisCoord_sq`).** Against the Haar measure the square of the
+    coordinate on an axis has the integral `1 / 4`. -/
+theorem integral_su2AxisCoord_sq (u : SU2Group) :
+    ∫ g, su2AxisCoord u g ^ 2 ∂(probHaar SU2Group) = 1 / 4 := by
+  have hchi1 : ∫ g, χ g ∂(probHaar SU2Group) = 0 := by
+    have h : ∫ g, χ (ClayYangMillsDefs.su2NegOne * g) ∂(probHaar SU2Group) =
+        ∫ g, χ g ∂(probHaar SU2Group) :=
+      haar_integral_comp (φ := fun g : SU2Group ↦ ClayYangMillsDefs.su2NegOne * g)
+        (continuous_const_mul _) (probHaar_mul_left SU2Group ClayYangMillsDefs.su2NegOne)
+        continuous_chi
+    have hfun : (fun g : SU2Group ↦ χ (ClayYangMillsDefs.su2NegOne * g)) = fun g ↦ -χ g :=
+      funext chi_negOne_mul_ccwk
+    rw [hfun, integral_neg] at h
+    linarith
+  have hchi2 : ∫ g, χ g ^ 2 ∂(probHaar SU2Group) = 1 := by
+    obtain ⟨hA, hB, -⟩ := class_moments (c := 0) le_rfl
+    simp only [zero_mul, Real.exp_zero, mul_one, integral_const, probReal_univ, one_smul]
+      at hA hB
+    rw [hchi1] at hA
+    have h1 : ∫ g, χ g ^ 2 ∂(probHaar SU2Group) ≤ 1 := by nlinarith [hA]
+    exact le_antisymm h1 hB
+  have hsq : ∫ g, χ (u⁻¹ * g) ^ 2 ∂(probHaar SU2Group) = 1 := by
+    have h : ∫ g, χ (u⁻¹ * g) ^ 2 ∂(probHaar SU2Group) = ∫ g, χ g ^ 2 ∂(probHaar SU2Group) :=
+      haar_integral_comp (φ := fun g : SU2Group ↦ u⁻¹ * g) (continuous_const_mul u⁻¹)
+        (probHaar_mul_left SU2Group u⁻¹) (continuous_chi.pow 2)
+    rw [h, hchi2]
+  have hfun : (fun g ↦ su2AxisCoord u g ^ 2) = fun g ↦ (1 / 4 : ℝ) * χ (u⁻¹ * g) ^ 2 :=
+    funext fun g ↦ by
+      unfold su2AxisCoord
+      ring
+  rw [hfun, integral_const_mul, hsq]
+  norm_num
+
+/-- **`CCWK5c` (`krBounded_haar_axisCoord_tilt`). THE RESPONSE OF THE HAAR MEASURE TO A TILT.**
+    For every member `u` and every real `s`: the Kantorovich norm, for the chordal distance, of
+    the difference of the densities `1 + s * su2AxisCoord u` and `1` is at most `|s| / 4`. -/
+theorem krBounded_haar_axisCoord_tilt (u : SU2Group) (s : ℝ) :
+    KrBounded (probHaar SU2Group) su2ChordDist (fun g ↦ 1 + s * su2AxisCoord u g) (fun _ ↦ 1)
+      (|s| / 4) := by
+  refine ⟨by positivity, fun ψ hψ hlip ↦ ?_⟩
+  have h : |∫ g, su2AxisCoord u g * 1 * ψ g ∂(probHaar SU2Group)| ≤
+      ∫ g, su2AxisCoord u g ^ 2 * 1 ∂(probHaar SU2Group) :=
+    abs_integral_axisCoord_mul_le_of_su2Refl_symm u (w := fun _ ↦ (1 : ℝ)) hψ hlip
+      (integrable_const (1 : ℝ)) (fun _ ↦ zero_le_one) (fun _ ↦ rfl)
+  have hfun2 : (fun g ↦ su2AxisCoord u g ^ 2 * (1 : ℝ)) = fun g ↦ su2AxisCoord u g ^ 2 :=
+    funext fun g ↦ mul_one _
+  rw [hfun2, integral_su2AxisCoord_sq] at h
+  have hfun1 : (fun g ↦ (1 + s * su2AxisCoord u g - 1) * ψ g) =
+      fun g ↦ s * (su2AxisCoord u g * 1 * ψ g) := funext fun g ↦ by ring
+  change |∫ g, (1 + s * su2AxisCoord u g - 1) * ψ g ∂(probHaar SU2Group)| ≤ |s| / 4
+  rw [hfun1, integral_const_mul, abs_mul]
+  calc |s| * |∫ g, su2AxisCoord u g * 1 * ψ g ∂(probHaar SU2Group)| ≤ |s| * (1 / 4) :=
+        mul_le_mul_of_nonneg_left h (abs_nonneg s)
+    _ = |s| / 4 := by ring
+
+/-- **`CCWK5c` (`haar_axisCoord_tilt_response_ge`). THE CONSTANT `1 / 4` IS THE LEAST.** Every
+    bound of the Kantorovich norm, for the chordal distance, of the difference of the densities
+    `1 + s * su2AxisCoord u` and `1` is at least `|s| / 4`: the test function is the coordinate
+    itself, which is `1`-Lipschitz. -/
+theorem haar_axisCoord_tilt_response_ge (u : SU2Group) (s : ℝ) {B : ℝ}
+    (h : KrBounded (probHaar SU2Group) su2ChordDist (fun g ↦ 1 + s * su2AxisCoord u g)
+      (fun _ ↦ 1) B) : |s| / 4 ≤ B := by
+  have h1 : |∫ g, (1 + s * su2AxisCoord u g - 1) * su2AxisCoord u g ∂(probHaar SU2Group)| ≤ B :=
+    h.2 (su2AxisCoord u) (continuous_su2AxisCoord u).measurable (su2AxisCoord_lip_su2ChordDist u)
+  have hfun : (fun g ↦ (1 + s * su2AxisCoord u g - 1) * su2AxisCoord u g) =
+      fun g ↦ s * su2AxisCoord u g ^ 2 := funext fun g ↦ by ring
+  rw [hfun, integral_const_mul, integral_su2AxisCoord_sq, abs_mul,
+    abs_of_pos (by norm_num : (0 : ℝ) < 1 / 4)] at h1
+  linarith
+
+private lemma pr_su2Refl_of_pr_eq_zero_ccwk {B : Matrix (Fin 2) (Fin 2) ℂ} (hB : QShape B)
+    {u : SU2Group} (hBu : pr B u = 0) (g : SU2Group) : pr B (su2Refl u g) = pr B g := by
+  obtain ⟨r, v, hr, -, hBv⟩ := exists_polar hB
+  have hpr : ∀ k, pr B k = r * χ (v * k) := fun k ↦ by rw [hBv, pr_smul, pr_rho]
+  rcases hr.eq_or_lt with hr0 | hrpos
+  · rw [hpr, hpr, ← hr0, zero_mul, zero_mul]
+  · have hx : χ (v * u) = 0 := by
+      have h := hpr u
+      rw [hBu] at h
+      rcases mul_eq_zero.mp h.symm with h0 | h0
+      · exact absurd h0 hrpos.ne'
+      · exact h0
+    have e1 : v * su2Refl u g = ClayYangMillsDefs.su2NegOne * (v * u * (u⁻¹ * g)⁻¹) := by
+      unfold su2Refl
+      rw [← mul_assoc v ClayYangMillsDefs.su2NegOne, ← su2NegOne_comm_ccwk v,
+        mul_assoc ClayYangMillsDefs.su2NegOne]
+      congr 1
+      group
+    have e2 : v * u * (u⁻¹ * g) = v * g := by group
+    rw [hpr, hpr, e1, chi_negOne_mul_ccwk, chi_mul_inv_of_traceless hx, neg_neg, e2]
+
+/-- **`CCWK5d` (`su2_heatBath_transverse_chordal_response`). THE ONE-LINK LAW, ACROSS ITS TILT.**
+    For a matrix `B` of the shape of a member, a member `u` with `pr B u = 0` and a measurable
+    `ψ` with `|ψ x - ψ y| ≤ su2ChordDist x y`: under the weight `exp (pr B)` the integral of
+    `su2AxisCoord u * ψ` is at most the integral of `su2AxisCoord u ^ 2`; the weight is left by
+    the reflection about `u`. -/
+theorem su2_heatBath_transverse_chordal_response {B : Matrix (Fin 2) (Fin 2) ℂ}
+    (hB : QShape B) {u : SU2Group} (hBu : pr B u = 0) {ψ : SU2Group → ℝ} (hψ : Measurable ψ)
+    (hlip : ∀ x y, |ψ x - ψ y| ≤ su2ChordDist x y) :
+    |∫ g, su2AxisCoord u g * Real.exp (pr B g) * ψ g ∂(probHaar SU2Group)| ≤
+      ∫ g, su2AxisCoord u g ^ 2 * Real.exp (pr B g) ∂(probHaar SU2Group) := by
+  have hw : Integrable (fun g : SU2Group ↦ Real.exp (pr B g)) (probHaar SU2Group) :=
+    integrable_haar (Real.continuous_exp.comp (continuous_pr B))
+  have hsym : ∀ g, Real.exp (pr B (su2Refl u g)) = Real.exp (pr B g) := fun g ↦ by
+    rw [pr_su2Refl_of_pr_eq_zero_ccwk hB hBu]
+  exact abs_integral_axisCoord_mul_le_of_su2Refl_symm u (w := fun g ↦ Real.exp (pr B g)) hψ hlip
+    hw (fun g ↦ (Real.exp_pos _).le) hsym
+
+/-- **`CCWK5d` (`su2_heatBath_transverse_second_moment_le`).** For a matrix `B` of the shape of
+    a member and a member `u` with `pr B u = 0`: under the weight `exp (pr B)` the integral of
+    `su2AxisCoord u ^ 2` is at most a quarter of the integral of the weight, the value at
+    `B = 0`. -/
+theorem su2_heatBath_transverse_second_moment_le {B : Matrix (Fin 2) (Fin 2) ℂ}
+    (hB : QShape B) {u : SU2Group} (hBu : pr B u = 0) :
+    ∫ g, su2AxisCoord u g ^ 2 * Real.exp (pr B g) ∂(probHaar SU2Group) ≤
+      (1 / 4) * ∫ g, Real.exp (pr B g) ∂(probHaar SU2Group) := by
+  obtain ⟨r, v, hr, -, hBv⟩ := exists_polar hB
+  have hpr : ∀ k, pr B k = r * χ (v * k) := fun k ↦ by rw [hBv, pr_smul, pr_rho]
+  rcases hr.eq_or_lt with hr0 | hrpos
+  · have hzero : ∀ g, pr B g = 0 := fun g ↦ by rw [hpr, ← hr0, zero_mul]
+    have hf1 : (fun g ↦ su2AxisCoord u g ^ 2 * Real.exp (pr B g)) =
+        fun g ↦ su2AxisCoord u g ^ 2 := funext fun g ↦ by
+      rw [hzero, Real.exp_zero, mul_one]
+    have hf2 : (fun g : SU2Group ↦ Real.exp (pr B g)) = fun _ ↦ (1 : ℝ) := funext fun g ↦ by
+      rw [hzero, Real.exp_zero]
+    rw [hf1, hf2, integral_su2AxisCoord_sq]
+    simp only [integral_const, probReal_univ, one_smul]
+    norm_num
+  · have hx : χ (v * u) = 0 := by
+      have h := hpr u
+      rw [hBu] at h
+      rcases mul_eq_zero.mp h.symm with h0 | h0
+      · exact absurd h0 hrpos.ne'
+      · exact h0
+    have hx' : χ ((v * u)⁻¹) = 0 := by rw [charPlaq_inv SU2Group su2FundRep, hx]
+    have hexp : Continuous fun y : ℝ ↦ Real.exp (r * y) :=
+      Real.continuous_exp.comp (continuous_const.mul continuous_id)
+    have hφ : Continuous fun g : SU2Group ↦ v⁻¹ * g := continuous_const_mul v⁻¹
+    have hmap := probHaar_mul_left SU2Group v⁻¹
+    have hc0 : Continuous fun g : SU2Group ↦ Real.exp (pr B g) :=
+      Real.continuous_exp.comp (continuous_pr B)
+    have hc2 : Continuous fun g : SU2Group ↦ su2AxisCoord u g ^ 2 * Real.exp (pr B g) :=
+      ((continuous_su2AxisCoord u).pow 2).mul hc0
+    have hw : ∀ g, Real.exp (pr B (v⁻¹ * g)) = Real.exp (r * χ g) := fun g ↦ by
+      rw [hpr, mul_inv_cancel_left]
+    have e0 : ∫ g, Real.exp (pr B g) ∂(probHaar SU2Group) =
+        ∫ g, Real.exp (r * χ g) ∂(probHaar SU2Group) := by
+      rw [← haar_integral_comp hφ hmap hc0]
+      exact integral_congr_ae (Filter.Eventually.of_forall hw)
+    have hw2 : ∀ g, su2AxisCoord u (v⁻¹ * g) ^ 2 * Real.exp (pr B (v⁻¹ * g)) =
+        (1 / 4) * (χ ((v * u)⁻¹ * g) ^ 2 * Real.exp (r * χ g)) := fun g ↦ by
+      have hgrp : u⁻¹ * (v⁻¹ * g) = (v * u)⁻¹ * g := by group
+      rw [hw]
+      unfold su2AxisCoord
+      rw [hgrp]
+      ring
+    have e2 : ∫ g, su2AxisCoord u g ^ 2 * Real.exp (pr B g) ∂(probHaar SU2Group) =
+        (1 / 4) * ∫ g, χ ((v * u)⁻¹ * g) ^ 2 * Real.exp (r * χ g) ∂(probHaar SU2Group) := by
+      rw [← haar_integral_comp hφ hmap hc2, ← integral_const_mul]
+      exact integral_congr_ae (Filter.Eventually.of_forall hw2)
+    have hT : ∫ g, χ ((v * u)⁻¹ * g) ^ 2 * Real.exp (r * χ g) ∂(probHaar SU2Group) =
+        (1 / 3) * ∫ g, (4 - χ g ^ 2) * Real.exp (r * χ g) ∂(probHaar SU2Group) :=
+      haar_second_moment_traceless hexp hx'
+    obtain ⟨-, hB2, -⟩ := class_moments (c := r) hr
+    have i0 : Integrable (fun g : SU2Group ↦ Real.exp (r * χ g)) (probHaar SU2Group) :=
+      integrable_haar (hexp.comp continuous_chi)
+    have i2 : Integrable (fun g : SU2Group ↦ χ g ^ 2 * Real.exp (r * χ g))
+        (probHaar SU2Group) :=
+      integrable_haar ((continuous_chi.pow 2).mul (hexp.comp continuous_chi))
+    have h4 : ∫ g, (4 - χ g ^ 2) * Real.exp (r * χ g) ∂(probHaar SU2Group) =
+        4 * (∫ g, Real.exp (r * χ g) ∂(probHaar SU2Group)) -
+          ∫ g, χ g ^ 2 * Real.exp (r * χ g) ∂(probHaar SU2Group) := by
+      have hfun : (fun g : SU2Group ↦ (4 - χ g ^ 2) * Real.exp (r * χ g)) =
+          fun g ↦ 4 * Real.exp (r * χ g) - χ g ^ 2 * Real.exp (r * χ g) := by
+        funext g
+        ring
+      rw [hfun, integral_sub (i0.const_mul 4) i2, integral_const_mul]
+    rw [e2, e0, hT, h4]
+    linarith
+
+private lemma su2ChordDist_one_ccwk (g : SU2Group) :
+    su2ChordDist 1 g = Real.sqrt (2 - χ g) := by
+  have h1 := qn_rho g
+  unfold su2ChordDist
+  congr 1
+  unfold qn at h1 ⊢
+  have e00 : (su2FundRep.ρ (1 : SU2Group) - su2FundRep.ρ g) 0 0 = 1 - su2FundRep.ρ g 0 0 := by
+    rw [su2FundRep.ρ_one]
+    simp
+  have e10 : (su2FundRep.ρ (1 : SU2Group) - su2FundRep.ρ g) 1 0 = -su2FundRep.ρ g 1 0 := by
+    rw [su2FundRep.ρ_one]
+    simp
+  rw [e00, e10, Complex.normSq_neg, chi_eq, Complex.normSq_apply]
+  rw [Complex.normSq_apply (su2FundRep.ρ g 0 0)] at h1
+  simp only [Complex.sub_re, Complex.sub_im, Complex.one_re, Complex.one_im]
+  linear_combination h1
+
+private lemma integral_sin_half_mul_cos_mul_sin_sq_ccwk :
+    ∫ θ in (0 : ℝ)..Real.pi, 2 * Real.sin (θ / 2) * Real.cos θ * Real.sin θ ^ 2 =
+      -(32 / 105) := by
+  have hP : ∀ c : ℝ, HasDerivAt
+      (fun c : ℝ ↦ 4 * (4 / 3 * c ^ 3 - 12 / 5 * c ^ 5 + 8 / 7 * c ^ 7))
+      (4 * (4 * c ^ 2 - 12 * c ^ 4 + 8 * c ^ 6)) c := fun c ↦ by
+    have h3 : HasDerivAt (fun c : ℝ ↦ c ^ 3) (3 * c ^ 2) c := by simpa using hasDerivAt_pow 3 c
+    have h5 : HasDerivAt (fun c : ℝ ↦ c ^ 5) (5 * c ^ 4) c := by simpa using hasDerivAt_pow 5 c
+    have h7 : HasDerivAt (fun c : ℝ ↦ c ^ 7) (7 * c ^ 6) c := by simpa using hasDerivAt_pow 7 c
+    exact ((((h3.const_mul (4 / 3)).sub (h5.const_mul (12 / 5))).add
+      (h7.const_mul (8 / 7))).const_mul 4).congr_deriv (by ring)
+  have hderiv : ∀ θ ∈ Set.uIcc (0 : ℝ) Real.pi, HasDerivAt
+      (fun θ : ℝ ↦ 4 * (4 / 3 * Real.cos (θ / 2) ^ 3 - 12 / 5 * Real.cos (θ / 2) ^ 5 +
+        8 / 7 * Real.cos (θ / 2) ^ 7))
+      (2 * Real.sin (θ / 2) * Real.cos θ * Real.sin θ ^ 2) θ := fun θ _ ↦ by
+    have hc : HasDerivAt (fun θ : ℝ ↦ Real.cos (θ / 2)) (-Real.sin (θ / 2) * (1 / 2)) θ :=
+      ((hasDerivAt_id' θ).div_const 2).cos
+    have hcos : Real.cos θ = 2 * Real.cos (θ / 2) ^ 2 - 1 := by
+      have h := Real.cos_two_mul (θ / 2)
+      rwa [show 2 * (θ / 2) = θ by ring] at h
+    have hsin : Real.sin θ = 2 * Real.sin (θ / 2) * Real.cos (θ / 2) := by
+      have h := Real.sin_two_mul (θ / 2)
+      rwa [show 2 * (θ / 2) = θ by ring] at h
+    have hsc := Real.sin_sq_add_cos_sq (θ / 2)
+    have hcomp := (hP (Real.cos (θ / 2))).comp θ hc
+    have hval : 4 * (4 * Real.cos (θ / 2) ^ 2 - 12 * Real.cos (θ / 2) ^ 4 +
+        8 * Real.cos (θ / 2) ^ 6) * (-Real.sin (θ / 2) * (1 / 2)) =
+        2 * Real.sin (θ / 2) * Real.cos θ * Real.sin θ ^ 2 := by
+      rw [hcos, hsin]
+      linear_combination (-8 * Real.sin (θ / 2) * Real.cos (θ / 2) ^ 2 *
+        (2 * Real.cos (θ / 2) ^ 2 - 1)) * hsc
+    exact hcomp.congr_deriv hval
+  rw [intervalIntegral.integral_eq_sub_of_hasDerivAt hderiv
+    (Continuous.intervalIntegrable (by fun_prop) _ _)]
+  simp only [zero_div, Real.cos_zero, Real.cos_pi_div_two]
+  norm_num
+
+/-- **`CCWK5e` (`integral_su2ChordDist_one_mul_su2AxisCoord`). THE NUMBER `64 / (105 π)`.** The
+    chordal distance to the unit, paired with the coordinate on the axis of the unit against
+    the Haar measure, gives `-(64 / (105 π))`. The chordal distance to the unit is one
+    `1`-Lipschitz test function; `krBounded_haar_axisCoord_tilt` and
+    `haar_axisCoord_tilt_response_ge` give the supremum over all of them, `1 / 4`, and
+    `not_krBounded_haar_axisCoord_tilt_chordDist_pairing` says that the number of this one
+    test function bounds no response. -/
+theorem integral_su2ChordDist_one_mul_su2AxisCoord :
+    ∫ g, su2ChordDist 1 g * su2AxisCoord 1 g ∂(probHaar SU2Group) =
+      -(64 / (105 * Real.pi)) := by
+  have hF : Continuous fun y : ℝ ↦ Real.sqrt (2 - y) * (y / 2) :=
+    (Real.continuous_sqrt.comp (continuous_const.sub continuous_id)).mul
+      (continuous_id.div_const 2)
+  have hw : ∫ g : SU2Group, Real.sqrt (2 - χ g) * (χ g / 2) ∂(probHaar SU2Group) =
+      2 / Real.pi * ∫ θ in (0 : ℝ)..Real.pi,
+        Real.sqrt (2 - 2 * Real.cos θ) * (2 * Real.cos θ / 2) * Real.sin θ ^ 2 :=
+    Aperanton.Ekpyrosis.su2_probHaar_charPlaq_eq_weyl
+      (fun y : ℝ ↦ Real.sqrt (2 - y) * (y / 2)) hF
+  have hfun : (fun g : SU2Group ↦ su2ChordDist 1 g * su2AxisCoord 1 g) =
+      fun g ↦ Real.sqrt (2 - χ g) * (χ g / 2) := funext fun g ↦ by
+    rw [su2ChordDist_one_ccwk]
+    unfold su2AxisCoord
+    rw [inv_one, one_mul]
+  have htrig : ∫ θ in (0 : ℝ)..Real.pi,
+        Real.sqrt (2 - 2 * Real.cos θ) * (2 * Real.cos θ / 2) * Real.sin θ ^ 2 =
+      ∫ θ in (0 : ℝ)..Real.pi, 2 * Real.sin (θ / 2) * Real.cos θ * Real.sin θ ^ 2 := by
+    refine intervalIntegral.integral_congr fun θ hθ ↦ ?_
+    rw [Set.uIcc_of_le Real.pi_pos.le] at hθ
+    have hs0 : 0 ≤ Real.sin (θ / 2) :=
+      Real.sin_nonneg_of_nonneg_of_le_pi (by linarith [hθ.1]) (by linarith [hθ.2, Real.pi_pos])
+    have hcos : Real.cos θ = 2 * Real.cos (θ / 2) ^ 2 - 1 := by
+      have h := Real.cos_two_mul (θ / 2)
+      rwa [show 2 * (θ / 2) = θ by ring] at h
+    have hsc := Real.sin_sq_add_cos_sq (θ / 2)
+    have hsq : 2 - 2 * Real.cos θ = (2 * Real.sin (θ / 2)) ^ 2 := by
+      rw [hcos]
+      linear_combination (-4) * hsc
+    change Real.sqrt (2 - 2 * Real.cos θ) * (2 * Real.cos θ / 2) * Real.sin θ ^ 2 =
+      2 * Real.sin (θ / 2) * Real.cos θ * Real.sin θ ^ 2
+    rw [hsq, Real.sqrt_sq (by linarith)]
+    ring
+  rw [hfun, hw, htrig, integral_sin_half_mul_cos_mul_sin_sq_ccwk]
+  ring
+
+/-- **`CCWK5e` (`chordal_response_constant_bracket`).** `64 / (105 π) < 1 / 4 < 8 / (9 π)`. -/
+theorem chordal_response_constant_bracket :
+    64 / (105 * Real.pi) < 1 / 4 ∧ (1 / 4 : ℝ) < 8 / (9 * Real.pi) := by
+  have h3 := Real.pi_gt_three
+  have h315 := Real.pi_lt_d2
+  have hpos := Real.pi_pos
+  constructor
+  · rw [div_lt_div_iff₀ (by positivity) (by norm_num)]
+    linarith
+  · rw [div_lt_div_iff₀ (by norm_num) (by positivity)]
+    linarith
+
+/-- **`CCWK5e` (`not_krBounded_haar_axisCoord_tilt_chordDist_pairing`). THE NUMBER
+    `64 / (105 π)` BOUNDS NO RESPONSE.** For every member `u` and every real `s ≠ 0`:
+    `|s| * (64 / (105 π))` is not a bound of the Kantorovich norm, for the chordal distance, of
+    the difference of the densities `1 + s * su2AxisCoord u` and `1`. -/
+theorem not_krBounded_haar_axisCoord_tilt_chordDist_pairing (u : SU2Group) {s : ℝ}
+    (hs : s ≠ 0) :
+    ¬ KrBounded (probHaar SU2Group) su2ChordDist (fun g ↦ 1 + s * su2AxisCoord u g) (fun _ ↦ 1)
+      (|s| * (64 / (105 * Real.pi))) := by
+  intro h
+  have h1 := haar_axisCoord_tilt_response_ge u s h
+  have h3 : |s| * (64 / (105 * Real.pi)) < |s| * (1 / 4) :=
+    mul_lt_mul_of_pos_left chordal_response_constant_bracket.1 (abs_pos.mpr hs)
+  linarith
+
+/-- **`CCWK5f` (`quarter_mul_rowPolynomial_lt_one_iff`).** For `t ≥ 0`: the polynomial
+    `150 t²` of root 1288, times the response `1 / 4`, is below `1` exactly when
+    `t < √(2 / 75)`. -/
+theorem quarter_mul_rowPolynomial_lt_one_iff {t : ℝ} (ht : 0 ≤ t) :
+    (1 / 4 : ℝ) * (150 * t ^ 2) < 1 ↔ t < Real.sqrt (2 / 75) := by
+  rw [Real.lt_sqrt ht]
+  constructor <;> intro h <;> linarith
+
+/-- **`CCWK5f` (`sqrt_two_div_seventyFive_bracket`).** `0.1632 < √(2 / 75) < 0.1633`. -/
+theorem sqrt_two_div_seventyFive_bracket :
+    (1632 / 10000 : ℝ) < Real.sqrt (2 / 75) ∧ Real.sqrt (2 / 75) < 1633 / 10000 := by
+  constructor
+  · rw [Real.lt_sqrt (by norm_num)]
+    norm_num
+  · rw [Real.sqrt_lt' (by norm_num)]
+    norm_num
+
+/-- **`CCWK5f` (`quarter_mul_rowPolynomial_values`).** The polynomial `150 t²` times `1 / 4`:
+    below `11 / 20` at `t = 241 / 2000`, below `9 / 10` at `t = 61 / 400`, above `1` at
+    `t = 73 / 400`, at `t = 37 / 200` and at `t = 11 / (6 π²)`. -/
+theorem quarter_mul_rowPolynomial_values :
+    (1 / 4 : ℝ) * (150 * (241 / 2000) ^ 2) < 11 / 20 ∧
+    (1 / 4 : ℝ) * (150 * (61 / 400) ^ 2) < 9 / 10 ∧
+    1 < (1 / 4 : ℝ) * (150 * (73 / 400) ^ 2) ∧
+    1 < (1 / 4 : ℝ) * (150 * (37 / 200) ^ 2) ∧
+    1 < (1 / 4 : ℝ) * (150 * (11 / (6 * Real.pi ^ 2)) ^ 2) := by
+  refine ⟨by norm_num, by norm_num, by norm_num, by norm_num, ?_⟩
+  have hpi := Real.pi_lt_d2
+  have hpos := Real.pi_pos
+  have hx : (11 / 60 : ℝ) < 11 / (6 * Real.pi ^ 2) := by
+    rw [div_lt_div_iff₀ (by norm_num) (by positivity)]
+    nlinarith
+  have hx2 : (11 / 60 : ℝ) ^ 2 < (11 / (6 * Real.pi ^ 2)) ^ 2 :=
+    pow_lt_pow_left₀ hx (by norm_num) (by norm_num)
+  nlinarith
+
+/-- **`CCWK5f` (`su2_quarter_mul_rowPolynomial_reach_lt_oneLoopSlope`).** For a faithful carrier
+    of `SU(2)` whose constant is the Killing ratio of the group: every `t ≥ 0` at which
+    `(1 / 4) (150 t²) < 1` is more than `11 / 500` below the one-loop slope of the carrier. -/
+theorem su2_quarter_mul_rowPolynomial_reach_lt_oneLoopSlope {d : ℕ}
+    (F : FaithfulGaugeCarrier SU2Group d)
+    (hcR : F.c_R = killingRatio su2IsCompactConnectedSimpleLieGroup) {t : ℝ} (ht : 0 ≤ t)
+    (hrow : (1 / 4 : ℝ) * (150 * t ^ 2) < 1) :
+    t + 11 / 500 < faithfulOneLoopSlope F := by
+  have hc4 : F.c_R = 4 := by
+    rw [hcR, Aperanton.CompactSimpleGaugeData4D.killingRatio_su2_eq_kappaFund.1]
+  have hpi := Real.pi_lt_d4
+  have hpos := Real.pi_pos
+  have hslope_eq : faithfulOneLoopSlope F = 11 / (6 * Real.pi ^ 2) := by
+    unfold faithfulOneLoopSlope
+    rw [hc4]
+    ring
+  have ht' : t < 1633 / 10000 := by
+    by_contra hge
+    have hge' : (1633 / 10000 : ℝ) ≤ t := not_lt.mp hge
+    nlinarith
+  have hs : (1853 / 10000 : ℝ) < 11 / (6 * Real.pi ^ 2) := by
+    rw [lt_div_iff₀ (by positivity)]
+    nlinarith
+  rw [hslope_eq]
+  linarith
+
+/-- **`CCWK5g` (`krInterdep_axisCoord_mean_shift_le`). THE TEST OF A FAMILY.** For a family `C`
+    with `KrInterdep (probHaar SU2Group) su2ChordDist W C`, two sites `s ≠ t`, a configuration
+    `ω`, a value `h` and a member `u`: the mean of the coordinate on the axis of `u` under the
+    conditional law of the site `s` moves by at most `C s t * su2ChordDist (ω t) h` when the
+    site `t` goes from `ω t` to `h`. -/
+theorem krInterdep_axisCoord_mean_shift_le {S : Type*} [Fintype S] [DecidableEq S]
+    {W : (S → SU2Group) → ℝ} {C : S → S → ℝ}
+    (hC : KrInterdep (probHaar SU2Group) su2ChordDist W C) {s t : S} (hst : s ≠ t)
+    (ω : S → SU2Group) (h u : SU2Group) :
+    |∫ g, (Measure.cond (probHaar SU2Group) W s ω g -
+        Measure.cond (probHaar SU2Group) W s (Function.update ω t h) g) * su2AxisCoord u g
+        ∂(probHaar SU2Group)| ≤ C s t * su2ChordDist (ω t) h :=
+  (hC s t hst ω h).2 (su2AxisCoord u) (continuous_su2AxisCoord u).measurable
+    (su2AxisCoord_lip_su2ChordDist u)
+
+end CCWK5ChordalResponseByReflection
 
 end
 

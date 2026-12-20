@@ -1,0 +1,17 @@
+'Aperanton.SU2StapledNormalizer4D.ratio_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SU2StapledNormalizer4D.peak_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SU2StapledNormalizer4D.peak_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SU2StapledNormalizer4D.radial_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SU2StapledNormalizer4D.ratio_over_argument_antitone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SU2StapledNormalizer4D.log_integral_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SU2StapledNormalizer4D.align' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SU2StapledNormalizer4D.normalizer_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SU2StapledNormalizer4D.radius_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SU2StapledNormalizer4D.stapled_peak_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SU2StapledNormalizer4D.log_kernel_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SU2StapledNormalizer4D.dispersion_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SU2StapledNormalizer4D.radius_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SU2StapledNormalizer4D.log_kernel_dispersion' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

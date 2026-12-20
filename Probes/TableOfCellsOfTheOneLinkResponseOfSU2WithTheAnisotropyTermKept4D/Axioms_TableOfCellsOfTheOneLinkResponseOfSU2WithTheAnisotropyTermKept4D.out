@@ -1,0 +1,25 @@
+'Aperanton.TableOfCellsOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.strip_0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TableOfCellsOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.strip_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TableOfCellsOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.strip_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TableOfCellsOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.strip_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TableOfCellsOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.strip_4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TableOfCellsOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.strip_5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TableOfCellsOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.strip_6' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TableOfCellsOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.num_bound_kept' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

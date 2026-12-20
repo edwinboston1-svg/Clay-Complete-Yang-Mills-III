@@ -1,0 +1,14 @@
+import Aperanton.SignedWilsonIntervals4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.SignedWilsonIntervals4D.continuous_balance
+#print axioms Aperanton.SignedWilsonIntervals4D.log_ratio
+#print axioms Aperanton.SignedWilsonIntervals4D.comparison_of_balance
+#print axioms Aperanton.SignedWilsonIntervals4D.balance_of_cold
+#print axioms Aperanton.SignedWilsonIntervals4D.select_interval
+#print axioms Aperanton.SignedWilsonIntervals4D.interval_of_cold
+#print axioms Aperanton.SignedWilsonIntervals4D.nearby_of_windows
+#print axioms Aperanton.SignedWilsonIntervals4D.schedule_of_nearby
+#print axioms Aperanton.SignedWilsonIntervals4D.windows_of_schedule
+#print axioms Aperanton.SignedWilsonIntervals4D.cold_iff_signed_intervals

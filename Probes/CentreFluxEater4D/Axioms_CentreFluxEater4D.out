@@ -1,0 +1,33 @@
+'Aperanton.CentreFluxEater4D.eaterField_time' depends on axioms: [propext, Quot.sound]
+'Aperanton.CentreFluxEater4D.eaterField_space' depends on axioms: [propext, Quot.sound]
+'Aperanton.CentreFluxEater4D.plaquetteHolonomy4D_eaterField' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentreFluxEater4D.eaten_timeTwist_of_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentreFluxEater4D.eaten_timeTwist_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentreFluxEater4D.eaten_one' depends on axioms: [propext, Quot.sound]
+'Aperanton.CentreFluxEater4D.eaten_of_eater' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentreFluxEater4D.inv_four_of_comm' depends on axioms: [propext]
+'Aperanton.CentreFluxEater4D.inv_plaquetteHolonomy4D_of_comm' depends on axioms: [propext, Quot.sound]
+'Aperanton.CentreFluxEater4D.not_eaten_timeTwist_of_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentreFluxEater4D.tendsto_inv_mul_log_integral_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentreFluxEater4D.twAction_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentreFluxEater4D.twAction_eq_of_eats' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentreFluxEater4D.isOpenPosMeasure_linkHaar4D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentreFluxEater4D.continuous_twAction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentreFluxEater4D.tendsto_log_twPartition_of_eaten' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentreFluxEater4D.inv_mul_log_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentreFluxEater4D.tendsto_vortexFreeEnergy_of_eaten' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentreFluxEater4D.tendsto_vortexFreeEnergy_of_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentreFluxEater4D.su2NegOne_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentreFluxEater4D.su2_comm_eater' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentreFluxEater4D.charPlaq_su2_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentreFluxEater4D.su2_eaten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentreFluxEater4D.su2_vortexFreeEnergy_sublinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

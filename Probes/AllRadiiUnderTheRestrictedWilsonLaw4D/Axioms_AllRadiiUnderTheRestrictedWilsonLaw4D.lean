@@ -1,0 +1,8 @@
+import Aperanton.AllRadiiUnderTheRestrictedWilsonLaw4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.AllRadiiUnderTheRestrictedWilsonLaw4D.integrated_change
+#print axioms Aperanton.AllRadiiUnderTheRestrictedWilsonLaw4D.full_change
+#print axioms Aperanton.AllRadiiUnderTheRestrictedWilsonLaw4D.normalized_sparse_excision
+#print axioms Aperanton.AllRadiiUnderTheRestrictedWilsonLaw4D.radius_envelope

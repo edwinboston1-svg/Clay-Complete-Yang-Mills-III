@@ -1,0 +1,22 @@
+'Aperanton.UVSourceCarryingRGAndWeylO4Weld4D.isoCurvQuad4D_o4_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVSourceCarryingRGAndWeylO4Weld4D.rot01_preserves_weyl_vs_perm_kills_weyl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVSourceCarryingRGAndWeylO4Weld4D.weyl_anomalous_dim_contraction_le_rpow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVSourceCarryingRGAndWeylO4Weld4D.weyl_seven_elevenths_contraction_tendsto_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVSourceCarryingRGAndWeylO4Weld4D.dyadic_curvSq_step_cancels_canonicalCubeScale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVSourceCarryingRGAndWeylO4Weld4D.goodEvent_subexp_moment_and_radius_suppression' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVSourceCarryingRGAndWeylO4Weld4D.rot01_alone_admits_weyl_and_fixed_threshold_16m_diverges_foils' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

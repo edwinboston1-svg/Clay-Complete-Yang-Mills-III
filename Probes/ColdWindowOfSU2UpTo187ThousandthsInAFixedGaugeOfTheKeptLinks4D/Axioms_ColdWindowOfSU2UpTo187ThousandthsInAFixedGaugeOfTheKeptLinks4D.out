@@ -1,0 +1,58 @@
+'Aperanton.ColdWindowOfSU2UpTo187ThousandthsInAFixedGaugeOfTheKeptLinks4D.shc_h37' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdWindowOfSU2UpTo187ThousandthsInAFixedGaugeOfTheKeptLinks4D.shc_h39' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdWindowOfSU2UpTo187ThousandthsInAFixedGaugeOfTheKeptLinks4D.shc_h41' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdWindowOfSU2UpTo187ThousandthsInAFixedGaugeOfTheKeptLinks4D.shc_h43' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdWindowOfSU2UpTo187ThousandthsInAFixedGaugeOfTheKeptLinks4D.shc_h45' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdWindowOfSU2UpTo187ThousandthsInAFixedGaugeOfTheKeptLinks4D.shc_h80' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdWindowOfSU2UpTo187ThousandthsInAFixedGaugeOfTheKeptLinks4D.shc_h84' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdWindowOfSU2UpTo187ThousandthsInAFixedGaugeOfTheKeptLinks4D.shc_h90' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdWindowOfSU2UpTo187ThousandthsInAFixedGaugeOfTheKeptLinks4D.strip_30' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdWindowOfSU2UpTo187ThousandthsInAFixedGaugeOfTheKeptLinks4D.strip_31' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdWindowOfSU2UpTo187ThousandthsInAFixedGaugeOfTheKeptLinks4D.strip_32' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdWindowOfSU2UpTo187ThousandthsInAFixedGaugeOfTheKeptLinks4D.num_bound_wide' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdWindowOfSU2UpTo187ThousandthsInAFixedGaugeOfTheKeptLinks4D.frameCov_holds_wide' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdWindowOfSU2UpTo187ThousandthsInAFixedGaugeOfTheKeptLinks4D.tiltKR_holds_wide' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdWindowOfSU2UpTo187ThousandthsInAFixedGaugeOfTheKeptLinks4D.su2ColdWindowUpTo_187_thousandths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdWindowOfSU2UpTo187ThousandthsInAFixedGaugeOfTheKeptLinks4D.fluxSurfaceGasWindowStatement_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdWindowOfSU2UpTo187ThousandthsInAFixedGaugeOfTheKeptLinks4D.faithfulOneLoopSlope_le_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdWindowOfSU2UpTo187ThousandthsInAFixedGaugeOfTheKeptLinks4D.su2_cold_box_above_oneLoopSlope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdWindowOfSU2UpTo187ThousandthsInAFixedGaugeOfTheKeptLinks4D.su2_anchor_at_oneLoopSlope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

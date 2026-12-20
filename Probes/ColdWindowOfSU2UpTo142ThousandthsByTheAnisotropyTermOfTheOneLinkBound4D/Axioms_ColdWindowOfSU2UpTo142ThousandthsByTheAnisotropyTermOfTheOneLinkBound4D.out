@@ -1,0 +1,19 @@
+'Aperanton.ColdWindowOfSU2UpTo142ThousandthsByTheAnisotropyTermOfTheOneLinkBound4D.frameCov_of_num' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdWindowOfSU2UpTo142ThousandthsByTheAnisotropyTermOfTheOneLinkBound4D.frameCov_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdWindowOfSU2UpTo142ThousandthsByTheAnisotropyTermOfTheOneLinkBound4D.tiltKR_holds_kept' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdWindowOfSU2UpTo142ThousandthsByTheAnisotropyTermOfTheOneLinkBound4D.su2ColdWindowUpTo_142_thousandths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdWindowOfSU2UpTo142ThousandthsByTheAnisotropyTermOfTheOneLinkBound4D.su2ColdWindowUpTo_fourteen_hundredths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdWindowOfSU2UpTo142ThousandthsByTheAnisotropyTermOfTheOneLinkBound4D.su2ColdWindowUpTo_137_thousandths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

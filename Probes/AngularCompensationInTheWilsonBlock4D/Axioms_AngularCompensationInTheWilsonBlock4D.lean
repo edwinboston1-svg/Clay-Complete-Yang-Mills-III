@@ -1,0 +1,12 @@
+import Aperanton.AngularCompensationInTheWilsonBlock4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.AngularCompensationInTheWilsonBlock4D.density_normalized
+#print axioms Aperanton.AngularCompensationInTheWilsonBlock4D.tilt_identity
+#print axioms Aperanton.AngularCompensationInTheWilsonBlock4D.angular_log_mgf
+#print axioms Aperanton.AngularCompensationInTheWilsonBlock4D.mean_eq
+#print axioms Aperanton.AngularCompensationInTheWilsonBlock4D.angular_covariance
+#print axioms Aperanton.AngularCompensationInTheWilsonBlock4D.angular_compensation
+#print axioms Aperanton.AngularCompensationInTheWilsonBlock4D.wilson_angular_mean
+#print axioms Aperanton.AngularCompensationInTheWilsonBlock4D.wilson_insertion

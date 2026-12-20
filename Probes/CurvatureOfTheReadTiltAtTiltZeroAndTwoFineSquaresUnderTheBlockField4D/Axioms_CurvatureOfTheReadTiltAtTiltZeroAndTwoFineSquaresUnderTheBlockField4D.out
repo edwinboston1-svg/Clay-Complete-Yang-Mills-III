@@ -1,0 +1,58 @@
+'Aperanton.CurvatureOfTheReadTiltAtTiltZeroAndTwoFineSquaresUnderTheBlockField4D.firstUnread' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.CurvatureOfTheReadTiltAtTiltZeroAndTwoFineSquaresUnderTheBlockField4D.secondUnread' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.CurvatureOfTheReadTiltAtTiltZeroAndTwoFineSquaresUnderTheBlockField4D.firstUnread_snd' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.CurvatureOfTheReadTiltAtTiltZeroAndTwoFineSquaresUnderTheBlockField4D.secondUnread_snd' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.CurvatureOfTheReadTiltAtTiltZeroAndTwoFineSquaresUnderTheBlockField4D.firstUnread_fst_of_ne' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.CurvatureOfTheReadTiltAtTiltZeroAndTwoFineSquaresUnderTheBlockField4D.secondUnread_fst_of_ne' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.CurvatureOfTheReadTiltAtTiltZeroAndTwoFineSquaresUnderTheBlockField4D.pathBlockConf_linkMul_firstUnread' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheReadTiltAtTiltZeroAndTwoFineSquaresUnderTheBlockField4D.pathBlockConf_linkMul_secondUnread' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheReadTiltAtTiltZeroAndTwoFineSquaresUnderTheBlockField4D.plaquetteHolonomy4D_linkMul_of_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheReadTiltAtTiltZeroAndTwoFineSquaresUnderTheBlockField4D.exists_unread_link_of_square_off_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheReadTiltAtTiltZeroAndTwoFineSquaresUnderTheBlockField4D.integral_hol_linkMul_firstUnread' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheReadTiltAtTiltZeroAndTwoFineSquaresUnderTheBlockField4D.integral_hol_linkMul_secondUnread' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheReadTiltAtTiltZeroAndTwoFineSquaresUnderTheBlockField4D.integral_hol_mul_hol_mul_comp_pathBlockConf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheReadTiltAtTiltZeroAndTwoFineSquaresUnderTheBlockField4D.integral_plaqSum_mul_plaqSum_mul_comp_pathBlockConf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheReadTiltAtTiltZeroAndTwoFineSquaresUnderTheBlockField4D.tiltVar_readEnergy_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheReadTiltAtTiltZeroAndTwoFineSquaresUnderTheBlockField4D.readCurv_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheReadTiltAtTiltZeroAndTwoFineSquaresUnderTheBlockField4D.sq_mul_defectCurvature_le_of_readCurv_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheReadTiltAtTiltZeroAndTwoFineSquaresUnderTheBlockField4D.sq_mul_defectCurvature_le_of_readCurv_where_cold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheReadTiltAtTiltZeroAndTwoFineSquaresUnderTheBlockField4D.sq_mul_defectCurvature_le_of_readCurv_where_cold_and_rising' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheReadTiltAtTiltZeroAndTwoFineSquaresUnderTheBlockField4D.sq_mul_defectCurvature_le_of_readCurvStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheReadTiltAtTiltZeroAndTwoFineSquaresUnderTheBlockField4D.sq_mul_defectCurvature_le_of_readCurvStepWhereCold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

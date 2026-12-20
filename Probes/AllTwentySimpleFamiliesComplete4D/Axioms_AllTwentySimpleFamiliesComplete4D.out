@@ -1,0 +1,31 @@
+'Aperanton.AllTwentySimpleFamiliesComplete4D.simplyConnectedSpace_sphere' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AllTwentySimpleFamiliesComplete4D.not_simplyConnectedSpace_of_nontrivial_centralCover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AllTwentySimpleFamiliesComplete4D.so3_not_simplyConnectedSpace_and_guard_refusal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AllTwentySimpleFamiliesComplete4D.exceptional_adjoint_not_simplyConnectedSpace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AllTwentySimpleFamiliesComplete4D.sunQuot_simplyConnected_universalCover_and_ymExpect4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AllTwentySimpleFamiliesComplete4D.all20_quotient_not_simplyConnectedSpace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AllTwentySimpleFamiliesComplete4D.su2Prod_not_compactConnectedSimpleLieGroup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AllTwentySimpleFamiliesComplete4D.every_compactSimpleGaugeFamily_realized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AllTwentySimpleFamiliesComplete4D.all20_ymExpect4D_faithful_closedLoop_gauge_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AllTwentySimpleFamiliesComplete4D.simplyConnected_cartanCover_ker_card_and_ymExpect4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,34 @@
+'Aperanton.GibbsMeansAndKantorovichRowsUnderAFixingOfCoordinatesAndTheGaugeAverage.condExp_bitrans' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GibbsMeansAndKantorovichRowsUnderAFixingOfCoordinatesAndTheGaugeAverage.sweep_bitrans' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GibbsMeansAndKantorovichRowsUnderAFixingOfCoordinatesAndTheGaugeAverage.krInterdep_comp_fixOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GibbsMeansAndKantorovichRowsUnderAFixingOfCoordinatesAndTheGaugeAverage.gibbs_eq_gibbs_fixOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GibbsMeansAndKantorovichRowsUnderAFixingOfCoordinatesAndTheGaugeAverage.cov_le_kantorovich_fixOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GibbsMeansAndKantorovichRowsUnderAFixingOfCoordinatesAndTheGaugeAverage.measurable_act' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GibbsMeansAndKantorovichRowsUnderAFixingOfCoordinatesAndTheGaugeAverage.gaugeAvg_act' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GibbsMeansAndKantorovichRowsUnderAFixingOfCoordinatesAndTheGaugeAverage.gaugeAvg_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GibbsMeansAndKantorovichRowsUnderAFixingOfCoordinatesAndTheGaugeAverage.gaugeAvg_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GibbsMeansAndKantorovichRowsUnderAFixingOfCoordinatesAndTheGaugeAverage.integral_mul_gaugeAvg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GibbsMeansAndKantorovichRowsUnderAFixingOfCoordinatesAndTheGaugeAverage.gibbs_mul_gaugeAvg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

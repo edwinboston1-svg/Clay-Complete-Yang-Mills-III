@@ -1,0 +1,37 @@
+'Aperanton.UVMultiscaleCollarAndSymanzikAF4D.greenLaplace4D_derivs_harmonic_and_gluonCurvCov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVMultiscaleCollarAndSymanzikAF4D.freeOrderedCurvSqTwoPoint_eq_twelve_div_pi4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVMultiscaleCollarAndSymanzikAF4D.plaqCubeCellField_rescaled_const_curv_o2_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVMultiscaleCollarAndSymanzikAF4D.cAFCube_first_principles_1loop_and_2loop_derivation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVMultiscaleCollarAndSymanzikAF4D.no_cellIdx_step_o2_approx_of_twoPointRadialAF' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVMultiscaleCollarAndSymanzikAF4D.measurePreserving_cellReflectN' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVMultiscaleCollarAndSymanzikAF4D.integral_cellIdx_mul_eq_midpoint_avg_and_o2_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVMultiscaleCollarAndSymanzikAF4D.o4HaarIsoSchwinger_symanzik_of_midpoint_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVMultiscaleCollarAndSymanzikAF4D.gaussian_multidim_quadSum_centred_subexp_mgf_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVMultiscaleCollarAndSymanzikAF4D.anharmonic_smallCube_quadSum_multipole_mgf_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVMultiscaleCollarAndSymanzikAF4D.faithful_layer2A_of_collar_mgf_midpoint_symanzik_and_af' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVMultiscaleCollarAndSymanzikAF4D.d_ne_four_green_not_harmonic_and_corner_shift_o1_foils' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

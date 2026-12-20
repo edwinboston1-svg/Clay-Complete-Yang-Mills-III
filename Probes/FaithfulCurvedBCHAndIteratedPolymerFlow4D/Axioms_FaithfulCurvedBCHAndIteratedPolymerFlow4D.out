@@ -1,0 +1,46 @@
+'Aperanton.FaithfulCurvedBCHAndIteratedPolymerFlow4D.continuous_faithfulOnto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FaithfulCurvedBCHAndIteratedPolymerFlow4D.bijective_faithfulOnto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FaithfulCurvedBCHAndIteratedPolymerFlow4D.faithfulMatrixPlaq_comp_onto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FaithfulCurvedBCHAndIteratedPolymerFlow4D.continuous_faithfulMatrixPlaq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FaithfulCurvedBCHAndIteratedPolymerFlow4D.faithfulRange_haar_and_swapDefect_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FaithfulCurvedBCHAndIteratedPolymerFlow4D.not_injective_subspaceIrred_of_central_kleinFour' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FaithfulCurvedBCHAndIteratedPolymerFlow4D.rep_expElemFaithful' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FaithfulCurvedBCHAndIteratedPolymerFlow4D.faithfulPlaq_bch_curv_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FaithfulCurvedBCHAndIteratedPolymerFlow4D.faithful_stapledLinkKer_bch_quadratic_wire_weld' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FaithfulCurvedBCHAndIteratedPolymerFlow4D.faithful_peierls_deficit_floor_outside_expBall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FaithfulCurvedBCHAndIteratedPolymerFlow4D.lieSchurSaddle_frobNorm_and_square_completion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FaithfulCurvedBCHAndIteratedPolymerFlow4D.linStapledAvg_mem_lieAlg_fcbm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FaithfulCurvedBCHAndIteratedPolymerFlow4D.multiplicative_saddle_action_cubic_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FaithfulCurvedBCHAndIteratedPolymerFlow4D.iterated_reblock_banach_le_two_sup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FaithfulCurvedBCHAndIteratedPolymerFlow4D.faithful_multiscale_polymer_and_l1_flow_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

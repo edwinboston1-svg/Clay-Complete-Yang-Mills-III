@@ -1,0 +1,15 @@
+import Aperanton.FullEnergySpectrum4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.FullEnergySpectrum4D.pair_characteristic
+#print axioms Aperanton.FullEnergySpectrum4D.energy_of_fourier_support
+#print axioms Aperanton.FullEnergySpectrum4D.energyLaw_spec
+#print axioms Aperanton.FullEnergySpectrum4D.energy_support_all
+#print axioms Aperanton.FullEnergySpectrum4D.energy_support_perp
+#print axioms Aperanton.FullEnergySpectrum4D.energyLaw_unique
+#print axioms Aperanton.FullEnergySpectrum4D.energy_vacuum
+#print axioms Aperanton.FullEnergySpectrum4D.vacuum_in_energySpectrum
+#print axioms Aperanton.FullEnergySpectrum4D.energySpectrum_bound
+#print axioms Aperanton.FullEnergySpectrum4D.bounded_excitation
+#print axioms Aperanton.FullEnergySpectrum4D.finite_positive_mass

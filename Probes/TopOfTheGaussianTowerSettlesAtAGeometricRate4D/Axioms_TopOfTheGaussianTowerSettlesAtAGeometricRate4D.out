@@ -1,0 +1,49 @@
+'Aperanton.TopOfTheGaussianTowerSettlesAtAGeometricRate4D.topC_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TopOfTheGaussianTowerSettlesAtAGeometricRate4D.topC_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TopOfTheGaussianTowerSettlesAtAGeometricRate4D.topCd_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TopOfTheGaussianTowerSettlesAtAGeometricRate4D.topCd_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TopOfTheGaussianTowerSettlesAtAGeometricRate4D.push_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TopOfTheGaussianTowerSettlesAtAGeometricRate4D.push_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TopOfTheGaussianTowerSettlesAtAGeometricRate4D.push_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TopOfTheGaussianTowerSettlesAtAGeometricRate4D.descend_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TopOfTheGaussianTowerSettlesAtAGeometricRate4D.inv_descend' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TopOfTheGaussianTowerSettlesAtAGeometricRate4D.inv_descend_succ_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TopOfTheGaussianTowerSettlesAtAGeometricRate4D.reForm_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TopOfTheGaussianTowerSettlesAtAGeometricRate4D.reForm_conj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TopOfTheGaussianTowerSettlesAtAGeometricRate4D.map_c0_topCd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TopOfTheGaussianTowerSettlesAtAGeometricRate4D.nsq_topC' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TopOfTheGaussianTowerSettlesAtAGeometricRate4D.reForm_inv_top_succ_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TopOfTheGaussianTowerSettlesAtAGeometricRate4D.tendsto_reForm_inv_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

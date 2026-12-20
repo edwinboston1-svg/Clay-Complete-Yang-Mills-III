@@ -1,0 +1,157 @@
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.exp_twentieth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.exp_grid20' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.xterm_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.cellA' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.cellB' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.shc_h5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.shc_h8' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.shc_h9' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.shc_h10' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.shc_h11' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.shc_h12' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.shc_h13' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.shc_h14' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.shc_h15' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.shc_h16' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.shc_h17' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.shc_h18' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.shc_h19' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.shc_h20' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.shc_h21' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.shc_h22' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.shc_h23' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.shc_h24' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.shc_h25' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.shc_h26' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.shc_h27' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.shc_h28' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.shc_h29' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.shc_h30' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.shc_h31' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.shc_h32' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.shc_h33' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.shc_h34' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.shc_h35' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.shc_h36' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.shc_h38' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.shc_h40' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.shc_h42' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.shc_h44' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.shc_h46' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.shc_h48' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.shc_h50' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.shc_h52' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.shc_h54' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.shc_h56' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.shc_h58' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.shc_h60' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.shc_h62' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.shc_h64' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.shc_h66' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.shc_h68' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D.shc_h70' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

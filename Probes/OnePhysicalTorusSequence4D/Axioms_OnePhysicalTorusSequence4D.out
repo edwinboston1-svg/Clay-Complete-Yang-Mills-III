@@ -1,0 +1,9 @@
+'Aperanton.OnePhysicalTorusSequence4D.diagonal_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OnePhysicalTorusSequence4D.complete_on_one_torus_sequence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OnePhysicalTorusSequence4D.mixed_of_one_free_tower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OnePhysicalTorusSequence4D.complete_on_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

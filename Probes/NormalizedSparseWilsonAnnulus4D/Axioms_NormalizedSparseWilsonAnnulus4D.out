@@ -1,0 +1,17 @@
+'Aperanton.NormalizedSparseWilsonAnnulus4D.measurable_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NormalizedSparseWilsonAnnulus4D.ball_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NormalizedSparseWilsonAnnulus4D.measurable_ball_tower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedSparseWilsonAnnulus4D.restricted_ball_estimate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedSparseWilsonAnnulus4D.restricted_mean_estimate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedSparseWilsonAnnulus4D.measurable_retained' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedSparseWilsonAnnulus4D.retained_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NormalizedSparseWilsonAnnulus4D.annulus_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

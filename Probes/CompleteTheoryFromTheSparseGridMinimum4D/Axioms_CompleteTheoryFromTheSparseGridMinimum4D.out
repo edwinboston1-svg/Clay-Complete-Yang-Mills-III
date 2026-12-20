@@ -1,0 +1,16 @@
+'Aperanton.CompleteTheoryFromTheSparseGridMinimum4D.complete_of_cold_schedule' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompleteTheoryFromTheSparseGridMinimum4D.complete_of_signed_windows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompleteTheoryFromTheSparseGridMinimum4D.complete_of_sparse_grid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompleteTheoryFromTheSparseGridMinimum4D.least_positive_energy_of_sparse_grid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompleteTheoryFromTheSparseGridMinimum4D.least_positive_energy_of_cold_schedule' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

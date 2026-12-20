@@ -1,0 +1,43 @@
+'Aperanton.QuarterOfTheSlopeOnTheSquaresOfTheCoarsePlanesAndTheMoveOfTheSettingOntoThem4D.ymExpect4D_hol_site_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuarterOfTheSlopeOnTheSquaresOfTheCoarsePlanesAndTheMoveOfTheSettingOntoThem4D.continuous_coarsePlaneSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuarterOfTheSlopeOnTheSquaresOfTheCoarsePlanesAndTheMoveOfTheSettingOntoThem4D.ymExpect4D_coarsePlaneSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuarterOfTheSlopeOnTheSquaresOfTheCoarsePlanesAndTheMoveOfTheSettingOntoThem4D.continuous_moveEnergy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuarterOfTheSlopeOnTheSquaresOfTheCoarsePlanesAndTheMoveOfTheSettingOntoThem4D.ymExpect4D_moveEnergy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuarterOfTheSlopeOnTheSquaresOfTheCoarsePlanesAndTheMoveOfTheSettingOntoThem4D.hasDerivAt_envDefect_wilson_coarsePlaneSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuarterOfTheSlopeOnTheSquaresOfTheCoarsePlanesAndTheMoveOfTheSettingOntoThem4D.hasDerivAt_moveDefect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuarterOfTheSlopeOnTheSquaresOfTheCoarsePlanesAndTheMoveOfTheSettingOntoThem4D.hasDerivAt_moveShift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuarterOfTheSlopeOnTheSquaresOfTheCoarsePlanesAndTheMoveOfTheSettingOntoThem4D.moveShift_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuarterOfTheSlopeOnTheSquaresOfTheCoarsePlanesAndTheMoveOfTheSettingOntoThem4D.moveDefect_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuarterOfTheSlopeOnTheSquaresOfTheCoarsePlanesAndTheMoveOfTheSettingOntoThem4D.moveDefect_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuarterOfTheSlopeOnTheSquaresOfTheCoarsePlanesAndTheMoveOfTheSettingOntoThem4D.swapDefect4D_convLog_le_of_moveCurv_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuarterOfTheSlopeOnTheSquaresOfTheCoarsePlanesAndTheMoveOfTheSettingOntoThem4D.swapDefect4D_le_convLog_of_le_moveCurv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuarterOfTheSlopeOnTheSquaresOfTheCoarsePlanesAndTheMoveOfTheSettingOntoThem4D.abs_swapDefect4D_sub_convLog_le_of_abs_moveCurv_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

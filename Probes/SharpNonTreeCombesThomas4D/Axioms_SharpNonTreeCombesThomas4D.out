@@ -1,0 +1,48 @@
+'Aperanton.SharpNonTreeCombesThomas4D.symm_matrix_inv_exp_decay_arcosh' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SharpNonTreeCombesThomas4D.symm_natDist_range_one_inv_exp_decay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SharpNonTreeCombesThomas4D.parity_reaches_demkoMossSmithRate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SharpNonTreeCombesThomas4D.legacy_nonTreeHessMat_parity_decay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SharpNonTreeCombesThomas4D.plaqCurl_sum_sq_le_24' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SharpNonTreeCombesThomas4D.stapledAvg_sum_sq_le_25_nonTree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SharpNonTreeCombesThomas4D.quadFormMat_nonTreeHessMat_le_sharpUpper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SharpNonTreeCombesThomas4D.exists_mode_quadFormMat_ge_twelve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SharpNonTreeCombesThomas4D.intraNonTree_sum_sq_le_twelve_intraPlaq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SharpNonTreeCombesThomas4D.sharpNonTree_plaq_stapled_sum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SharpNonTreeCombesThomas4D.quadFormMat_nonTreeHessMat_ge_sharpCoercivity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SharpNonTreeCombesThomas4D.toronCellMode_quadFormMat_eq_div_eight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SharpNonTreeCombesThomas4D.sharpNonTreeCTRate_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SharpNonTreeCombesThomas4D.sharpNonTreeCTRate_aBlockUV_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SharpNonTreeCombesThomas4D.nonTreeHessMat_inv_sharp_decay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SharpNonTreeCombesThomas4D.scaled_nonTreeHessMat_inv_sharp_decay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SharpNonTreeCombesThomas4D.sharpSchurCoarseMat_offDiag_exp_decay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

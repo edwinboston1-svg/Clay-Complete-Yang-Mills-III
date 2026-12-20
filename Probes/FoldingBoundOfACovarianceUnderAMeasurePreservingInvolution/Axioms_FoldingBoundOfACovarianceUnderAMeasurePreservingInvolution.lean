@@ -1,0 +1,6 @@
+import Aperanton.FoldingBoundOfACovarianceUnderAMeasurePreservingInvolution
+
+set_option autoImplicit false
+
+#print axioms Aperanton.FoldingBoundOfACovarianceUnderAMeasurePreservingInvolution.kernel_nonneg
+#print axioms Aperanton.FoldingBoundOfACovarianceUnderAMeasurePreservingInvolution.fold_cov_le

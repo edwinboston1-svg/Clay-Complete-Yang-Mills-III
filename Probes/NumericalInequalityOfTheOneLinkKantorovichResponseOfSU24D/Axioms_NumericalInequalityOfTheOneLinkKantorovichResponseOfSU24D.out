@@ -1,0 +1,157 @@
+'Aperanton.NumericalInequalityOfTheOneLinkKantorovichResponseOfSU24D.exp_tenth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkKantorovichResponseOfSU24D.exp_grid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkKantorovichResponseOfSU24D.shc_le_of_exp_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkKantorovichResponseOfSU24D.cell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkKantorovichResponseOfSU24D.shc_g4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkKantorovichResponseOfSU24D.shc_g5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkKantorovichResponseOfSU24D.shc_g6' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkKantorovichResponseOfSU24D.shc_g7' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkKantorovichResponseOfSU24D.shc_g8' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkKantorovichResponseOfSU24D.shc_g9' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkKantorovichResponseOfSU24D.shc_g10' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkKantorovichResponseOfSU24D.shc_g11' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkKantorovichResponseOfSU24D.shc_g12' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkKantorovichResponseOfSU24D.shc_g13' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkKantorovichResponseOfSU24D.shc_g14' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkKantorovichResponseOfSU24D.shc_g15' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkKantorovichResponseOfSU24D.shc_g16' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkKantorovichResponseOfSU24D.shc_g18' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkKantorovichResponseOfSU24D.shc_g20' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkKantorovichResponseOfSU24D.shc_g22' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkKantorovichResponseOfSU24D.shc_g24' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkKantorovichResponseOfSU24D.shc_g26' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkKantorovichResponseOfSU24D.shc_g30' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkKantorovichResponseOfSU24D.shc_g32' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkKantorovichResponseOfSU24D.cell_0_0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkKantorovichResponseOfSU24D.cell_0_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkKantorovichResponseOfSU24D.strip_0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkKantorovichResponseOfSU24D.cell_1_0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkKantorovichResponseOfSU24D.cell_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkKantorovichResponseOfSU24D.cell_1_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkKantorovichResponseOfSU24D.strip_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkKantorovichResponseOfSU24D.cell_2_0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkKantorovichResponseOfSU24D.cell_2_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkKantorovichResponseOfSU24D.cell_2_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkKantorovichResponseOfSU24D.cell_2_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkKantorovichResponseOfSU24D.strip_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkKantorovichResponseOfSU24D.cell_3_0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkKantorovichResponseOfSU24D.cell_3_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkKantorovichResponseOfSU24D.cell_3_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkKantorovichResponseOfSU24D.cell_3_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkKantorovichResponseOfSU24D.cell_3_4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkKantorovichResponseOfSU24D.strip_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkKantorovichResponseOfSU24D.cell_4_0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkKantorovichResponseOfSU24D.cell_4_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkKantorovichResponseOfSU24D.cell_4_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkKantorovichResponseOfSU24D.cell_4_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkKantorovichResponseOfSU24D.cell_4_4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkKantorovichResponseOfSU24D.cell_4_5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkKantorovichResponseOfSU24D.cell_4_6' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkKantorovichResponseOfSU24D.cell_4_7' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkKantorovichResponseOfSU24D.strip_4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkKantorovichResponseOfSU24D.num_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

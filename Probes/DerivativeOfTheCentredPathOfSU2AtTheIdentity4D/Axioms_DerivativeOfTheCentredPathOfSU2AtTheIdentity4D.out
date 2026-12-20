@@ -1,0 +1,94 @@
+'Aperanton.DerivativeOfTheCentredPathOfSU2AtTheIdentity4D.dev_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DerivativeOfTheCentredPathOfSU2AtTheIdentity4D.lin_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DerivativeOfTheCentredPathOfSU2AtTheIdentity4D.dev_star' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DerivativeOfTheCentredPathOfSU2AtTheIdentity4D.dev_add_star_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DerivativeOfTheCentredPathOfSU2AtTheIdentity4D.lin_star_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DerivativeOfTheCentredPathOfSU2AtTheIdentity4D.real_smul_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DerivativeOfTheCentredPathOfSU2AtTheIdentity4D.rho_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DerivativeOfTheCentredPathOfSU2AtTheIdentity4D.condStepHol_dev' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DerivativeOfTheCentredPathOfSU2AtTheIdentity4D.four_group_lin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DerivativeOfTheCentredPathOfSU2AtTheIdentity4D.fwdTransPath_lin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DerivativeOfTheCentredPathOfSU2AtTheIdentity4D.staple_group_lin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DerivativeOfTheCentredPathOfSU2AtTheIdentity4D.stapledPathHolonomy_lin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DerivativeOfTheCentredPathOfSU2AtTheIdentity4D.pathAvg_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DerivativeOfTheCentredPathOfSU2AtTheIdentity4D.pathAvg_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DerivativeOfTheCentredPathOfSU2AtTheIdentity4D.pathAvg_conjTranspose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DerivativeOfTheCentredPathOfSU2AtTheIdentity4D.pathAvg_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DerivativeOfTheCentredPathOfSU2AtTheIdentity4D.frobNorm_pathAvg_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DerivativeOfTheCentredPathOfSU2AtTheIdentity4D.card_ends' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DerivativeOfTheCentredPathOfSU2AtTheIdentity4D.card_face_ends' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DerivativeOfTheCentredPathOfSU2AtTheIdentity4D.cellMean_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DerivativeOfTheCentredPathOfSU2AtTheIdentity4D.cellMean_lin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DerivativeOfTheCentredPathOfSU2AtTheIdentity4D.cellSkew_lin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DerivativeOfTheCentredPathOfSU2AtTheIdentity4D.frobInner_self_eq_fsq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DerivativeOfTheCentredPathOfSU2AtTheIdentity4D.blockCentre_lin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DerivativeOfTheCentredPathOfSU2AtTheIdentity4D.centre_group_lin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DerivativeOfTheCentredPathOfSU2AtTheIdentity4D.centredPath_lin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DerivativeOfTheCentredPathOfSU2AtTheIdentity4D.linStapledAvg_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DerivativeOfTheCentredPathOfSU2AtTheIdentity4D.centredPathMean_lin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DerivativeOfTheCentredPathOfSU2AtTheIdentity4D.centredLin_eq_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DerivativeOfTheCentredPathOfSU2AtTheIdentity4D.stapledLinkAct_centred' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DerivativeOfTheCentredPathOfSU2AtTheIdentity4D.stapledLinkAct_centredField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

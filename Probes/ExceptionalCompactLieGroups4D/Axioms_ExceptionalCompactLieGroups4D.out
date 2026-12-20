@@ -1,0 +1,68 @@
+'Aperanton.ExceptionalCompactLieGroups4D.g2CompactGroup_center_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExceptionalCompactLieGroups4D.simpleLieDim_g2Fund_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExceptionalCompactLieGroups4D.simpleLieDim_g2_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExceptionalCompactLieGroups4D.g2_plaquette_largeField_evenBox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExceptionalCompactLieGroups4D.f4CompactGroup_center_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExceptionalCompactLieGroups4D.simpleLieDim_f4Fund_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExceptionalCompactLieGroups4D.simpleLieDim_f4_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExceptionalCompactLieGroups4D.f4_plaquette_largeField_evenBox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExceptionalCompactLieGroups4D.e6ScCompactGroup_center_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExceptionalCompactLieGroups4D.simpleLieDim_e6Sc_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExceptionalCompactLieGroups4D.e6Sc_plaquette_largeField_evenBox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExceptionalCompactLieGroups4D.simpleLieDim_e6Ad_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExceptionalCompactLieGroups4D.e6Ad_plaquette_largeField_evenBox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExceptionalCompactLieGroups4D.e6Cover_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExceptionalCompactLieGroups4D.e6Cover_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExceptionalCompactLieGroups4D.e6Cover_ker_le_center' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExceptionalCompactLieGroups4D.e6Cover_ker_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExceptionalCompactLieGroups4D.e6Cover_probHaar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExceptionalCompactLieGroups4D.e7ScCompactGroup_center_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExceptionalCompactLieGroups4D.simpleLieDim_e7Sc_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExceptionalCompactLieGroups4D.e7Sc_plaquette_largeField_evenBox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExceptionalCompactLieGroups4D.simpleLieDim_e7Ad_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExceptionalCompactLieGroups4D.e7Ad_plaquette_largeField_evenBox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExceptionalCompactLieGroups4D.e7Cover_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExceptionalCompactLieGroups4D.e7Cover_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExceptionalCompactLieGroups4D.e7Cover_ker_le_center' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExceptionalCompactLieGroups4D.e7Cover_ker_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExceptionalCompactLieGroups4D.e7Cover_probHaar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExceptionalCompactLieGroups4D.exceptional7_central_cover_and_plaquette_largeField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

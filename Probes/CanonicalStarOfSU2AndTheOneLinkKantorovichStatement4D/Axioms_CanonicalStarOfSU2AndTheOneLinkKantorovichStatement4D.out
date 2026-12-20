@@ -1,0 +1,52 @@
+'Aperanton.CanonicalStarOfSU2AndTheOneLinkKantorovichStatement4D.krBounded_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CanonicalStarOfSU2AndTheOneLinkKantorovichStatement4D.sqrt_qn_smul_rho' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CanonicalStarOfSU2AndTheOneLinkKantorovichStatement4D.sqrt_qn_smul_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CanonicalStarOfSU2AndTheOneLinkKantorovichStatement4D.integral_pi_option' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CanonicalStarOfSU2AndTheOneLinkKantorovichStatement4D.starE_leaf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CanonicalStarOfSU2AndTheOneLinkKantorovichStatement4D.starE_centre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CanonicalStarOfSU2AndTheOneLinkKantorovichStatement4D.cond_starW_some' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CanonicalStarOfSU2AndTheOneLinkKantorovichStatement4D.cond_starW_none' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CanonicalStarOfSU2AndTheOneLinkKantorovichStatement4D.starW_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CanonicalStarOfSU2AndTheOneLinkKantorovichStatement4D.centre_tilt_update' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CanonicalStarOfSU2AndTheOneLinkKantorovichStatement4D.sqrt_qn_centre_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CanonicalStarOfSU2AndTheOneLinkKantorovichStatement4D.sqrt_qn_leaf_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CanonicalStarOfSU2AndTheOneLinkKantorovichStatement4D.star_krInterdep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CanonicalStarOfSU2AndTheOneLinkKantorovichStatement4D.star_krDiscrep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CanonicalStarOfSU2AndTheOneLinkKantorovichStatement4D.starW_cases' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CanonicalStarOfSU2AndTheOneLinkKantorovichStatement4D.gibbs_star_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CanonicalStarOfSU2AndTheOneLinkKantorovichStatement4D.canonical_star_kr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

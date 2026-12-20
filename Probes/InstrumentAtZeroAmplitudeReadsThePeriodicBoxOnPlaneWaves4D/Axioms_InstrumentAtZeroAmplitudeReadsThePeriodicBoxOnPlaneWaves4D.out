@@ -1,0 +1,242 @@
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.sum_walkRead_nil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.sum_walkRead_cons_fwd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.sum_walkRead_cons_bwd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.sum_walkRead_append' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.sum_walkRead_proj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.shift_prevSite' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.prevSite_shift' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.boxWalk_nil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.boxWalk_fwd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.boxWalk_bwd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.boxWalk_append' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.boxEnd_nil' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.boxEnd_fwd' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.boxEnd_bwd' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.boxEnd_append' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.boxWalk_out' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.boxEnd_out' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.boxWalk_back' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.boxWalk_stapled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.linCondStep_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.linFwdTrans_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.linStapledPath_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.dblCoord_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.transEnd_dbl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.transEnd_dbl_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.linStapledPath_eq_boxWalk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.centredReading_apply_boxRead' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.sum_normSq_boxRead_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.val_add_one' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.chainPos_shift' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.sign_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.pow_val_add_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.planePhase_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.chainPos_back' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.fac0_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.planePhase_back' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.boxWalk_plane' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.map_walkRead' depends on axioms: [propext]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.sum_walkRead_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.adjFac_c0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.pathRead_c0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.outRead_c0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.sum_centredP_c0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.sum_zmod_val' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.sum_zmod_mod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.sum_chainPos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.sum_sq_orth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.sum_normSq_orth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.had_orth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.had_orth_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.shift_bij' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.chainPos_iter' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.planePhase_iter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.bitShift_bij' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.chainPos_bitShift' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.planePhase_bitShift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.normSq_planePhase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.phE_alias' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.phE_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.normSq_of_conj_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.normSq_aliasUnit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.aliasWave_bitShift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.normSq_aliasWave' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.aliasComb_bitShift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.sum_eps_normSq_aliasComb' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.sum_normSq_aliasComb' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.sum_normSq_planeField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.sum3_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.dbl_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.boxWalk_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.boxWalk_plane_chainSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.val_dbl' depends on axioms: [propext, Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.chainPos_dbl' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.chainPos_dbl_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.planeEnd_c0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.sum_centredP_c0_alias' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.neg_one_pow_even' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.aliasWave_dbl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.aliasWave_dbl_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.boxWalk_planeField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.boxRead_planeField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.sum_normSq_boxRead_planeField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.sum_normSq_centredP_c0_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.planeField_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.flatFeynmanForm_planeField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D.floor_centredP_c0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

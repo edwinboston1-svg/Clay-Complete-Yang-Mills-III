@@ -1,0 +1,13 @@
+import Aperanton.WilsonStapleRadialResponse4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.WilsonStapleRadialResponse4D.cont_residual
+#print axioms Aperanton.WilsonStapleRadialResponse4D.residual_range
+#print axioms Aperanton.WilsonStapleRadialResponse4D.residual_asymptotic
+#print axioms Aperanton.WilsonStapleRadialResponse4D.residual_uniform
+#print axioms Aperanton.WilsonStapleRadialResponse4D.loss_sq_cell
+#print axioms Aperanton.WilsonStapleRadialResponse4D.kernel_response
+#print axioms Aperanton.WilsonStapleRadialResponse4D.mean_residual_bound
+#print axioms Aperanton.WilsonStapleRadialResponse4D.radial_identity
+#print axioms Aperanton.WilsonStapleRadialResponse4D.wilson_radial_response

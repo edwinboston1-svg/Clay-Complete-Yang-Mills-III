@@ -1,0 +1,5 @@
+import Aperanton.OneLinkCovarianceBoundOfSU2WithTheClassWeightsComparedByTheirVariance4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.OneLinkCovarianceBoundOfSU2WithTheClassWeightsComparedByTheirVariance4D.frame_bound_var

@@ -1,0 +1,28 @@
+'Aperanton.HaarMomentOfTheArcExcessOverTheChordOnSU2IsOneOverTwentyPi4D.continuous_fhat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HaarMomentOfTheArcExcessOverTheChordOnSU2IsOneOverTwentyPi4D.fhat_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HaarMomentOfTheArcExcessOverTheChordOnSU2IsOneOverTwentyPi4D.abs_fhat_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HaarMomentOfTheArcExcessOverTheChordOnSU2IsOneOverTwentyPi4D.fhat_comon' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HaarMomentOfTheArcExcessOverTheChordOnSU2IsOneOverTwentyPi4D.int_half1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HaarMomentOfTheArcExcessOverTheChordOnSU2IsOneOverTwentyPi4D.int_half2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HaarMomentOfTheArcExcessOverTheChordOnSU2IsOneOverTwentyPi4D.int_weyl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HaarMomentOfTheArcExcessOverTheChordOnSU2IsOneOverTwentyPi4D.haar_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HaarMomentOfTheArcExcessOverTheChordOnSU2IsOneOverTwentyPi4D.integral_sc_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

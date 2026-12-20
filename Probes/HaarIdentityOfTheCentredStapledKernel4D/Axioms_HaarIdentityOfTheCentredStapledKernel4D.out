@@ -1,0 +1,13 @@
+'Aperanton.HaarIdentityOfTheCentredStapledKernel4D.integral_gaugeTransform4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HaarIdentityOfTheCentredStapledKernel4D.integral_centred_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HaarIdentityOfTheCentredStapledKernel4D.integral_centred_stapledBlockKer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HaarIdentityOfTheCentredStapledKernel4D.integral_centred_stapledBlockKer_su2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

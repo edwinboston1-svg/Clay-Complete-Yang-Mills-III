@@ -1,0 +1,94 @@
+'Aperanton.CentredBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.avgC_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.sum_avgC_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.avgC_add_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.avgC_c0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.outHalfP_mul_outHalfM' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.outHalfP_c0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.outHalfM_c0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.sum_outRead_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.cenP_c0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.cenM_c0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.cenI_c0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.den_c0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.denc_c0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.den_mul_recip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.denc_mul_recip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.cenTurn_mul_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.sum_cenRow_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.recip_c0_of_c0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.cenWeight_c0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.cenTurn_c0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.cenTurnInv_c0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.centredP_mul_grad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.centredStep_c0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.outEnd_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.half_add_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.gaugePar_charged' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.charged_weights' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.gaugePar_neutral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.neutral_weights' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.sum_logDetJet2_vecOp_centredBlock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.posRe_coarse_vecOp_centredBlock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

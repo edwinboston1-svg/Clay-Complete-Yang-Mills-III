@@ -1,0 +1,165 @@
+'Aperanton.StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.walkEnd_fst' does not depend on any axioms
+'Aperanton.StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.walkPos_append' does not depend on any axioms
+'Aperanton.StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.walkEnd_append' does not depend on any axioms
+'Aperanton.StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.walkEnd_mul_fac' depends on axioms: [propext]
+'Aperanton.StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.walkEnd_one' does not depend on any axioms
+'Aperanton.StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.walkEnd_const' depends on axioms: [propext]
+'Aperanton.StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.sum_single_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.sum_walkRead_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.nxt0_prv0' depends on axioms: [propext, Quot.sound]
+'Aperanton.StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.prv0_nxt0' depends on axioms: [propext, Quot.sound]
+'Aperanton.StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.inx_ipv' depends on axioms: [propext, Quot.sound]
+'Aperanton.StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.ipv_inx' depends on axioms: [propext, Quot.sound]
+'Aperanton.StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.bd_mul_bd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.jexp_c0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.jexp_true_c1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.jexp_false_c1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.jexp_c2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.jexp_false_mul_true' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.jexp_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.hlf_false_mul_true' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.hlf_true_mul_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.hlfFac_c0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.sgnFac_mul_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.cstFac_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.adjFac_inv_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.adjFac_one_charged' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.adjFac_one_neutral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.adjFac_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.adjFac_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.adjFac_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.walkEnd_sgn_fwd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.walkEnd_sgn_bwd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.cond_iff' depends on axioms: [propext, Quot.sound]
+'Aperanton.StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.walkEnd_sgn_out' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.walkEnd_sgn_back' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.walkEnd_sgn_stapled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.walkEnd_const_stapled' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.wires_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.avg_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.avg_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.avg_add_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.sum_avg_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.avg_c0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.conj_phE_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.pathHalfP_mul_pathHalfM' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.walkEnd_c0_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.halfMeanP_mul_recip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.halfMeanM_mul_recip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.walkPos_stapled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.pathEnd_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.sum_pathRead_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.avg_pathRead_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.stapledP_mul_grad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.walkRead_two' depends on axioms: [propext, Quot.sound]
+'Aperanton.StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.pathRead_wire0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.pathHalfP_c0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.pathHalfM_c0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.halfMeanP_c0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.halfMeanM_c0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.pathWeight_c0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.coarseStep_c0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.sum_logDetJet2_vecOp_stapledBlock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D.posRe_coarse_vecOp_stapledBlock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

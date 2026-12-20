@@ -1,0 +1,42 @@
+'Aperanton.IntraBlockHessianDecay4D.cellInfDist_pseudometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.IntraBlockHessianDecay4D.nonTreeCTRate_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.IntraBlockHessianDecay4D.nonTreeHessMat_range_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.IntraBlockHessianDecay4D.nonTreeHessMat_offDiag_row_col_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntraBlockHessianDecay4D.nonTreeHessMat_inv_exp_decay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntraBlockHessianDecay4D.exists_toron_zero_mode_at_a_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntraBlockHessianDecay4D.su2_and_e8_nonTreeHess_landmarks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntraBlockHessianDecay4D.concrete_nonTree_smallField_and_peierls_swapDefect_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntraBlockHessianDecay4D.stapledStepBound_of_concrete_nonTreeHess_decomp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntraBlockHessianDecay4D.gaussian_multidim_mgf_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.IntraBlockHessianDecay4D.gaussian_multidim_smallCube_ratio_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntraBlockHessianDecay4D.gaussian_multidim_two_point_eq_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntraBlockHessianDecay4D.concrete_nonTree_bochner_two_point_exp_decay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntraBlockHessianDecay4D.brascampLieb_centered_interval_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntraBlockHessianDecay4D.brascampLieb_interval_var_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntraBlockHessianDecay4D.holley_stroock_var_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.IntraBlockHessianDecay4D.anharmonic_interval_brascampLieb_var_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

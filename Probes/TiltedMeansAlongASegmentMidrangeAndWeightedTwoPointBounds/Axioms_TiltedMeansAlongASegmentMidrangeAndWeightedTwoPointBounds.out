@@ -1,0 +1,82 @@
+'Aperanton.TiltedMeansAlongASegmentMidrangeAndWeightedTwoPointBounds.integrable_of_bdd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltedMeansAlongASegmentMidrangeAndWeightedTwoPointBounds.tilt_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltedMeansAlongASegmentMidrangeAndWeightedTwoPointBounds.tilt_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltedMeansAlongASegmentMidrangeAndWeightedTwoPointBounds.integrable_tilt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltedMeansAlongASegmentMidrangeAndWeightedTwoPointBounds.integrable_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltedMeansAlongASegmentMidrangeAndWeightedTwoPointBounds.weight_integral_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltedMeansAlongASegmentMidrangeAndWeightedTwoPointBounds.hasDerivAt_integral_tilt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltedMeansAlongASegmentMidrangeAndWeightedTwoPointBounds.tilt_mean_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltedMeansAlongASegmentMidrangeAndWeightedTwoPointBounds.exists_midrange' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltedMeansAlongASegmentMidrangeAndWeightedTwoPointBounds.BM.integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltedMeansAlongASegmentMidrangeAndWeightedTwoPointBounds.BM.const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltedMeansAlongASegmentMidrangeAndWeightedTwoPointBounds.BM.add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltedMeansAlongASegmentMidrangeAndWeightedTwoPointBounds.BM.sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltedMeansAlongASegmentMidrangeAndWeightedTwoPointBounds.BM.mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltedMeansAlongASegmentMidrangeAndWeightedTwoPointBounds.BM.neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltedMeansAlongASegmentMidrangeAndWeightedTwoPointBounds.BM.const_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltedMeansAlongASegmentMidrangeAndWeightedTwoPointBounds.BM.abs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltedMeansAlongASegmentMidrangeAndWeightedTwoPointBounds.BM.exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltedMeansAlongASegmentMidrangeAndWeightedTwoPointBounds.BM.comp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltedMeansAlongASegmentMidrangeAndWeightedTwoPointBounds.BM.ite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltedMeansAlongASegmentMidrangeAndWeightedTwoPointBounds.integral_lin4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltedMeansAlongASegmentMidrangeAndWeightedTwoPointBounds.avg_le_of_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltedMeansAlongASegmentMidrangeAndWeightedTwoPointBounds.cov_le_of_midrange' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltedMeansAlongASegmentMidrangeAndWeightedTwoPointBounds.tilt_change_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltedMeansAlongASegmentMidrangeAndWeightedTwoPointBounds.integral_lin8' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltedMeansAlongASegmentMidrangeAndWeightedTwoPointBounds.weighted_two_point_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltedMeansAlongASegmentMidrangeAndWeightedTwoPointBounds.weight_transfer_two_point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

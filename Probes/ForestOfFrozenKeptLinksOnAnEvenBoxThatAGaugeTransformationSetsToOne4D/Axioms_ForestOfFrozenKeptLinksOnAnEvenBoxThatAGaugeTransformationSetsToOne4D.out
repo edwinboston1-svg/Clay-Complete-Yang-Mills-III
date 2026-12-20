@@ -1,0 +1,18 @@
+'Aperanton.ForestOfFrozenKeptLinksOnAnEvenBoxThatAGaugeTransformationSetsToOne4D.frozenW_kept' depends on axioms: [propext]
+'Aperanton.ForestOfFrozenKeptLinksOnAnEvenBoxThatAGaugeTransformationSetsToOne4D.depthW_parent' depends on axioms: [propext]
+'Aperanton.ForestOfFrozenKeptLinksOnAnEvenBoxThatAGaugeTransformationSetsToOne4D.flip_twice' depends on axioms: [propext]
+'Aperanton.ForestOfFrozenKeptLinksOnAnEvenBoxThatAGaugeTransformationSetsToOne4D.shiftSite4D_inj' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ForestOfFrozenKeptLinksOnAnEvenBoxThatAGaugeTransformationSetsToOne4D.ownSite_tab' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ForestOfFrozenKeptLinksOnAnEvenBoxThatAGaugeTransformationSetsToOne4D.ends_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ForestOfFrozenKeptLinksOnAnEvenBoxThatAGaugeTransformationSetsToOne4D.ownSite_inj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ForestOfFrozenKeptLinksOnAnEvenBoxThatAGaugeTransformationSetsToOne4D.fixable_frozenSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

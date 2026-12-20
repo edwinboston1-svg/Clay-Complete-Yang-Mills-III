@@ -1,0 +1,22 @@
+'Aperanton.TableOfCellsOfTheOneLinkResponseOfSU2ByTheVarianceOfTheClassWeightsThirdPart4D.strip_18' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TableOfCellsOfTheOneLinkResponseOfSU2ByTheVarianceOfTheClassWeightsThirdPart4D.strip_19' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TableOfCellsOfTheOneLinkResponseOfSU2ByTheVarianceOfTheClassWeightsThirdPart4D.strip_20' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TableOfCellsOfTheOneLinkResponseOfSU2ByTheVarianceOfTheClassWeightsThirdPart4D.strip_21' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TableOfCellsOfTheOneLinkResponseOfSU2ByTheVarianceOfTheClassWeightsThirdPart4D.strip_22' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TableOfCellsOfTheOneLinkResponseOfSU2ByTheVarianceOfTheClassWeightsThirdPart4D.strip_23' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TableOfCellsOfTheOneLinkResponseOfSU2ByTheVarianceOfTheClassWeightsThirdPart4D.strip_24' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

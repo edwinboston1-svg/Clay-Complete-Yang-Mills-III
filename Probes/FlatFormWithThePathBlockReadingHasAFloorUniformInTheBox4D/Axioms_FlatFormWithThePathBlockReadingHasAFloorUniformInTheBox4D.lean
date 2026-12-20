@@ -1,0 +1,7 @@
+import Aperanton.FlatFormWithThePathBlockReadingHasAFloorUniformInTheBox4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.FlatFormWithThePathBlockReadingHasAFloorUniformInTheBox4D.cube_pathReading_real
+#print axioms Aperanton.FlatFormWithThePathBlockReadingHasAFloorUniformInTheBox4D.cube_pathReading_matrix
+#print axioms Aperanton.FlatFormWithThePathBlockReadingHasAFloorUniformInTheBox4D.flat_pathBlock_floor

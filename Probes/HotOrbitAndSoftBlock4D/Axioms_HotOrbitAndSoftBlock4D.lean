@@ -1,0 +1,25 @@
+import Aperanton.HotOrbitAndSoftBlock4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.HotOrbitAndSoftBlock4D.card_fixedPairs_eq_card_mul_orbits
+#print axioms Aperanton.HotOrbitAndSoftBlock4D.card_commQuad4D_eq_card_mul_orbits
+#print axioms Aperanton.HotOrbitAndSoftBlock4D.flat_limit_ratio_eq_orbits
+#print axioms Aperanton.HotOrbitAndSoftBlock4D.orbit_and_q8_flux_sector_pins
+#print axioms Aperanton.HotOrbitAndSoftBlock4D.fibreCosh_step13_and_gt_two
+#print axioms Aperanton.HotOrbitAndSoftBlock4D.sum_gibbsWeight_diff_eq_zero
+#print axioms Aperanton.HotOrbitAndSoftBlock4D.nonsym_contraction_forgery
+#print axioms Aperanton.HotOrbitAndSoftBlock4D.su2_conj_Dmat_arccos
+#print axioms Aperanton.HotOrbitAndSoftBlock4D.su2_midArc_conj_integral_le_pi_haar
+#print axioms Aperanton.HotOrbitAndSoftBlock4D.continuous_alphaCons
+#print axioms Aperanton.HotOrbitAndSoftBlock4D.GwConj_nonneg
+#print axioms Aperanton.HotOrbitAndSoftBlock4D.GwConj_le_one
+#print axioms Aperanton.HotOrbitAndSoftBlock4D.continuous_GwConj_one
+#print axioms Aperanton.HotOrbitAndSoftBlock4D.continuous_GwConj_pair
+#print axioms Aperanton.HotOrbitAndSoftBlock4D.nuMid_real_univ
+#print axioms Aperanton.HotOrbitAndSoftBlock4D.int_conj_mid_Gw_le
+#print axioms Aperanton.HotOrbitAndSoftBlock4D.core_bound_three_halves
+#print axioms Aperanton.HotOrbitAndSoftBlock4D.su2_exp_swapDefect_ge_three_halves
+#print axioms Aperanton.HotOrbitAndSoftBlock4D.wilsonPartition4D_soft_block_eq
+#print axioms Aperanton.HotOrbitAndSoftBlock4D.swapDefect4D_soft_block_eq
+#print axioms Aperanton.HotOrbitAndSoftBlock4D.swapDefect4D_soft_block_transfer

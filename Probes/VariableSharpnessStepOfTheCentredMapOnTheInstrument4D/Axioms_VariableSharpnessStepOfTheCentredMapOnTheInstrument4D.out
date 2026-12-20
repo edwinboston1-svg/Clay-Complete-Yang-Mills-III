@@ -1,0 +1,10 @@
+'Aperanton.VariableSharpnessStepOfTheCentredMapOnTheInstrument4D.map_c0_centred_variable_rung' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VariableSharpnessStepOfTheCentredMapOnTheInstrument4D.centred_vector_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VariableSharpnessStepOfTheCentredMapOnTheInstrument4D.floor_centred_variable_rung' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

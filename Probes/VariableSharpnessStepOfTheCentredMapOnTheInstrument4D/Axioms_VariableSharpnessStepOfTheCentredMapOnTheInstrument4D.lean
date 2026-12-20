@@ -1,0 +1,7 @@
+import Aperanton.VariableSharpnessStepOfTheCentredMapOnTheInstrument4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.VariableSharpnessStepOfTheCentredMapOnTheInstrument4D.map_c0_centred_variable_rung
+#print axioms Aperanton.VariableSharpnessStepOfTheCentredMapOnTheInstrument4D.centred_vector_step
+#print axioms Aperanton.VariableSharpnessStepOfTheCentredMapOnTheInstrument4D.floor_centred_variable_rung

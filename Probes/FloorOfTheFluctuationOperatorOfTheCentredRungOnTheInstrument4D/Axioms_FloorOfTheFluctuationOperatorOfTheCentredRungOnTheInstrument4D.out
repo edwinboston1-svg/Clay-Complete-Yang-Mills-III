@@ -1,0 +1,34 @@
+'Aperanton.FloorOfTheFluctuationOperatorOfTheCentredRungOnTheInstrument4D.diffMat_mulVec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FloorOfTheFluctuationOperatorOfTheCentredRungOnTheInstrument4D.chain_wave_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FloorOfTheFluctuationOperatorOfTheCentredRungOnTheInstrument4D.diffMat_mul_planeU' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FloorOfTheFluctuationOperatorOfTheCentredRungOnTheInstrument4D.eq_of_conj_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FloorOfTheFluctuationOperatorOfTheCentredRungOnTheInstrument4D.conj_diffMat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FloorOfTheFluctuationOperatorOfTheCentredRungOnTheInstrument4D.sum_star_diffSym' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FloorOfTheFluctuationOperatorOfTheCentredRungOnTheInstrument4D.vecOp_c0_eq_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FloorOfTheFluctuationOperatorOfTheCentredRungOnTheInstrument4D.reForm_conjTranspose_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FloorOfTheFluctuationOperatorOfTheCentredRungOnTheInstrument4D.reForm_vecOp_c0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FloorOfTheFluctuationOperatorOfTheCentredRungOnTheInstrument4D.sum_gradW_eq_reForm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FloorOfTheFluctuationOperatorOfTheCentredRungOnTheInstrument4D.floor_rungOp_centredP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

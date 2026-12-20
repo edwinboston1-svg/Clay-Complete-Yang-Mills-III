@@ -1,0 +1,28 @@
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheArcExcessByExactMoments4D.xpoly_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheArcExcessByExactMoments4D.xpoly_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheArcExcessByExactMoments4D.vlow_of_next' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheArcExcessByExactMoments4D.xterm4_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheArcExcessByExactMoments4D.cellA4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheArcExcessByExactMoments4D.cellB4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheArcExcessByExactMoments4D.shc_h4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheArcExcessByExactMoments4D.shc_h6' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2WithTheArcExcessByExactMoments4D.shc_h72' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

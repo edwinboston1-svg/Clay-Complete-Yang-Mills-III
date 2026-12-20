@@ -1,0 +1,84 @@
+'Aperanton.OSGlobalPoincareGroupLaw4D.lorentz_forwardCone4D_image_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSGlobalPoincareGroupLaw4D.lorentz_forwardCone4D_preimage_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSGlobalPoincareGroupLaw4D.lorentzTubeAct_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OSGlobalPoincareGroupLaw4D.lorentzTubeAct_forwardTubeSet_image_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSGlobalPoincareGroupLaw4D.lorentzTubeAct_forwardTubeSet_preimage_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSGlobalPoincareGroupLaw4D.ptFlipMat_proper_lorentz_yet_disjoint_cone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSGlobalPoincareGroupLaw4D.ComplexSO4.ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OSGlobalPoincareGroupLaw4D.ComplexSO4.mul_transpose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSGlobalPoincareGroupLaw4D.ComplexSO4.one_mat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OSGlobalPoincareGroupLaw4D.ComplexSO4.mul_mat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OSGlobalPoincareGroupLaw4D.ComplexSO4.inv_mat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OSGlobalPoincareGroupLaw4D.embedSO4Real_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OSGlobalPoincareGroupLaw4D.wickDiag_mul_unwickDiag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSGlobalPoincareGroupLaw4D.unwickDiag_mul_wickDiag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSGlobalPoincareGroupLaw4D.wickDiag_transpose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OSGlobalPoincareGroupLaw4D.unwickDiag_transpose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OSGlobalPoincareGroupLaw4D.embedLorentzWick_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSGlobalPoincareGroupLaw4D.wickTuple_unwickTuple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OSGlobalPoincareGroupLaw4D.unwickTuple_wickTuple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OSGlobalPoincareGroupLaw4D.lorentzTubeAct_eq_wick_embedLorentzWick' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSGlobalPoincareGroupLaw4D.embedLorentzWick_boost01_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSGlobalPoincareGroupLaw4D.wick_complexSO4Rot01_mul_I_eq_complexBoost01Act' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSGlobalPoincareGroupLaw4D.global_so13_tube_invariance_via_complexSO4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSGlobalPoincareGroupLaw4D.schwartzStarRev_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OSGlobalPoincareGroupLaw4D.schwartzStarRev_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OSGlobalPoincareGroupLaw4D.schwartzStarRev_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OSGlobalPoincareGroupLaw4D.schwartzStarRev_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OSGlobalPoincareGroupLaw4D.schwartzStarRev_involutive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSGlobalPoincareGroupLaw4D.schwartzStarRev_poincare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSGlobalPoincareGroupLaw4D.borchersStarInvol_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSGlobalPoincareGroupLaw4D.borchersStarInvol_single' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSGlobalPoincareGroupLaw4D.borchersStarInvol_involutive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSGlobalPoincareGroupLaw4D.borchersPoincareAct_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSGlobalPoincareGroupLaw4D.borchersPoincareAct_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSGlobalPoincareGroupLaw4D.borchersPoincareAct_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSGlobalPoincareGroupLaw4D.borchersStarInvol_poincare_equivariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OSGlobalPoincareGroupLaw4D.global_poincare_unitary_bridge_OSHilbertC' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

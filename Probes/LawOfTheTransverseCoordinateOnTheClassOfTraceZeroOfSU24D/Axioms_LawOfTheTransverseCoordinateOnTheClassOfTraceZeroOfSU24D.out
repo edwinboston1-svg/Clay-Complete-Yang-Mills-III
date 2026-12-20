@@ -1,0 +1,19 @@
+'Aperanton.LawOfTheTransverseCoordinateOnTheClassOfTraceZeroOfSU24D.continuous_hsin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfTheTransverseCoordinateOnTheClassOfTraceZeroOfSU24D.hsin_two_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfTheTransverseCoordinateOnTheClassOfTraceZeroOfSU24D.hsin_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfTheTransverseCoordinateOnTheClassOfTraceZeroOfSU24D.abs_chi_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfTheTransverseCoordinateOnTheClassOfTraceZeroOfSU24D.bm_comp_chi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfTheTransverseCoordinateOnTheClassOfTraceZeroOfSU24D.class_law' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

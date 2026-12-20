@@ -1,0 +1,40 @@
+'Aperanton.TiltedVarianceOfTheTransverseCoordinateOnAClassOfSU24D.nonneg_of_deriv_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltedVarianceOfTheTransverseCoordinateOnAClassOfSU24D.sinh_le_mul_cosh' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltedVarianceOfTheTransverseCoordinateOnAClassOfSU24D.hasDerivAt_six_sub_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltedVarianceOfTheTransverseCoordinateOnAClassOfSU24D.six_sub_sq_mul_cosh_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltedVarianceOfTheTransverseCoordinateOnAClassOfSU24D.six_sub_sq_mul_sinh_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltedVarianceOfTheTransverseCoordinateOnAClassOfSU24D.sinh_eq_self_mul_shc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltedVarianceOfTheTransverseCoordinateOnAClassOfSU24D.shc_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltedVarianceOfTheTransverseCoordinateOnAClassOfSU24D.shc_sq_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltedVarianceOfTheTransverseCoordinateOnAClassOfSU24D.measurable_tco' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltedVarianceOfTheTransverseCoordinateOnAClassOfSU24D.abs_tco_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltedVarianceOfTheTransverseCoordinateOnAClassOfSU24D.integral_exp_tco' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltedVarianceOfTheTransverseCoordinateOnAClassOfSU24D.hasDerivAt_tiltInt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltedVarianceOfTheTransverseCoordinateOnAClassOfSU24D.class_var_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

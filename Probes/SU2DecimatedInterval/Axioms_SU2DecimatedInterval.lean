@@ -1,0 +1,9 @@
+import Aperanton.SU2DecimatedInterval
+
+set_option autoImplicit false
+
+#print axioms Aperanton.SU2DecimatedInterval.decimated_cov_le_row
+#print axioms Aperanton.SU2DecimatedInterval.abs_plaquette_shift_le_decimated_row
+#print axioms Aperanton.SU2DecimatedInterval.abs_defectSlope_cons_le_decimated_row
+#print axioms Aperanton.SU2DecimatedInterval.swapDefect4D_le_decimated_row
+#print axioms Aperanton.SU2DecimatedInterval.cold_window_of_row

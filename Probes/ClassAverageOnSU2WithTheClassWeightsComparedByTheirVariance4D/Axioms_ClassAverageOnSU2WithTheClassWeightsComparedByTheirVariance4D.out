@@ -1,0 +1,25 @@
+'Aperanton.ClassAverageOnSU2WithTheClassWeightsComparedByTheirVariance4D.class_tilt_var_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClassAverageOnSU2WithTheClassWeightsComparedByTheirVariance4D.meridianA_var' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClassAverageOnSU2WithTheClassWeightsComparedByTheirVariance4D.meridian_var' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClassAverageOnSU2WithTheClassWeightsComparedByTheirVariance4D.excT_conj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClassAverageOnSU2WithTheClassWeightsComparedByTheirVariance4D.excT_refl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClassAverageOnSU2WithTheClassWeightsComparedByTheirVariance4D.excT_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClassAverageOnSU2WithTheClassWeightsComparedByTheirVariance4D.bm_excT' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClassAverageOnSU2WithTheClassWeightsComparedByTheirVariance4D.frame_cov_le_var' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

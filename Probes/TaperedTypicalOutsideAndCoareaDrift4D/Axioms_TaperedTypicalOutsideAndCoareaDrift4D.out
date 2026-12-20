@@ -1,0 +1,109 @@
+'Aperanton.TaperedTypicalOutsideAndCoareaDrift4D.tapered_operatorSq_of_patch_fluct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TaperedTypicalOutsideAndCoareaDrift4D.sineTapered_torus_operatorSq_of_patch_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TaperedTypicalOutsideAndCoareaDrift4D.parabolaTapered_torus_operatorSq_of_patch_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TaperedTypicalOutsideAndCoareaDrift4D.tapered_dressedCutMid_poincare_of_patch_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TaperedTypicalOutsideAndCoareaDrift4D.massive_yukawa_scale_pin_and_z2_choir_volume_fibre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TaperedTypicalOutsideAndCoareaDrift4D.lyapunov_drift_dirichlet_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TaperedTypicalOutsideAndCoareaDrift4D.lyapunov_badSet_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TaperedTypicalOutsideAndCoareaDrift4D.lyapunov_badSet_prob_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TaperedTypicalOutsideAndCoareaDrift4D.barta_dirichlet_ceiling_of_lyapunov_drift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TaperedTypicalOutsideAndCoareaDrift4D.skepe_rational_barta_drift_cert' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TaperedTypicalOutsideAndCoareaDrift4D.kraspedon_rational_ldlt_gap_cert' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TaperedTypicalOutsideAndCoareaDrift4D.tapered_fibre_lemmaK_operatorSq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TaperedTypicalOutsideAndCoareaDrift4D.tapered_typical_outside_operatorSq_tb' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TaperedTypicalOutsideAndCoareaDrift4D.outsideSigma_patch_proj_and_fibre_of_outside_poincare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TaperedTypicalOutsideAndCoareaDrift4D.z2Ring3_exact_operatorSq_ratio_and_tb_ceiling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TaperedTypicalOutsideAndCoareaDrift4D.exercised_stickyTrap_tb_pos_while_worstOutside_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TaperedTypicalOutsideAndCoareaDrift4D.window_dressedCutMid_poincare_of_fenced_roughSet_tb' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TaperedTypicalOutsideAndCoareaDrift4D.synoron_gluing_residue_intersection_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TaperedTypicalOutsideAndCoareaDrift4D.synoron_torsion_residue_cycle_intersection_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TaperedTypicalOutsideAndCoareaDrift4D.torus_codim_patch_obstruction_dichotomy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TaperedTypicalOutsideAndCoareaDrift4D.block_lyapunov_drift_dirichlet_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TaperedTypicalOutsideAndCoareaDrift4D.block_tapered_typical_outside_operatorSq_tb' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TaperedTypicalOutsideAndCoareaDrift4D.hyperagoge_glass_single_vs_pair_escape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TaperedTypicalOutsideAndCoareaDrift4D.coarea_hinged_lyapunov_drift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TaperedTypicalOutsideAndCoareaDrift4D.phthisis_farkas_metastable_drift_ceiling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TaperedTypicalOutsideAndCoareaDrift4D.su2Mixed_minusOne_localMax_iff_lt_two_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TaperedTypicalOutsideAndCoareaDrift4D.nielsenOlesen_charged_tachyon_vs_abelian_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TaperedTypicalOutsideAndCoareaDrift4D.dividedSheet_noncritical_vs_uniformFlux_critical_and_rate_fence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TaperedTypicalOutsideAndCoareaDrift4D.entropic_certainty_dpi_flux_upper_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TaperedTypicalOutsideAndCoareaDrift4D.eightTwist_entropy_add_kl_and_pinsker_flux_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TaperedTypicalOutsideAndCoareaDrift4D.spectral_swapDefect_participation_and_wedge2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TaperedTypicalOutsideAndCoareaDrift4D.eightTwist_flux_tightFrame_parseval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TaperedTypicalOutsideAndCoareaDrift4D.su2_quaternion_commutator_halfTrace_and_quarterTurn_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TaperedTypicalOutsideAndCoareaDrift4D.su2_pinnedPlaq_zeroCurl_shift_action_secondDeriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TaperedTypicalOutsideAndCoareaDrift4D.fluxRatio_firstDeriv_intervalIntegral_and_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TaperedTypicalOutsideAndCoareaDrift4D.hadamard_zeroFree_expCos_deconfinement_guard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

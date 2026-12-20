@@ -45,6 +45,7 @@
 83	imported by the main module	CentrelessAdjointFrustration	declaration haar_conj_intertwiner_scalar; root 83
 84	imported by the main module	MeasureWeightedWindow	
 85	imported by the main module	CentrelessCrossoverWeld	
+88	cited, not imported by the main module	EnarmogeWeingartenCumulantGap	
 89	imported by the main module	LatticeGaugeModel4D	name
 90	imported by the main module	LanglandsHarmonicsDuality	
 91	imported by the main module	UniversalHeatKernelTwist	
@@ -995,6 +996,7 @@
 1247	cited, not imported by the main module	OneLoopBackgroundCoefficientOnTheAntiperiodicBox4D	root 1247
 1248	imported by the main module	WilsonMeasureOfAProductOfTwoGaugeGroupsFactorises4D	root 1248
 1249	cited, not imported by the main module	MeetingOfTheGaugeCouplingsWithGravityOnTheLadder	root 1249
+1257	cited, not imported by the main module	CumulantLadderOfDialsAndTheFourPointCumulant4D	
 1260	imported by the main module	FinishLineOnEveryReducedFormAtOnceWithTheEntryBoxFromDecimation4D	declaration clayComplete4D_of_one_cold_twoLoop_schedule_and_reduced_forms; declaration clayStatements4D_of_one_cold_schedule_per_group; declaration groundedGap_of_one_cold_twoLoop_schedule_and_reduced_forms; declaration simple_entry_box_of_oneLink
 1261	cited, not imported by the main module	AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D	root 1261
 1262	cited, not imported by the main module	GaussianTelescopeOfTheBlockStepForTheOneLoopReading4D	root 1262
@@ -1227,6 +1229,103 @@
 1489	cited, not imported by the main module	CurvatureOfTheReadTiltAskedOnlyAtTheColdTilts4D	root 1489
 1490	cited, not imported by the main module	StepAlongABrokenPathOfWeightsOnTheFineBoxesWithTheRatesOfItsLegsAdded4D	root 1490
 1491	cited, not imported by the main module	CurvatureOfTheReadTiltAskedOnlyWhereTheComparisonRises4D	root 1491
+1492	cited, not imported by the main module	CurvatureOfTheReadTiltAtTiltZeroAndTwoFineSquaresUnderTheBlockField4D	root 1492
+1493	cited, not imported by the main module	FourFineSquaresOfACoarseSquareUnderTheBlockFieldAndTheirConvolution4D	root 1493
+1494	cited, not imported by the main module	CurvatureOfTheComparisonFromTheReadingOfTheBoxOfHalfTheSide4D	root 1494
+1495	cited, not imported by the main module	FineSquaresOfTheCoarsePlanesUnderTheBlockFieldAndTheCoarseWeightTheyCarry4D	root 1495
+1496	cited, not imported by the main module	FourfoldConvolutionOfAWeightOfOneRealCharacterOnTheSquaresOfTheCoarsePlanes4D	root 1496
+1497	cited, not imported by the main module	CurvatureOfTheComparisonFromBelowAtAnEvenHalfSideAndItsAbsoluteValue4D	root 1497
+1498	cited, not imported by the main module	QuarterOfTheSlopeOnTheSquaresOfTheCoarsePlanesAndTheMoveOfTheSettingOntoThem4D	root 1498
+1499	cited, not imported by the main module	OffPlaneSquaresUnderTheWeightOnTheCoarsePlanesAndTheMovedEndOfTheMove4D	root 1499
+1500	cited, not imported by the main module	CurvatureOfTheMoveAtWilsonsWeightAndTheCrossMomentOfTheCoarsePlaneSquares4D	root 1500
+1501	cited, not imported by the main module	SignedWilsonIntervals4D	root 1501
+1502	cited, not imported by the main module	SparseWilsonGrid4D	root 1502
+1503	cited, not imported by the main module	FullEnergySpectrum4D	root 1503
+1504	cited, not imported by the main module	MixedDomainFields4D	root 1504
+1505	cited, not imported by the main module	OnePhysicalTorusSequence4D	root 1505
+1506	cited, not imported by the main module	CompleteTheoryFromTheSparseGridMinimum4D	root 1506
+1507	cited, not imported by the main module	SU2DecimatedInterval	root 1507
+1508	cited, not imported by the main module	SU2Interval2413	root 1508
+1509	cited, not imported by the main module	PropagatorFormOfTheGaussianTelescopeAndItsCoercivityDownTheTower4D	root 1509
+1510	cited, not imported by the main module	FreeOperatorsOfTheOneLoopInstrumentHaveAFormOfPositiveRealPart4D	root 1510
+1511	cited, not imported by the main module	TheWindowOfTheFormIsKeptAtEveryLevelOfTheGaussianTower4D	root 1511
+1512	cited, not imported by the main module	FlatFormWithThePathBlockReadingHasAFloorUniformInTheBox4D	root 1512
+1513	cited, not imported by the main module	TelescopeOfOneBlockStepOnTheDirectSumOfTheInstrumentsTriples4D	root 1513
+1514	cited, not imported by the main module	PathBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D	root 1514
+1515	cited, not imported by the main module	FloorOfTheRungUnderABlockSumReadingPlusAFlatBoundedPart4D	root 1515
+1516	cited, not imported by the main module	StapledBlockReadingAtTheIdentityAndTheFloorOfItsRung4D	root 1516
+1517	cited, not imported by the main module	TopOfTheGaussianTowerSettlesAtAGeometricRate4D	root 1517
+1518	cited, not imported by the main module	SecondOrderCoefficientAtTheTopOfTheGaussianTowerConverges4D	root 1518
+1519	cited, not imported by the main module	StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D	root 1519
+1520	cited, not imported by the main module	SU2StapledNormalizer4D	root 1520
+1521	cited, not imported by the main module	KantorovichComparisonOfTwoGibbsWeightsOnAStar4D	root 1521
+1522	cited, not imported by the main module	CanonicalStarOfSU2AndTheOneLinkKantorovichStatement4D	root 1522
+1523	cited, not imported by the main module	OneLinkIntegralOfACoverLinkInTheCanonicalFormOfSU24D	root 1523
+1524	cited, not imported by the main module	KantorovichInterdependenceOfTheDecimatedWeightOfSU2FromTheOneLinkStatement4D	root 1524
+1525	cited, not imported by the main module	ColdWindowOfSU2FromTheOneLinkKantorovichStatement4D	root 1525
+1526	cited, not imported by the main module	TiltedMeansAlongASegmentMidrangeAndWeightedTwoPointBounds	root 1526
+1527	cited, not imported by the main module	FoldingBoundOfACovarianceUnderAMeasurePreservingInvolution	root 1527
+1528	cited, not imported by the main module	DiagonalMembersReflectionAndChordsOfSU2ForTheClassAverage4D	root 1528
+1529	cited, not imported by the main module	ClassAverageOnSU2AndTheCovarianceBoundInTheFrameOfTheTestDirection4D	root 1529
+1530	cited, not imported by the main module	HaarMomentOfTheArcExcessOverTheChordOnSU2IsOneOverTwentyPi4D	root 1530
+1531	cited, not imported by the main module	CovarianceOfTheArcExcessWithTheCoordinateUnderATiltedLawOfSU24D	root 1531
+1532	cited, not imported by the main module	OneLinkCovarianceBoundOfSU2EvaluatedByTheExactClassMoments4D	root 1532
+1533	cited, not imported by the main module	NumericalInequalityOfTheOneLinkKantorovichResponseOfSU24D	root 1533
+1534	cited, not imported by the main module	OneLinkKantorovichStatementOfSU2AndTheColdWindowUpToThirteenHundredths4D	root 1534
+1535	cited, not imported by the main module	BlockCentreOfSU2FromTheTransportsOfACell4D	root 1535
+1536	cited, not imported by the main module	HaarIdentityOfTheCentredStapledKernel4D	root 1536
+1537	cited, not imported by the main module	SharperLowerTuranBoundOfTheOneLinkIntegralsOfSU24D	root 1537
+1538	cited, not imported by the main module	OneLinkCovarianceBoundOfSU2WithTheAnisotropyTermKept4D	root 1538
+1539	cited, not imported by the main module	OneLinkKantorovichStatementOfSU2FromACovarianceBoundInTheFrame4D	root 1539
+1540	cited, not imported by the main module	NumericalInequalityOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D	root 1540
+1541	cited, not imported by the main module	TableOfCellsOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D	root 1541
+1542	cited, not imported by the main module	ColdWindowOfSU2UpTo142ThousandthsByTheAnisotropyTermOfTheOneLinkBound4D	root 1542
+1543	cited, not imported by the main module	SparseWilsonCubeCorrelators4D	root 1543
+1544	cited, not imported by the main module	CentredStapledReadingAtTheIdentityItsRowsAndTheFloorOfItsRung4D	root 1544
+1545	cited, not imported by the main module	GramOfTheRowsOfACellAndTheContractionOfTheCentredReading4D	root 1545
+1546	cited, not imported by the main module	LowerTuranBoundOfTheOneLinkIntegralsOfSU2AtTheNextLevel4D	root 1546
+1547	cited, not imported by the main module	HaarMomentsOfTheArcExcessAgainstTheFourthAndSixthPowersOfTheCoordinateOnSU24D	root 1547
+1548	cited, not imported by the main module	CovarianceOfTheArcExcessWithTheCoordinateOfSU2ByExactHaarMoments4D	root 1548
+1549	cited, not imported by the main module	OneLinkCovarianceBoundOfSU2WithTheArcExcessByExactMoments4D	root 1549
+1550	cited, not imported by the main module	NumericalInequalityOfTheOneLinkResponseOfSU2WithTheArcExcessByExactMoments4D	root 1550
+1551	cited, not imported by the main module	TableOfCellsOfTheOneLinkResponseOfSU2WithTheArcExcessByExactMomentsFirstPart4D	root 1551
+1552	cited, not imported by the main module	TableOfCellsOfTheOneLinkResponseOfSU2WithTheArcExcessByExactMomentsSecondPart4D	root 1552
+1553	cited, not imported by the main module	ColdWindowOfSU2UpToFifteenHundredthsByExactMomentsOfTheArcExcess4D	root 1553
+1554	cited, not imported by the main module	SU2CentredStapleCoercivity4D	root 1554
+1555	cited, not imported by the main module	FullPlaquetteExponentForTheWilsonAnnulus4D	root 1555
+1556	cited, not imported by the main module	VariableSharpnessOfTheStapledJet4D	root 1556
+1557	cited, not imported by the main module	WilsonStapleRadialResponse4D	root 1557
+1558	cited, not imported by the main module	DerivativeOfTheCentredPathOfSU2AtTheIdentity4D	root 1558
+1559	cited, not imported by the main module	CentredReadingIsTheDerivativeOfTheCentredPathOfSU24D	root 1559
+1560	cited, not imported by the main module	CentredBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D	root 1560
+1561	cited, not imported by the main module	InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D	root 1561
+1562	cited, not imported by the main module	FloorOfTheFluctuationOperatorOfTheCentredRungOnTheInstrument4D	root 1562
+1563	cited, not imported by the main module	SecondOrderCoefficientAtTheTopConvergesUnderAGrowingDefectBound4D	root 1563
+1564	cited, not imported by the main module	OneStepDefectFromTheIntertwiningDefectBetweenTheFreePropagators4D	root 1564
+1565	cited, not imported by the main module	AngularCompensationInTheWilsonBlock4D	root 1565
+1566	cited, not imported by the main module	TiltedMeansUnderAVarianceBoundOfTheTiltingFunction	root 1566
+1567	cited, not imported by the main module	LawOfTheTransverseCoordinateOnTheClassOfTraceZeroOfSU24D	root 1567
+1568	cited, not imported by the main module	TiltedVarianceOfTheTransverseCoordinateOnAClassOfSU24D	root 1568
+1569	cited, not imported by the main module	ClassAverageOnSU2WithTheClassWeightsComparedByTheirVariance4D	root 1569
+1570	cited, not imported by the main module	OneLinkCovarianceBoundOfSU2WithTheClassWeightsComparedByTheirVariance4D	root 1570
+1571	cited, not imported by the main module	NumericalInequalityOfTheOneLinkResponseOfSU2ByTheVarianceOfTheClassWeights4D	root 1571
+1572	cited, not imported by the main module	TableOfCellsOfTheOneLinkResponseOfSU2ByTheVarianceOfTheClassWeightsFirstPart4D	root 1572
+1573	cited, not imported by the main module	TableOfCellsOfTheOneLinkResponseOfSU2ByTheVarianceOfTheClassWeightsSecondPart4D	root 1573
+1574	cited, not imported by the main module	TableOfCellsOfTheOneLinkResponseOfSU2ByTheVarianceOfTheClassWeightsThirdPart4D	root 1574
+1575	cited, not imported by the main module	TableOfCellsOfTheOneLinkResponseOfSU2ByTheVarianceOfTheClassWeightsFourthPart4D	root 1575
+1576	cited, not imported by the main module	ColdWindowOfSU2UpTo157ThousandthsByTheVarianceOfTheClassWeights4D	root 1576
+1577	cited, not imported by the main module	GaugeFixingOfProductHaarIntegralsAlongARankedSetOfCoordinates	root 1577
+1578	cited, not imported by the main module	GibbsMeansAndKantorovichRowsUnderAFixingOfCoordinatesAndTheGaugeAverage	root 1578
+1579	cited, not imported by the main module	CovarianceDecayOfTheDecimatedWeightOfSU2InAFixedGaugeOfTheKeptLinks4D	root 1579
+1580	cited, not imported by the main module	ForestOfFrozenKeptLinksOnAnEvenBoxThatAGaugeTransformationSetsToOne4D	root 1580
+1581	cited, not imported by the main module	KantorovichRowOfTheDecimatedWeightOfSU2OverTheLinksOutsideTheForest4D	root 1581
+1582	cited, not imported by the main module	ColdWindowOfSU2FromTheOneLinkKantorovichStatementInAFixedGauge4D	root 1582
+1583	cited, not imported by the main module	ColdWindowOfSU2UpTo187ThousandthsInAFixedGaugeOfTheKeptLinks4D	root 1583
+1584	cited, not imported by the main module	VariableSharpnessStepOfTheCentredMapOnTheInstrument4D	root 1584
+1585	cited, not imported by the main module	OperatorNormOfMatricesIsALevelNormOfTheGaussianTower4D	root 1585
+1586	cited, not imported by the main module	WilsonAngularVariance4D	root 1586
+1587	cited, not imported by the main module	NormalizedSparseWilsonAnnulus4D	root 1587
+1588	cited, not imported by the main module	AllRadiiUnderTheRestrictedWilsonLaw4D	root 1588
 -	cited, not imported by the main module	AffineNodeDeterminant	
 -	cited, not imported by the main module	AffineNodeEdgeForm	
 -	imported by the main module	BlockedWitnessTransport	

@@ -1,0 +1,172 @@
+'Aperanton.PathHomotopyUniversalCover4D.expSurjDelta_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.expSurjDelta_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.chartRad0_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.chartRad0_le_hundredth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.four_chartRad0_lt_delta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.sheetRad1_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.sheetRad1_le_chartRad0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.sheetRad1_le_four_chartRad0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.nerveRad_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.nerveRad_le_sheetRad1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.continuous_distOneH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.distOneH_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.distOneH_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.distOneH_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.distOneH_mul_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.distOneH_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.ballH_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.isOpen_ballH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.one_mem_ballH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.inv_mem_ballH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.mul_mem_ballH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.mul_mem_ball4_of_sheetRad1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.conj_mem_ballH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.expH_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.expH_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.continuous_expH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.continuous_expH_of_matrix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.expH_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.expH_coe_mat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.expH_coe_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.exists_unique_log_on_ball4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.expH_inj_tenth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.logH_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.logH_eq_of_expH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.logH_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.logH_lip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.continuous_logH_on_ball4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.localPath_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.distOneH_localPath_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.path_homotopic_localPath_of_mem_ball4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.univCover_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.univCover_one_endpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.univCover_mul_endpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.univCover_inv_endpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.univProj_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.surjective_univProj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.univProj_ker_le_center' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.univProj_localLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.localLift_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.localLift_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.localLift_irrel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.localLift_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.localLift_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.conj_localLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.self_mem_sheetU' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.sheetU_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.isOpen_sheetU' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.sheetU_mem_nhds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.nhds_univCover_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.continuous_univProj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.isOpenMap_univProj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.continuous_localLift_on_ball' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.sheetU_one_inter_ker_eq_singleton' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.continuous_tautLiftMap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.lift_unique_of_connected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.exists_nerve_cover_and_fg_ker' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.expLift_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.expLift_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.expLift_nsmul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.expH_mem_sheetRad1_of_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.expLift_eq_localLift_of_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.conj_expLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.no_real_hom_on_univProj_ker' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.finite_univProj_ker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.setFinite_univProj_ker' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.comap_center_univProj_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.finite_center_univCover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.canonicalSimplyConnectedDatum_pi1Order' depends on axioms: [propext, Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.canonicalSimplyConnectedDatum_centerOrder' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.probHaar_map_univProj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.univCover_quotientDatum_pi1Order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.carrierOnto_comp_univProjOntoGroup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.continuous_univProjOntoGroup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.surjective_univProjOntoGroup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.univProjOntoGroup_ker_le_univProj_ker' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.univProjOntoGroup_ker_le_center' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.finite_univProjOntoGroup_ker' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.probHaar_map_univProjOntoGroup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.exists_simplyConnected_universalCover_onto_group' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.simplyConnected_cover_of_cartanCover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.cover_pullback_wilsonAction4D_and_ymExpect4D_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PathHomotopyUniversalCover4D.univCover_pullback_wilsonAction4D_and_ymExpect4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

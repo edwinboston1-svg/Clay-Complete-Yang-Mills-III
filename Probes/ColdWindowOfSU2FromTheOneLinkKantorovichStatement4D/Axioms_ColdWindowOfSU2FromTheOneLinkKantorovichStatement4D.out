@@ -1,0 +1,28 @@
+'Aperanton.ColdWindowOfSU2FromTheOneLinkKantorovichStatement4D.row_lt_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdWindowOfSU2FromTheOneLinkKantorovichStatement4D.row_le_of_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdWindowOfSU2FromTheOneLinkKantorovichStatement4D.tiltKR_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdWindowOfSU2FromTheOneLinkKantorovichStatement4D.rhoW_pos_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdWindowOfSU2FromTheOneLinkKantorovichStatement4D.cMed_pos_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdWindowOfSU2FromTheOneLinkKantorovichStatement4D.cDir_pos_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdWindowOfSU2FromTheOneLinkKantorovichStatement4D.rowC_eq_zero_of_decimC' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdWindowOfSU2FromTheOneLinkKantorovichStatement4D.exists_rowC' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdWindowOfSU2FromTheOneLinkKantorovichStatement4D.su2ColdWindowUpTo_of_tiltKR' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,6 @@
+import Aperanton.TiltedMeansUnderAVarianceBoundOfTheTiltingFunction
+
+set_option autoImplicit false
+
+#print axioms Aperanton.TiltedMeansUnderAVarianceBoundOfTheTiltingFunction.cov_le_of_midrange_var
+#print axioms Aperanton.TiltedMeansUnderAVarianceBoundOfTheTiltingFunction.tilt_change_le_var

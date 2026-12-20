@@ -1,0 +1,96 @@
+'Aperanton.BlockCentreOfSU2FromTheTransportsOfACell4D.fsq_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockCentreOfSU2FromTheTransportsOfACell4D.skew_entries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockCentreOfSU2FromTheTransportsOfACell4D.fsq_cast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockCentreOfSU2FromTheTransportsOfACell4D.det_eq_half_fsq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockCentreOfSU2FromTheTransportsOfACell4D.mul_self_of_skew_traceless' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockCentreOfSU2FromTheTransportsOfACell4D.scale_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockCentreOfSU2FromTheTransportsOfACell4D.centreMat_conjTranspose_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockCentreOfSU2FromTheTransportsOfACell4D.centreMat_det' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockCentreOfSU2FromTheTransportsOfACell4D.centreMat_conj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockCentreOfSU2FromTheTransportsOfACell4D.condStepHol_gauge' depends on axioms: [propext, Quot.sound]
+'Aperanton.BlockCentreOfSU2FromTheTransportsOfACell4D.fwdTransPath_gauge' depends on axioms: [propext, Quot.sound]
+'Aperanton.BlockCentreOfSU2FromTheTransportsOfACell4D.condStepSite_apply' depends on axioms: [propext, Quot.sound]
+'Aperanton.BlockCentreOfSU2FromTheTransportsOfACell4D.step_cond_iff' depends on axioms: [Quot.sound]
+'Aperanton.BlockCentreOfSU2FromTheTransportsOfACell4D.transEnd_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockCentreOfSU2FromTheTransportsOfACell4D.fineLiftGauge_cell' depends on axioms: [propext, Quot.sound]
+'Aperanton.BlockCentreOfSU2FromTheTransportsOfACell4D.fwdTransPath_blockLift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockCentreOfSU2FromTheTransportsOfACell4D.mat_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockCentreOfSU2FromTheTransportsOfACell4D.mat_conjTranspose_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockCentreOfSU2FromTheTransportsOfACell4D.mat_mul_conjTranspose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockCentreOfSU2FromTheTransportsOfACell4D.mat_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockCentreOfSU2FromTheTransportsOfACell4D.trace_mat_conjTranspose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockCentreOfSU2FromTheTransportsOfACell4D.cellSkew_conjTranspose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockCentreOfSU2FromTheTransportsOfACell4D.trace_cellMean_conjTranspose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockCentreOfSU2FromTheTransportsOfACell4D.cellSkew_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockCentreOfSU2FromTheTransportsOfACell4D.mat_blockCentre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockCentreOfSU2FromTheTransportsOfACell4D.cellMean_blockLift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockCentreOfSU2FromTheTransportsOfACell4D.blockCentre_blockLift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockCentreOfSU2FromTheTransportsOfACell4D.continuous_fsq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockCentreOfSU2FromTheTransportsOfACell4D.continuous_centreMat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockCentreOfSU2FromTheTransportsOfACell4D.continuous_mat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockCentreOfSU2FromTheTransportsOfACell4D.continuous_condStepHol' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockCentreOfSU2FromTheTransportsOfACell4D.continuous_fwdTransPath' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockCentreOfSU2FromTheTransportsOfACell4D.continuous_cellMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockCentreOfSU2FromTheTransportsOfACell4D.continuous_cellSkew' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockCentreOfSU2FromTheTransportsOfACell4D.continuous_blockCentre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

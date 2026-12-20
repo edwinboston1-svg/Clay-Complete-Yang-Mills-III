@@ -1,0 +1,37 @@
+'Aperanton.KantorovichComparisonOfTwoGibbsWeightsOnAStar4D.abs_gibbs_condExp_sub_le_kr'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KantorovichComparisonOfTwoGibbsWeightsOnAStar4D.abs_gibbs'_sweep_sub_le_kr'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KantorovichComparisonOfTwoGibbsWeightsOnAStar4D.comparison_removed_kr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KantorovichComparisonOfTwoGibbsWeightsOnAStar4D.starC_none_none' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KantorovichComparisonOfTwoGibbsWeightsOnAStar4D.starC_none_some' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KantorovichComparisonOfTwoGibbsWeightsOnAStar4D.starC_some_none' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KantorovichComparisonOfTwoGibbsWeightsOnAStar4D.starC_some_some' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KantorovichComparisonOfTwoGibbsWeightsOnAStar4D.starC_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KantorovichComparisonOfTwoGibbsWeightsOnAStar4D.centreVec_none' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KantorovichComparisonOfTwoGibbsWeightsOnAStar4D.centreVec_some' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KantorovichComparisonOfTwoGibbsWeightsOnAStar4D.star_removed_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KantorovichComparisonOfTwoGibbsWeightsOnAStar4D.star_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

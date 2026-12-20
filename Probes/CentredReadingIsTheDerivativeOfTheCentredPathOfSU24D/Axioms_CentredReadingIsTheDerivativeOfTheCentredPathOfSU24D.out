@@ -1,0 +1,44 @@
+'Aperanton.CentredReadingIsTheDerivativeOfTheCentredPathOfSU24D.blockSite4D_eq' depends on axioms: [propext, Quot.sound]
+'Aperanton.CentredReadingIsTheDerivativeOfTheCentredPathOfSU24D.dblSite4D_eq' depends on axioms: [propext, Quot.sound]
+'Aperanton.CentredReadingIsTheDerivativeOfTheCentredPathOfSU24D.condStepSite_block' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.CentredReadingIsTheDerivativeOfTheCentredPathOfSU24D.condStepSite_corner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredReadingIsTheDerivativeOfTheCentredPathOfSU24D.linFwdTrans_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredReadingIsTheDerivativeOfTheCentredPathOfSU24D.linFwdTrans_sub_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredReadingIsTheDerivativeOfTheCentredPathOfSU24D.cellFwdTransAvg_sub_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredReadingIsTheDerivativeOfTheCentredPathOfSU24D.cellLin_sub_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredReadingIsTheDerivativeOfTheCentredPathOfSU24D.cellLongWireAvg_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredReadingIsTheDerivativeOfTheCentredPathOfSU24D.centredLin_eq_centredReading' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredReadingIsTheDerivativeOfTheCentredPathOfSU24D.frobNormSqC_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredReadingIsTheDerivativeOfTheCentredPathOfSU24D.sum_centredLin_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredReadingIsTheDerivativeOfTheCentredPathOfSU24D.flat_centredLin_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredReadingIsTheDerivativeOfTheCentredPathOfSU24D.centredLin_siteGrad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredReadingIsTheDerivativeOfTheCentredPathOfSU24D.centredPathMean_reading' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredReadingIsTheDerivativeOfTheCentredPathOfSU24D.centredPathMean_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

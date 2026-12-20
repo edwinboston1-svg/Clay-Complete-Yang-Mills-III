@@ -1,0 +1,34 @@
+'Aperanton.SharperLowerTuranBoundOfTheOneLinkIntegralsOfSU24D.sA_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SharperLowerTuranBoundOfTheOneLinkIntegralsOfSU24D.five_halves_le_sA' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SharperLowerTuranBoundOfTheOneLinkIntegralsOfSU24D.sA_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SharperLowerTuranBoundOfTheOneLinkIntegralsOfSU24D.wA_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SharperLowerTuranBoundOfTheOneLinkIntegralsOfSU24D.wA_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SharperLowerTuranBoundOfTheOneLinkIntegralsOfSU24D.hasDerivAt_sA' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SharperLowerTuranBoundOfTheOneLinkIntegralsOfSU24D.hasDerivAt_wA' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SharperLowerTuranBoundOfTheOneLinkIntegralsOfSU24D.hasDerivAt_psiA_aux' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SharperLowerTuranBoundOfTheOneLinkIntegralsOfSU24D.deriv_psiA_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SharperLowerTuranBoundOfTheOneLinkIntegralsOfSU24D.turan_lower_sharp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SharperLowerTuranBoundOfTheOneLinkIntegralsOfSU24D.vq_lower_sharp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,143 @@
+'Aperanton.PropagatorFormOfTheGaussianTelescopeAndItsCoercivityDownTheTower4D.inv_add_smul_resolvent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagatorFormOfTheGaussianTelescopeAndItsCoercivityDownTheTower4D.sub_smul_mul_add_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagatorFormOfTheGaussianTelescopeAndItsCoercivityDownTheTower4D.schur_mul_propagator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagatorFormOfTheGaussianTelescopeAndItsCoercivityDownTheTower4D.inv_schur_eq_propagator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagatorFormOfTheGaussianTelescopeAndItsCoercivityDownTheTower4D.isUnit_det_schur' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagatorFormOfTheGaussianTelescopeAndItsCoercivityDownTheTower4D.isUnit_det_of_c0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagatorFormOfTheGaussianTelescopeAndItsCoercivityDownTheTower4D.constHom_mul_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagatorFormOfTheGaussianTelescopeAndItsCoercivityDownTheTower4D.inv_coarse_eq_propagator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagatorFormOfTheGaussianTelescopeAndItsCoercivityDownTheTower4D.det_c0_coarse_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagatorFormOfTheGaussianTelescopeAndItsCoercivityDownTheTower4D.compP_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagatorFormOfTheGaussianTelescopeAndItsCoercivityDownTheTower4D.compP_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagatorFormOfTheGaussianTelescopeAndItsCoercivityDownTheTower4D.compPd_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagatorFormOfTheGaussianTelescopeAndItsCoercivityDownTheTower4D.compPd_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagatorFormOfTheGaussianTelescopeAndItsCoercivityDownTheTower4D.accum_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagatorFormOfTheGaussianTelescopeAndItsCoercivityDownTheTower4D.accum_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagatorFormOfTheGaussianTelescopeAndItsCoercivityDownTheTower4D.inv_tower_eq_propagator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagatorFormOfTheGaussianTelescopeAndItsCoercivityDownTheTower4D.logDetJet2_tower_of_bottom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagatorFormOfTheGaussianTelescopeAndItsCoercivityDownTheTower4D.re_star_mul_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagatorFormOfTheGaussianTelescopeAndItsCoercivityDownTheTower4D.re_star_dotProduct_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagatorFormOfTheGaussianTelescopeAndItsCoercivityDownTheTower4D.re_star_dotProduct_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagatorFormOfTheGaussianTelescopeAndItsCoercivityDownTheTower4D.star_dotProduct_conjTranspose_mulVec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagatorFormOfTheGaussianTelescopeAndItsCoercivityDownTheTower4D.nsq_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagatorFormOfTheGaussianTelescopeAndItsCoercivityDownTheTower4D.nsq_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagatorFormOfTheGaussianTelescopeAndItsCoercivityDownTheTower4D.nsq_add_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagatorFormOfTheGaussianTelescopeAndItsCoercivityDownTheTower4D.reForm_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagatorFormOfTheGaussianTelescopeAndItsCoercivityDownTheTower4D.reForm_smul_conjTranspose_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagatorFormOfTheGaussianTelescopeAndItsCoercivityDownTheTower4D.reForm_nonneg_of_posRe' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagatorFormOfTheGaussianTelescopeAndItsCoercivityDownTheTower4D.det_ne_zero_of_posRe' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagatorFormOfTheGaussianTelescopeAndItsCoercivityDownTheTower4D.posRe_add_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagatorFormOfTheGaussianTelescopeAndItsCoercivityDownTheTower4D.rungOp_mulVec_schurMin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagatorFormOfTheGaussianTelescopeAndItsCoercivityDownTheTower4D.coarseOp_mulVec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagatorFormOfTheGaussianTelescopeAndItsCoercivityDownTheTower4D.mulVec_schurMin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagatorFormOfTheGaussianTelescopeAndItsCoercivityDownTheTower4D.schur_form_aux' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagatorFormOfTheGaussianTelescopeAndItsCoercivityDownTheTower4D.reForm_coarseOp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagatorFormOfTheGaussianTelescopeAndItsCoercivityDownTheTower4D.posRe_coarseOp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagatorFormOfTheGaussianTelescopeAndItsCoercivityDownTheTower4D.reForm_rungOp_schurMin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagatorFormOfTheGaussianTelescopeAndItsCoercivityDownTheTower4D.reForm_coarseOp_eq_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagatorFormOfTheGaussianTelescopeAndItsCoercivityDownTheTower4D.reForm_coarseOp_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagatorFormOfTheGaussianTelescopeAndItsCoercivityDownTheTower4D.reForm_coarseOp_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagatorFormOfTheGaussianTelescopeAndItsCoercivityDownTheTower4D.map_c0_add' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.PropagatorFormOfTheGaussianTelescopeAndItsCoercivityDownTheTower4D.map_c0_sub' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.PropagatorFormOfTheGaussianTelescopeAndItsCoercivityDownTheTower4D.map_c0_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagatorFormOfTheGaussianTelescopeAndItsCoercivityDownTheTower4D.map_c0_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagatorFormOfTheGaussianTelescopeAndItsCoercivityDownTheTower4D.map_c0_rung' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagatorFormOfTheGaussianTelescopeAndItsCoercivityDownTheTower4D.map_c0_coarse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagatorFormOfTheGaussianTelescopeAndItsCoercivityDownTheTower4D.posRe_tower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagatorFormOfTheGaussianTelescopeAndItsCoercivityDownTheTower4D.logDetJet2_tower_of_posRe' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagatorFormOfTheGaussianTelescopeAndItsCoercivityDownTheTower4D.inv_tower_eq_propagator_of_posRe' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

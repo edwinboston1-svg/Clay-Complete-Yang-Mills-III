@@ -1,0 +1,157 @@
+'Aperanton.CurvatureOfTheComparisonFromTheReadingOfTheBoxOfHalfTheSide4D.laySlab_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheComparisonFromTheReadingOfTheBoxOfHalfTheSide4D.meanWord_laySlab' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheComparisonFromTheReadingOfTheBoxOfHalfTheSide4D.layTime_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheComparisonFromTheReadingOfTheBoxOfHalfTheSide4D.layCoef_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheComparisonFromTheReadingOfTheBoxOfHalfTheSide4D.slabMono_laySlab' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheComparisonFromTheReadingOfTheBoxOfHalfTheSide4D.slabPoly_laySlab' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheComparisonFromTheReadingOfTheBoxOfHalfTheSide4D.lay_shift0Conf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheComparisonFromTheReadingOfTheBoxOfHalfTheSide4D.lay_reflLinkConfig0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheComparisonFromTheReadingOfTheBoxOfHalfTheSide4D.sum_lay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheComparisonFromTheReadingOfTheBoxOfHalfTheSide4D.sum_plaqW' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheComparisonFromTheReadingOfTheBoxOfHalfTheSide4D.plaqW_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheComparisonFromTheReadingOfTheBoxOfHalfTheSide4D.layC_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheComparisonFromTheReadingOfTheBoxOfHalfTheSide4D.lay_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheComparisonFromTheReadingOfTheBoxOfHalfTheSide4D.abs_lay_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheComparisonFromTheReadingOfTheBoxOfHalfTheSide4D.continuous_lay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheComparisonFromTheReadingOfTheBoxOfHalfTheSide4D.expect_affine_sq_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheComparisonFromTheReadingOfTheBoxOfHalfTheSide4D.expect_lay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheComparisonFromTheReadingOfTheBoxOfHalfTheSide4D.expect_lay_mul_lay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheComparisonFromTheReadingOfTheBoxOfHalfTheSide4D.layPair_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheComparisonFromTheReadingOfTheBoxOfHalfTheSide4D.sq_mul_actionVariance_eq_sum_layPair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheComparisonFromTheReadingOfTheBoxOfHalfTheSide4D.comb_block_transpose_mul_trace_cross' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheComparisonFromTheReadingOfTheBoxOfHalfTheSide4D.comb_pair_cs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheComparisonFromTheReadingOfTheBoxOfHalfTheSide4D.poly_pair_cs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheComparisonFromTheReadingOfTheBoxOfHalfTheSide4D.wilson_pair_cs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheComparisonFromTheReadingOfTheBoxOfHalfTheSide4D.sliceB_zero_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheComparisonFromTheReadingOfTheBoxOfHalfTheSide4D.layerB_zero_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheComparisonFromTheReadingOfTheBoxOfHalfTheSide4D.sliceB_single' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheComparisonFromTheReadingOfTheBoxOfHalfTheSide4D.layerB_single' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheComparisonFromTheReadingOfTheBoxOfHalfTheSide4D.slabC_laySlab' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheComparisonFromTheReadingOfTheBoxOfHalfTheSide4D.sum_abs_layCoef_mul_slabC' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheComparisonFromTheReadingOfTheBoxOfHalfTheSide4D.meanE_laySlab' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheComparisonFromTheReadingOfTheBoxOfHalfTheSide4D.pairE_laySlab' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheComparisonFromTheReadingOfTheBoxOfHalfTheSide4D.layMean_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheComparisonFromTheReadingOfTheBoxOfHalfTheSide4D.layPair_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheComparisonFromTheReadingOfTheBoxOfHalfTheSide4D.layPair_antipodal_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheComparisonFromTheReadingOfTheBoxOfHalfTheSide4D.layPair_cluster' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheComparisonFromTheReadingOfTheBoxOfHalfTheSide4D.hol_congr_time' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheComparisonFromTheReadingOfTheBoxOfHalfTheSide4D.hol_congr_space' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheComparisonFromTheReadingOfTheBoxOfHalfTheSide4D.lay_congr_of_slabClosed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheComparisonFromTheReadingOfTheBoxOfHalfTheSide4D.plaqW_gaugeTransform4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheComparisonFromTheReadingOfTheBoxOfHalfTheSide4D.lay_gaugeTransform4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheComparisonFromTheReadingOfTheBoxOfHalfTheSide4D.lay_pullConfig' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheComparisonFromTheReadingOfTheBoxOfHalfTheSide4D.box_layMean_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheComparisonFromTheReadingOfTheBoxOfHalfTheSide4D.box_layPair_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheComparisonFromTheReadingOfTheBoxOfHalfTheSide4D.sum_zmod_eq_sum_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheComparisonFromTheReadingOfTheBoxOfHalfTheSide4D.sum_half_sub_sum_full_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheComparisonFromTheReadingOfTheBoxOfHalfTheSide4D.card_link3D_and_plaquette3D_slice4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheComparisonFromTheReadingOfTheBoxOfHalfTheSide4D.layC_slice4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheComparisonFromTheReadingOfTheBoxOfHalfTheSide4D.defectCurvature_eq_two_mul_actionVariance_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheComparisonFromTheReadingOfTheBoxOfHalfTheSide4D.sq_mul_defectCurvature_le_of_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheComparisonFromTheReadingOfTheBoxOfHalfTheSide4D.defectCurvature_le_of_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvatureOfTheComparisonFromTheReadingOfTheBoxOfHalfTheSide4D.readCurv_zero_le_of_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

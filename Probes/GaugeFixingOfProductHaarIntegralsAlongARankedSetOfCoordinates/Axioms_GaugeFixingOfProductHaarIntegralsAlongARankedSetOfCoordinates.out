@@ -1,0 +1,32 @@
+'Aperanton.GaugeFixingOfProductHaarIntegralsAlongARankedSetOfCoordinates.bitrans_update' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.GaugeFixingOfProductHaarIntegralsAlongARankedSetOfCoordinates.measurePreserving_bitrans' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeFixingOfProductHaarIntegralsAlongARankedSetOfCoordinates.act_mul' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.GaugeFixingOfProductHaarIntegralsAlongARankedSetOfCoordinates.integral_eq_integral_update_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeFixingOfProductHaarIntegralsAlongARankedSetOfCoordinates.measurable_fixOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeFixingOfProductHaarIntegralsAlongARankedSetOfCoordinates.fixOn_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeFixingOfProductHaarIntegralsAlongARankedSetOfCoordinates.fixOn_update_of_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeFixingOfProductHaarIntegralsAlongARankedSetOfCoordinates.fixOn_update_of_not_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeFixingOfProductHaarIntegralsAlongARankedSetOfCoordinates.fixOn_insert' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeFixingOfProductHaarIntegralsAlongARankedSetOfCoordinates.integral_eq_integral_fixOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeFixingOfProductHaarIntegralsAlongARankedSetOfCoordinates.integral_eq_integral_fixOn_of_act' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

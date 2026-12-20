@@ -1,0 +1,49 @@
+'Aperanton.UVSourceCarryingCumulantAndCoarseBox4D.pyrSourceCGF_zero_and_collar_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVSourceCarryingCumulantAndCoarseBox4D.fineSourceGenZ_eq_jointTraj_pyrSourceCGF' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVSourceCarryingCumulantAndCoarseBox4D.hasDerivAt_pyrSourceCGF_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVSourceCarryingCumulantAndCoarseBox4D.hasDerivAt_twoLoopFlowIter_and_cdj_jacobian_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVSourceCarryingCumulantAndCoarseBox4D.continuous_dressedBoltzmann4D_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVSourceCarryingCumulantAndCoarseBox4D.dressedPartition4D_pos_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVSourceCarryingCumulantAndCoarseBox4D.coupledCoarseDensity_expect_and_cumulant4_transfer_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVSourceCarryingCumulantAndCoarseBox4D.dressedBallCondPartition_pos_and_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVSourceCarryingCumulantAndCoarseBox4D.dressedCoarseExpect_mul_dressedBallCondExpect_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVSourceCarryingCumulantAndCoarseBox4D.dressedBallCondExpect_congr_collar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVSourceCarryingCumulantAndCoarseBox4D.dressedCoarseCumulant4_ball_goodEvent_and_gauss_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVSourceCarryingCumulantAndCoarseBox4D.faithful_hUrsell4_lb_of_sourceCarrying_mandatoryCover_and_ballGauss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVSourceCarryingCumulantAndCoarseBox4D.faithful_full_uv_contract_and_quotient_continuum_of_source_and_collar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVSourceCarryingCumulantAndCoarseBox4D.su2_semicircle_fourth_cumulant_neg_one_and_abelian_vs_nonabelian_foils' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVSourceCarryingCumulantAndCoarseBox4D.su2_semicircle_haar_fourth_cumulant_eq_neg_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVSourceCarryingCumulantAndCoarseBox4D.stage4_source_carrying_and_coarse_box_home_exports' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

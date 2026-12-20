@@ -1,0 +1,102 @@
+'Aperanton.SimpleLieSharpRateAndE8Group4D.two_wilsonPlaq_deficit_eq_frobNorm_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimpleLieSharpRateAndE8Group4D.simple_lie_ball_mass_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimpleLieSharpRateAndE8Group4D.simple_lie_rate_of_ballMoment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimpleLieSharpRateAndE8Group4D.simple_lie_exp_plaquette_deficit_le_evenBox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimpleLieSharpRateAndE8Group4D.simple_lie_plaquette_largeField_evenBox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimpleLieSharpRateAndE8Group4D.card_e8BasisIdx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SimpleLieSharpRateAndE8Group4D.e8Inner_eq_sum_coords' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimpleLieSharpRateAndE8Group4D.e8Inner_eq_dotProduct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimpleLieSharpRateAndE8Group4D.e8Fin248Equiv_basis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimpleLieSharpRateAndE8Group4D.e8Inner_basis_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SimpleLieSharpRateAndE8Group4D.e8Compact_derivation_eq_ad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimpleLieSharpRateAndE8Group4D.adMatR_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SimpleLieSharpRateAndE8Group4D.adMatR_transpose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SimpleLieSharpRateAndE8Group4D.adMatR_commutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SimpleLieSharpRateAndE8Group4D.adMatR_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SimpleLieSharpRateAndE8Group4D.adMatC_apply_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SimpleLieSharpRateAndE8Group4D.adMatC_apply_im' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SimpleLieSharpRateAndE8Group4D.adMatC_skew' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SimpleLieSharpRateAndE8Group4D.adMatC_commutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SimpleLieSharpRateAndE8Group4D.adMatC_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SimpleLieSharpRateAndE8Group4D.finrank_e8MatrixLieAlg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimpleLieSharpRateAndE8Group4D.e8Fin248Equiv_matToE8Lin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimpleLieSharpRateAndE8Group4D.matToE8Lin_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SimpleLieSharpRateAndE8Group4D.matToE8Lin_mul_of_im_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimpleLieSharpRateAndE8Group4D.matToE8Lin_adMatC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SimpleLieSharpRateAndE8Group4D.isClosed_e8AutFull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SimpleLieSharpRateAndE8Group4D.e8CompactGroup_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SimpleLieSharpRateAndE8Group4D.isClosed_e8Subgroup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimpleLieSharpRateAndE8Group4D.connectedSpace_e8CompactGroup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimpleLieSharpRateAndE8Group4D.exp_adMatC_mem_e8AutFull' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimpleLieSharpRateAndE8Group4D.lieTangent_e8Subgroup_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimpleLieSharpRateAndE8Group4D.finrank_lieTangent_e8Subgroup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimpleLieSharpRateAndE8Group4D.e8FundRep_isSubspaceIrreducible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimpleLieSharpRateAndE8Group4D.e8CompactGroup_conj_adMatC' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimpleLieSharpRateAndE8Group4D.e8CompactGroup_conj_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimpleLieSharpRateAndE8Group4D.e8CompactGroup_center_eq_bot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimpleLieSharpRateAndE8Group4D.e8CompactGroup_center_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimpleLieSharpRateAndE8Group4D.invAdMatC_adMatC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SimpleLieSharpRateAndE8Group4D.adMatC_invAdMatC_of_mem_lieTangent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimpleLieSharpRateAndE8Group4D.e8CompactGroup_normal_dichotomy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimpleLieSharpRateAndE8Group4D.e8Adjoint_isSimpleGroup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimpleLieSharpRateAndE8Group4D.e8FundRep_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimpleLieSharpRateAndE8Group4D.simpleLieDim_e8_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SimpleLieSharpRateAndE8Group4D.e8_sharp_vs_grid_exponent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimpleLieSharpRateAndE8Group4D.so2_not_compactConnectedSimpleLieGroup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

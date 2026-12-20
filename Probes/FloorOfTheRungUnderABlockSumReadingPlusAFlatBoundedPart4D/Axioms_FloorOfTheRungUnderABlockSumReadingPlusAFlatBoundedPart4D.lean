@@ -1,0 +1,6 @@
+import Aperanton.FloorOfTheRungUnderABlockSumReadingPlusAFlatBoundedPart4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.FloorOfTheRungUnderABlockSumReadingPlusAFlatBoundedPart4D.frobNormSqC_le_two_add
+#print axioms Aperanton.FloorOfTheRungUnderABlockSumReadingPlusAFlatBoundedPart4D.flat_blockSum_perturbed_floor

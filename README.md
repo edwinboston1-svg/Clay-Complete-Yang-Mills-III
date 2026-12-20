@@ -1,10 +1,10 @@
 # ClayMasterAssembly4D: the verification folder
 
 Main file: `Aperanton/ClayMasterAssembly4D.lean` (Lean 4.35.0, Mathlib at the revision pinned in
-`lake-manifest.json`). Library commit: `34962d47d5d239c024e6e0e91e058c4f24a2ea34`, 2026-12-18.
+`lake-manifest.json`). Library commit: `51ab8ce06afbcd334fdefdeab86895e4da7df71e`, 2026-12-19.
 The main file is the library's file as of commit `8fe940b75e1997b5697f10452d5dea5f543e1365`.
 
-The [index](INDEX.md) links all 1,353 Lean modules. Its first table lists the 353 files
+The [index](INDEX.md) links all 1,452 Lean modules. Its first table lists the 452 files
 beyond the first 1,000 shown on GitHub.
 
 The [sparse Wilson comparison](Aperanton/SparseWilson4D.lean) accompanies Sections 6.2
@@ -18,18 +18,18 @@ below).
 
 ## 1. What is in the folder
 
-* `Aperanton/`: 1,353 library modules. 914 are the main module and every library module it
-  imports, down to Mathlib. 439 more are the modules cited beside the main file that it does not
+* `Aperanton/`: 1,452 library modules. 914 are the main module and every library module it
+  imports, down to Mathlib. 538 more are the modules cited beside the main file that it does not
   import, with their imports; among them are the roots entered after the main file (section 4).
   `MODULES.tab.txt` lists every module with its root line in the library and its place.
 * `Aperanton.lean`: the root file. It imports the main module, then the cited modules.
 * `lakefile.toml`, `lean-toolchain`, `lake-manifest.json`: the package files of the library.
 * `Probes/`: for each module that has one, the axiom probe `Axioms_<Module>.lean` and its
-  record `Axioms_<Module>.out` (1,410 files).
+  record `Axioms_<Module>.out` (1,690 files).
 * `records/`: the records of the five entries of the main module (the root builds, the probe
   runs, the compiles of the text alone before the entries).
 * `The mass gap of four-dimensional Yang-Mills theory from the Wilson lattice - Edwin Boston III - 2026-12-12.md`:
-  the preprint, as its text stood on 2026-12-18. Each statement it marks **Proven** names the
+  the preprint, as its text stood on 2026-12-19. Each statement it marks **Proven** names the
   Lean declarations that state it.
 * `MANIFEST.sha256.txt`: every file with its SHA-256, its size and, for a library file, its git
   blob at the library commit above. `SHA256SUMS`: the same digests in the form `sha256sum -c`
@@ -44,7 +44,7 @@ files of the library at the commit above. The module list follows both `import` 
 1. Install `elan` (the Lean toolchain manager). The file `lean-toolchain` selects Lean 4.35.0.
 2. In this folder: `lake exe cache get` (the compiled files of Mathlib at the pinned revision).
 3. `lake build Aperanton.ClayMasterAssembly4D` compiles the main module and the 913 library
-   modules it imports. `lake build` compiles all 1,353.
+   modules it imports. `lake build` compiles all 1,452.
 4. The axioms: `lake env lean Probes/ClayMasterAssembly4D/Axioms_ClayMasterAssembly4D.lean`.
    Compare the output with `Probes/ClayMasterAssembly4D/Axioms_ClayMasterAssembly4D.out`:
    58 statements; 57 depend on `propext`, `Classical.choice`, `Quot.sound` and one
@@ -89,10 +89,10 @@ above is the build of record.
 
 ## 4. The roots entered after the main file
 
-The library's root file has 1,491 lines at the commit above; the main file is root 1264. The
-227 modules of the roots 1265 to 1491 are in this folder with their imports and their probes.
+The library's root file has 1,588 lines at the commit above; the main file is root 1264. The
+324 modules of the roots 1265 to 1588 are in this folder with their imports and their probes.
 Each probe record `Probes/<Module>/Axioms_<Module>.out` lists the axioms of every statement of
-its module; for the roots 1338 to 1491 (3,365 statements in 154 modules) every statement
+its module; for the roots 1338 to 1588 (4,792 statements in 251 modules) every statement
 depends on `propext`, `Classical.choice` and `Quot.sound` only.
 
 The roots entered on 2026-12-15:
@@ -252,6 +252,131 @@ The roots 1488 to 1491 each hold the statement along a schedule of root 1485, wi
 group, settings, sides and conclusions, from their own form of the step at the one box of each
 stage (`ReadCurvStep`, `ReadCurvStepWhereCold`, `ReadPathStep`, `ReadCurvStepWhereRising`; the
 theorems named `simple_gap_along_lastCold_and_tendsto_of_…_at_the_stage_sides`).
+
+The roots entered after those, to 2026-12-19 (1492 to 1588). Each module's header states its
+statements with every hypothesis they take, and the table below lists the modules. Below,
+`A′(β; N)` and `A″(β; N)` are the first and the second derivative of the comparison in the setting
+(`defectSlope`, `defectCurvature`), and `D(t)` is the comparison along the read tilt of root 1483.
+
+Three modules of earlier roots are their texts of 2026-12-18 23:43 EST. Root 1426 holds one
+section more (`CIB7`): for a comparison `D` along a tilt, with `Q(t) = D(t) + (1 − t) D′(t)`,
+`D(1)` is `D(0) + D′(0)` plus the integral of `(1 − t) D″(t)` over `[0, 1]`; if `D(0) ≤ a`,
+`D(0) + D′(0) ≤ a` and the integral of `(1 − t) D″` over the rising tilts with `a < Q < B` is at
+most `I`, with `a + I < B`, then `D(1) ≤ a + I`. Root 1407 holds one section more (`CCWK5`): the
+Kantorovich norm, for the chordal distance of SU(2), of the difference of the densities
+`1 + s x_u` and `1` against the Haar measure is `|s| / 4`; its two statements that carried
+`64/(105 π)` as a row constant carry `1/4`. Root 1293 has one sentence of its header comment
+changed.
+
+* 1492 to 1500, the comparison between two scales. At tilt zero the curvature of the read tilt is
+  `b² · A″(b; N)` for every hotter setting (`readCurv_zero`), and two different fine squares are
+  not correlated with each other or with the block field (root 1492). For four continuous class
+  functions and a continuous `F` of the coarse configurations, the integral over the fine box of
+  `f00(U_d) f10(U_{d+e_a}) f01(U_{d+e_b}) f11(U_{d+e_a+e_b}) F(B(U))` is the integral over the
+  coarse box of `((f10 * f00) * (f11 * f01))(V_X) F(V)`, `*` the convolution of the normalised
+  Haar measure (`integral_four_hol_mul_comp_pathBlockConf`, root 1493). The same holds for the
+  fine squares of every coarse square at once; so with the weight `exp (τ s)` on the fine squares
+  of the coarse planes and the coarse weight at `b` read on the two fine boxes of the side `2N`,
+  their comparison is at every `τ` the comparison `swapDefect4D G (convLog s τ b) 1 N` of the
+  coarse boxes, where `convLog s τ b = log ((e * e) * (e * e)) + b s` and `e = exp (τ s)` (root
+  1495). For a continuous unitary representation of dimension `d` with its character as the
+  reading, `β > 0` and an even side `N ≥ 4`, where `A(β; N) ≤ r` and `r ≤ 1/86`:
+  `|A″(β; 2N)| ≤ 589824 · N⁷ (44 N + 35) (2 d + 1)² (86 r)^((N − 4)/N)`
+  (`abs_defectCurvature_le_of_le`, root 1497; the bound from above at every side `N ≥ 4` is root
+  1494). Under Wilson's weight on a fine torus of the doubled sides the mean of the sum over the
+  fine squares of the coarse planes is a quarter of the mean of the sum over all the squares
+  (`ymExpect4D_coarsePlaneSum`); the move of the whole setting onto those squares has slope zero
+  at Wilson's weight, and the comparison along it is `A(β; 2N)` at one end and
+  `swapDefect4D G (convLog s (4 β) 0) 1 N` at the other (roots 1498 to 1500).
+* 1501 to 1506, the cold schedule. A cold schedule of two loops exists if and only if, on the late
+  rungs of some base side, an integral of `e^(−r t) (46 Z_full − 45 Z_half²)` over an interval
+  within a vanishing distance of the two-loop setting is nonnegative
+  (`cold_iff_signed_intervals`), and if and only if the least value over a finite grid of offsets
+  of `|offset| + max 0 (doubledEstimate − 1/60)` tends to zero (`cold_iff_sparse_grid`). Every
+  inhabitant of `ClayCompleteYangMills4D` has a least positive point of its energy spectrum, at or
+  above its threshold (`finite_positive_mass`). For a simply connected group with a faithful
+  carrier, the three structures of the finish line follow from the cold schedule in any of its
+  three forms together with the four scalar statements and the tower statement asked at every cold
+  schedule on the tori `K(m) = m` (root 1506).
+* 1507, 1508, 1521 to 1534, 1537 to 1542, 1546 to 1553, 1566 to 1583, the cold window of SU(2).
+  `SU2ColdWindowUpTo b` says that some `N₁` has `A(β; N) ≤ 1/80` at every side `N ≥ N₁` and every
+  `β` with `0 ≤ β ≤ b`, for SU(2) with the character of its two-dimensional carrier as the
+  reading. It is proved, with no hypothesis, at `b = 13/100` (root 1534), `142/1000` (root 1542),
+  `15/100` (root 1553), `157/1000` (root 1576) and `187/1000`
+  (`su2ColdWindowUpTo_187_thousandths`, root 1583), the last from the one-link Kantorovich
+  statement `TiltKR (2549/10000) (561/500)` (`tiltKR_holds_wide`) and the Kantorovich row of the
+  decimated weight in a fixed gauge of the kept links (roots 1577 to 1582). For a carrier of SU(2)
+  whose constant is the Killing ratio `4` of the group, the one-loop slope `11 · 4 / (24 π²)` is
+  at most `187/1000` (`faithfulOneLoopSlope_le_window`); so a box is cold at a coupling at or
+  above that slope, and a side has its last cold coupling at or above it
+  (`su2_cold_box_above_oneLoopSlope`, `su2_anchor_at_oneLoopSlope`).
+* 1509 to 1519, 1563, 1564, 1585, the Gaussian tower of block steps, for matrices of jets (`Jet2`:
+  the orders zero, one and two of the amplitude of a background). For a square `H`, maps `P`, `Pd`
+  and ring elements with `a b = 1`, where `H` and `K = H + a Pd P` have invertible determinants,
+  `(a · 1 − a² P K⁻¹ Pd) (b · 1 + P H⁻¹ Pd) = 1` in every commutative ring
+  (`schur_mul_propagator`). For complex matrices, with `K = H + a P† P` invertible,
+  `S = a · 1 − a² P K⁻¹ P†` and `v = a K⁻¹ P† w`: `Re (w† S w) = Re (v† H v) + a ‖w − P v‖²`
+  (`reForm_coarseOp`), and where `c ‖v‖² ≤ Re (v† H v)` and `‖P v‖² ≤ p ‖v‖²` at every `v`, with
+  `a, c, p > 0`: `a c / (c + a p) · ‖w‖² ≤ Re (w† S w)` (`reForm_coarseOp_ge`, root 1509). The
+  increment of the propagator at the top between two depths of the tower is
+  `C_J · stepDefect J · Cd_J`, with `stepDefect J = b_J⁻¹ · 1 + Q_J (G (J+1))⁻¹ Qd_J − (G J)⁻¹`
+  (`inv_descend_succ_sub`, root 1517). A `LevelNorm` is a family of bounds of the complex matrices
+  between the levels: nonnegative, subadditive, submultiplicative, and at the top level at least
+  the norm of every entry. With positive sharpnesses, the map back the conjugate transpose of the
+  map at zero amplitude and operators of positive real form at zero amplitude: if the weighted
+  bounds of the two maps of every level have a product at most `r < 1` and the weighted bound of
+  the one-step defect is at most one number at every level, the second-order coefficient
+  `logDetJet2` of the operator at the top converges as the depth grows (`tendsto_logDetJet2_top`,
+  root 1518). The same holds where the bound of the defect at the level `J` is `B g^J` with
+  `r g < 1` (`tendsto_logDetJet2_top_growing`, root 1563), and from five bounds taken through the
+  propagators `K`, `K′` at zero amplitude of the two levels: of `1 − K G`, of `1 − G′ K′`, of
+  `K (c Q Qd − 1)`, of `K (G Q − c Q G′) K′` and of the map back
+  (`tendsto_logDetJet2_top_of_free_bounds`, root 1564). The operator norm between the Euclidean
+  spaces of two levels is a `LevelNorm` (`opLevelNorm`, root 1585).
+* 1535, 1536, 1544, 1545, 1558 to 1562, 1584, the centred block map of SU(2). The block centre of
+  a cell is read from its transports (`blockCentre`, root 1535). With `H` the block centre, for
+  every continuous gauge-invariant fine weight `W` and every coarse field `V`,
+  `∫ K(U, H U · V) W(U) dU = stepStapledWeight W V`, with no hypothesis on the map
+  (`integral_centred_stapledBlockKer_su2`, root 1536). The rows of the centred stapled reading at
+  the identity are the sums over the 384 transports of a cell; the reading and its adjoint have
+  the squared norm at most `17/36` on every periodic box with even sides, and the floor of its
+  rung is `min(1, a/8, 6/37)`, uniform in the box (roots 1544, 1545). Where every link of the fine
+  field deviates from the unit by at most `m` in the Frobenius norm, the mean of the 192 centred
+  paths of a coarse link is the unit plus the centred reading of the deviations, up to `181 m²`
+  (`centredPathMean_lin`, `centredPathMean_rows`, roots 1558, 1559). On the antiperiodic one-loop
+  instrument of root 1247 the centred map is a matrix of jets (`centredP`, root 1560); at zero
+  amplitude it multiplies the squared length by at most `8 · 17/36` at every side
+  (`sum_normSq_centredP_c0_le`, root 1561), and for `a ≥ 0` and a side `M ≥ 2` the operator that
+  the telescope of its block step inverts has the floor `min(1, a, 6/37)`
+  (`floor_rungOp_centredP`, root 1562); normalised by `1/√8`, the product of its operator norm and
+  of the norm of its adjoint is at most `17/36` (`opNorm_normalised_centredP_mul_adjoint_le`, root
+  1585). With the variable sharpness `D` of root 1556, at a side `M ≥ 2` and `a > 0`, the
+  operators `R = H + P† D P` and `S = D − D P R⁻¹ P† D` of the step have forms of positive real
+  part at zero amplitude, and the second-order coefficients of the eight determinants add to those
+  of `R` and `S` plus the correction of the radii (`centred_vector_step`, root 1584).
+* 1520, 1554 to 1557, 1565, 1586 to 1588, the stapled kernel of SU(2) and the Wilson block. At
+  every fine field the logarithm of the stapled kernel of SU(2) is
+  `peak a − a · (path deficit) + w · D + E`, with `D` the dispersion of the 192 paths,
+  `w = a · su2CharRatio1 (2 a)` and `0 ≤ E ≤ w · D²`, with no lower cut-off on the modulus of the
+  mean path (root 1520). With `r` the modulus of the mean path of a coarse link (`pathRadius`),
+  `a` times the mean of the angular deficit of the link under the stapled block kernel is
+  `3/2 − residual (a r)`; on a fine box of the doubled sides, coarse sides at least 2, `β > 0` and
+  `a ≥ 2`, the mean under Wilson's weight of its distance from `3/2 − 3/(16 a)` is at most
+  `2/a² + 9437184/β²` (`angular_compensation`, `wilson_angular_mean`, root 1565). For a signed
+  change `q` of the sharpness on the coarse links, the variance of the angular energy under the
+  tilted kernel is the sum over the links `ℓ` of `(2 q_ℓ r_ℓ)² χ(2 (a − t q_ℓ) r_ℓ)`,
+  `χ = (I₂ I₀ − I₁²) / I₀²` (`angular_variance_law`), and it is at most `9/(4 b²)` times the sum
+  of the `q_ℓ²` where `b > 0` and `b ≤ a − t q_ℓ` at every link (`variance_bound`, root 1586). For
+  Wilson's expectation `T` on a box of equal sides, a measurable set `S` and a measurable `f` with
+  `|f| ≤ 1`, the restricted mean `T(1_S f) / T(1_S)` has modulus at most 1 and differs from `T f`
+  by at most twice `T` of the indicator of the complement of `S`; the same holds for the
+  conditional expectation of a ball at every configuration (`restricted_mean_estimate`,
+  `restricted_ball_estimate`, root 1587). For a faithful carrier and `ε > 0`, eventually in `m`:
+  at every `β` at or above the slope times `m`, every `c ≥ 0`, every `ε₀` and every radius
+  `R ≥ 1`, the Wilson expectation of the annulus weight differs from its moment under the law
+  restricted to the sparse event, at the strength `c R⁴`, by at most `(2 + 4 c R⁴) (2M)⁴ e^(−R⁴)`,
+  which is at most `(2 + 8 c) (2M)⁴ e^(−R⁴/2)` (`normalized_sparse_excision`, `radius_envelope`,
+  root 1588).
 
 | root | module |
 |---|---|
@@ -482,3 +607,100 @@ theorems named `simple_gap_along_lastCold_and_tendsto_of_…_at_the_stage_sides`
 | 1489 | `CurvatureOfTheReadTiltAskedOnlyAtTheColdTilts4D` |
 | 1490 | `StepAlongABrokenPathOfWeightsOnTheFineBoxesWithTheRatesOfItsLegsAdded4D` |
 | 1491 | `CurvatureOfTheReadTiltAskedOnlyWhereTheComparisonRises4D` |
+| 1492 | `CurvatureOfTheReadTiltAtTiltZeroAndTwoFineSquaresUnderTheBlockField4D` |
+| 1493 | `FourFineSquaresOfACoarseSquareUnderTheBlockFieldAndTheirConvolution4D` |
+| 1494 | `CurvatureOfTheComparisonFromTheReadingOfTheBoxOfHalfTheSide4D` |
+| 1495 | `FineSquaresOfTheCoarsePlanesUnderTheBlockFieldAndTheCoarseWeightTheyCarry4D` |
+| 1496 | `FourfoldConvolutionOfAWeightOfOneRealCharacterOnTheSquaresOfTheCoarsePlanes4D` |
+| 1497 | `CurvatureOfTheComparisonFromBelowAtAnEvenHalfSideAndItsAbsoluteValue4D` |
+| 1498 | `QuarterOfTheSlopeOnTheSquaresOfTheCoarsePlanesAndTheMoveOfTheSettingOntoThem4D` |
+| 1499 | `OffPlaneSquaresUnderTheWeightOnTheCoarsePlanesAndTheMovedEndOfTheMove4D` |
+| 1500 | `CurvatureOfTheMoveAtWilsonsWeightAndTheCrossMomentOfTheCoarsePlaneSquares4D` |
+| 1501 | `SignedWilsonIntervals4D` |
+| 1502 | `SparseWilsonGrid4D` |
+| 1503 | `FullEnergySpectrum4D` |
+| 1504 | `MixedDomainFields4D` |
+| 1505 | `OnePhysicalTorusSequence4D` |
+| 1506 | `CompleteTheoryFromTheSparseGridMinimum4D` |
+| 1507 | `SU2DecimatedInterval` |
+| 1508 | `SU2Interval2413` |
+| 1509 | `PropagatorFormOfTheGaussianTelescopeAndItsCoercivityDownTheTower4D` |
+| 1510 | `FreeOperatorsOfTheOneLoopInstrumentHaveAFormOfPositiveRealPart4D` |
+| 1511 | `TheWindowOfTheFormIsKeptAtEveryLevelOfTheGaussianTower4D` |
+| 1512 | `FlatFormWithThePathBlockReadingHasAFloorUniformInTheBox4D` |
+| 1513 | `TelescopeOfOneBlockStepOnTheDirectSumOfTheInstrumentsTriples4D` |
+| 1514 | `PathBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D` |
+| 1515 | `FloorOfTheRungUnderABlockSumReadingPlusAFlatBoundedPart4D` |
+| 1516 | `StapledBlockReadingAtTheIdentityAndTheFloorOfItsRung4D` |
+| 1517 | `TopOfTheGaussianTowerSettlesAtAGeometricRate4D` |
+| 1518 | `SecondOrderCoefficientAtTheTopOfTheGaussianTowerConverges4D` |
+| 1519 | `StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D` |
+| 1520 | `SU2StapledNormalizer4D` |
+| 1521 | `KantorovichComparisonOfTwoGibbsWeightsOnAStar4D` |
+| 1522 | `CanonicalStarOfSU2AndTheOneLinkKantorovichStatement4D` |
+| 1523 | `OneLinkIntegralOfACoverLinkInTheCanonicalFormOfSU24D` |
+| 1524 | `KantorovichInterdependenceOfTheDecimatedWeightOfSU2FromTheOneLinkStatement4D` |
+| 1525 | `ColdWindowOfSU2FromTheOneLinkKantorovichStatement4D` |
+| 1526 | `TiltedMeansAlongASegmentMidrangeAndWeightedTwoPointBounds` |
+| 1527 | `FoldingBoundOfACovarianceUnderAMeasurePreservingInvolution` |
+| 1528 | `DiagonalMembersReflectionAndChordsOfSU2ForTheClassAverage4D` |
+| 1529 | `ClassAverageOnSU2AndTheCovarianceBoundInTheFrameOfTheTestDirection4D` |
+| 1530 | `HaarMomentOfTheArcExcessOverTheChordOnSU2IsOneOverTwentyPi4D` |
+| 1531 | `CovarianceOfTheArcExcessWithTheCoordinateUnderATiltedLawOfSU24D` |
+| 1532 | `OneLinkCovarianceBoundOfSU2EvaluatedByTheExactClassMoments4D` |
+| 1533 | `NumericalInequalityOfTheOneLinkKantorovichResponseOfSU24D` |
+| 1534 | `OneLinkKantorovichStatementOfSU2AndTheColdWindowUpToThirteenHundredths4D` |
+| 1535 | `BlockCentreOfSU2FromTheTransportsOfACell4D` |
+| 1536 | `HaarIdentityOfTheCentredStapledKernel4D` |
+| 1537 | `SharperLowerTuranBoundOfTheOneLinkIntegralsOfSU24D` |
+| 1538 | `OneLinkCovarianceBoundOfSU2WithTheAnisotropyTermKept4D` |
+| 1539 | `OneLinkKantorovichStatementOfSU2FromACovarianceBoundInTheFrame4D` |
+| 1540 | `NumericalInequalityOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D` |
+| 1541 | `TableOfCellsOfTheOneLinkResponseOfSU2WithTheAnisotropyTermKept4D` |
+| 1542 | `ColdWindowOfSU2UpTo142ThousandthsByTheAnisotropyTermOfTheOneLinkBound4D` |
+| 1543 | `SparseWilsonCubeCorrelators4D` |
+| 1544 | `CentredStapledReadingAtTheIdentityItsRowsAndTheFloorOfItsRung4D` |
+| 1545 | `GramOfTheRowsOfACellAndTheContractionOfTheCentredReading4D` |
+| 1546 | `LowerTuranBoundOfTheOneLinkIntegralsOfSU2AtTheNextLevel4D` |
+| 1547 | `HaarMomentsOfTheArcExcessAgainstTheFourthAndSixthPowersOfTheCoordinateOnSU24D` |
+| 1548 | `CovarianceOfTheArcExcessWithTheCoordinateOfSU2ByExactHaarMoments4D` |
+| 1549 | `OneLinkCovarianceBoundOfSU2WithTheArcExcessByExactMoments4D` |
+| 1550 | `NumericalInequalityOfTheOneLinkResponseOfSU2WithTheArcExcessByExactMoments4D` |
+| 1551 | `TableOfCellsOfTheOneLinkResponseOfSU2WithTheArcExcessByExactMomentsFirstPart4D` |
+| 1552 | `TableOfCellsOfTheOneLinkResponseOfSU2WithTheArcExcessByExactMomentsSecondPart4D` |
+| 1553 | `ColdWindowOfSU2UpToFifteenHundredthsByExactMomentsOfTheArcExcess4D` |
+| 1554 | `SU2CentredStapleCoercivity4D` |
+| 1555 | `FullPlaquetteExponentForTheWilsonAnnulus4D` |
+| 1556 | `VariableSharpnessOfTheStapledJet4D` |
+| 1557 | `WilsonStapleRadialResponse4D` |
+| 1558 | `DerivativeOfTheCentredPathOfSU2AtTheIdentity4D` |
+| 1559 | `CentredReadingIsTheDerivativeOfTheCentredPathOfSU24D` |
+| 1560 | `CentredBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D` |
+| 1561 | `InstrumentAtZeroAmplitudeReadsThePeriodicBoxOnPlaneWaves4D` |
+| 1562 | `FloorOfTheFluctuationOperatorOfTheCentredRungOnTheInstrument4D` |
+| 1563 | `SecondOrderCoefficientAtTheTopConvergesUnderAGrowingDefectBound4D` |
+| 1564 | `OneStepDefectFromTheIntertwiningDefectBetweenTheFreePropagators4D` |
+| 1565 | `AngularCompensationInTheWilsonBlock4D` |
+| 1566 | `TiltedMeansUnderAVarianceBoundOfTheTiltingFunction` |
+| 1567 | `LawOfTheTransverseCoordinateOnTheClassOfTraceZeroOfSU24D` |
+| 1568 | `TiltedVarianceOfTheTransverseCoordinateOnAClassOfSU24D` |
+| 1569 | `ClassAverageOnSU2WithTheClassWeightsComparedByTheirVariance4D` |
+| 1570 | `OneLinkCovarianceBoundOfSU2WithTheClassWeightsComparedByTheirVariance4D` |
+| 1571 | `NumericalInequalityOfTheOneLinkResponseOfSU2ByTheVarianceOfTheClassWeights4D` |
+| 1572 | `TableOfCellsOfTheOneLinkResponseOfSU2ByTheVarianceOfTheClassWeightsFirstPart4D` |
+| 1573 | `TableOfCellsOfTheOneLinkResponseOfSU2ByTheVarianceOfTheClassWeightsSecondPart4D` |
+| 1574 | `TableOfCellsOfTheOneLinkResponseOfSU2ByTheVarianceOfTheClassWeightsThirdPart4D` |
+| 1575 | `TableOfCellsOfTheOneLinkResponseOfSU2ByTheVarianceOfTheClassWeightsFourthPart4D` |
+| 1576 | `ColdWindowOfSU2UpTo157ThousandthsByTheVarianceOfTheClassWeights4D` |
+| 1577 | `GaugeFixingOfProductHaarIntegralsAlongARankedSetOfCoordinates` |
+| 1578 | `GibbsMeansAndKantorovichRowsUnderAFixingOfCoordinatesAndTheGaugeAverage` |
+| 1579 | `CovarianceDecayOfTheDecimatedWeightOfSU2InAFixedGaugeOfTheKeptLinks4D` |
+| 1580 | `ForestOfFrozenKeptLinksOnAnEvenBoxThatAGaugeTransformationSetsToOne4D` |
+| 1581 | `KantorovichRowOfTheDecimatedWeightOfSU2OverTheLinksOutsideTheForest4D` |
+| 1582 | `ColdWindowOfSU2FromTheOneLinkKantorovichStatementInAFixedGauge4D` |
+| 1583 | `ColdWindowOfSU2UpTo187ThousandthsInAFixedGaugeOfTheKeptLinks4D` |
+| 1584 | `VariableSharpnessStepOfTheCentredMapOnTheInstrument4D` |
+| 1585 | `OperatorNormOfMatricesIsALevelNormOfTheGaussianTower4D` |
+| 1586 | `WilsonAngularVariance4D` |
+| 1587 | `NormalizedSparseWilsonAnnulus4D` |
+| 1588 | `AllRadiiUnderTheRestrictedWilsonLaw4D` |

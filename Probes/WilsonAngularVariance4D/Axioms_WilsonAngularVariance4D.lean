@@ -1,0 +1,9 @@
+import Aperanton.WilsonAngularVariance4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.WilsonAngularVariance4D.susceptibility_identity
+#print axioms Aperanton.WilsonAngularVariance4D.susceptibility_bound
+#print axioms Aperanton.WilsonAngularVariance4D.angular_variance_law
+#print axioms Aperanton.WilsonAngularVariance4D.variance_bound
+#print axioms Aperanton.WilsonAngularVariance4D.insertion_expansion

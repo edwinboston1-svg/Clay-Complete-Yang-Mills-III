@@ -172,4 +172,124 @@
 'Aperanton.CouplingInterpolationBoundsAndTheBridgeFromTheColdWindowToTheTwoLoopThreshold4D.exists_band_slope_gt_of_not_interpolationBound' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
+'Aperanton.CouplingInterpolationBoundsAndTheBridgeFromTheColdWindowToTheTwoLoopThreshold4D.tangentAtOne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingInterpolationBoundsAndTheBridgeFromTheColdWindowToTheTwoLoopThreshold4D.tangentAtOne_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingInterpolationBoundsAndTheBridgeFromTheColdWindowToTheTwoLoopThreshold4D.tangentAtOne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingInterpolationBoundsAndTheBridgeFromTheColdWindowToTheTwoLoopThreshold4D.hasDerivAt_tangentAtOne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingInterpolationBoundsAndTheBridgeFromTheColdWindowToTheTwoLoopThreshold4D.tangentAtOne_sub_eq_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingInterpolationBoundsAndTheBridgeFromTheColdWindowToTheTwoLoopThreshold4D.eq_add_slope_add_integral_tangent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingInterpolationBoundsAndTheBridgeFromTheColdWindowToTheTwoLoopThreshold4D.clipLevels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingInterpolationBoundsAndTheBridgeFromTheColdWindowToTheTwoLoopThreshold4D.abs_clipLevels_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingInterpolationBoundsAndTheBridgeFromTheColdWindowToTheTwoLoopThreshold4D.clippedTangent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingInterpolationBoundsAndTheBridgeFromTheColdWindowToTheTwoLoopThreshold4D.clippedTangent_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingInterpolationBoundsAndTheBridgeFromTheColdWindowToTheTwoLoopThreshold4D.clippedTangent_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingInterpolationBoundsAndTheBridgeFromTheColdWindowToTheTwoLoopThreshold4D.clippedTangentDeriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingInterpolationBoundsAndTheBridgeFromTheColdWindowToTheTwoLoopThreshold4D.bandCurv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingInterpolationBoundsAndTheBridgeFromTheColdWindowToTheTwoLoopThreshold4D.switchPoints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingInterpolationBoundsAndTheBridgeFromTheColdWindowToTheTwoLoopThreshold4D.countable_setOf_eq_and_deriv_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingInterpolationBoundsAndTheBridgeFromTheColdWindowToTheTwoLoopThreshold4D.countable_switchPoints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingInterpolationBoundsAndTheBridgeFromTheColdWindowToTheTwoLoopThreshold4D.hasDerivAt_clippedTangent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingInterpolationBoundsAndTheBridgeFromTheColdWindowToTheTwoLoopThreshold4D.clippedTangentDeriv_le_bandCurv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingInterpolationBoundsAndTheBridgeFromTheColdWindowToTheTwoLoopThreshold4D.intervalIntegrable_clippedTangentDeriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingInterpolationBoundsAndTheBridgeFromTheColdWindowToTheTwoLoopThreshold4D.intervalIntegrable_bandCurv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingInterpolationBoundsAndTheBridgeFromTheColdWindowToTheTwoLoopThreshold4D.clippedTangent_sub_eq_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingInterpolationBoundsAndTheBridgeFromTheColdWindowToTheTwoLoopThreshold4D.absolutelyContinuousOnInterval_clippedTangent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingInterpolationBoundsAndTheBridgeFromTheColdWindowToTheTwoLoopThreshold4D.clippedTangent_le_add_integral_bandCurv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingInterpolationBoundsAndTheBridgeFromTheColdWindowToTheTwoLoopThreshold4D.le_add_of_integral_bandCurv_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingInterpolationBoundsAndTheBridgeFromTheColdWindowToTheTwoLoopThreshold4D.integral_bandCurv_le_half_of_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingInterpolationBoundsAndTheBridgeFromTheColdWindowToTheTwoLoopThreshold4D.continuous_readCurv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingInterpolationBoundsAndTheBridgeFromTheColdWindowToTheTwoLoopThreshold4D.readTangent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingInterpolationBoundsAndTheBridgeFromTheColdWindowToTheTwoLoopThreshold4D.readBandCurv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingInterpolationBoundsAndTheBridgeFromTheColdWindowToTheTwoLoopThreshold4D.readBandIntegral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingInterpolationBoundsAndTheBridgeFromTheColdWindowToTheTwoLoopThreshold4D.swapDefect4D_eq_sub_slope_add_integral_readCurv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingInterpolationBoundsAndTheBridgeFromTheColdWindowToTheTwoLoopThreshold4D.swapDefect4D_le_of_readBandIntegral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingInterpolationBoundsAndTheBridgeFromTheColdWindowToTheTwoLoopThreshold4D.readBandIntegral_le_half_of_readCurv_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingInterpolationBoundsAndTheBridgeFromTheColdWindowToTheTwoLoopThreshold4D.swapDefect4D_le_one_fortyfifth_of_readBandIntegral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingInterpolationBoundsAndTheBridgeFromTheColdWindowToTheTwoLoopThreshold4D.swapDefect4D_thirtytwo_le_cold_of_readBandIntegral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingInterpolationBoundsAndTheBridgeFromTheColdWindowToTheTwoLoopThreshold4D.lastColdOf_thirtytwo_ge_of_readBandIntegral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingInterpolationBoundsAndTheBridgeFromTheColdWindowToTheTwoLoopThreshold4D.anchor_of_readBandIntegral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingInterpolationBoundsAndTheBridgeFromTheColdWindowToTheTwoLoopThreshold4D.interpolationBound_of_readBandIntegral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingInterpolationBoundsAndTheBridgeFromTheColdWindowToTheTwoLoopThreshold4D.lastColdOf_thirtytwo_pow_ge_of_readBandIntegrals' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingInterpolationBoundsAndTheBridgeFromTheColdWindowToTheTwoLoopThreshold4D.unboundedCold_of_readBandIntegrals' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CouplingInterpolationBoundsAndTheBridgeFromTheColdWindowToTheTwoLoopThreshold4D.simple_gap_along_lastCold_and_tendsto_of_readBandIntegrals' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
 LEAN_RC=0

@@ -1,0 +1,43 @@
+'Aperanton.CurvedSchurSaddlePushforward4D.indicator_linkHaar4D_eq_nonTree_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedSchurSaddlePushforward4D.stepSmallFieldWeight_eq_nonTree_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedSchurSaddlePushforward4D.cellPolymerBlockWeight_eq_nonTree_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedSchurSaddlePushforward4D.nonTreeHaar4D_subgroup_saddle_expBall_integral_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedSchurSaddlePushforward4D.nonTreeHaar4D_saddle_expBall_integral_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedSchurSaddlePushforward4D.haarChartConst_nonTree_doubled_cover_sq_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedSchurSaddlePushforward4D.stapledLinkKer_reciprocal_integral_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedSchurSaddlePushforward4D.stapledBlockKer_wire_ratio_decomp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedSchurSaddlePushforward4D.gaussCubeZ_pos_and_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedSchurSaddlePushforward4D.stapledLinkKer_wire_inv_two_sided_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedSchurSaddlePushforward4D.multicomp_schurCoarseMat_gaussian_pushforward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedSchurSaddlePushforward4D.multicomp_doubled_cover_gaussZ_log_ratio_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedSchurSaddlePushforward4D.curved_nonTree_schur_integral_two_sided_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedSchurSaddlePushforward4D.schurDressedTube_oneStep_of_curved_decomp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

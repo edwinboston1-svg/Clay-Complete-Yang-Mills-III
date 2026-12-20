@@ -1,0 +1,63 @@
+'Aperanton.DressedBlockedTheory4D.card_cellNonTreeIdx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DressedBlockedTheory4D.blockSite4D_mem_treeLinkFinset_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DressedBlockedTheory4D.nonTreeHessMat_isHermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DressedBlockedTheory4D.quadFormMat_nonTreeHessMat_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DressedBlockedTheory4D.quadFormMat_nonTreeHessMat_eq_fine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DressedBlockedTheory4D.nonTreeCoercivity_lt_upperConst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DressedBlockedTheory4D.nonTreeHessMat_spectral_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DressedBlockedTheory4D.coarseSliceBox_half_and_full' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DressedBlockedTheory4D.card_spatialCellNonTree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DressedBlockedTheory4D.det_nonTreeSliceHessMat_add_mass_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DressedBlockedTheory4D.nonTreeContractionFactor_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DressedBlockedTheory4D.nonTreeScaledMid_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DressedBlockedTheory4D.nonTreeSliceHessMat_eq_cyclicLocalMat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DressedBlockedTheory4D.nonTreeCyclicLocalMat_hermitian_and_eigenvalues_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DressedBlockedTheory4D.doubled_cover_nonTreeHess_log_det_diff_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DressedBlockedTheory4D.nonTreeHess_log_det_error_tendsto_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DressedBlockedTheory4D.simpleLie_curved_nonTreeHess_log_det_diff_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DressedBlockedTheory4D.L_wrap_min_ge_512_and_gauss_wrap_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DressedBlockedTheory4D.integral_comp_orthogonal_mulVec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DressedBlockedTheory4D.gaussian_multidim_integral_eq_det' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DressedBlockedTheory4D.gaussian_multidim_swap_ratio_eq_log_det_diff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DressedBlockedTheory4D.concrete_nonTreeHess_bochner_swap_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DressedBlockedTheory4D.abs_log_one_add_le_two_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DressedBlockedTheory4D.peierls_additive_dressedSwapDefect4D_bridge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

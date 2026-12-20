@@ -1,0 +1,23 @@
+'Aperanton.AngularCompensationInTheWilsonBlock4D.density_normalized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AngularCompensationInTheWilsonBlock4D.tilt_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AngularCompensationInTheWilsonBlock4D.angular_log_mgf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AngularCompensationInTheWilsonBlock4D.mean_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.AngularCompensationInTheWilsonBlock4D.angular_covariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AngularCompensationInTheWilsonBlock4D.angular_compensation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AngularCompensationInTheWilsonBlock4D.wilson_angular_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AngularCompensationInTheWilsonBlock4D.wilson_insertion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

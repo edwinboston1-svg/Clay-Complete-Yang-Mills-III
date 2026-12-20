@@ -1,0 +1,50 @@
+'Aperanton.KantorovichRowOfTheDecimatedWeightOfSU2OverTheLinksOutsideTheForest4D.lbW_ge' depends on axioms: [propext]
+'Aperanton.KantorovichRowOfTheDecimatedWeightOfSU2OverTheLinksOutsideTheForest4D.shift_back' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.KantorovichRowOfTheDecimatedWeightOfSU2OverTheLinksOutsideTheForest4D.back_shift' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.KantorovichRowOfTheDecimatedWeightOfSU2OverTheLinksOutsideTheForest4D.siteWord_back' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KantorovichRowOfTheDecimatedWeightOfSU2OverTheLinksOutsideTheForest4D.back_ne_self' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.KantorovichRowOfTheDecimatedWeightOfSU2OverTheLinksOutsideTheForest4D.sum_planes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KantorovichRowOfTheDecimatedWeightOfSU2OverTheLinksOutsideTheForest4D.sum_inc_mul_link' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KantorovichRowOfTheDecimatedWeightOfSU2OverTheLinksOutsideTheForest4D.inc_site' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KantorovichRowOfTheDecimatedWeightOfSU2OverTheLinksOutsideTheForest4D.sum_inc_site_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KantorovichRowOfTheDecimatedWeightOfSU2OverTheLinksOutsideTheForest4D.sum_inc_plaq_word' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KantorovichRowOfTheDecimatedWeightOfSU2OverTheLinksOutsideTheForest4D.sum_frozenSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KantorovichRowOfTheDecimatedWeightOfSU2OverTheLinksOutsideTheForest4D.sum_coverLink' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KantorovichRowOfTheDecimatedWeightOfSU2OverTheLinksOutsideTheForest4D.sum_ne_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KantorovichRowOfTheDecimatedWeightOfSU2OverTheLinksOutsideTheForest4D.inc_mul_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KantorovichRowOfTheDecimatedWeightOfSU2OverTheLinksOutsideTheForest4D.sum_triPlaq_set' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KantorovichRowOfTheDecimatedWeightOfSU2OverTheLinksOutsideTheForest4D.sum_medPlaq_set' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KantorovichRowOfTheDecimatedWeightOfSU2OverTheLinksOutsideTheForest4D.frozen_part_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KantorovichRowOfTheDecimatedWeightOfSU2OverTheLinksOutsideTheForest4D.rowC_free_row_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

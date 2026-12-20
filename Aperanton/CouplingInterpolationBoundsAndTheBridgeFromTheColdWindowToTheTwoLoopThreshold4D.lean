@@ -9,6 +9,7 @@ import Aperanton.OneColdBoxAboveTheThresholdIsTheAnchorOfTheTarget4D
 import Aperanton.ClayMasterAssembly4D
 import Aperanton.FiniteCeilingCriticalPointAndBoundedCouplingUNB4D
 import Aperanton.FluxSurfaceGasStarTableAndColdWindowStatement4D
+import Aperanton.CurvatureOfTheReadTiltAskedOnlyWhereTheComparisonRises4D
 
 /-!
 # Coupling-interpolation bounds of the comparison, and the bridge from the cold window to the
@@ -20,8 +21,10 @@ The module imports root 1405 (`SparseWilsonResponse4D`, for the nodes `node y h 
 of a mesh of couplings and the telescoping sum over them), root 1406
 (`RepairedWall1ClayCompleteBridge4D`), root 1283
 (`OneColdBoxAboveTheThresholdIsTheAnchorOfTheTarget4D`), root 1264 (`ClayMasterAssembly4D`),
-root 701 (`FiniteCeilingCriticalPointAndBoundedCouplingUNB4D`) and root 1305
-(`FluxSurfaceGasStarTableAndColdWindowStatement4D`), and uses their statements by name.
+root 701 (`FiniteCeilingCriticalPointAndBoundedCouplingUNB4D`), root 1305
+(`FluxSurfaceGasStarTableAndColdWindowStatement4D`) and root 1491
+(`CurvatureOfTheReadTiltAskedOnlyWhereTheComparisonRises4D`, for the read tilt of roots 1483 and
+1488 with its slope and its curvature), and uses their statements by name.
 
 ## What it binds
 `A(β, N) = swapDefect4D G s β N` is the comparison of the side `N` at the coupling `β`.
@@ -139,6 +142,62 @@ which is that `β_uv` is at least the one-loop slope of the carrier.
   `k < n` there is a coupling `c` with `b_k ≤ c < β_uv`, `A(c, 2 ^ k M) ≤ 1 / 75` and
   `defectSlope` above `n / (1200 (β_uv - b_0))`. If the bound from a coupling `β₀ ≥ 0` to
   `β_uv` fails at one level `r > 0`, this holds at every base side and every `n ≥ 1`.
+* `CIB7` (`tangentAtOne`, `tangentAtOne_one`, `tangentAtOne_zero`, `hasDerivAt_tangentAtOne`,
+  `tangentAtOne_sub_eq_integral`, `eq_add_slope_add_integral_tangent`, `clipLevels`,
+  `abs_clipLevels_sub_le`, `clippedTangent`, `clippedTangent_one`, `clippedTangent_zero`,
+  `clippedTangentDeriv`, `bandCurv`, `switchPoints`, `countable_setOf_eq_and_deriv_ne`,
+  `countable_switchPoints`, `hasDerivAt_clippedTangent`, `clippedTangentDeriv_le_bandCurv`,
+  `intervalIntegrable_clippedTangentDeriv`, `intervalIntegrable_bandCurv`,
+  `clippedTangent_sub_eq_integral`, `absolutelyContinuousOnInterval_clippedTangent`,
+  `clippedTangent_le_add_integral_bandCurv`, `le_add_of_integral_bandCurv_le`,
+  `integral_bandCurv_le_half_of_le`, `continuous_readCurv`, `readTangent`, `readBandCurv`,
+  `readBandIntegral`, `swapDefect4D_eq_sub_slope_add_integral_readCurv`,
+  `swapDefect4D_le_of_readBandIntegral`, `readBandIntegral_le_half_of_readCurv_le`,
+  `swapDefect4D_le_one_fortyfifth_of_readBandIntegral`,
+  `swapDefect4D_thirtytwo_le_cold_of_readBandIntegral`,
+  `lastColdOf_thirtytwo_ge_of_readBandIntegral`, `anchor_of_readBandIntegral`,
+  `interpolationBound_of_readBandIntegral`, `lastColdOf_thirtytwo_pow_ge_of_readBandIntegrals`,
+  `unboundedCold_of_readBandIntegrals`,
+  `simple_gap_along_lastCold_and_tendsto_of_readBandIntegrals`). THE TANGENT EXTRAPOLATED TO
+  TILT ONE AND THE BAND INTEGRAL OF THE READ TILT. For real functions with `f' = g` and
+  `g' = h` everywhere, `Q(t) = f t + (1 - t) g t` is the value at tilt one of the tangent of `f`
+  at `t`: `Q(1) = f 1`, `Q(0) = f 0 + g 0` and `Q' = (1 - t) h`; for `h` continuous,
+  `Q(v) - Q(u)` is the integral over `[u, v]` of `(1 - t) h t` with the sign of `h`, so
+  `f 1 = f 0 + g 0 + ∫ t in 0..1, (1 - t) h t`. The clipped maximum is the larger of `f` and
+  `Q`, cut off between two levels `a` and `B`. Its switching points (where the slope vanishes
+  with a curvature that is not zero, or `f` or `Q` meets a level with a derivative that is not
+  zero) are countably many; at every other tilt below one it has the derivative
+  `clippedTangentDeriv`, which is `(1 - t) h t` where `f` rises and `a < Q < B`, is `g t ≤ 0`
+  where `f` does not rise and `a < f < B`, and is `0` at every other tilt; for `h` continuous
+  that derivative is integrable on `[0, 1]`, and for `0 ≤ u ≤ v ≤ 1` the clipped maximum at
+  `v` less the clipped maximum at `u` is its integral over `[u, v]`: the clipped maximum is
+  absolutely continuous on `[0, 1]`. So over `[u, v]` it rises by at most the band integral,
+  the integral of `(1 - t) h t` over the rising tilts with `a < Q < B`; and if `f 0 ≤ a`,
+  `f 0 + g 0 ≤ a` and the band integral over `[0, 1]` is at most `I` with `a + I < B`, then
+  `f 1 ≤ a + I`. A ceiling `h ≤ w`, `w ≥ 0`, asked at those tilts only, gives a band integral
+  at most `w / 2`. FOR THE READ TILT of roots 1483 and 1488 (`readDefect` with the slope
+  `readShift` and the curvature `readCurv`, which is continuous in the tilt), from the setting
+  `b ≥ 0` of the coarse boxes of the side `N` to the setting `β ≥ 0` of the fine boxes of the
+  side `2 N`: `A(β, 2 N) = A(b, N) - b defectSlope(b, N) + ∫ t in 0..1, (1 - t) readCurv t`;
+  and with `readBandIntegral` the band integral between the levels `a` and `B`: if
+  `A(b, N) ≤ a`, `A(b, N) - b defectSlope(b, N) ≤ a` and the band integral is at most `I` with
+  `a + I < B`, then `A(β, 2 N) ≤ a + I`. From a cold box `(b, N)` at which the slope of the
+  comparison is nonnegative, a band integral between `1 / 80` and `1 / 44` of at most
+  `7 / 720` gives `A(β, 2 N) ≤ 1 / 45` (`1 / 80 + 7 / 720 = 1 / 45`), and for the real part of
+  the character of a continuous unitary representation the cold box `(β, 32 N)`. AT THE LAST
+  COLD COUPLING `b_N` of the side `N` of a compact connected simple Lie group, where the
+  comparison is `1 / 80` and its slope is nonnegative (root 1400's `MUV7b`), that band
+  integral from `b_N` to `β ≥ 0` gives `A(β, 2 N) ≤ 1 / 45`, the cold box `(β, 32 N)` and
+  `β ≤ b_{32 N}`; with `β_uv ≤ β` it gives the anchor of root 1283 on the base side `32 N`
+  and the interpolation bound to `β_uv` from every `β₀ ≥ 0`, from every `N₀` and at every
+  level `r > 0`; asked at the stages `k < K` along the sides `32 ^ k M`, from `b_k` to
+  `b_k + δ_k` with `δ_k ≥ 0`, it gives `b_0 + δ_0 + ... + δ_{K-1} ≤ b_K`; and asked at every
+  stage with steps of unbounded partial sums it gives cold boxes at unbounded couplings, the
+  gap `(13 / 80) / (M a_UV)` of the datum of the time-slice fields along the last cold
+  couplings of the base, and the last cold couplings tending to infinity. The read tilt
+  carries the coarse weight read on the fine box to the fine weight; it is another tilt than
+  the move of the setting onto the squares of the coarse planes of roots 1498 to 1500, whose
+  curvature those roots hold at its two ends, and no statement of this module uses that move.
 
 ## From which hypotheses
 Every statement takes the hypotheses it names and no other: a compact group with a continuous
@@ -155,6 +214,15 @@ take a cold box and the interpolation bound as hypotheses, and with them the san
 four statements on the fields and the statement on the tower where they name them;
 `anchor_iff_interpolationBound` and `freeLanding_iff_interpolationBound` are equivalences and
 take none of these three.
+The statements of `CIB7` on real functions take the two derivatives at every real tilt, and
+from `tangentAtOne_sub_eq_integral` on the continuity of the second; `hasDerivAt_clippedTangent`
+takes a tilt below one that is no switching point. The statements on the read tilt take a
+continuous plaquette function, and the settings `b, β ≥ 0` where they name them. The band
+integral with its bound is a hypothesis of every statement from
+`swapDefect4D_le_of_readBandIntegral` on, at every stage where a statement has stages;
+`swapDefect4D_le_one_fortyfifth_of_readBandIntegral` and
+`swapDefect4D_thirtytwo_le_cold_of_readBandIntegral` take in addition the cold box `(b, N)` and
+a nonnegative slope there, and the statements at the last cold couplings take neither.
 
 ## What is on file and what is added
 On file: the tangent line of `log Z` and the bounds of the slope on a window
@@ -179,6 +247,18 @@ and its equivalence with a cold coupling at or above the threshold, with the anc
 free landing and, taken to every threshold, with cold boxes at unbounded couplings; the welds
 from the bound; the length of the step for SU(2); and the rate of `CIB6`, which is the finite
 form of root 673's `FS6` with the constant of root 122.
+For `CIB7`, on file: the read tilt with its slope (root 1483), its slope at tilt zero and its
+curvature (root 1488), and the step along it from a ceiling `w` of the curvature, asked at
+every tilt (root 1488), at the cold tilts (root 1489) and at the cold tilts at which the
+comparison rises (root 1491), each with the bound `A(b, N) + s₀ + w / 2`; the sign of the
+slope at the last cold coupling (root 1400, `MUV7b`); from `1 / 45` at a side to a cold box at
+sixteen times that side (`OptimalFourDimSymBoxContraction4D`). Added in `CIB7`: the tangent
+extrapolated to tilt one with its derivative and the signed identity; the clipped maximum as
+the integral of its derivative, with its switching points; the band integral in the place of
+a ceiling of the curvature, which a ceiling gives and which weighs the curvature at the tilt
+`t` by `1 - t`; the step of the read tilt from it, at the last cold couplings with no term of
+the first order; and its welds with the anchor, the interpolation bound and the last cold
+couplings.
 
 ## What it does not prove
 No mean action of Wilson's weight is computed or bounded at any coupling of any group, beyond
@@ -1569,6 +1649,911 @@ theorem exists_band_slope_gt_of_not_interpolationBound
   exact hno (interpolationBound_of_coldCoupling_ge L.carrier.rep hβ₀ hex hr)
 
 end CIB6Necessity
+
+/-! ## Section 7 (`CIB7`): The Tangent Extrapolated to Tilt One and the Band Integral of the
+Read Tilt -/
+
+section CIB7TangentAtTiltOne
+
+open Aperanton.SecondOrderPartOfTheCentredStepThroughTheVarianceAlongTheTilt4D
+open Aperanton.StepAlongTheTiltFromTheCoarseWeightReadOnTheFineBoxToTheFineWeight4D
+open Aperanton.FineSquaresUnderTheBlockFieldAndTheSlopeOfTheReadTiltAtTiltZero4D
+open Aperanton.OptimalFourDimSymBoxContraction4D
+open Aperanton.DressedBlockedTheory4D (boxHalf4D_double_eq boxFull4D_double_eq)
+
+/-! ### `CIB7a`: the tangent extrapolated to tilt one -/
+
+/-- **`CIB7a` (`tangentAtOne`).** The value at tilt one of the tangent line of `f` at the tilt
+    `t`, where `g` is the slope of `f`: `f t + (1 - t) g t`. -/
+def tangentAtOne (f g : ℝ → ℝ) (t : ℝ) : ℝ := f t + (1 - t) * g t
+
+/-- At tilt one the extrapolated tangent is the function. -/
+lemma tangentAtOne_one (f g : ℝ → ℝ) : tangentAtOne f g 1 = f 1 := by
+  unfold tangentAtOne
+  rw [sub_self, zero_mul, add_zero]
+
+/-- At tilt zero the extrapolated tangent is the value plus the slope. -/
+lemma tangentAtOne_zero (f g : ℝ → ℝ) : tangentAtOne f g 0 = f 0 + g 0 := by
+  unfold tangentAtOne
+  rw [sub_zero, one_mul]
+
+/-- **`CIB7a` (`hasDerivAt_tangentAtOne`). THE DERIVATIVE OF THE EXTRAPOLATED TANGENT.** For real
+    functions with `f' = g` and `g' = h` everywhere: the tangent extrapolated to tilt one has
+    the derivative `(1 - t) h t` at every `t`. -/
+theorem hasDerivAt_tangentAtOne {f g h : ℝ → ℝ} (hf : ∀ t : ℝ, HasDerivAt f (g t) t)
+    (hg : ∀ t : ℝ, HasDerivAt g (h t) t) (t : ℝ) :
+    HasDerivAt (tangentAtOne f g) ((1 - t) * h t) t := by
+  have h1 : HasDerivAt (fun y : ℝ ↦ 1 - y) (-1) t := (hasDerivAt_id' t).const_sub 1
+  have h2 : HasDerivAt (fun y : ℝ ↦ (1 - y) * g y) (-1 * g t + (1 - t) * h t) t :=
+    h1.mul (hg t)
+  have h3 : HasDerivAt (fun y : ℝ ↦ f y + (1 - y) * g y)
+      (g t + (-1 * g t + (1 - t) * h t)) t := (hf t).add h2
+  have h4 : HasDerivAt (fun y : ℝ ↦ f y + (1 - y) * g y) ((1 - t) * h t) t :=
+    h3.congr_deriv (by ring)
+  exact h4
+
+/-- **`CIB7a` (`tangentAtOne_sub_eq_integral`). THE SIGNED IDENTITY.** For real functions with
+    `f' = g`, `g' = h` everywhere and `h` continuous, and all real `u, v`: the extrapolated
+    tangent at `v` less the extrapolated tangent at `u` is the integral over `[u, v]` of
+    `(1 - t) h t`, with the sign of `h`. -/
+theorem tangentAtOne_sub_eq_integral {f g h : ℝ → ℝ} (hf : ∀ t : ℝ, HasDerivAt f (g t) t)
+    (hg : ∀ t : ℝ, HasDerivAt g (h t) t) (hh : Continuous h) (u v : ℝ) :
+    tangentAtOne f g v - tangentAtOne f g u = ∫ t in u..v, (1 - t) * h t := by
+  have hc : Continuous fun t : ℝ ↦ (1 - t) * h t :=
+    (continuous_const.sub continuous_id').mul hh
+  exact (intervalIntegral.integral_eq_sub_of_hasDerivAt
+    (fun t _ ↦ hasDerivAt_tangentAtOne hf hg t) (hc.intervalIntegrable u v)).symm
+
+/-- **`CIB7a` (`eq_add_slope_add_integral_tangent`). THE VALUE AT TILT ONE.** For real functions
+    with `f' = g`, `g' = h` everywhere and `h` continuous:
+    `f 1 = f 0 + g 0 + ∫ t in 0..1, (1 - t) h t`. -/
+theorem eq_add_slope_add_integral_tangent {f g h : ℝ → ℝ}
+    (hf : ∀ t : ℝ, HasDerivAt f (g t) t) (hg : ∀ t : ℝ, HasDerivAt g (h t) t)
+    (hh : Continuous h) :
+    f 1 = f 0 + g 0 + ∫ t in (0 : ℝ)..1, (1 - t) * h t := by
+  have h1 := tangentAtOne_sub_eq_integral hf hg hh 0 1
+  rw [tangentAtOne_one, tangentAtOne_zero] at h1
+  linarith
+
+/-! ### `CIB7b`: the maximum of the function and its extrapolated tangent, cut off between two
+levels -/
+
+/-- **`CIB7b` (`clipLevels`).** A real number cut off between the levels `a` and `B`:
+    `max a (min B x)`. -/
+def clipLevels (a B x : ℝ) : ℝ := max a (min B x)
+
+/-- The cut-off between two levels does not increase a distance. -/
+lemma abs_clipLevels_sub_le (a B x y : ℝ) :
+    |clipLevels a B x - clipLevels a B y| ≤ |x - y| := by
+  have h1 : |min B x - min B y| ≤ |x - y| :=
+    (abs_min_sub_min_le_max B x B y).trans (by simp)
+  have h2 : |max a (min B x) - max a (min B y)| ≤ |min B x - min B y| :=
+    (abs_max_sub_max_le_max a (min B x) a (min B y)).trans (by simp)
+  exact h2.trans h1
+
+/-- **`CIB7b` (`clippedTangent`).** The maximum of `f` and of its tangent extrapolated to tilt
+    one, cut off between the levels `a` and `B`. -/
+def clippedTangent (f g : ℝ → ℝ) (a B t : ℝ) : ℝ :=
+  clipLevels a B (max (f t) (tangentAtOne f g t))
+
+/-- At tilt one the clipped maximum is `f 1` cut off between the levels. -/
+lemma clippedTangent_one (f g : ℝ → ℝ) (a B : ℝ) :
+    clippedTangent f g a B 1 = max a (min B (f 1)) := by
+  unfold clippedTangent clipLevels
+  rw [tangentAtOne_one, max_self]
+
+/-- At tilt zero the clipped maximum is the larger of `f 0` and `f 0 + g 0`, cut off between the
+    levels. -/
+lemma clippedTangent_zero (f g : ℝ → ℝ) (a B : ℝ) :
+    clippedTangent f g a B 0 = max a (min B (max (f 0) (f 0 + g 0))) := by
+  unfold clippedTangent clipLevels
+  rw [tangentAtOne_zero]
+
+/-- **`CIB7b` (`clippedTangentDeriv`).** The derivative of the clipped maximum away from its
+    switching points. At a tilt where `f` rises (`0 < g t`) it is `(1 - t) h t` if the
+    extrapolated tangent lies strictly between the levels, and `0` if not; at a tilt where `f`
+    does not rise it is `g t` if `f t` lies strictly between the levels, and `0` if not. -/
+def clippedTangentDeriv (f g h : ℝ → ℝ) (a B t : ℝ) : ℝ :=
+  if 0 < g t then
+    if a < tangentAtOne f g t ∧ tangentAtOne f g t < B then (1 - t) * h t else 0
+  else if a < f t ∧ f t < B then g t else 0
+
+/-- **`CIB7b` (`bandCurv`).** The integrand of the band integral: `(1 - t) h t` at the tilts at
+    which `f` rises and its extrapolated tangent lies strictly between the levels `a` and `B`,
+    and `0` at every other tilt. -/
+def bandCurv (f g h : ℝ → ℝ) (a B t : ℝ) : ℝ :=
+  if 0 < g t ∧ a < tangentAtOne f g t ∧ tangentAtOne f g t < B then (1 - t) * h t else 0
+
+/-- **`CIB7b` (`switchPoints`).** The switching points of the clipped maximum: the tilts at
+    which the slope vanishes with a curvature that is not zero, at which `f` meets a level with
+    a slope that is not zero, or at which the extrapolated tangent meets a level with a
+    derivative that is not zero. -/
+def switchPoints (f g h : ℝ → ℝ) (a B : ℝ) : Set ℝ :=
+  {t : ℝ | g t = 0 ∧ h t ≠ 0} ∪ {t : ℝ | f t = a ∧ g t ≠ 0} ∪ {t : ℝ | f t = B ∧ g t ≠ 0} ∪
+    {t : ℝ | tangentAtOne f g t = a ∧ (1 - t) * h t ≠ 0} ∪
+    {t : ℝ | tangentAtOne f g t = B ∧ (1 - t) * h t ≠ 0}
+
+/-- **`CIB7b` (`countable_setOf_eq_and_deriv_ne`).** The points at which a real function that is
+    differentiable everywhere takes the value `c` with a derivative that is not zero are
+    countably many: each of them is isolated among them. -/
+theorem countable_setOf_eq_and_deriv_ne {φ φ' : ℝ → ℝ}
+    (hφ : ∀ t : ℝ, HasDerivAt φ (φ' t) t) (c : ℝ) :
+    {t : ℝ | φ t = c ∧ φ' t ≠ 0}.Countable := by
+  have hsub : {t : ℝ | φ t = c ∧ φ' t ≠ 0} ⊆ {x ∈ {t : ℝ | φ t = c ∧ φ' t ≠ 0} |
+      𝓝[{t : ℝ | φ t = c ∧ φ' t ≠ 0} ∩ Set.Ioi x] x = ⊥} := by
+    intro x hx
+    refine And.intro hx ?_
+    have hne : ∀ᶠ z in 𝓝[≠] x, φ z ≠ c := (hφ x).eventually_ne hx.2
+    have h1 : {z : ℝ | φ z ≠ c} ∈ 𝓝[{t : ℝ | φ t = c ∧ φ' t ≠ 0} ∩ Set.Ioi x] x :=
+      nhdsWithin_mono x (fun z hz ↦ ne_of_gt hz.2) hne
+    have h2 := Filter.inter_mem h1 (self_mem_nhdsWithin (a := x)
+      (s := {t : ℝ | φ t = c ∧ φ' t ≠ 0} ∩ Set.Ioi x))
+    refine Filter.empty_mem_iff_bot.mp (Filter.mem_of_superset h2 ?_)
+    rintro z ⟨hz1, hz2, -⟩
+    exact (hz1 hz2.1).elim
+  exact (countable_setOfPred_isolated_right_within
+    (s := {t : ℝ | φ t = c ∧ φ' t ≠ 0})).mono hsub
+
+/-- **`CIB7b` (`countable_switchPoints`).** For real functions with `f' = g` and `g' = h`
+    everywhere and all levels: the switching points are countably many. -/
+theorem countable_switchPoints {f g h : ℝ → ℝ} (hf : ∀ t : ℝ, HasDerivAt f (g t) t)
+    (hg : ∀ t : ℝ, HasDerivAt g (h t) t) (a B : ℝ) : (switchPoints f g h a B).Countable := by
+  unfold switchPoints
+  exact ((((countable_setOf_eq_and_deriv_ne hg 0).union
+    (countable_setOf_eq_and_deriv_ne hf a)).union
+    (countable_setOf_eq_and_deriv_ne hf B)).union
+    (countable_setOf_eq_and_deriv_ne (hasDerivAt_tangentAtOne hf hg) a)).union
+    (countable_setOf_eq_and_deriv_ne (hasDerivAt_tangentAtOne hf hg) B)
+
+/-- A function with the derivative zero at a point keeps it after the cut-off between two
+    levels. -/
+private lemma hasDerivAt_clipLevels_zero (a B : ℝ) {M : ℝ → ℝ} {t : ℝ}
+    (hM : HasDerivAt M 0 t) : HasDerivAt (fun y : ℝ ↦ clipLevels a B (M y)) 0 t := by
+  rw [hasDerivAt_iff_isLittleO] at hM ⊢
+  simp only [smul_zero, sub_zero] at hM ⊢
+  refine Asymptotics.IsBigO.trans_isLittleO (Asymptotics.IsBigO.of_bound' ?_) hM
+  exact Filter.Eventually.of_forall fun y ↦
+    ((Real.norm_eq_abs _).le.trans (abs_clipLevels_sub_le a B (M y) (M t))).trans
+      (Real.norm_eq_abs _).ge
+
+/-- The maximum of two functions with the derivative zero at a point has the derivative zero
+    there. -/
+private lemma hasDerivAt_max_zero {p q : ℝ → ℝ} {t : ℝ} (hp : HasDerivAt p 0 t)
+    (hq : HasDerivAt q 0 t) : HasDerivAt (fun y : ℝ ↦ max (p y) (q y)) 0 t := by
+  rw [hasDerivAt_iff_isLittleO] at hp hq ⊢
+  simp only [smul_zero, sub_zero] at hp hq ⊢
+  refine Asymptotics.IsBigO.trans_isLittleO (Asymptotics.IsBigO.of_bound' ?_)
+    (hp.abs_left.add hq.abs_left)
+  exact Filter.Eventually.of_forall fun y ↦ by
+    have h1 : |max (p y) (q y) - max (p t) (q t)| ≤ |p y - p t| + |q y - q t| :=
+      (abs_max_sub_max_le_max _ _ _ _).trans
+        (max_le_add_of_nonneg (abs_nonneg _) (abs_nonneg _))
+    exact ((Real.norm_eq_abs _).le.trans h1).trans
+      ((le_abs_self _).trans (Real.norm_eq_abs _).ge)
+
+/-- **`CIB7b` (`hasDerivAt_clippedTangent`). THE DERIVATIVE OF THE CLIPPED MAXIMUM.** For real
+    functions with `f' = g` and `g' = h` everywhere, all levels `a, B` and a tilt `t < 1` that
+    is no switching point: the clipped maximum has the derivative `clippedTangentDeriv` at `t`.
+    Where `f` rises the maximum is the extrapolated tangent near `t`; where `f` falls it is `f`
+    near `t`; where the slope and the curvature vanish together both have the derivative
+    zero. -/
+theorem hasDerivAt_clippedTangent {f g h : ℝ → ℝ} (hf : ∀ t : ℝ, HasDerivAt f (g t) t)
+    (hg : ∀ t : ℝ, HasDerivAt g (h t) t) (a B : ℝ) {t : ℝ} (ht1 : t < 1)
+    (ht : t ∉ switchPoints f g h a B) :
+    HasDerivAt (clippedTangent f g a B) (clippedTangentDeriv f g h a B t) t := by
+  have h1t : 0 < 1 - t := by linarith
+  have hE1 : g t = 0 → h t = 0 := fun h0 ↦ by
+    by_contra hne
+    exact ht (Or.inl (Or.inl (Or.inl (Or.inl (And.intro h0 hne)))))
+  have hE2a : f t = a → g t = 0 := fun h0 ↦ by
+    by_contra hne
+    exact ht (Or.inl (Or.inl (Or.inl (Or.inr (And.intro h0 hne)))))
+  have hE2b : f t = B → g t = 0 := fun h0 ↦ by
+    by_contra hne
+    exact ht (Or.inl (Or.inl (Or.inr (And.intro h0 hne))))
+  have hE3a : tangentAtOne f g t = a → h t = 0 := fun h0 ↦ by
+    by_contra hne
+    exact ht (Or.inl (Or.inr (And.intro h0 (mul_ne_zero h1t.ne' hne))))
+  have hE3b : tangentAtOne f g t = B → h t = 0 := fun h0 ↦ by
+    by_contra hne
+    exact ht (Or.inr (And.intro h0 (mul_ne_zero h1t.ne' hne)))
+  have hgc : Continuous g := continuous_iff_continuousAt.mpr fun y ↦ (hg y).continuousAt
+  have hfc : Continuous f := continuous_iff_continuousAt.mpr fun y ↦ (hf y).continuousAt
+  have hQ := hasDerivAt_tangentAtOne hf hg
+  have hQc : Continuous (tangentAtOne f g) :=
+    continuous_iff_continuousAt.mpr fun y ↦ (hQ y).continuousAt
+  have hprod : Continuous fun y : ℝ ↦ (1 - y) * g y :=
+    (continuous_const.sub continuous_id').mul hgc
+  rcases lt_trichotomy (g t) 0 with hneg | hzero | hpos
+  · -- `f` falls at `t`: near `t` the maximum is `f`
+    have hev : ∀ᶠ y in 𝓝 t, tangentAtOne f g y < f y := by
+      have h2 : ∀ᶠ y in 𝓝 t, (1 - y) * g y < 0 :=
+        (isOpen_lt hprod continuous_const).mem_nhds (mul_neg_of_pos_of_neg h1t hneg)
+      filter_upwards [h2] with y hy
+      unfold tangentAtOne
+      linarith
+    have hng : ¬ 0 < g t := not_lt.mpr hneg.le
+    have hD : clippedTangentDeriv f g h a B t = if a < f t ∧ f t < B then g t else 0 := by
+      unfold clippedTangentDeriv
+      rw [ite_eq_right hng]
+    rw [hD]
+    have hfa : f t ≠ a := fun e ↦ hneg.ne (hE2a e)
+    have hfB : f t ≠ B := fun e ↦ hneg.ne (hE2b e)
+    rcases lt_or_gt_of_ne hfa with hlt | hgt
+    · have hcond : ¬ (a < f t ∧ f t < B) := fun hc ↦ lt_asymm hc.1 hlt
+      rw [ite_eq_right hcond]
+      have hev2 : ∀ᶠ y in 𝓝 t, f y < a := (isOpen_lt hfc continuous_const).mem_nhds hlt
+      refine (hasDerivAt_const t a).congr_of_eventuallyEq ?_
+      filter_upwards [hev, hev2] with y hy1 hy2
+      simp only [clippedTangent, clipLevels]
+      rw [max_eq_left hy1.le]
+      exact max_eq_left ((min_le_right B (f y)).trans hy2.le)
+    · have hgt' : a < f t := hgt
+      rcases lt_or_gt_of_ne hfB with hltB | hgtB
+      · rw [ite_eq_left (And.intro hgt' hltB)]
+        have hev2 : ∀ᶠ y in 𝓝 t, a < f y := (isOpen_lt continuous_const hfc).mem_nhds hgt'
+        have hev3 : ∀ᶠ y in 𝓝 t, f y < B := (isOpen_lt hfc continuous_const).mem_nhds hltB
+        refine (hf t).congr_of_eventuallyEq ?_
+        filter_upwards [hev, hev2, hev3] with y hy1 hy2 hy3
+        simp only [clippedTangent, clipLevels]
+        rw [max_eq_left hy1.le, min_eq_right hy3.le, max_eq_right hy2.le]
+      · have hgtB' : B < f t := hgtB
+        have hcond : ¬ (a < f t ∧ f t < B) := fun hc ↦ lt_asymm hc.2 hgtB'
+        rw [ite_eq_right hcond]
+        have hev2 : ∀ᶠ y in 𝓝 t, B < f y := (isOpen_lt continuous_const hfc).mem_nhds hgtB'
+        refine (hasDerivAt_const t (max a B)).congr_of_eventuallyEq ?_
+        filter_upwards [hev, hev2] with y hy1 hy2
+        simp only [clippedTangent, clipLevels]
+        rw [max_eq_left hy1.le, min_eq_left hy2.le]
+  · -- the slope vanishes at `t`, and so does the curvature: both have the derivative zero
+    have hh0 : h t = 0 := hE1 hzero
+    have hng : ¬ 0 < g t := by
+      rw [hzero]
+      exact lt_irrefl 0
+    have hD : clippedTangentDeriv f g h a B t = 0 := by
+      unfold clippedTangentDeriv
+      rw [ite_eq_right hng, hzero, ite_self]
+    rw [hD]
+    have hf0 : HasDerivAt f 0 t := by
+      have h3 := hf t
+      rwa [hzero] at h3
+    have hQ0 : HasDerivAt (tangentAtOne f g) 0 t := by
+      have h3 := hQ t
+      rwa [hh0, mul_zero] at h3
+    exact hasDerivAt_clipLevels_zero a B (hasDerivAt_max_zero hf0 hQ0)
+  · -- `f` rises at `t`: near `t` the maximum is the extrapolated tangent
+    have hev : ∀ᶠ y in 𝓝 t, f y < tangentAtOne f g y := by
+      have h2 : ∀ᶠ y in 𝓝 t, 0 < (1 - y) * g y :=
+        (isOpen_lt continuous_const hprod).mem_nhds (mul_pos h1t hpos)
+      filter_upwards [h2] with y hy
+      unfold tangentAtOne
+      linarith
+    have hD : clippedTangentDeriv f g h a B t =
+        if a < tangentAtOne f g t ∧ tangentAtOne f g t < B then (1 - t) * h t else 0 := by
+      unfold clippedTangentDeriv
+      rw [ite_eq_left hpos]
+    rw [hD]
+    by_cases hh0 : h t = 0
+    · have hval : (if a < tangentAtOne f g t ∧ tangentAtOne f g t < B then (1 - t) * h t
+          else 0) = 0 := by
+        rw [hh0, mul_zero, ite_self]
+      rw [hval]
+      have hQ0 : HasDerivAt (tangentAtOne f g) 0 t := by
+        have h3 := hQ t
+        rwa [hh0, mul_zero] at h3
+      have hM : HasDerivAt (fun y : ℝ ↦ max (f y) (tangentAtOne f g y)) 0 t := by
+        refine hQ0.congr_of_eventuallyEq ?_
+        filter_upwards [hev] with y hy
+        exact max_eq_right hy.le
+      exact hasDerivAt_clipLevels_zero a B hM
+    · have hQa : tangentAtOne f g t ≠ a := fun e ↦ hh0 (hE3a e)
+      have hQB : tangentAtOne f g t ≠ B := fun e ↦ hh0 (hE3b e)
+      rcases lt_or_gt_of_ne hQa with hlt | hgt
+      · have hcond : ¬ (a < tangentAtOne f g t ∧ tangentAtOne f g t < B) :=
+          fun hc ↦ lt_asymm hc.1 hlt
+        rw [ite_eq_right hcond]
+        have hev2 : ∀ᶠ y in 𝓝 t, tangentAtOne f g y < a :=
+          (isOpen_lt hQc continuous_const).mem_nhds hlt
+        refine (hasDerivAt_const t a).congr_of_eventuallyEq ?_
+        filter_upwards [hev, hev2] with y hy1 hy2
+        simp only [clippedTangent, clipLevels]
+        rw [max_eq_right hy1.le]
+        exact max_eq_left ((min_le_right B (tangentAtOne f g y)).trans hy2.le)
+      · have hgt' : a < tangentAtOne f g t := hgt
+        rcases lt_or_gt_of_ne hQB with hltB | hgtB
+        · rw [ite_eq_left (And.intro hgt' hltB)]
+          have hev2 : ∀ᶠ y in 𝓝 t, a < tangentAtOne f g y :=
+            (isOpen_lt continuous_const hQc).mem_nhds hgt'
+          have hev3 : ∀ᶠ y in 𝓝 t, tangentAtOne f g y < B :=
+            (isOpen_lt hQc continuous_const).mem_nhds hltB
+          refine (hQ t).congr_of_eventuallyEq ?_
+          filter_upwards [hev, hev2, hev3] with y hy1 hy2 hy3
+          simp only [clippedTangent, clipLevels]
+          rw [max_eq_right hy1.le, min_eq_right hy3.le, max_eq_right hy2.le]
+        · have hgtB' : B < tangentAtOne f g t := hgtB
+          have hcond : ¬ (a < tangentAtOne f g t ∧ tangentAtOne f g t < B) :=
+            fun hc ↦ lt_asymm hc.2 hgtB'
+          rw [ite_eq_right hcond]
+          have hev2 : ∀ᶠ y in 𝓝 t, B < tangentAtOne f g y :=
+            (isOpen_lt continuous_const hQc).mem_nhds hgtB'
+          refine (hasDerivAt_const t (max a B)).congr_of_eventuallyEq ?_
+          filter_upwards [hev, hev2] with y hy1 hy2
+          simp only [clippedTangent, clipLevels]
+          rw [max_eq_right hy1.le, min_eq_left hy2.le]
+
+/-- **`CIB7b` (`clippedTangentDeriv_le_bandCurv`).** At every tilt the derivative of the clipped
+    maximum is at most the integrand of the band integral: the two are equal where `f` rises,
+    and where `f` does not rise the first is `g t ≤ 0` or `0` and the second is `0`. -/
+theorem clippedTangentDeriv_le_bandCurv (f g h : ℝ → ℝ) (a B t : ℝ) :
+    clippedTangentDeriv f g h a B t ≤ bandCurv f g h a B t := by
+  unfold clippedTangentDeriv bandCurv
+  by_cases hpos : 0 < g t
+  · by_cases hband : a < tangentAtOne f g t ∧ tangentAtOne f g t < B
+    · exact le_of_eq (by
+        rw [ite_eq_left hpos, ite_eq_left hband, ite_eq_left (And.intro hpos hband)])
+    · have hn : ¬ (0 < g t ∧ a < tangentAtOne f g t ∧ tangentAtOne f g t < B) :=
+        fun hc ↦ hband hc.2
+      exact le_of_eq (by rw [ite_eq_left hpos, ite_eq_right hband, ite_eq_right hn])
+  · have hn : ¬ (0 < g t ∧ a < tangentAtOne f g t ∧ tangentAtOne f g t < B) :=
+      fun hc ↦ hpos hc.1
+    rw [ite_eq_right hpos, ite_eq_right hn]
+    by_cases hfb : a < f t ∧ f t < B
+    · exact (ite_eq_left hfb).le.trans (not_lt.mp hpos)
+    · exact (ite_eq_right hfb).le
+
+/-- The derivative of the clipped maximum is a measurable function of the tilt. -/
+private lemma measurable_clippedTangentDeriv {f g h : ℝ → ℝ} (hfc : Continuous f)
+    (hgc : Continuous g) (hhc : Continuous h) (hQc : Continuous (tangentAtOne f g))
+    (a B : ℝ) : Measurable (clippedTangentDeriv f g h a B) := by
+  have hband : MeasurableSet {t : ℝ | a < tangentAtOne f g t ∧ tangentAtOne f g t < B} :=
+    (measurableSet_lt measurable_const hQc.measurable).inter
+      (measurableSet_lt hQc.measurable measurable_const)
+  have hfband : MeasurableSet {t : ℝ | a < f t ∧ f t < B} :=
+    (measurableSet_lt measurable_const hfc.measurable).inter
+      (measurableSet_lt hfc.measurable measurable_const)
+  have hpos : MeasurableSet {t : ℝ | 0 < g t} :=
+    measurableSet_lt measurable_const hgc.measurable
+  have h1 : Measurable fun t : ℝ ↦
+      if a < tangentAtOne f g t ∧ tangentAtOne f g t < B then (1 - t) * h t else 0 :=
+    Measurable.ite hband ((measurable_const.sub measurable_id').mul hhc.measurable)
+      measurable_const
+  have h2 : Measurable fun t : ℝ ↦ if a < f t ∧ f t < B then g t else 0 :=
+    Measurable.ite hfband hgc.measurable measurable_const
+  exact Measurable.ite hpos h1 h2
+
+/-- The integrand of the band integral is a measurable function of the tilt. -/
+private lemma measurable_bandCurv {f g h : ℝ → ℝ} (hgc : Continuous g) (hhc : Continuous h)
+    (hQc : Continuous (tangentAtOne f g)) (a B : ℝ) : Measurable (bandCurv f g h a B) := by
+  have hset : MeasurableSet
+      {t : ℝ | 0 < g t ∧ a < tangentAtOne f g t ∧ tangentAtOne f g t < B} :=
+    (measurableSet_lt measurable_const hgc.measurable).inter
+      ((measurableSet_lt measurable_const hQc.measurable).inter
+        (measurableSet_lt hQc.measurable measurable_const))
+  exact Measurable.ite hset ((measurable_const.sub measurable_id').mul hhc.measurable)
+    measurable_const
+
+/-- A measurable function bounded on `[0, 1]` by a continuous function is integrable on
+    `[0, 1]`. -/
+private lemma intervalIntegrable_of_measurable_of_abs_le {F k : ℝ → ℝ} (hF : Measurable F)
+    (hk : Continuous k) (hle : ∀ t ∈ Set.Icc (0 : ℝ) 1, |F t| ≤ k t) :
+    IntervalIntegrable F volume 0 1 := by
+  refine (hk.intervalIntegrable 0 1).mono_fun' hF.aestronglyMeasurable ?_
+  refine (MeasureTheory.ae_restrict_iff' measurableSet_uIoc).mpr
+    (Filter.Eventually.of_forall fun t ht ↦ ?_)
+  rw [Set.uIoc_of_le (zero_le_one : (0 : ℝ) ≤ 1)] at ht
+  exact (Real.norm_eq_abs (F t)).le.trans (hle t ⟨ht.1.le, ht.2⟩)
+
+/-- **`CIB7b` (`intervalIntegrable_clippedTangentDeriv`).** For real functions with `f' = g`,
+    `g' = h` everywhere and `h` continuous: the derivative of the clipped maximum is integrable
+    on `[0, 1]`. It is measurable, and on `[0, 1]` its absolute value is at most `|h| + |g|`. -/
+theorem intervalIntegrable_clippedTangentDeriv {f g h : ℝ → ℝ}
+    (hf : ∀ t : ℝ, HasDerivAt f (g t) t) (hg : ∀ t : ℝ, HasDerivAt g (h t) t)
+    (hh : Continuous h) (a B : ℝ) :
+    IntervalIntegrable (clippedTangentDeriv f g h a B) volume 0 1 := by
+  have hgc : Continuous g := continuous_iff_continuousAt.mpr fun y ↦ (hg y).continuousAt
+  have hfc : Continuous f := continuous_iff_continuousAt.mpr fun y ↦ (hf y).continuousAt
+  have hQc : Continuous (tangentAtOne f g) :=
+    continuous_iff_continuousAt.mpr fun y ↦ (hasDerivAt_tangentAtOne hf hg y).continuousAt
+  refine intervalIntegrable_of_measurable_of_abs_le
+    (measurable_clippedTangentDeriv hfc hgc hh hQc a B) (k := fun t ↦ |h t| + |g t|)
+    (hh.abs.add hgc.abs) fun t ht ↦ ?_
+  have hone : |1 - t| ≤ 1 := by
+    rw [abs_le]
+    constructor <;> linarith [ht.1, ht.2]
+  have hmul : |(1 - t) * h t| ≤ |h t| := by
+    rw [abs_mul]
+    exact (mul_le_mul_of_nonneg_right hone (abs_nonneg (h t))).trans (one_mul _).le
+  have hh0 : 0 ≤ |h t| := abs_nonneg _
+  have hg0 : 0 ≤ |g t| := abs_nonneg _
+  unfold clippedTangentDeriv
+  split_ifs
+  · exact hmul.trans (le_add_of_nonneg_right hg0)
+  · rw [abs_zero]
+    exact add_nonneg hh0 hg0
+  · exact le_add_of_nonneg_left hh0
+  · rw [abs_zero]
+    exact add_nonneg hh0 hg0
+
+/-- **`CIB7b` (`intervalIntegrable_bandCurv`).** For real functions with `f' = g`, `g' = h`
+    everywhere and `h` continuous: the integrand of the band integral is integrable on
+    `[0, 1]`. -/
+theorem intervalIntegrable_bandCurv {f g h : ℝ → ℝ} (hf : ∀ t : ℝ, HasDerivAt f (g t) t)
+    (hg : ∀ t : ℝ, HasDerivAt g (h t) t) (hh : Continuous h) (a B : ℝ) :
+    IntervalIntegrable (bandCurv f g h a B) volume 0 1 := by
+  have hgc : Continuous g := continuous_iff_continuousAt.mpr fun y ↦ (hg y).continuousAt
+  have hQc : Continuous (tangentAtOne f g) :=
+    continuous_iff_continuousAt.mpr fun y ↦ (hasDerivAt_tangentAtOne hf hg y).continuousAt
+  refine intervalIntegrable_of_measurable_of_abs_le (measurable_bandCurv hgc hh hQc a B)
+    (k := fun t ↦ |h t|) hh.abs fun t ht ↦ ?_
+  have hone : |1 - t| ≤ 1 := by
+    rw [abs_le]
+    constructor <;> linarith [ht.1, ht.2]
+  have hmul : |(1 - t) * h t| ≤ |h t| := by
+    rw [abs_mul]
+    exact (mul_le_mul_of_nonneg_right hone (abs_nonneg (h t))).trans (one_mul _).le
+  have hh0 : 0 ≤ |h t| := abs_nonneg _
+  unfold bandCurv
+  split_ifs
+  · exact hmul
+  · rw [abs_zero]
+    exact hh0
+
+/-- **`CIB7b` (`clippedTangent_sub_eq_integral`). THE CLIPPED MAXIMUM IS THE INTEGRAL OF ITS
+    DERIVATIVE.** For real functions with `f' = g`, `g' = h` everywhere and `h` continuous, all
+    levels `a, B` and `0 ≤ u ≤ v ≤ 1`: the clipped maximum at `v` less the clipped maximum at
+    `u` is the integral over `[u, v]` of `clippedTangentDeriv`. The clipped maximum is
+    continuous, it has that derivative at every tilt of `(u, v)` that is no switching point,
+    the switching points are countably many, and the derivative is integrable. -/
+theorem clippedTangent_sub_eq_integral {f g h : ℝ → ℝ} (hf : ∀ t : ℝ, HasDerivAt f (g t) t)
+    (hg : ∀ t : ℝ, HasDerivAt g (h t) t) (hh : Continuous h) (a B : ℝ) {u v : ℝ}
+    (hu : 0 ≤ u) (huv : u ≤ v) (hv : v ≤ 1) :
+    clippedTangent f g a B v - clippedTangent f g a B u =
+      ∫ t in u..v, clippedTangentDeriv f g h a B t := by
+  have hfc : Continuous f := continuous_iff_continuousAt.mpr fun y ↦ (hf y).continuousAt
+  have hQc : Continuous (tangentAtOne f g) :=
+    continuous_iff_continuousAt.mpr fun y ↦ (hasDerivAt_tangentAtOne hf hg y).continuousAt
+  have hΦc : Continuous fun y : ℝ ↦ max a (min B (max (f y) (tangentAtOne f g y))) :=
+    continuous_const.max (continuous_const.min (hfc.max hQc))
+  have hΦc' : Continuous (clippedTangent f g a B) := hΦc
+  have hsub : Set.uIcc u v ⊆ Set.uIcc (0 : ℝ) 1 := by
+    rw [Set.uIcc_of_le huv, Set.uIcc_of_le (zero_le_one : (0 : ℝ) ≤ 1)]
+    exact Set.Icc_subset_Icc hu hv
+  exact (MeasureTheory.integral_eq_of_hasDerivAt_off_countable_of_le (clippedTangent f g a B)
+    (clippedTangentDeriv f g h a B) huv (countable_switchPoints hf hg a B) hΦc'.continuousOn
+    (fun t ht ↦ hasDerivAt_clippedTangent hf hg a B (lt_of_lt_of_le ht.1.2 hv) ht.2)
+    ((intervalIntegrable_clippedTangentDeriv hf hg hh a B).mono_set hsub)).symm
+
+/-- **`CIB7b` (`absolutelyContinuousOnInterval_clippedTangent`). THE CLIPPED MAXIMUM IS
+    ABSOLUTELY CONTINUOUS ON `[0, 1]`.** For real functions with `f' = g`, `g' = h` everywhere
+    and `h` continuous, and all levels `a, B`: on `[0, 1]` the clipped maximum is its value at
+    `0` plus the integral of an integrable function. -/
+theorem absolutelyContinuousOnInterval_clippedTangent {f g h : ℝ → ℝ}
+    (hf : ∀ t : ℝ, HasDerivAt f (g t) t) (hg : ∀ t : ℝ, HasDerivAt g (h t) t)
+    (hh : Continuous h) (a B : ℝ) :
+    AbsolutelyContinuousOnInterval (clippedTangent f g a B) 0 1 := by
+  have hint := intervalIntegrable_clippedTangentDeriv hf hg hh a B
+  have h1 : AbsolutelyContinuousOnInterval
+      (fun x : ℝ ↦ ∫ t in (0 : ℝ)..x, clippedTangentDeriv f g h a B t) 0 1 :=
+    hint.absolutelyContinuousOnInterval_intervalIntegral Set.left_mem_uIcc
+  have h2 : AbsolutelyContinuousOnInterval (fun _ : ℝ ↦ clippedTangent f g a B 0) 0 1 :=
+    (contDiffOn_const (c := clippedTangent f g a B 0)).absolutelyContinuousOnInterval
+  refine (h2.add h1).congr fun x hx ↦ ?_
+  rw [Set.uIcc_of_le (zero_le_one : (0 : ℝ) ≤ 1)] at hx
+  have h3 := clippedTangent_sub_eq_integral hf hg hh a B le_rfl hx.1 hx.2
+  change clippedTangent f g a B 0 + ∫ t in (0 : ℝ)..x, clippedTangentDeriv f g h a B t =
+    clippedTangent f g a B x
+  linarith
+
+/-- **`CIB7b` (`clippedTangent_le_add_integral_bandCurv`). THE LOCALIZED ESTIMATE.** For real
+    functions with `f' = g`, `g' = h` everywhere and `h` continuous, all levels `a, B` and
+    `0 ≤ u ≤ v ≤ 1`: the clipped maximum at `v` is at most the clipped maximum at `u` plus the
+    integral over `[u, v]` of `(1 - t) h t` taken over the tilts at which `f` rises and its
+    extrapolated tangent lies strictly between the levels. The curvature enters with its sign,
+    and at no other tilt. -/
+theorem clippedTangent_le_add_integral_bandCurv {f g h : ℝ → ℝ}
+    (hf : ∀ t : ℝ, HasDerivAt f (g t) t) (hg : ∀ t : ℝ, HasDerivAt g (h t) t)
+    (hh : Continuous h) (a B : ℝ) {u v : ℝ} (hu : 0 ≤ u) (huv : u ≤ v) (hv : v ≤ 1) :
+    clippedTangent f g a B v ≤
+      clippedTangent f g a B u + ∫ t in u..v, bandCurv f g h a B t := by
+  have h1 := clippedTangent_sub_eq_integral hf hg hh a B hu huv hv
+  have hsub : Set.uIcc u v ⊆ Set.uIcc (0 : ℝ) 1 := by
+    rw [Set.uIcc_of_le huv, Set.uIcc_of_le (zero_le_one : (0 : ℝ) ≤ 1)]
+    exact Set.Icc_subset_Icc hu hv
+  have h2 : ∫ t in u..v, clippedTangentDeriv f g h a B t ≤ ∫ t in u..v, bandCurv f g h a B t :=
+    intervalIntegral.integral_mono_on huv
+      ((intervalIntegrable_clippedTangentDeriv hf hg hh a B).mono_set hsub)
+      ((intervalIntegrable_bandCurv hf hg hh a B).mono_set hsub)
+      fun t _ ↦ clippedTangentDeriv_le_bandCurv f g h a B t
+  linarith
+
+/-- **`CIB7b` (`le_add_of_integral_bandCurv_le`). THE BOUND AT TILT ONE FROM THE BAND
+    INTEGRAL.** For real functions with `f' = g`, `g' = h` everywhere and `h` continuous, levels
+    `a, B` and a number `I` with `a + I < B`: if `f 0 ≤ a`, `f 0 + g 0 ≤ a`, and the integral
+    over `[0, 1]` of `(1 - t) h t` taken over the tilts at which `f` rises and its extrapolated
+    tangent lies strictly between `a` and `B` is at most `I`, then `f 1 ≤ a + I`. -/
+theorem le_add_of_integral_bandCurv_le {f g h : ℝ → ℝ} (hf : ∀ t : ℝ, HasDerivAt f (g t) t)
+    (hg : ∀ t : ℝ, HasDerivAt g (h t) t) (hh : Continuous h) {a B I : ℝ} (h0 : f 0 ≤ a)
+    (hs : f 0 + g 0 ≤ a) (hI : ∫ t in (0 : ℝ)..1, bandCurv f g h a B t ≤ I)
+    (hbud : a + I < B) : f 1 ≤ a + I := by
+  have h1 := clippedTangent_le_add_integral_bandCurv hf hg hh a B le_rfl zero_le_one le_rfl
+  have hΦ0 : clippedTangent f g a B 0 = a := by
+    rw [clippedTangent_zero]
+    exact max_eq_left ((min_le_right B _).trans (max_le h0 hs))
+  rw [hΦ0, clippedTangent_one] at h1
+  have h2 : max a (min B (f 1)) < B := by linarith
+  have h3 : min B (f 1) < B := lt_of_le_of_lt (le_max_right a _) h2
+  have h4 : f 1 < B := by
+    by_contra hcon
+    rw [min_eq_left (not_lt.mp hcon)] at h3
+    exact lt_irrefl B h3
+  have h5 : f 1 ≤ max a (min B (f 1)) := by
+    rw [min_eq_right h4.le]
+    exact le_max_right a (f 1)
+  linarith
+
+/-- **`CIB7b` (`integral_bandCurv_le_half_of_le`). A CEILING OF THE CURVATURE GIVES THE BAND
+    INTEGRAL.** For real functions with `f' = g`, `g' = h` everywhere and `h` continuous, and
+    `w ≥ 0`: if `h t ≤ w` at every tilt of `[0, 1]` at which `f` rises and its extrapolated
+    tangent lies strictly between `a` and `B`, the band integral is at most `w / 2`. -/
+theorem integral_bandCurv_le_half_of_le {f g h : ℝ → ℝ} (hf : ∀ t : ℝ, HasDerivAt f (g t) t)
+    (hg : ∀ t : ℝ, HasDerivAt g (h t) t) (hh : Continuous h) {a B w : ℝ} (hw0 : 0 ≤ w)
+    (hw : ∀ t ∈ Set.Icc (0 : ℝ) 1, 0 < g t → a < tangentAtOne f g t →
+      tangentAtOne f g t < B → h t ≤ w) :
+    ∫ t in (0 : ℝ)..1, bandCurv f g h a B t ≤ w / 2 := by
+  have hc : Continuous fun t : ℝ ↦ (1 - t) * w :=
+    (continuous_const.sub continuous_id').mul continuous_const
+  have h1 : ∫ t in (0 : ℝ)..1, bandCurv f g h a B t ≤ ∫ t in (0 : ℝ)..1, (1 - t) * w :=
+    intervalIntegral.integral_mono_on zero_le_one (intervalIntegrable_bandCurv hf hg hh a B)
+      (hc.intervalIntegrable 0 1) fun t ht ↦ by
+        have h1t : 0 ≤ 1 - t := by linarith [ht.2]
+        unfold bandCurv
+        by_cases hcond : 0 < g t ∧ a < tangentAtOne f g t ∧ tangentAtOne f g t < B
+        · rw [ite_eq_left hcond]
+          exact mul_le_mul_of_nonneg_left (hw t ht hcond.1 hcond.2.1 hcond.2.2) h1t
+        · rw [ite_eq_right hcond]
+          exact mul_nonneg h1t hw0
+  have hq1 : ∀ t : ℝ, HasDerivAt (fun y : ℝ ↦ w / 2 * (y * y)) (w * t) t := fun t ↦
+    (((hasDerivAt_id' t).mul (hasDerivAt_id' t)).const_mul (w / 2)).congr_deriv (by ring)
+  have hq2 : ∀ t : ℝ, HasDerivAt (fun y : ℝ ↦ w * y) w t := fun t ↦
+    ((hasDerivAt_id' t).const_mul w).congr_deriv (by ring)
+  have h2 := eq_add_slope_add_integral_tangent (f := fun y : ℝ ↦ w / 2 * (y * y))
+    (g := fun y : ℝ ↦ w * y) (h := fun _ : ℝ ↦ w) hq1 hq2 continuous_const
+  simp only [mul_one, mul_zero, add_zero, zero_add] at h2
+  linarith
+
+/-! ### `CIB7c`: the read tilt -/
+
+/-- The variance along a tilt is a continuous function of the tilt, for a continuous weight
+    `C ≥ 0` of positive total and a continuous energy. -/
+private lemma continuous_tiltVar_of_pos
+    {G : Type} [Group G] [TopologicalSpace G] [IsTopologicalGroup G]
+    [CompactSpace G] [T2Space G] [SecondCountableTopology G]
+    [MeasurableSpace G] [BorelSpace G] {N : Fin 4 → ℕ} [∀ μ, NeZero (N μ)]
+    {C X : (Link4D N → G) → ℝ} (hC : Continuous C) (hX : Continuous X) (hC0 : ∀ V, 0 ≤ C V)
+    (hZ : 0 < ∫ V : Link4D N → G, C V ∂(linkHaar4D G N)) :
+    Continuous (tiltVar G C X) := by
+  have hm : ∀ k : ℕ, Continuous (tiltMom G C X k) := fun k ↦
+    continuous_iff_continuousAt.mpr fun t ↦ (hasDerivAt_tiltMom G hC hX k t).continuousAt
+  have hne : ∀ t : ℝ, tiltMom G C X 0 t ≠ 0 := fun t ↦
+    (tiltMom_zero_pos G hC hX hC0 hZ t).ne'
+  have h1 : Continuous fun t : ℝ ↦ tiltMom G C X 2 t / tiltMom G C X 0 t -
+      (tiltMom G C X 1 t / tiltMom G C X 0 t) ^ 2 :=
+    ((hm 2).div (hm 0) hne).sub (((hm 1).div (hm 0) hne).pow 2)
+  exact h1
+
+/-- **`CIB7c` (`continuous_readCurv`).** For a continuous plaquette function, all settings and
+    every side `N ≥ 1`: the curvature of the read tilt is a continuous function of the tilt. -/
+theorem continuous_readCurv
+    {G : Type} [Group G] [TopologicalSpace G] [IsTopologicalGroup G]
+    [CompactSpace G] [T2Space G] [SecondCountableTopology G]
+    [MeasurableSpace G] [BorelSpace G]
+    {s : G → ℝ} (hs : Continuous s) (b β : ℝ) (N : ℕ) [NeZero N] :
+    Continuous (readCurv G s b β N) := by
+  have hZh : 0 < ∫ U, coarseRead G (boxHalf4D N) (Nf := boxHalf4D (2 * N)) s b U
+      ∂(linkHaar4D G (boxHalf4D (2 * N))) := by
+    rw [integral_coarseRead G (boxHalf4D N) (boxHalf4D_double_eq N) hs b]
+    exact wilsonPartition4D_pos G hs b (boxHalf4D N)
+  have hZf : 0 < ∫ U, coarseRead G (boxFull4D N) (Nf := boxFull4D (2 * N)) s b U
+      ∂(linkHaar4D G (boxFull4D (2 * N))) := by
+    rw [integral_coarseRead G (boxFull4D N) (boxFull4D_double_eq N) hs b]
+    exact wilsonPartition4D_pos G hs b (boxFull4D N)
+  have h1 := continuous_tiltVar_of_pos
+    (continuous_coarseRead G (boxHalf4D N) (Nf := boxHalf4D (2 * N)) hs b)
+    (continuous_readEnergy G (boxHalf4D N) (Nf := boxHalf4D (2 * N)) hs b β)
+    (fun U ↦ (coarseRead_pos G (boxHalf4D N) (Nf := boxHalf4D (2 * N)) s b U).le) hZh
+  have h2 := continuous_tiltVar_of_pos
+    (continuous_coarseRead G (boxFull4D N) (Nf := boxFull4D (2 * N)) hs b)
+    (continuous_readEnergy G (boxFull4D N) (Nf := boxFull4D (2 * N)) hs b β)
+    (fun U ↦ (coarseRead_pos G (boxFull4D N) (Nf := boxFull4D (2 * N)) s b U).le) hZf
+  exact (continuous_const.mul h1).sub h2
+
+/-- **`CIB7c` (`readTangent`).** The tangent of the read tilt extrapolated to tilt one: the
+    comparison of the two tilted boxes at the tilt `t` plus `(1 - t)` times its slope there. -/
+def readTangent (G : Type) [Group G] [TopologicalSpace G] [IsTopologicalGroup G]
+    [CompactSpace G] [T2Space G] [SecondCountableTopology G]
+    [MeasurableSpace G] [BorelSpace G]
+    (s : G → ℝ) (b β : ℝ) (N : ℕ) [NeZero N] (t : ℝ) : ℝ :=
+  tangentAtOne (readDefect G s b β N) (readShift G s b β N) t
+
+/-- **`CIB7c` (`readBandCurv`).** The integrand of the band integral of the read tilt between
+    the levels `a` and `B`: `(1 - t)` times the curvature of the read tilt at the tilts at which
+    the comparison of the two tilted boxes rises and its extrapolated tangent lies strictly
+    between `a` and `B`, and `0` at every other tilt. -/
+def readBandCurv (G : Type) [Group G] [TopologicalSpace G] [IsTopologicalGroup G]
+    [CompactSpace G] [T2Space G] [SecondCountableTopology G]
+    [MeasurableSpace G] [BorelSpace G]
+    (s : G → ℝ) (b β : ℝ) (N : ℕ) [NeZero N] (a B t : ℝ) : ℝ :=
+  bandCurv (readDefect G s b β N) (readShift G s b β N) (readCurv G s b β N) a B t
+
+/-- **`CIB7c` (`readBandIntegral`).** The band integral of the read tilt from the setting `b`
+    of the coarse boxes of the side `N` to the setting `β` of the fine boxes of the side `2 N`,
+    between the levels `a` and `B`: the integral over the tilts of `[0, 1]` of `readBandCurv`. -/
+def readBandIntegral (G : Type) [Group G] [TopologicalSpace G] [IsTopologicalGroup G]
+    [CompactSpace G] [T2Space G] [SecondCountableTopology G]
+    [MeasurableSpace G] [BorelSpace G]
+    (s : G → ℝ) (b β : ℝ) (N : ℕ) [NeZero N] (a B : ℝ) : ℝ :=
+  ∫ t in (0 : ℝ)..1, readBandCurv G s b β N a B t
+
+/-- **`CIB7c` (`swapDefect4D_eq_sub_slope_add_integral_readCurv`). THE SIGNED IDENTITY OF THE
+    READ TILT.** For a continuous plaquette function, settings `b, β ≥ 0` and every side
+    `N ≥ 1`: the comparison of the fine boxes of the side `2 N` at `β` is the comparison of the
+    coarse boxes of the side `N` at `b`, less `b` times the slope of that comparison in its
+    setting, plus the integral over `[0, 1]` of `(1 - t)` times the curvature of the read
+    tilt. -/
+theorem swapDefect4D_eq_sub_slope_add_integral_readCurv
+    {G : Type} [Group G] [TopologicalSpace G] [IsTopologicalGroup G]
+    [CompactSpace G] [T2Space G] [SecondCountableTopology G]
+    [MeasurableSpace G] [BorelSpace G]
+    {s : G → ℝ} (hs : Continuous s) {b β : ℝ} (hb : 0 ≤ b) (hβ : 0 ≤ β) (N : ℕ) [NeZero N] :
+    swapDefect4D G s β (2 * N) = swapDefect4D G s b N - b * Klitys.defectSlope s b N +
+      ∫ t in (0 : ℝ)..1, (1 - t) * readCurv G s b β N t := by
+  have h := eq_add_slope_add_integral_tangent (f := readDefect G s b β N)
+    (g := readShift G s b β N) (h := readCurv G s b β N)
+    (fun t ↦ hasDerivAt_readDefect G hs b β N t) (fun t ↦ hasDerivAt_readShift G hs b β N t)
+    (continuous_readCurv hs b β N)
+  rw [readDefect_one G s b hβ N, readDefect_zero G hs hb β N, readShift_zero G hs b β N] at h
+  linarith
+
+/-- **`CIB7c` (`swapDefect4D_le_of_readBandIntegral`). THE STEP ALONG THE READ TILT FROM THE BAND
+    INTEGRAL.** For a continuous plaquette function, settings `b, β ≥ 0`, a side `N ≥ 1`,
+    levels `a, B` and a number `I` with `a + I < B`: if the comparison of the coarse boxes at
+    `b` is at most `a`, that comparison less `b` times its slope is at most `a`, and the band
+    integral of the read tilt between `a` and `B` is at most `I`, then the comparison of the
+    fine boxes of the side `2 N` at `β` is at most `a + I`. -/
+theorem swapDefect4D_le_of_readBandIntegral
+    {G : Type} [Group G] [TopologicalSpace G] [IsTopologicalGroup G]
+    [CompactSpace G] [T2Space G] [SecondCountableTopology G]
+    [MeasurableSpace G] [BorelSpace G]
+    {s : G → ℝ} (hs : Continuous s) {b β : ℝ} (hb : 0 ≤ b) (hβ : 0 ≤ β) (N : ℕ) [NeZero N]
+    {a B I : ℝ} (h0 : swapDefect4D G s b N ≤ a)
+    (hslope : swapDefect4D G s b N - b * Klitys.defectSlope s b N ≤ a)
+    (hI : readBandIntegral G s b β N a B ≤ I) (hbud : a + I < B) :
+    swapDefect4D G s β (2 * N) ≤ a + I := by
+  have h := le_add_of_integral_bandCurv_le (f := readDefect G s b β N)
+    (g := readShift G s b β N) (h := readCurv G s b β N)
+    (fun t ↦ hasDerivAt_readDefect G hs b β N t) (fun t ↦ hasDerivAt_readShift G hs b β N t)
+    (continuous_readCurv hs b β N) (a := a) (B := B) (I := I)
+    (by rw [readDefect_zero G hs hb β N]; exact h0)
+    (by rw [readDefect_zero G hs hb β N, readShift_zero G hs b β N]; linarith) hI hbud
+  rwa [readDefect_one G s b hβ N] at h
+
+/-- **`CIB7c` (`readBandIntegral_le_half_of_readCurv_le`). A CEILING OF THE CURVATURE GIVES THE
+    BAND INTEGRAL OF THE READ TILT.** For a continuous plaquette function, all settings, a side
+    `N ≥ 1` and `w ≥ 0`: if the curvature of the read tilt is at most `w` at every tilt of
+    `[0, 1]` at which the comparison of the two tilted boxes rises and its extrapolated tangent
+    lies strictly between `a` and `B`, the band integral between `a` and `B` is at most
+    `w / 2`. -/
+theorem readBandIntegral_le_half_of_readCurv_le
+    {G : Type} [Group G] [TopologicalSpace G] [IsTopologicalGroup G]
+    [CompactSpace G] [T2Space G] [SecondCountableTopology G]
+    [MeasurableSpace G] [BorelSpace G]
+    {s : G → ℝ} (hs : Continuous s) (b β : ℝ) (N : ℕ) [NeZero N] {a B w : ℝ} (hw0 : 0 ≤ w)
+    (hw : ∀ t ∈ Set.Icc (0 : ℝ) 1, 0 < readShift G s b β N t → a < readTangent G s b β N t →
+      readTangent G s b β N t < B → readCurv G s b β N t ≤ w) :
+    readBandIntegral G s b β N a B ≤ w / 2 :=
+  integral_bandCurv_le_half_of_le (fun t ↦ hasDerivAt_readDefect G hs b β N t)
+    (fun t ↦ hasDerivAt_readShift G hs b β N t) (continuous_readCurv hs b β N) hw0 hw
+
+/-- **`CIB7c` (`swapDefect4D_le_one_fortyfifth_of_readBandIntegral`). FROM THE BAR TO `1 / 45`.**
+    For a continuous plaquette function, settings `b, β ≥ 0` and a side `N ≥ 1`: if the box
+    `(b, N)` is cold, the slope of the comparison of the side `N` in its setting is nonnegative
+    at `b`, and the band integral of the read tilt between the levels `1 / 80` and `1 / 44` is
+    at most `7 / 720`, then the comparison of the side `2 N` at `β` is at most `1 / 45`
+    (`1 / 80 + 7 / 720 = 1 / 45`). -/
+theorem swapDefect4D_le_one_fortyfifth_of_readBandIntegral
+    {G : Type} [Group G] [TopologicalSpace G] [IsTopologicalGroup G]
+    [CompactSpace G] [T2Space G] [SecondCountableTopology G]
+    [MeasurableSpace G] [BorelSpace G]
+    {s : G → ℝ} (hs : Continuous s) {b β : ℝ} (hb : 0 ≤ b) (hβ : 0 ≤ β) (N : ℕ) [NeZero N]
+    (hcold : swapDefect4D G s b N ≤ 1 / 80) (hslope : 0 ≤ Klitys.defectSlope s b N)
+    (hI : readBandIntegral G s b β N (1 / 80) (1 / 44) ≤ 7 / 720) :
+    swapDefect4D G s β (2 * N) ≤ 1 / 45 := by
+  have hmul := mul_nonneg hb hslope
+  have h := swapDefect4D_le_of_readBandIntegral hs hb hβ N hcold (by linarith) hI
+    (by norm_num)
+  linarith
+
+/-- **`CIB7c` (`swapDefect4D_thirtytwo_le_cold_of_readBandIntegral`). THE COLD BOX OF THE SIDE
+    `32 N`.** For the real part of the character of a continuous unitary representation,
+    settings `b, β ≥ 0` and a side `N ≥ 1`: if the box `(b, N)` is cold, the slope of the
+    comparison of the side `N` is nonnegative at `b`, and the band integral of the read tilt
+    between the levels `1 / 80` and `1 / 44` is at most `7 / 720`, then the box `(β, 32 N)` is
+    cold. The side `2 N` is at most `1 / 45` at `β`, and sixteen times a side at most `1 / 45`
+    is cold at the same setting. -/
+theorem swapDefect4D_thirtytwo_le_cold_of_readBandIntegral
+    {G : Type} [Group G] [TopologicalSpace G] [IsTopologicalGroup G]
+    [CompactSpace G] [T2Space G] [SecondCountableTopology G]
+    [MeasurableSpace G] [BorelSpace G] {d : ℕ}
+    (R : ContUnitaryRep G d) {b β : ℝ} (hb : 0 ≤ b) (hβ : 0 ≤ β) (N : ℕ) [NeZero N]
+    (hcold : swapDefect4D G (charPlaq G R) b N ≤ 1 / 80)
+    (hslope : 0 ≤ Klitys.defectSlope (charPlaq G R) b N)
+    (hI : readBandIntegral G (charPlaq G R) b β N (1 / 80) (1 / 44) ≤ 7 / 720) :
+    swapDefect4D G (charPlaq G R) β (32 * N) ≤ 1 / 80 := by
+  have h45 := swapDefect4D_le_one_fortyfifth_of_readBandIntegral (continuous_charPlaq G R) hb
+    hβ N hcold hslope hI
+  have h := swapDefect4D_sixteen_le_cold_of_le_one_fortyfifth G R β (2 * N) h45
+  have e : 32 * N = 16 * (2 * N) := by ring
+  rw [e]
+  exact h
+
+/-! ### `CIB7d`: at the last cold setting; the anchor, the interpolation bound and the last cold
+couplings -/
+
+/-- **`CIB7d` (`lastColdOf_thirtytwo_ge_of_readBandIntegral`). AT THE LAST COLD SETTING OF THE
+    SIDE `N`.** For a compact connected simple Lie group, a side `N ≥ 1` with last cold
+    coupling `b_N`, and a setting `β ≥ 0`: if the band integral of the read tilt from `b_N` to
+    `β` between the levels `1 / 80` and `1 / 44` is at most `7 / 720`, then the comparison of
+    the side `2 N` at `β` is at most `1 / 45`, the box `(β, 32 N)` is cold, and `β` is at most
+    the last cold coupling of the side `32 N`. At `b_N` the comparison is `1 / 80` and its
+    slope is nonnegative (root 1400's `MUV7b`), so the tilt starts at the lower level with a
+    slope that is not positive. -/
+theorem lastColdOf_thirtytwo_ge_of_readBandIntegral
+    {G : Type} [Group G] [TopologicalSpace G] [IsTopologicalGroup G]
+    [CompactSpace G] [T2Space G] [SecondCountableTopology G]
+    [MeasurableSpace G] [BorelSpace G]
+    (L : IsCompactConnectedSimpleLieGroup G) (N : ℕ) [NeZero N] {β : ℝ} (hβ : 0 ≤ β)
+    (hI : readBandIntegral G L.carrier.wilsonPlaq (lastColdOf G L N) β N (1 / 80) (1 / 44) ≤
+      7 / 720) :
+    swapDefect4D G L.carrier.wilsonPlaq β (2 * N) ≤ 1 / 45 ∧
+      swapDefect4D G L.carrier.wilsonPlaq β (32 * N) ≤ 1 / 80 ∧
+      β ≤ lastColdOf G L (32 * N) := by
+  have hN : 0 < N := NeZero.pos N
+  have hb : 0 ≤ lastColdOf G L N := (lastColdOf_pos G L hN).le
+  have hcold : swapDefect4D G L.carrier.wilsonPlaq (lastColdOf G L N) N ≤ 1 / 80 :=
+    (lastColdOf_bar G L hN).le
+  have hslope := Aperanton.MultiscaleUVRGBlockPolymerEngine4D.defectSlope_nonneg_at_lastColdOf
+    L hN
+  have h45 := swapDefect4D_le_one_fortyfifth_of_readBandIntegral
+    L.carrier.continuous_wilsonPlaq hb hβ N hcold hslope hI
+  have h80 : swapDefect4D G L.carrier.wilsonPlaq β (32 * N) ≤ 1 / 80 :=
+    swapDefect4D_thirtytwo_le_cold_of_readBandIntegral L.carrier.rep hb hβ N hcold hslope hI
+  exact ⟨h45, h80, le_lastColdOf G L (Nat.mul_pos (by norm_num) hN) h80⟩
+
+/-- **`CIB7d` (`anchor_of_readBandIntegral`). THE ANCHOR FROM THE BAND INTEGRAL.** For a compact
+    connected simple Lie group, a side `N ≥ 1` with last cold coupling `b_N`, a threshold
+    `β_uv` and a setting `β ≥ 0` with `β_uv ≤ β`: if the band integral of the read tilt from
+    `b_N` to `β` between the levels `1 / 80` and `1 / 44` is at most `7 / 720`, the last cold
+    schedule of the base side `32 N` is at or above `β_uv` at the index `0` (root 1283's
+    `OCA1`). -/
+theorem anchor_of_readBandIntegral
+    {G : Type} [Group G] [TopologicalSpace G] [IsTopologicalGroup G]
+    [CompactSpace G] [T2Space G] [SecondCountableTopology G]
+    [MeasurableSpace G] [BorelSpace G]
+    (L : IsCompactConnectedSimpleLieGroup G) (N : ℕ) [NeZero N] {β_uv β : ℝ} (hβ : 0 ≤ β)
+    (hle : β_uv ≤ β)
+    (hI : readBandIntegral G L.carrier.wilsonPlaq (lastColdOf G L N) β N (1 / 80) (1 / 44) ≤
+      7 / 720) :
+    β_uv ≤ dyadicLastColdSchedule G L (32 * N) 0 :=
+  anchor_of_one_cold_box L (Nat.mul_pos (by norm_num) (NeZero.pos N)) hle
+    (lastColdOf_thirtytwo_ge_of_readBandIntegral L N hβ hI).2.1
+
+/-- **`CIB7d` (`interpolationBound_of_readBandIntegral`). THE INTERPOLATION BOUND FROM THE BAND
+    INTEGRAL.** For a compact connected simple Lie group, a side `N ≥ 1` with last cold
+    coupling `b_N`, a threshold `β_uv` and a setting `β ≥ 0` with `β_uv ≤ β`: if the band
+    integral of the read tilt from `b_N` to `β` between the levels `1 / 80` and `1 / 44` is at
+    most `7 / 720`, the interpolation bound to `β_uv` holds from every coupling `β₀ ≥ 0`, from
+    every side `N₀` and at every level `r > 0`. The cold coupling at or above `β_uv` is `β`,
+    with its box of the side `32 N` (`CIB4c`). -/
+theorem interpolationBound_of_readBandIntegral
+    {G : Type} [Group G] [TopologicalSpace G] [IsTopologicalGroup G]
+    [CompactSpace G] [T2Space G] [SecondCountableTopology G]
+    [MeasurableSpace G] [BorelSpace G]
+    (L : IsCompactConnectedSimpleLieGroup G) (N : ℕ) [NeZero N] {β_uv β : ℝ} (hβ : 0 ≤ β)
+    (hle : β_uv ≤ β)
+    (hI : readBandIntegral G L.carrier.wilsonPlaq (lastColdOf G L N) β N (1 / 80) (1 / 44) ≤
+      7 / 720)
+    {β₀ : ℝ} (hβ₀ : 0 ≤ β₀) (N₀ : ℕ) {r : ℝ} (hr : 0 < r) :
+    CouplingInterpolationBound L.carrier.wilsonPlaq β₀ N₀ β_uv r :=
+  interpolationBound_of_coldCoupling_ge L.carrier.rep hβ₀
+    ⟨β, hle, 32 * N, Nat.mul_pos (by norm_num) (NeZero.pos N),
+      (lastColdOf_thirtytwo_ge_of_readBandIntegral L N hβ hI).2.1⟩ hr
+
+/-- **`CIB7d` (`lastColdOf_thirtytwo_pow_ge_of_readBandIntegrals`). FINITELY MANY STAGES ALONG
+    THE SIDES `32 ^ k M`.** For a compact connected simple Lie group, a base side `M > 0` and
+    `K` stages: if at every stage `k < K`, with `b_k` the last cold coupling of the side
+    `32 ^ k M`, the band integral of the read tilt of that side from `b_k` to `b_k + δ_k`,
+    `δ_k ≥ 0`, between the levels `1 / 80` and `1 / 44` is at most `7 / 720`, then the last
+    cold coupling of the side `32 ^ K M` is at least `b_0 + δ_0 + ... + δ_{K-1}`. -/
+theorem lastColdOf_thirtytwo_pow_ge_of_readBandIntegrals
+    {G : Type} [Group G] [TopologicalSpace G] [IsTopologicalGroup G]
+    [CompactSpace G] [T2Space G] [SecondCountableTopology G]
+    [MeasurableSpace G] [BorelSpace G]
+    (L : IsCompactConnectedSimpleLieGroup G) {M : ℕ} (hM : 0 < M) (K : ℕ) {δ : ℕ → ℝ}
+    (hδ : ∀ k < K, 0 ≤ δ k)
+    (hI : ∀ k < K, ∀ [NeZero (32 ^ k * M)],
+      readBandIntegral G L.carrier.wilsonPlaq (lastColdOf G L (32 ^ k * M))
+        (lastColdOf G L (32 ^ k * M) + δ k) (32 ^ k * M) (1 / 80) (1 / 44) ≤ 7 / 720) :
+    lastColdOf G L M + ∑ k ∈ Finset.range K, δ k ≤ lastColdOf G L (32 ^ K * M) := by
+  induction K with
+  | zero => simp
+  | succ K ih =>
+    have hpos : 0 < 32 ^ K * M := Nat.mul_pos (pow_pos (by norm_num) K) hM
+    have : NeZero (32 ^ K * M) := ⟨hpos.ne'⟩
+    have h1 := ih (fun k hk ↦ hδ k (Nat.lt_succ_of_lt hk))
+      (fun k hk ↦ hI k (Nat.lt_succ_of_lt hk))
+    have hb : 0 ≤ lastColdOf G L (32 ^ K * M) := (lastColdOf_pos G L hpos).le
+    have h2 := (lastColdOf_thirtytwo_ge_of_readBandIntegral L (32 ^ K * M)
+      (add_nonneg hb (hδ K (Nat.lt_succ_self K))) (hI K (Nat.lt_succ_self K))).2.2
+    have e : 32 ^ (K + 1) * M = 32 * (32 ^ K * M) := by ring
+    rw [e, Finset.sum_range_succ]
+    linarith
+
+/-- **`CIB7d` (`unboundedCold_of_readBandIntegrals`). COLD BOXES AT UNBOUNDED COUPLINGS FROM THE
+    BAND INTEGRALS ALONG THE LAST COLD COUPLINGS.** For a compact connected simple Lie group, a
+    base side `M > 0` and steps `δ_k ≥ 0` whose partial sums are unbounded: if at every stage
+    `k`, with `b_k` the last cold coupling of the side `32 ^ k M`, the band integral of the read
+    tilt of that side from `b_k` to `b_k + δ_k` between the levels `1 / 80` and `1 / 44` is at
+    most `7 / 720`, there are cold boxes at couplings as large as asked. -/
+theorem unboundedCold_of_readBandIntegrals
+    {G : Type} [Group G] [TopologicalSpace G] [IsTopologicalGroup G]
+    [CompactSpace G] [T2Space G] [SecondCountableTopology G]
+    [MeasurableSpace G] [BorelSpace G]
+    (L : IsCompactConnectedSimpleLieGroup G) {M : ℕ} (hM : 0 < M) {δ : ℕ → ℝ}
+    (hδ : ∀ k : ℕ, 0 ≤ δ k) (hsum : ∀ B : ℝ, ∃ K : ℕ, B ≤ ∑ k ∈ Finset.range K, δ k)
+    (hI : ∀ (k : ℕ) [NeZero (32 ^ k * M)],
+      readBandIntegral G L.carrier.wilsonPlaq (lastColdOf G L (32 ^ k * M))
+        (lastColdOf G L (32 ^ k * M) + δ k) (32 ^ k * M) (1 / 80) (1 / 44) ≤ 7 / 720) :
+    UnboundedCold (swapDefect4D G L.carrier.wilsonPlaq) := by
+  intro B
+  obtain ⟨K, hK⟩ := hsum B
+  have hpos : 0 < 32 ^ K * M := Nat.mul_pos (pow_pos (by norm_num) K) hM
+  have h1 := lastColdOf_thirtytwo_pow_ge_of_readBandIntegrals L hM K (fun k _ ↦ hδ k)
+    (fun k _ ↦ hI k)
+  have h0 := (lastColdOf_pos G L hM).le
+  exact ⟨lastColdOf G L (32 ^ K * M), by linarith, 32 ^ K * M, hpos,
+    (lastColdOf_bar G L hpos).le⟩
+
+/-- **`CIB7d` (`simple_gap_along_lastCold_and_tendsto_of_readBandIntegrals`). THE THREE
+    CONCLUSIONS FROM THE BAND INTEGRALS ALONG THE LAST COLD COUPLINGS.** Let `(G, L)` be a
+    compact connected simple Lie group, `M > 0` a base side, `a_UV > 0` a spacing and `δ_k ≥ 0`
+    steps whose partial sums are unbounded. Suppose that at every stage `k`, with `b_k` the last
+    cold coupling of the side `32 ^ k M`, the band integral of the read tilt of that side from
+    `b_k` to `b_k + δ_k` between the levels `1 / 80` and `1 / 44` is at most `7 / 720`. Then
+    cold boxes exist at unbounded couplings, the datum of the time-slice fields along the last
+    cold couplings of the base has the mass gap `(13 / 80) / (M a_UV)`, and the last cold
+    couplings tend to infinity. -/
+theorem simple_gap_along_lastCold_and_tendsto_of_readBandIntegrals
+    {G : Type} [Group G] [TopologicalSpace G] [IsTopologicalGroup G]
+    [CompactSpace G] [T2Space G] [SecondCountableTopology G]
+    [MeasurableSpace G] [BorelSpace G]
+    (L : IsCompactConnectedSimpleLieGroup G) (M : ℕ) [NeZero M] {a_UV : ℝ} (ha : 0 < a_UV)
+    {δ : ℕ → ℝ} (hδ : ∀ k : ℕ, 0 ≤ δ k)
+    (hsum : ∀ B : ℝ, ∃ K : ℕ, B ≤ ∑ k ∈ Finset.range K, δ k)
+    (hI : ∀ (k : ℕ) [NeZero (32 ^ k * M)],
+      readBandIntegral G L.carrier.wilsonPlaq (lastColdOf G L (32 ^ k * M))
+        (lastColdOf G L (32 ^ k * M) + δ k) (32 ^ k * M) (1 / 80) (1 / 44) ≤ 7 / 720) :
+    UnboundedCold (swapDefect4D G L.carrier.wilsonPlaq) ∧
+      Aperanton.W4Bridge.OSHasMassGap
+        (Aperanton.SliceFieldState4D.sliceScheme (carrierRangeGaugeCarrier L)
+          (lastColdScheduleOf G L M) M ha).datum.toOSData
+        ((13 / 80 : ℝ) / ((M : ℝ) * a_UV)) ∧
+      Tendsto (lastColdScheduleOf G L M) atTop atTop := by
+  have hunb := unboundedCold_of_readBandIntegrals L (NeZero.pos M) hδ hsum hI
+  exact ⟨hunb, general_slice_gap_along_lastCold L M ha,
+    (Aperanton.UnboundedCold.unboundedCold_iff_tendsto_lastColdScheduleOf G L
+      (NeZero.pos M)).mp hunb⟩
+
+end CIB7TangentAtTiltOne
 
 end
 

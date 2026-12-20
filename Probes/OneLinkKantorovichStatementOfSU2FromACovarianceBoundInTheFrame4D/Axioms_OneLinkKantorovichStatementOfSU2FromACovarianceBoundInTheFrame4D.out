@@ -1,0 +1,16 @@
+'Aperanton.OneLinkKantorovichStatementOfSU2FromACovarianceBoundInTheFrame4D.cov_dir_pos_of' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLinkKantorovichStatementOfSU2FromACovarianceBoundInTheFrame4D.cov_dir_of' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLinkKantorovichStatementOfSU2FromACovarianceBoundInTheFrame4D.cov_pr_of' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLinkKantorovichStatementOfSU2FromACovarianceBoundInTheFrame4D.mean_diff_le_of' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLinkKantorovichStatementOfSU2FromACovarianceBoundInTheFrame4D.tiltKR_of_frameCov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

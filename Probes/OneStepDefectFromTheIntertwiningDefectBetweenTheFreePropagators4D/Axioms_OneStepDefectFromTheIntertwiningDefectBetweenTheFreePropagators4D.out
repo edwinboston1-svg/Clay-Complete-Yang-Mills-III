@@ -1,0 +1,67 @@
+'Aperanton.OneStepDefectFromTheIntertwiningDefectBetweenTheFreePropagators4D.map_c1_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepDefectFromTheIntertwiningDefectBetweenTheFreePropagators4D.map_c2_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepDefectFromTheIntertwiningDefectBetweenTheFreePropagators4D.map_c1_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepDefectFromTheIntertwiningDefectBetweenTheFreePropagators4D.map_c2_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepDefectFromTheIntertwiningDefectBetweenTheFreePropagators4D.map_c0_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepDefectFromTheIntertwiningDefectBetweenTheFreePropagators4D.mul_mul_eq_zero_of_c0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepDefectFromTheIntertwiningDefectBetweenTheFreePropagators4D.map_c0_freeProp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepDefectFromTheIntertwiningDefectBetweenTheFreePropagators4D.map_c1_freeProp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepDefectFromTheIntertwiningDefectBetweenTheFreePropagators4D.map_c2_freeProp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepDefectFromTheIntertwiningDefectBetweenTheFreePropagators4D.map_c0_one_sub_freeProp_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepDefectFromTheIntertwiningDefectBetweenTheFreePropagators4D.map_c0_one_sub_mul_freeProp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepDefectFromTheIntertwiningDefectBetweenTheFreePropagators4D.map_c1_one_sub_freeProp_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepDefectFromTheIntertwiningDefectBetweenTheFreePropagators4D.map_c2_one_sub_freeProp_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepDefectFromTheIntertwiningDefectBetweenTheFreePropagators4D.inv_eq_neumann_mul_freeProp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepDefectFromTheIntertwiningDefectBetweenTheFreePropagators4D.inv_eq_freeProp_mul_neumann' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepDefectFromTheIntertwiningDefectBetweenTheFreePropagators4D.map_c0_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepDefectFromTheIntertwiningDefectBetweenTheFreePropagators4D.jn_add_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepDefectFromTheIntertwiningDefectBetweenTheFreePropagators4D.jn_assembly_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepDefectFromTheIntertwiningDefectBetweenTheFreePropagators4D.stepDefect_eq_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepDefectFromTheIntertwiningDefectBetweenTheFreePropagators4D.jn_neumann_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepDefectFromTheIntertwiningDefectBetweenTheFreePropagators4D.jn_stepDefect_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStepDefectFromTheIntertwiningDefectBetweenTheFreePropagators4D.tendsto_logDetJet2_top_of_free_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

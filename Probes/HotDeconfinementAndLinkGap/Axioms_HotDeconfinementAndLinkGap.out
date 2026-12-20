@@ -1,0 +1,64 @@
+'Aperanton.Ekpyrosis.continuous_wilsonPartition4D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.Ekpyrosis.continuous_swapDefect4D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.Ekpyrosis.exists_bar_hitting_schedule_swapDefect4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Ekpyrosis.integral_exp_charPlaq_mul_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.Ekpyrosis.sum_rawSliceFeat_mul_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.Ekpyrosis.halfSpat3D_le_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.Ekpyrosis.gramSlice_eigenvalues_le_schur' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.Ekpyrosis.card_plaquette4D_cons4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.Ekpyrosis.wilsonPartition4D_div_schur_le_exp_swapDefect4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Ekpyrosis.su2_probHaar_charPlaq_eq_weyl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.Ekpyrosis.cos_quartic_upper_and_sin_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.Ekpyrosis.pi_sq_lt_twelve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.Ekpyrosis.one_sub_cos_ge_sq_div_twelve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.Ekpyrosis.su2_single_link_boltzmann_haar_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.Ekpyrosis.theorem_hot_d0_twice_exponent_and_su2_codim' depends on axioms: [propext, Quot.sound]
+'Aperanton.Ekpyrosis.mem_flatConfig4D_iff_plaquetteHolonomy_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Ekpyrosis.cutConn_is_flat' depends on axioms: [propext, Quot.sound]
+'Aperanton.Ekpyrosis.shiftN_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.Ekpyrosis.shiftN_succ' depends on axioms: [propext, Quot.sound]
+'Aperanton.Ekpyrosis.shiftN_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.Ekpyrosis.shiftN_comm_shiftSite4D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.Ekpyrosis.shiftN_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.Ekpyrosis.axisPath_comm_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.Ekpyrosis.axisPath_comm_axisPath' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.Ekpyrosis.siteStage_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.Ekpyrosis.treePath_zero' depends on axioms: [propext, Quot.sound]
+'Aperanton.Ekpyrosis.zmod_add_one_val_cases' depends on axioms: [propext, Quot.sound]
+'Aperanton.Ekpyrosis.shiftSite4D_self' depends on axioms: [propext, Quot.sound]
+'Aperanton.Ekpyrosis.shiftSite4D_of_ne' depends on axioms: [propext, Quot.sound]
+'Aperanton.Ekpyrosis.treePath_mul_link' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.Ekpyrosis.axisPath_gauge_cutConn_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.Ekpyrosis.axisPath_gauge_cutConn_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.Ekpyrosis.card_flatConfig4D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.Ekpyrosis.eight_mul_card_le_card_commQuad4D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.Ekpyrosis.two_lt_log_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.Ekpyrosis.integral_linkHaar4D_discrete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.Ekpyrosis.tendsto_scaled_wilsonPartition4D_discrete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Ekpyrosis.tendsto_swapDefect4D_discrete_flat_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Ekpyrosis.central_ca_commuting_tuple_recurrence_and_mckay_pins' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Ekpyrosis.hasDerivAt_quad_mul_one_sub_sq_three_halves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Ekpyrosis.su2_tilted_sphere_nonzonal_gap_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.Ekpyrosis.su2_tilted_sphere_zonal_gap_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.Ekpyrosis.su2_tilted_sphere_zonal_eigenvalue_ge_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Ekpyrosis.w7_patch_overlap_dominance_and_rotor_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Ekpyrosis.gibbs_variance_and_2d_zero_loss_rung' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,49 @@
+'Aperanton.CovarianceOfTheArcExcessWithTheCoordinateUnderATiltedLawOfSU24D.sinh_le_mul_shc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfTheArcExcessWithTheCoordinateUnderATiltedLawOfSU24D.kernel_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfTheArcExcessWithTheCoordinateUnderATiltedLawOfSU24D.bm_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfTheArcExcessWithTheCoordinateUnderATiltedLawOfSU24D.bm_F' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfTheArcExcessWithTheCoordinateUnderATiltedLawOfSU24D.bm_sinh' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfTheArcExcessWithTheCoordinateUnderATiltedLawOfSU24D.bm_cosh' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfTheArcExcessWithTheCoordinateUnderATiltedLawOfSU24D.bm_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfTheArcExcessWithTheCoordinateUnderATiltedLawOfSU24D.bm_pr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfTheArcExcessWithTheCoordinateUnderATiltedLawOfSU24D.bm_dens' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfTheArcExcessWithTheCoordinateUnderATiltedLawOfSU24D.fhat_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfTheArcExcessWithTheCoordinateUnderATiltedLawOfSU24D.chi_refl'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfTheArcExcessWithTheCoordinateUnderATiltedLawOfSU24D.integral_comp_refl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfTheArcExcessWithTheCoordinateUnderATiltedLawOfSU24D.integral_dens_even' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfTheArcExcessWithTheCoordinateUnderATiltedLawOfSU24D.integral_dens_odd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfTheArcExcessWithTheCoordinateUnderATiltedLawOfSU24D.class_weight_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfTheArcExcessWithTheCoordinateUnderATiltedLawOfSU24D.X_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

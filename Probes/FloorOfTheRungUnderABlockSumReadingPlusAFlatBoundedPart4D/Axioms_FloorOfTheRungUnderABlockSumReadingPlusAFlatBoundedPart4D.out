@@ -1,0 +1,7 @@
+'Aperanton.FloorOfTheRungUnderABlockSumReadingPlusAFlatBoundedPart4D.frobNormSqC_le_two_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FloorOfTheRungUnderABlockSumReadingPlusAFlatBoundedPart4D.flat_blockSum_perturbed_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

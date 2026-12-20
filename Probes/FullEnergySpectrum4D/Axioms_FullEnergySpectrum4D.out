@@ -1,0 +1,12 @@
+'Aperanton.FullEnergySpectrum4D.pair_characteristic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FullEnergySpectrum4D.energy_of_fourier_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FullEnergySpectrum4D.energyLaw_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FullEnergySpectrum4D.energy_support_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FullEnergySpectrum4D.energy_support_perp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FullEnergySpectrum4D.energyLaw_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FullEnergySpectrum4D.energy_vacuum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FullEnergySpectrum4D.vacuum_in_energySpectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FullEnergySpectrum4D.energySpectrum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FullEnergySpectrum4D.bounded_excitation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FullEnergySpectrum4D.finite_positive_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

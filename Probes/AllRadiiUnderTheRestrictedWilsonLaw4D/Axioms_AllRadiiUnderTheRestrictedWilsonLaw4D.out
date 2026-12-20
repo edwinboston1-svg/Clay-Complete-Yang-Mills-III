@@ -1,0 +1,11 @@
+'Aperanton.AllRadiiUnderTheRestrictedWilsonLaw4D.integrated_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AllRadiiUnderTheRestrictedWilsonLaw4D.full_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.AllRadiiUnderTheRestrictedWilsonLaw4D.normalized_sparse_excision' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AllRadiiUnderTheRestrictedWilsonLaw4D.radius_envelope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

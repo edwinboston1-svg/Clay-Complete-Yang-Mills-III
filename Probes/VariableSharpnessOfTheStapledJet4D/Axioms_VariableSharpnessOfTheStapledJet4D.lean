@@ -1,0 +1,16 @@
+import Aperanton.VariableSharpnessOfTheStapledJet4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.VariableSharpnessOfTheStapledJet4D.telescope_variable_sharpness
+#print axioms Aperanton.VariableSharpnessOfTheStapledJet4D.positive_step
+#print axioms Aperanton.VariableSharpnessOfTheStapledJet4D.phaseVariance_nonneg
+#print axioms Aperanton.VariableSharpnessOfTheStapledJet4D.radiusJet_sq
+#print axioms Aperanton.VariableSharpnessOfTheStapledJet4D.radii_c0
+#print axioms Aperanton.VariableSharpnessOfTheStapledJet4D.penalty_c0
+#print axioms Aperanton.VariableSharpnessOfTheStapledJet4D.correction_nonneg
+#print axioms Aperanton.VariableSharpnessOfTheStapledJet4D.penalty_logDet
+#print axioms Aperanton.VariableSharpnessOfTheStapledJet4D.stapled_vector_step
+#print axioms Aperanton.VariableSharpnessOfTheStapledJet4D.radial_cancellation
+#print axioms Aperanton.VariableSharpnessOfTheStapledJet4D.correction_pos
+#print axioms Aperanton.VariableSharpnessOfTheStapledJet4D.radial_residual_pos

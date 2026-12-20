@@ -1,0 +1,4 @@
+'Aperanton.OneLinkCovarianceBoundOfSU2WithTheClassWeightsComparedByTheirVariance4D.frame_bound_var' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

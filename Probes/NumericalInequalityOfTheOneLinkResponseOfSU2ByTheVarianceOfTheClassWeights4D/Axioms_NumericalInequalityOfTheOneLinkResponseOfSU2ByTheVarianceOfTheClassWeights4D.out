@@ -1,0 +1,28 @@
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2ByTheVarianceOfTheClassWeights4D.Tfun5_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2ByTheVarianceOfTheClassWeights4D.ct_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2ByTheVarianceOfTheClassWeights4D.cellA5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2ByTheVarianceOfTheClassWeights4D.cellB5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2ByTheVarianceOfTheClassWeights4D.shc_h2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2ByTheVarianceOfTheClassWeights4D.shc_h3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2ByTheVarianceOfTheClassWeights4D.shc_h7' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2ByTheVarianceOfTheClassWeights4D.shc_h74' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumericalInequalityOfTheOneLinkResponseOfSU2ByTheVarianceOfTheClassWeights4D.shc_h76' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

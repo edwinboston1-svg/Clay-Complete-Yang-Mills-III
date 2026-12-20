@@ -1,0 +1,7 @@
+'Aperanton.FoldingBoundOfACovarianceUnderAMeasurePreservingInvolution.kernel_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FoldingBoundOfACovarianceUnderAMeasurePreservingInvolution.fold_cov_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

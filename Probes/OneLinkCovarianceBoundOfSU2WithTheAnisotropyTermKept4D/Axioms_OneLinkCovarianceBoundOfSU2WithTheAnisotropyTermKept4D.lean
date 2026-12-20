@@ -1,0 +1,6 @@
+import Aperanton.OneLinkCovarianceBoundOfSU2WithTheAnisotropyTermKept4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.OneLinkCovarianceBoundOfSU2WithTheAnisotropyTermKept4D.ab_cube_le
+#print axioms Aperanton.OneLinkCovarianceBoundOfSU2WithTheAnisotropyTermKept4D.frame_bound_kept

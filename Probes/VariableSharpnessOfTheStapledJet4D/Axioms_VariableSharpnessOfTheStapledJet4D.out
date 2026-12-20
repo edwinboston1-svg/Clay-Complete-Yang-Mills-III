@@ -1,0 +1,25 @@
+'Aperanton.VariableSharpnessOfTheStapledJet4D.telescope_variable_sharpness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VariableSharpnessOfTheStapledJet4D.positive_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.VariableSharpnessOfTheStapledJet4D.phaseVariance_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VariableSharpnessOfTheStapledJet4D.radiusJet_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.VariableSharpnessOfTheStapledJet4D.radii_c0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.VariableSharpnessOfTheStapledJet4D.penalty_c0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.VariableSharpnessOfTheStapledJet4D.correction_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VariableSharpnessOfTheStapledJet4D.penalty_logDet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.VariableSharpnessOfTheStapledJet4D.stapled_vector_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VariableSharpnessOfTheStapledJet4D.radial_cancellation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VariableSharpnessOfTheStapledJet4D.correction_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.VariableSharpnessOfTheStapledJet4D.radial_residual_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

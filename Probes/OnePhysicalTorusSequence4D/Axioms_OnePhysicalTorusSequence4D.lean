@@ -1,0 +1,8 @@
+import Aperanton.OnePhysicalTorusSequence4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.OnePhysicalTorusSequence4D.diagonal_decay
+#print axioms Aperanton.OnePhysicalTorusSequence4D.complete_on_one_torus_sequence
+#print axioms Aperanton.OnePhysicalTorusSequence4D.mixed_of_one_free_tower
+#print axioms Aperanton.OnePhysicalTorusSequence4D.complete_on_diagonal

@@ -1,0 +1,25 @@
+'Aperanton.FineSquaresOfTheCoarsePlanesUnderTheBlockFieldAndTheCoarseWeightTheyCarry4D.integral_prod_fineQuad_mul_comp_pathBlockConf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FineSquaresOfTheCoarsePlanesUnderTheBlockFieldAndTheCoarseWeightTheyCarry4D.integral_prod_univ_fineQuad_mul_comp_pathBlockConf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FineSquaresOfTheCoarsePlanesUnderTheBlockFieldAndTheCoarseWeightTheyCarry4D.continuous_convLog' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FineSquaresOfTheCoarsePlanesUnderTheBlockFieldAndTheCoarseWeightTheyCarry4D.convLog_conj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FineSquaresOfTheCoarsePlanesUnderTheBlockFieldAndTheCoarseWeightTheyCarry4D.integral_exp_coarsePlaneSum_mul_coarseRead' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FineSquaresOfTheCoarsePlanesUnderTheBlockFieldAndTheCoarseWeightTheyCarry4D.integral_exp_coarsePlaneSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FineSquaresOfTheCoarsePlanesUnderTheBlockFieldAndTheCoarseWeightTheyCarry4D.envDefect_coarsePlaneSum_coarseRead' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FineSquaresOfTheCoarsePlanesUnderTheBlockFieldAndTheCoarseWeightTheyCarry4D.two_mul_log_integral_exp_coarsePlaneSum_sub_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,19 @@
+'Aperanton.FourfoldConvolutionOfAWeightOfOneRealCharacterOnTheSquaresOfTheCoarsePlanes4D.hconv_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourfoldConvolutionOfAWeightOfOneRealCharacterOnTheSquaresOfTheCoarsePlanes4D.conv4_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourfoldConvolutionOfAWeightOfOneRealCharacterOnTheSquaresOfTheCoarsePlanes4D.integral_prod_fineQuad_affine_mul_comp_pathBlockConf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourfoldConvolutionOfAWeightOfOneRealCharacterOnTheSquaresOfTheCoarsePlanes4D.hconv_charPlaq_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourfoldConvolutionOfAWeightOfOneRealCharacterOnTheSquaresOfTheCoarsePlanes4D.conv4_affine_charPlaq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourfoldConvolutionOfAWeightOfOneRealCharacterOnTheSquaresOfTheCoarsePlanes4D.integral_prod_fineQuad_affine_charPlaq_mul_comp_pathBlockConf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

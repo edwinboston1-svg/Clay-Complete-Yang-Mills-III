@@ -1,0 +1,22 @@
+'Aperanton.UVCurvedDuhamelCollarAndContinuumAF4D.wilsonBoltzmann4D_patchBallLinks_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVCurvedDuhamelCollarAndContinuumAF4D.collarBoundaryPlaqs_shell_and_card_cubic_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVCurvedDuhamelCollarAndContinuumAF4D.hasDerivAt_duhamelGibbsExpect_eq_cov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVCurvedDuhamelCollarAndContinuumAF4D.ballCondExpect_sub_eq_intervalIntegral_collarCov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVCurvedDuhamelCollarAndContinuumAF4D.faithful_hann_and_hoffB_of_goodEvent_collar_cov_decay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVCurvedDuhamelCollarAndContinuumAF4D.iterCoarseSiteCorr_radialAF_implies_hv_floor_and_jw2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UVCurvedDuhamelCollarAndContinuumAF4D.duhamelGibbs_const_zero_cov_and_two_point_pos_cov_foils' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

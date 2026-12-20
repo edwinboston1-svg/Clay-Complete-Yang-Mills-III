@@ -1,0 +1,81 @@
+'Aperanton.OneLoopBackgroundDetShift4D.extendTreeZero_mem_tree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundDetShift4D.extendTreeZero_nonTree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundDetShift4D.sum_norm_sq_extendTreeZero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundDetShift4D.mem_treeLinkFinset_of_tail_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundDetShift4D.not_mem_treeLinkFinset_of_exit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundDetShift4D.nonTree_plaq_stapled_sum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundDetShift4D.nonTreeCoercivityConst_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundDetShift4D.nonTree_plaq_stapled_quadratic_coercive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundDetShift4D.toron_zero_plaqCurl_positive_nonTreeNorm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundDetShift4D.chartPullbackMatrix_det_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundDetShift4D.chartPullback_log_det_cancels_jacobian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundDetShift4D.sixth_sub_eighth_eq_twentyFourth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundDetShift4D.stapledBlockRest_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OneLoopBackgroundDetShift4D.continuous_stapledBlockRest' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundDetShift4D.stapledBlockKer_update' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundDetShift4D.continuous_stapledFibrePair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundDetShift4D.abs_stapledFibrePair_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundDetShift4D.hasDerivAt_stapledFibrePair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundDetShift4D.stapledBlockKer_coarseCurve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundDetShift4D.hasDerivAt_log_coarseBoltzmann4D_stapled_oneParam' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundDetShift4D.hasDerivAt_coarse_stapled_first_variation_oneParam' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundDetShift4D.nielsenHughes_spin1_minus_orbital_eq_11_div_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundDetShift4D.dyadic_4d_momentum_shell_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundDetShift4D.nielsenHughes_dyadic_shell_eq_oneLoopBetaShift2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundDetShift4D.oneLoopBetaShift2_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OneLoopBackgroundDetShift4D.abelian_vs_simple_oneLoopShift_foil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundDetShift4D.chartPullback_cancels_haarExpJacobian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopBackgroundDetShift4D.haarExpJacobian_prod_quadratic_expansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,40 @@
+'Aperanton.FaithfulCurvedSaddleIntegralAndDeckDet4D.hermitian_log_det_sub_eq_resolvent_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FaithfulCurvedSaddleIntegralAndDeckDet4D.deck_even_odd_log_det_eq_trace_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FaithfulCurvedSaddleIntegralAndDeckDet4D.sharp_doubled_cover_nonTreeHess_log_det_diff_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FaithfulCurvedSaddleIntegralAndDeckDet4D.faithful_exterior_expBall_quadratic_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FaithfulCurvedSaddleIntegralAndDeckDet4D.faithfulHomeomorph_symm_expEucl_eq_expElemFaithful' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FaithfulCurvedSaddleIntegralAndDeckDet4D.faithfulNonTreeSaddlePullback' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FaithfulCurvedSaddleIntegralAndDeckDet4D.faithfulHaarChartConst_doubled_sq_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FaithfulCurvedSaddleIntegralAndDeckDet4D.stapledLinkKer_reciprocal_probHaar_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FaithfulCurvedSaddleIntegralAndDeckDet4D.faithful_stapledLinkKer_reciprocal_laplace_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FaithfulCurvedSaddleIntegralAndDeckDet4D.faithful_multicomp_schur_gaussian_pushforward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FaithfulCurvedSaddleIntegralAndDeckDet4D.faithful_curved_saddle_integral_two_sided_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FaithfulCurvedSaddleIntegralAndDeckDet4D.generalRangeCoupledExit_defect_close_to_dressed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FaithfulCurvedSaddleIntegralAndDeckDet4D.generalRangeCoupledExit_cold_of_dressedCutMid_cov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

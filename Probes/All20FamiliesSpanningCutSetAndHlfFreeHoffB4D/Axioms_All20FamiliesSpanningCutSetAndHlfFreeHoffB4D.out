@@ -1,0 +1,31 @@
+'Aperanton.All20FamiliesSpanningCutSetAndHlfFreeHoffB4D.ymExpect4D_even_slab_multi_axis0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.All20FamiliesSpanningCutSetAndHlfFreeHoffB4D.ymExpect4D_even_odd_slice_multi_axis0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.All20FamiliesSpanningCutSetAndHlfFreeHoffB4D.faithfulGaugeCarrier_multiPlaq_exp_deficit_le_evenBox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.All20FamiliesSpanningCutSetAndHlfFreeHoffB4D.spanningCutSetGoodEvent4D_open_gaugeInv_and_separatingShell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.All20FamiliesSpanningCutSetAndHlfFreeHoffB4D.spanningCutSet_badEvent_expect_le_evenBox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.All20FamiliesSpanningCutSetAndHlfFreeHoffB4D.spanningCutSet_hlf_discharge_of_tendsto_atTop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.All20FamiliesSpanningCutSetAndHlfFreeHoffB4D.faithful_hann_uv_and_hoffB_hlfFree_of_spanningCutSet_subexp_mgf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.All20FamiliesSpanningCutSetAndHlfFreeHoffB4D.mcSpanningCutSet_hann_and_shell_hlfFree_of_subexp_mgf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.All20FamiliesSpanningCutSetAndHlfFreeHoffB4D.all20_spanningCutSet_hlfFree_hoffB_and_twoLoop_synthesis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.All20FamiliesSpanningCutSetAndHlfFreeHoffB4D.spanningCutSet_zeroThreshold_and_constField_foils_4d' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

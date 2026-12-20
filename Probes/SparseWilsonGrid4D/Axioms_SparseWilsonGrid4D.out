@@ -1,0 +1,11 @@
+'Aperanton.SparseWilsonGrid4D.dpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SparseWilsonGrid4D.inhabited_nodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SparseWilsonGrid4D.round' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SparseWilsonGrid4D.minimum_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SparseWilsonGrid4D.minimum_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SparseWilsonGrid4D.minimum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SparseWilsonGrid4D.eventual_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SparseWilsonGrid4D.schedule_of_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SparseWilsonGrid4D.minimum_of_schedule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SparseWilsonGrid4D.cold_iff_sparse_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0
