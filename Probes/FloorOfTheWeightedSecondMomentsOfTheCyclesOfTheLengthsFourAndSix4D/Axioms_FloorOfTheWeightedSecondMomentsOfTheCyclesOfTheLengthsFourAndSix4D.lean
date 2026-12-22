@@ -1,0 +1,11 @@
+import Aperanton.FloorOfTheWeightedSecondMomentsOfTheCyclesOfTheLengthsFourAndSix4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.FloorOfTheFamilyFourSix4D.su2_integral_walk_sq_ge_total
+#print axioms Aperanton.FloorOfTheFamilyFourSix4D.level_one_window_ge
+#print axioms Aperanton.FloorOfTheFamilyFourSix4D.m2_square_ge
+#print axioms Aperanton.FloorOfTheFamilyFourSix4D.m2_walk_ge
+#print axioms Aperanton.FloorOfTheFamilyFourSix4D.sum_map_const_mul
+#print axioms Aperanton.FloorOfTheFamilyFourSix4D.sum_map_ge
+#print axioms Aperanton.FloorOfTheFamilyFourSix4D.floor_le

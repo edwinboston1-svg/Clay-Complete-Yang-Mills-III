@@ -1,0 +1,7 @@
+'Aperanton.FloorOfTheFamilyEight4D.m2_oct_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FloorOfTheFamilyEight4D.sum_map_of_three_four_five' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FloorOfTheFamilyEight4D.sum_descsO_by_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FloorOfTheFamilyEight4D.floor8_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,55 @@
+'Aperanton.MixedDifferencesBoundedByTheGeometricMeanOfTheFormsAndTermsWithNoLinearPart4D.mixedDiff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencesBoundedByTheGeometricMeanOfTheFormsAndTermsWithNoLinearPart4D.mixedDiff_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencesBoundedByTheGeometricMeanOfTheFormsAndTermsWithNoLinearPart4D.mixedDiff_zero_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencesBoundedByTheGeometricMeanOfTheFormsAndTermsWithNoLinearPart4D.mixedDiff_add_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencesBoundedByTheGeometricMeanOfTheFormsAndTermsWithNoLinearPart4D.isQuadForm_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencesBoundedByTheGeometricMeanOfTheFormsAndTermsWithNoLinearPart4D.isQuadForm_nat_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencesBoundedByTheGeometricMeanOfTheFormsAndTermsWithNoLinearPart4D.isQuadForm_inv_nat_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencesBoundedByTheGeometricMeanOfTheFormsAndTermsWithNoLinearPart4D.abs_mixedDiff_nat_smul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencesBoundedByTheGeometricMeanOfTheFormsAndTermsWithNoLinearPart4D.abs_mixedDiff_grid_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencesBoundedByTheGeometricMeanOfTheFormsAndTermsWithNoLinearPart4D.abs_mixedDiff_ratio_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencesBoundedByTheGeometricMeanOfTheFormsAndTermsWithNoLinearPart4D.sq_mixedDiff_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencesBoundedByTheGeometricMeanOfTheFormsAndTermsWithNoLinearPart4D.abs_mixedDiff_le_sqrt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencesBoundedByTheGeometricMeanOfTheFormsAndTermsWithNoLinearPart4D.sq_firstVar_sub_firstVar_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencesBoundedByTheGeometricMeanOfTheFormsAndTermsWithNoLinearPart4D.noLinear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencesBoundedByTheGeometricMeanOfTheFormsAndTermsWithNoLinearPart4D.abs_noLinear_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencesBoundedByTheGeometricMeanOfTheFormsAndTermsWithNoLinearPart4D.abs_noLinear_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencesBoundedByTheGeometricMeanOfTheFormsAndTermsWithNoLinearPart4D.firstVar_sub_eq_zero_of_isMinOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedDifferencesBoundedByTheGeometricMeanOfTheFormsAndTermsWithNoLinearPart4D.sum_noLinear_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,91 @@
+'Aperanton.FirstVariationOfAFunctionWithSecondDifferencesBoundedByAForm4D.IsQuadForm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstVariationOfAFunctionWithSecondDifferencesBoundedByAForm4D.SecondDiffLe' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstVariationOfAFunctionWithSecondDifferencesBoundedByAForm4D.IsQuadForm.half_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstVariationOfAFunctionWithSecondDifferencesBoundedByAForm4D.two_pow_mul_div_four_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstVariationOfAFunctionWithSecondDifferencesBoundedByAForm4D.tendsto_const_mul_half_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstVariationOfAFunctionWithSecondDifferencesBoundedByAForm4D.add_half_pow_smul_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstVariationOfAFunctionWithSecondDifferencesBoundedByAForm4D.abs_cross_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstVariationOfAFunctionWithSecondDifferencesBoundedByAForm4D.dyadicQuot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstVariationOfAFunctionWithSecondDifferencesBoundedByAForm4D.firstVar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstVariationOfAFunctionWithSecondDifferencesBoundedByAForm4D.dyadicQuot_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstVariationOfAFunctionWithSecondDifferencesBoundedByAForm4D.abs_dyadicQuot_succ_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstVariationOfAFunctionWithSecondDifferencesBoundedByAForm4D.cauchySeq_dyadicQuot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstVariationOfAFunctionWithSecondDifferencesBoundedByAForm4D.tendsto_dyadicQuot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstVariationOfAFunctionWithSecondDifferencesBoundedByAForm4D.abs_sub_firstVar_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstVariationOfAFunctionWithSecondDifferencesBoundedByAForm4D.firstVar_eq_of_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstVariationOfAFunctionWithSecondDifferencesBoundedByAForm4D.firstVar_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstVariationOfAFunctionWithSecondDifferencesBoundedByAForm4D.firstVar_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstVariationOfAFunctionWithSecondDifferencesBoundedByAForm4D.firstVar_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstVariationOfAFunctionWithSecondDifferencesBoundedByAForm4D.firstVar_eq_zero_of_isMinOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstVariationOfAFunctionWithSecondDifferencesBoundedByAForm4D.abs_sub_le_of_isMinOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstVariationOfAFunctionWithSecondDifferencesBoundedByAForm4D.isQuadForm_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstVariationOfAFunctionWithSecondDifferencesBoundedByAForm4D.isQuadForm_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstVariationOfAFunctionWithSecondDifferencesBoundedByAForm4D.isQuadForm_weightedSq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstVariationOfAFunctionWithSecondDifferencesBoundedByAForm4D.secondDiffLe_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstVariationOfAFunctionWithSecondDifferencesBoundedByAForm4D.secondDiffLe_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstVariationOfAFunctionWithSecondDifferencesBoundedByAForm4D.secondDiffLe_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstVariationOfAFunctionWithSecondDifferencesBoundedByAForm4D.firstVar_add_fun' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstVariationOfAFunctionWithSecondDifferencesBoundedByAForm4D.firstVar_sub_fun' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstVariationOfAFunctionWithSecondDifferencesBoundedByAForm4D.firstVar_sum_fun' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstVariationOfAFunctionWithSecondDifferencesBoundedByAForm4D.abs_sub_le_of_sub_isMinOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

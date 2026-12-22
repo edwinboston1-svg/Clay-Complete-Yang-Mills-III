@@ -1,0 +1,3 @@
+'Aperanton.PairSumEight4D.pair_sum8_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PairSumEight4D.sqrt_pair_sum8_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

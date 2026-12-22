@@ -1,0 +1,44 @@
+import Aperanton.SquareOfABondLessOneInAFamilyOfBondsOfSU2WithItsTwoEndsIntegrated4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.SquareOfABondLessOneInAFamily4D.chi_one
+#print axioms Aperanton.SquareOfABondLessOneInAFamily4D.bondF_symm
+#print axioms Aperanton.SquareOfABondLessOneInAFamily4D.bondF_one
+#print axioms Aperanton.SquareOfABondLessOneInAFamily4D.TtF_symm
+#print axioms Aperanton.SquareOfABondLessOneInAFamily4D.TtF_one
+#print axioms Aperanton.SquareOfABondLessOneInAFamily4D.T2F
+#print axioms Aperanton.SquareOfABondLessOneInAFamily4D.T2F_swap
+#print axioms Aperanton.SquareOfABondLessOneInAFamily4D.T2F_symm_left
+#print axioms Aperanton.SquareOfABondLessOneInAFamily4D.T2F_symm_right
+#print axioms Aperanton.SquareOfABondLessOneInAFamily4D.optG
+#print axioms Aperanton.SquareOfABondLessOneInAFamily4D.mem_optSet_some
+#print axioms Aperanton.SquareOfABondLessOneInAFamily4D.none_mem_optSet
+#print axioms Aperanton.SquareOfABondLessOneInAFamily4D.ne_optSet
+#print axioms Aperanton.SquareOfABondLessOneInAFamily4D.nonneg_optSet
+#print axioms Aperanton.SquareOfABondLessOneInAFamily4D.prodF_optSet
+#print axioms Aperanton.SquareOfABondLessOneInAFamily4D.prodF_optG_map_some
+#print axioms Aperanton.SquareOfABondLessOneInAFamily4D.TtF_optSet
+#print axioms Aperanton.SquareOfABondLessOneInAFamily4D.PtF_optSet
+#print axioms Aperanton.SquareOfABondLessOneInAFamily4D.TtF_erase_none
+#print axioms Aperanton.SquareOfABondLessOneInAFamily4D.TtF_erase_some
+#print axioms Aperanton.SquareOfABondLessOneInAFamily4D.atF_optSet_off
+#print axioms Aperanton.SquareOfABondLessOneInAFamily4D.atF_optSet_at
+#print axioms Aperanton.SquareOfABondLessOneInAFamily4D.othF_none_src
+#print axioms Aperanton.SquareOfABondLessOneInAFamily4D.othF_none_dst
+#print axioms Aperanton.SquareOfABondLessOneInAFamily4D.holF_none_src
+#print axioms Aperanton.SquareOfABondLessOneInAFamily4D.holF_none_dst
+#print axioms Aperanton.SquareOfABondLessOneInAFamily4D.T2F_nonneg
+#print axioms Aperanton.SquareOfABondLessOneInAFamily4D.T2F_open_off
+#print axioms Aperanton.SquareOfABondLessOneInAFamily4D.T2F_open_at
+#print axioms Aperanton.SquareOfABondLessOneInAFamily4D.T2F_le
+#print axioms Aperanton.SquareOfABondLessOneInAFamily4D.card_atF_erase_add_three
+#print axioms Aperanton.SquareOfABondLessOneInAFamily4D.T2F_from_site
+#print axioms Aperanton.SquareOfABondLessOneInAFamily4D.card_mul_PtF_eq
+#print axioms Aperanton.SquareOfABondLessOneInAFamily4D.sum_lin_of
+#print axioms Aperanton.SquareOfABondLessOneInAFamily4D.sum_mul_eq_zero
+#print axioms Aperanton.SquareOfABondLessOneInAFamily4D.sum_mul_nonneg
+#print axioms Aperanton.SquareOfABondLessOneInAFamily4D.sum_erase_of_card_le_one
+#print axioms Aperanton.SquareOfABondLessOneInAFamily4D.mem_atF_of_erase
+#print axioms Aperanton.SquareOfABondLessOneInAFamily4D.sq_sub_one_two_ends
+#print axioms Aperanton.SquareOfABondLessOneInAFamily4D.sq_sub_one_two_ends_le

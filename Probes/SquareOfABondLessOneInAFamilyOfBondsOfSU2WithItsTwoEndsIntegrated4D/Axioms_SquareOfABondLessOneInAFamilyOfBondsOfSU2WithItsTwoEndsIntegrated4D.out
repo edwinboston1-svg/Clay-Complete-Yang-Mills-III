@@ -1,0 +1,51 @@
+'Aperanton.SquareOfABondLessOneInAFamily4D.chi_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SquareOfABondLessOneInAFamily4D.bondF_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SquareOfABondLessOneInAFamily4D.bondF_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SquareOfABondLessOneInAFamily4D.TtF_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SquareOfABondLessOneInAFamily4D.TtF_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SquareOfABondLessOneInAFamily4D.T2F' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SquareOfABondLessOneInAFamily4D.T2F_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SquareOfABondLessOneInAFamily4D.T2F_symm_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SquareOfABondLessOneInAFamily4D.T2F_symm_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SquareOfABondLessOneInAFamily4D.optG' does not depend on any axioms
+'Aperanton.SquareOfABondLessOneInAFamily4D.mem_optSet_some' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SquareOfABondLessOneInAFamily4D.none_mem_optSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SquareOfABondLessOneInAFamily4D.ne_optSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SquareOfABondLessOneInAFamily4D.nonneg_optSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SquareOfABondLessOneInAFamily4D.prodF_optSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SquareOfABondLessOneInAFamily4D.prodF_optG_map_some' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquareOfABondLessOneInAFamily4D.TtF_optSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SquareOfABondLessOneInAFamily4D.PtF_optSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SquareOfABondLessOneInAFamily4D.TtF_erase_none' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SquareOfABondLessOneInAFamily4D.TtF_erase_some' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SquareOfABondLessOneInAFamily4D.atF_optSet_off' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SquareOfABondLessOneInAFamily4D.atF_optSet_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SquareOfABondLessOneInAFamily4D.othF_none_src' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SquareOfABondLessOneInAFamily4D.othF_none_dst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SquareOfABondLessOneInAFamily4D.holF_none_src' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SquareOfABondLessOneInAFamily4D.holF_none_dst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SquareOfABondLessOneInAFamily4D.T2F_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SquareOfABondLessOneInAFamily4D.T2F_open_off' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SquareOfABondLessOneInAFamily4D.T2F_open_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SquareOfABondLessOneInAFamily4D.T2F_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SquareOfABondLessOneInAFamily4D.card_atF_erase_add_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquareOfABondLessOneInAFamily4D.T2F_from_site' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SquareOfABondLessOneInAFamily4D.card_mul_PtF_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SquareOfABondLessOneInAFamily4D.sum_lin_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SquareOfABondLessOneInAFamily4D.sum_mul_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SquareOfABondLessOneInAFamily4D.sum_mul_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SquareOfABondLessOneInAFamily4D.sum_erase_of_card_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquareOfABondLessOneInAFamily4D.mem_atF_of_erase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SquareOfABondLessOneInAFamily4D.sq_sub_one_two_ends' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquareOfABondLessOneInAFamily4D.sq_sub_one_two_ends_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

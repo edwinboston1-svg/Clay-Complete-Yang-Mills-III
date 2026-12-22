@@ -1,0 +1,34 @@
+import Aperanton.CyclesOfTheLengthsFourSixAndEightHaveDifferentSetsOfLinks4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.CyclesFourSixEightDifferent4D.mem_codes_iff_of_mask
+#print axioms Aperanton.CyclesFourSixEightDifferent4D.length_codes_eq_of_mask
+#print axioms Aperanton.CyclesFourSixEightDifferent4D.maskD_shiftD_congr
+#print axioms Aperanton.CyclesFourSixEightDifferent4D.sh_sh
+#print axioms Aperanton.CyclesFourSixEightDifferent4D.shiftD_shiftD
+#print axioms Aperanton.CyclesFourSixEightDifferent4D.negS
+#print axioms Aperanton.CyclesFourSixEightDifferent4D.sh_neg
+#print axioms Aperanton.CyclesFourSixEightDifferent4D.shiftD_neg
+#print axioms Aperanton.CyclesFourSixEightDifferent4D.pkey
+#print axioms Aperanton.CyclesFourSixEightDifferent4D.pkey_sc
+#print axioms Aperanton.CyclesFourSixEightDifferent4D.phi
+#print axioms Aperanton.CyclesFourSixEightDifferent4D.phi_def
+#print axioms Aperanton.CyclesFourSixEightDifferent4D.phiK
+#print axioms Aperanton.CyclesFourSixEightDifferent4D.phiK_eq
+#print axioms Aperanton.CyclesFourSixEightDifferent4D.phi_perm
+#print axioms Aperanton.CyclesFourSixEightDifferent4D.phi_map_sc
+#print axioms Aperanton.CyclesFourSixEightDifferent4D.shapesO_phi_sorted
+#print axioms Aperanton.CyclesFourSixEightDifferent4D.shapesO_phi_nodup
+#print axioms Aperanton.CyclesFourSixEightDifferent4D.stabB
+#print axioms Aperanton.CyclesFourSixEightDifferent4D.shapesO_stab
+#print axioms Aperanton.CyclesFourSixEightDifferent4D.shift_eq_zero_of_mask
+#print axioms Aperanton.CyclesFourSixEightDifferent4D.eq_of_maskD_eq
+#print axioms Aperanton.CyclesFourSixEightDifferent4D.nodup_ofShapes
+#print axioms Aperanton.CyclesFourSixEightDifferent4D.descsO_masks_nodup
+#print axioms Aperanton.CyclesFourSixEightDifferent4D.descs8_masks_nodup
+#print axioms Aperanton.CyclesFourSixEightDifferent4D.descs8_pairwise
+#print axioms Aperanton.CyclesFourSixEightDifferent4D.fam8
+#print axioms Aperanton.CyclesFourSixEightDifferent4D.length_fam8
+#print axioms Aperanton.CyclesFourSixEightDifferent4D.fam8_nodup
+#print axioms Aperanton.CyclesFourSixEightDifferent4D.walkD_eq_of_linkSet_eq8

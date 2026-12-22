@@ -1,0 +1,49 @@
+'Aperanton.WeightsByTheNumbersOfWalks4D.closesW_snoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeightsByTheNumbersOfWalks4D.stepDst_revStep' depends on axioms: [propext, Quot.sound]
+'Aperanton.WeightsByTheNumbersOfWalks4D.stepSrc_revStep' depends on axioms: [propext, Quot.sound]
+'Aperanton.WeightsByTheNumbersOfWalks4D.stepDst_not_stepB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeightsByTheNumbersOfWalks4D.stepSrc_not_stepB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeightsByTheNumbersOfWalks4D.ind_le_followsW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeightsByTheNumbersOfWalks4D.nbCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeightsByTheNumbersOfWalks4D.nbCount_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeightsByTheNumbersOfWalks4D.nbCount_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeightsByTheNumbersOfWalks4D.sumLists_snoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeightsByTheNumbersOfWalks4D.nbCount_succ_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeightsByTheNumbersOfWalks4D.nbCount_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeightsByTheNumbersOfWalks4D.countSeries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeightsByTheNumbersOfWalks4D.countSeries_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeightsByTheNumbersOfWalks4D.countSeries_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeightsByTheNumbersOfWalks4D.countSeries_const_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightsByTheNumbersOfWalks4D.countSeries_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeightsByTheNumbersOfWalks4D.countSeries_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeightsByTheNumbersOfWalks4D.coef' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeightsByTheNumbersOfWalks4D.coef_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeightsByTheNumbersOfWalks4D.coef_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeightsByTheNumbersOfWalks4D.countSeries_coef_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightsByTheNumbersOfWalks4D.countSeries_coef_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeightsByTheNumbersOfWalks4D.sum_atS_le_sum_follows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightsByTheNumbersOfWalks4D.sum_atS_le_sum_follows_in' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightsByTheNumbersOfWalks4D.offLen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeightsByTheNumbersOfWalks4D.OnceOff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeightsByTheNumbersOfWalks4D.offLen_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeightsByTheNumbersOfWalks4D.offLen_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeightsByTheNumbersOfWalks4D.offLen_revWalk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeightsByTheNumbersOfWalks4D.onceOff_of_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeightsByTheNumbersOfWalks4D.onceOff_insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeightsByTheNumbersOfWalks4D.onceOff_snoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeightsByTheNumbersOfWalks4D.onceOff_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeightsByTheNumbersOfWalks4D.onceOff_revWalk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeightsByTheNumbersOfWalks4D.close_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeightsByTheNumbersOfWalks4D.ind_mul_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeightsByTheNumbersOfWalks4D.L1_le_countSeries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeightsByTheNumbersOfWalks4D.node_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WeightsByTheNumbersOfWalks4D.L2_le_countSeries' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

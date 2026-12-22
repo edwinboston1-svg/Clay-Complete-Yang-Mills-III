@@ -1,0 +1,108 @@
+'Aperanton.SpinOneHalfPartOfTheTraceOfOneStepOnTheSlice4D.stepB' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfPartOfTheTraceOfOneStepOnTheSlice4D.dirVal_stepB' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfPartOfTheTraceOfOneStepOnTheSlice4D.walkVal_snoc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfPartOfTheTraceOfOneStepOnTheSlice4D.walkVal_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfPartOfTheTraceOfOneStepOnTheSlice4D.walkVal_single' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfPartOfTheTraceOfOneStepOnTheSlice4D.walkVal_update_off' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfPartOfTheTraceOfOneStepOnTheSlice4D.linkF_update_field' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfPartOfTheTraceOfOneStepOnTheSlice4D.prodLink_update_field' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfPartOfTheTraceOfOneStepOnTheSlice4D.Pt_update_field' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfPartOfTheTraceOfOneStepOnTheSlice4D.Tt_update_field' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfPartOfTheTraceOfOneStepOnTheSlice4D.continuous_linkF_joint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfPartOfTheTraceOfOneStepOnTheSlice4D.continuous_prodLink_joint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfPartOfTheTraceOfOneStepOnTheSlice4D.continuous_Pt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfPartOfTheTraceOfOneStepOnTheSlice4D.continuous_Tt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfPartOfTheTraceOfOneStepOnTheSlice4D.ends_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfPartOfTheTraceOfOneStepOnTheSlice4D.Tt_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfPartOfTheTraceOfOneStepOnTheSlice4D.sum_powerset_filter_erase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfPartOfTheTraceOfOneStepOnTheSlice4D.mem_of_mem_atS' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfPartOfTheTraceOfOneStepOnTheSlice4D.Lc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SpinOneHalfPartOfTheTraceOfOneStepOnTheSlice4D.Lc_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfPartOfTheTraceOfOneStepOnTheSlice4D.Lc_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfPartOfTheTraceOfOneStepOnTheSlice4D.wmean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfPartOfTheTraceOfOneStepOnTheSlice4D.integrable_of_continuous_slice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfPartOfTheTraceOfOneStepOnTheSlice4D.wmean_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfPartOfTheTraceOfOneStepOnTheSlice4D.wmean_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfPartOfTheTraceOfOneStepOnTheSlice4D.wmean_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfPartOfTheTraceOfOneStepOnTheSlice4D.wmean_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfPartOfTheTraceOfOneStepOnTheSlice4D.wmean_const_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfPartOfTheTraceOfOneStepOnTheSlice4D.wmean_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfPartOfTheTraceOfOneStepOnTheSlice4D.wmean_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfPartOfTheTraceOfOneStepOnTheSlice4D.MomentCeiling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfPartOfTheTraceOfOneStepOnTheSlice4D.sum_bond_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfPartOfTheTraceOfOneStepOnTheSlice4D.xL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SpinOneHalfPartOfTheTraceOfOneStepOnTheSlice4D.sum_Pt_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfPartOfTheTraceOfOneStepOnTheSlice4D.halfLayer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfPartOfTheTraceOfOneStepOnTheSlice4D.halfLayer_eq_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfPartOfTheTraceOfOneStepOnTheSlice4D.halfLayer_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

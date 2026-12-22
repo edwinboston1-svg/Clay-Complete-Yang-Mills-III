@@ -1,0 +1,136 @@
+'Aperanton.JetsOfTheStapledPathAndItsDifferencesAtOneTwoAndThreeBackgrounds4D.SJet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.JetsOfTheStapledPathAndItsDifferencesAtOneTwoAndThreeBackgrounds4D.sjet_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.JetsOfTheStapledPathAndItsDifferencesAtOneTwoAndThreeBackgrounds4D.sjet_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.JetsOfTheStapledPathAndItsDifferencesAtOneTwoAndThreeBackgrounds4D.sjet_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.JetsOfTheStapledPathAndItsDifferencesAtOneTwoAndThreeBackgrounds4D.sjet_star' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.JetsOfTheStapledPathAndItsDifferencesAtOneTwoAndThreeBackgrounds4D.sjet_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.JetsOfTheStapledPathAndItsDifferencesAtOneTwoAndThreeBackgrounds4D.list_prod_le_exp_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.JetsOfTheStapledPathAndItsDifferencesAtOneTwoAndThreeBackgrounds4D.list_sum_jet_exponent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.JetsOfTheStapledPathAndItsDifferencesAtOneTwoAndThreeBackgrounds4D.list_jetProd_le_exp_five' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.JetsOfTheStapledPathAndItsDifferencesAtOneTwoAndThreeBackgrounds4D.list_sum_map_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.JetsOfTheStapledPathAndItsDifferencesAtOneTwoAndThreeBackgrounds4D.list_sum_map_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.JetsOfTheStapledPathAndItsDifferencesAtOneTwoAndThreeBackgrounds4D.list_sum_const_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.JetsOfTheStapledPathAndItsDifferencesAtOneTwoAndThreeBackgrounds4D.list_two_mul_sum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.JetsOfTheStapledPathAndItsDifferencesAtOneTwoAndThreeBackgrounds4D.list_sq_sum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.JetsOfTheStapledPathAndItsDifferencesAtOneTwoAndThreeBackgrounds4D.list_sum_sq_le_sq_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.JetsOfTheStapledPathAndItsDifferencesAtOneTwoAndThreeBackgrounds4D.list_chart_sums' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.JetsOfTheStapledPathAndItsDifferencesAtOneTwoAndThreeBackgrounds4D.le_of_forall_pos_le_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.JetsOfTheStapledPathAndItsDifferencesAtOneTwoAndThreeBackgrounds4D.le_of_scaled_pair_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.JetsOfTheStapledPathAndItsDifferencesAtOneTwoAndThreeBackgrounds4D.le_of_scaled_single_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.JetsOfTheStapledPathAndItsDifferencesAtOneTwoAndThreeBackgrounds4D.nu_mixed22_le_of_forall_jet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.JetsOfTheStapledPathAndItsDifferencesAtOneTwoAndThreeBackgrounds4D.mixed12' depends on axioms: [propext]
+'Aperanton.JetsOfTheStapledPathAndItsDifferencesAtOneTwoAndThreeBackgrounds4D.nu_mixed12_le_of_forall_jet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.JetsOfTheStapledPathAndItsDifferencesAtOneTwoAndThreeBackgrounds4D.secondDiff3' depends on axioms: [propext]
+'Aperanton.JetsOfTheStapledPathAndItsDifferencesAtOneTwoAndThreeBackgrounds4D.nu_second_le_of_forall_jet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.JetsOfTheStapledPathAndItsDifferencesAtOneTwoAndThreeBackgrounds4D.fwdTransStar' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.JetsOfTheStapledPathAndItsDifferencesAtOneTwoAndThreeBackgrounds4D.stapledPathStar' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.JetsOfTheStapledPathAndItsDifferencesAtOneTwoAndThreeBackgrounds4D.fwdTransLinks' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.JetsOfTheStapledPathAndItsDifferencesAtOneTwoAndThreeBackgrounds4D.stapledPathLinks' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.JetsOfTheStapledPathAndItsDifferencesAtOneTwoAndThreeBackgrounds4D.stapledPathLinks_length' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.JetsOfTheStapledPathAndItsDifferencesAtOneTwoAndThreeBackgrounds4D.map_condStepHol' does not depend on any axioms
+'Aperanton.JetsOfTheStapledPathAndItsDifferencesAtOneTwoAndThreeBackgrounds4D.map_fwdTransStar' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.JetsOfTheStapledPathAndItsDifferencesAtOneTwoAndThreeBackgrounds4D.map_stapledPathStar' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.JetsOfTheStapledPathAndItsDifferencesAtOneTwoAndThreeBackgrounds4D.stapledPathStar_apply_one' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.JetsOfTheStapledPathAndItsDifferencesAtOneTwoAndThreeBackgrounds4D.stapledPathStar_apply_two' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.JetsOfTheStapledPathAndItsDifferencesAtOneTwoAndThreeBackgrounds4D.sjet_condStepHol' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.JetsOfTheStapledPathAndItsDifferencesAtOneTwoAndThreeBackgrounds4D.sjet_fwdTransStar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.JetsOfTheStapledPathAndItsDifferencesAtOneTwoAndThreeBackgrounds4D.sjet_stapledPathStar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.JetsOfTheStapledPathAndItsDifferencesAtOneTwoAndThreeBackgrounds4D.jet2_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.JetsOfTheStapledPathAndItsDifferencesAtOneTwoAndThreeBackgrounds4D.one_le_jetNumber' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.JetsOfTheStapledPathAndItsDifferencesAtOneTwoAndThreeBackgrounds4D.one_le_mul_of_parts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.JetsOfTheStapledPathAndItsDifferencesAtOneTwoAndThreeBackgrounds4D.sjet_const_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.JetsOfTheStapledPathAndItsDifferencesAtOneTwoAndThreeBackgrounds4D.sjet_const_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.JetsOfTheStapledPathAndItsDifferencesAtOneTwoAndThreeBackgrounds4D.sjet_const_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.JetsOfTheStapledPathAndItsDifferencesAtOneTwoAndThreeBackgrounds4D.sjet_link_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.JetsOfTheStapledPathAndItsDifferencesAtOneTwoAndThreeBackgrounds4D.sjet_link_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.JetsOfTheStapledPathAndItsDifferencesAtOneTwoAndThreeBackgrounds4D.sjet_link_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.JetsOfTheStapledPathAndItsDifferencesAtOneTwoAndThreeBackgrounds4D.abs_re_trace_le_sqrt_mul_frobNorm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.JetsOfTheStapledPathAndItsDifferencesAtOneTwoAndThreeBackgrounds4D.frobNorm_mixed22_stapledPath_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.JetsOfTheStapledPathAndItsDifferencesAtOneTwoAndThreeBackgrounds4D.frobNorm_mixed12_stapledPath_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.JetsOfTheStapledPathAndItsDifferencesAtOneTwoAndThreeBackgrounds4D.frobNorm_second_stapledPath_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

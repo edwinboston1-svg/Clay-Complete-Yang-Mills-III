@@ -1,0 +1,65 @@
+'Aperanton.CharactersOfClosedWalksAreEigenfunctionsOfTheLayerOfSU2OnTheSlice4D.stepSrc' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.CharactersOfClosedWalksAreEigenfunctionsOfTheLayerOfSU2OnTheSlice4D.stepDst' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.CharactersOfClosedWalksAreEigenfunctionsOfTheLayerOfSU2OnTheSlice4D.Chained' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.CharactersOfClosedWalksAreEigenfunctionsOfTheLayerOfSU2OnTheSlice4D.dirVal_gauge3D' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.CharactersOfClosedWalksAreEigenfunctionsOfTheLayerOfSU2OnTheSlice4D.walkVal_gauge3D' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.CharactersOfClosedWalksAreEigenfunctionsOfTheLayerOfSU2OnTheSlice4D.charPlaq_walkVal_gauge3D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharactersOfClosedWalksAreEigenfunctionsOfTheLayerOfSU2OnTheSlice4D.continuous_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharactersOfClosedWalksAreEigenfunctionsOfTheLayerOfSU2OnTheSlice4D.integral_weight_mul_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharactersOfClosedWalksAreEigenfunctionsOfTheLayerOfSU2OnTheSlice4D.integral_weight_rho' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharactersOfClosedWalksAreEigenfunctionsOfTheLayerOfSU2OnTheSlice4D.integral_weight_dirRho' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharactersOfClosedWalksAreEigenfunctionsOfTheLayerOfSU2OnTheSlice4D.wprod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharactersOfClosedWalksAreEigenfunctionsOfTheLayerOfSU2OnTheSlice4D.continuous_wprod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharactersOfClosedWalksAreEigenfunctionsOfTheLayerOfSU2OnTheSlice4D.wprod_update_of_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharactersOfClosedWalksAreEigenfunctionsOfTheLayerOfSU2OnTheSlice4D.walkMat_update_of_not_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharactersOfClosedWalksAreEigenfunctionsOfTheLayerOfSU2OnTheSlice4D.continuous_mul_walkMat_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharactersOfClosedWalksAreEigenfunctionsOfTheLayerOfSU2OnTheSlice4D.integral_wprod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharactersOfClosedWalksAreEigenfunctionsOfTheLayerOfSU2OnTheSlice4D.integral_wprod_mul_walkMat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharactersOfClosedWalksAreEigenfunctionsOfTheLayerOfSU2OnTheSlice4D.integral_wprod_mul_charPlaq_walk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharactersOfClosedWalksAreEigenfunctionsOfTheLayerOfSU2OnTheSlice4D.tempW_eq_wprod_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharactersOfClosedWalksAreEigenfunctionsOfTheLayerOfSU2OnTheSlice4D.tempW_eq_wprod_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharactersOfClosedWalksAreEigenfunctionsOfTheLayerOfSU2OnTheSlice4D.vacLevel_wilsonP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharactersOfClosedWalksAreEigenfunctionsOfTheLayerOfSU2OnTheSlice4D.integral_layerOf_mul_charPlaq_walk_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharactersOfClosedWalksAreEigenfunctionsOfTheLayerOfSU2OnTheSlice4D.integral_layerOf_mul_charPlaq_walk_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

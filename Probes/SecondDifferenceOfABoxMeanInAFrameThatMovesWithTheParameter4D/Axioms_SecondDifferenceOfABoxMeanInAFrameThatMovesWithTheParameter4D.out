@@ -1,0 +1,7 @@
+'Aperanton.SecondDifferenceOfABoxMeanInAFrameThatMovesWithTheParameter4D.boxProbExpect_second_difference_moving_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferenceOfABoxMeanInAFrameThatMovesWithTheParameter4D.boxProbExpect_second_difference_moving_cubic_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

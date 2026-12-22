@@ -3949,6 +3949,28 @@ condition holds at every setting of the window `0.32956 ≤ β ≤ 0.32957`. Wit
 of each step the same two moves carry a sum of `0.0227` on slices of even sides up to 16 (a
 number at the desk, not a statement of the library).
 
+**Proven** (`eventually_side_ten`, `swapDefect4D_ten_le_of_eventually_excited_le`,
+`coldCoupling_of_eventually_excited_le_bar`, `su2_first_rung_of_excited_bar`,
+`su2_first_rung_of_projected_totals_bar`, `su2_first_rung_of_centred_bar`,
+`su2_first_rung_from_tenth_of_centred_bar`). *The first rung at the bar `49/2000`: eight
+stages of the same two moves.* The chain of the passage before this one stops at the slice
+`10³`. Run for eight stages (one more stop, then the three sides made two longer, each time), it
+goes from the slice `4³` with 2 stops to the slice `20³` with 10 stops, and it starts from a
+larger sum:
+
+    r ≤ 49/2000 on 4³ with 2 stops, at every large truncation     gives     r ≤ 1/90 on 20³ with 10 stops.
+
+The numbers of the chain after the eight stages are `24223, 21873, 19362, 17009, 14874, 12964,
+11270, 9775` over `10⁶`, the last under `1/90`; every step is closed by arithmetic in the
+library. So the box of side 10 reads at most `1/45` and the box of side 160 is cold. For SU(2)
+the first rung follows as before, now from the sum at most `49/2000`, from the condition of the
+passages above with `ε = 49/2000`, and from the start `1/10` when that condition holds at every
+setting of the window `0.32956 ≤ β ≤ 0.32957`. The condition bounds the square of a size of the
+layer, so the sums of its proof are held against the square root of the bar: `0.1414` at `1/50`
+and `0.1565` at `49/2000`. In the same exact arithmetic the largest start that ends under `1/90`
+is `0.021347` with three stages, `0.022610` with four, `0.024038` with six and `0.024780` with
+eight (numbers at the desk).
+
 **Proven** (`wint_add`, `wint_const_mul`, `wint_one`, `wint_mono`, `wint_sq_le`,
 `continuous_rowMean`, `dblInt_eq_wint`, `dblInt_add`, `dblInt_const_mul`, `rowMean_eq_wint`,
 `rowMean_add`, `rowMean_const_mul`, `cenForm_comm`, `cenForm_add_left`,
@@ -3983,6 +4005,131 @@ and with no `Δ` the two sides are equal. With `C` the level of the constant fun
 the condition of the first rung in the terms of an expansion of the layer: it holds as soon as
 the right side is under `1/50`. The statements hold for every compact group, every slice and
 every weight of the planes that is continuous and not negative.
+
+**Proven** (`posType_form_nonneg`, `posType_diag_nonneg`, `posType_sq_le`,
+`dblInt_sq_le_wint_diag_sq`, `sqrt_dblInt_sq_le_wint_diag`, `centred_le_of_expansion_posType`).
+*The remainder of an expansion of the layer enters by the mean of its diagonal.* Let `X` be a
+compact space with a second countable topology and its Borel sets, `μ` a finite measure on `X`
+that is positive on the nonempty open sets, and `D` a real kernel on `X × X` that is continuous,
+symmetric, and of positive type in the integrated sense:
+
+    0   ≤   ∫ f(x) ( ∫ D(x, y) f(y) dμ(y) ) dμ(x)        for every continuous f.
+
+Then for all points `p`, `q` and every real `s`, `0 ≤ D(p, p) + 2 s D(p, q) + s² D(q, q)`
+(`posType_form_nonneg`). So the diagonal is not negative and `D(p, q)² ≤ D(p, p) D(q, q)`
+(`posType_diag_nonneg`, `posType_sq_le`). For a continuous weight `ρ ≥ 0` the same inequality
+under the two integrals reads (`dblInt_sq_le_wint_diag_sq`, `sqrt_dblInt_sq_le_wint_diag`)
+
+    ∫∫ ρ(x) ρ(y) D(x, y)² dμ(x) dμ(y)   ≤   ( ∫ ρ(x) D(x, x) dμ(x) )².
+
+On the slice, for a compact Hausdorff group with a second countable topology and a continuous
+weight of the planes that is not negative: let the layer be `C` times a finite sum `Σ a_i F_i(V)
+F_i(W)`, with real numbers `C` and `a_i` of any sign and continuous functions in the sum, plus a
+remainder `Δ` that is continuous, symmetric, and of positive type under the Haar measure of the
+slice. Then, in the notation of the passage above (`centred_le_of_expansion_posType`),
+
+    q² ∫∫ ρ ρ L²  −  2 q ∫ ρ a²  +  b²   ≤   C² ( √( Σ_ij a_i a_j (q G_ij − g_i g_j)² )  +  q ∫ ρ(V) Δ(V, V) )².
+
+The square root of the double integral of the square of the remainder, which the weld above asks,
+is replaced by the integral of the diagonal of the remainder under the weight of the slice:
+nothing of the remainder is expanded. For the layer less the terms of a set of cycles that
+integral is the trace of the layer of one step less the second moments of the cycles.
+
+The proof takes no separation axiom. For a base point `x₀` write `rowDist` for the largest
+difference of the rows, `rowDist D x₀ x = sup_z |D(x, z) − D(x₀, z)|`. It is continuous in `x`,
+because `X` is compact, and zero at `x₀` (`continuous_rowDist`, `le_rowDist`, `rowDist_self`). The
+bump `rowBump`, `ε` less that difference and cut at zero, is continuous, not negative, equal to
+`ε` at `x₀`, and zero where a row of `D` differs from the row at `x₀` by `ε` or more
+(`continuous_rowBump`, `rowBump_nonneg`, `rowBump_self`, `lt_of_rowBump_ne_zero`). Its integral is
+positive, and divided by its integral it has the integral one (`exists_unit_bump`). Write `kform`
+for the form of the kernel at two functions, the integral of `u(x) ∫ D(x, y) v(y)`. For such
+functions `g` about `p` and `h` about `q` the kernel is within `2 ε` of `D(p, q)` wherever neither
+is zero (`abs_sub_le_of_rows`), so the form at `g`, `h` is within `2 ε` of `D(p, q)`
+(`abs_kform_sub_le`, `abs_kform_sub_le_of_unit`). The form at `g + s h` is not negative and is the
+combination of the four forms (`kform_lin`), and `ε` is free. The inequality for the pair is the
+sign of the discriminant (`sq_le_mul_of_quadratic_nonneg`). The continuity and the integrability
+in use are `continuous_kernel_row`, `continuous_kernel_diag`, `continuous_kernel_apply` and
+`integrable_of_continuous_compact`.
+
+**Proven** (`lin_add`, `lin_zero`, `lin_real_mul`, `continuous_lin`, `nrm_nonneg`, `nrm_add`,
+`gr_add_left`, `gr_comm`, `charPlaq_mul_eq_lin`, `nrm_col`, `gr_col`, `ballot_two`,
+`ballot_four`, `ballot_six`, `integral_charPlaq_pow`, `integral_charPlaq_mul_right_pow`,
+`integral_lin_pow`, `continuous_polSum`, `integral_polSum`, `integral_lin_two`,
+`polList4_pointwise`, `polList4_norms`, `integral_lin_four`, `polList6_pointwise`,
+`polList6_norms`, `integral_lin_six`, `lin_mul_negOne`, `integral_eq_zero_of_odd`,
+`integral_lin_one`, `integral_lin_three`, `integral_lin_five`, `integral_charPlaq_mul_two`,
+`integral_charPlaq_mul_four`, `integral_charPlaq_mul_six`; the definitions `lin`, `nrm`, `gr`,
+`col`, `polList4`, `polList6`, `negOne`). *The gauge member at a site: the Haar moments of
+linear forms to the sixth order.* For a pair `p = (c, e)` of complex numbers write `lin p` for
+the real linear form `2 Re(τ₀₀ c + τ₀₁ e)` of the first row of `τ` in SU(2), `nrm p` for
+`|c|² + |e|²` and `gr p q` for `Re(c c′* + e e′*)`. The first row of `τ` is a point of the unit
+sphere of `ℂ²`. For `X` in SU(2) the character of `τ X` is `lin (col X) τ`, with `col X` the
+first column of `X`, and `gr` of the first columns of `X` and `Y` is half the character of
+`Y⁻¹ X`. A pair with `nrm p = r² > 0` is `r` times the first column of a member of SU(2), and
+the Haar measure does not see a translation; so the Haar integral of `(lin p)^(2m)` is
+`nrm(p)^m` times the moment of that order of the character, the ballot number
+(`1, 2, 5` at `m = 1, 2, 3`). For real numbers `n! y₁ ⋯ yₙ` is the alternating sum, over the
+non-empty subsets, of the `n`-th powers of the sums of the members, and the sum of the forms of
+a subset is the form of the sum of its pairs. Hence, with `g` for `gr` of two of the pairs,
+
+    ∫ lin p₀ lin p₁                =  g₀₁,
+    ∫ lin p₀ lin p₁ lin p₂ lin p₃  =  (2/3) (g₀₁ g₂₃ + g₀₂ g₁₃ + g₀₃ g₁₂),
+    ∫ (six forms)                  =  (1/3) (the sum over the 15 pairings of the products g g g),
+
+and the integral of a product of one, three or five forms is zero, by the translation by the
+member `−1`. In the layer of the slice the factor of a link with the spin one half is linear in
+the gauge member at each of its two ends, and a site has six links: these are the integrals
+over the member at a site with two, four or six such links.
+
+**Proven** (`dirVal_gauge3D`, `walkVal_gauge3D`, `charPlaq_walkVal_gauge3D`,
+`continuous_weight`, `integral_weight_mul_right`, `integral_weight_rho`,
+`integral_weight_dirRho`, `continuous_wprod`, `wprod_update_of_mem`,
+`walkMat_update_of_not_mem`, `continuous_mul_walkMat_apply`, `integral_wprod`,
+`integral_wprod_mul_walkMat`, `integral_wprod_mul_charPlaq_walk`, `tempW_eq_wprod_right`,
+`tempW_eq_wprod_left`, `vacLevel_wilsonP`, `integral_layerOf_mul_charPlaq_walk_right`,
+`integral_layerOf_mul_charPlaq_walk_left`; the definitions `stepSrc`, `stepDst`, `Chained`,
+`wprod`). *The characters of the closed walks are eigenfunctions of the layer.* Take SU(2) with
+Wilson's weight `exp(β χ)` on any slice. A walk is a list of links with directions; it is closed
+when every step starts at the site where the step before it ends, the first after the last.
+Write `χ_g(V)` for the character of the product of the links of `V` along the walk `g`, `c` for
+the Haar integral of the weight and `t` for the level of the spin one half at `β`. Then for
+every closed walk `g` with different links and every first slice `V`
+
+    ∫ L(V, W) χ_g(W) dW  =  c^(number of links) · t^(length of g) · χ_g(V),
+
+and the same holds with the two slices exchanged; `c^(number of links)` is the level of the
+constant function. The proof. For a fixed gauge the time-like squares of the layer are a product
+over the links `e` of the weight of `W_e B_e⁻¹`, with `B` the first slice moved by the inverse
+gauge. The mean of the matrix of a link `y` under the weight of `y v⁻¹` is `c t` times the
+matrix of `v` (the mean of a tilted link). So the links of the walk, integrated one at a time,
+each turn into the link of `B` with a factor `c t`, and every other link gives `c`. The
+character of a closed walk does not see the gauge, and the integral over the gauge members is
+the integral of a constant. No sign of `β` and no parity of the sides is used.
+
+**Proven** (`walkVal_append`, `walkVal_update_of_not_mem`, `exists_walkVal_update`,
+`integral_dirVal`, `charPlaq_one`, `charPlaq_sandwich`, `integral_charPlaq_sandwich`,
+`integral_charPlaq_sandwich_sq`, `integral_slice_resample_real`,
+`integral_charPlaq_walk_mul_eq_zero`, `integral_charPlaq_walk_sq`, `tempW_inv_swap`,
+`layerOf_wilsonP_comm`, `posForm_sub_rankOne`, `posForm_sub_sum`, `continuous_halfOf_wilsonP`,
+`layer_posForm`, `layer_sub_cycles_posForm`). *The characters of closed walks are orthonormal,
+and the layer less their terms is of positive type.* Take SU(2) on any slice. Under the Haar
+measure of the slice, the character `χ_g` of a walk `g` with different links has the mean square
+one, and the integral of `χ_g` times a continuous function that does not depend on one of the
+links of `g` is zero. So for two walks, each with different links, of which one holds a link
+that the other does not, the two characters are orthogonal. The layer of Wilson's weight is
+symmetric in its two slices. For `β ≥ 0` and a finite family of closed walks with different
+links, of which every two differ by a link in this way, the kernel
+
+    L(V, W)  −  c^(number of links) · ( 1 + Σ_g t^(length of g) · χ_g(V) χ_g(W) )
+
+is of positive type: its form at every continuous function of the slice is not negative. Here
+`c` is the Haar integral of the weight and `t` the level of the spin one half at `β`. The proof.
+A walk with different links is split at one of its links `y`, and the Haar integral over `y` of
+the character of `A y B` is zero while that of its square is one. A kernel of positive type
+less the term of one orthonormal eigenfunction `φ` has its form at `f` equal to the form of the
+kernel at `f − (∫ f φ) φ`, and the other eigenfunctions keep their values; so the terms are taken
+off one at a time. The family here is the constant one and the characters of the walks, which
+are eigenfunctions of the layer by the passage before this one.
 
 **Proven** (`linkColour_injective_on_plaquette`, `exists_mutuallyFree_subset`,
 `plaquetteHolonomy3D_update_two_of_mutuallyFree`). *Four colours of the links of the slice.*
@@ -4705,6 +4852,1191 @@ they may hold two (`su2_abs_cov_square_two_links_le`). This is the consequence o
 slice: the entry of the sum of squares of the centred form for two families of which one holds
 a square, the other members of the two families in `F` and `H`. Applied once for every square
 of a family it gives the factor `0.32235` for each square already peeled.
+
+**Proven** (`su2_abs_integral_spinChar_walk_le_rep`, `su2_integral_family_sq_le_window_rep`).
+*Walks that pass a link more than once.* The bounds of the passages above ask that the links
+of a walk are different. The expansion of the layer in powers of the character puts several
+strands on a link, and a walk of a family may pass a link more than once. The proof of the
+bound of a walk uses the hypothesis for the links of the walk in the mutually free set `T`
+only: the matrices of the other links stand between the slots of the word. So the statements
+hold for a walk whose links in `T` are different, its other links free to occur again. A list
+whose members in `T` are different and that holds every member of `T` has `card T` members in
+`T` (`length_filter_eq_card`). For such a walk `g` and a continuous `Φ` free of `T`, with `u`
+a bound of the level of the spin `m/2` on `[0, 4β]` and `k` the number of the links of `g` in
+`T`,
+
+    |∫ tr D^{m/2}(g) Φ dν|   ≤   u^k (m + 1) ∫ |Φ| dν
+
+(`su2_norm_integral_spin_walkMat_le_rep`). When `g` holds every link of `T` the exponent is
+`card T`, and for `Φ ≥ 0` the second moment of the character of `g` is at most
+`1 + 3 u^{card T}` times the integral of `Φ`, with `u` a bound of the level of the spin one
+(`su2_integral_walk_sq_le_rep`). On the window `0.32956 ≤ β ≤ 0.32957` this holds with
+`u = 0.2035` (`su2_integral_walk_sq_le_window_rep`; in the form of the product of the matrices
+of the links, `su2_integral_trace_sq_le_window_rep`; as a factor, `su2_walk_sq_bound_rep`).
+For a list of such walks, no link of the set of a walk on a later walk of the list, the second
+moment of the product of their traces is at most the product of `1 + 3 (0.2035)^{card T}`
+over the walks.
+
+**Proven** (`su2_abs_cov_walk_le`, `su2_integral_walk_sq_ge_window_rep`). *A walk against what
+does not touch its free links, and the lower end of its second moment.* On the window
+`0.32956 ≤ β ≤ 0.32957`, for a walk `g` whose links in a mutually free set `T` are different
+and that holds every link of `T`: the level of the spin one half is at most `0.5251` in size on
+`[0, 4β]` (`abs_level_one_four_le`), so for a continuous `Φ` free of `T`
+
+    |∫ χ(g) Φ dν|   ≤   2 (0.5251)^{card T} ∫ |Φ| dν
+
+(`su2_abs_integral_walk_le_window`; in the form of the product of the matrices of the links,
+`su2_abs_integral_trace_le_window`). The rule of the covariance with a square, at the centring
+zero, then gives for continuous `F`, `H` free of `T`, with `q` the total of the slice and
+`⟨f⟩` the integral of `f` against its weight,
+
+    |q ⟨χ(g) F H⟩ − ⟨χ(g) F⟩ ⟨H⟩|   ≤   2 (0.5251)^{card T} ⟨|F (q H − ⟨H⟩)|⟩
+
+(`su2_abs_cov_walk_le`, `su2_abs_cov_trace_le`): a walk with two free links that the other
+functions do not hold is decorrelated from them by the factor `0.5515`. From `χ² = 1 + χ₁` the
+second moment of the walk has a lower end as well: for a continuous `Φ ≥ 0` free of `T`
+
+    ∫ χ(g)² Φ dν   ≥   (1 − 3 (0.2035)^{card T}) ∫ Φ dν
+
+(`su2_integral_walk_sq_ge_rep` with a bound of the level of the spin one,
+`su2_integral_walk_sq_ge_window_rep` on the window, `su2_integral_trace_sq_ge_window_rep` in
+the form of the product of the matrices): `0.8757` at two free links. In the sum of squares of
+the centred form these are the entry of two members of the index set of which one is a walk,
+and the lower end at which the second moment of a member is subtracted in the diagonal of the
+remainder.
+
+**Proven** (`card_closedWalks_four_values`, `card_closedWalks_four_odd`,
+`card_closedWalks_succ_le`). *The closed walks with no backtracking, counted.* A walk is a list
+of steps, a link with a flag (`Step`; `stepSrc`, `stepDst` its two sites, `revStep` the same
+link in the other direction). A step may follow another when it starts where the other ends and
+is not its link in the other direction (`Follows`); a list is closed with no backtracking when
+every step follows the one before it, the first after the last included (`ClosedNB`, `Closes`),
+and `closedWalks` is the finite set of those of a given length (`mem_closedWalks`). On the
+slice of side four their numbers at the even lengths 2 to 30 are
+
+    0, 1920, 30720, 762240, 19415040, 489893760, 12201154560, 305205252480,
+    7629349601280, 190734443030400, 4768370884147200, 119209302014939520,
+    2980232151621304320, 74505806682397011840, 1862645147762209904640
+
+(`card_closedWalks_four_values`), there is none of an odd length
+(`card_closedWalks_four_odd`), and on every slice those of `n + 1` steps number at most the
+number of sites times `6 · 5^n` (`card_closedWalks_succ_le`). At the lengths four and six the
+numbers are 240 times 8 and 2560 times 12. The proof is a transfer. The sum of a weight over
+the lists of a length is taken by recursion on the length (`sumLists`, `sumLists_zero`,
+`sumLists_succ`, `sumLists_congr`, `sumLists_fun_zero`, `sumLists_mul_left`, `sumLists_ite`;
+`allLists`, `mem_allLists`, `sum_allLists`, `card_filter_allLists`). The weight of a list is
+one when it is closed with no backtracking and zero when not (`followsW`, `followsW_le_one`,
+`followsW_eq_one_iff`, `closesW`, `closesW_nil`, `closesW_cons`, `closesW_le_one`, `closedW`,
+`closedW_cons`, `closedW_le_one`, `mul_eq_one_of_le`, `closesW_eq_one_iff`,
+`closedW_eq_one_iff`, `card_closedWalks`). A step is its first site and its move, an axis with
+a direction (`Move`, `opp`, `moveOf`, `disp`, `stepAt`, `shiftSite3D_eq_add`, `stepSrc_stepAt`,
+`stepDst_stepAt`, `moveOf_stepAt`, `stepAt_stepSrc`, `stepEquiv`, `stepEquiv_apply`,
+`revStep_stepAt`, `followsW_stepAt`), so the sum over the lists of steps is the number of sites
+times a sum over the lists of moves, which sees the sites through the displacement from the
+first site alone (`pathW`, `pathW_nil`, `pathW_cons`, `mcloseW`, `mcloseW_nil`, `mcloseW_cons`,
+`pathW_stepAt`, `sum_closesW_eq`, `card_closedWalks_succ`; `sum_ne_const` and
+`sumLists_mcloseW_le` for the ceiling). On the slice of side four that sum is an entry of a
+table over the six moves and the 64 sites after `n` steps of a transfer (`Tbl`, `tab4`, `tab6`,
+`getD_tab4`, `getD_tab6`, `tabT`, `rdT`, `rdT_tabT`, `oppN`, `mv`, `mv_fwd_same`,
+`mv_bwd_same`, `mv_other`, `termF`, `stepF`, `initT`, `runT`, `startF`, `closedN`; `coord`,
+`code`, `coord_lt`, `coord_zero`, `val_add_one`, `val_add_neg_one`, `code_lt`, `code_opp`,
+`code_injective`, `ne_opp_iff`, `coord_add_disp`, `coord_add_disp0`, `coord_add_disp1`,
+`coord_add_disp2`, `coord_disp0`, `coord_disp1`, `coord_disp2`, `eq_zero_iff_coord`,
+`sum_code`, `sum_mcloseW_eq_rdT`, `card_site_four`, `card_closedWalks_four`,
+`card_closedWalks_four_of`), and the kernel evaluates the table (`closedN_values`). The parity
+of the sum of the coordinates changes at every move, which gives the odd lengths (`parS`,
+`parS_zero`, `parS_add_disp`, `sum_mcloseW_eq_zero`).
+
+**Proven** (`two_mul_length_mul_card_trails_le`, `card_trails_four_le_240`,
+`card_trails_six_le_2560`, `card_trails_eight_le_47640`). *A closed trail is `2n` of the counted
+lists.* A closed trail is a walk from a site to itself with different links. It is closed with
+no backtracking (`closes_of_chained`, `closedNB_of_chained`): two consecutive steps have
+different links, and a step is not its own link in the other direction (`revStep_ne`). A list
+is closed with no backtracking exactly when its cycle, the list up to rotation, is a chain of
+the relation of consecutive steps (`closes_iff_isChain`, `closedNB_cons_iff`,
+`closedNB_iff_chain`), so every rotation of it is (`closedNB_rotate`); and the walk in the other
+direction, the steps in the reverse order and each in the other direction (`revWalk`,
+`length_revWalk`, `revWalk_cons`), is so too (`closedNB_revWalk`), because two consecutive steps
+read backwards are again consecutive (`revStep_revStep`, `revStep_fst`, `revStep_injective`,
+`stepSrc_revStep`, `stepDst_revStep`, `follows_revStep`). For a walk of `n` different links the
+`n` rotations and the `n` rotations of the walk in the other direction (`orbit`) are `2n`
+different lists (`rotate_injOn`, `nodup_revWalk`, `rotate_ne_rotate_revWalk`, `card_orbit`),
+each closed with no backtracking (`orbit_subset_closedWalks`) and each with the set of links of
+the walk (`linkSet`, `linkSet_rotate`, `linkSet_revWalk`, `linkSet_of_mem_orbit`). Hence, for
+a finite set `S` of closed trails of the length `n` of which no two have the same set of links,
+
+    2n · card S   ≤   the number of the closed walks with no backtracking of the length n
+
+(`two_mul_length_mul_card_le`, `two_mul_length_mul_card_trails_le`, `card_trails_le_div`). On
+the slice of side four, with the numbers above: at most 240 such trails of the length four,
+2560 of the length six and 47640 of the length eight (`card_trails_four_le_240`,
+`card_trails_six_le_2560`, `card_trails_eight_le_47640`), and `2 (m + 1) · card S ≤ 64 · 6 · 5^m`
+at every length `m + 1` (`card_trails_four_succ_le`). The index set of the sum of squares of the
+centred form is such a set, and the sums over it are taken length by length with these
+ceilings.
+
+**Proven** (`su2_sq_cov_walk_le`, `su2_sq_cov_square_le`, `sq_cov_le_mul_of_sq_le`). *The
+entries of the sum of squares, from the rules.* With `q` the total of the slice and `⟨f⟩` the
+integral of `f` against its weight, the entry of two members `X`, `H` of the index set in the
+sum of squares of the centred form is the square of `q ⟨X H⟩ − ⟨X⟩ ⟨H⟩`. Since
+`⟨f⟩² ≤ q ⟨f²⟩` (`sq_integral_mul_weight_le`, with `weight_nonneg`), a rule
+`|q ⟨X H⟩ − ⟨X⟩ ⟨H⟩| ≤ ω ⟨|q H − ⟨H⟩|⟩` gives
+
+    (q ⟨X H⟩ − ⟨X⟩ ⟨H⟩)²   ≤   ω² q³ ⟨H²⟩,     and   ≤ ω² m q⁴   when ⟨H²⟩ ≤ m q
+
+(`sq_le_of_abs_le_peel`, `sq_le_of_abs_le_peel_of_sq_le`), and with no rule the entry is at
+most `q ⟨F²⟩ · q ⟨H²⟩`, hence at most `m₁ m₂ q⁴` (`sq_cov_le_mul`, `sq_cov_le_mul_of_sq_le`). On
+the window `0.32956 ≤ β ≤ 0.32957`: `ω = 2 (0.5251)^{card T}` for a walk through a mutually
+free set `T` and an `H` free of `T` (`su2_sq_cov_walk_le`); `ω = 0.06485`, `0.15925`, `0.41605`
+for a square and an `H` free of its four links, of three of them, of two of them
+(`su2_sq_cov_square_le`, `su2_sq_cov_square_one_link_le`, `su2_sq_cov_square_two_links_le`).
+The second moments at their upper ends are `⟨χ_g²⟩ ≤ (1 + 3 (0.2035)^{card T}) q` for a walk
+and `⟨χ_p²⟩ ≤ 1.0747 q` for a square (`su2_integral_walk_sq_le_total`,
+`su2_integral_square_sq_le_total`). So every entry has a ceiling in the units `q⁴` of the right
+side of the first rung, and the sum over the pairs of an index set is a finite sum of these
+ceilings.
+
+**Proven** (`integral_chi_first`, `integral_commutator`, `integral_chi_closed`; the definitions
+`rr`, `qUnit`, `optSet`, `optFun`). *The gauge member at a site, integrated by its first factor.*
+Write `χ` for the character of the defining representation of SU(2), and take the integrals over
+`τ` under the Haar measure. Let `rr 1 = 1`, `rr 3 = 2/3`, `rr 5 = 1/2` and `rr n = 0` at every
+other `n`; these numbers lie between zero and one (`rr_nonneg`, `rr_le_one`). For members `Y` and
+`X(f)` of the group, `f` in a finite set `S` of at most five indices (`integral_chi_first`),
+
+    ∫ χ(τ Y) Π_{f ∈ S} χ(τ X(f))   =   rr(card S)  Σ_{f ∈ S}  ½ χ(X(f)⁻¹ Y)  ∫ Π_{j ∈ S, j ≠ f} χ(τ X(j)).
+
+The first factor is joined to one of the others, and the others stay. This is the recursion on the
+first form of the moments of two, four and six linear forms of the passage on the gauge member at
+a site; a product of one, three or five factors integrates to zero (`integral_chi_one`,
+`integral_chi_three`, `integral_chi_five`). It is proved for factors indexed by `Fin n`
+(`integral_chi_first_fin`) and carried to a finite set by the bijection of the set with `Fin` of
+its number of members (`prod_erase_eq_prod_ite`, `prod_eq_prod_fin`, `sum_eq_sum_fin`). The
+character is a class function, equal at a member and at its inverse (`chi_mul_comm`, `chi_inv`),
+and the functions under the integrals are continuous, hence integrable (`continuous_chi_mul`,
+`continuous_prod_chi`, `integrable_of_continuous_su2`).
+
+A bond that returns to its first site gives the character of a commutator. Let `qUnit` be the four
+members of SU(2) with the first columns `(1, 0)`, `(i, 0)`, `(0, 1)`, `(0, i)` (`col_qUnit_zero`,
+`col_qUnit_one`, `col_qUnit_two`, `col_qUnit_three`). The four numbers `χ(A q)` at these members
+are twice the real coordinates of the first column of `A`, so (`sum_qUnit`, `chi_commutator_eq`,
+`sum_qUnit_glue`)
+
+    Σ_a χ(A q_a) χ(B q_a)  =  2 χ(B⁻¹ A),            χ(τ W τ⁻¹ W⁻¹)  =  ½ Σ_a χ(τ W q_a) χ(τ q_a W),
+    Σ_a χ(X⁻¹ q_a W) χ(τ W q_a)  =  2 χ(τ W X W⁻¹).
+
+The commutator is a sum of four products of two factors of the open kind. Its Haar integral is
+`χ(W)² / 2` (`continuous_chi_commutator`, `integral_commutator`), and for a finite set `S` of at
+most four indices (`integral_chi_closed`)
+
+    ∫ χ(τ W τ⁻¹ W⁻¹) Π_{f ∈ S} χ(τ X(f))   =   rr(card S + 1) [ ½ χ(W)² ∫ Π_{f ∈ S} χ(τ X(f))
+                                               +  Σ_{f ∈ S}  ½ ∫ χ(τ W X(f) W⁻¹) Π_{j ∈ S, j ≠ f} χ(τ X(j)) ].
+
+The bond closes into `χ(W)²`, or it is joined to one of the other factors and stays open, with `W
+X(f) W⁻¹` in the place of `X(f)`. The proof is the open case at one more index: the set `optSet S`
+of the indices of `S` and one more, with the family `optFun` (`none_notMem_map`, `card_optSet`,
+`prod_optSet`, `sum_optSet`, `prod_optSet_erase_none`, `optSet_erase_some`, `optFun_none`,
+`optFun_some`), applied to each of the four products (`integral_chi_first_unit`) and summed.
+
+**Proven** (`Pt_eq_Tt`, `Tt_open`, `Tt_closed`, `Pt_Tt_nonneg`; the definitions `far`, `bondF`,
+`linkF`, `oth`, `hol`, `atS`, `prodLink`, `Pt`, `Tt`, `ends`). *One bond followed through the
+gauge members of the sites.* On a slice let `τ` be a gauge member at every site, under the product
+of the Haar measures, and `V` a field of SU(2) on the links. For a link `e` from its site `s` to
+the site `far e`, and for two sites `a`, `c` and a member `W` of the group, write
+
+    linkF V τ e  =  χ( τ_s V_e τ_{far e}⁻¹ V_e⁻¹ ),            bondF τ a c W  =  χ( τ_a W τ_c⁻¹ W⁻¹ ).
+
+The factor of a link is the bond of its two ends with the field on it. For a finite set `A` of
+links and a real `t` let `prodLink` be the product over `A` of `2 t` times the factor of the link,
+`Pt t V A` its integral over `τ`, and `Tt t V A a c W` the integral of `2 t` times the bond times
+that product. `Pt` of the empty set is one, and for a link `e` of `A` the integral `Pt t V A` is
+`Tt` of `A` less `e` with the bond of `e` (`Pt_empty`, `Pt_eq_Tt`). The functions are continuous
+and integrable (`continuous_bondF`, `continuous_prodLink`, `integrable_of_continuous_site`), and
+the member of one site is integrated first (`integral_site`, `continuous_inner`).
+
+Let the slice have no link from a site to itself; sides at least two give this
+(`far_ne_of_two_le`). At a site `c` write `atS A c` for the links of `A` at `c`, `oth c f` for the
+other end of such a link `f`, and `hol V c f` for the member of the group along `f` walked from
+`c`: the field on `f` from the base of `f`, and its inverse from the far end (`oth_base`,
+`oth_far`, `hol_base`, `hol_far`, `oth_ne`, `oth_end`). As a function of the member `x` of `c`, a
+link at `c` is `χ(x X)` with `X = h τ(o)⁻¹ h⁻¹`, `o` the other end and `h` the member along the
+link; the links off `c` do not move; and a bond that ends at `c` is `χ(x W⁻¹ τ(a)⁻¹ W)`
+(`linkF_update_at`, `linkF_update_off`, `bondF_update_end`, `bondF_update_off`,
+`bondF_update_start`, `prodLink_update`). A bond from `c` to `c` is the commutator
+`χ(x W x⁻¹ W⁻¹)` (`bondF_update_self`). The integrals over `x` are those of the passage above,
+with the factors `2 t` (`prod_two_t`, `integral_scaled_first`, `integral_scaled_closed`), and the
+coefficient that joins the bond to a link `f` is half the bond from `a` to the other end of `f`
+with `W h` (`bondF_glue`). With `n` the number of the links of `A` at `c` (`inner_open`,
+`inner_closed`, `atS_erase`, `filter_not_erase`):
+
+    c ≠ a, n ≤ 5:    Tt A a c W   =   rr(n) t  Σ_{f ∈ A at c}  Tt (A∖f) a (oth c f) (W · hol V c f),
+    c = a, n ≤ 4:    Tt A a a W   =   rr(n + 1) t  [ χ(W)² Pt A  +  Σ_{f ∈ A at a}  Tt (A∖f) a (oth a f) (W · hol V a f) ]
+
+(`Tt_open`, `Tt_closed`). The bond moves along one link of `A` at a time, the link leaves `A`, and
+`W` becomes the member of the group along the path walked; where the bond is back at its first
+site it may close into `χ(W)²` times the integral of the links that are left.
+
+The number of ends at a site `s`, `ends A a c s`, is the number of the links of `A` at `s`, plus
+one if `s = a`, plus one if `s = c`. A site of the slice holds at most six links (`card_atS_le`),
+so after one link of a set is taken as the bond every site holds at most six ends, and a step of
+the recursion does not raise the number at any site (`ends_init`, `ends_step`). Hence the two
+cases above cover every step. For `t ≥ 0`, by induction on the number of links: `Pt t V A ≥ 0`,
+and `Tt t V A a c W ≥ 0` when no site holds more than six ends (`Pt_Tt_nonneg`).
+
+**Proven** (`Tt_le`, `sum_bond_le`, `sum_Pt_le`, `halfLayer_eq_sum`, `halfLayer_le`; the
+definitions `stepB`, `Lc`, `wmean`, `MomentCeiling`, `xL`, `halfLayer`). *The spin one half part
+of the trace of one step.* On a slice with no link from a site to itself, for `t ≥ 0` and a weight
+of the planes that is continuous and not negative, let
+
+    halfLayer t V   =   ∫ dτ  Π_e ( 1 + 2 t χ( τ_s V_e τ_{s′}⁻¹ V_e⁻¹ ) ),
+
+the product over all links `e` from `s` to `s′` and the integral over the gauge members of the
+sites. It is the layer of one step on the diagonal with the weight of every plaquette cut to its
+parts of the spins zero and one half, and it is the sum over all sets `A` of links of the
+integrals `Pt t V A` of the passage above (`halfLayer_eq_sum`). Call a number `m` a ceiling of the
+second moment of a walk `p`, `MomentCeiling w p m`, when for every continuous `Ψ ≥ 0` that does
+not depend on the links of `p`
+
+    ∫ χ(W_p(V))² Ψ(V) ρ(V) dV   ≤   m ∫ Ψ(V) ρ(V) dV,
+
+with `W(p)` the member of the group along the walk and `ρ` the weight of the slice. The second
+moments of the passages above are such ceilings: one plus three times a power of the level of the
+spin one for a walk through mutually free links, and four for every walk.
+
+In the recursion of the passage above every factor `rr` is at most one and every term is not
+negative, so (`Tt_le`, with `ends_mono`)
+
+    Tt A a c W   ≤   t ( [c = a] χ(W)² Pt A  +  Σ_{f ∈ A at c}  Tt (A∖f) a (oth c f) (W · hol V c f) )
+
+when no site holds more than six ends. The walk is kept as a list of steps: a step from the site
+`c` along a link `f` has the direction `stepB c f`, and the member along the walk with one more
+step is the product with the member along the link (`dirVal_stepB`, `walkVal_snoc`,
+`walkVal_step`, `walkVal_single`, `walkVal_update_off`). Let `Lc t m a U c p` be the weight of the
+closed trails that continue the walk `p` from the site `c` back to the site `a` through the links
+of the set `U`: `t` for every step, and the number `m` of the closed walk at the step that closes
+it,
+
+    Lc a U c p   =   t ( [c = a] m(p)  +  Σ_{f ∈ U at c}  Lc a (U∖f) (oth c f) (p with the step along f) )
+
+(`Lc_eq`, `mem_of_mem_atS`); it is not negative when `m` is not (`Lc_nonneg`). Write `wmean w Φ F`
+for the integral of `F Φ` against the weight of the slice (`integrable_of_continuous_slice`,
+`wmean_integrable`, `wmean_mono`, `wmean_nonneg`, `wmean_add`, `wmean_const_mul`, `wmean_sum`,
+`wmean_zero`). The integrals `Pt` and `Tt` are continuous in the field, and they do not depend on
+the links outside their set (`linkF_update_field`, `prodLink_update_field`, `Pt_update_field`,
+`Tt_update_field`, `continuous_linkF_joint`, `continuous_prodLink_joint`, `continuous_Pt`,
+`continuous_Tt`). Let `Φ ≥ 0` be continuous and free of the links of `U` and of `p`, and let
+`m(p)` be a ceiling of the second moment of every walk `p` with different links. Then, by
+induction on the number of links of `U` (`sum_bond_le`),
+
+    Σ_{A ⊆ U} ∫ Tt A a c W_p(V) Φ ρ   ≤   Lc a U c p · E,        for  E  ≥  Σ_{A ⊆ U′} ∫ Pt A Φ ρ  at every U′ ⊆ U:
+
+the bound of the bond is integrated, the closing term `χ(W)² Pt A` is paid by the ceiling of `p`
+with `Ψ = Pt A · Φ`, which is free of the links of `p` because they are not in `A`, and the sum
+over the subsets `A` of `U` and the links `f` of `A` at `c` is the sum over the links `f` of `U`
+at `c` and the subsets of `U` less `f` (`sum_powerset_filter_erase`). For a list `ℓ` of different
+links let `xL t m ℓ` be the sum over its members `e` of `Lc` from the bond of `e` through the
+later members: every closed trail once, at its first link in the list. The sets that hold the
+first link `e` are bonds along `e`, so the sum over the sets of links of the list is at most
+`1 + Lc` times the sum for the later links, and `1 + x ≤ exp x`. Hence, for a continuous `Φ ≥ 0`
+free of the links of the list (`sum_Pt_le`), and for a list that holds every link of the slice
+once (`halfLayer_le`):
+
+    Σ_{A in ℓ} ∫ Pt A Φ ρ   ≤   exp( xL t m ℓ ) ∫ Φ ρ,            ∫ halfLayer t V ρ(V) dV   ≤   exp( xL t m ℓ ) ∫ ρ.
+
+**Proven** (`Lc_eq_sum`, `xL_eq_sum`, `rooted_orbit_disjoint`, `two_mul_card_rooted_le`,
+`xL_le_sum_of_counts`, `xL_le_sum_closedWalks`, `halfLayer_le_closedWalks`; the definitions
+`conts`, `rooted`, `IsClosedTrail`, `ceilOf`). *The exponent as a sum over the closed trails, and
+the numbers of the closed walks.* The exponent `xL` of the passage above is a number defined by a
+recursion on the links; here it is a sum over a finite set of lists. Let `conts a n U c` be the
+set of the walks of at most `n` steps from the site `c` to the site `a` through different links of
+the set `U` (`conts_zero`, `conts_succ`, `mem_ite_nil`; a step along a link from a site starts at
+the site and ends at the other end of the link, `stepSrc_stepB`, `stepDst_stepB`,
+`chained_cons_iff`). Its members go from `c` to `a`, their links are in `U`, and they are
+different (`conts_spec`), and for `card U ≤ n` (`Lc_eq_sum`)
+
+    Lc t m a U c p   =   Σ_{q ∈ conts a n U c}  t^(|q| + 1)  m(p ++ q).
+
+For a list `ℓ` of different links let `rooted ℓ` be the set of the closed trails of the list, each
+once: a closed trail whose first link in the list is `e` is taken as the list of steps that starts
+along `e` from the base of `e` (`rooted_nil`, `rooted_cons`). Every member is a walk from a site
+back to it with different links, all of the list, and is not empty; it has at most as many steps
+as the list has links (`rooted_spec`, `rooted_length_le`). Then (`xL_eq_sum`)
+
+    xL t m ℓ   =   Σ_{g ∈ rooted ℓ}  t^|g|  m(g).
+
+The lists of a closed trail of `n` links are its `n` rotations and the `n` rotations of the walk
+in the other direction, `2n` closed walks with no backtracking (the passage on the closed trails
+above). The lists of two different members of `rooted ℓ` are disjoint (`rooted_orbit_disjoint`).
+Two members with different first links in the list have different sets of links, since the one
+whose first link is earlier holds a link that the other does not (`orbit_disjoint_of_link`). Two
+members with the same first step can hold the same links: a closed trail through a site with four
+of its links is walked in two ways. They are kept apart by the first step. A rotation of a list
+with no repeated member that has the same first member is the list itself
+(`eq_of_isRotated_of_head`); no rotation of the walk in the other direction of a walk with
+different links holds a step of the walk (`not_isRotated_revWalk`); and the walk in the other
+direction of the walk in the other direction is the walk (`revWalk_revWalk`,
+`isRotated_or_of_mem_orbit`, `orbit_disjoint_of_head`). Hence (`two_mul_card_le_of_orbits`,
+`two_mul_card_rooted_le`, `card_rooted_le_div`)
+
+    2n · ( the number of the members of rooted ℓ of the length n )   ≤   N(n),
+
+`N(n)` the number of the closed walks with no backtracking of the length `n`. For `t ≥ 0`, numbers
+`μ(n) ≥ 0` and ceilings with `m(g) ≤ μ(|g|)` on the closed trails, the sum over `rooted ℓ` is
+taken length by length (`xL_le_sum_of_counts`, with any numbers `K(n)` at least the number of the
+members of the length `n`; `xL_le_sum_closedWalks`):
+
+    xL t m ℓ   ≤   Σ_{n ≤ |ℓ|}  K(n) t^n μ(n),            xL t m ℓ   ≤   Σ_{n ≤ |ℓ|}  ( N(n) / 2n )  t^n μ(n).
+
+Four is a ceiling of the second moment of every walk, because the character is at most two in
+absolute value (`momentCeiling_four`). So ceilings are asked for the closed trails only
+(`IsClosedTrail`: a walk from a site back to it with different links, not empty), and the ceiling
+`ceilOf` that is the given one on the closed trails and four elsewhere serves the passage above
+(`ceilOf_of_closedTrail`). On a slice of sides at least two, for `t ≥ 0`, a weight of the planes
+that is continuous and not negative, and ceilings `good(p)` of the second moments of the closed
+trails with `0 ≤ good(p) ≤ μ(|p|)` (`halfLayer_le_closedWalks`):
+
+    ∫ halfLayer t V ρ(V) dV   ≤   exp( Σ_{n ≤ number of links}  ( N(n) / 2n )  t^n μ(n) )  ∫ ρ.
+
+On the slice of side four the numbers `N(n)` are those of the passage on the closed walks: 1920,
+30720 and 762240 at the lengths four, six and eight, none at an odd length, and at most
+`64 · 6 · 5^(n−1)` at every length.
+
+**Proven** (`mem_orbit_symm`, `sum_rooted_le_sum_family`, `xL_le_sum_families`,
+`halfLayer_le_families`). *A family of closed trails at the covered lengths.* A finite set `S` of
+closed trails covers the length `n` when every closed walk with no backtracking of the length `n`
+is one of the lists of a member: a rotation of the member or of its walk in the other direction.
+On the slice of side four the 240 closed trails of four steps and the 2560 of six steps are an
+explicit family, and `240 · 8 = 1920`, `2560 · 12 = 30720` are the numbers of the closed walks of
+these lengths, so the family covers the two lengths; every member has its own free links, hence
+its own ceiling. A walk that is not empty and is one of the lists of a walk `s` has `s` among its
+lists (`mem_orbit_of_isRotated`, `mem_orbit_symm`). So, for a finite set `R` of closed walks with
+no backtracking of the length `n`, every two with disjoint lists, and a family `S` that covers the
+length: a member of `S` is chosen for every member of `R`, the choice is injective, and
+(`sum_le_sum_family_of_orbits`; `sum_rooted_le_sum_family` for the closed trails of a list)
+
+    Σ_{g ∈ R} m(g)   ≤   Σ_{s ∈ S} c(s)        when  m(g) ≤ c(s)  for g among the lists of s,  and  c ≥ 0.
+
+With a set `cov` of covered lengths and their families `S n`, the exponent of the passage above is
+taken member by member at the lengths of `cov` and with the numbers of the closed walks at the
+others (`xL_le_sum_families`):
+
+    xL t m ℓ   ≤   Σ_{n ≤ |ℓ|}  t^n · ( Σ_{s ∈ S n} c(s)  at a length of cov,     ( N(n) / 2n ) μ(n)  at another ).
+
+On a slice of sides at least two, for `t ≥ 0` and a weight of the planes that is continuous and
+not negative: let the families cover the lengths of `cov`, with members of different sets of
+links, let `c(s) ≥ 0` be a ceiling of the second moment of every list of the member `s`, and let
+`0 ≤ gen(p) ≤ μ(|p|)` be ceilings of the second moments of the closed trails of the other lengths.
+Then the integral of the spin one half part of the layer on the diagonal against the weight of the
+slice is at most the exponential of that sum, over `n` up to the number of the links, times the
+total of the weight (`halfLayer_le_families`). Two members whose lists hold one walk have the same
+set of links, so they are one member, and the ceiling of a closed trail of a covered length is the
+ceiling of its member.
+
+**Proven** (`sum_exponent_from_eight_le`, `exponent_uniform_le`, `exponent_family_le`,
+`halfLayer_side_four_le`, `halfLayer_side_four_le_of_family`; the definitions `Ntab`, `muC`). *The
+number on the slice of side four at the window of the first rung.* Take SU(2) with Wilson's weight
+at `0.32956 ≤ β ≤ 0.32957` on the slice of side four, `t` the level of the spin one half at `β`,
+and `q` the total of the weight of the slice. The level is at most `0.1619` at every coupling from
+zero to `0.32957`, by its two Taylor polynomials at fourteen terms (`level_one_window_le`). On
+every slice of even sides a walk `p` with different links has a quarter of its links mutually
+free, so
+
+    ∫ χ(W_p(V))² Ψ(V) ρ(V) dV   ≤   ( 1 + 3 (0.2035)^⌈|p| / 4⌉ ) ∫ Ψ(V) ρ(V) dV
+
+for every continuous `Ψ ≥ 0` free of the links of `p` (`momentCeiling_generic`): a ceiling for the
+closed trails of every length. The table of the closed walks with no backtracking of the passage
+above ends at the length 30, and beyond it stands only the ceiling `64 · 6 · 5^(n−1)`, which at
+the length 50 is 38 times the number. The kernel evaluates the transfer at ten more lengths
+(`closedN_values_to_fifty`, `card_closedWalks_four_to_fifty`):
+
+    N(32) = 46566128728624604799360,                 N(34) = 1164153218266253246300160,
+    N(36) = 29103830456708694900574080,              N(38) = 727595761417350760861562880,
+    N(40) = 18189894035470023830892528000,           N(42) = 454747350886431110756500684800,
+    N(44) = 11368683772161702317992145973120,        N(46) = 284217094304039935653558013777920,
+    N(48) = 7105427357600999409489739626541440,      N(50) = 177635683940025038522057062379274240.
+
+With the numbers of the lengths 1 to 51 as one table (`Ntab`, `card_closedWalks_eq_Ntab`), for
+`0 ≤ t ≤ 0.1619` (`sum_exponent_from_eight_le`):
+
+    Σ_{8 ≤ n ≤ 192}  t^n ( N(n) / 2n ) ( 1 + 3 (0.2035)^⌈n / 4⌉ )   ≤   0.05345.
+
+The lengths 8 to 51 are summed term by term at `t = 0.1619`, in rationals: at most `0.053316`
+(`sum_table_le`). From the length 52 on every term is at most `(96/65) (0.8095)^n`, by the ceiling
+of the number of the closed walks, and the geometric sum is at most `0.00013085`
+(`term_crude_le`). Below the length eight only the lengths four and six have closed walks, 240 and
+2560 classes (`sum_low_eq`). Let `muC` be the ceiling by the length: `1.0747` at the length four
+and `1 + 3 (0.2035)^⌈n / 4⌉` at the other lengths (`muC_nonneg`, `muC_four`, `muC_six`,
+`muC_of_eight_le`). Then (`exponent_uniform_le`, `exponent_family_le`, `exp_uniform_le`,
+`exp_family_le`)
+
+    Σ_{n ≤ 192}  t^n ( N(n) / 2n ) muC(n)   ≤   0.28249,                              exp(0.28249)  ≤  1.32643,
+    the same with a number A₆ ≤ 2715.52 in the place of the count at the length six   ≤   0.27957,        exp(0.27957)  ≤  1.32257.
+
+The slice of side four has 192 links (`card_link_four`). Hence, if every closed trail of four
+steps has the ceiling `1.0747` of its second moment (`halfLayer_side_four_le`),
+
+    ∫ halfLayer t V ρ(V) dV   ≤   1.32643 q,
+
+and if also a finite set of closed trails covers the length six, with members of different sets of
+links, a ceiling of the second moment of every list of every member, and the sum of the ceilings
+at most `2715.52` (`halfLayer_side_four_le_of_family`), the bound is `1.32257 q`. The 2560 cycles
+of six steps with two, three or four free links, 1152, 256 and 1152 of them, have the sum
+`2715.52` of the ceilings `1 + 3 (0.2035)^k`. So the spin one half part of the trace of one step
+exceeds the total of the weight by at most `0.32643 q`, or `0.32257 q` with the cycles of six
+steps.
+
+**Proven** (`halfLayer_side_four_window_le`). *The number, with no hypothesis beyond the window.*
+The two hypotheses of the passage above are met by the family of the cycles of four and six steps.
+Every closed trail of four steps on the slice of side four is one of the eight lists of a square
+or of a line around the slice, and has the ceiling `1.0747`. Every closed walk with no
+backtracking of six steps is one of the twelve lists of one of the 2560 cycles of six steps; two
+of the cycles with one set of links are one walk; and every list of a cycle with `k` free links
+has the ceiling `1 + 3 (0.2035)^k`. Two members of the family with one walk are one member, so the
+walks of the 2560 cycles are different (`eq_of_walkD_eq`, `nodup_map_walkD_descsH`), and the
+ceiling is a function `ceilSix` of the walk (`ceilSix_walkD`). The sum of the ceilings is
+`1152 (1 + 3 u²) + 256 (1 + 3 u³) + 1152 (1 + 3 u⁴)` with `u = 0.2035`, at most `2715.52`
+(`sum_ceilSix_le`). Hence, for SU(2) with Wilson's weight at `0.32956 ≤ β ≤ 0.32957` on the slice
+of side four, with `t` the level of the spin one half and `q` the total of the weight of the slice
+(`halfLayer_side_four_window_le`):
+
+    ∫ halfLayer t V ρ(V) dV   ≤   1.32257 q.
+
+The part of the trace of one step with the spins zero and one half on every link exceeds the total
+of the weight by at most `0.32257 q`. What is left of the trace of one step is the part of the
+layer with a spin from one on a link.
+
+**Proven** (`integral_chi_first_all`, `integral_chi_closed_all`, `sum_integral_unit_eq_zero`; the
+definition `rotU`). *The gauge member at a site, at every number of factors.* The two site
+integrals of the passage on the gauge member at a site integrated by its first factor hold with no
+bound on the number of the factors, and no moment enters their proof. For members `Y`, `W` and
+`X(f)` of SU(2), `f` in a finite set `S` of indices,
+
+    ∫ χ(τ Y) Π_{f ∈ S} χ(τ X(f))   =   4 / (card S + 3)  Σ_{f ∈ S}  ½ χ(X(f)⁻¹ Y)  ∫ Π_{j ∈ S, j ≠ f} χ(τ X(j)),
+    ∫ χ(τ W τ⁻¹ W⁻¹) Π_{f ∈ S} χ(τ X(f))   =   4 / (card S + 4) [ ½ χ(W)² ∫ Π_{f ∈ S} χ(τ X(f))
+                                               +  Σ_{f ∈ S}  ½ ∫ χ(τ W X(f) W⁻¹) Π_{j ∈ S, j ≠ f} χ(τ X(j)) ]
+
+(`integral_chi_first_all`, `integral_chi_closed_all`). At one, three and five factors the number
+`4 / (card S + 3)` is 1, 2/3 and 1/2, the numbers of that passage. The part of the trace of one
+step with a spin from one on a link has several bonds on one link, and a site then holds more than
+six ends: the recursion of that part takes the two integrals in this form.
+
+The proof turns the gauge member. Let `q` be a member of SU(2) with the first column `(u, v)`, `u`
+of real part zero. Then `cos θ + sin θ q` is a member `rotU u v θ` of SU(2): its first column
+`(cos θ + sin θ u, sin θ v)` has the norm one (`normSq_rot`). With the first column of a product
+(`col_su2OfPair_mul`) and the linear form of the passage on the gauge member at a site
+(`lin_neg_pair`),
+
+    χ(τ rotU(θ) X)   =   cos θ χ(τ X)  +  sin θ χ(τ q X),            χ(τ q q Y)   =   − χ(τ Y)
+
+(`chi_mul_rotU`, `chi_unit_sq`). The Haar integral does not see a translation on the right
+(`integral_mul_right_su2`), so the integral over `τ` of the product over `S` of
+`cos θ χ(τ X(i)) + sin θ χ(τ q X(i))` is the same number at every `θ`. It is the sum over the
+subsets `T` of `S` of `sin θ` to the number of `T`, times `cos θ` to the number of the rest, times
+an integral free of `θ`; and the derivative at zero of `sin^a cos^b` is one at `a = 1` and zero at
+every other `a` (`hasDerivAt_sin_pow_mul_cos_pow`). Hence (`sum_integral_unit_eq_zero`)
+
+    Σ_{i ∈ S}  ∫ χ(τ q X(i)) Π_{j ∈ S, j ≠ i} χ(τ X(j))   =   0.
+
+At the family with one more factor, `q Y`, the term of that factor is minus the integral of
+`χ(τ Y)` times the product over `S`, so (`integral_chi_first_step`, `integral_chi_first_pair`)
+
+    ∫ χ(τ Y) Π_{f ∈ S} χ(τ X(f))   =   Σ_{f ∈ S}  ∫ χ(τ q X(f)) χ(τ q Y) Π_{j ∈ S, j ≠ f} χ(τ X(j)).
+
+The three units other than the identity have the first columns `(i, 0)`, `(0, 1)`, `(0, i)`
+(`normSq_pair_I_zero`, `normSq_pair_zero_one`, `normSq_pair_zero_I`, `qUnit_one_eq`,
+`qUnit_two_eq`, `qUnit_three_eq`), the unit of the index zero is the identity
+(`chi_mul_qUnit_zero`), and by the sum over the four units of that passage (`sum_three_units`)
+
+    Σ_{a = 1, 2, 3}  χ(τ q_a Y) χ(τ q_a X)   =   2 χ(X⁻¹ Y)  −  χ(τ Y) χ(τ X).
+
+The sum of the three steps is therefore twice the sum over `f` of `χ(X(f)⁻¹ Y)` times the integral
+of the product over `S` less `f`, less `card S` times the integral on the left: this is the first
+line. The closed bond is the sum of four products of two factors of the open kind, as in that
+passage, with the first line at one more index (`integral_chi_first_unit_all`).
+
+**Proven** (`PtF_eq_TtF`, `TtF_open`, `TtF_closed`, `PtF_TtF_nonneg`, `TtF_le`,
+`integral_prod_pow_nonneg`; the definitions `othF`, `holF`, `atF`, `prodF`, `PtF`, `TtF`,
+`copies`). *A family of bonds followed through the gauge members, at every number of ends at a
+site.* The recursion of the passage on one bond followed through the gauge members of the sites
+holds for a family of bonds, with several bonds through one link and with bonds between sites that
+are not the two ends of a link. An index `i` of a family carries two different sites `src i` and
+`dst i`, a member `W i` of SU(2) and a real coefficient `t i`; its factor is `2 t i` times the
+bond of its two sites with its member. For a finite set `B` of indices, two sites `a`, `c` and a
+member `W₀`, let
+
+    PtF B   =   ∫ dτ  Π_{i ∈ B}  2 t_i χ( τ_{src i} W_i τ_{dst i}⁻¹ W_i⁻¹ ),
+    TtF B a c W₀   =   ∫ dτ  χ( τ_a W₀ τ_c⁻¹ W₀⁻¹ )  Π_{i ∈ B}  2 t_i χ( τ_{src i} W_i τ_{dst i}⁻¹ W_i⁻¹ ),
+
+the integrals over the gauge members of the sites; `prodF` is the product under them
+(`continuous_prodF`). `PtF` of the empty set is one, and for an index `i` of `B` the integral
+`PtF B` is `2 t i` times `TtF` of `B` less `i` with the bond of `i` (`PtF_empty`, `PtF_eq_TtF`).
+At a site `c` write `atF B c` for the indices of `B` with one of their two sites at `c`,
+`othF c i` for the other site of such an index, and `holF c i` for its member walked from `c`:
+`W i` from `src i`, its inverse from `dst i` (`othF_base`, `othF_far`, `holF_base`, `holF_far`,
+`othF_ne`, `atF_erase`, `filter_not_erase_F`). As a function of the gauge member `x` of `c`, the
+bond of an index at `c` is `χ(x X)` with `X` free of `x`, and the other indices do not move
+(`bond_update_at`, `prodF_update`). The integrals over `x` are the two of the passage above, with
+the coefficients (`integral_coef_first`, `integral_coef_closed`). With `n` the number of the
+indices of `B` at `c` (`inner_open_F`, `inner_closed_F`, `TtF_open`, `TtF_closed`):
+
+    c ≠ a:    TtF B a c W₀   =   4 / (n + 3)  Σ_{i ∈ B at c}  t_i TtF (B∖i) a (othF c i) (W₀ · holF c i),
+    c = a:    TtF B a a W₀   =   4 / (n + 4) [ ½ χ(W₀)² PtF B  +  Σ_{i ∈ B at a}  t_i TtF (B∖i) a (othF a i) (W₀ · holF a i) ].
+
+No bound on the number of the ends at a site is asked. For coefficients that are not negative on
+`B`, by induction on the number of the indices, `PtF B ≥ 0` and `TtF B a c W₀ ≥ 0`
+(`PtF_TtF_nonneg`, `PtF_nonneg`, `TtF_nonneg`). The factor `4 / (n + 3)` is at most one at
+`n ≥ 1`, and `4 / (n + 4)` at every `n`, so (`TtF_le`)
+
+    TtF B a c W₀   ≤   [c = a] ½ χ(W₀)² PtF B  +  Σ_{i ∈ B at c}  t_i TtF (B∖i) a (othF c i) (W₀ · holF c i).
+
+The integrals `Pt` and `Tt` of a set of links of that passage are `PtF` and `2 t` times `TtF` of
+the family of the links with one coefficient (`prodLink_eq_prodF`, `Pt_eq_PtF`, `Tt_eq_TtF`). For
+multiplicities `m(e)` of the links let `copies m` be the set of the indices `(e, k)` with
+`k < m(e)`: the `k`-th bond through the link `e` (`mem_copies`). The product of this family is the
+product over the links of the powers of their factors (`prodF_copies`, `PtF_copies`), and on a
+slice with no link from a site to itself, for `t ≥ 0` (`integral_prod_pow_nonneg`),
+
+    ∫ dτ  Π_e ( 2 t χ( τ_s V_e τ_{s′}⁻¹ V_e⁻¹ ) )^{m(e)}   ≥   0.
+
+**Proven** (`chained_walkOf`, `walkVal_walkOf_square`, `map_lcode_walkOf`,
+`mutuallyFree_of_codes`). *Walks by moves, and their links as numbers.* The walk from a site
+with a list of moves, an axis and a direction each (`walkOf`, `walkOf_cons`, `length_walkOf`;
+`disp_fwd`, `disp_bwd` the two displacements), is a walk from that site to the site `endOf`
+(`chained_walkOf_of_eq`, `chained_walkOf`). The walk with the moves `a, b, −a, −b` is the
+square at its first site: its member is the holonomy of the square and its links are the four
+links of the square in their order (`walkOf_square`, `walkVal_walkOf_square`,
+`links_walkOf_square`). On the slice of side four a site is its three coordinates
+(`site_ext_coord`, `siteOf`, `coord_siteOf0`, `coord_siteOf1`, `coord_siteOf2`), a move is its
+code (`moveOfCode`, `code_moveOfCode`, `map_code_map_moveOfCode`), and a link has the code
+`lcode`, three times the code of its site plus its axis, a one-to-one map into the numbers
+under 192 (`lcode_lt`, `lcode_injective`). The codes of the links of a walk by moves are a list
+computed from the coordinates of the first site and the codes of the moves (`stepLink`,
+`lcode_stepAt`, `linkCodes`, `linkCodes_cons`, `length_linkCodes`, `map_lcode_walkOf`), and the
+walk is closed when the computed last coordinates are the first (`endC`, `coord_endOf`,
+`endOf_eq_self_of_endC`). A link lies on the walk exactly when its code is in the list, the
+links are different when the codes are, and the bit `c` of the mask of a list is set exactly
+when `c` is in it (`mem_links_iff`, `nodup_links_of_codes`, `maskOf`, `testBit_maskOf`). A test
+on two codes (`dAt`, `adjC`) holds at every two different links of each of the 192 squares, by
+an evaluation in the kernel (`plcode`, `coord_shift`, `lcode_plaqLinks`, `adjAllB`,
+`adjAllB_eq`, `adjC_plcode`); so a set of links whose codes lie in a list of which no two pass
+the test is mutually free (`nonAdjB`, `mutuallyFree_of_codes`; `mutuallyFree_mono` for a
+subset), and the set of the links of a walk with codes in such a list has as many members as
+the list (`linksIn`, `mem_linksIn`, `mutuallyFree_linksIn`, `card_linksIn`). With these, every
+statement on the common links and the free links of two walks of the index set is a statement
+on natural numbers that the kernel evaluates.
+
+**Proven** (`chained_walkD`, `mutuallyFree_freeD`, `card_freeD`, `descs_pairwise`, `fam_nodup`).
+*The cycles of the lengths four and six on the slice of side four, as a list.* A descriptor (`Desc`)
+holds the coordinates of a first site, the codes of a list of moves and the positions of some links
+of the walk; its codes of links and of free links are `codesD` and `tcodesD`, its walk is `walkD`
+and its set of free links is `freeD`. One truth value on natural numbers (`goodD`, `goodD_spec`,
+with `nodupB`, `nodup_of_nodupB`) says that the walk is closed, that its links are different and
+that the free codes are different codes of links of the walk of which no two lie on one square; from
+it the walk is a walk from its first site to itself with different links, not empty, of the length
+of its list of moves, a link lies on it exactly when its bit is set in the mask, and the free set is
+mutually free, lies on the walk and has as many members as the list of positions (`map_lcode_walkD`,
+`chained_walkD`, `nodup_links_walkD`, `length_walkD`, `walkD_ne_nil`, `mem_walkD_iff_testBit`,
+`mutuallyFree_freeD`, `freeD_subset`, `card_freeD`). The list `descs` joins the 192 squares
+(`shapesP` at the 64 sites `sites64`, by `ofShapes`: `descsP`), the 48 lines around the torus
+(`descsL`) and the 2560 cycles of the length six (`shapesH`, forty shapes: `descsH`), 2800 in all
+(`length_descsP`, `length_descsL`, `length_descsH`, `length_descs`); the kernel evaluates the truth
+value at every member (`descsP_good`, `descsL_good`, `descsH_good`, `descs_good`, `good_of_mem`,
+with `mem_descs_of_mem_descsP`, `mem_descs_of_mem_descsL`, `mem_descs_of_mem_descsH`), the lengths
+and the numbers of free links (`descsP_shape`, `descsL_shape`, `descsH_shape`: one for a square,
+four for a line, and two, three or four for 1152, 256 and 1152 of the cycles of the length six,
+`count_descsH_two`, `count_descsH_three`, `count_descsH_four`). No two members have the same set of
+links: two walks with one set of links have one mask (`maskD`, `maskD_eq_of_linkSet_eq`), and the
+2800 masks are different because a sort of them by merging (`mergeF`, `splitAlt`, `msortF`, which
+return their lists in another order whatever they do: `mergeF_perm`, `splitAlt_perm`, `msortF_perm`)
+is read by the kernel in increasing order (`incB`, `pairwise_of_incB`, `nodup_of_incB_msortF`,
+`descs_masks_sorted`, `descs_masks_nodup`, `descs_pairwise`); so the walks `fam` are 2800 different
+walks (`length_fam`, `fam_nodup`). The walk of a square of the list is the square: its member is the
+holonomy of the plaquette `plaqD` (with the axes `axesD`) and its links are the four links of that
+plaquette in their order (`mvs_of_mem_descsP`, `walkD_of_mem_descsP`, `walkVal_walkD_of_mem_descsP`,
+`links_walkD_of_mem_descsP`). This is the index set of the sum of squares of the centred form at the
+lengths four and six.
+
+**Proven** (`level_one_window_le`, `m2_le`, `entry_le_b1N`, `pair_le`). *Every entry of the sum over
+the pairs is at most a natural number of the two descriptors.* On the window
+`0.32956 ≤ β ≤ 0.32957`, with `t` the level of the spin one half, `q` the total of the slice
+(`qTot`, `qTot_nonneg`) and `entry β g g′` the square of `q ⟨χ_g χ_g′⟩ − ⟨χ_g⟩ ⟨χ_g′⟩` (`entry`,
+`entry_comm`, `continuous_chi_walk`; `even_side`, `three_le_side` the two facts on the side four):
+`t ≤ 0.161882` (`level_one_window_le`); the second moment of a member `d` of the list is at most
+`m2N d / 10¹²` times `q` (`m2_le`, with `isP`, `m2W`, `m2N`, `m2N_of_isP`, `m2N_of_not_isP`,
+`m2W_ge`: `1.0747` for a square and `1 + 3 (0.2035)^k` rounded up for `k = 2, 3, 4` free links); and
+for two members `d`, `d′` the entry is at most `b1N d d′ / 10²⁴` times `q⁴` (`entry_le_b1N`), where
+the number `b1N` is computed from the masks and the codes, with the two counts `sHit` and `kOff`:
+for a square `d` the square rule by the number `sHit d d′` of its links that `d′` holds (`omSel`,
+`omSel_ge_three`, `entry_le_square`, with the cases of four truth values `count_zero_spec`,
+`count_one_spec`, `count_two_spec`, `vec4_apply`), for another member the walk rule at the number
+`kOff d d′` of its free links that `d′` does not hold (`wSel`, `wSel_ge_four`, `entry_le_walk`,
+`two_level_sq_le`, `chi_walkD_update`), and with no rule the product of the two second moments
+(`entry_le_triv`); each times `m2N d′`. The kinds of the members and their numbers of links are read
+from the list (`mem_descs_cases`, `shape_of_mem_descsP`, `shape_of_mem_descsL`,
+`shape_of_mem_descsH`, `isP_of_mem_descsP`, `isP_of_mem_descsL`, `isP_of_mem_descsH`,
+`fr_length_of_not_isP`, `mvs_length_of_mem`). With the weight of the two lengths at `t ≤ 0.161882`
+in the units `10⁻²⁰` (`tN`, `tN_ge`, `weight_le`) and the smaller of the two ceilings (`pairN`,
+`pairN_comm`):
+
+    t^{|d|} t^{|d′|} · entry β (walkD d) (walkD d′)   ≤   pairN d d′ / 10⁴⁴ · q⁴
+
+(`pair_le`), so the sum over the pairs of the index set is at most a sum of natural numbers.
+
+**Proven** (`mem_orbit_four`, `mem_orbit_six`, `su2_closed_trail_four_sq_le`,
+`su2_orbit_member_sq_le`). *Every closed trail of four steps is a square or a line, every one of six
+steps is a cycle of the list, and the ceilings of their second moments.* The character of the member
+along a walk is the same along every rotation of the walk and along the walk in the other direction,
+for every group and every continuous unitary representation (`walkVal_append_lists`, `dirVal_not`,
+`walkVal_revWalk`, `charPlaq_walkVal_rotate`, `charPlaq_walkVal_revWalk`,
+`charPlaq_walkVal_of_mem_orbit`). A finite set of closed walks with no backtracking of the length
+`n`, with different links and pairwise different sets of links, has `2 n` lists for each member
+(`card_biUnion_orbit`); when the number of all closed walks with no backtracking of the length `n`
+is `2 n` times the number of the set, the set holds a list of every one of them
+(`mem_orbit_of_card_eq`, with `pairwise_both`). On the slice of side four `240 · 8 = 1920` and
+`2560 · 12 = 30720`, so every closed walk with no backtracking of four steps is one of the eight
+lists of a square or of a line of the list `descs4`, and every one of six steps is one of the twelve
+lists of a cycle of the length six (`mem_orbit_four`, `mem_orbit_six`; with
+`walkD_eq_of_linkSet_eq`, `closedNB_walkD`, `length_walkD_of_mem_descsP`,
+`length_walkD_of_mem_descsL`, `length_walkD_of_mem_descsH`, `card_toFinset_map_walkD`,
+`descs_nodup`, `descsP_nodup`, `descsL_nodup`, `descsH_nodup`, `mem_descs_of_mem_descs4`,
+`descs4_nodup`). Hence, on the window, for every continuous `Ψ ≥ 0` free of the links of the walk:
+
+    ∫ χ(g)² Ψ dν ≤ 1.0747 ∫ Ψ dν    for every closed trail g of four steps,
+    ∫ χ(x)² Ψ dν ≤ (1 + 3 (0.2035)^k) ∫ Ψ dν    for every list x of a member with k free links,
+
+(`su2_closed_trail_four_sq_le`, `su2_orbit_member_sq_le`), and at most `1.12424 ∫ Ψ dν` for every
+closed trail of six steps (`su2_closed_trail_six_sq_le`, `fr_length_of_mem_descsH`). A sum over the
+2560 cycles of the length six of a function of the number of the free links is
+`1152 F(2) + 256 F(3) + 1152 F(4)` (`sum_map_of_two_three_four`, `sum_descsH_by_free`). These are
+the cover and the ceilings that the bound of the trace of one step asks at the lengths four and six.
+
+**Proven** (`total_eq`, `pair_sum_le`, `sqrt_pair_sum_le`). *The sum over the pairs of the cycles of
+the lengths four and six.* On the window, with `t` the level of the spin one half and `q` the total
+of the slice:
+
+    ∑_{g, g′}  t^{|g|} t^{|g′|} · entry β g g′   ≤   K / 10⁴⁴ · q⁴,
+    K = 82463065558009846608612696096898126963200,
+
+the sum over the pairs of the 2800 walks of the list (`pair_sum_le`); `K / 10⁴⁴` is `8.2463 · 10⁻⁴`,
+and the square root of the sum is at most `0.02872 q²` (`sqrt_pair_sum_le`). The number `K` is the
+sum of the natural numbers `pairN` over the 2800 × 2800 pairs of descriptors (`total_eq`). The
+kernel does not evaluate the 7,840,000 terms one by one. A shift of the first site of a descriptor
+(`shiftD`, with `sh`, `sh_lt`, `mv_sh`, `mv_lt`) shifts the codes of its links by the one map `sc`
+(`code_parts`, `sc_code`, `stepLink_sh`, `linkCodes_sh`), which is one to one under 192 (`sc_inj`,
+`mem_map_sc`); so for descriptors in range (`Valid`, `descs_fr`, `valid_of_mem`) the counts of
+common links and of free links off the other member, and with them the ceiling `pairN`, do not
+change when both descriptors are shifted (`codesD_shiftD`, `tcodesD_shiftD`, `sHit_shiftD`,
+`kOff_shiftD`, `b1N_shiftD`, `pairN_shiftD`). The 64 sites shifted are the 64 sites in another order
+(`mem_sites64`, `sites64_nodup`, `length_sites64`, `shS`, `sites64_shift_perm`), so the list `PH` of
+the squares and the cycles of the length six, shifted, is the same list in another order
+(`ofShapes_shift_perm`, `mem_descs_of_mem_PH`, `PH_shift_perm`), and the sum `G` of `pairN` over
+that list against one descriptor does not change when the descriptor is shifted (`G`, `G_def`,
+`G_shiftD`; `GLin`, `GLin_def` the same sum over the lines). With the descriptor `rep` of a shape at
+the origin and `GS` the sum `G` there (`GS_def`, `GS_eq`, `shiftD_zero_coords`, `rep_mem`), the sum
+of `G` over the descriptors of a list of shapes is 64 times the sum of `GS` over the shapes, and
+over the 48 lines it is 16 times the sum over the three lines at the origin (`lsum_G_ofShapes`,
+`lsum_G_of_shifts`, `lsum_G_descsL`). The kernel evaluates the 46 sums of 2752 terms at the
+representatives (`gs_0`, `gs_1`, `gs_2`, `gs_3`, `gs_4`, `gs_5`, `gs_6`, `gs_7`, `gs_8`, `gs_9`,
+`gs_10`, `gs_11`, `gs_12`, `gs_13`, `gs_14`, `gs_15`, `gs_16`, `gs_17`, `gs_18`, `gs_19`, `gs_20`,
+`gs_21`, `gs_22`, `gs_23`, `gs_24`, `gs_25`, `gs_26`, `gs_27`, `gs_28`, `gs_29`, `gs_30`, `gs_31`,
+`gs_32`, `gs_33`, `gs_34`, `gs_35`, `gs_36`, `gs_37`, `gs_38`, `gs_39`, `gs_40`, `gs_41`, `gs_42`,
+`gl_0`, `gl_1`, `gl_2`), their sums over the shapes (`lsum_GS_shapesP`, `lsum_GS_shapesH`) and the
+sum over the 48 × 48 pairs of lines (`sLL_eq`). The sums over lists are `lsum` with its rules
+(`lsum_append`, `lsum_congr`, `lsum_map`, `lsum_flatMap`, `lsum_perm`, `lsum_const`, `lsum_add`,
+`lsum_mul_left`, `lsum_comm`, `sum_map_le_lsum`), and `sumAcc`, the same sum with the partial sum
+brought to its value at every member (`forceN`, `forceN_eq`, `sumAcc_eq`), the form the kernel
+evaluates. This is the sum over the pairs of the index set in the centred form at the lengths four
+and six.
+
+**Proven** (`su2_integral_walk_sq_ge_total`, `level_one_window_ge`, `floor_le`). *The floor of the
+weighted second moments of the index set.* On every slice of even sides, a walk whose links in a
+mutually free set `T` are different and that holds every link of `T` has its second moment at least
+`1 − 3 (0.2035)^{card T}` times the total of the slice on the window
+(`su2_integral_walk_sq_ge_total`): the square of the character is one plus the character of the spin
+one, whose mean along the walk is at most `3 (0.2035)^{card T}` in absolute value. The level of the
+spin one half is at least `0.1618759` from `β = 0.32956` on (`level_one_window_ge`). On the slice of
+side four a square of the list has its second moment at least `1.0301` times the total and a member
+with `k` free links at least `1 − 3 (0.2035)^k` times it (`m2_square_ge`, `m2_walk_ge`). Summed over
+the 2800 walks of the list with the weights of their lengths (`sum_map_const_mul`, `sum_map_ge` for
+the sums over the three lists):
+
+    0.21185 · q   ≤   ∑_{g}  t^{|g|} ∫ χ(g)² dν
+
+(`floor_le`): the 192 squares, the 48 lines with four free links, and the 1152, 256 and 1152 cycles
+of the length six with two, three and four free links. In the centred form this is the floor of what
+the index set takes away from the mean of the diagonal of the layer.
+
+**Proven** (`remK_posForm`, `wint_remK_diag`, `centred_le_of_trace_pairs_floor`,
+`centred_lt_of_trace_pairs_floor`, `su2_first_rung_from_tenth_of_pieces`; with `sq_add_le_of_le`,
+`continuous_diag`, `wint_div_sub_one_add_sum`, `continuous_walkChar`, `continuous_optFn`,
+`vacLevel_wilsonP_pos`, `halfTotal_wilsonP_pos`, `continuous_remK`, `remK_comm`, `remK_eq`,
+`layerOf_eq_optSum`, `pairs_optSum`, and the definitions `optCoef`, `optFn`, `remK`). *The centred
+condition from three numbers.* Take SU(2) at Wilson's weight with `β ≥ 0` on a slice, and a finite
+family of closed walks with different links of which every two differ by a link. Write `ρ` for
+the weight of the slice, `q` for its total, `C` for the level of the layer at the constant one and
+`t` for the level of the spin one half. The layer is `C` times the terms of the family with the
+constant one, plus a remainder (`layerOf_eq_optSum`); the remainder is continuous, symmetric and of
+positive type (`continuous_remK`, `remK_comm`, `remK_posForm`), and the mean of its diagonal under
+the weight of the slice is the trace of the layer of one step over `C`, less `q`, less the second
+moments of the walks with the weights of their lengths (`wint_remK_diag`). Suppose three numbers
+`U`, `P ≥ 0` and `Lw` with
+
+    ∫ ρ(V) L(V, V)  ≤  (1 + U) C q,
+    Σ_{g,g'} t^{|g|+|g'|} ( q ∫ ρ χ_g χ_g'  −  ∫ ρ χ_g · ∫ ρ χ_g' )²  ≤  P q⁴,
+    Lw · q  ≤  Σ_g t^{|g|} ∫ ρ χ_g².
+
+Then the left side of the centred condition is at most `(C q²)² (√P + (U − Lw))²`
+(`centred_le_of_trace_pairs_floor`), so the condition holds at the bar `ε` as soon as
+`(√P + (U − Lw))² < ε` (`centred_lt_of_trace_pairs_floor`). On the slice `4³`: if at every setting
+of the window `0.32956 ≤ β ≤ 0.32957` there are three such numbers with
+`(√P + (U − Lw))² < 49/2000`, the first rung of SU(2) from the start `1/10` holds
+(`su2_first_rung_from_tenth_of_pieces`). For the 2800 walks of the lengths four and six the two
+passages above give `√P ≤ 0.02872` and `Lw = 0.21185`, and the part of the trace of one step with
+the spins zero and one half is at most `1.32257 C q`. With these three numbers the first rung
+follows when the part of the trace with a spin from one on a link is under `0.01708 C q`.
+
+**Proven** (`goodD_shiftD`, `good_of_mem_descsO`, `good_of_mem8`). *The cycles of the length eight
+on the slice of side four.* The list `descsO` holds 39360 descriptors: 615 shapes of a closed walk
+of eight moves with different links (`shapesO`, `length_shapesO`), each at the 64 sites
+(`length_descsO`), each with the positions of three, four or five of its links, which are mutually
+free: 8448, 23232 and 7680 members (`count_descsO_three`, `count_descsO_four`, `count_descsO_five`).
+The truth value `goodD` of the list of the lengths four and six (the walk closes, its links are
+different, the marked links are links of the walk and no two of them lie on one square) holds at
+every shift of a descriptor in range at which it holds (`goodD_shiftD`): the codes of the links of a
+shifted walk are the shifted codes, the end of a shifted walk is the shifted end (`endC_sh`), a list
+with no repeated member passes the test of repetition (`nodupB_of_nodup`), and the test of two links
+of one square reads the axis of each code and the differences of the coordinates of the two codes,
+which a shift of both does not change (`code_decomp`, `sc_mod_three`, `sh_diff`, `dAt_sc`,
+`adjC_sc`, `nonAdjB_map_sc`); a descriptor with the truth value and its marked positions on the walk
+is in range (`valid_of_good`). So the kernel evaluates the truth value at the 615 descriptors at the
+origin only (`repsO_good`), with the lengths of the two lists of a shape (`shapesO_shape`,
+`shape_of_mem_shapesO`), and every member has the truth value (`mem_ofShapes`, `rep_good`,
+`rep_valid`, `good_of_mem_descsO`), is in range (`valid_of_mem_descsO`), and has eight moves and
+three, four or five marked links (`shape_of_mem_descsO`, `length_walkD_of_mem_descsO`). A shape is
+held as one number, the eight moves in base six and the marked positions as the bits from `6⁸` on
+(`digits6`, `bitsPos`, `shapeOf`); the 615 numbers stand in 123 lists of five, joined in
+`shapeCodesO`: `oc_0`, `oc_1`, `oc_2`, `oc_3`, `oc_4`, `oc_5`, `oc_6`, `oc_7`, `oc_8`, `oc_9`,
+`oc_10`, `oc_11`, `oc_12`, `oc_13`, `oc_14`, `oc_15`, `oc_16`, `oc_17`, `oc_18`, `oc_19`, `oc_20`,
+`oc_21`, `oc_22`, `oc_23`, `oc_24`, `oc_25`, `oc_26`, `oc_27`, `oc_28`, `oc_29`, `oc_30`, `oc_31`,
+`oc_32`, `oc_33`, `oc_34`, `oc_35`, `oc_36`, `oc_37`, `oc_38`, `oc_39`, `oc_40`, `oc_41`, `oc_42`,
+`oc_43`, `oc_44`, `oc_45`, `oc_46`, `oc_47`, `oc_48`, `oc_49`, `oc_50`, `oc_51`, `oc_52`, `oc_53`,
+`oc_54`, `oc_55`, `oc_56`, `oc_57`, `oc_58`, `oc_59`, `oc_60`, `oc_61`, `oc_62`, `oc_63`, `oc_64`,
+`oc_65`, `oc_66`, `oc_67`, `oc_68`, `oc_69`, `oc_70`, `oc_71`, `oc_72`, `oc_73`, `oc_74`, `oc_75`,
+`oc_76`, `oc_77`, `oc_78`, `oc_79`, `oc_80`, `oc_81`, `oc_82`, `oc_83`, `oc_84`, `oc_85`, `oc_86`,
+`oc_87`, `oc_88`, `oc_89`, `oc_90`, `oc_91`, `oc_92`, `oc_93`, `oc_94`, `oc_95`, `oc_96`, `oc_97`,
+`oc_98`, `oc_99`, `oc_100`, `oc_101`, `oc_102`, `oc_103`, `oc_104`, `oc_105`, `oc_106`, `oc_107`,
+`oc_108`, `oc_109`, `oc_110`, `oc_111`, `oc_112`, `oc_113`, `oc_114`, `oc_115`, `oc_116`, `oc_117`,
+`oc_118`, `oc_119`, `oc_120`, `oc_121`, `oc_122`. With the list of the lengths four and six,
+`descs8` holds 42160 descriptors, every one with the truth value (`length_descs8`, `good_of_mem8`).
+In the centred form these are the next members of the index set.
+
+**Proven** (`pairX_le`, `pairX_le'`, `pairOO_le`). *The ceilings of the entries of the pairs with a
+cycle of the length eight.* On the slice of side four at the window, the second moment of a cycle
+`d` of the length eight of the list is at most `m2O d / 10¹²` times the total (`m2O_le`): `m2O` is
+`1 + 3 (0.2035)^k` rounded up in the units `10⁻¹²` at the number `k = 3, 4, 5` of the free links
+(`m2W8`, `m2W8_ge`). The three rules of the ceilings of the pairs of the lengths four and six hold
+for any two descriptors with the truth value `goodD` and any ceiling of the second moment of the
+second: the product of the two ceilings with no rule (`entry_le_triv_gen`), the walk rule
+`(2 (0.5251)^k)²` at the number `k` of the free links of the first that the second does not hold
+(`entry_le_walk_gen`), and for a square the rule by the number of its links that the second holds
+(`entry_le_square_gen`). For a cycle `d` of the length eight and a member `x` of the lengths four
+and six the entry is at most each of two ceilings, one with the cycle peeled and one with `x` peeled
+(`bOX`, `bXO`, `entry_le_bOX`, `entry_le_bXO`); the weight of the two lengths is at most
+`(0.161882)^e` rounded up in the units `10⁻²⁰` at `e = 12, 14, 16` (`tN8`, `tN8_ge`, `weight8_le`).
+With `pairX` the weight times the lesser of the two ceilings:
+
+    t^{8} t^{|x|} · entry β (walkD d) (walkD x)   ≤   pairX d x / 10⁴⁴ · q⁴
+
+(`pairX_le`, and `pairX_le'` with the two walks in the other order). For two cycles of the length
+eight the weight of the length sixteen times the product of the two second-moment ceilings is
+`pairOO`, and the weighted entry is at most `pairOO d d′ / 10⁴⁴ · q⁴` (`pairOO_le`).
+
+**Proven** (`cross_eq`, `cross_shape`, `pairX_far`). *The sum over the pairs of a cycle of the
+length eight and a cycle of the lengths four and six.* The ceiling of a pair does not change when
+both descriptors are shifted (`pairX_shiftD`), and the list of the cycles of the length eight
+shifted is the same list in another order (`descsO_shift_perm`), so the sum `GO` of the ceilings of
+the 39360 cycles of the length eight with one descriptor (`GO_def`) does not change when the
+descriptor is shifted (`GO_shift`). A sum over the squares or the cycles of the length six of a
+function that the shifts do not change is 64 times the sum over the shapes at the origin, and over
+the 48 lines 16 times the sum over the three lines at the origin (`lsum_inv_ofShapes`,
+`lsum_inv_of_shifts`, `lsum_inv_descsL`, with `lineShapes`, `lsum_lineShapes`, `lsum_single`). With
+`ZZ` the sum over the 64 shifts of a descriptor of its ceilings with another (`ZZ_def`), the sum
+`GO` is a sum over the 615 shapes of the length eight (`GO_shapes`, `lsum_GO_reps`), and the sum
+over the pairs is the sum over the shapes of `crossS`: 64 times the sums `ZZ` with the 43 shapes of
+the squares and the cycles of the length six, plus 16 times the sums with the three lines
+(`crossS_def`, `cross_shape`). When no free link of the first descriptor is a link of the second,
+and no link that the peeling of the second reads (`relC`: all its links for a square, its free links
+otherwise) is a link of the first, which is the test `farB` of two conjunctions of masks, the
+ceiling is `mainX`, a function of the numbers of the free links and the lengths alone (`pairX_far`,
+from `testBit_false_of_land` and `length_tcodesD`; `mainX_shiftD`). The kernel evaluates the form
+`crossK` of `crossS`, with the cell `cellX` that takes `mainX` where the test holds and the ceiling
+otherwise (`cellX_eq`, `ZK`, `ZK_eq`, `crossK_eq`), at the 615 shapes, five in each statement:
+`ck_0`, `ck_1`, `ck_2`, `ck_3`, `ck_4`, `ck_5`, `ck_6`, `ck_7`, `ck_8`, `ck_9`, `ck_10`, `ck_11`,
+`ck_12`, `ck_13`, `ck_14`, `ck_15`, `ck_16`, `ck_17`, `ck_18`, `ck_19`, `ck_20`, `ck_21`, `ck_22`,
+`ck_23`, `ck_24`, `ck_25`, `ck_26`, `ck_27`, `ck_28`, `ck_29`, `ck_30`, `ck_31`, `ck_32`, `ck_33`,
+`ck_34`, `ck_35`, `ck_36`, `ck_37`, `ck_38`, `ck_39`, `ck_40`, `ck_41`, `ck_42`, `ck_43`, `ck_44`,
+`ck_45`, `ck_46`, `ck_47`, `ck_48`, `ck_49`, `ck_50`, `ck_51`, `ck_52`, `ck_53`, `ck_54`, `ck_55`,
+`ck_56`, `ck_57`, `ck_58`, `ck_59`, `ck_60`, `ck_61`, `ck_62`, `ck_63`, `ck_64`, `ck_65`, `ck_66`,
+`ck_67`, `ck_68`, `ck_69`, `ck_70`, `ck_71`, `ck_72`, `ck_73`, `ck_74`, `ck_75`, `ck_76`, `ck_77`,
+`ck_78`, `ck_79`, `ck_80`, `ck_81`, `ck_82`, `ck_83`, `ck_84`, `ck_85`, `ck_86`, `ck_87`, `ck_88`,
+`ck_89`, `ck_90`, `ck_91`, `ck_92`, `ck_93`, `ck_94`, `ck_95`, `ck_96`, `ck_97`, `ck_98`, `ck_99`,
+`ck_100`, `ck_101`, `ck_102`, `ck_103`, `ck_104`, `ck_105`, `ck_106`, `ck_107`, `ck_108`, `ck_109`,
+`ck_110`, `ck_111`, `ck_112`, `ck_113`, `ck_114`, `ck_115`, `ck_116`, `ck_117`, `ck_118`, `ck_119`,
+`ck_120`, `ck_121`, `ck_122`. Their sum:
+
+    ∑_{d ∈ descsO} ∑_{x ∈ descs} pairX d x  =  7839952444065563266698538905934565215232
+
+(`cross_eq`); over `10⁴⁴` it is `7.83995 · 10⁻⁵`.
+
+**Proven** (`descs8_pairwise`, `fam8_nodup`, `eq_of_maskD_eq`). *The cycles of the lengths four, six
+and eight have different sets of links.* Two cycles of the length eight of the list with one mask of
+links are one descriptor (`eq_of_maskD_eq`), with no sort of the 39360 masks. Two descriptors with
+one mask have the same codes of links (`mem_codes_iff_of_mask`), as many of them when the codes of
+each are different (`length_codes_eq_of_mask`), and the mask of a shift of a descriptor depends on
+its mask alone (`maskD_shiftD_congr`); a shift of a shift is a shift and the opposite shift brings a
+descriptor back (`sh_sh`, `shiftD_shiftD`, `negS`, `sh_neg`, `shiftD_neg`). The key `pkey` of an
+ordered pair of link codes holds the differences of the coordinates of the two sites and the two
+axes, and a shift of both does not change it (`pkey_sc`). The fingerprint `phi` of a list of codes
+is the sum over its members `c` of the square of the sum over its members `c′` of `(pkey c c′ + 1)²`
+(`phi_def`; `phiK` is the form the kernel evaluates, `phiK_eq`); it does not change when the order
+of the list changes (`phi_perm`) or when the codes are shifted (`phi_map_sc`), and the kernel reads
+the 615 fingerprints of the shapes at the origin in increasing order after a sort
+(`shapesO_phi_sorted`, `shapesO_phi_nodup`): two members with one mask have one shape. No shift but
+the zero one carries the codes of a shape at the origin to themselves: at every other shift a link
+leaves the set (`stabB`, `shapesO_stab`, `shift_eq_zero_of_mask`): the two members stand at one
+site. The descriptors of different shapes at the 64 sites are different (`nodup_ofShapes`), so the
+39360 masks are different (`descsO_masks_nodup`), and with the 2800 masks of the lengths four and
+six, whose members have four or six links, the 42160 masks are different (`descs8_masks_nodup`).
+Hence no two members of the list have the same set of links (`descs8_pairwise`), the walks `fam8`
+are 42160 different walks (`length_fam8`, `fam8_nodup`), and two members with one set of links have
+one walk (`walkD_eq_of_linkSet_eq8`). This is the condition of the positive type of the remainder on
+the index set: for two different members a link held by one and not by the other.
+
+**Proven** (`oo_sum_le`, `incO_le`, `entry_le_wSel`). *The sum over the pairs of two cycles of the
+length eight.* For two descriptors with the truth value and ceilings `m`, `m′` of their second
+moments in the units `10⁻¹²`, the entry with the first peeled is at most the walk rule at the number
+of the free links of the first that the second does not hold, times `m′` (`entry_le_wSel`; the walk
+rule is at most the value with no rule, `wSel_le_self`). For two cycles of the length eight the
+weighted entry is at most `pairT`: the walk rule at all the free links of the first when the second
+holds none of them, and the product of the two ceilings otherwise (`pairT_le`, `m2O_bounds`). The
+number `incO` of the cycles of the length eight through the link of a code (`incO_def`) does not
+change when the link is shifted (`incO_shift`, from `testBit_maskD_shiftD` and `descsO_shift_perm`),
+the kernel counts 1640 at each of the three links of the origin (`incO_base`), so at most 1640
+cycles pass through a link (`incO_le`). The cycles that hold a free link of a cycle `d` are at most
+the sum of `incO` over the free links of `d` (`hit_le`, from `countP_not_add_lsum` and the exchange
+of two sums), at most 1640 times their number (`hit_le_const`, `length_tcodesD`). So the sum of
+`pairT` over the second cycle is at most `ooRow` (`row_le`, from `lsum_ite_mul_le`, `lsum_mono`,
+`lsum_le_length_mul`, `lsum_nil`, `lsum_cons` and the sum `sum_m2O_eq` of the ceilings), and the
+kernel adds the rows (`sum_ooRow_eq`, `oo_nat_le`):
+
+    ∑_{d, d′ ∈ descsO}  t^{8} t^{8} · entry β (walkD d) (walkD d′)   ≤   7159416507955065637741686909440371826688 / 10⁴⁴ · q⁴
+
+(`oo_sum_le`), `7.1594 · 10⁻⁵`; the product of the two second-moment ceilings over all the pairs is
+`3.5058 · 10⁻⁴`.
+
+**Proven** (`floor8_le`). *The floor of the weighted second moments with the length eight.* A cycle
+of the length eight of the list has its second moment at least `1 − 3 (0.2035)^k` times the total of
+the slice, `k` the number of its free links (`m2_oct_ge`); a sum over the 39360 cycles of a function
+of that number is `8448 F(3) + 23232 F(4) + 7680 F(5)` (`sum_map_of_three_four_five`,
+`sum_descsO_by_free`). With the floor `0.21185` of the lengths four and six and the level
+`0.1618759` of the spin one half to the power eight:
+
+    0.23024 · q   ≤   ∑_{g ∈ fam8}  t^{|g|} ∫ χ(g)² dν
+
+(`floor8_le`), the sum over the 42160 walks of the lengths four, six and eight: the cycles of the
+length eight add `0.01839`.
+
+**Proven** (`halfLayer_le_partial_families`). *The exponent of the spin one half part with families
+that cover a part of a length.* A walk that is not empty is one of its own lists (`mem_orbit_self`),
+a list of a walk has its length and is not empty (`length_of_mem_orbit`, `ne_nil_of_mem_orbit`), the
+walks in the other direction of two rotations of one another are rotations of one another
+(`isRotated_revWalk`), and a list of a list of `s` is a list of `s` (`mem_orbit_trans`). Two walks
+with different sets of links have disjoint lists (`orbit_disjoint_of_linkSet_ne`), and a walk that
+is not a list of `s` has lists disjoint from those of `s` (`orbit_disjoint_of_not_mem`). Take a set
+`R` of closed walks with no backtracking of the length `n`, with different links along each and
+disjoint lists for two of them, and a set `S` of such walks with different sets of links. The
+members of `R` among the lists of a member of `S` are summed member by member, and the others are
+counted (`sum_le_sum_partial_of_orbits`):
+
+    ∑_{g ∈ R} m(g)   ≤   ∑_{s ∈ S} c(s)  +  (N / (2 n) − |S|) · μ,
+
+with `N` the number of the closed walks with no backtracking of the length `n`: the others and the
+members of `S` have disjoint lists of `2 n` walks each. The same holds for the closed trails of the
+list of a length (`sum_rooted_le_sum_partial`); it gives the exponent with such sets at the lengths
+of a finite set (`xL_le_sum_partial_families`) and the ceiling of the spin one half part of the
+trace of one step with them (`halfLayer_le_partial_families`). A family is taken with its own
+ceilings at a length that it does not cover.
+
+**Proven** (`pair_sum8_le`, `sqrt_pair_sum8_le`). *The sum over the pairs with the length eight in
+the index set.* On the slice of side four at the window, with `fam8` the 42160 walks of the lengths
+four, six and eight:
+
+    ∑_{g, g′ ∈ fam8}  t^{|g|} t^{|g′|} · entry β g g′   ≤   105302386954096038779751460818207629220352 / 10⁴⁴ · q⁴
+
+(`pair_sum8_le`), `1.05302 · 10⁻³`: the pairs of the lengths four and six, twice the pairs of a
+cycle of the length eight and a member of the lengths four and six, and the pairs of two cycles of
+the length eight. The square root of the sum is at most `0.03246 q²` (`sqrt_pair_sum8_le`).
+
+**Proven** (`layerOf_diag_eq`, `hiLayer_eq_sum`, `trace_le_of_parts`). *The trace of one step, split
+into the spin one half part and the part with a spin from one on a link.* Wilson's weight of a
+plaquette over its Haar mean is `1 + 2 t x + rW β x` at the character `x`, with `rW` the part of the
+spins from one (`rW`, `tiltZ_ne_zero`, `exp_eq_tiltZ_mul`, `continuous_rW`). The Haar means of `χ`
+and of `χ²` are `0` and `1` (`integral_chi`, `integral_chi_sq`), and the Haar integrals of
+`rW β (χ)` and of `rW β (χ) · χ` are zero (`integral_rW`, `integral_rW_mul_chi`): `rW` holds no part
+of the spins zero and one half. On the diagonal the layer is the integral over the gauge members of
+the product over the links of the weight at the factor of the link (`tempW_diag`). With `hiLayer`
+the integral of the product of the whole weights over their means less the product of their parts of
+the spins zero and one half,
+
+    layer(V, V)  =  C · (halfLayer t V + hiLayer β V)
+
+on every slice (`layerOf_diag_eq`, from `integral_add_sub_site` and `half_add_hi`; the functions
+under the integrals are continuous, `continuous_linkF_site`, `continuous_term_site`,
+`continuous_fullProd_site`, `continuous_halfProd_site`, `continuous_fullProd_joint`,
+`continuous_halfProd_joint`). The part `hiLayer` is the sum over the sets `B` of links that are not
+empty of the term `hiTerm` of `B`, with `rW` on the links of `B` and the parts of the spins zero and
+one half on the others (`hiLayer_eq_sum`). Both parts are continuous in `V`
+(`continuous_halfLayer_slice`, `continuous_hiLayer`), the level `C` is not negative
+(`vacLevel_wilsonP_nonneg`), and the trace of one step against the weight of the slice is `C` times
+the sum of the integrals of the two parts (`integral_spatW_mul_layerOf_diag`). If the first integral
+is at most `(1 + Uh) q` and the second at most `Uhi q`, the trace is at most `(1 + (Uh + Uhi)) C q`
+(`trace_le_of_parts`); on the slice of side four at the window it is at most
+`(1 + (0.32257 + Uhi)) C q` (`trace_side_four_window_le`).
+
+**Proven** (`su2_first_rung_from_tenth_of_trace8`). *The first rung from the trace of one step, with
+the cycles of the lengths four, six and eight as the index set.* The index set of the statement of
+the three numbers is the set of the 42160 walks `fam8`. Every member has a descriptor of the list
+that has it as its walk (`dOf`, `dOf_spec`), so it is a closed walk with different links, and two
+different members differ by a link held by one and not by the other (`exists_link_of_ne`). The
+square of the covariance of two members is the entry of the sum over the pairs (`sq_cov_eq_entry`),
+the weighted second moment of a member is the integral of the square of its character
+(`wint_sq_eq`), and the total of the slice is `q` (`halfTotal_eq_qTot`). With the square root
+`0.03246` of the sum over the pairs and the floor `0.23024`:
+
+    (0.03246 + (U − 0.23024))² < 49 / 2000   and   ∫ ρ(V) · layer(V, V) dV ≤ (1 + U) · C · q   on the window
+
+give the first rung (`su2_first_rung_from_tenth_of_trace8`), and `U = 0.354` passes
+(`su2_first_rung_from_tenth_of_trace8_number`). The three numbers are then one: a ceiling of the
+trace of one step.
+
+**Proven** (`halfLayer_side_four_window_le8`). *The spin one half part of the trace on the slice of
+side four, with the lines and the cycles of the length eight.* A ceiling of the second moment of a
+walk is a ceiling of every one of its lists (`momentCeiling_of_mem_orbit`); every list of the walk
+of a descriptor has the ceiling `1 + 3 (0.2035)^k`, `k` the number of its free links
+(`momentCeiling_free`), and every list of a square has `1.0747` (`momentCeiling_square`). The
+ceiling by the number of the free links is `ceilK` (`ceilK_one`, `ceilK_of_ne_one`, `ceilK_nonneg`;
+a square has one free link and a line four, `fr_length_of_mem_descsP`, `fr_length_of_mem_descsL`),
+and `ceilW` is the ceiling as a function of the walk (`mem8_of_mem_descs`, `mem8_of_mem_descsO`,
+`eq_of_walkD_eq8`, `ceilW_walkD`, `sum_ceilW`, `card_toFinset_map`, `nodup_map_walkD_descs4`,
+`nodup_map_walkD_descsO`, `length_descs4`). With `u = 0.2035` the sums of the ceilings are
+`192 · 1.0747 + 48 (1 + 3 u⁴)` at the length four,
+`1152 (1 + 3 u²) + 256 (1 + 3 u³) + 1152 (1 + 3 u⁴)` at six and
+`8448 (1 + 3 u³) + 23232 (1 + 3 u⁴) + 7680 (1 + 3 u⁵)` at eight (`sum_ceil_four`, `sum_ceil_six`,
+`sum_ceil_eight`). The sets of the three lengths are `setS` (`setS_four`, `setS_six`, `setS_eight`,
+`mem_setS`). With `muG` the ceiling of a length (`muG_nonneg`) and `expTerm` the term of the
+exponent at a length (`expTerm_of_not_mem`, `expTerm_of_mem`, `expTerm_eq_zero`, `expTerm_zero`),
+the lengths four and six are covered (`expTerm_four`, `expTerm_six`, `sum_low8`); at the length
+eight the 39360 cycles take their ceilings and at most `762240 / 16 − 39360 = 8280` other closed
+trails the ceiling `1.12424` (`expTerm_eight`, `gen_eight`). For `0.1618759 ≤ t ≤ 0.161882`:
+
+    ∑_{n < 193} expTerm t n  ≤  0.27502,        exp(0.27502)  ≤  1.31656
+
+(`exponent8_le`, `exp8_le`), where the exponent was `0.27957`; the lower end of the level is read at
+the length eight, where the members replace a greater term. The integral of the spin one half part
+against the weight of the slice is then at most `1.31656 q` (`halfLayer_side_four_window_le8`), in
+the place of `1.32257 q`.
+
+**Proven** (`oneLayer_side_four_window_le`, `lead_side_four_window_le`; the tables `loopTab`,
+`backTab`; the ceilings `nuC`, `ceilOff`). *The leading term of the part of the trace with a spin
+from one: the spin one at one link, on the slice of side four at the window.* In the split of the
+trace of one step the term `hiTerm` of a set of one link `e` is the integral over the gauge members
+of the sites of `rW` at the bond of `e` times the product over the other links `f` of `1 + 2 t x_f`,
+`x_f` the bond of `f` (`linkF`) and `t` the level of the spin one half. The part of `rW β x` of the
+spin one is `3 t₂ (x² − 1)`, with `t₂` the level of the spin one (`spinLevel`). For a set `T` of
+links without `e`, `oneLayer` is the integral with that part, the level aside, and `oneLayerAll`
+is `oneLayer` with `T` all the links but `e` (`oneLayerAll_eq`, `oneLayerAll_eq_erase`):
+
+    oneLayer t e T V   =   ∫ dτ  ( x_e² − 1 )  Π_{f ∈ T} ( 1 + 2 t x_f ),
+    oneLayerAll t e V   =   ∫ dτ  ( x_e² − 1 )  Π_{f ≠ e} ( 1 + 2 t x_f ).
+
+On the slice `fun _ ↦ 2 * 2` with `32956/100000 ≤ β ≤ 32957/100000`, for every link `e`, with `q`
+the total of the weight of the slice (`oneLayer_side_four_window_le`,
+`lead_side_four_window_le`):
+
+    ∫ oneLayerAll t e V · ρ(V) dV   ≤   11211/10000000 · q,
+    ∫ Σ_e 3 t₂ · oneLayerAll t e V · ρ(V) dV   ≤   1139/100000 · q,
+
+the sum over the 192 links. The level of the spin one is at most `1763/100000` on the window, from
+its two Taylor polynomials of the order fourteen (`level_two_window_le`), and it is not negative up
+to `β = 1/2`: the Taylor polynomial of the order four of its numerator is `β²/2` and the remainder
+is at most `4 β⁴ / 3` (`level_two_nonneg`).
+
+The integral is bounded for every slice by the numbers of the walks through `e`. Both ends of `e`
+are integrated exactly: with a set of single links, the integral with `x_e² − 1` is at most `4/9 t⁴`
+times a sum, over two links at the far end of `e` and two at its base, of an integral with two
+bonds, each from a link at the far end through `e` to a link at the base
+(`sq_sub_one_two_ends_le`). Against the weight of the slice and summed over the sets of the other
+links, the two bonds are followed through the gauge members of the sites as the one bond of the
+spin one half part is, and the sum is at most the weight of the pairs of closed walks through `e`
+(`sum_T2L_le`, `wmean_oneLayer_le`). A walk of a pair may pass `e`, and the links of the other
+walk, again; its second moment takes a ceiling against the functions free of its links off a set
+`D` only (`MomentCeilingOff`), and the walk meets every link off `D` at most once (`OnceOff`), in
+number `offLen`. With `nbCount` the number of the lists of steps with no backtracking between two
+steps, and `countSeries2` a series over these numbers with the coefficients `coef` (a power of `t`
+times a ceiling over two or over four), the bound is (`wmean_oneLayer_le_counts`)
+
+    ∫ oneLayer t e T V · ρ(V) dV   ≤   4/9 · t⁴ · ( S₁ S₁ + S₂ S₃ + S₄ S₅ ) · E · q,
+
+with `S₁`, `S₂`, `S₃` three series over the closed walks that start with `e`, `S₄`, `S₅` two series
+over the walks from an end of `e` back to that end, and `E q` a ceiling of the integral of the spin
+one half part (`1.31656`, `halfLayer_side_four_window_le8`). For `oneLayerAll` the bound holds on
+every slice with the two hypotheses on the links at the ends of `e` asked of every link other than
+`e`, the membership in the set of the other links being read on a general slice
+(`wmean_oneLayerAll_le`).
+
+The ceilings. With `nuC k = 1 + 3 (0.2035)^⌈k/4⌉` (`nuC_nonneg`, `nuC_anti`, `nuC_le_two`): on a
+slice of even sides at the window a walk that meets every link off `D` at most once has the ceiling
+`nuC` of the number of its links off `D`, since a quarter of those links are mutually free
+(`momentCeilingOff_onceOff`); four is a ceiling of every walk (`momentCeilingOff_four`), and a
+ceiling against the functions free of the links off `D` is one against the functions free of all the
+links of the walk (`momentCeiling_of_off`). The ceiling `ceilOff` is `nuC` of the number of the
+links off `D` on the walks that meet each of them at most once and four on the others
+(`ceilOff_of_onceOff`, `ceilOff_nonneg`, `momentCeilingOff_ceilOff`).
+
+The slice of side four. The far end of a link is its base and one forward move, and the other end
+of a link at a site is that site and one move (`far_eq_add`, `oth_eq_add`); a move changes the
+parity of the sum of the coordinates (`parS_far`, `parS_oth`), so no site is joined to both ends of
+`e` (`oth_far_ne_oth_base`). Two different moves have different displacements, and a forward
+move raises the sum of the coordinates by one modulo four, so that two forward moves do not lead
+back to a site of the torus of side four (`disp_injective`, `add_disp_add_disp_ne`), so a link
+other than `e` with an end at the far end of `e` has no end at its base (`no_double_link`). These
+are the two hypotheses of the bound on the links at the ends of `e`.
+
+The numbers of the walks. The first site of a step and its displacement give its last site
+(`src_add_disp`), and the number of the walks between two steps of the slice of side four is the
+entry of the table of the transfer (`runT`, `rdT`) at the moves of the two steps and the
+displacement between them (`nbCount_eq_rdT`); for the closed walks that start with a step it is
+`startF` (`nbCount_loop`). The kernel evaluates the tables at the three axes to the length fifty
+(`tables_to_fifty`, `tables_of_axis`): with `e₋` the step along `e` against its direction and `e₊`
+the step along it, the lists of `n` steps after `e₋` that `e₋` may follow number `loopTab n`, and
+the lists after `e₋` that `e₊` may follow, as those after `e₊` that `e₋` may follow, number
+`backTab n` (`nbCount_through`):
+
+    loopTab n  =  5, 80, 1985, 50560, 1275765, …      at  n = 3, 5, 7, 9, 11, …,
+    backTab n  =  20, 420, 10040, 252440, 6365260, …  at  n = 4, 6, 8, 10, 12, ….
+
+The five series. A series is its terms to the length fifty, with the table, and from there on at
+most `25 C (0.8095)^j` a term, five steps being possible after a step; the sum of these is at most
+`25 C · 16701/100000000` (`tail_le`, `countSeries2_le_head_tail`). The terms with the tables are at
+most `1.18497`, `0.488078`, `1.799345`, `0.362575` and `1.341002` (`head_one_le`, `head_two_le`,
+`head_three_le`, `head_four_le`, `head_five_le`), and for `0 ≤ t ≤ 0.1619` the five series are at
+most `1.189146`, `0.490166`, `1.803521`, `0.364663` and `1.345178` at every number of links
+(`series_side_four_le`). Then `4/9 · (0.1619)⁴ · (S₁ S₁ + S₂ S₃ + S₄ S₅) · 1.31656 ≤ 11211/10000000`
+(`number_of_series`, `bracket_side_four_le`). The mean against the weight of the slice is an
+integral (`wmean_one_right`, `wmean_one_one`), the layers are continuous in `V`
+(`continuous_oneLayer`, `continuous_oneLayerAll`), and the bound holds as a mean
+(`wmean_oneLayer_side_four_window_le`). The sum over the 192 links with the level of the spin one
+is then at most `192 · 3 · 0.01763 · 0.0011211 ≤ 0.01139` times `q`: this is the part of the spin
+one of the terms of the sets of one link of the part of the trace with a spin from one.
+
+**Proven** (`su2_first_rung_from_tenth_of_hiLayer`). *The first rung from the part of the trace with
+a spin from one on a link.* On the slice of side four at the window, if the integral of `hiLayer`
+against the weight of the slice is at most `Uhi q`, the trace of one step is at most
+`(1 + (0.31656 + Uhi)) C q` (`trace_side_four_window_le8`). With the index set of the 42160 cycles
+of the lengths four, six and eight:
+
+    (0.03246 + (0.31656 + Uhi − 0.23024))² < 49 / 2000   and   ∫ hiLayer β V · ρ(V) dV ≤ Uhi · q   on the window
+
+give the first rung (`su2_first_rung_from_tenth_of_hiLayer`), and `Uhi = 0.0377` passes
+(`su2_first_rung_from_tenth_of_hiLayer_number`). The three numbers of the statement of the pieces
+are one number: a ceiling of the part of the trace of one step with a spin from one on a link.
+
+**Proven** (`abs_rW_sub_rJ_chi_le`, `hiLayerJ_eq_sum_spins`,
+`su2_first_rung_from_tenth_of_hiLayerJ`). *The part with a spin from one on a link, cut at the spin
+three.* The coefficient of the character of the spin `m / 2` in Wilson's weight of a plaquette over
+its Haar mean is `cJ β m`, `m + 1` times the level of the spin (`cJ`, `cJ_eq`, `cJ_zero`, `cJ_one`,
+`cJ_eq_div`), and `rJ β x` is the sum over `2 ≤ m ≤ 6` of the coefficient times the Chebyshev
+polynomial of the spin at `x`: the part of the weight with the spins one to three (`rJ`,
+`continuous_rJ`, `rJ_chi`). At a member the parts of the spins zero to three are the sum over
+`m < 7` of the coefficients times the characters, and the parts of the spins zero and one half the
+sum over `m < 2` (`sum_range_seven`, `cut_weight_eq_sum`, `half_weight_eq_sum`); the three parts
+`1 + 2 t x + rW β x` are together the weight over its mean (`full_weight_eq`).
+
+The Taylor polynomial of the order `K` of the weight at a member is a sum over the spins below `K`
+of polynomials in the coupling times the characters (`taylor_eq_sum_spinChar`), within
+`2 (2 κ)^K / K!` of the weight (`abs_exp_sub_sum_tiltPoly_le`). So the weight less its parts of the
+spins below `J` is at most that remainder times one plus the sum of `m + 1` over `m < J`, plus the
+sum over `J ≤ m < K` of the polynomials times `m + 1` (`abs_exp_sub_sum_tiltB_le`). On the window,
+with `K = 12` and `J = 7` (`ballot_tabC`, `tiltZ_window_ge`, `tiltZ_window_le`,
+`abs_exp_sub_sum_tiltB_window_le`, `rW_sub_rJ_chi`, `exp_window_le`):
+
+    |rW β x − rJ β x| ≤ 7 / 10⁷,    0.48 ≤ 1 + 2 t x + rJ β x,    1 + 2 t x + rW β x ≤ (1 + 15 / 10⁷) (1 + 2 t x + rJ β x)
+
+at the character `x` of every member (`abs_rW_sub_rJ_chi_le`, `full_weight_ge`, `cut_weight_ge`,
+`full_weight_le_cut`) and at every `−2 ≤ x ≤ 2`, such a number being the character of a rotation of
+the diagonal subgroup (`chi_diagRot`, `exists_chi_eq`, `abs_rW_sub_rJ_le`, `cut_weight_ge_real`,
+`full_weight_le_cut_real`).
+
+Let `hiLayerJ` and `hiTermJ` be `hiLayer` and its terms with `rJ` in the place of `rW` (`hiLayerJ`,
+`hiTermJ`, `continuous_termJ_site`, `continuous_cutProd_site`, `continuous_cutProd_joint`,
+`half_add_hiJ`, `hiLayerJ_eq_sum`, `continuous_hiLayerJ`). On every slice
+
+    halfLayer t V + hiLayerJ β V  =  Σ_s ∫ Π_e cJ β (s e) · χ_{s e} (τ(a_e) V(e) τ(b_e)⁻¹ V(e)⁻¹) dτ
+
+the sum over the maps `s` from the links to `{0, …, 6}`, with the character of the spin `s e / 2` at
+the member of the link `e` from `a` to `b` (`continuous_spinProd_site`, `cutProd_eq_sum`,
+`half_add_hiJ_eq_sum`). The maps with the values `0` and `1` give the spin one half part
+(`halfProd_eq_sum`, `halfLayer_eq_sum_spins`, `filter_not_exists_eq`), and `hiLayerJ` is the sum
+over the maps with a value from two on at a link (`hiLayerJ_eq_sum_spins`). On the slice of side
+four at the window the product over the 192 links of the weight is at most
+`(1 + 15 / 10⁷)^192 ≤ 1 + 3 / 10⁴` times the product of the cut weight (`fullProd_le_cutProd`,
+`pow_window_le`, `half_add_hi_le_cut`, `hiLayer_le_cut`), so
+
+    ∫ hiLayer β V · ρ(V) dV  ≤  (1 + 3 / 10⁴) ∫ hiLayerJ β V · ρ(V) dV  +  (3 / 10⁴) ∫ halfLayer t V · ρ(V) dV
+
+(`integral_hiLayer_le_cut`), and a ceiling `UJ q` of the integral of `hiLayerJ` gives the ceiling
+`((1 + 3 / 10⁴) UJ + 3 / 10⁴ · 1.31656) q` of the integral of `hiLayer`
+(`integral_hiLayer_le_of_cut`). The first rung follows from a ceiling of this finite sum
+(`su2_first_rung_from_tenth_of_hiLayerJ`), and `UJ = 0.0373` passes
+(`su2_first_rung_from_tenth_of_hiLayerJ_number`).
+
+**Proven** (`cJ_nonneg`, `prod_full_eq_telescope`, `hiLayerJ_eq_leading_add_one_add_pairs`). *The
+layer cut at the spin three, split by the first two links in a rank.* At a coupling that is not
+negative the integral of Wilson's weight against the character of every spin is not negative: its
+Taylor polynomials are not negative and their remainders tend to zero (`tiltB_nonneg`). So the level
+of every spin and every coefficient `cJ` are not negative (`spinLevel_nonneg`, `cJ_nonneg`). On the
+window the Haar mean of the weight is at least `1.0552` (`tiltZ_window_floor`), and the coefficients
+of the spins one, three halves, two, five halves and three are at most
+
+    0.052882,   0.0057781,   0.00047441,   0.000031186,   0.0000017097
+
+(`ballot_tabD`, `cJ_le_of_poly`, `cJ_two_window_le`, `cJ_three_window_le`, `cJ_four_window_le`,
+`cJ_five_window_le`, `cJ_six_window_le`).
+
+For an injective rank on a finite index set, a product of sums `H f + r f` is the product of the
+`H f`, plus the sum over `e` of the product of the `H f` below `e`, times `r e`, times the product
+of the sums above `e` (`prod_add_telescope`). Applied a second time above `e`:
+
+    Π_f (H_f + r_f)  =  Π_f H_f  +  Σ_e r_e Π_{f ≠ e} H_f  +  Σ_{ρ(e) < ρ(e')} r_e r_e' Π_{f ≠ e, ρ(f) < ρ(e')} H_f · Π_{ρ(f) > ρ(e')} (H_f + r_f)
+
+(`prod_full_eq_telescope`). Take `H f` the parts of the spins zero and one half at the link `f` and
+`r f` its part `rJ` of the spins one to three, and take the part of the spin one out of `r e` in the
+second sum (`leadF`, `oneF`, `pairF`, `cutProd_sub_halfProd_eq`). On every slice and for every
+injective rank of the links
+
+    hiLayerJ β V  =  cJ β 2 · Σ_e oneLayer t e V  +  Σ_e oneJ β e V  +  Σ_{ρ(e) < ρ(e')} pairJ ρ β e e' V
+
+(`hiLayerJ_eq_leading_add_one_add_pairs`): the layers `oneLayer` with the spin one at one link; the
+layers with one link at a spin from three halves and the others at the spins zero and one half; and
+the terms of the pairs, with the two first links of the rank at a spin from one, the parts of the
+spins zero and one half on the links below the second, and the whole cut weight on the links above
+it (`oneJ`, `pairJ`, `oneJ_eq`, `pairJ_eq`, `oneLayer_eq_integral_leadF`). The integrands are
+continuous in the gauge members and in the field (`continuous_halfOn_site`, `continuous_cutOn_site`,
+`continuous_halfOn_joint`, `continuous_cutOn_joint`, `continuous_leadF_joint`,
+`continuous_oneF_joint`, `continuous_pairF_joint`, `continuous_leadF_site`, `continuous_oneF_site`,
+`continuous_pairF_site`), the three families are continuous in the field
+(`continuous_oneLayer_slice`, `continuous_oneJ`, `continuous_pairJ`), and the integral of `hiLayerJ`
+against the weight of the slice is the same combination of the integrals of the three families
+(`integral_three_sums`, `three_sums_mul`, `integral_hiLayerJ_split`).
 
 The numbers at the first rung (not statements of the library). For SU(2) the two-loop step is
 `T₂(y) = y + h + q/y` with `h = 0.128756` and `q = 0.010081`; it is least at `y = 0.100403`,
@@ -6552,7 +7884,12 @@ nothing else (4.5, 4.6).
 | `su2_carrierTwoLoopStep_tenth_bounds`, `su2_first_rung_from_tenth_of_three_totals`, `su2_first_rung_from_tenth_of_variance`, `su2_first_rung_from_tenth_of_units` | `FirstRungOfSU2FromTheStartOneTenthOnAnIntervalOfCouplings4D` |
 | `halfImageSq`, `projectedTotals`, `imageFactor`, `halfImageSq_ge`, `halfTotal_ge`, `kernelForm_half_le`, `halfImageSq_scale`, `projectedTotals_scale`, `projectedTotals_lt_of_centred`, `liftWave_image_zeroModeVec`, `image_form_eq_halfImageSq`, `trialBound_zeroModeVec_eq`, `tendsto_imageFactor`, `excited_le_of_exact_projected`, `eventually_excited_le_of_shifted`, `eventually_excited_le_of_wilson`, `swapDefect4D_two_le_of_projected_totals`, `su2_first_rung_of_projected_totals`, `su2_first_rung_of_centred`, `su2_first_rung_from_tenth_of_centred` | `TrialWaveProjectedOutOfTheWilsonSliceAtTheTimeTwoCarriedToEveryLargeTruncation4D` |
 | `sum_pow_pow_le_pow_sum_pow`, `apriori_bound`, `lin_bound`, `oneSide_bound`, `longerTime_bound`, `update_three`, `normTrace_eq_one_add_sum`, `sliceTrace`, `sliceTrace_eq`, `sliceTrace_facts`, `twoTime`, `twoTime_enlarge_le`, `tendsto_sliceTrace_twoTime`, `eventually_enlarge`, `eventually_longerTime`, `eventually_oneSide`, `eventually_side_five`, `swapDefect4D_five_le_of_eventually_excited_le`, `coldCoupling_of_eventually_excited_le`, `su2_first_rung_of_excited_fiftieth`, `su2_first_rung_of_projected_totals_fiftieth`, `su2_first_rung_of_centred_fiftieth`, `su2_first_rung_from_tenth_of_centred_fiftieth` | `RelaxedBarOfAColdCouplingByOneSideEnlargementsOfTheSliceAndLongerTimes4D` |
+| `eventually_side_ten`, `swapDefect4D_ten_le_of_eventually_excited_le`, `coldCoupling_of_eventually_excited_le_bar`, `su2_first_rung_of_excited_bar`, `su2_first_rung_of_projected_totals_bar`, `su2_first_rung_of_centred_bar`, `su2_first_rung_from_tenth_of_centred_bar` | `FirstRungOfSU2AtTheBarFortyNineTwoThousandthsByEightStagesOfTheChain4D` |
 | `wint`, `dblInt`, `rowMean`, `cenForm`, `wint_add`, `wint_const_mul`, `wint_one`, `wint_mono`, `wint_sq_le`, `continuous_rowMean`, `dblInt_eq_wint`, `dblInt_add`, `dblInt_const_mul`, `rowMean_eq_wint`, `rowMean_add`, `rowMean_const_mul`, `cenForm_comm`, `cenForm_add_left`, `cenForm_const_mul_left`, `cenForm_const_mul_self`, `cenForm_add_const_mul_self`, `cenForm_self_nonneg`, `cenForm_self_le`, `cenForm_add_self_le`, `cenForm_sum_left`, `cenForm_sum_sum`, `cenForm_rankOne`, `cenForm_rankOne_sum`, `spatW_nonneg`, `halfOf_mul_self`, `halfTotal_eq_integral_spatW`, `centred_eq_cenForm`, `centred_le_of_expansion`, `centred_eq_of_expansion` | `CentredTotalsOfASliceAreASumOfSquaresOverAnExpansionOfTheLayer4D` |
+| `sq_le_mul_of_quadratic_nonneg`, `integrable_of_continuous_compact`, `continuous_kernel_row`, `continuous_kernel_diag`, `continuous_kernel_apply`, `kform`, `kform_lin`, `abs_kform_sub_le`, `abs_kform_sub_le_of_unit`, `rowDist`, `continuous_rowDist`, `le_rowDist`, `rowDist_self`, `rowBump`, `continuous_rowBump`, `rowBump_nonneg`, `rowBump_self`, `lt_of_rowBump_ne_zero`, `exists_unit_bump`, `abs_sub_le_of_rows`, `posType_form_nonneg`, `posType_diag_nonneg`, `posType_sq_le`, `dblInt_sq_le_wint_diag_sq`, `sqrt_dblInt_sq_le_wint_diag`, `centred_le_of_expansion_posType` | `SquareMeanOfAKernelOfPositiveTypeIsAtMostTheSquareOfTheMeanOfItsDiagonal4D` |
+| `lin`, `nrm`, `gr`, `col`, `lin_add`, `lin_zero`, `lin_real_mul`, `continuous_lin`, `nrm_nonneg`, `nrm_add`, `gr_add_left`, `gr_comm`, `charPlaq_mul_eq_lin`, `nrm_col`, `gr_col`, `ballot_two`, `ballot_four`, `ballot_six`, `integral_charPlaq_pow`, `integral_charPlaq_mul_right_pow`, `integral_lin_pow`, `continuous_polSum`, `integral_polSum`, `integral_lin_two`, `polList4`, `polList4_pointwise`, `polList4_norms`, `integral_lin_four`, `polList6`, `polList6_pointwise`, `polList6_norms`, `integral_lin_six`, `negOne`, `lin_mul_negOne`, `integral_eq_zero_of_odd`, `integral_lin_one`, `integral_lin_three`, `integral_lin_five`, `integral_charPlaq_mul_two`, `integral_charPlaq_mul_four`, `integral_charPlaq_mul_six` | `HaarMomentsOfProductsOfLinearFormsOnSU2UpToTheSixthOrder4D` |
+| `stepSrc`, `stepDst`, `Chained`, `dirVal_gauge3D`, `walkVal_gauge3D`, `charPlaq_walkVal_gauge3D`, `continuous_weight`, `integral_weight_mul_right`, `integral_weight_rho`, `integral_weight_dirRho`, `wprod`, `continuous_wprod`, `wprod_update_of_mem`, `walkMat_update_of_not_mem`, `continuous_mul_walkMat_apply`, `integral_wprod`, `integral_wprod_mul_walkMat`, `integral_wprod_mul_charPlaq_walk`, `tempW_eq_wprod_right`, `tempW_eq_wprod_left`, `vacLevel_wilsonP`, `integral_layerOf_mul_charPlaq_walk_right`, `integral_layerOf_mul_charPlaq_walk_left` | `CharactersOfClosedWalksAreEigenfunctionsOfTheLayerOfSU2OnTheSlice4D` |
+| `walkVal_append`, `walkVal_update_of_not_mem`, `exists_walkVal_update`, `integral_dirVal`, `charPlaq_one`, `charPlaq_sandwich`, `integral_charPlaq_sandwich`, `integral_charPlaq_sandwich_sq`, `integral_slice_resample_real`, `integral_charPlaq_walk_mul_eq_zero`, `integral_charPlaq_walk_sq`, `tempW_inv_swap`, `layerOf_wilsonP_comm`, `posForm_sub_rankOne`, `posForm_sub_sum`, `continuous_halfOf_wilsonP`, `layer_posForm`, `layer_sub_cycles_posForm` | `CharactersOfClosedWalksAreOrthonormalAndTheLayerLessTheirTermsIsOfPositiveType4D` |
 | `plaqLinks3D`, `plaquetteHolonomy3D_eq_plaqLinks3D`, `sitePar`, `bump`, `sitePar_shiftSite3D`, `colourOfParity`, `colourOfParity_proper_vec`, `colourOfParity_proper`, `linkColour`, `linkColour_injective_on_plaquette`, `MutuallyFree`, `mutuallyFree_colour_class`, `exists_mutuallyFree_subset`, `exists_mutuallyFree_subset_slice`, `plaquetteHolonomy3D_update_of_forall_ne`, `plaquetteHolonomy3D_update_two_of_mutuallyFree` | `FourColouringOfTheLinksOfTheSliceAndMutuallyFreeLinks4D` |
 | `repMean`, `mul_repMean_apply`, `sandwich_repMean_apply`, `repMean_trace`, `repMean_comm`, `repMean_eq_smul_one`, `integral_translate_sandwich`, `tiltLevel`, `tilted_link_mean`, `su2SpinRep_isSchurIrreducible`, `su2_tilted_link_mean` | `MeanOfATiltedLinkInEveryIrreducibleRepresentation4D` |
 | `starSet`, `restSet`, `mem_starSet`, `mem_restSet`, `starSet_pairwiseDisjoint`, `prod_eq_rest_mul_stars`, `starW`, `restW`, `starW_update_of_ne`, `restW_update_of_mem`, `mutuallyFree_singleton`, `spatW_eq_restW_mul_prod_starW`, `spatW_update_eq`, `continuous_integral_compact_complex`, `continuous_update_pair`, `integral_slice_resample`, `linkTotal`, `condLink`, `linkTotal_update_self`, `condLink_update_self`, `continuous_starW`, `continuous_starW_update`, `linkTotal_pos`, `continuous_linkTotal`, `continuous_condLink`, `condLink_indep_mul`, `condLink_add`, `condLink_sum`, `condLink_of_indep`, `integral_mul_spatW_eq`, `integral_condLink`, `linkTotal_update_of_ne`, `condLink_update_of_ne` | `ProductFormOfTheSliceWeightOnMutuallyFreeLinksAndTheMeanOverOneLink4D` |
@@ -6571,6 +7908,42 @@ nothing else (4.5, 4.6).
 | `dirRho`, `dirRho_unitary`, `dirRho_cont`, `dirRho_eq`, `dirVal`, `dirRho_eq_rho_dirVal`, `continuous_dirVal`, `walkVal`, `walkVal_cons`, `continuous_walkVal`, `walkMat`, `walkMat_cons`, `walkMat_eq_rho`, `splitPre`, `splitSlots`, `splitPre_cons_mem`, `splitPre_cons_not_mem`, `splitSlots_cons_mem`, `splitSlots_cons_not_mem`, `walkMat_eq_split`, `matCont_splitPre`, `matFree_splitPre`, `splitPre_unitary`, `slotsOver_splitSlots`, `splitSlots_rho`, `splitSlots_unitary`, `splitSlots_links`, `length_filter_mem_eq_card`, `su2_spin_linkMean_eq`, `su2_spin_scaledUnitary_linkMean`, `su2_norm_integral_spin_walkMat_le`, `trace_walkMat_spin`, `su2_abs_integral_spinChar_walk_le`, `charPlaq_sq_eq`, `su2_integral_walk_sq_le`, `level_one_four_le`, `level_two_four_le`, `level_three_four_le`, `level_four_four_le`, `slotRho_prod_eq`, `trace_slotRho_prod_re`, `su2_integral_walk_sq_le_window`, `su2_integral_trace_sq_le_window` | `BoundOfAWalkOfSU2InTheCharacterOfEverySpinAndTheSecondMomentOfAWalk4D` |
 | `integral_prod_sq_le`, `walkVal_update_of_not_mem`, `su2_walk_sq_bound`, `su2_square_sq_bound`, `continuous_trace_re`, `su2_integral_family_sq_le_window` | `SecondMomentOfAFamilyOfWalksAndSquaresOfSU2OnTheSlice4D` |
 | `abs_cov_peel`, `su2_abs_cov_square_le`, `su2_abs_cov_square_one_link_le`, `su2_abs_cov_square_two_links_le` | `CovarianceOfAProductWithASquareOfSU2PeeledOnTheSlice4D` |
+| `length_filter_eq_card`, `su2_norm_integral_spin_walkMat_le_rep`, `su2_abs_integral_spinChar_walk_le_rep`, `su2_integral_walk_sq_le_rep`, `su2_integral_walk_sq_le_window_rep`, `su2_integral_trace_sq_le_window_rep`, `su2_walk_sq_bound_rep`, `su2_integral_family_sq_le_window_rep` | `SecondMomentOfAWalkOfSU2ThatMayRepeatTheLinksOffItsFreeSet4D` |
+| `abs_level_one_four_le`, `su2_abs_integral_walk_le_window`, `su2_abs_integral_trace_le_window`, `su2_abs_cov_walk_le`, `su2_abs_cov_trace_le`, `su2_integral_walk_sq_ge_rep`, `su2_integral_walk_sq_ge_window_rep`, `su2_integral_trace_sq_ge_window_rep` | `CovarianceOfAProductWithAWalkOfSU2ThroughFreeLinksOnTheSlice4D` |
+| `sumLists`, `sumLists_zero`, `sumLists_succ`, `sumLists_congr`, `sumLists_fun_zero`, `sumLists_mul_left`, `sumLists_ite`, `allLists`, `mem_allLists`, `sum_allLists`, `card_filter_allLists`, `Step`, `Move`, `opp`, `stepSrc`, `stepDst`, `revStep`, `moveOf`, `disp`, `stepAt`, `shiftSite3D_eq_add`, `stepSrc_stepAt`, `stepDst_stepAt`, `moveOf_stepAt`, `stepAt_stepSrc`, `stepEquiv`, `stepEquiv_apply`, `revStep_stepAt`, `Follows`, `followsW`, `followsW_le_one`, `followsW_eq_one_iff`, `followsW_stepAt`, `closesW`, `closesW_nil`, `closesW_cons`, `closesW_le_one`, `closedW`, `closedW_cons`, `closedW_le_one`, `Closes`, `ClosedNB`, `mul_eq_one_of_le`, `closesW_eq_one_iff`, `closedW_eq_one_iff`, `pathW`, `pathW_nil`, `pathW_cons`, `mcloseW`, `mcloseW_nil`, `mcloseW_cons`, `pathW_stepAt`, `sum_ne_const`, `sumLists_mcloseW_le`, `closedWalks`, `mem_closedWalks`, `card_closedWalks`, `sum_closesW_eq`, `card_closedWalks_succ`, `card_closedWalks_succ_le`, `tab4`, `tab6`, `getD_tab4`, `getD_tab6`, `Tbl`, `tabT`, `rdT`, `rdT_tabT`, `oppN`, `mv`, `mv_fwd_same`, `mv_bwd_same`, `mv_other`, `termF`, `stepF`, `initT`, `runT`, `startF`, `closedN`, `closedN_values`, `coord`, `code`, `coord_lt`, `coord_zero`, `val_add_one`, `val_add_neg_one`, `code_lt`, `code_opp`, `code_injective`, `ne_opp_iff`, `coord_add_disp`, `coord_add_disp0`, `coord_add_disp1`, `coord_add_disp2`, `coord_disp0`, `coord_disp1`, `coord_disp2`, `eq_zero_iff_coord`, `sum_code`, `sum_mcloseW_eq_rdT`, `card_site_four`, `card_closedWalks_four`, `card_closedWalks_four_of`, `card_closedWalks_four_values`, `parS`, `parS_zero`, `parS_add_disp`, `sum_mcloseW_eq_zero`, `card_closedWalks_four_odd` | `ClosedWalksWithNoBacktrackingOnTheTorusOfSideFour4D` |
+| `revStep_revStep`, `revStep_fst`, `revStep_ne`, `revStep_injective`, `stepSrc_revStep`, `stepDst_revStep`, `follows_revStep`, `closes_iff_isChain`, `closedNB_cons_iff`, `closedNB_iff_chain`, `closedNB_rotate`, `revWalk`, `length_revWalk`, `revWalk_cons`, `closedNB_revWalk`, `closes_of_chained`, `closedNB_of_chained`, `linkSet`, `linkSet_rotate`, `linkSet_revWalk`, `nodup_revWalk`, `rotate_injOn`, `rotate_ne_rotate_revWalk`, `orbit`, `card_orbit`, `linkSet_of_mem_orbit`, `orbit_subset_closedWalks`, `two_mul_length_mul_card_le`, `two_mul_length_mul_card_trails_le`, `card_trails_le_div`, `card_trails_four_le_240`, `card_trails_six_le_2560`, `card_trails_eight_le_47640`, `card_trails_four_succ_le` | `ClosedTrailsOfALengthAreAtMostTheClosedWalksOverTwiceTheLength4D` |
+| `rr`, `rr_nonneg`, `rr_le_one`, `chi_mul_comm`, `chi_inv`, `continuous_chi_mul`, `integrable_of_continuous_su2`, `continuous_prod_chi`, `integral_chi_one`, `integral_chi_three`, `integral_chi_five`, `integral_chi_first_fin`, `prod_erase_eq_prod_ite`, `prod_eq_prod_fin`, `sum_eq_sum_fin`, `integral_chi_first`, `qUnit`, `col_qUnit_zero`, `col_qUnit_one`, `col_qUnit_two`, `col_qUnit_three`, `sum_qUnit`, `chi_commutator_eq`, `sum_qUnit_glue`, `continuous_chi_commutator`, `integral_commutator`, `optSet`, `none_notMem_map`, `card_optSet`, `prod_optSet`, `sum_optSet`, `prod_optSet_erase_none`, `optSet_erase_some`, `optFun`, `optFun_none`, `optFun_some`, `integral_chi_first_unit`, `integral_chi_closed` | `HaarIntegralOfAProductOfCharactersOnSU2WithAnOpenOrAClosedBondByItsFirstFactor4D` |
+| `far`, `far_ne_of_two_le`, `bondF`, `linkF`, `oth`, `hol`, `atS`, `oth_base`, `oth_far`, `hol_base`, `hol_far`, `oth_ne`, `oth_end`, `atS_erase`, `filter_not_erase`, `linkF_update_off`, `linkF_update_at`, `bondF_update_end`, `bondF_update_self`, `bondF_update_off`, `bondF_update_start`, `bondF_glue`, `prodLink`, `continuous_bondF`, `continuous_prodLink`, `prodLink_update`, `prod_two_t`, `integral_scaled_first`, `integral_scaled_closed`, `integrable_of_continuous_site`, `integral_site`, `continuous_inner`, `inner_open`, `inner_closed`, `Pt`, `Tt`, `Pt_empty`, `Pt_eq_Tt`, `Tt_open`, `Tt_closed`, `ends`, `card_atS_le`, `ends_step`, `ends_init`, `Pt_Tt_nonneg` | `BondOfSU2FollowedThroughTheGaugeMembersOfTheSitesOfTheSliceOneSiteAtATime4D` |
+| `stepB`, `dirVal_stepB`, `walkVal_snoc`, `walkVal_step`, `walkVal_single`, `walkVal_update_off`, `linkF_update_field`, `prodLink_update_field`, `Pt_update_field`, `Tt_update_field`, `continuous_linkF_joint`, `continuous_prodLink_joint`, `continuous_Pt`, `continuous_Tt`, `ends_mono`, `Tt_le`, `sum_powerset_filter_erase`, `mem_of_mem_atS`, `Lc`, `Lc_eq`, `Lc_nonneg`, `wmean`, `integrable_of_continuous_slice`, `wmean_integrable`, `wmean_mono`, `wmean_nonneg`, `wmean_add`, `wmean_const_mul`, `wmean_sum`, `wmean_zero`, `MomentCeiling`, `sum_bond_le`, `xL`, `sum_Pt_le`, `halfLayer`, `halfLayer_eq_sum`, `halfLayer_le` | `SpinOneHalfPartOfTheTraceOfOneStepOfTheLayerOfSU2UnderTheLawOfTheSlice4D` |
+| `chained_cons_iff`, `stepSrc_stepB`, `stepDst_stepB`, `mem_ite_nil`, `conts`, `conts_zero`, `conts_succ`, `conts_spec`, `Lc_eq_sum`, `rooted`, `rooted_nil`, `rooted_cons`, `rooted_spec`, `rooted_length_le`, `xL_eq_sum`, `xL_le_sum_of_counts`, `revWalk_revWalk`, `isRotated_or_of_mem_orbit`, `eq_of_isRotated_of_head`, `not_isRotated_revWalk`, `orbit_disjoint_of_head`, `orbit_disjoint_of_link`, `rooted_orbit_disjoint`, `two_mul_card_le_of_orbits`, `two_mul_card_rooted_le`, `card_rooted_le_div`, `xL_le_sum_closedWalks`, `momentCeiling_four`, `IsClosedTrail`, `ceilOf`, `ceilOf_of_closedTrail`, `halfLayer_le_closedWalks` | `ExponentOfTheSpinOneHalfTraceAsASumOverRootedClosedTrailsAndTheNumbersOfClosedWalks4D` |
+| `mem_orbit_of_isRotated`, `mem_orbit_symm`, `sum_le_sum_family_of_orbits`, `sum_rooted_le_sum_family`, `xL_le_sum_families`, `halfLayer_le_families` | `ExponentOfTheSpinOneHalfTraceWithAFamilyOfClosedTrailsAtTheCoveredLengths4D` |
+| `level_one_window_le`, `momentCeiling_generic`, `closedN_values_to_fifty`, `card_closedWalks_four_to_fifty`, `Ntab`, `card_closedWalks_eq_Ntab`, `sum_table_le`, `term_crude_le`, `sum_exponent_from_eight_le`, `muC`, `muC_nonneg`, `muC_four`, `muC_six`, `muC_of_eight_le`, `sum_low_eq`, `exponent_uniform_le`, `exponent_family_le`, `exp_uniform_le`, `exp_family_le`, `card_link_four`, `halfLayer_side_four_le`, `halfLayer_side_four_le_of_family` | `NumberOfTheExponentOfTheSpinOneHalfTraceOnTheSliceOfSideFourAtTheWindowOfTheFirstRung4D` |
+| `eq_of_walkD_eq`, `nodup_map_walkD_descsH`, `ceilSix`, `ceilSix_walkD`, `sum_ceilSix_le`, `halfLayer_side_four_window_le` | `SpinOneHalfPartOfTheTraceOfOneStepOnTheSliceOfSideFourAtTheWindowIsAtMostANumber4D` |
+| `col_su2OfPair_mul`, `normSq_rot`, `rotU`, `chi_mul_rotU`, `lin_neg_pair`, `chi_unit_sq`, `integral_mul_right_su2`, `hasDerivAt_sin_pow_mul_cos_pow`, `sum_integral_unit_eq_zero`, `integral_chi_first_step`, `integral_chi_first_pair`, `normSq_pair_I_zero`, `normSq_pair_zero_one`, `normSq_pair_zero_I`, `qUnit_one_eq`, `qUnit_two_eq`, `qUnit_three_eq`, `chi_mul_qUnit_zero`, `sum_three_units`, `integral_chi_first_all`, `integral_chi_first_unit_all`, `integral_chi_closed_all` | `HaarIntegralOfAProductOfCharactersOnSU2ByItsFirstFactorAtEveryNumberOfFactors4D` |
+| `othF`, `holF`, `atF`, `othF_base`, `othF_far`, `holF_base`, `holF_far`, `othF_ne`, `atF_erase`, `filter_not_erase_F`, `bond_update_at`, `prodF`, `continuous_prodF`, `prodF_update`, `integral_coef_first`, `integral_coef_closed`, `inner_open_F`, `inner_closed_F`, `PtF`, `TtF`, `PtF_empty`, `PtF_eq_TtF`, `TtF_open`, `TtF_closed`, `PtF_TtF_nonneg`, `PtF_nonneg`, `TtF_nonneg`, `TtF_le`, `prodLink_eq_prodF`, `Pt_eq_PtF`, `Tt_eq_TtF`, `copies`, `mem_copies`, `prodF_copies`, `PtF_copies`, `integral_prod_pow_nonneg` | `FamilyOfBondsOfSU2FollowedThroughTheGaugeMembersOfTheSitesOfTheSliceAtEveryNumberOfEnds4D` |
+| `weight_nonneg`, `sq_integral_mul_weight_le`, `sq_cov_le_mul`, `sq_cov_le_mul_of_sq_le`, `sq_le_of_abs_le_peel`, `sq_le_of_abs_le_peel_of_sq_le`, `su2_sq_cov_walk_le`, `su2_sq_cov_square_le`, `su2_sq_cov_square_one_link_le`, `su2_sq_cov_square_two_links_le`, `su2_integral_walk_sq_le_total`, `su2_integral_square_sq_le_total` | `EntriesOfTheSumOfSquaresFromTheCovarianceRulesOfSU2OnTheSlice4D` |
+| `disp_fwd`, `disp_bwd`, `walkOf`, `endOf`, `walkOf_cons`, `length_walkOf`, `chained_walkOf_of_eq`, `chained_walkOf`, `walkOf_square`, `walkVal_walkOf_square`, `links_walkOf_square`, `mutuallyFree_mono`, `site_ext_coord`, `siteOf`, `coord_siteOf0`, `coord_siteOf1`, `coord_siteOf2`, `moveOfCode`, `code_moveOfCode`, `map_code_map_moveOfCode`, `lcode`, `lcode_lt`, `lcode_injective`, `stepLink`, `lcode_stepAt`, `linkCodes`, `linkCodes_cons`, `length_linkCodes`, `map_lcode_walkOf`, `endC`, `coord_endOf`, `endOf_eq_self_of_endC`, `mem_links_iff`, `nodup_links_of_codes`, `maskOf`, `testBit_maskOf`, `dAt`, `adjC`, `plcode`, `coord_shift`, `lcode_plaqLinks`, `adjAllB`, `adjAllB_eq`, `adjC_plcode`, `nonAdjB`, `mutuallyFree_of_codes`, `linksIn`, `mem_linksIn`, `mutuallyFree_linksIn`, `card_linksIn` | `WalksFromASiteByMovesAndTheirCodesOnTheTorusOfSideFour4D` |
+| `Desc`, `codesD`, `tcodesD`, `nodupB`, `nodup_of_nodupB`, `goodD`, `goodD_spec`, `walkD`, `freeD`, `map_lcode_walkD`, `chained_walkD`, `nodup_links_walkD`, `length_walkD`, `walkD_ne_nil`, `mem_walkD_iff_testBit`, `mutuallyFree_freeD`, `freeD_subset`, `card_freeD`, `sites64`, `ofShapes`, `shapesP`, `shapesH`, `descsP`, `descsL`, `descsH`, `descs`, `length_descsP`, `length_descsL`, `length_descsH`, `length_descs`, `descsP_good`, `descsL_good`, `descsH_good`, `descs_good`, `good_of_mem`, `mem_descs_of_mem_descsP`, `mem_descs_of_mem_descsL`, `mem_descs_of_mem_descsH`, `descsP_shape`, `descsL_shape`, `descsH_shape`, `count_descsH_two`, `count_descsH_three`, `count_descsH_four`, `mergeF`, `mergeF_perm`, `splitAlt`, `splitAlt_perm`, `msortF`, `msortF_perm`, `incB`, `pairwise_of_incB`, `nodup_of_incB_msortF`, `maskD`, `descs_masks_sorted`, `descs_masks_nodup`, `maskD_eq_of_linkSet_eq`, `descs_pairwise`, `fam`, `length_fam`, `fam_nodup`, `axesD`, `plaqD`, `mvs_of_mem_descsP`, `walkD_of_mem_descsP`, `walkVal_walkD_of_mem_descsP`, `links_walkD_of_mem_descsP` | `CyclesOfTheLengthsFourAndSixOnTheTorusOfSideFourAsWalksWithTheirFreeLinks4D` |
+| `isP`, `m2W`, `m2N`, `omSel`, `wSel`, `sHit`, `kOff`, `b1N`, `tN`, `pairN`, `pairN_comm`, `m2N_of_isP`, `m2N_of_not_isP`, `omSel_ge_three`, `wSel_ge_four`, `mem_descs_cases`, `shape_of_mem_descsP`, `shape_of_mem_descsL`, `shape_of_mem_descsH`, `isP_of_mem_descsP`, `isP_of_mem_descsL`, `isP_of_mem_descsH`, `fr_length_of_not_isP`, `mvs_length_of_mem`, `qTot`, `entry`, `even_side`, `three_le_side`, `qTot_nonneg`, `continuous_chi_walk`, `entry_comm`, `level_one_window_le`, `m2W_ge`, `m2_le`, `entry_le_triv`, `chi_walkD_update`, `entry_le_walk`, `count_zero_spec`, `count_one_spec`, `count_two_spec`, `vec4_apply`, `entry_le_square`, `two_level_sq_le`, `entry_le_b1N`, `tN_ge`, `weight_le`, `pair_le` | `CeilingsOfTheEntriesOfThePairsOfTheCyclesOfTheLengthsFourAndSix4D` |
+| `walkVal_append_lists`, `dirVal_not`, `walkVal_revWalk`, `charPlaq_walkVal_rotate`, `charPlaq_walkVal_revWalk`, `charPlaq_walkVal_of_mem_orbit`, `card_biUnion_orbit`, `mem_orbit_of_card_eq`, `pairwise_both`, `walkD_eq_of_linkSet_eq`, `closedNB_walkD`, `length_walkD_of_mem_descsP`, `length_walkD_of_mem_descsL`, `length_walkD_of_mem_descsH`, `card_toFinset_map_walkD`, `descs_nodup`, `descsP_nodup`, `descsL_nodup`, `descsH_nodup`, `descs4`, `mem_descs_of_mem_descs4`, `descs4_nodup`, `mem_orbit_four`, `mem_orbit_six`, `su2_closed_trail_four_sq_le`, `su2_orbit_member_sq_le`, `fr_length_of_mem_descsH`, `su2_closed_trail_six_sq_le`, `sum_map_of_two_three_four`, `sum_descsH_by_free` | `EveryClosedTrailOfFourStepsOnTheTorusOfSideFourIsASquareOrALine4D` |
+| `lsum`, `lsum_append`, `lsum_congr`, `lsum_map`, `lsum_flatMap`, `lsum_perm`, `lsum_const`, `lsum_add`, `lsum_mul_left`, `lsum_comm`, `sum_map_le_lsum`, `forceN`, `forceN_eq`, `sumAcc`, `sumAcc_eq`, `sh`, `sc`, `sh_lt`, `mv_sh`, `mv_lt`, `code_parts`, `sc_code`, `stepLink_sh`, `linkCodes_sh`, `sc_inj`, `mem_map_sc`, `shiftD`, `Valid`, `descs_fr`, `valid_of_mem`, `codesD_shiftD`, `tcodesD_shiftD`, `sHit_shiftD`, `kOff_shiftD`, `b1N_shiftD`, `pairN_shiftD`, `mem_sites64`, `sites64_nodup`, `length_sites64`, `shS`, `sites64_shift_perm`, `ofShapes_shift_perm`, `PH`, `mem_descs_of_mem_PH`, `PH_shift_perm`, `G`, `G_def`, `GLin`, `GLin_def`, `rep`, `GS`, `GS_def`, `G_shiftD`, `GS_eq`, `shiftD_zero_coords`, `rep_mem`, `lsum_G_ofShapes`, `lsum_G_of_shifts`, `lsum_G_descsL`, `gs_0`, `gs_1`, `gs_2`, `gs_3`, `gs_4`, `gs_5`, `gs_6`, `gs_7`, `gs_8`, `gs_9`, `gs_10`, `gs_11`, `gs_12`, `gs_13`, `gs_14`, `gs_15`, `gs_16`, `gs_17`, `gs_18`, `gs_19`, `gs_20`, `gs_21`, `gs_22`, `gs_23`, `gs_24`, `gs_25`, `gs_26`, `gs_27`, `gs_28`, `gs_29`, `gs_30`, `gs_31`, `gs_32`, `gs_33`, `gs_34`, `gs_35`, `gs_36`, `gs_37`, `gs_38`, `gs_39`, `gs_40`, `gs_41`, `gs_42`, `gl_0`, `gl_1`, `gl_2`, `lsum_GS_shapesP`, `lsum_GS_shapesH`, `sLL_eq`, `total_eq`, `pair_sum_le`, `sqrt_pair_sum_le` | `SumOverThePairsOfTheCyclesOfTheLengthsFourAndSixByTheTranslationsOfTheTorus4D` |
+| `su2_integral_walk_sq_ge_total`, `level_one_window_ge`, `m2_square_ge`, `m2_walk_ge`, `sum_map_const_mul`, `sum_map_ge`, `floor_le` | `FloorOfTheWeightedSecondMomentsOfTheCyclesOfTheLengthsFourAndSix4D` |
+| `endC_sh`, `nodupB_of_nodup`, `code_decomp`, `sc_mod_three`, `sh_diff`, `dAt_sc`, `adjC_sc`, `nonAdjB_map_sc`, `valid_of_good`, `goodD_shiftD`, `digits6`, `bitsPos`, `shapeOf`, `oc_0`, `oc_1`, `oc_2`, `oc_3`, `oc_4`, `oc_5`, `oc_6`, `oc_7`, `oc_8`, `oc_9`, `oc_10`, `oc_11`, `oc_12`, `oc_13`, `oc_14`, `oc_15`, `oc_16`, `oc_17`, `oc_18`, `oc_19`, `oc_20`, `oc_21`, `oc_22`, `oc_23`, `oc_24`, `oc_25`, `oc_26`, `oc_27`, `oc_28`, `oc_29`, `oc_30`, `oc_31`, `oc_32`, `oc_33`, `oc_34`, `oc_35`, `oc_36`, `oc_37`, `oc_38`, `oc_39`, `oc_40`, `oc_41`, `oc_42`, `oc_43`, `oc_44`, `oc_45`, `oc_46`, `oc_47`, `oc_48`, `oc_49`, `oc_50`, `oc_51`, `oc_52`, `oc_53`, `oc_54`, `oc_55`, `oc_56`, `oc_57`, `oc_58`, `oc_59`, `oc_60`, `oc_61`, `oc_62`, `oc_63`, `oc_64`, `oc_65`, `oc_66`, `oc_67`, `oc_68`, `oc_69`, `oc_70`, `oc_71`, `oc_72`, `oc_73`, `oc_74`, `oc_75`, `oc_76`, `oc_77`, `oc_78`, `oc_79`, `oc_80`, `oc_81`, `oc_82`, `oc_83`, `oc_84`, `oc_85`, `oc_86`, `oc_87`, `oc_88`, `oc_89`, `oc_90`, `oc_91`, `oc_92`, `oc_93`, `oc_94`, `oc_95`, `oc_96`, `oc_97`, `oc_98`, `oc_99`, `oc_100`, `oc_101`, `oc_102`, `oc_103`, `oc_104`, `oc_105`, `oc_106`, `oc_107`, `oc_108`, `oc_109`, `oc_110`, `oc_111`, `oc_112`, `oc_113`, `oc_114`, `oc_115`, `oc_116`, `oc_117`, `oc_118`, `oc_119`, `oc_120`, `oc_121`, `oc_122`, `shapeCodesO`, `shapesO`, `descsO`, `length_shapesO`, `length_descsO`, `repsO_good`, `shapesO_shape`, `mem_ofShapes`, `shape_of_mem_shapesO`, `rep_good`, `rep_valid`, `good_of_mem_descsO`, `shape_of_mem_descsO`, `valid_of_mem_descsO`, `length_walkD_of_mem_descsO`, `count_descsO_three`, `count_descsO_four`, `count_descsO_five`, `descs8`, `length_descs8`, `good_of_mem8` | `CyclesOfTheLengthEightOnTheTorusOfSideFourAsWalksWithTheirFreeLinks4D` |
+| `m2W8`, `m2O`, `tN8`, `bOX`, `bXO`, `pairX`, `pairOO`, `m2W8_ge`, `tN8_ge`, `m2O_le`, `entry_le_triv_gen`, `entry_le_walk_gen`, `entry_le_square_gen`, `entry_le_bOX`, `entry_le_bXO`, `weight8_le`, `pairX_le`, `pairX_le'`, `pairOO_le` | `CeilingsOfTheEntriesOfThePairsWithACycleOfTheLengthEight4D` |
+| `lsum_single`, `lineShapes`, `lsum_lineShapes`, `lsum_inv_ofShapes`, `lsum_inv_of_shifts`, `lsum_inv_descsL`, `pairX_shiftD`, `descsO_shift_perm`, `GO`, `GO_def`, `ZZ`, `ZZ_def`, `GO_shift`, `GO_shapes`, `lsum_GO_reps`, `crossS`, `crossS_def`, `cross_shape`, `relC`, `farB`, `mainX`, `mainX_shiftD`, `testBit_false_of_land`, `length_tcodesD`, `pairX_far`, `cellX`, `cellX_eq`, `ZK`, `ZK_eq`, `crossK`, `crossK_eq`, `ck_0`, `ck_1`, `ck_2`, `ck_3`, `ck_4`, `ck_5`, `ck_6`, `ck_7`, `ck_8`, `ck_9`, `ck_10`, `ck_11`, `ck_12`, `ck_13`, `ck_14`, `ck_15`, `ck_16`, `ck_17`, `ck_18`, `ck_19`, `ck_20`, `ck_21`, `ck_22`, `ck_23`, `ck_24`, `ck_25`, `ck_26`, `ck_27`, `ck_28`, `ck_29`, `ck_30`, `ck_31`, `ck_32`, `ck_33`, `ck_34`, `ck_35`, `ck_36`, `ck_37`, `ck_38`, `ck_39`, `ck_40`, `ck_41`, `ck_42`, `ck_43`, `ck_44`, `ck_45`, `ck_46`, `ck_47`, `ck_48`, `ck_49`, `ck_50`, `ck_51`, `ck_52`, `ck_53`, `ck_54`, `ck_55`, `ck_56`, `ck_57`, `ck_58`, `ck_59`, `ck_60`, `ck_61`, `ck_62`, `ck_63`, `ck_64`, `ck_65`, `ck_66`, `ck_67`, `ck_68`, `ck_69`, `ck_70`, `ck_71`, `ck_72`, `ck_73`, `ck_74`, `ck_75`, `ck_76`, `ck_77`, `ck_78`, `ck_79`, `ck_80`, `ck_81`, `ck_82`, `ck_83`, `ck_84`, `ck_85`, `ck_86`, `ck_87`, `ck_88`, `ck_89`, `ck_90`, `ck_91`, `ck_92`, `ck_93`, `ck_94`, `ck_95`, `ck_96`, `ck_97`, `ck_98`, `ck_99`, `ck_100`, `ck_101`, `ck_102`, `ck_103`, `ck_104`, `ck_105`, `ck_106`, `ck_107`, `ck_108`, `ck_109`, `ck_110`, `ck_111`, `ck_112`, `ck_113`, `ck_114`, `ck_115`, `ck_116`, `ck_117`, `ck_118`, `ck_119`, `ck_120`, `ck_121`, `ck_122`, `cross_eq` | `SumOverThePairsOfACycleOfTheLengthEightAndAMemberOfTheLengthsFourAndSix4D` |
+| `mem_codes_iff_of_mask`, `length_codes_eq_of_mask`, `maskD_shiftD_congr`, `sh_sh`, `shiftD_shiftD`, `negS`, `sh_neg`, `shiftD_neg`, `pkey`, `pkey_sc`, `phi`, `phi_def`, `phiK`, `phiK_eq`, `phi_perm`, `phi_map_sc`, `shapesO_phi_sorted`, `shapesO_phi_nodup`, `stabB`, `shapesO_stab`, `shift_eq_zero_of_mask`, `eq_of_maskD_eq`, `nodup_ofShapes`, `descsO_masks_nodup`, `descs8_masks_nodup`, `descs8_pairwise`, `fam8`, `length_fam8`, `fam8_nodup`, `walkD_eq_of_linkSet_eq8` | `CyclesOfTheLengthsFourSixAndEightHaveDifferentSetsOfLinks4D` |
+| `lsum_nil`, `lsum_cons`, `lsum_mono`, `lsum_le_length_mul`, `countP_not_add_lsum`, `lsum_ite_mul_le`, `length_tcodesD`, `wSel_le_self`, `entry_le_wSel`, `m2O_bounds`, `pairT`, `pairT_le`, `testBit_maskD_shiftD`, `descsO_shift_perm`, `incO`, `incO_def`, `incO_shift`, `incO_base`, `incO_le`, `hit_le`, `hit_le_const`, `sum_m2O_eq`, `ooRow`, `row_le`, `sum_ooRow_eq`, `oo_nat_le`, `oo_sum_le` | `SumOverThePairsOfTwoCyclesOfTheLengthEightByTheCyclesThroughALink4D` |
+| `m2_oct_ge`, `sum_map_of_three_four_five`, `sum_descsO_by_free`, `floor8_le` | `FloorOfTheWeightedSecondMomentsOfTheCyclesOfTheLengthsFourSixAndEight4D` |
+| `mem_orbit_self`, `length_of_mem_orbit`, `ne_nil_of_mem_orbit`, `isRotated_revWalk`, `mem_orbit_trans`, `orbit_disjoint_of_linkSet_ne`, `orbit_disjoint_of_not_mem`, `sum_le_sum_partial_of_orbits`, `sum_rooted_le_sum_partial`, `xL_le_sum_partial_families`, `halfLayer_le_partial_families` | `ExponentOfTheSpinOneHalfTraceWithFamiliesThatCoverAPartOfALength4D` |
+| `pair_sum8_le`, `sqrt_pair_sum8_le` | `SumOverThePairsOfTheCyclesOfTheLengthsFourSixAndEight4D` |
+| `rW`, `tiltZ_ne_zero`, `exp_eq_tiltZ_mul`, `continuous_rW`, `integral_chi`, `integral_chi_sq`, `integral_rW`, `integral_rW_mul_chi`, `hiLayer`, `hiTerm`, `tempW_diag`, `continuous_linkF_site`, `continuous_term_site`, `continuous_fullProd_site`, `continuous_halfProd_site`, `continuous_fullProd_joint`, `continuous_halfProd_joint`, `integral_add_sub_site`, `half_add_hi`, `layerOf_diag_eq`, `hiLayer_eq_sum`, `continuous_halfLayer_slice`, `continuous_hiLayer`, `vacLevel_wilsonP_nonneg`, `integral_spatW_mul_layerOf_diag`, `trace_le_of_parts`, `trace_side_four_window_le` | `TraceOfOneStepOfTheLayerOfSU2SplitIntoTheSpinOneHalfPartAndThePartWithASpinFromOne4D` |
+| `dOf`, `dOf_spec`, `exists_link_of_ne`, `sq_cov_eq_entry`, `wint_sq_eq`, `halfTotal_eq_qTot`, `su2_first_rung_from_tenth_of_trace8`, `su2_first_rung_from_tenth_of_trace8_number` | `FirstRungOfSU2FromTheTraceOfOneStepWithTheCyclesOfTheLengthsFourSixAndEight4D` |
+| `momentCeiling_of_mem_orbit`, `momentCeiling_free`, `momentCeiling_square`, `ceilK`, `ceilK_one`, `ceilK_of_ne_one`, `ceilK_nonneg`, `fr_length_of_mem_descsP`, `fr_length_of_mem_descsL`, `mem8_of_mem_descs`, `mem8_of_mem_descsO`, `eq_of_walkD_eq8`, `ceilW`, `ceilW_walkD`, `sum_ceilW`, `card_toFinset_map`, `nodup_map_walkD_descs4`, `nodup_map_walkD_descsO`, `length_descs4`, `sum_ceil_four`, `sum_ceil_six`, `sum_ceil_eight`, `setS`, `setS_four`, `setS_six`, `setS_eight`, `mem_setS`, `muG`, `muG_nonneg`, `expTerm`, `expTerm_of_not_mem`, `expTerm_of_mem`, `expTerm_eq_zero`, `expTerm_zero`, `expTerm_four`, `expTerm_six`, `expTerm_eight`, `sum_low8`, `gen_eight`, `exponent8_le`, `exp8_le`, `halfLayer_side_four_window_le8` | `SpinOneHalfPartOfTheTraceOnTheSliceOfSideFourWithTheLinesAndTheCyclesOfTheLengthEight4D` |
+| `level_two_window_le`, `level_two_nonneg`, `nuC`, `nuC_nonneg`, `nuC_anti`, `nuC_le_two`, `ceilOff`, `ceilOff_of_onceOff`, `ceilOff_nonneg`, `momentCeilingOff_onceOff`, `momentCeilingOff_four`, `momentCeiling_of_off`, `momentCeilingOff_ceilOff`, `wmean_one_right`, `wmean_one_one`, `continuous_oneLayer`, `oneLayerAll`, `oneLayerAll_eq`, `oneLayerAll_eq_erase`, `continuous_oneLayerAll`, `wmean_oneLayerAll_le`, `far_eq_add`, `oth_eq_add`, `parS_far`, `parS_oth`, `oth_far_ne_oth_base`, `disp_injective`, `add_disp_add_disp_ne`, `no_double_link`, `src_add_disp`, `nbCount_eq_rdT`, `nbCount_loop`, `loopTab`, `backTab`, `tables_to_fifty`, `tables_of_axis`, `nbCount_through`, `tail_le`, `countSeries2_le_head_tail`, `head_one_le`, `head_two_le`, `head_three_le`, `head_four_le`, `head_five_le`, `series_side_four_le`, `number_of_series`, `bracket_side_four_le`, `wmean_oneLayer_side_four_window_le`, `oneLayer_side_four_window_le`, `lead_side_four_window_le` | `LayerWithTheSpinOneAtOneLinkOnTheSliceOfSideFourAtTheWindowIsAtMostANumber4D` |
+| `trace_side_four_window_le8`, `su2_first_rung_from_tenth_of_hiLayer`, `su2_first_rung_from_tenth_of_hiLayer_number` | `FirstRungOfSU2FromThePartOfTheTraceOfOneStepWithASpinFromOneOnALink4D` |
+| `chi_diagRot`, `exists_chi_eq`, `cJ`, `cJ_eq`, `cJ_zero`, `cJ_one`, `cJ_eq_div`, `rJ`, `continuous_rJ`, `rJ_chi`, `sum_range_seven`, `cut_weight_eq_sum`, `half_weight_eq_sum`, `full_weight_eq`, `rW_sub_rJ_chi`, `taylor_eq_sum_spinChar`, `abs_exp_sub_sum_tiltPoly_le`, `abs_exp_sub_sum_tiltB_le`, `ballot_tabC`, `tiltZ_window_ge`, `tiltZ_window_le`, `abs_exp_sub_sum_tiltB_window_le`, `abs_rW_sub_rJ_chi_le`, `exp_window_le`, `full_weight_ge`, `cut_weight_ge`, `full_weight_le_cut`, `abs_rW_sub_rJ_le`, `cut_weight_ge_real`, `full_weight_le_cut_real`, `hiLayerJ`, `hiTermJ`, `continuous_termJ_site`, `continuous_cutProd_site`, `continuous_cutProd_joint`, `half_add_hiJ`, `hiLayerJ_eq_sum`, `continuous_hiLayerJ`, `continuous_spinProd_site`, `cutProd_eq_sum`, `half_add_hiJ_eq_sum`, `halfProd_eq_sum`, `halfLayer_eq_sum_spins`, `filter_not_exists_eq`, `hiLayerJ_eq_sum_spins`, `fullProd_le_cutProd`, `pow_window_le`, `half_add_hi_le_cut`, `hiLayer_le_cut`, `integral_hiLayer_le_cut`, `integral_hiLayer_le_of_cut`, `su2_first_rung_from_tenth_of_hiLayerJ`, `su2_first_rung_from_tenth_of_hiLayerJ_number` | `PartOfTheTraceOfOneStepOfSU2WithASpinFromOneCutAtTheSpinThree4D` |
+| `tiltB_nonneg`, `spinLevel_nonneg`, `cJ_nonneg`, `ballot_tabD`, `tiltZ_window_floor`, `cJ_le_of_poly`, `cJ_two_window_le`, `cJ_three_window_le`, `cJ_four_window_le`, `cJ_five_window_le`, `cJ_six_window_le`, `prod_add_telescope`, `prod_full_eq_telescope`, `leadF`, `oneF`, `pairF`, `oneJ`, `pairJ`, `oneJ_eq`, `pairJ_eq`, `oneLayer_eq_integral_leadF`, `continuous_halfOn_site`, `continuous_cutOn_site`, `continuous_halfOn_joint`, `continuous_cutOn_joint`, `continuous_leadF_joint`, `continuous_oneF_joint`, `continuous_pairF_joint`, `continuous_leadF_site`, `continuous_oneF_site`, `continuous_pairF_site`, `integral_three_sums`, `three_sums_mul`, `cutProd_sub_halfProd_eq`, `hiLayerJ_eq_leading_add_one_add_pairs`, `continuous_oneLayer_slice`, `continuous_oneJ`, `continuous_pairJ`, `integral_hiLayerJ_split` | `LayerOfSU2CutAtTheSpinThreeSplitByTheFirstTwoLinksInARank4D` |
+| `sq_add_le_of_le`, `continuous_diag`, `wint_div_sub_one_add_sum`, `optCoef`, `optFn`, `remK`, `continuous_walkChar`, `continuous_optFn`, `vacLevel_wilsonP_pos`, `halfTotal_wilsonP_pos`, `continuous_remK`, `remK_comm`, `remK_eq`, `remK_posForm`, `layerOf_eq_optSum`, `pairs_optSum`, `wint_remK_diag`, `centred_le_of_trace_pairs_floor`, `centred_lt_of_trace_pairs_floor`, `su2_first_rung_from_tenth_of_pieces` | `CentredConditionOfTheFirstRungFromTheTraceOfOneStepThePairsAndTheFloorOfAnIndexSet4D` |
 | `stapleAt`, `stapleAt_spec`, `stapleAt_update_of_forall_ne`, `continuous_stapleAt`, `plaqLinkSet`, `mem_plaqLinkSet`, `incid`, `mem_incid`, `self_mem_plaqLinkSet`, `starSet_eq_image`, `fst_injOn_incid`, `sum_starSet_eq`, `card_incid_le`, `nbhd`, `mem_nbhd_self`, `plaqLinkSet_subset_nbhd`, `norm_trace_le_two`, `slotRho`, `slotRho_cont`, `slotRho_shape`, `matCont_conjTranspose`, `matCont_stapleRho`, `stapleFill`, `QFill`, `qFill_stapleFill`, `stapleFill_update`, `Letter`, `letterVal`, `wordVal`, `slotLinks`, `letterVal_slot`, `letterVal_fill`, `wordVal_cons`, `slotLinks_slot`, `slotLinks_fill`, `wordVal_append`, `slotLinks_append`, `mem_slotLinks`, `GoodOff`, `letterVal_q`, `wordVal_q`, `wordVal_update`, `wordVal_update_of_not_mem`, `demoteLetter`, `demote`, `demoteLetter_slot_mem`, `demoteLetter_slot_not_mem`, `demoteLetter_fill`, `letterVal_demoteLetter`, `wordVal_demote`, `slotLinks_demote_sublist`, `mem_slotLinks_demote`, `fill_mem_demote`, `good_demote`, `goodOff_replace`, `slot_cond_replace`, `trailWord`, `slotLinks_trailWord`, `wordVal_trailWord`, `goodOff_trailWord`, `wilsonP_cont`, `wilsonP_pos`, `spatW_nonneg`, `stapleSum`, `starW_wilsonP_staples`, `su2_link_tilt_staples`, `su2_linkMean_staples`, `remMat`, `linkMean_eq_staples_add_rem`, `linkMean_conj_eq_staples_add_rem`, `remMat_shape`, `matCont_stapleSum`, `matCont_remMat`, `stapleSum_update`, `linkMean_update_of_not_mem_nbhd`, `remMat_update`, `remFill`, `qFill_remFill`, `remFill_update`, `linkMean_slotRho_eq`, `WordBound`, `norm_integral_le_of_bound`, `integral_lincomb`, `wordBound_two`, `wordBound_mono`, `wordBound_of_goodOff`, `wordBound_step`, `prod_le_prod_of_subset_of_one_le_real`, `wordBound_peel`, `wordBound_ranked`, `wordBound_chain`, `norm_integral_trail_le`, `wordBound_chain_numbers` | `FactorForEveryLinkOfAWordOfSU2OneLinkAtATimeOverAnySetOfLinks4D` |
 | `ballot_row_zero`, `ballot_row_one`, `factorial_values`, `tiltPoly_fourteen_zero`, `tiltPoly_fourteen_one`, `tangent_two`, `tangent_three`, `tangent_four`, `tangent_five`, `tangent_six`, `pow_add_le_mul`, `upFlat`, `upFlat_eq`, `upFlat_ge`, `loFlat`, `loFlat_eq`, `loFlat_ge`, `taylor_remainder_le`, `spinLevel_one_between`, `su2Level_re_eq`, `su2Level_norm_eq`, `su2Level_near_line`, `su2Level_four_norm_le`, `su2_wordBound_step`, `su2_wordBound_peel`, `su2_wordBound_ranked`, `chain_squares_of_links`, `su2_wordBound_chain`, `su2_norm_integral_trail_chain_le` | `LevelOfSU2NearALineOnTheWholeIntervalAndAFactorForEveryLinkOfAChain4D` |
 | `trace_mul_trace_of_qShape`, `daggerLetter`, `daggerWord`, `letterVal_daggerLetter`, `wordVal_singleton`, `wordVal_daggerWord`, `slotLinks_reverse`, `slotLinks_map_dagger`, `slotLinks_daggerWord`, `fill_mem_daggerWord`, `qFill_dagger`, `goodOff_of_perm`, `perm_slotLinks_dagger_middle`, `fill_mem_dagger_middle`, `goodOff_dagger_middle`, `continuous_trace_wordVal`, `norm_integral_add_le`, `wordBound_family`, `keepLetter`, `walkWord`, `keepLetter_mem`, `keepLetter_not_mem`, `letterVal_keepLetter`, `wordVal_walkWord`, `slotLinks_walkWord`, `fill_mem_walkWord`, `goodOff_walkWord`, `walkWord_append_flatten`, `norm_integral_family_le`, `su2_norm_integral_family_chain_le` | `BoundOfAProductOfTracesOfWordsOfSU2OverAFamilyOfTrails4D` |
@@ -14599,10 +15972,11 @@ exp(s V) dμ normalised (`tiltRatio_ofReal`), and for 2 |s| ≤ R the expansion 
 remainder 6 a (|s|/R)^K (`tiltedMean_smul_sub_coeffs_le`). The coefficient of the order 2 is
 half of E[A V²] − 2 E[A V] E[V] − E[A] E[V²] + 2 E[A] E[V]² (`tiltCoeff_two`): the bracket of
 the second variation of the pinned block of a rung in a coarse link. Two values of a function
-at s and −s, each within m of a quadratic polynomial and within ε of its constant term, bound
-the two other coefficients by (ε + m)/s and (ε + m)/s² (`coeffs_le_of_values`). So if the means
-of A under the tilts s V and −s V are within ε of the mean of A, the covariance is at most
-(ε + 6 a (s/R)³)/s and the coefficient of the order 2 at most (ε + 6 a (s/R)³)/s²
+at s and −s, s > 0, each within m of a quadratic polynomial and within ε of its constant term,
+bound the two other coefficients by (ε + m)/s and (ε + m)/s² (`coeffs_le_of_values`). So if,
+for 0 < s with 2 s ≤ R, the means of A under the tilts s V and −s V are within ε of the mean of
+A, the covariance is at most (ε + 6 a (s/R)³)/s and the coefficient of the order 2 at most
+(ε + 6 a (s/R)³)/s²
 (`coeff_one_two_le_of_fading`; for the box means `boxProbExpect_tilt_eq`,
 `boxCoeff_one_two_le_of_fading`, `abs_boxCov_le_of_fading`). On a flat chain of M + 1 layers of
 any dimensions, take a density Q and its tilts by s V and −s V that are midpoint convex with
@@ -14756,8 +16130,9 @@ covariance is symmetric, `boxCov_comm`). A vector with every coordinate in the i
 the box (`mem_boxSet_of_forall`), and the box mean of a continuous function bounded by B on the
 box is bounded by B (`abs_boxProbExpect_le_of_abs_le`). So with |V| ≤ b on the box, the
 covariance of φ with V at most c₁ and with V² at most c₃, the bracket is at most c₃ + 2 b c₁
-(`abs_boxBracket_le_of_cov`). For continuous Q, φ and two changes t U₊, t U₋ of the potential
-with |φ| ≤ a and |U₊|, |U₋| ≤ b on the box, U₊ + U₋ = t U₂, 2 ≤ R and R t b ≤ 1/4: if the
+(`abs_boxBracket_le_of_cov`). On a box with lo < hi, for continuous Q, φ, U₊, U₋, U₂ and the two
+changes t U₊, t U₋ of the potential with t ≥ 0, |φ| ≤ a and |U₊|, |U₋| ≤ b on the box,
+U₊ + U₋ = t U₂, 2 ≤ R and R t b ≤ 1/4: if the
 covariance of φ with U₂ is at most c₂, with U₊ and with U₋ at most c₁, and with their squares
 at most c₃, the second difference of the box mean of φ is at most
 
@@ -14968,6 +16343,312 @@ plaquettes therefore hold for the set of all far plaquettes, and
 the ball: the response of the stiffness of a coarse link to a dial of the fine weight on the
 plaquettes beyond the third shell is bounded by one constant of the rung, however large the
 dialled region.
+
+**A frame that moves with the parameter.** The bounds above are taken in the chart of one
+background. There the change of the chart potential under a move of a coarse link has a
+linear part of the size of the sharpness, and the second variation of the mean of a local
+term of the third order comes out of the order one. In a chart whose background follows the
+minimiser of the fibre energy the potentials at the parameters −t, 0, t differ by terms of
+the second order in the chart coordinates, and a local term, read in that chart, changes with
+the parameter. For a continuous potential Q on a box lo < hi of any dimension, changes
+t U₊, t U₋ of the potential with t ≥ 0, U₊ + U₋ = t U₂, |U±| ≤ b, and functions φ + t δ₊,
+φ + t δ₋ with δ₊ + δ₋ = t φ₂, |φ| ≤ a, |δ±| ≤ a₁, all of them continuous:
+
+    |E_{Q − tU₊}[φ + tδ₊] + E_{Q − tU₋}[φ + tδ₋] − 2 E_Q[φ]|
+        ≤ t² (c₂ + c₃ + 2 b c₁ + m₂ + 2 c₄) + 12 a/R³ + 12 t a₁/R²
+
+for 2 ≤ R, R t b ≤ 1/4 (`boxProbExpect_second_difference_moving_le`), where c₂, c₁, c₃ bound
+the covariances of φ with U₂, with U± and with U±², c₄ bounds Cov(δ±, U±) and m₂ bounds
+E_Q[φ₂]. For 0 < t, 0 < b and t b ≤ 1/8 the right side is
+(c₂ + c₃ + 2 b c₁ + m₂ + 2 c₄) t² + (768 a b³ + 192 a₁ b²) t³
+(`boxProbExpect_second_difference_moving_cubic_le`), the form from which the subdivision of
+the step removes the term of the third order. The changes of the function enter through one
+mean and two covariances.
+
+**A first variation from second differences.** The chart potential of the block step is known
+through differences: its modulus of midpoint convexity, the Lipschitz constants of its terms.
+The cancellation of the linear part of its change in a moving frame is taken from bounds of
+second differences alone. Let E be a real vector space, S a set, q a form of the second degree
+(`IsQuadForm`: nonnegative, q(v/2) = q(v)/4 with `isQuadForm_half_pow`, the parallelogram law;
+`isQuadForm_add`, `isQuadForm_sum`, `isQuadForm_weightedSq` for Σₖ wₖ vₖ²) and f a real
+function with |f(u + v) + f(u − v) − 2 f(u)| ≤ q(v) whenever u ± v lie in S (`SecondDiffLe`;
+`secondDiffLe_add`, `secondDiffLe_sub`, `secondDiffLe_sum`). Then the mixed difference over a
+parallelogram with its corners in S is at most (q(u) + q(w))/2 (`abs_cross_le`), and for x
+and the points x + v/2ⁿ in S (`add_half_pow_smul_mem` in a convex set) the dyadic quotients
+2ⁿ (f(x + v/2ⁿ) − f(x)) (`dyadicQuot`, `dyadicQuot_zero`) move by at most q(v)/2ⁿ⁺² in one
+step (`abs_dyadicQuot_succ_sub_le`, with `two_pow_mul_div_four_pow` and
+`tendsto_const_mul_half_pow`), so they converge (`cauchySeq_dyadicQuot`,
+`tendsto_dyadicQuot`) to a limit `firstVar` f x v (`firstVar_eq_of_tendsto`) with
+
+    |f(x + v) − f(x) − firstVar f x v| ≤ q(v)/2
+
+(`abs_sub_firstVar_le`). The first variation is additive and odd in v and commutes with
+halving (`firstVar_add`, `firstVar_neg`, `firstVar_half`), and it is additive in f
+(`firstVar_add_fun`, `firstVar_sub_fun`, `firstVar_sum_fun`). At a point where f is least on S
+it is zero, and |f(x + v) − f(x)| ≤ q(v)/2 (`firstVar_eq_zero_of_isMinOn`,
+`abs_sub_le_of_isMinOn`). If f and g are both least at x and the second differences of f − g
+are at most q_T, then |(f − g)(x + v) − (f − g)(x)| ≤ q_T(v)/2 (`abs_sub_le_of_sub_isMinOn`):
+the difference of two potentials with the same point of minimum is of the second order about
+it, with the form of the difference itself. No derivative of f enters.
+
+**Second differences of the exponential and of plaquette words.** The chart field has the link
+matrices W_e exp(X_e) with X_e linear in the chart coordinates, so the second differences of a
+plaquette term in the chart coordinates are those of a word of exponentials. For matrices A, V
+with ‖A‖ ≤ a and ‖V‖ ≤ v, the even part past the order zero and the odd part of the n-th powers
+of A + V and A − V are at most those of the numbers a + v and a − v (`even_odd_pow_nonneg`,
+`frobNorm_pow_mul_le`, `frobNorm_even_odd_pow_le`); summing the series,
+
+    ‖exp(A + V) + exp(A − V) − 2 exp A‖ ≤ e^(a+v) + e^(a−v) − 2 e^a = 2 e^a (cosh v − 1),
+
+with no condition on A and V, and at most 2 e^a v² for v ≤ 1 (`frobNorm_exp_second_diff_le`,
+`frobNorm_exp_second_diff_le_sq`). A triple `UTriple` is three unitary matrices P, Z, M with
+‖P − Z‖, ‖M − Z‖ ≤ e and ‖P + M − 2Z‖ ≤ f (`utriple_first_nonneg`, `utriple_second_nonneg`,
+`utriple_mono`, `utriple_symm`, `utriple_const`, `utriple_of_pair`). A constant unitary factor
+and the conjugate transpose keep the two bounds (`utriple_const_mul`, `utriple_conjTranspose`),
+the product of two triples is a triple with e + e′ and f + f′ + 2 e e′ (`utriple_mul`), and
+exp(A + V), exp A, exp(A − V) is a triple with 2v and 3v² when 2a + v ≤ 1/2 (`utriple_exp`).
+Against every matrix C the first and the second difference of Re tr(C T) along a triple are at
+most ‖C‖ e and ‖C‖ f (`utriple_abs_re_trace_first_le`, `utriple_abs_re_trace_second_le`), and
+the same holds for Re tr(L C R) with a triple on each side (`abs_re_trace_sandwich_first_le`,
+`abs_re_trace_sandwich_second_le`). The plaquette word a₁ a₂ a₃* a₄* (`plaqWord`) of four
+triples is therefore a triple with e₁ + e₂ + e₃ + e₄ and f₁ + f₂ + f₃ + f₄ + 2 Σ eᵢ eⱼ, the
+sum over the six pairs (`utriple_plaqWord`, `abs_re_trace_plaqWord_second_le`); for four
+triples of exponentials the second bound is at most 15 (v₁² + v₂² + v₃² + v₄²)
+(`wordSecond_exp_le`). When the four links carry constant left factors Wᵢ and Wᵢ′, the
+difference of the two words is a sum of four terms, one for each link, with Wᵢ′ − Wᵢ in it
+(`plaqWord_sub_eq`, `re_trace_plaqWord_sub_eq`), and
+
+    |Δ²(Re tr word(W′X) − Re tr word(WX))| ≤ (Σᵢ ‖Wᵢ′ − Wᵢ‖) (f₁ + f₂ + f₃ + f₄ + 2 Σ eᵢ eⱼ)
+
+(`abs_re_trace_plaqWord_sub_second_le`; the first difference, with e₁ + e₂ + e₃ + e₄, is
+`abs_re_trace_plaqWord_sub_first_le`). The change of a plaquette term under a move of the
+background is of the first order in the move and of the second order in the chart coordinates.
+
+**Second differences of a plaquette term of the chart field.** The chart field of the block step
+has, on a link e, the matrix of the background times the exponential of the chart vector of the
+link (`blockFibreGroupField_link_matrix`). The chart vector of a link is additive and
+homogeneous in the chart vector of the lattice (`blockFibreEuclField_add`,
+`blockFibreEuclField_sub`, `blockFibreEuclField_smul`), and when every coordinate has a size of
+at most r its norm is at most √m r, m the dimension of the group
+(`norm_blockFibreEuclField_le`). The exponential chart at ξ + η, ξ, ξ − η is a triple of
+unitary matrices in the sense of the passage before, with the bounds 2‖η‖ and 3‖η‖², when
+2‖ξ‖ + ‖η‖ ≤ 1/2 (`expEucl_utriple`); for chart vectors u, v with coordinates of size at most r
+and √m r ≤ 1/16 this holds on every link with ‖η‖ = |v_e|, the norm of the chart vector of the
+link of v (`chartLink_utriple`). The plaquette function of the holonomy of a plaquette is the
+real trace of the plaquette word of its four link matrices
+(`matrixPlaq_plaquetteHolonomy4D_eq`), and the Frobenius norm of the unit matrix is √d
+(`frobNorm_one`). Write Q_p(v) for the sum of |v_e|² over the four links of p (`plaqLinkSq`)
+and D_p(V, V′) for the sum over the four links of p of ‖V′_e − V_e‖ (`plaqBgDist`). Then, at
+every background,
+
+    |Re tr U_p(u + v) + Re tr U_p(u − v) − 2 Re tr U_p(u)| ≤ 15 √d Q_p(v)
+
+(`plaquette_chart_second_diff_le`), and for two backgrounds V, V′ the change
+δ_p = Re tr U′_p − Re tr U_p satisfies
+
+    |δ_p(u + v) + δ_p(u − v) − 2 δ_p(u)| ≤ 15 D_p(V, V′) Q_p(v)
+
+(`plaquette_chart_change_second_diff_le`): of the first order in the move of the background
+and of the second order in the chart coordinates. Q_p is a form of the second degree
+(`isQuadForm_plaqLinkSq`; a nonnegative multiple of such a form and the square of the norm of
+an additive image are such forms, `isQuadForm_const_mul`, `isQuadForm_norm_sq_comp`), at most
+4 m r² on the box (`plaqLinkSq_le`), and two points u + v, u − v of the box of the radius r
+have u and v with coordinates of size at most r (`abs_le_of_add_sub_mem_boxSet`); so both
+bounds are bounds of second differences on the box in the sense of the first-variation passage
+(`secondDiffLe_plaquette_chart`, `secondDiffLe_plaquette_chart_change`), the hypothesis under
+which the change of the Wilson part of the chart potential between two backgrounds is of the
+second order about a common point of minimum.
+
+**Mixed differences and terms with no linear part.** Let f have second differences at most a
+form q of the second degree on a convex set S, in the sense of the first-variation passage.
+The mixed difference of f over the parallelogram at b with the sides u, w,
+
+    f(b + u + w) − f(b + u) − f(b + w) + f(b)
+
+(`mixedDiff`), is symmetric in its sides, zero when a side is zero, and adds up when a side is
+cut in two (`mixedDiff_comm`, `mixedDiff_zero_left`, `mixedDiff_add_left`). A form of the
+second degree is zero at zero, n² times itself on n times a vector, and itself over n² on a
+vector divided by n (`isQuadForm_zero`, `isQuadForm_nat_smul`, `isQuadForm_inv_nat_smul`).
+Cutting the first side into N parts multiplies a bound of the mixed difference by N
+(`abs_mixedDiff_nat_smul_le`); over a parallelogram cut into N times M cells the mixed
+difference is at most N M (q(u) + q(w))/2 for the sides N u, M w (`abs_mixedDiff_grid_le`),
+and so, for all naturals N, M > 0 and the four corners in S,
+
+    |mixed difference| ≤ ((M/N) q(u) + (N/M) q(w)) / 2
+
+(`abs_mixedDiff_ratio_le`). The polynomial q(w) r² − 2 |mixed difference| r + q(u) is
+therefore not negative at every rational r, hence at every real r, and its discriminant is not
+positive:
+
+    (mixed difference)² ≤ q(u) q(w)
+
+(`sq_mixedDiff_le`, `abs_mixedDiff_le_sqrt`). In the limit of the dyadic quotients the first
+variations of f at two points x, y of S in a direction w satisfy
+(δf(y; w) − δf(x; w))² ≤ q(y − x) q(w) (`sq_firstVar_sub_firstVar_le`). Write
+N_x f(y) = f(y) − f(x) − δf(x; y − x) for f less its value and its first variation at x
+(`noLinear`). Then |N_x f(y)| ≤ q(y − x)/2 (`abs_noLinear_le`), and for y, y′ in S with
+x + (y′ − y)/2 in S
+
+    |N_x f(y′) − N_x f(y)| ≤ √(q(y − x) q(y′ − y)) + q(y′ − y)/2
+
+(`abs_noLinear_sub_le`). The difference of two functions that are both least at x on S has
+the first variation zero at x (`firstVar_sub_eq_zero_of_isMinOn`), and for a finite family
+whose sum has the first variation zero at x the sum of the N_x f_i(y) is the increment of the
+sum from x to y (`sum_noLinear_eq`). In a chart that follows the minimiser of the fibre energy
+the change of the chart potential under a move of a coarse link is such a sum: the linear
+parts of the local changes cancel in the sum, and each local change with its linear part
+removed has a supremum and a Lipschitz bound of the second order on the box.
+
+**Second differences of the Wilson action of the chart field.** A bound of second differences
+by a form passes to a multiple c of the function with the factor |c|, to a smaller set and to
+the composition with an additive map, and a form of the second degree composed with a linear
+map is one (`secondDiffLe_const_mul`, `secondDiffLe_mono_set`, `secondDiffLe_comp_additive`,
+`isQuadForm_comp_linear`). The box of a radius r is convex, holds its centre and holds half
+the difference of two of its points (`convex_boxSet`, `zero_mem_boxSet`,
+`zero_add_half_sub_mem_boxSet`); so on the box a function f with second differences at most a
+form q, less its value and its first variation at the centre, is at most q(y)/2 and changes
+between two points y, y′ of the box by at most √(q(y) q(y′ − y)) + q(y′ − y)/2
+(`abs_noLinear_zero_le_on_box`, `abs_noLinear_zero_sub_le_on_box`). For a weight c on the
+plaquettes write w_c(e) for the sum of c_p over the plaquettes through the link e, a plaquette
+counted once for each of its corners at e (`plaqLinkWeight`). A sum over the plaquettes of c_p
+times a sum over the four links of p is the sum over the links of w_c(e) times the term of e
+(`sum_plaq_weight_four_links`); the weight one gives w = 6, a weight that is not negative
+gives one that is not negative, and a weight of at most M gives at most 6M
+(`plaqLinkWeight_one`, `plaqLinkWeight_nonneg`, `plaqLinkWeight_le`). With Q_p(v) the sum of
+|v_e|² over the four links of p, as in the passage before (`plaqLinkSq_eq_sum`),
+
+    Σ_p c_p Q_p(v) = Σ_e w_c(e) |v_e|²,        Σ_p Q_p(v) = 6 Σ_e |v_e|²
+
+(`sum_weight_plaqLinkSq`, `sum_plaqLinkSq`), the distance D_p(V, V′) of two backgrounds on a
+plaquette is not negative (`plaqBgDist_nonneg`), and a nonnegative multiple of a sum of
+nonnegative multiples of the Q_p is a form of the second degree
+(`isQuadForm_weighted_plaqLinkSq`). On the box of the radius r with √m r ≤ 1/16 the Wilson
+action β Σ_p Re tr U_p of the chart field has second differences at most
+
+    |β| Σ_p 15 √d Q_p(v)
+
+(`secondDiffLe_wilsonAction_chart`), and its change between two backgrounds V, V′ has second
+differences at most
+
+    |β| Σ_p 15 D_p(V, V′) Q_p(v)
+
+(`secondDiffLe_wilsonAction_chart_change`). The change of one plaquette term, less its linear
+part at the centre of the chart, is at most 15 D_p Q_p(y)/2 and changes between two points of
+the box by at most √(15 D_p Q_p(y) · 15 D_p Q_p(y′ − y)) + 15 D_p Q_p(y′ − y)/2
+(`plaquetteChange_noLinear_abs_le`, `plaquetteChange_noLinear_sub_abs_le`). The chart of a
+region is additive and carries the box into the box (`embedRegChartVec_sub`,
+`embedRegChartVec_mem_boxSet`), so Q_p on the chart of a region is a form of the second degree
+(`isQuadForm_plaqLinkSq_regChart`) and the three bounds hold on the box of the chart of a
+region (`secondDiffLe_plaquette_regChart_change`, `secondDiffLe_wilsonAction_regChart`,
+`secondDiffLe_wilsonAction_regChart_change`). The form of the change is a sum over the links
+whose weight at a link reads the distances of the two backgrounds on the plaquettes through
+that link alone.
+
+**Jets of finite differences and their products.** The estimates in a frame that moves with
+the background ask differences in several variables at once, and they are read off one
+construction on a ring with no commutativity. A multiplier bound μ and a norm ν on a ring
+(`NormPair`) are two functions that are not negative with μ(1) ≤ 1, μ(ab) ≤ μ(a) μ(b), ν
+subadditive, even and zero at zero, and ν(ab) at most μ(a) ν(b), ν(a) μ(b) and ν(a) ν(b); then
+ν(a − b) ≤ ν(a) + ν(b), μ of a product of a list is at most the product of the values of μ,
+and ν of a sum of three or four terms is at most the sum (`normPair_nu_sub`,
+`normPair_mu_list_prod_le`, `nu_add3_le`, `nu_add4_le`). For a family F on two nodes the jet
+at s ≥ 0 is the larger value of g plus s ν(F₁ − F₀) (`top2`, `jet2Val`, with `le_top2_zero`,
+`le_top2_one`, `top2_nonneg`, `jet2Val_le_of_bounds`); the jet of a pointwise product is at
+most the product of the jets (`jet2Val_mul_le`), so the jets are a multiplier bound and a norm
+on the ring of the families (`jet2`), and s ν(F₁ − F₀) is at most the jet (`jet2_first_le`).
+On three nodes (`top3`, `first3`, `second3`, `jet3Val`, with `le_top3_zero`, `le_top3_one`,
+`le_top3_two`, `top3_nonneg`, `first3_nonneg`, `jet3Val_le_of_bounds`) the jet is
+
+    max g(F_i) + t max(ν(F₁ − F₀), ν(F₂ − F₁)) + t² ν(F₂ + F₀ − 2F₁)/2,
+
+and from the differences of a product with shifted nodes,
+
+    (FG)₂ + (FG)₀ − 2(FG)₁ = F₀ (G₂ + G₀ − 2G₁) + 2 (F₁ − F₀)(G₂ − G₁) + (F₂ + F₀ − 2F₁) G₂,
+
+the three parts of the jet of a product are bounded by those of the factors (`top3_mul_le`,
+`first3_mul_le`, `second3_mul_le`) and the jet of a product is at most the product of the
+jets for every t ≥ 0 (`jet3Val_mul_le`): the jets are again a multiplier bound and a norm
+(`jet3`), and the first and the second difference are read off the jet (`jet3_parts_le`). On
+four nodes (`top4`, `first4`, `second4`, `third4`, `jet4Val`, with `le_top4_zero`,
+`le_top4_one`, `le_top4_two`, `le_top4_three`, `top4_nonneg`, `le_first4_zero`,
+`le_first4_one`, `le_first4_two`, `first4_nonneg`, `second4_nonneg`, `jet4Val_le_of_bounds`)
+the jet has the further term t³ ν(F₃ − 3F₂ + 3F₁ − F₀)/6, the third difference of a product
+is F₀ D³G + 3 (F₁ − F₀) D²G′ + 3 D²F (G₃ − G₂) + D³F G₃ with D²G′ at the nodes 1, 2, 3
+(`top4_mul_le`, `first4_mul_le`, `second4_mul_le`, `third4_mul_le`), and the jet is
+submultiplicative (`jet4Val_mul_le`, `jet4`, `jet4_third_le`). Since the families are again a
+ring with a multiplier bound and a norm, the construction applies to itself: a family in
+several variables is a family of families, and a mixed difference of a product is read off a
+product of numbers. With μ = 1 on the unitary matrices and ν the Frobenius norm, a link of
+the chart field has the jet 1 + t e + t² f/2 and a word is a product of links.
+
+**The multiplier bound on the matrices and the jets of a link.** The jet of a constant family
+is the value of the function (`jet2Val_const`, `jet3Val_const`, `jet4Val_const`, `jet3_const`,
+`jet4_const`), and a family of families that is constant in the inner variable has the jet of
+its values (`jet2_mu_lift`, `jet3_mu_lift`). A family of the product type W(b) X(k), with W on
+two or three outer nodes and X an inner family, is the product of a family that is constant in
+the inner variable and one that is constant in the outer variable, so its nested jet is at
+most the jet of W times the bound of X; the same holds for X(k) W(b) (`jet2_mu_prodType_le`,
+`jet2_mu_prodType_rev_le`, `jet3_mu_prodType_le`, `jet3_mu_prodType_rev_le`). The mixed
+differences are read off the nested jet: s t²/2 times the norm of the second difference in
+the inner variable of the first difference in the outer one, s² t²/4 times that of the second
+of the second, and s t³/6 times that of the third of the first are at most the nested jet
+(`jet2_jet3_read`, `jet3_jet3_read`, `jet2_jet4_read`). On the complex d × d matrices let
+μ(A) = 1 when A is unitary and max(1, ‖A‖) otherwise (`unitaryMu`, `unitaryMu_of_mem`,
+`unitaryMu_of_not_mem`, `one_le_unitaryMu`). By the invariance of the Frobenius norm under a
+unitary factor and its submultiplicativity,
+
+    ‖AB‖ ≤ μ(A) ‖B‖,    ‖AB‖ ≤ ‖A‖ μ(B),    μ(AB) ≤ μ(A) μ(B)
+
+(`frobNorm_mul_le_unitaryMu_mul`, `frobNorm_mul_le_mul_unitaryMu`, `unitaryMu_mul_le`), so μ
+and the Frobenius norm are a multiplier bound and a norm (`matNormPair`). A triple of unitary
+matrices with the bounds e, f has the jet at most 1 + t e + t² f/2 and a pair at the distance
+δ the jet at most 1 + s δ, also for the conjugate transposes (`jet3_mu_le_of_utriple`,
+`jet2_mu_le_of_pair`, `jet2_mu_le_of_pair_conjTranspose`). A link of the chart field at the
+backgrounds b and the points k of the chart is W(b) F(k); its nested jet, and that of its
+conjugate transpose, is at most
+
+    (1 + s δ)(1 + t e + t² f/2)   at two backgrounds,
+    (1 + s e₀ + s² f₀/2)(1 + t e + t² f/2)   at three backgrounds
+
+(`link_jet2_jet3_le`, `link_conjTranspose_jet2_jet3_le`, `link_jet3_jet3_le`,
+`link_conjTranspose_jet3_jet3_le`). A word is a product of links and of conjugate transposes
+of links, so its differences of the orders (1, 2) and (2, 2) in (background, chart) are read
+off the product of these numbers over its links.
+
+**A plaquette term at three backgrounds.** For the second difference at a base point with the
+step τ the frame of three backgrounds asks the second difference over the three backgrounds
+of each local term, and its second differences in the chart coordinates. For a family R on
+three times three nodes write D²²R for its second difference in both variables (`mixed22`).
+The multiplier bound of a product of four members is at most the product of bounds of the four
+(`normPair_mu_mul4_le`), a product of two jets is at most the exponential of the sum of their
+parts (`jetProd_le_exp`), and a bound at every pair of larger numbers holds at the numbers
+(`le_of_forall_pos_le_mul_sq_mul_sq`). If the nested jet of R at the parameters 1/σ and 1/a
+is at most B, then ν(D²²R) ≤ 4 B σ² a² (`nu_mixed22_le_of_jet`), and the product of the
+numbers of four links with Σ ε_i ≤ σ, Σ φ_i ≤ σ², Σ e_i ≤ 2a, Σ f_i ≤ 3a² is at most e⁵ at
+those parameters (`four_jetProd_le_exp_five`). So for four background triples W_i with the
+bounds ε_i, φ_i and four chart triples F_i with the bounds e_i, f_i, the plaquette word of the
+links W_i(b) F_i(k) satisfies
+
+    ‖D²² word‖ ≤ 4 e⁵ σ² a²
+
+for positive σ, a and, by continuity, for σ, a ≥ 0 (`frobNorm_mixed22_plaqWord_le_of_pos`,
+`frobNorm_mixed22_plaqWord_le`), and its real trace is at most √d times that
+(`abs_re_trace_mixed22_plaqWord_le`). On the lattice, with the three points u − v, u, u + v of
+the chart (`chartNode`, `chartNode_zero`, `chartNode_one`, `chartNode_two`), three background
+fields V₀, V₁, V₂, the second difference of a plaquette term over the three backgrounds
+(`plaqThreeBg`: Re tr U_p at V₂ plus that at V₀ less twice that at V₁), the first-order
+distance of the backgrounds on a link (`bgFirst`: the larger of ‖V₂ − V₁‖ and ‖V₀ − V₁‖) and
+the second-order distance (`bgSecond`: ‖V₂ + V₀ − 2V₁‖), the three backgrounds on a link are a
+triple of unitary matrices with these two bounds (`bg_utriple`). If the sum of the first-order
+distances over the four links of p is at most σ and that of the second-order distances at
+most σ², then for u + v, u − v in the box
+
+    |Δ²_v (second difference over the three backgrounds of Re tr U_p)| ≤ 16 e⁵ √d σ² Q_p(v)
+
+(`plaquette_chart_threeBg_second_diff_le`, `secondDiffLe_plaquette_chart_threeBg`). For
+backgrounds that move by τ with a second difference of the order τ², σ² is of the order τ²:
+the form of the second difference over the three backgrounds is of the order τ², term by
+term.
 
 ### 7.3 Hyperoctahedral isotropy, Brillouin dispersion, Weyl `7/11` contraction, and the test-free midpoint reduction
 
@@ -15521,6 +17202,15 @@ consistency (7.5).
 | `concentricBall_second_variation_along_oneParam_region_le` | `SecondVariationAlongAOneParameterSubgroupAtACoarseLinkOfASumOverARegion4D` |
 | `pickOf`, `pickOf_mem`, `sum_range_card_pickOf`, `card_filter_range_pickOf`, `concentricBall_second_variation_along_oneParam_family_le`, `flatSplitOutVec_apply_equiv`, `sum_sq_flatSplitOutVec_zero_sub`, `flatSplitOutVec_zero_mem_Icc`, `plaquette_outerBlock_chart_lipschitz`, `abs_repDim_sub_matrixPlaq_le`, `concentricBall_second_variation_of_plaquetteDeficits_le` | `SecondVariationAtACoarseLinkOfTheMeanOfThePlaquetteDeficitsOfARegion4D` |
 | `card_ball_siteInfDist_le`, `card_fineSites_blockDist_le`, `card_plaquettes_blockDist_le`, `corner_blockDist_near`, `farPlaquettes`, `mem_farPlaquettes`, `card_farPlaquettes_shell_le`, `concentricBall_second_variation_of_farPlaquettes_le` | `SecondVariationAtACoarseLinkOfTheDeficitsOfThePlaquettesFarFromTheLink4D` |
+| `boxProbExpect_second_difference_moving_le`, `boxProbExpect_second_difference_moving_cubic_le` | `SecondDifferenceOfABoxMeanInAFrameThatMovesWithTheParameter4D` |
+| `IsQuadForm`, `SecondDiffLe`, `isQuadForm_half_pow`, `two_pow_mul_div_four_pow`, `tendsto_const_mul_half_pow`, `add_half_pow_smul_mem`, `abs_cross_le`, `dyadicQuot`, `firstVar`, `dyadicQuot_zero`, `abs_dyadicQuot_succ_sub_le`, `cauchySeq_dyadicQuot`, `tendsto_dyadicQuot`, `abs_sub_firstVar_le`, `firstVar_eq_of_tendsto`, `firstVar_add`, `firstVar_neg`, `firstVar_half`, `firstVar_eq_zero_of_isMinOn`, `abs_sub_le_of_isMinOn`, `isQuadForm_add`, `isQuadForm_sum`, `isQuadForm_weightedSq`, `secondDiffLe_add`, `secondDiffLe_sub`, `secondDiffLe_sum`, `firstVar_add_fun`, `firstVar_sub_fun`, `firstVar_sum_fun`, `abs_sub_le_of_sub_isMinOn` | `FirstVariationOfAFunctionWithSecondDifferencesBoundedByAForm4D` |
+| `even_odd_pow_nonneg`, `frobNorm_pow_mul_le`, `frobNorm_even_odd_pow_le`, `frobNorm_exp_second_diff_le`, `frobNorm_exp_second_diff_le_sq`, `UTriple`, `utriple_first_nonneg`, `utriple_second_nonneg`, `utriple_mono`, `utriple_symm`, `utriple_const`, `utriple_of_pair`, `utriple_const_mul`, `utriple_mul`, `utriple_conjTranspose`, `utriple_exp`, `utriple_abs_re_trace_first_le`, `utriple_abs_re_trace_second_le`, `abs_re_trace_sandwich_first_le`, `abs_re_trace_sandwich_second_le`, `plaqWord`, `utriple_plaqWord`, `abs_re_trace_plaqWord_second_le`, `wordSecond_exp_le`, `plaqWord_sub_eq`, `re_trace_plaqWord_sub_eq`, `abs_re_trace_plaqWord_sub_first_le`, `abs_re_trace_plaqWord_sub_second_le` | `SecondDifferencesOfTheMatrixExponentialAndOfPlaquetteWords4D` |
+| `frobNorm_one`, `isQuadForm_const_mul`, `isQuadForm_norm_sq_comp`, `blockFibreEuclField_add`, `blockFibreEuclField_sub`, `blockFibreEuclField_smul`, `norm_blockFibreEuclField_le`, `expEucl_utriple`, `chartLink_utriple`, `blockFibreGroupField_link_matrix`, `matrixPlaq_plaquetteHolonomy4D_eq`, `plaqLinkSq`, `plaqBgDist`, `isQuadForm_plaqLinkSq`, `plaqLinkSq_le`, `plaquette_chart_second_diff_le`, `plaquette_chart_change_second_diff_le`, `abs_le_of_add_sub_mem_boxSet`, `secondDiffLe_plaquette_chart`, `secondDiffLe_plaquette_chart_change` | `SecondDifferencesOfAPlaquetteTermOfTheChartFieldAtOneAndAtTwoBackgrounds4D` |
+| `mixedDiff`, `mixedDiff_comm`, `mixedDiff_zero_left`, `mixedDiff_add_left`, `isQuadForm_zero`, `isQuadForm_nat_smul`, `isQuadForm_inv_nat_smul`, `abs_mixedDiff_nat_smul_le`, `abs_mixedDiff_grid_le`, `abs_mixedDiff_ratio_le`, `sq_mixedDiff_le`, `abs_mixedDiff_le_sqrt`, `sq_firstVar_sub_firstVar_le`, `noLinear`, `abs_noLinear_le`, `abs_noLinear_sub_le`, `firstVar_sub_eq_zero_of_isMinOn`, `sum_noLinear_eq` | `MixedDifferencesBoundedByTheGeometricMeanOfTheFormsAndTermsWithNoLinearPart4D` |
+| `secondDiffLe_const_mul`, `secondDiffLe_mono_set`, `secondDiffLe_comp_additive`, `isQuadForm_comp_linear`, `convex_boxSet`, `zero_mem_boxSet`, `zero_add_half_sub_mem_boxSet`, `abs_noLinear_zero_le_on_box`, `abs_noLinear_zero_sub_le_on_box`, `plaqLinkWeight`, `sum_plaq_weight_four_links`, `plaqLinkWeight_one`, `plaqLinkWeight_nonneg`, `plaqLinkWeight_le`, `plaqLinkSq_eq_sum`, `sum_weight_plaqLinkSq`, `sum_plaqLinkSq`, `plaqBgDist_nonneg`, `isQuadForm_weighted_plaqLinkSq`, `secondDiffLe_wilsonAction_chart`, `secondDiffLe_wilsonAction_chart_change`, `plaquetteChange_noLinear_abs_le`, `plaquetteChange_noLinear_sub_abs_le`, `embedRegChartVec_sub`, `embedRegChartVec_mem_boxSet`, `isQuadForm_plaqLinkSq_regChart`, `secondDiffLe_plaquette_regChart_change`, `secondDiffLe_wilsonAction_regChart`, `secondDiffLe_wilsonAction_regChart_change` | `SecondDifferencesOfTheWilsonActionOfTheChartFieldAtOneAndAtTwoBackgrounds4D` |
+| `NormPair`, `normPair_nu_sub`, `normPair_mu_list_prod_le`, `nu_add3_le`, `nu_add4_le`, `top2`, `jet2Val`, `le_top2_zero`, `le_top2_one`, `top2_nonneg`, `jet2Val_le_of_bounds`, `jet2Val_mul_le`, `jet2`, `jet2_first_le`, `top3`, `first3`, `second3`, `jet3Val`, `le_top3_zero`, `le_top3_one`, `le_top3_two`, `top3_nonneg`, `first3_nonneg`, `jet3Val_le_of_bounds`, `top3_mul_le`, `first3_mul_le`, `second3_mul_le`, `jet3Val_mul_le`, `jet3`, `jet3_parts_le`, `top4`, `first4`, `second4`, `third4`, `jet4Val`, `le_top4_zero`, `le_top4_one`, `le_top4_two`, `le_top4_three`, `top4_nonneg`, `le_first4_zero`, `le_first4_one`, `le_first4_two`, `first4_nonneg`, `second4_nonneg`, `jet4Val_le_of_bounds`, `top4_mul_le`, `first4_mul_le`, `second4_mul_le`, `third4_mul_le`, `jet4Val_mul_le`, `jet4`, `jet4_third_le` | `JetsOfFiniteDifferencesInARingWithAMultiplierBoundAndANormAndTheirProducts4D` |
+| `jet2Val_const`, `jet3Val_const`, `jet4Val_const`, `jet3_const`, `jet4_const`, `jet2_mu_lift`, `jet3_mu_lift`, `jet2_mu_prodType_le`, `jet2_mu_prodType_rev_le`, `jet3_mu_prodType_le`, `jet3_mu_prodType_rev_le`, `jet2_jet3_read`, `jet3_jet3_read`, `jet2_jet4_read`, `unitaryMu`, `unitaryMu_of_mem`, `unitaryMu_of_not_mem`, `one_le_unitaryMu`, `frobNorm_mul_le_unitaryMu_mul`, `frobNorm_mul_le_mul_unitaryMu`, `unitaryMu_mul_le`, `matNormPair`, `jet3_mu_le_of_utriple`, `jet2_mu_le_of_pair`, `jet2_mu_le_of_pair_conjTranspose`, `link_jet2_jet3_le`, `link_conjTranspose_jet2_jet3_le`, `link_jet3_jet3_le`, `link_conjTranspose_jet3_jet3_le` | `MultiplierBoundOneOnTheUnitaryMatricesAndJetsOfALinkAtSeveralBackgrounds4D` |
+| `mixed22`, `normPair_mu_mul4_le`, `jetProd_le_exp`, `le_of_forall_pos_le_mul_sq_mul_sq`, `nu_mixed22_le_of_jet`, `four_jetProd_le_exp_five`, `frobNorm_mixed22_plaqWord_le_of_pos`, `frobNorm_mixed22_plaqWord_le`, `abs_re_trace_mixed22_plaqWord_le`, `chartNode`, `chartNode_zero`, `chartNode_one`, `chartNode_two`, `plaqThreeBg`, `bgFirst`, `bgSecond`, `bg_utriple`, `plaquette_chart_threeBg_second_diff_le`, `secondDiffLe_plaquette_chart_threeBg` | `SecondDifferenceOverThreeBackgroundsOfAPlaquetteTermOfTheChartField4D` |
 | `greenLaplace4D_derivs_harmonic_and_gluonCurvCov`, `freeOrderedCurvSqTwoPoint_eq_twelve_div_pi4`, `plaqCubeCellField_rescaled_const_curv_o2_bound`, `cAFCube_first_principles_1loop_and_2loop_derivation`, `no_cellIdx_step_o2_approx_of_twoPointRadialAF`, `measurePreserving_cellReflectN`, `integral_cellIdx_mul_eq_midpoint_avg_and_o2_bound`, `o4HaarIsoSchwinger_symanzik_of_midpoint_kernel`, `gaussian_multidim_quadSum_centred_subexp_mgf_le`, `anharmonic_smallCube_quadSum_multipole_mgf_le`, `faithful_layer2A_of_collar_mgf_midpoint_symanzik_and_af`, `d_ne_four_green_not_harmonic_and_corner_shift_o1_foils` | `UVMultiscaleCollarAndSymanzikAF4D` |
 | `cAFCube`, `twoPointRadialAF`, `cAFCube_and_twoPointRadialAF_laws`, `twoPointRadialAF_window_lower_bound`, `shortDistanceAF_of_offDiag_lattice_siteCorr_radialAF`, `afAlignedRefBump4D`, `faithful_hv_floor_of_offDiag_hLat_af`, `hann_uv_of_subexp_mgf_and_largeField_event`, `faithful_hoffB_of_subexp_annulus_and_largeField`, `faithful_layer2A_bundle_of_three_uv_inputs`, `offDiag_delta_lt_r_coincidence_and_cAFCube_foils` | `UVShortDistanceAFAndAnnulus4D` |
 | `siteCorr_offGrid_and_latticeSchwinger_signedPerm4_eq`, `gridMidpointN_signedPerm4_equivariant_and_siteCorr_eq`, `signedPerm4_polynomial_selection_rules_deg3_and_deg4`, `midpoint_siteCorrSites_tendsto_implies_o4Haar_and_hrot` | `UVSignedPerm384AndLayer2ASynthesis4D` |

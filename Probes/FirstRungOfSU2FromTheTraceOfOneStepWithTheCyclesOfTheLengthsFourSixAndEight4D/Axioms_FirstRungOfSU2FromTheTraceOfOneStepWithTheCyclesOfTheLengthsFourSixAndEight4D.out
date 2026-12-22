@@ -1,0 +1,13 @@
+'Aperanton.FirstRungFromTheTraceEight4D.dOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FirstRungFromTheTraceEight4D.dOf_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FirstRungFromTheTraceEight4D.exists_link_of_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FirstRungFromTheTraceEight4D.sq_cov_eq_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FirstRungFromTheTraceEight4D.wint_sq_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FirstRungFromTheTraceEight4D.halfTotal_eq_qTot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FirstRungFromTheTraceEight4D.su2_first_rung_from_tenth_of_trace8' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRungFromTheTraceEight4D.su2_first_rung_from_tenth_of_trace8_number' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

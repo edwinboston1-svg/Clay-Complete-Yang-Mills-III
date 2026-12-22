@@ -1,0 +1,34 @@
+import Aperanton.EveryClosedTrailOfFourStepsOnTheTorusOfSideFourIsASquareOrALine4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.ClosedTrailsOfFourSteps4D.walkVal_append_lists
+#print axioms Aperanton.ClosedTrailsOfFourSteps4D.dirVal_not
+#print axioms Aperanton.ClosedTrailsOfFourSteps4D.walkVal_revWalk
+#print axioms Aperanton.ClosedTrailsOfFourSteps4D.charPlaq_walkVal_rotate
+#print axioms Aperanton.ClosedTrailsOfFourSteps4D.charPlaq_walkVal_revWalk
+#print axioms Aperanton.ClosedTrailsOfFourSteps4D.charPlaq_walkVal_of_mem_orbit
+#print axioms Aperanton.ClosedTrailsOfFourSteps4D.card_biUnion_orbit
+#print axioms Aperanton.ClosedTrailsOfFourSteps4D.mem_orbit_of_card_eq
+#print axioms Aperanton.ClosedTrailsOfFourSteps4D.pairwise_both
+#print axioms Aperanton.ClosedTrailsOfFourSteps4D.walkD_eq_of_linkSet_eq
+#print axioms Aperanton.ClosedTrailsOfFourSteps4D.closedNB_walkD
+#print axioms Aperanton.ClosedTrailsOfFourSteps4D.length_walkD_of_mem_descsP
+#print axioms Aperanton.ClosedTrailsOfFourSteps4D.length_walkD_of_mem_descsL
+#print axioms Aperanton.ClosedTrailsOfFourSteps4D.length_walkD_of_mem_descsH
+#print axioms Aperanton.ClosedTrailsOfFourSteps4D.card_toFinset_map_walkD
+#print axioms Aperanton.ClosedTrailsOfFourSteps4D.descs_nodup
+#print axioms Aperanton.ClosedTrailsOfFourSteps4D.descsP_nodup
+#print axioms Aperanton.ClosedTrailsOfFourSteps4D.descsL_nodup
+#print axioms Aperanton.ClosedTrailsOfFourSteps4D.descsH_nodup
+#print axioms Aperanton.ClosedTrailsOfFourSteps4D.descs4
+#print axioms Aperanton.ClosedTrailsOfFourSteps4D.mem_descs_of_mem_descs4
+#print axioms Aperanton.ClosedTrailsOfFourSteps4D.descs4_nodup
+#print axioms Aperanton.ClosedTrailsOfFourSteps4D.mem_orbit_four
+#print axioms Aperanton.ClosedTrailsOfFourSteps4D.mem_orbit_six
+#print axioms Aperanton.ClosedTrailsOfFourSteps4D.su2_closed_trail_four_sq_le
+#print axioms Aperanton.ClosedTrailsOfFourSteps4D.su2_orbit_member_sq_le
+#print axioms Aperanton.ClosedTrailsOfFourSteps4D.fr_length_of_mem_descsH
+#print axioms Aperanton.ClosedTrailsOfFourSteps4D.su2_closed_trail_six_sq_le
+#print axioms Aperanton.ClosedTrailsOfFourSteps4D.sum_map_of_two_three_four
+#print axioms Aperanton.ClosedTrailsOfFourSteps4D.sum_descsH_by_free

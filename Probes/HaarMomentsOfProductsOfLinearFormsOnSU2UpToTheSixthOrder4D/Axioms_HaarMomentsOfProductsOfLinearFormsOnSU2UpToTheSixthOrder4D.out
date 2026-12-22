@@ -1,0 +1,118 @@
+'Aperanton.HaarMomentsOfProductsOfLinearFormsOnSU2UpToTheSixthOrder4D.lin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HaarMomentsOfProductsOfLinearFormsOnSU2UpToTheSixthOrder4D.nrm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HaarMomentsOfProductsOfLinearFormsOnSU2UpToTheSixthOrder4D.gr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HaarMomentsOfProductsOfLinearFormsOnSU2UpToTheSixthOrder4D.col' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HaarMomentsOfProductsOfLinearFormsOnSU2UpToTheSixthOrder4D.lin_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HaarMomentsOfProductsOfLinearFormsOnSU2UpToTheSixthOrder4D.lin_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HaarMomentsOfProductsOfLinearFormsOnSU2UpToTheSixthOrder4D.lin_real_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HaarMomentsOfProductsOfLinearFormsOnSU2UpToTheSixthOrder4D.continuous_lin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HaarMomentsOfProductsOfLinearFormsOnSU2UpToTheSixthOrder4D.nrm_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HaarMomentsOfProductsOfLinearFormsOnSU2UpToTheSixthOrder4D.nrm_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HaarMomentsOfProductsOfLinearFormsOnSU2UpToTheSixthOrder4D.gr_add_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HaarMomentsOfProductsOfLinearFormsOnSU2UpToTheSixthOrder4D.gr_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HaarMomentsOfProductsOfLinearFormsOnSU2UpToTheSixthOrder4D.charPlaq_mul_eq_lin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HaarMomentsOfProductsOfLinearFormsOnSU2UpToTheSixthOrder4D.nrm_col' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HaarMomentsOfProductsOfLinearFormsOnSU2UpToTheSixthOrder4D.gr_col' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HaarMomentsOfProductsOfLinearFormsOnSU2UpToTheSixthOrder4D.ballot_two' does not depend on any axioms
+'Aperanton.HaarMomentsOfProductsOfLinearFormsOnSU2UpToTheSixthOrder4D.ballot_four' does not depend on any axioms
+'Aperanton.HaarMomentsOfProductsOfLinearFormsOnSU2UpToTheSixthOrder4D.ballot_six' does not depend on any axioms
+'Aperanton.HaarMomentsOfProductsOfLinearFormsOnSU2UpToTheSixthOrder4D.integral_charPlaq_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HaarMomentsOfProductsOfLinearFormsOnSU2UpToTheSixthOrder4D.integral_charPlaq_mul_right_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HaarMomentsOfProductsOfLinearFormsOnSU2UpToTheSixthOrder4D.integral_lin_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HaarMomentsOfProductsOfLinearFormsOnSU2UpToTheSixthOrder4D.continuous_polSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HaarMomentsOfProductsOfLinearFormsOnSU2UpToTheSixthOrder4D.integral_polSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HaarMomentsOfProductsOfLinearFormsOnSU2UpToTheSixthOrder4D.integral_lin_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HaarMomentsOfProductsOfLinearFormsOnSU2UpToTheSixthOrder4D.polList4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HaarMomentsOfProductsOfLinearFormsOnSU2UpToTheSixthOrder4D.polList4_pointwise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HaarMomentsOfProductsOfLinearFormsOnSU2UpToTheSixthOrder4D.polList4_norms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HaarMomentsOfProductsOfLinearFormsOnSU2UpToTheSixthOrder4D.integral_lin_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HaarMomentsOfProductsOfLinearFormsOnSU2UpToTheSixthOrder4D.polList6' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HaarMomentsOfProductsOfLinearFormsOnSU2UpToTheSixthOrder4D.polList6_pointwise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HaarMomentsOfProductsOfLinearFormsOnSU2UpToTheSixthOrder4D.polList6_norms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HaarMomentsOfProductsOfLinearFormsOnSU2UpToTheSixthOrder4D.integral_lin_six' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HaarMomentsOfProductsOfLinearFormsOnSU2UpToTheSixthOrder4D.negOne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HaarMomentsOfProductsOfLinearFormsOnSU2UpToTheSixthOrder4D.lin_mul_negOne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HaarMomentsOfProductsOfLinearFormsOnSU2UpToTheSixthOrder4D.integral_eq_zero_of_odd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HaarMomentsOfProductsOfLinearFormsOnSU2UpToTheSixthOrder4D.integral_lin_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HaarMomentsOfProductsOfLinearFormsOnSU2UpToTheSixthOrder4D.integral_lin_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HaarMomentsOfProductsOfLinearFormsOnSU2UpToTheSixthOrder4D.integral_lin_five' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HaarMomentsOfProductsOfLinearFormsOnSU2UpToTheSixthOrder4D.integral_charPlaq_mul_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HaarMomentsOfProductsOfLinearFormsOnSU2UpToTheSixthOrder4D.integral_charPlaq_mul_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HaarMomentsOfProductsOfLinearFormsOnSU2UpToTheSixthOrder4D.integral_charPlaq_mul_six' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

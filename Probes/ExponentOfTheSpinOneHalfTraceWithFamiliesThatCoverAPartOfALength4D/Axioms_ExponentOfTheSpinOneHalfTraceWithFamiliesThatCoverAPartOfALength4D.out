@@ -1,0 +1,34 @@
+'Aperanton.ExponentOfTheTraceWithPartialFamilies4D.mem_orbit_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentOfTheTraceWithPartialFamilies4D.length_of_mem_orbit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentOfTheTraceWithPartialFamilies4D.ne_nil_of_mem_orbit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentOfTheTraceWithPartialFamilies4D.isRotated_revWalk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentOfTheTraceWithPartialFamilies4D.mem_orbit_trans' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentOfTheTraceWithPartialFamilies4D.orbit_disjoint_of_linkSet_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentOfTheTraceWithPartialFamilies4D.orbit_disjoint_of_not_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentOfTheTraceWithPartialFamilies4D.sum_le_sum_partial_of_orbits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentOfTheTraceWithPartialFamilies4D.sum_rooted_le_sum_partial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentOfTheTraceWithPartialFamilies4D.xL_le_sum_partial_families' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentOfTheTraceWithPartialFamilies4D.halfLayer_le_partial_families' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

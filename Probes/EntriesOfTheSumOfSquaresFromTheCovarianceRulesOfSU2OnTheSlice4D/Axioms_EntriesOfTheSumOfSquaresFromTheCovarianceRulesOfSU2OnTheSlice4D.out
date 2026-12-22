@@ -1,0 +1,25 @@
+'Aperanton.GramEntriesFromTheRules4D.weight_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GramEntriesFromTheRules4D.sq_integral_mul_weight_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramEntriesFromTheRules4D.sq_cov_le_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GramEntriesFromTheRules4D.sq_cov_le_mul_of_sq_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GramEntriesFromTheRules4D.sq_le_of_abs_le_peel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GramEntriesFromTheRules4D.sq_le_of_abs_le_peel_of_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramEntriesFromTheRules4D.su2_sq_cov_walk_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GramEntriesFromTheRules4D.su2_sq_cov_square_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.GramEntriesFromTheRules4D.su2_sq_cov_square_one_link_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramEntriesFromTheRules4D.su2_sq_cov_square_two_links_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramEntriesFromTheRules4D.su2_integral_walk_sq_le_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GramEntriesFromTheRules4D.su2_integral_square_sq_le_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

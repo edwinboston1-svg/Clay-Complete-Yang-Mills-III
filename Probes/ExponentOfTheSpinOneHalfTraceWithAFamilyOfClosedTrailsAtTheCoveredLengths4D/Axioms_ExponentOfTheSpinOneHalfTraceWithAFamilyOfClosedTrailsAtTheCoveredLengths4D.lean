@@ -1,0 +1,10 @@
+import Aperanton.ExponentOfTheSpinOneHalfTraceWithAFamilyOfClosedTrailsAtTheCoveredLengths4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.ExponentOfTheTraceWithFamilies4D.mem_orbit_of_isRotated
+#print axioms Aperanton.ExponentOfTheTraceWithFamilies4D.mem_orbit_symm
+#print axioms Aperanton.ExponentOfTheTraceWithFamilies4D.sum_le_sum_family_of_orbits
+#print axioms Aperanton.ExponentOfTheTraceWithFamilies4D.sum_rooted_le_sum_family
+#print axioms Aperanton.ExponentOfTheTraceWithFamilies4D.xL_le_sum_families
+#print axioms Aperanton.ExponentOfTheTraceWithFamilies4D.halfLayer_le_families

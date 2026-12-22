@@ -1,0 +1,20 @@
+'Aperanton.PairCeilingsEight4D.m2W8' does not depend on any axioms
+'Aperanton.PairCeilingsEight4D.m2O' does not depend on any axioms
+'Aperanton.PairCeilingsEight4D.tN8' does not depend on any axioms
+'Aperanton.PairCeilingsEight4D.bOX' depends on axioms: [propext]
+'Aperanton.PairCeilingsEight4D.bXO' depends on axioms: [propext]
+'Aperanton.PairCeilingsEight4D.pairX' depends on axioms: [propext]
+'Aperanton.PairCeilingsEight4D.pairOO' does not depend on any axioms
+'Aperanton.PairCeilingsEight4D.m2W8_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PairCeilingsEight4D.tN8_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PairCeilingsEight4D.m2O_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PairCeilingsEight4D.entry_le_triv_gen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PairCeilingsEight4D.entry_le_walk_gen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PairCeilingsEight4D.entry_le_square_gen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PairCeilingsEight4D.entry_le_bOX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PairCeilingsEight4D.entry_le_bXO' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PairCeilingsEight4D.weight8_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PairCeilingsEight4D.pairX_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PairCeilingsEight4D.pairX_le'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PairCeilingsEight4D.pairOO_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

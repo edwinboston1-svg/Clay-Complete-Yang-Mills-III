@@ -1,0 +1,85 @@
+'Aperanton.SecondDifferencesOfTheMatrixExponentialAndOfPlaquetteWords4D.even_odd_pow_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOfTheMatrixExponentialAndOfPlaquetteWords4D.frobNorm_pow_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOfTheMatrixExponentialAndOfPlaquetteWords4D.frobNorm_even_odd_pow_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOfTheMatrixExponentialAndOfPlaquetteWords4D.frobNorm_exp_second_diff_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOfTheMatrixExponentialAndOfPlaquetteWords4D.frobNorm_exp_second_diff_le_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOfTheMatrixExponentialAndOfPlaquetteWords4D.UTriple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOfTheMatrixExponentialAndOfPlaquetteWords4D.utriple_first_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOfTheMatrixExponentialAndOfPlaquetteWords4D.utriple_second_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOfTheMatrixExponentialAndOfPlaquetteWords4D.utriple_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOfTheMatrixExponentialAndOfPlaquetteWords4D.utriple_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOfTheMatrixExponentialAndOfPlaquetteWords4D.utriple_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOfTheMatrixExponentialAndOfPlaquetteWords4D.utriple_of_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOfTheMatrixExponentialAndOfPlaquetteWords4D.utriple_const_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOfTheMatrixExponentialAndOfPlaquetteWords4D.utriple_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOfTheMatrixExponentialAndOfPlaquetteWords4D.utriple_conjTranspose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOfTheMatrixExponentialAndOfPlaquetteWords4D.utriple_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOfTheMatrixExponentialAndOfPlaquetteWords4D.utriple_abs_re_trace_first_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOfTheMatrixExponentialAndOfPlaquetteWords4D.utriple_abs_re_trace_second_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOfTheMatrixExponentialAndOfPlaquetteWords4D.abs_re_trace_sandwich_first_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOfTheMatrixExponentialAndOfPlaquetteWords4D.abs_re_trace_sandwich_second_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOfTheMatrixExponentialAndOfPlaquetteWords4D.plaqWord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOfTheMatrixExponentialAndOfPlaquetteWords4D.utriple_plaqWord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOfTheMatrixExponentialAndOfPlaquetteWords4D.abs_re_trace_plaqWord_second_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOfTheMatrixExponentialAndOfPlaquetteWords4D.wordSecond_exp_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOfTheMatrixExponentialAndOfPlaquetteWords4D.plaqWord_sub_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOfTheMatrixExponentialAndOfPlaquetteWords4D.re_trace_plaqWord_sub_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOfTheMatrixExponentialAndOfPlaquetteWords4D.abs_re_trace_plaqWord_sub_first_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOfTheMatrixExponentialAndOfPlaquetteWords4D.abs_re_trace_plaqWord_sub_second_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

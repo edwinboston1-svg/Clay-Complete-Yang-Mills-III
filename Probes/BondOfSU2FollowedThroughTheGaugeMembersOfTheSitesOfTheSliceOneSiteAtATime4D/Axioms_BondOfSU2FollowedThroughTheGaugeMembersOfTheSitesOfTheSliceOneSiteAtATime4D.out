@@ -1,0 +1,82 @@
+'Aperanton.BondThroughTheGaugeMembersOfTheSlice4D.far' depends on axioms: [propext, Quot.sound]
+'Aperanton.BondThroughTheGaugeMembersOfTheSlice4D.far_ne_of_two_le' depends on axioms: [propext, Quot.sound]
+'Aperanton.BondThroughTheGaugeMembersOfTheSlice4D.bondF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondThroughTheGaugeMembersOfTheSlice4D.linkF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondThroughTheGaugeMembersOfTheSlice4D.oth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondThroughTheGaugeMembersOfTheSlice4D.hol' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondThroughTheGaugeMembersOfTheSlice4D.atS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondThroughTheGaugeMembersOfTheSlice4D.oth_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondThroughTheGaugeMembersOfTheSlice4D.oth_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondThroughTheGaugeMembersOfTheSlice4D.hol_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondThroughTheGaugeMembersOfTheSlice4D.hol_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondThroughTheGaugeMembersOfTheSlice4D.oth_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondThroughTheGaugeMembersOfTheSlice4D.oth_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondThroughTheGaugeMembersOfTheSlice4D.atS_erase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondThroughTheGaugeMembersOfTheSlice4D.filter_not_erase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BondThroughTheGaugeMembersOfTheSlice4D.linkF_update_off' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BondThroughTheGaugeMembersOfTheSlice4D.linkF_update_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BondThroughTheGaugeMembersOfTheSlice4D.bondF_update_end' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BondThroughTheGaugeMembersOfTheSlice4D.bondF_update_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BondThroughTheGaugeMembersOfTheSlice4D.bondF_update_off' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BondThroughTheGaugeMembersOfTheSlice4D.bondF_update_start' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BondThroughTheGaugeMembersOfTheSlice4D.bondF_glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondThroughTheGaugeMembersOfTheSlice4D.prodLink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondThroughTheGaugeMembersOfTheSlice4D.continuous_bondF' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BondThroughTheGaugeMembersOfTheSlice4D.continuous_prodLink' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BondThroughTheGaugeMembersOfTheSlice4D.prodLink_update' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BondThroughTheGaugeMembersOfTheSlice4D.prod_two_t' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondThroughTheGaugeMembersOfTheSlice4D.integral_scaled_first' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BondThroughTheGaugeMembersOfTheSlice4D.integral_scaled_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BondThroughTheGaugeMembersOfTheSlice4D.integrable_of_continuous_site' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BondThroughTheGaugeMembersOfTheSlice4D.integral_site' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BondThroughTheGaugeMembersOfTheSlice4D.continuous_inner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BondThroughTheGaugeMembersOfTheSlice4D.inner_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondThroughTheGaugeMembersOfTheSlice4D.inner_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BondThroughTheGaugeMembersOfTheSlice4D.Pt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondThroughTheGaugeMembersOfTheSlice4D.Tt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondThroughTheGaugeMembersOfTheSlice4D.Pt_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondThroughTheGaugeMembersOfTheSlice4D.Pt_eq_Tt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondThroughTheGaugeMembersOfTheSlice4D.Tt_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondThroughTheGaugeMembersOfTheSlice4D.Tt_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondThroughTheGaugeMembersOfTheSlice4D.ends' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondThroughTheGaugeMembersOfTheSlice4D.card_atS_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BondThroughTheGaugeMembersOfTheSlice4D.ends_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondThroughTheGaugeMembersOfTheSlice4D.ends_init' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondThroughTheGaugeMembersOfTheSlice4D.Pt_Tt_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

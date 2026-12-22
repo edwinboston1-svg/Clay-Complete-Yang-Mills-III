@@ -1,0 +1,76 @@
+'Aperanton.DecayOfTheDisplacementOfAMinimiserFromTheJointModulusByWeightedTailSums4D.sum_Ico_eq_sum_range_ite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheDisplacementOfAMinimiserFromTheJointModulusByWeightedTailSums4D.sum_range_eq_sum_range_ite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheDisplacementOfAMinimiserFromTheJointModulusByWeightedTailSums4D.sum_mul_sum_ite_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheDisplacementOfAMinimiserFromTheJointModulusByWeightedTailSums4D.sum_mul_sum_ite_cross' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheDisplacementOfAMinimiserFromTheJointModulusByWeightedTailSums4D.sum_ite_between_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheDisplacementOfAMinimiserFromTheJointModulusByWeightedTailSums4D.weighted_sum_of_tail_system' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheDisplacementOfAMinimiserFromTheJointModulusByWeightedTailSums4D.weightStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheDisplacementOfAMinimiserFromTheJointModulusByWeightedTailSums4D.weightStep_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheDisplacementOfAMinimiserFromTheJointModulusByWeightedTailSums4D.sum_range_succ_weightStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheDisplacementOfAMinimiserFromTheJointModulusByWeightedTailSums4D.sum_ite_le_weightStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheDisplacementOfAMinimiserFromTheJointModulusByWeightedTailSums4D.sum_ite_between_weightStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheDisplacementOfAMinimiserFromTheJointModulusByWeightedTailSums4D.weighted_sq_le_of_tail_system' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheDisplacementOfAMinimiserFromTheJointModulusByWeightedTailSums4D.le_of_weighted_tail_system' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheDisplacementOfAMinimiserFromTheJointModulusByWeightedTailSums4D.geom_weight_sq_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheDisplacementOfAMinimiserFromTheJointModulusByWeightedTailSums4D.geom_weight_gap_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheDisplacementOfAMinimiserFromTheJointModulusByWeightedTailSums4D.setLayer_hybrid_insert_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheDisplacementOfAMinimiserFromTheJointModulusByWeightedTailSums4D.sum_eq_sum_layers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheDisplacementOfAMinimiserFromTheJointModulusByWeightedTailSums4D.layerDist_hybrid_right_of_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheDisplacementOfAMinimiserFromTheJointModulusByWeightedTailSums4D.sum_sq_hybrid_range_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheDisplacementOfAMinimiserFromTheJointModulusByWeightedTailSums4D.sum_sq_hybrid_Ico_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheDisplacementOfAMinimiserFromTheJointModulusByWeightedTailSums4D.abs_layerIncrement_sub_le_base' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheDisplacementOfAMinimiserFromTheJointModulusByWeightedTailSums4D.abs_tail_increment_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheDisplacementOfAMinimiserFromTheJointModulusByWeightedTailSums4D.abs_tail_force_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheDisplacementOfAMinimiserFromTheJointModulusByWeightedTailSums4D.tail_displacement_inequality' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheDisplacementOfAMinimiserFromTheJointModulusByWeightedTailSums4D.layer_displacement_weighted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

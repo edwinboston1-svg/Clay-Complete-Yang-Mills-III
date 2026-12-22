@@ -1,0 +1,31 @@
+import Aperanton.TraceOfOneStepOfTheLayerOfSU2SplitIntoTheSpinOneHalfPartAndThePartWithASpinFromOne4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.SplitOfTheTraceOfOneStep4D.rW
+#print axioms Aperanton.SplitOfTheTraceOfOneStep4D.tiltZ_ne_zero
+#print axioms Aperanton.SplitOfTheTraceOfOneStep4D.exp_eq_tiltZ_mul
+#print axioms Aperanton.SplitOfTheTraceOfOneStep4D.continuous_rW
+#print axioms Aperanton.SplitOfTheTraceOfOneStep4D.integral_chi
+#print axioms Aperanton.SplitOfTheTraceOfOneStep4D.integral_chi_sq
+#print axioms Aperanton.SplitOfTheTraceOfOneStep4D.integral_rW
+#print axioms Aperanton.SplitOfTheTraceOfOneStep4D.integral_rW_mul_chi
+#print axioms Aperanton.SplitOfTheTraceOfOneStep4D.hiLayer
+#print axioms Aperanton.SplitOfTheTraceOfOneStep4D.hiTerm
+#print axioms Aperanton.SplitOfTheTraceOfOneStep4D.tempW_diag
+#print axioms Aperanton.SplitOfTheTraceOfOneStep4D.continuous_linkF_site
+#print axioms Aperanton.SplitOfTheTraceOfOneStep4D.continuous_term_site
+#print axioms Aperanton.SplitOfTheTraceOfOneStep4D.continuous_fullProd_site
+#print axioms Aperanton.SplitOfTheTraceOfOneStep4D.continuous_halfProd_site
+#print axioms Aperanton.SplitOfTheTraceOfOneStep4D.continuous_fullProd_joint
+#print axioms Aperanton.SplitOfTheTraceOfOneStep4D.continuous_halfProd_joint
+#print axioms Aperanton.SplitOfTheTraceOfOneStep4D.integral_add_sub_site
+#print axioms Aperanton.SplitOfTheTraceOfOneStep4D.half_add_hi
+#print axioms Aperanton.SplitOfTheTraceOfOneStep4D.layerOf_diag_eq
+#print axioms Aperanton.SplitOfTheTraceOfOneStep4D.hiLayer_eq_sum
+#print axioms Aperanton.SplitOfTheTraceOfOneStep4D.continuous_halfLayer_slice
+#print axioms Aperanton.SplitOfTheTraceOfOneStep4D.continuous_hiLayer
+#print axioms Aperanton.SplitOfTheTraceOfOneStep4D.vacLevel_wilsonP_nonneg
+#print axioms Aperanton.SplitOfTheTraceOfOneStep4D.integral_spatW_mul_layerOf_diag
+#print axioms Aperanton.SplitOfTheTraceOfOneStep4D.trace_le_of_parts
+#print axioms Aperanton.SplitOfTheTraceOfOneStep4D.trace_side_four_window_le

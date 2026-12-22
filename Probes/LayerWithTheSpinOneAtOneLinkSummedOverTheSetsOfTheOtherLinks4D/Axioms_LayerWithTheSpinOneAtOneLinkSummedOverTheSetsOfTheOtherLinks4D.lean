@@ -1,0 +1,24 @@
+import Aperanton.LayerWithTheSpinOneAtOneLinkSummedOverTheSetsOfTheOtherLinks4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.SpinOneAtOneLinkOfTheLayer4D.thru
+#print axioms Aperanton.SpinOneAtOneLinkOfTheLayer4D.map_fst_thru
+#print axioms Aperanton.SpinOneAtOneLinkOfTheLayer4D.walkVal_thru
+#print axioms Aperanton.SpinOneAtOneLinkOfTheLayer4D.atS_subset
+#print axioms Aperanton.SpinOneAtOneLinkOfTheLayer4D.mem_atS_of_erase
+#print axioms Aperanton.SpinOneAtOneLinkOfTheLayer4D.atF_slice
+#print axioms Aperanton.SpinOneAtOneLinkOfTheLayer4D.othF_slice
+#print axioms Aperanton.SpinOneAtOneLinkOfTheLayer4D.holF_slice
+#print axioms Aperanton.SpinOneAtOneLinkOfTheLayer4D.T2F_slice
+#print axioms Aperanton.SpinOneAtOneLinkOfTheLayer4D.oneTerm
+#print axioms Aperanton.SpinOneAtOneLinkOfTheLayer4D.oneLayer
+#print axioms Aperanton.SpinOneAtOneLinkOfTheLayer4D.oneLayer_eq_sum
+#print axioms Aperanton.SpinOneAtOneLinkOfTheLayer4D.continuous_oneTerm
+#print axioms Aperanton.SpinOneAtOneLinkOfTheLayer4D.legs
+#print axioms Aperanton.SpinOneAtOneLinkOfTheLayer4D.continuous_legs
+#print axioms Aperanton.SpinOneAtOneLinkOfTheLayer4D.oneTerm_le
+#print axioms Aperanton.SpinOneAtOneLinkOfTheLayer4D.sum_powerset_four
+#print axioms Aperanton.SpinOneAtOneLinkOfTheLayer4D.wmean_four_sums
+#print axioms Aperanton.SpinOneAtOneLinkOfTheLayer4D.sum_oneTerm_le
+#print axioms Aperanton.SpinOneAtOneLinkOfTheLayer4D.wmean_oneLayer_le

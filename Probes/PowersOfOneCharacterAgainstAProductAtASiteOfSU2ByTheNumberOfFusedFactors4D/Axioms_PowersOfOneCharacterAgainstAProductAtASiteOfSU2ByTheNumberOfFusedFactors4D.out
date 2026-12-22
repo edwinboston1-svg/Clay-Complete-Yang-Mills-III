@@ -1,0 +1,45 @@
+'Aperanton.PowersOfOneCharacterAtASiteOfSU2.chi_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PowersOfOneCharacterAtASiteOfSU2.copyFun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PowersOfOneCharacterAtASiteOfSU2.copySet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PowersOfOneCharacterAtASiteOfSU2.card_copySet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PowersOfOneCharacterAtASiteOfSU2.prod_copySet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PowersOfOneCharacterAtASiteOfSU2.copySet_erase_inl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PowersOfOneCharacterAtASiteOfSU2.copySet_erase_inr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PowersOfOneCharacterAtASiteOfSU2.prod_copySet_erase_inl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PowersOfOneCharacterAtASiteOfSU2.integral_chi_pow_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PowersOfOneCharacterAtASiteOfSU2.wF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PowersOfOneCharacterAtASiteOfSU2.wF_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PowersOfOneCharacterAtASiteOfSU2.wF_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PowersOfOneCharacterAtASiteOfSU2.wF_succ_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PowersOfOneCharacterAtASiteOfSU2.wF_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PowersOfOneCharacterAtASiteOfSU2.wF_nonneg'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PowersOfOneCharacterAtASiteOfSU2.wF_anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PowersOfOneCharacterAtASiteOfSU2.wF_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PowersOfOneCharacterAtASiteOfSU2.fuse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PowersOfOneCharacterAtASiteOfSU2.rest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PowersOfOneCharacterAtASiteOfSU2.fuse_mul_erase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PowersOfOneCharacterAtASiteOfSU2.erase_sdiff_erase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PowersOfOneCharacterAtASiteOfSU2.sum_fuse_erase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PowersOfOneCharacterAtASiteOfSU2.integral_chi_pow_prod_aux' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PowersOfOneCharacterAtASiteOfSU2.integral_chi_pow_prod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PowersOfOneCharacterAtASiteOfSU2.rest_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PowersOfOneCharacterAtASiteOfSU2.wF_zero_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PowersOfOneCharacterAtASiteOfSU2.wF_one_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PowersOfOneCharacterAtASiteOfSU2.integral_chi_pow_mul_chi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

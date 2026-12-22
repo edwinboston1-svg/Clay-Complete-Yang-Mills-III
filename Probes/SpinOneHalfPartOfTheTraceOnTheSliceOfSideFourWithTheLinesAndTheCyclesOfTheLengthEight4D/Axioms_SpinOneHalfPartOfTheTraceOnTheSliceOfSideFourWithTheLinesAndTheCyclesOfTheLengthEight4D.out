@@ -1,0 +1,109 @@
+'Aperanton.SpinOneHalfTraceNumberWithTheLengthEight4D.momentCeiling_of_mem_orbit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfTraceNumberWithTheLengthEight4D.momentCeiling_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfTraceNumberWithTheLengthEight4D.momentCeiling_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfTraceNumberWithTheLengthEight4D.ceilK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SpinOneHalfTraceNumberWithTheLengthEight4D.ceilK_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfTraceNumberWithTheLengthEight4D.ceilK_of_ne_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfTraceNumberWithTheLengthEight4D.ceilK_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfTraceNumberWithTheLengthEight4D.fr_length_of_mem_descsP' depends on axioms: [propext, Quot.sound]
+'Aperanton.SpinOneHalfTraceNumberWithTheLengthEight4D.fr_length_of_mem_descsL' depends on axioms: [propext, Quot.sound]
+'Aperanton.SpinOneHalfTraceNumberWithTheLengthEight4D.mem8_of_mem_descs' depends on axioms: [propext]
+'Aperanton.SpinOneHalfTraceNumberWithTheLengthEight4D.mem8_of_mem_descsO' depends on axioms: [propext]
+'Aperanton.SpinOneHalfTraceNumberWithTheLengthEight4D.eq_of_walkD_eq8' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfTraceNumberWithTheLengthEight4D.ceilW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SpinOneHalfTraceNumberWithTheLengthEight4D.ceilW_walkD' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfTraceNumberWithTheLengthEight4D.sum_ceilW' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfTraceNumberWithTheLengthEight4D.card_toFinset_map' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfTraceNumberWithTheLengthEight4D.nodup_map_walkD_descs4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfTraceNumberWithTheLengthEight4D.nodup_map_walkD_descsO' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfTraceNumberWithTheLengthEight4D.length_descs4' depends on axioms: [propext]
+'Aperanton.SpinOneHalfTraceNumberWithTheLengthEight4D.sum_ceil_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfTraceNumberWithTheLengthEight4D.sum_ceil_six' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfTraceNumberWithTheLengthEight4D.sum_ceil_eight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfTraceNumberWithTheLengthEight4D.setS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SpinOneHalfTraceNumberWithTheLengthEight4D.setS_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfTraceNumberWithTheLengthEight4D.setS_six' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfTraceNumberWithTheLengthEight4D.setS_eight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfTraceNumberWithTheLengthEight4D.mem_setS' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfTraceNumberWithTheLengthEight4D.muG' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SpinOneHalfTraceNumberWithTheLengthEight4D.muG_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfTraceNumberWithTheLengthEight4D.expTerm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfTraceNumberWithTheLengthEight4D.expTerm_of_not_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfTraceNumberWithTheLengthEight4D.expTerm_of_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfTraceNumberWithTheLengthEight4D.expTerm_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfTraceNumberWithTheLengthEight4D.expTerm_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfTraceNumberWithTheLengthEight4D.expTerm_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfTraceNumberWithTheLengthEight4D.expTerm_six' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfTraceNumberWithTheLengthEight4D.expTerm_eight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfTraceNumberWithTheLengthEight4D.sum_low8' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfTraceNumberWithTheLengthEight4D.gen_eight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfTraceNumberWithTheLengthEight4D.exponent8_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfTraceNumberWithTheLengthEight4D.exp8_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneHalfTraceNumberWithTheLengthEight4D.halfLayer_side_four_window_le8' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

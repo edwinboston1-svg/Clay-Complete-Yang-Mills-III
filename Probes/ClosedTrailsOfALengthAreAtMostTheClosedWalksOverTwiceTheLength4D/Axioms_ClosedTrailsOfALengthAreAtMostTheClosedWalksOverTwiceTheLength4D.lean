@@ -1,0 +1,38 @@
+import Aperanton.ClosedTrailsOfALengthAreAtMostTheClosedWalksOverTwiceTheLength4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.ClosedTrailsOnTheSlice4D.revStep_revStep
+#print axioms Aperanton.ClosedTrailsOnTheSlice4D.revStep_fst
+#print axioms Aperanton.ClosedTrailsOnTheSlice4D.revStep_ne
+#print axioms Aperanton.ClosedTrailsOnTheSlice4D.revStep_injective
+#print axioms Aperanton.ClosedTrailsOnTheSlice4D.stepSrc_revStep
+#print axioms Aperanton.ClosedTrailsOnTheSlice4D.stepDst_revStep
+#print axioms Aperanton.ClosedTrailsOnTheSlice4D.follows_revStep
+#print axioms Aperanton.ClosedTrailsOnTheSlice4D.closes_iff_isChain
+#print axioms Aperanton.ClosedTrailsOnTheSlice4D.closedNB_cons_iff
+#print axioms Aperanton.ClosedTrailsOnTheSlice4D.closedNB_iff_chain
+#print axioms Aperanton.ClosedTrailsOnTheSlice4D.closedNB_rotate
+#print axioms Aperanton.ClosedTrailsOnTheSlice4D.revWalk
+#print axioms Aperanton.ClosedTrailsOnTheSlice4D.length_revWalk
+#print axioms Aperanton.ClosedTrailsOnTheSlice4D.revWalk_cons
+#print axioms Aperanton.ClosedTrailsOnTheSlice4D.closedNB_revWalk
+#print axioms Aperanton.ClosedTrailsOnTheSlice4D.closes_of_chained
+#print axioms Aperanton.ClosedTrailsOnTheSlice4D.closedNB_of_chained
+#print axioms Aperanton.ClosedTrailsOnTheSlice4D.linkSet
+#print axioms Aperanton.ClosedTrailsOnTheSlice4D.linkSet_rotate
+#print axioms Aperanton.ClosedTrailsOnTheSlice4D.linkSet_revWalk
+#print axioms Aperanton.ClosedTrailsOnTheSlice4D.nodup_revWalk
+#print axioms Aperanton.ClosedTrailsOnTheSlice4D.rotate_injOn
+#print axioms Aperanton.ClosedTrailsOnTheSlice4D.rotate_ne_rotate_revWalk
+#print axioms Aperanton.ClosedTrailsOnTheSlice4D.orbit
+#print axioms Aperanton.ClosedTrailsOnTheSlice4D.card_orbit
+#print axioms Aperanton.ClosedTrailsOnTheSlice4D.linkSet_of_mem_orbit
+#print axioms Aperanton.ClosedTrailsOnTheSlice4D.orbit_subset_closedWalks
+#print axioms Aperanton.ClosedTrailsOnTheSlice4D.two_mul_length_mul_card_le
+#print axioms Aperanton.ClosedTrailsOnTheSlice4D.two_mul_length_mul_card_trails_le
+#print axioms Aperanton.ClosedTrailsOnTheSlice4D.card_trails_le_div
+#print axioms Aperanton.ClosedTrailsOnTheSlice4D.card_trails_four_le_240
+#print axioms Aperanton.ClosedTrailsOnTheSlice4D.card_trails_six_le_2560
+#print axioms Aperanton.ClosedTrailsOnTheSlice4D.card_trails_eight_le_47640
+#print axioms Aperanton.ClosedTrailsOnTheSlice4D.card_trails_four_succ_le

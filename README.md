@@ -1,10 +1,10 @@
 # ClayMasterAssembly4D: the verification folder
 
 Main file: `Aperanton/ClayMasterAssembly4D.lean` (Lean 4.35.0, Mathlib at the revision pinned in
-`lake-manifest.json`). Library commit: `4fbeff93ce0fbea97c75f85c6a271578ec6e65d0`, 2026-12-22.
+`lake-manifest.json`). Library commit: `9e248e9e487238715fe50fa7579cd95650752333`, 2026-12-22.
 The main file is the library's file as of commit `8fe940b75e1997b5697f10452d5dea5f543e1365`.
 
-The [index](INDEX.md) links all 1,916 Lean modules. Its first table lists the 916 files
+The [index](INDEX.md) links all 1,995 Lean modules. Its first table lists the 995 files
 beyond the first 1,000 shown on GitHub.
 
 The [sparse Wilson comparison](Aperanton/SparseWilson4D.lean) accompanies Sections 6.2
@@ -18,15 +18,15 @@ below).
 
 ## 1. What is in the folder
 
-* `Aperanton/`: 1,916 library modules. 914 are the main module and every library module it
-  imports, down to Mathlib. 1002 more are the modules cited beside the main file that it does not
+* `Aperanton/`: 1,995 library modules. 914 are the main module and every library module it
+  imports, down to Mathlib. 1081 more are the modules cited beside the main file that it does not
   import, with their imports; among them are the roots entered after the main file (section 4)
   and every module of the library that the preprint names.
   `MODULES.tab.txt` lists every module with its root line in the library and its place.
 * `Aperanton.lean`: the root file. It imports the main module, then the cited modules.
 * `lakefile.toml`, `lean-toolchain`, `lake-manifest.json`: the package files of the library.
 * `Probes/`: for each module that has one, the axiom probe `Axioms_<Module>.lean` and its
-  record `Axioms_<Module>.out` (2,592 files).
+  record `Axioms_<Module>.out` (2,750 files).
 * `records/`: the records of the five entries of the main module (the root builds, the probe
   runs, the compiles of the text alone before the entries).
 * `timeline/`: the dated records of the two folders of the library at the commit above. For each
@@ -48,7 +48,7 @@ files of the library at the commit above. The module list follows both `import` 
 1. Install `elan` (the Lean toolchain manager). The file `lean-toolchain` selects Lean 4.35.0.
 2. In this folder: `lake exe cache get` (the compiled files of Mathlib at the pinned revision).
 3. `lake build Aperanton.ClayMasterAssembly4D` compiles the main module and the 913 library
-   modules it imports. `lake build` compiles all 1,916.
+   modules it imports. `lake build` compiles all 1,995.
 4. The axioms: `lake env lean Probes/ClayMasterAssembly4D/Axioms_ClayMasterAssembly4D.lean`.
    Compare the output with `Probes/ClayMasterAssembly4D/Axioms_ClayMasterAssembly4D.out`:
    58 statements; 57 depend on `propext`, `Classical.choice`, `Quot.sound` and one
@@ -89,16 +89,16 @@ includes the exit code on the last line.
 A build of this folder from an empty `.lake` directory was not run before the folder was
 written. The files are the library's, and every import of a file of the folder is a file of the
 folder or of a pinned dependency (Mathlib, Batteries). The library's own records are the build of
-record. At the commit above the record of the last entry (`timeline/build_set1222wb.verdict.txt`)
-reads: the module of root 2019 built with no error line, and the root file of the commit, 2,019
+record. At the commit above the record of the last entry (`timeline/build_set1222yo.verdict.txt`)
+reads: the module of root 2098 built with no error line, and the root file of the commit, 2,098
 lines, elaborated as a file of imports with no error line.
 
 ## 4. The roots entered after the main file
 
-The library's root file has 2,019 lines at the commit above; the main file is root 1264. The
-755 modules of the roots 1265 to 2019 are in this folder with their imports and their probes.
+The library's root file has 2,098 lines at the commit above; the main file is root 1264. The
+834 modules of the roots 1265 to 2098 are in this folder with their imports and their probes.
 Each probe record `Probes/<Module>/Axioms_<Module>.out` lists the axioms of every statement of
-its module; for the roots 1338 to 2019 (15,952 statements in 682 modules) every statement
+its module; for the roots 1338 to 2098 (18,243 statements in 761 modules) every statement
 depends on `propext`, `Classical.choice` and `Quot.sound` only.
 
 The roots entered on 2026-12-15:
@@ -756,6 +756,196 @@ interval of root 1973.
   `Λ = 6 sqrt d` for the sum of the deficits over all the fine plaquettes whose base site lies in
   a block at a distance between `4` and `M − 1` from `z₀`, a set that carries no hypothesis
   (`concentricBall_second_variation_of_farPlaquettes_le`).
+
+The roots entered after those, later on 2026-12-22 (2020 to 2098), from 06:05:49 to 17:12:19 at
+the offset −05:00 from UTC. Each module's header states its statements with every hypothesis they
+take, and the table below lists the modules. For each root, `timeline/ROOTS.tsv` gives the commit
+of the library that entered it and the time of that commit; the second list below gives that time
+and the subject of the module for each of these 79 roots. The first bullets cite statements of
+these roots on the first rung of SU(2), in the notation of the bullets on the roots 1978 to 2019:
+the slice is `fun _ : Fin 3 ↦ 2 * 2`, the weight of the slice is `spatW SU2Group (wilsonP χ β) V`,
+`q` is its integral over the slice, and the window is `32956/100000 ≤ β ≤ 32957/100000`.
+
+* 2059, 2077, the first rung from the trace of one step. If for every `β` of the window the
+  integral over the slice of the weight of the slice times the layer on the diagonal,
+  `layerOf SU2Group (fun _ ↦ 2 * 2) (wilsonP χ β) V V`, is at most `1354/1000` times `vacLevel`
+  times `halfTotal`, the first rung of SU(2) from the start `1/10` holds
+  (`su2_first_rung_from_tenth_of_trace8_number`).
+* 2075, the trace of one step in two parts. On every slice the layer on the diagonal is its vacuum
+  level times the sum of `halfLayer t V`, the part of the spins zero and one half with
+  `t = spinLevel 1 β`, and `hiLayer β V`, the part with a spin from one on a link
+  (`layerOf_diag_eq`); `hiLayer β V` is the sum over the sets `B` of links that are not empty of
+  the terms `hiTerm β V B` (`hiLayer_eq_sum`).
+* 2080, the part of the spins zero and one half. On the slice of side four at the window the
+  integral of `halfLayer (spinLevel 1 β) V` against the weight of the slice is at most
+  `131656/100000` times `q` (`halfLayer_side_four_window_le8`).
+* 2084, 2089, 2094, the part with a spin from one. If for every `β` of the window the integral of
+  `hiLayer β V` against the weight of the slice is at most `377/10000` times `q`, the first rung
+  holds (`su2_first_rung_from_tenth_of_hiLayer_number`); the same holds with `hiLayerJ β V`, the
+  part cut at the spin three, and `373/10000` (`su2_first_rung_from_tenth_of_hiLayerJ_number`). On
+  every slice and for every injective rank `ρ` of the links, the integral of `hiLayerJ β V`
+  against the weight is `cJ β 2` times the sum over the links `e` of the integrals of
+  `oneLayer (spinLevel 1 β) e (Finset.univ.erase e) V`, plus the sum over the links of the
+  integrals of `oneJ β e V`, plus the sum over the pairs `ρ e < ρ e'` of the integrals of
+  `pairJ ρ β e e' V` (`integral_hiLayerJ_split`).
+* 2070, 2076, 2079, 2081, 2083, 2097, the layer with the spin one at one link. `oneLayer t e T V`
+  is the integral over the gauge members of the sites of the square of the bond of the link `e`
+  less one, times the product over the links `f` of `T` of one plus `2 t` times the bond of `f`;
+  `oneLayerAll t e V` is `oneLayer` with `T` all the links but `e`. On every slice its integral
+  against the weight is at most `4/9 t⁴` times a sum of three products of two series over the
+  numbers of the walks with no backtracking through `e`, times a ceiling of the integral of the
+  part of the spins zero and one half (`sq_sub_one_two_ends_le`, `wmean_oneLayer_le_counts`). On
+  the slice of side four at the window, for every link `e`, the integral of
+  `oneLayerAll (spinLevel 1 β) e V` against the weight is at most `11211/10000000` times `q`
+  (`oneLayer_side_four_window_le`), and the integral of the sum over the 192 links `e` of
+  `3 * spinLevel 2 β * oneLayerAll (spinLevel 1 β) e V` is at most `1139/100000` times `q`
+  (`lead_side_four_window_le`).
+* The first rung at this commit. Every statement of the folder that concludes the first rung of
+  SU(2) takes a hypothesis. `su2_first_rung_from_tenth_of_hiLayerJ_number` takes the ceiling
+  `373/10000` of the integral of `hiLayerJ β V`; `integral_hiLayerJ_split` writes that integral as
+  three sums; `lead_side_four_window_le` bounds the first of the three, with
+  `oneLayerAll_eq_erase` and `cJ β 2 = 3 * spinLevel 2 β`. No statement of the folder bounds the
+  two other sums.
+
+The time of entry on 2026-12-22 (offset −05:00) and the subject of each root from 2020 to 2098:
+
+* 2020, 06:05:49: the second moment of a walk of SU(2) that may repeat the links off its free set.
+* 2021, 06:19:00: the second difference of a box mean in a frame that moves with the parameter.
+* 2022, 06:29:02: the first variation of a function with second differences bounded by a form.
+* 2023, 07:14:31: the Haar moments of products of linear forms on SU(2) up to the sixth order.
+* 2024, 07:19:32: the covariance of a product with a walk of SU(2) through free links on the
+  slice, and the lower end of the second moment of a walk.
+* 2025, 07:22:21: second differences of the matrix exponential and of plaquette words.
+* 2026, 07:26:14: the square mean of a kernel of positive type is at most the square of the mean
+  of its diagonal.
+* 2027, 07:29:46: the characters of the closed walks are eigenfunctions of the layer of SU(2).
+* 2028, 07:40:25: second differences of a plaquette term of the chart field at one and at two
+  backgrounds.
+* 2029, 07:50:26: closed walks with no backtracking on the torus of side four.
+* 2030, 07:57:57: the Haar integral of a product of characters on SU(2), with an open or a closed
+  bond, by its first factor.
+* 2031, 08:01:54: mixed differences bounded by the geometric mean of the forms, and terms with no
+  linear part.
+* 2032, 08:04:58: the characters of closed walks are orthonormal, and the layer less their terms
+  is of positive type.
+* 2033, 08:11:32: a bond of SU(2) followed through the gauge members of the sites of the slice,
+  one site at a time.
+* 2034, 08:19:42: closed trails of a length are at most the closed walks with no backtracking over
+  twice the length.
+* 2035, 08:25:45: second differences of the Wilson action of the chart field at one and at two
+  backgrounds.
+* 2036, 08:34:52: the spin one half part of the trace of one step of the layer of SU(2) under the
+  law of the slice.
+* 2037, 08:40:24: jets of finite differences in a ring with a multiplier bound and a norm, and
+  their products.
+* 2038, 08:49:40: entries of the sum of squares from the covariance rules of SU(2) on the slice.
+* 2039, 08:52:44: the multiplier bound one on the unitary matrices, and the jets of a link at
+  several backgrounds.
+* 2040, 08:57:12: the exponent of the spin one half part of the trace as a sum over rooted closed
+  trails, and its bound by the numbers of closed walks.
+* 2041, 09:02:48: the first rung of SU(2) at the bar 49/2000, by eight stages of the chain of root
+  1994.
+* 2042, 09:06:14: the second difference over three backgrounds of a plaquette term of the chart
+  field.
+* 2043, 09:09:36: walks from a site by a list of moves, and their codes on the torus of side four.
+* 2044, 09:33:43: the exponent of the spin one half part of the trace with a family of closed
+  trails at the covered lengths.
+* 2045, 09:38:00: the cycles of the lengths four and six on the torus of side four, as walks with
+  their free links.
+* 2046, 09:46:14: jets of the stapled path and its differences at one, two and three backgrounds.
+* 2047, 09:50:58: ceilings of the entries of the pairs of the cycles of the lengths four and six.
+* 2048, 09:58:27: the error of the share of a rung in a moving frame, from covariances on the box.
+* 2049, 10:07:25: the number of the exponent of the spin one half part of the trace on the slice
+  of side four, at the window of the first rung.
+* 2050, 10:11:28: every closed trail of four steps on the torus of side four is a square or a
+  line, every one of six steps is a cycle of the family, and the ceilings of their second moments.
+* 2051, 10:15:14: the error of the share with changes of mean zero, and covariances of sums of
+  local terms on a box.
+* 2052, 10:30:43: the spin one half part of the trace of one step on the slice of side four, at
+  the window of the first rung, is at most a number.
+* 2053, 10:54:52: the sum over the pairs of the cycles of the lengths four and six, by the
+  translations of the torus.
+* 2054, 11:02:20: the dial derivative of the free energy of a box, and its second difference over
+  three energies is affine in the dial.
+* 2055, 11:04:40: the floor of the weighted second moments of the cycles of the lengths four and
+  six.
+* 2056, 11:24:29: the Haar integral of a product of characters on SU(2) by its first factor, at
+  every number of factors.
+* 2057, 11:36:12: the share of a rung in the dial for three families of potentials on one box.
+* 2058, 11:47:51: a family of bonds of SU(2) followed through the gauge members of the sites of
+  the slice, at every number of ends at a site.
+* 2059, 11:51:30: the centred condition of the first rung from the trace of one step, the pairs
+  and the floor of an index set.
+* 2060, 11:53:41: the dilation of a box, and the law in the dial of the free energies with no
+  derivative.
+* 2061, 11:58:16: the cycles of the length eight on the torus of side four, as walks with their
+  free links.
+* 2062, 12:07:43: the ceilings of the entries of the pairs with a cycle of the length eight.
+* 2063, 12:38:58: powers of one character against a product at a site of SU(2), by the number of
+  fused factors.
+* 2064, 12:41:29: a chain of small dilations, and the law in the dial from the chart laws alone.
+* 2065, 13:18:22: the sum over the pairs of a cycle of the length eight and a cycle of the lengths
+  four and six.
+* 2066, 13:20:47: the law in the dial on the boxes of the fluctuations for three families of
+  potentials, with a majorant.
+* 2067, 13:33:54: the cycles of the lengths four, six and eight have different sets of links.
+* 2068, 13:51:16: the sum over the pairs of two cycles of the length eight, by the cycles through
+  a link.
+* 2069, 13:55:13: the dilation defect of a function analytic on a disc, by Cauchy estimates.
+* 2070, 14:03:50: the square of a bond of SU(2) less one in a family of bonds, with its two ends
+  integrated.
+* 2071, 14:08:27: the floor of the weighted second moments of the cycles of the lengths four, six
+  and eight.
+* 2072, 14:11:29: the exponent of the spin one half part of the trace with families that cover a
+  part of a length.
+* 2073, 14:14:43: the sum over the pairs of the cycles of the lengths four, six and eight.
+* 2074, 14:18:18: the dilation defect of an integrated potential is the fibre mean of the joint
+  defect.
+* 2075, 14:30:50: the trace of one step of the layer of SU(2), split into the spin one half part
+  and the part with a spin from one on a link.
+* 2076, 14:39:56: two bonds of SU(2) summed over the sets of links, against the weight of the
+  slice.
+* 2077, 14:44:11: the first rung of SU(2) from the start 1/10, from the trace of one step alone.
+* 2078, 14:45:42: the dilation defect of a differentiable term on a complex chart, and its change
+  along a line.
+* 2079, 14:48:21: the layer with the spin one at one link, summed over the sets of the other
+  links.
+* 2080, 14:50:39: the spin one half part of the trace of one step on the slice of side four, with
+  the lines and the cycles of the length eight.
+* 2081, 14:55:37: the weights of the closed walks of one bond and of two bonds, by the numbers of
+  the walks with no backtracking.
+* 2082, 14:59:04: the mean over the gauge members of a product of characters of every spin of
+  bonds of SU(2) is not negative.
+* 2083, 15:01:55: the layer with the spin one at one link, by the numbers of the walks through the
+  link.
+* 2084, 15:04:48: the first rung of SU(2) from the part of the trace of one step with a spin from
+  one on a link.
+* 2085, 15:07:34: the displacement of the minimiser of a layered energy under a change at one end.
+* 2086, 15:17:44: words of constant matrices and exponentials on a complex chart, and their
+  dilation defect.
+* 2087, 15:21:15: a character of SU(2) against polynomials of characters at a site, by the
+  derivatives of the polynomials.
+* 2088, 15:31:49: the second difference of three points of minimum of a layered energy, as a
+  system over the layers.
+* 2089, 15:34:20: the part of the trace of one step of SU(2) with a spin from one on a link, cut
+  at the spin three.
+* 2090, 15:45:52: a plaquette term of the chart field is the real part of the trace of a word of
+  four letters on the complexified chart, and its dilation defect.
+* 2091, 16:25:49: the displacement of a minimiser decays, from the joint modulus, by weighted tail
+  sums.
+* 2092, 16:29:03: a cold sequence from a step with violations of scaling of the power three halves
+  of the coupling.
+* 2093, 16:46:59: the derivatives of the characters of the spins of SU(2), and the cone of their
+  sums with coefficients that are not negative.
+* 2094, 16:50:17: the layer of SU(2) cut at the spin three, split by the first two links in a
+  rank.
+* 2095, 16:52:57: the second difference of three points of minimum decays, from the joint modulus.
+* 2096, 16:55:35: a cold sequence from any powers at finitely many rungs and losses of the power
+  three halves after them.
+* 2097, 17:05:13: the layer with the spin one at one link on the slice of side four, at the window
+  of the first rung, is at most a number.
+* 2098, 17:12:19: a flat chain of layers in the layer format, and the couplings of its
+  neighbouring layers.
 
 | root | module |
 |---|---|
@@ -1514,3 +1704,82 @@ interval of root 1973.
 | 2017 | `SecondMomentOfAFamilyOfWalksAndSquaresOfSU2OnTheSlice4D` |
 | 2018 | `CovarianceOfAProductWithASquareOfSU2PeeledOnTheSlice4D` |
 | 2019 | `SecondVariationAtACoarseLinkOfTheDeficitsOfThePlaquettesFarFromTheLink4D` |
+| 2020 | `SecondMomentOfAWalkOfSU2ThatMayRepeatTheLinksOffItsFreeSet4D` |
+| 2021 | `SecondDifferenceOfABoxMeanInAFrameThatMovesWithTheParameter4D` |
+| 2022 | `FirstVariationOfAFunctionWithSecondDifferencesBoundedByAForm4D` |
+| 2023 | `HaarMomentsOfProductsOfLinearFormsOnSU2UpToTheSixthOrder4D` |
+| 2024 | `CovarianceOfAProductWithAWalkOfSU2ThroughFreeLinksOnTheSlice4D` |
+| 2025 | `SecondDifferencesOfTheMatrixExponentialAndOfPlaquetteWords4D` |
+| 2026 | `SquareMeanOfAKernelOfPositiveTypeIsAtMostTheSquareOfTheMeanOfItsDiagonal4D` |
+| 2027 | `CharactersOfClosedWalksAreEigenfunctionsOfTheLayerOfSU2OnTheSlice4D` |
+| 2028 | `SecondDifferencesOfAPlaquetteTermOfTheChartFieldAtOneAndAtTwoBackgrounds4D` |
+| 2029 | `ClosedWalksWithNoBacktrackingOnTheTorusOfSideFour4D` |
+| 2030 | `HaarIntegralOfAProductOfCharactersOnSU2WithAnOpenOrAClosedBondByItsFirstFactor4D` |
+| 2031 | `MixedDifferencesBoundedByTheGeometricMeanOfTheFormsAndTermsWithNoLinearPart4D` |
+| 2032 | `CharactersOfClosedWalksAreOrthonormalAndTheLayerLessTheirTermsIsOfPositiveType4D` |
+| 2033 | `BondOfSU2FollowedThroughTheGaugeMembersOfTheSitesOfTheSliceOneSiteAtATime4D` |
+| 2034 | `ClosedTrailsOfALengthAreAtMostTheClosedWalksOverTwiceTheLength4D` |
+| 2035 | `SecondDifferencesOfTheWilsonActionOfTheChartFieldAtOneAndAtTwoBackgrounds4D` |
+| 2036 | `SpinOneHalfPartOfTheTraceOfOneStepOfTheLayerOfSU2UnderTheLawOfTheSlice4D` |
+| 2037 | `JetsOfFiniteDifferencesInARingWithAMultiplierBoundAndANormAndTheirProducts4D` |
+| 2038 | `EntriesOfTheSumOfSquaresFromTheCovarianceRulesOfSU2OnTheSlice4D` |
+| 2039 | `MultiplierBoundOneOnTheUnitaryMatricesAndJetsOfALinkAtSeveralBackgrounds4D` |
+| 2040 | `ExponentOfTheSpinOneHalfTraceAsASumOverRootedClosedTrailsAndTheNumbersOfClosedWalks4D` |
+| 2041 | `FirstRungOfSU2AtTheBarFortyNineTwoThousandthsByEightStagesOfTheChain4D` |
+| 2042 | `SecondDifferenceOverThreeBackgroundsOfAPlaquetteTermOfTheChartField4D` |
+| 2043 | `WalksFromASiteByMovesAndTheirCodesOnTheTorusOfSideFour4D` |
+| 2044 | `ExponentOfTheSpinOneHalfTraceWithAFamilyOfClosedTrailsAtTheCoveredLengths4D` |
+| 2045 | `CyclesOfTheLengthsFourAndSixOnTheTorusOfSideFourAsWalksWithTheirFreeLinks4D` |
+| 2046 | `JetsOfTheStapledPathAndItsDifferencesAtOneTwoAndThreeBackgrounds4D` |
+| 2047 | `CeilingsOfTheEntriesOfThePairsOfTheCyclesOfTheLengthsFourAndSix4D` |
+| 2048 | `ErrorOfTheShareOfARungInAMovingFrameFromCovariancesOnTheBox4D` |
+| 2049 | `NumberOfTheExponentOfTheSpinOneHalfTraceOnTheSliceOfSideFourAtTheWindowOfTheFirstRung4D` |
+| 2050 | `EveryClosedTrailOfFourStepsOnTheTorusOfSideFourIsASquareOrALine4D` |
+| 2051 | `ErrorOfTheShareWithChangesOfMeanZeroAndCovariancesOfSumsOfLocalTermsOnABox4D` |
+| 2052 | `SpinOneHalfPartOfTheTraceOfOneStepOnTheSliceOfSideFourAtTheWindowIsAtMostANumber4D` |
+| 2053 | `SumOverThePairsOfTheCyclesOfTheLengthsFourAndSixByTheTranslationsOfTheTorus4D` |
+| 2054 | `DialDerivativeOfTheBoxFreeEnergyAndItsSecondDifferenceOverThreeEnergies4D` |
+| 2055 | `FloorOfTheWeightedSecondMomentsOfTheCyclesOfTheLengthsFourAndSix4D` |
+| 2056 | `HaarIntegralOfAProductOfCharactersOnSU2ByItsFirstFactorAtEveryNumberOfFactors4D` |
+| 2057 | `ShareOfARungInTheDialForThreeFamiliesOfPotentialsOnOneBox4D` |
+| 2058 | `FamilyOfBondsOfSU2FollowedThroughTheGaugeMembersOfTheSitesOfTheSliceAtEveryNumberOfEnds4D` |
+| 2059 | `CentredConditionOfTheFirstRungFromTheTraceOfOneStepThePairsAndTheFloorOfAnIndexSet4D` |
+| 2060 | `DilationOfABoxAndTheLawInTheDialOfTheFreeEnergiesWithNoDerivative4D` |
+| 2061 | `CyclesOfTheLengthEightOnTheTorusOfSideFourAsWalksWithTheirFreeLinks4D` |
+| 2062 | `CeilingsOfTheEntriesOfThePairsWithACycleOfTheLengthEight4D` |
+| 2063 | `PowersOfOneCharacterAgainstAProductAtASiteOfSU2ByTheNumberOfFusedFactors4D` |
+| 2064 | `ChainOfSmallDilationsAndTheLawInTheDialFromTheChartLawsAlone4D` |
+| 2065 | `SumOverThePairsOfACycleOfTheLengthEightAndAMemberOfTheLengthsFourAndSix4D` |
+| 2066 | `LawInTheDialOnTheBoxesOfTheFluctuationsForThreeFamiliesWithAMajorant4D` |
+| 2067 | `CyclesOfTheLengthsFourSixAndEightHaveDifferentSetsOfLinks4D` |
+| 2068 | `SumOverThePairsOfTwoCyclesOfTheLengthEightByTheCyclesThroughALink4D` |
+| 2069 | `DilationDefectOfAFunctionAnalyticOnADiscByCauchyEstimates4D` |
+| 2070 | `SquareOfABondLessOneInAFamilyOfBondsOfSU2WithItsTwoEndsIntegrated4D` |
+| 2071 | `FloorOfTheWeightedSecondMomentsOfTheCyclesOfTheLengthsFourSixAndEight4D` |
+| 2072 | `ExponentOfTheSpinOneHalfTraceWithFamiliesThatCoverAPartOfALength4D` |
+| 2073 | `SumOverThePairsOfTheCyclesOfTheLengthsFourSixAndEight4D` |
+| 2074 | `DilationDefectOfAnIntegratedPotentialAsTheFibreMeanOfTheJointDefect4D` |
+| 2075 | `TraceOfOneStepOfTheLayerOfSU2SplitIntoTheSpinOneHalfPartAndThePartWithASpinFromOne4D` |
+| 2076 | `TwoBondsOfSU2SummedOverTheSetsOfLinksAgainstTheWeightOfTheSlice4D` |
+| 2077 | `FirstRungOfSU2FromTheTraceOfOneStepWithTheCyclesOfTheLengthsFourSixAndEight4D` |
+| 2078 | `DilationDefectOfADifferentiableTermOnAComplexChartAndItsChangeAlongALine4D` |
+| 2079 | `LayerWithTheSpinOneAtOneLinkSummedOverTheSetsOfTheOtherLinks4D` |
+| 2080 | `SpinOneHalfPartOfTheTraceOnTheSliceOfSideFourWithTheLinesAndTheCyclesOfTheLengthEight4D` |
+| 2081 | `WeightsOfTheClosedWalksOfOneAndOfTwoBondsByTheNumbersOfTheWalksWithNoBacktracking4D` |
+| 2082 | `MeanOverTheGaugeMembersOfAProductOfCharactersOfEverySpinOfBondsOfSU2IsNotNegative4D` |
+| 2083 | `LayerWithTheSpinOneAtOneLinkByTheNumbersOfTheWalksThroughTheLink4D` |
+| 2084 | `FirstRungOfSU2FromThePartOfTheTraceOfOneStepWithASpinFromOneOnALink4D` |
+| 2085 | `DisplacementOfTheMinimiserOfALayeredEnergyUnderAChangeAtOneEndDecays4D` |
+| 2086 | `WordsOfConstantMatricesAndExponentialsOnAComplexChartAndTheirDilationDefect4D` |
+| 2087 | `CharacterOfSU2AgainstPolynomialsOfCharactersAtASiteByTheDerivativesOfThePolynomials4D` |
+| 2088 | `SecondDifferenceOfThreePointsOfMinimumOfALayeredEnergyAsASystemOverTheLayers4D` |
+| 2089 | `PartOfTheTraceOfOneStepOfSU2WithASpinFromOneCutAtTheSpinThree4D` |
+| 2090 | `PlaquetteTermOfTheChartFieldAsTheTraceOfAWordOnTheComplexifiedChart4D` |
+| 2091 | `DecayOfTheDisplacementOfAMinimiserFromTheJointModulusByWeightedTailSums4D` |
+| 2092 | `ColdSequenceFromAStepWithViolationsOfScalingOfThePowerThreeHalvesOfTheCoupling4D` |
+| 2093 | `DerivativesOfTheSpinCharactersOfSU2AndTheConeOfTheirSumsWithCoefficientsNotNegative4D` |
+| 2094 | `LayerOfSU2CutAtTheSpinThreeSplitByTheFirstTwoLinksInARank4D` |
+| 2095 | `SecondDifferenceOfThreePointsOfMinimumDecaysFromTheJointModulusByTailSums4D` |
+| 2096 | `ColdSequenceFromAnyPowersAtFinitelyManyRungsAndLossesOfPowerThreeHalvesAfter4D` |
+| 2097 | `LayerWithTheSpinOneAtOneLinkOnTheSliceOfSideFourAtTheWindowIsAtMostANumber4D` |
+| 2098 | `FlatChainOfLayersInTheLayerFormatAndTheCouplingsOfItsNeighbouringLayers4D` |

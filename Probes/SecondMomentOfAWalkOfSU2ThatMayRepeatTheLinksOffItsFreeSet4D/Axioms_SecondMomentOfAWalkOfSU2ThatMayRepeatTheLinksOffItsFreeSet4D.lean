@@ -1,0 +1,12 @@
+import Aperanton.SecondMomentOfAWalkOfSU2ThatMayRepeatTheLinksOffItsFreeSet4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.WalksThatRepeatLinks4D.length_filter_eq_card
+#print axioms Aperanton.WalksThatRepeatLinks4D.su2_norm_integral_spin_walkMat_le_rep
+#print axioms Aperanton.WalksThatRepeatLinks4D.su2_abs_integral_spinChar_walk_le_rep
+#print axioms Aperanton.WalksThatRepeatLinks4D.su2_integral_walk_sq_le_rep
+#print axioms Aperanton.WalksThatRepeatLinks4D.su2_integral_walk_sq_le_window_rep
+#print axioms Aperanton.WalksThatRepeatLinks4D.su2_integral_trace_sq_le_window_rep
+#print axioms Aperanton.WalksThatRepeatLinks4D.su2_walk_sq_bound_rep
+#print axioms Aperanton.WalksThatRepeatLinks4D.su2_integral_family_sq_le_window_rep

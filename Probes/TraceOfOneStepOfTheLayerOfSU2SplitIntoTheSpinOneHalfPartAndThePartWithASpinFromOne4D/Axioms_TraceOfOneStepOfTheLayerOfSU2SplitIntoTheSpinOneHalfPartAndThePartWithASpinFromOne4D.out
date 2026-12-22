@@ -1,0 +1,44 @@
+'Aperanton.SplitOfTheTraceOfOneStep4D.rW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SplitOfTheTraceOfOneStep4D.tiltZ_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SplitOfTheTraceOfOneStep4D.exp_eq_tiltZ_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SplitOfTheTraceOfOneStep4D.continuous_rW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SplitOfTheTraceOfOneStep4D.integral_chi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SplitOfTheTraceOfOneStep4D.integral_chi_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SplitOfTheTraceOfOneStep4D.integral_rW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SplitOfTheTraceOfOneStep4D.integral_rW_mul_chi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SplitOfTheTraceOfOneStep4D.hiLayer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SplitOfTheTraceOfOneStep4D.hiTerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SplitOfTheTraceOfOneStep4D.tempW_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SplitOfTheTraceOfOneStep4D.continuous_linkF_site' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SplitOfTheTraceOfOneStep4D.continuous_term_site' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SplitOfTheTraceOfOneStep4D.continuous_fullProd_site' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SplitOfTheTraceOfOneStep4D.continuous_halfProd_site' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SplitOfTheTraceOfOneStep4D.continuous_fullProd_joint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SplitOfTheTraceOfOneStep4D.continuous_halfProd_joint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SplitOfTheTraceOfOneStep4D.integral_add_sub_site' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SplitOfTheTraceOfOneStep4D.half_add_hi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SplitOfTheTraceOfOneStep4D.layerOf_diag_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SplitOfTheTraceOfOneStep4D.hiLayer_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SplitOfTheTraceOfOneStep4D.continuous_halfLayer_slice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SplitOfTheTraceOfOneStep4D.continuous_hiLayer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SplitOfTheTraceOfOneStep4D.vacLevel_wilsonP_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SplitOfTheTraceOfOneStep4D.integral_spatW_mul_layerOf_diag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SplitOfTheTraceOfOneStep4D.trace_le_of_parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SplitOfTheTraceOfOneStep4D.trace_side_four_window_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

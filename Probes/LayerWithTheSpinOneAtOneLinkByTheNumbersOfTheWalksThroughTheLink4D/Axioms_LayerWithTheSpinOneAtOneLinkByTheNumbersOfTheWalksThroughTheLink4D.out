@@ -1,0 +1,53 @@
+'Aperanton.SpinOneAtOneLinkByTheWalksThroughTheLink4D.sum_sum_series' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneAtOneLinkByTheWalksThroughTheLink4D.sum_four_13_24' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneAtOneLinkByTheWalksThroughTheLink4D.sum_four_23_14' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneAtOneLinkByTheWalksThroughTheLink4D.sum_four_34_12' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneAtOneLinkByTheWalksThroughTheLink4D.sum_four_le_indep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneAtOneLinkByTheWalksThroughTheLink4D.countSeries2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneAtOneLinkByTheWalksThroughTheLink4D.countSeries2_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneAtOneLinkByTheWalksThroughTheLink4D.linkSeries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneAtOneLinkByTheWalksThroughTheLink4D.linkSeries_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneAtOneLinkByTheWalksThroughTheLink4D.sum_nbCount_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneAtOneLinkByTheWalksThroughTheLink4D.sum_two_ends_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneAtOneLinkByTheWalksThroughTheLink4D.nodup_three' depends on axioms: [propext]
+'Aperanton.SpinOneAtOneLinkByTheWalksThroughTheLink4D.notMem_map_fst_thru' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneAtOneLinkByTheWalksThroughTheLink4D.two_le_offLen_thru' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneAtOneLinkByTheWalksThroughTheLink4D.onceOff_thru' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneAtOneLinkByTheWalksThroughTheLink4D.L2_thru_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneAtOneLinkByTheWalksThroughTheLink4D.sum_L2_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneAtOneLinkByTheWalksThroughTheLink4D.wmean_oneLayer_le_counts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

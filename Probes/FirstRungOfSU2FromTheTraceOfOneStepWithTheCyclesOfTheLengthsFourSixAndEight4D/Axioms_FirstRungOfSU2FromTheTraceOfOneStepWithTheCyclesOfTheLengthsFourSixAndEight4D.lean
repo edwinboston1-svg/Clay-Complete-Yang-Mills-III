@@ -1,0 +1,12 @@
+import Aperanton.FirstRungOfSU2FromTheTraceOfOneStepWithTheCyclesOfTheLengthsFourSixAndEight4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.FirstRungFromTheTraceEight4D.dOf
+#print axioms Aperanton.FirstRungFromTheTraceEight4D.dOf_spec
+#print axioms Aperanton.FirstRungFromTheTraceEight4D.exists_link_of_ne
+#print axioms Aperanton.FirstRungFromTheTraceEight4D.sq_cov_eq_entry
+#print axioms Aperanton.FirstRungFromTheTraceEight4D.wint_sq_eq
+#print axioms Aperanton.FirstRungFromTheTraceEight4D.halfTotal_eq_qTot
+#print axioms Aperanton.FirstRungFromTheTraceEight4D.su2_first_rung_from_tenth_of_trace8
+#print axioms Aperanton.FirstRungFromTheTraceEight4D.su2_first_rung_from_tenth_of_trace8_number

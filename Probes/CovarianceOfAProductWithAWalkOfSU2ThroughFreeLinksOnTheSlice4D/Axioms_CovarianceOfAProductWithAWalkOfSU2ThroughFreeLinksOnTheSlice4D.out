@@ -1,0 +1,17 @@
+'Aperanton.CovarianceWithAWalk4D.abs_level_one_four_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CovarianceWithAWalk4D.su2_abs_integral_walk_le_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceWithAWalk4D.su2_abs_integral_trace_le_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceWithAWalk4D.su2_abs_cov_walk_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CovarianceWithAWalk4D.su2_abs_cov_trace_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CovarianceWithAWalk4D.su2_integral_walk_sq_ge_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CovarianceWithAWalk4D.su2_integral_walk_sq_ge_window_rep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceWithAWalk4D.su2_integral_trace_sq_ge_window_rep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

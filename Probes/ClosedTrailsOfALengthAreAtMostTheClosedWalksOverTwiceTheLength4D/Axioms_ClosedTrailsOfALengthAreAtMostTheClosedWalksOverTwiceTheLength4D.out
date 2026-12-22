@@ -1,0 +1,41 @@
+'Aperanton.ClosedTrailsOnTheSlice4D.revStep_revStep' does not depend on any axioms
+'Aperanton.ClosedTrailsOnTheSlice4D.revStep_fst' does not depend on any axioms
+'Aperanton.ClosedTrailsOnTheSlice4D.revStep_ne' depends on axioms: [propext]
+'Aperanton.ClosedTrailsOnTheSlice4D.revStep_injective' does not depend on any axioms
+'Aperanton.ClosedTrailsOnTheSlice4D.stepSrc_revStep' depends on axioms: [propext, Quot.sound]
+'Aperanton.ClosedTrailsOnTheSlice4D.stepDst_revStep' depends on axioms: [propext, Quot.sound]
+'Aperanton.ClosedTrailsOnTheSlice4D.follows_revStep' depends on axioms: [propext, Quot.sound]
+'Aperanton.ClosedTrailsOnTheSlice4D.closes_iff_isChain' depends on axioms: [propext, Quot.sound]
+'Aperanton.ClosedTrailsOnTheSlice4D.closedNB_cons_iff' depends on axioms: [propext, Quot.sound]
+'Aperanton.ClosedTrailsOnTheSlice4D.closedNB_iff_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosedTrailsOnTheSlice4D.closedNB_rotate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosedTrailsOnTheSlice4D.revWalk' does not depend on any axioms
+'Aperanton.ClosedTrailsOnTheSlice4D.length_revWalk' depends on axioms: [propext]
+'Aperanton.ClosedTrailsOnTheSlice4D.revWalk_cons' depends on axioms: [propext]
+'Aperanton.ClosedTrailsOnTheSlice4D.closedNB_revWalk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosedTrailsOnTheSlice4D.closes_of_chained' depends on axioms: [propext, Quot.sound]
+'Aperanton.ClosedTrailsOnTheSlice4D.closedNB_of_chained' depends on axioms: [propext, Quot.sound]
+'Aperanton.ClosedTrailsOnTheSlice4D.linkSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosedTrailsOnTheSlice4D.linkSet_rotate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosedTrailsOnTheSlice4D.linkSet_revWalk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosedTrailsOnTheSlice4D.nodup_revWalk' depends on axioms: [propext, Quot.sound]
+'Aperanton.ClosedTrailsOnTheSlice4D.rotate_injOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosedTrailsOnTheSlice4D.rotate_ne_rotate_revWalk' depends on axioms: [propext, Quot.sound]
+'Aperanton.ClosedTrailsOnTheSlice4D.orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosedTrailsOnTheSlice4D.card_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosedTrailsOnTheSlice4D.linkSet_of_mem_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosedTrailsOnTheSlice4D.orbit_subset_closedWalks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosedTrailsOnTheSlice4D.two_mul_length_mul_card_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClosedTrailsOnTheSlice4D.two_mul_length_mul_card_trails_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClosedTrailsOnTheSlice4D.card_trails_le_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosedTrailsOnTheSlice4D.card_trails_four_le_240' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosedTrailsOnTheSlice4D.card_trails_six_le_2560' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosedTrailsOnTheSlice4D.card_trails_eight_le_47640' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClosedTrailsOnTheSlice4D.card_trails_four_succ_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

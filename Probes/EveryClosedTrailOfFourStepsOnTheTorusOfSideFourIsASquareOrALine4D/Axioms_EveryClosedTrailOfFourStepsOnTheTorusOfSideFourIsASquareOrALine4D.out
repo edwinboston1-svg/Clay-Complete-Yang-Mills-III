@@ -1,0 +1,47 @@
+'Aperanton.ClosedTrailsOfFourSteps4D.walkVal_append_lists' depends on axioms: [propext]
+'Aperanton.ClosedTrailsOfFourSteps4D.dirVal_not' depends on axioms: [propext]
+'Aperanton.ClosedTrailsOfFourSteps4D.walkVal_revWalk' depends on axioms: [propext, Quot.sound]
+'Aperanton.ClosedTrailsOfFourSteps4D.charPlaq_walkVal_rotate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosedTrailsOfFourSteps4D.charPlaq_walkVal_revWalk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClosedTrailsOfFourSteps4D.charPlaq_walkVal_of_mem_orbit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClosedTrailsOfFourSteps4D.card_biUnion_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosedTrailsOfFourSteps4D.mem_orbit_of_card_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosedTrailsOfFourSteps4D.pairwise_both' depends on axioms: [propext]
+'Aperanton.ClosedTrailsOfFourSteps4D.walkD_eq_of_linkSet_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosedTrailsOfFourSteps4D.closedNB_walkD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosedTrailsOfFourSteps4D.length_walkD_of_mem_descsP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClosedTrailsOfFourSteps4D.length_walkD_of_mem_descsL' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClosedTrailsOfFourSteps4D.length_walkD_of_mem_descsH' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClosedTrailsOfFourSteps4D.card_toFinset_map_walkD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosedTrailsOfFourSteps4D.descs_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosedTrailsOfFourSteps4D.descsP_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosedTrailsOfFourSteps4D.descsL_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosedTrailsOfFourSteps4D.descsH_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosedTrailsOfFourSteps4D.descs4' does not depend on any axioms
+'Aperanton.ClosedTrailsOfFourSteps4D.mem_descs_of_mem_descs4' depends on axioms: [propext]
+'Aperanton.ClosedTrailsOfFourSteps4D.descs4_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosedTrailsOfFourSteps4D.mem_orbit_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosedTrailsOfFourSteps4D.mem_orbit_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosedTrailsOfFourSteps4D.su2_closed_trail_four_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClosedTrailsOfFourSteps4D.su2_orbit_member_sq_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosedTrailsOfFourSteps4D.fr_length_of_mem_descsH' depends on axioms: [propext, Quot.sound]
+'Aperanton.ClosedTrailsOfFourSteps4D.su2_closed_trail_six_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClosedTrailsOfFourSteps4D.sum_map_of_two_three_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClosedTrailsOfFourSteps4D.sum_descsH_by_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

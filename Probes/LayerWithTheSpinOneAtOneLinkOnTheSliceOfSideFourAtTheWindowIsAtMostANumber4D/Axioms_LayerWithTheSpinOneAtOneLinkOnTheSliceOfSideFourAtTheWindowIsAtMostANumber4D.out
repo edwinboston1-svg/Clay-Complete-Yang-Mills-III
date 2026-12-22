@@ -1,0 +1,119 @@
+'Aperanton.SpinOneAtOneLinkOnTheSliceOfSideFour4D.level_two_window_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneAtOneLinkOnTheSliceOfSideFour4D.level_two_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneAtOneLinkOnTheSliceOfSideFour4D.nuC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SpinOneAtOneLinkOnTheSliceOfSideFour4D.nuC_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SpinOneAtOneLinkOnTheSliceOfSideFour4D.nuC_anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SpinOneAtOneLinkOnTheSliceOfSideFour4D.nuC_le_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SpinOneAtOneLinkOnTheSliceOfSideFour4D.ceilOff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SpinOneAtOneLinkOnTheSliceOfSideFour4D.ceilOff_of_onceOff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneAtOneLinkOnTheSliceOfSideFour4D.ceilOff_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneAtOneLinkOnTheSliceOfSideFour4D.momentCeilingOff_onceOff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneAtOneLinkOnTheSliceOfSideFour4D.momentCeilingOff_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneAtOneLinkOnTheSliceOfSideFour4D.momentCeiling_of_off' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneAtOneLinkOnTheSliceOfSideFour4D.momentCeilingOff_ceilOff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneAtOneLinkOnTheSliceOfSideFour4D.wmean_one_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneAtOneLinkOnTheSliceOfSideFour4D.wmean_one_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneAtOneLinkOnTheSliceOfSideFour4D.continuous_oneLayer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneAtOneLinkOnTheSliceOfSideFour4D.oneLayerAll' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneAtOneLinkOnTheSliceOfSideFour4D.oneLayerAll_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneAtOneLinkOnTheSliceOfSideFour4D.oneLayerAll_eq_erase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneAtOneLinkOnTheSliceOfSideFour4D.continuous_oneLayerAll' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneAtOneLinkOnTheSliceOfSideFour4D.wmean_oneLayerAll_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneAtOneLinkOnTheSliceOfSideFour4D.far_eq_add' depends on axioms: [propext, Quot.sound]
+'Aperanton.SpinOneAtOneLinkOnTheSliceOfSideFour4D.oth_eq_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SpinOneAtOneLinkOnTheSliceOfSideFour4D.parS_far' depends on axioms: [propext, Quot.sound]
+'Aperanton.SpinOneAtOneLinkOnTheSliceOfSideFour4D.parS_oth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SpinOneAtOneLinkOnTheSliceOfSideFour4D.oth_far_ne_oth_base' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneAtOneLinkOnTheSliceOfSideFour4D.disp_injective' depends on axioms: [propext, Quot.sound]
+'Aperanton.SpinOneAtOneLinkOnTheSliceOfSideFour4D.add_disp_add_disp_ne' depends on axioms: [propext, Quot.sound]
+'Aperanton.SpinOneAtOneLinkOnTheSliceOfSideFour4D.no_double_link' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneAtOneLinkOnTheSliceOfSideFour4D.src_add_disp' depends on axioms: [propext, Quot.sound]
+'Aperanton.SpinOneAtOneLinkOnTheSliceOfSideFour4D.nbCount_eq_rdT' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneAtOneLinkOnTheSliceOfSideFour4D.nbCount_loop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneAtOneLinkOnTheSliceOfSideFour4D.loopTab' does not depend on any axioms
+'Aperanton.SpinOneAtOneLinkOnTheSliceOfSideFour4D.backTab' does not depend on any axioms
+'Aperanton.SpinOneAtOneLinkOnTheSliceOfSideFour4D.tables_to_fifty' depends on axioms: [propext]
+'Aperanton.SpinOneAtOneLinkOnTheSliceOfSideFour4D.tables_of_axis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneAtOneLinkOnTheSliceOfSideFour4D.nbCount_through' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneAtOneLinkOnTheSliceOfSideFour4D.tail_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SpinOneAtOneLinkOnTheSliceOfSideFour4D.countSeries2_le_head_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneAtOneLinkOnTheSliceOfSideFour4D.head_one_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneAtOneLinkOnTheSliceOfSideFour4D.head_two_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneAtOneLinkOnTheSliceOfSideFour4D.head_three_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneAtOneLinkOnTheSliceOfSideFour4D.head_four_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneAtOneLinkOnTheSliceOfSideFour4D.head_five_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneAtOneLinkOnTheSliceOfSideFour4D.series_side_four_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneAtOneLinkOnTheSliceOfSideFour4D.number_of_series' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneAtOneLinkOnTheSliceOfSideFour4D.bracket_side_four_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneAtOneLinkOnTheSliceOfSideFour4D.wmean_oneLayer_side_four_window_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneAtOneLinkOnTheSliceOfSideFour4D.oneLayer_side_four_window_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneAtOneLinkOnTheSliceOfSideFour4D.lead_side_four_window_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

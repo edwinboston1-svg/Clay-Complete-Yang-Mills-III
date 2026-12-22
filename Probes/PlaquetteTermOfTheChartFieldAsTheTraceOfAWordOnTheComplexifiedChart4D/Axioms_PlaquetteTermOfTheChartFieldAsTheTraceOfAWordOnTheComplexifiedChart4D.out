@@ -1,0 +1,55 @@
+'Aperanton.PlaquetteTermOfTheChartFieldAsTheTraceOfAWordOnTheComplexifiedChart4D.cplxExtLin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteTermOfTheChartFieldAsTheTraceOfAWordOnTheComplexifiedChart4D.cplxExt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteTermOfTheChartFieldAsTheTraceOfAWordOnTheComplexifiedChart4D.cplxExt_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteTermOfTheChartFieldAsTheTraceOfAWordOnTheComplexifiedChart4D.cplxExt_ofReal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteTermOfTheChartFieldAsTheTraceOfAWordOnTheComplexifiedChart4D.chartVecMat_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteTermOfTheChartFieldAsTheTraceOfAWordOnTheComplexifiedChart4D.chartVecMat_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteTermOfTheChartFieldAsTheTraceOfAWordOnTheComplexifiedChart4D.chartVecLin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteTermOfTheChartFieldAsTheTraceOfAWordOnTheComplexifiedChart4D.chartVecLin_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteTermOfTheChartFieldAsTheTraceOfAWordOnTheComplexifiedChart4D.chartVecLin_conjTranspose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteTermOfTheChartFieldAsTheTraceOfAWordOnTheComplexifiedChart4D.norm_chartVecLin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteTermOfTheChartFieldAsTheTraceOfAWordOnTheComplexifiedChart4D.plaqLetters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteTermOfTheChartFieldAsTheTraceOfAWordOnTheComplexifiedChart4D.chartField_link_matrix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteTermOfTheChartFieldAsTheTraceOfAWordOnTheComplexifiedChart4D.chartField_link_matrix_conjTranspose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteTermOfTheChartFieldAsTheTraceOfAWordOnTheComplexifiedChart4D.matrixPlaq_chartField_eq_re_chartWordTrace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteTermOfTheChartFieldAsTheTraceOfAWordOnTheComplexifiedChart4D.chartWordGauge_plaqLetters_ofReal_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteTermOfTheChartFieldAsTheTraceOfAWordOnTheComplexifiedChart4D.plaqLinear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteTermOfTheChartFieldAsTheTraceOfAWordOnTheComplexifiedChart4D.ofReal_smul_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteTermOfTheChartFieldAsTheTraceOfAWordOnTheComplexifiedChart4D.abs_plaquette_dilationDefect_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,22 @@
+'Aperanton.FirstRungOfSU2AtTheBarFortyNineTwoThousandthsByEightStagesOfTheChain4D.eventually_side_ten' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRungOfSU2AtTheBarFortyNineTwoThousandthsByEightStagesOfTheChain4D.swapDefect4D_ten_le_of_eventually_excited_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRungOfSU2AtTheBarFortyNineTwoThousandthsByEightStagesOfTheChain4D.coldCoupling_of_eventually_excited_le_bar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRungOfSU2AtTheBarFortyNineTwoThousandthsByEightStagesOfTheChain4D.su2_first_rung_of_excited_bar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRungOfSU2AtTheBarFortyNineTwoThousandthsByEightStagesOfTheChain4D.su2_first_rung_of_projected_totals_bar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRungOfSU2AtTheBarFortyNineTwoThousandthsByEightStagesOfTheChain4D.su2_first_rung_of_centred_bar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRungOfSU2AtTheBarFortyNineTwoThousandthsByEightStagesOfTheChain4D.su2_first_rung_from_tenth_of_centred_bar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

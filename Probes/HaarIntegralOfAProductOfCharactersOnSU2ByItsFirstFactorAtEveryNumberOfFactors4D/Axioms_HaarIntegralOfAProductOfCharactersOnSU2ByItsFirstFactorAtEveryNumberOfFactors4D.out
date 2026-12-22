@@ -1,0 +1,67 @@
+'Aperanton.SiteIntegralOfCharactersOfSU2AtEveryNumberOfFactors4D.col_su2OfPair_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SiteIntegralOfCharactersOfSU2AtEveryNumberOfFactors4D.normSq_rot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SiteIntegralOfCharactersOfSU2AtEveryNumberOfFactors4D.rotU' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SiteIntegralOfCharactersOfSU2AtEveryNumberOfFactors4D.chi_mul_rotU' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SiteIntegralOfCharactersOfSU2AtEveryNumberOfFactors4D.lin_neg_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SiteIntegralOfCharactersOfSU2AtEveryNumberOfFactors4D.chi_unit_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SiteIntegralOfCharactersOfSU2AtEveryNumberOfFactors4D.integral_mul_right_su2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SiteIntegralOfCharactersOfSU2AtEveryNumberOfFactors4D.hasDerivAt_sin_pow_mul_cos_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SiteIntegralOfCharactersOfSU2AtEveryNumberOfFactors4D.sum_integral_unit_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SiteIntegralOfCharactersOfSU2AtEveryNumberOfFactors4D.integral_chi_first_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SiteIntegralOfCharactersOfSU2AtEveryNumberOfFactors4D.integral_chi_first_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SiteIntegralOfCharactersOfSU2AtEveryNumberOfFactors4D.normSq_pair_I_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SiteIntegralOfCharactersOfSU2AtEveryNumberOfFactors4D.normSq_pair_zero_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SiteIntegralOfCharactersOfSU2AtEveryNumberOfFactors4D.normSq_pair_zero_I' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SiteIntegralOfCharactersOfSU2AtEveryNumberOfFactors4D.qUnit_one_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SiteIntegralOfCharactersOfSU2AtEveryNumberOfFactors4D.qUnit_two_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SiteIntegralOfCharactersOfSU2AtEveryNumberOfFactors4D.qUnit_three_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SiteIntegralOfCharactersOfSU2AtEveryNumberOfFactors4D.chi_mul_qUnit_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SiteIntegralOfCharactersOfSU2AtEveryNumberOfFactors4D.sum_three_units' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SiteIntegralOfCharactersOfSU2AtEveryNumberOfFactors4D.integral_chi_first_all' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SiteIntegralOfCharactersOfSU2AtEveryNumberOfFactors4D.integral_chi_first_unit_all' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SiteIntegralOfCharactersOfSU2AtEveryNumberOfFactors4D.integral_chi_closed_all' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

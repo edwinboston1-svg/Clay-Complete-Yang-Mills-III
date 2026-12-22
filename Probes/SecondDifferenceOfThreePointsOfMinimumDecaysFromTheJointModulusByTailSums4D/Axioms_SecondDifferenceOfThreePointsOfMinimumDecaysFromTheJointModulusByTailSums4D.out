@@ -1,0 +1,10 @@
+'Aperanton.SecondDifferenceOfThreePointsOfMinimumDecaysFromTheJointModulusByTailSums4D.tailPart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferenceOfThreePointsOfMinimumDecaysFromTheJointModulusByTailSums4D.second_difference_tail_inequality' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferenceOfThreePointsOfMinimumDecaysFromTheJointModulusByTailSums4D.second_difference_decay_of_tails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

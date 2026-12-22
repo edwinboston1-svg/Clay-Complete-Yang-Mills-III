@@ -1,0 +1,40 @@
+'Aperanton.ShareOfARungInTheDialForThreeFamiliesOfPotentialsOnOneBox4D.hasDerivAt_boxFreeEnergy_family' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShareOfARungInTheDialForThreeFamiliesOfPotentialsOnOneBox4D.boxProbExpect_sub_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShareOfARungInTheDialForThreeFamiliesOfPotentialsOnOneBox4D.freeSecondDiffFam' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShareOfARungInTheDialForThreeFamiliesOfPotentialsOnOneBox4D.meanSecondDiff3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShareOfARungInTheDialForThreeFamiliesOfPotentialsOnOneBox4D.hasDerivAt_freeSecondDiffFam' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShareOfARungInTheDialForThreeFamiliesOfPotentialsOnOneBox4D.scaled_div_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShareOfARungInTheDialForThreeFamiliesOfPotentialsOnOneBox4D.boxProbExpect_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShareOfARungInTheDialForThreeFamiliesOfPotentialsOnOneBox4D.shareErrorFam' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShareOfARungInTheDialForThreeFamiliesOfPotentialsOnOneBox4D.meanSecondDiff3_eq_levels_add_shareError' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShareOfARungInTheDialForThreeFamiliesOfPotentialsOnOneBox4D.abs_shareErrorFam_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShareOfARungInTheDialForThreeFamiliesOfPotentialsOnOneBox4D.exists_dial_share_error_fam' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShareOfARungInTheDialForThreeFamiliesOfPotentialsOnOneBox4D.exists_dial_share_error_fam_of_parts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShareOfARungInTheDialForThreeFamiliesOfPotentialsOnOneBox4D.freeSecondDiffFam_affine_of_le_inv_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

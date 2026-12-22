@@ -1,0 +1,88 @@
+'Aperanton.MultiplierBoundOneOnTheUnitaryMatricesAndJetsOfALinkAtSeveralBackgrounds4D.jet2Val_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplierBoundOneOnTheUnitaryMatricesAndJetsOfALinkAtSeveralBackgrounds4D.jet3Val_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplierBoundOneOnTheUnitaryMatricesAndJetsOfALinkAtSeveralBackgrounds4D.jet4Val_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplierBoundOneOnTheUnitaryMatricesAndJetsOfALinkAtSeveralBackgrounds4D.jet3_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplierBoundOneOnTheUnitaryMatricesAndJetsOfALinkAtSeveralBackgrounds4D.jet4_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplierBoundOneOnTheUnitaryMatricesAndJetsOfALinkAtSeveralBackgrounds4D.jet2_mu_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplierBoundOneOnTheUnitaryMatricesAndJetsOfALinkAtSeveralBackgrounds4D.jet3_mu_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplierBoundOneOnTheUnitaryMatricesAndJetsOfALinkAtSeveralBackgrounds4D.jet2_mu_prodType_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplierBoundOneOnTheUnitaryMatricesAndJetsOfALinkAtSeveralBackgrounds4D.jet2_mu_prodType_rev_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplierBoundOneOnTheUnitaryMatricesAndJetsOfALinkAtSeveralBackgrounds4D.jet3_mu_prodType_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplierBoundOneOnTheUnitaryMatricesAndJetsOfALinkAtSeveralBackgrounds4D.jet3_mu_prodType_rev_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplierBoundOneOnTheUnitaryMatricesAndJetsOfALinkAtSeveralBackgrounds4D.jet2_jet3_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplierBoundOneOnTheUnitaryMatricesAndJetsOfALinkAtSeveralBackgrounds4D.jet3_jet3_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplierBoundOneOnTheUnitaryMatricesAndJetsOfALinkAtSeveralBackgrounds4D.jet2_jet4_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplierBoundOneOnTheUnitaryMatricesAndJetsOfALinkAtSeveralBackgrounds4D.unitaryMu' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplierBoundOneOnTheUnitaryMatricesAndJetsOfALinkAtSeveralBackgrounds4D.unitaryMu_of_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplierBoundOneOnTheUnitaryMatricesAndJetsOfALinkAtSeveralBackgrounds4D.unitaryMu_of_not_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplierBoundOneOnTheUnitaryMatricesAndJetsOfALinkAtSeveralBackgrounds4D.one_le_unitaryMu' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplierBoundOneOnTheUnitaryMatricesAndJetsOfALinkAtSeveralBackgrounds4D.frobNorm_mul_le_unitaryMu_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplierBoundOneOnTheUnitaryMatricesAndJetsOfALinkAtSeveralBackgrounds4D.frobNorm_mul_le_mul_unitaryMu' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplierBoundOneOnTheUnitaryMatricesAndJetsOfALinkAtSeveralBackgrounds4D.unitaryMu_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplierBoundOneOnTheUnitaryMatricesAndJetsOfALinkAtSeveralBackgrounds4D.matNormPair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplierBoundOneOnTheUnitaryMatricesAndJetsOfALinkAtSeveralBackgrounds4D.jet3_mu_le_of_utriple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplierBoundOneOnTheUnitaryMatricesAndJetsOfALinkAtSeveralBackgrounds4D.jet2_mu_le_of_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplierBoundOneOnTheUnitaryMatricesAndJetsOfALinkAtSeveralBackgrounds4D.jet2_mu_le_of_pair_conjTranspose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplierBoundOneOnTheUnitaryMatricesAndJetsOfALinkAtSeveralBackgrounds4D.link_jet2_jet3_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplierBoundOneOnTheUnitaryMatricesAndJetsOfALinkAtSeveralBackgrounds4D.link_conjTranspose_jet2_jet3_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplierBoundOneOnTheUnitaryMatricesAndJetsOfALinkAtSeveralBackgrounds4D.link_jet3_jet3_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MultiplierBoundOneOnTheUnitaryMatricesAndJetsOfALinkAtSeveralBackgrounds4D.link_conjTranspose_jet3_jet3_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

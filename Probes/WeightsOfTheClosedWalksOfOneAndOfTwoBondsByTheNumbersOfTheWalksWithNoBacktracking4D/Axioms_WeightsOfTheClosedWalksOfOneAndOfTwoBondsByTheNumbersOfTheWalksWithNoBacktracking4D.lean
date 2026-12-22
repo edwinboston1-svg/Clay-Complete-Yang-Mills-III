@@ -1,0 +1,44 @@
+import Aperanton.WeightsOfTheClosedWalksOfOneAndOfTwoBondsByTheNumbersOfTheWalksWithNoBacktracking4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.WeightsByTheNumbersOfWalks4D.closesW_snoc
+#print axioms Aperanton.WeightsByTheNumbersOfWalks4D.stepDst_revStep
+#print axioms Aperanton.WeightsByTheNumbersOfWalks4D.stepSrc_revStep
+#print axioms Aperanton.WeightsByTheNumbersOfWalks4D.stepDst_not_stepB
+#print axioms Aperanton.WeightsByTheNumbersOfWalks4D.stepSrc_not_stepB
+#print axioms Aperanton.WeightsByTheNumbersOfWalks4D.ind_le_followsW
+#print axioms Aperanton.WeightsByTheNumbersOfWalks4D.nbCount
+#print axioms Aperanton.WeightsByTheNumbersOfWalks4D.nbCount_zero
+#print axioms Aperanton.WeightsByTheNumbersOfWalks4D.nbCount_succ
+#print axioms Aperanton.WeightsByTheNumbersOfWalks4D.sumLists_snoc
+#print axioms Aperanton.WeightsByTheNumbersOfWalks4D.nbCount_succ_last
+#print axioms Aperanton.WeightsByTheNumbersOfWalks4D.nbCount_le
+#print axioms Aperanton.WeightsByTheNumbersOfWalks4D.countSeries
+#print axioms Aperanton.WeightsByTheNumbersOfWalks4D.countSeries_nonneg
+#print axioms Aperanton.WeightsByTheNumbersOfWalks4D.countSeries_congr
+#print axioms Aperanton.WeightsByTheNumbersOfWalks4D.countSeries_const_mul
+#print axioms Aperanton.WeightsByTheNumbersOfWalks4D.countSeries_zero
+#print axioms Aperanton.WeightsByTheNumbersOfWalks4D.countSeries_succ
+#print axioms Aperanton.WeightsByTheNumbersOfWalks4D.coef
+#print axioms Aperanton.WeightsByTheNumbersOfWalks4D.coef_zero
+#print axioms Aperanton.WeightsByTheNumbersOfWalks4D.coef_nonneg
+#print axioms Aperanton.WeightsByTheNumbersOfWalks4D.countSeries_coef_succ
+#print axioms Aperanton.WeightsByTheNumbersOfWalks4D.countSeries_coef_le
+#print axioms Aperanton.WeightsByTheNumbersOfWalks4D.sum_atS_le_sum_follows
+#print axioms Aperanton.WeightsByTheNumbersOfWalks4D.sum_atS_le_sum_follows_in
+#print axioms Aperanton.WeightsByTheNumbersOfWalks4D.offLen
+#print axioms Aperanton.WeightsByTheNumbersOfWalks4D.OnceOff
+#print axioms Aperanton.WeightsByTheNumbersOfWalks4D.offLen_append
+#print axioms Aperanton.WeightsByTheNumbersOfWalks4D.offLen_single
+#print axioms Aperanton.WeightsByTheNumbersOfWalks4D.offLen_revWalk
+#print axioms Aperanton.WeightsByTheNumbersOfWalks4D.onceOff_of_nodup
+#print axioms Aperanton.WeightsByTheNumbersOfWalks4D.onceOff_insert
+#print axioms Aperanton.WeightsByTheNumbersOfWalks4D.onceOff_snoc
+#print axioms Aperanton.WeightsByTheNumbersOfWalks4D.onceOff_append
+#print axioms Aperanton.WeightsByTheNumbersOfWalks4D.onceOff_revWalk
+#print axioms Aperanton.WeightsByTheNumbersOfWalks4D.close_le
+#print axioms Aperanton.WeightsByTheNumbersOfWalks4D.ind_mul_le
+#print axioms Aperanton.WeightsByTheNumbersOfWalks4D.L1_le_countSeries
+#print axioms Aperanton.WeightsByTheNumbersOfWalks4D.node_le
+#print axioms Aperanton.WeightsByTheNumbersOfWalks4D.L2_le_countSeries

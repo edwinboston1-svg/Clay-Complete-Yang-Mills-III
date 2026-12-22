@@ -1,0 +1,79 @@
+'Aperanton.KernelOfPositiveTypeAndTheMeanOfItsDiagonal4D.sq_le_mul_of_quadratic_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelOfPositiveTypeAndTheMeanOfItsDiagonal4D.integrable_of_continuous_compact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelOfPositiveTypeAndTheMeanOfItsDiagonal4D.continuous_kernel_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelOfPositiveTypeAndTheMeanOfItsDiagonal4D.continuous_kernel_diag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelOfPositiveTypeAndTheMeanOfItsDiagonal4D.continuous_kernel_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelOfPositiveTypeAndTheMeanOfItsDiagonal4D.kform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelOfPositiveTypeAndTheMeanOfItsDiagonal4D.kform_lin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelOfPositiveTypeAndTheMeanOfItsDiagonal4D.abs_kform_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelOfPositiveTypeAndTheMeanOfItsDiagonal4D.abs_kform_sub_le_of_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelOfPositiveTypeAndTheMeanOfItsDiagonal4D.rowDist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelOfPositiveTypeAndTheMeanOfItsDiagonal4D.continuous_rowDist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelOfPositiveTypeAndTheMeanOfItsDiagonal4D.le_rowDist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelOfPositiveTypeAndTheMeanOfItsDiagonal4D.rowDist_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelOfPositiveTypeAndTheMeanOfItsDiagonal4D.rowBump' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelOfPositiveTypeAndTheMeanOfItsDiagonal4D.continuous_rowBump' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelOfPositiveTypeAndTheMeanOfItsDiagonal4D.rowBump_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelOfPositiveTypeAndTheMeanOfItsDiagonal4D.rowBump_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelOfPositiveTypeAndTheMeanOfItsDiagonal4D.lt_of_rowBump_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelOfPositiveTypeAndTheMeanOfItsDiagonal4D.exists_unit_bump' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelOfPositiveTypeAndTheMeanOfItsDiagonal4D.abs_sub_le_of_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelOfPositiveTypeAndTheMeanOfItsDiagonal4D.posType_form_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelOfPositiveTypeAndTheMeanOfItsDiagonal4D.posType_diag_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelOfPositiveTypeAndTheMeanOfItsDiagonal4D.posType_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelOfPositiveTypeAndTheMeanOfItsDiagonal4D.dblInt_sq_le_wint_diag_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelOfPositiveTypeAndTheMeanOfItsDiagonal4D.sqrt_dblInt_sq_le_wint_diag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelOfPositiveTypeAndTheMeanOfItsDiagonal4D.centred_le_of_expansion_posType' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,53 @@
+'Aperanton.CharactersOfClosedWalksAreOrthonormalAndTheLayerLessTheirTermsIsOfPositiveType4D.walkVal_append' depends on axioms: [propext]
+'Aperanton.CharactersOfClosedWalksAreOrthonormalAndTheLayerLessTheirTermsIsOfPositiveType4D.walkVal_update_of_not_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharactersOfClosedWalksAreOrthonormalAndTheLayerLessTheirTermsIsOfPositiveType4D.exists_walkVal_update' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharactersOfClosedWalksAreOrthonormalAndTheLayerLessTheirTermsIsOfPositiveType4D.integral_dirVal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharactersOfClosedWalksAreOrthonormalAndTheLayerLessTheirTermsIsOfPositiveType4D.charPlaq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharactersOfClosedWalksAreOrthonormalAndTheLayerLessTheirTermsIsOfPositiveType4D.charPlaq_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharactersOfClosedWalksAreOrthonormalAndTheLayerLessTheirTermsIsOfPositiveType4D.integral_charPlaq_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharactersOfClosedWalksAreOrthonormalAndTheLayerLessTheirTermsIsOfPositiveType4D.integral_charPlaq_sandwich_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharactersOfClosedWalksAreOrthonormalAndTheLayerLessTheirTermsIsOfPositiveType4D.integral_slice_resample_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharactersOfClosedWalksAreOrthonormalAndTheLayerLessTheirTermsIsOfPositiveType4D.integral_charPlaq_walk_mul_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharactersOfClosedWalksAreOrthonormalAndTheLayerLessTheirTermsIsOfPositiveType4D.integral_charPlaq_walk_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharactersOfClosedWalksAreOrthonormalAndTheLayerLessTheirTermsIsOfPositiveType4D.tempW_inv_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharactersOfClosedWalksAreOrthonormalAndTheLayerLessTheirTermsIsOfPositiveType4D.layerOf_wilsonP_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharactersOfClosedWalksAreOrthonormalAndTheLayerLessTheirTermsIsOfPositiveType4D.posForm_sub_rankOne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharactersOfClosedWalksAreOrthonormalAndTheLayerLessTheirTermsIsOfPositiveType4D.posForm_sub_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharactersOfClosedWalksAreOrthonormalAndTheLayerLessTheirTermsIsOfPositiveType4D.continuous_halfOf_wilsonP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharactersOfClosedWalksAreOrthonormalAndTheLayerLessTheirTermsIsOfPositiveType4D.layer_posForm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharactersOfClosedWalksAreOrthonormalAndTheLayerLessTheirTermsIsOfPositiveType4D.layer_sub_cycles_posForm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

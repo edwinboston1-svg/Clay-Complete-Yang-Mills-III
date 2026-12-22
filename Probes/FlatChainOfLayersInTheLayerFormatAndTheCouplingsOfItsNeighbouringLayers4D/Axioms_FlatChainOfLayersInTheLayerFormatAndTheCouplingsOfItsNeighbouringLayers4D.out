@@ -1,0 +1,82 @@
+'Aperanton.FlatChainOfLayersInTheLayerFormatAndTheCouplingsOfItsNeighbouringLayers4D.setLayer_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FlatChainOfLayersInTheLayerFormatAndTheCouplingsOfItsNeighbouringLayers4D.setLayer_eq_self_of_forall_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FlatChainOfLayersInTheLayerFormatAndTheCouplingsOfItsNeighbouringLayers4D.layerCrossOn_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FlatChainOfLayersInTheLayerFormatAndTheCouplingsOfItsNeighbouringLayers4D.layerCrossOn_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FlatChainOfLayersInTheLayerFormatAndTheCouplingsOfItsNeighbouringLayers4D.pairCoupling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FlatChainOfLayersInTheLayerFormatAndTheCouplingsOfItsNeighbouringLayers4D.pairCoupling_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FlatChainOfLayersInTheLayerFormatAndTheCouplingsOfItsNeighbouringLayers4D.layerCrossOn_of_two_layers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FlatChainOfLayersInTheLayerFormatAndTheCouplingsOfItsNeighbouringLayers4D.flatLay' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.FlatChainOfLayersInTheLayerFormatAndTheCouplingsOfItsNeighbouringLayers4D.flatLay_zero' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.FlatChainOfLayersInTheLayerFormatAndTheCouplingsOfItsNeighbouringLayers4D.flatLay_castAdd' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.FlatChainOfLayersInTheLayerFormatAndTheCouplingsOfItsNeighbouringLayers4D.flatLay_natAdd' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.FlatChainOfLayersInTheLayerFormatAndTheCouplingsOfItsNeighbouringLayers4D.flatLay_le' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.FlatChainOfLayersInTheLayerFormatAndTheCouplingsOfItsNeighbouringLayers4D.flatLay_ne_of_lt' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.FlatChainOfLayersInTheLayerFormatAndTheCouplingsOfItsNeighbouringLayers4D.flatHead_setLayer_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FlatChainOfLayersInTheLayerFormatAndTheCouplingsOfItsNeighbouringLayers4D.flatHead_setLayer_of_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FlatChainOfLayersInTheLayerFormatAndTheCouplingsOfItsNeighbouringLayers4D.flatTail_setLayer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FlatChainOfLayersInTheLayerFormatAndTheCouplingsOfItsNeighbouringLayers4D.flatHead_setLayer_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FlatChainOfLayersInTheLayerFormatAndTheCouplingsOfItsNeighbouringLayers4D.flatHead_setLayer_other' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FlatChainOfLayersInTheLayerFormatAndTheCouplingsOfItsNeighbouringLayers4D.layerSq_flatLay_of_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FlatChainOfLayersInTheLayerFormatAndTheCouplingsOfItsNeighbouringLayers4D.layerSq_flatLay_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FlatChainOfLayersInTheLayerFormatAndTheCouplingsOfItsNeighbouringLayers4D.layerSq_flatLay_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FlatChainOfLayersInTheLayerFormatAndTheCouplingsOfItsNeighbouringLayers4D.layerSq_flatLay_below' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FlatChainOfLayersInTheLayerFormatAndTheCouplingsOfItsNeighbouringLayers4D.layerSq_flatLay_head' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FlatChainOfLayersInTheLayerFormatAndTheCouplingsOfItsNeighbouringLayers4D.chainCoupling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FlatChainOfLayersInTheLayerFormatAndTheCouplingsOfItsNeighbouringLayers4D.chainCoupling_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FlatChainOfLayersInTheLayerFormatAndTheCouplingsOfItsNeighbouringLayers4D.layerCrossOn_comp_flatTail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FlatChainOfLayersInTheLayerFormatAndTheCouplingsOfItsNeighbouringLayers4D.layerCrossOn_flatPairTerm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FlatChainOfLayersInTheLayerFormatAndTheCouplingsOfItsNeighbouringLayers4D.layerCrossOn_flatLayeredDensity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FlatChainOfLayersInTheLayerFormatAndTheCouplingsOfItsNeighbouringLayers4D.layerCrossOn_flatChain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

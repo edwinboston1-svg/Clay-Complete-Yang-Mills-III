@@ -1,0 +1,6 @@
+import Aperanton.SumOverThePairsOfTheCyclesOfTheLengthsFourSixAndEight4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.PairSumEight4D.pair_sum8_le
+#print axioms Aperanton.PairSumEight4D.sqrt_pair_sum8_le

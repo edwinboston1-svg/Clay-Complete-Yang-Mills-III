@@ -1,0 +1,7 @@
+import Aperanton.FirstRungOfSU2FromThePartOfTheTraceOfOneStepWithASpinFromOneOnALink4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.FirstRungFromThePartWithASpinFromOne4D.trace_side_four_window_le8
+#print axioms Aperanton.FirstRungFromThePartWithASpinFromOne4D.su2_first_rung_from_tenth_of_hiLayer
+#print axioms Aperanton.FirstRungFromThePartWithASpinFromOne4D.su2_first_rung_from_tenth_of_hiLayer_number

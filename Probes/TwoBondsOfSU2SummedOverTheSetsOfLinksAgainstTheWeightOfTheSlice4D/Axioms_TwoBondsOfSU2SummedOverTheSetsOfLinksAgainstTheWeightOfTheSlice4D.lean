@@ -1,0 +1,35 @@
+import Aperanton.TwoBondsOfSU2SummedOverTheSetsOfLinksAgainstTheWeightOfTheSlice4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.TwoBondsSummedOverTheSets4D.walkVal_append_two
+#print axioms Aperanton.TwoBondsSummedOverTheSets4D.dirVal_not_bool
+#print axioms Aperanton.TwoBondsSummedOverTheSets4D.walkVal_revWalk_inv
+#print axioms Aperanton.TwoBondsSummedOverTheSets4D.map_fst_revWalk
+#print axioms Aperanton.TwoBondsSummedOverTheSets4D.mem_map_fst_revWalk
+#print axioms Aperanton.TwoBondsSummedOverTheSets4D.mem_map_fst_append
+#print axioms Aperanton.TwoBondsSummedOverTheSets4D.mem_map_fst_snoc
+#print axioms Aperanton.TwoBondsSummedOverTheSets4D.TtL
+#print axioms Aperanton.TwoBondsSummedOverTheSets4D.T2L
+#print axioms Aperanton.TwoBondsSummedOverTheSets4D.TtL_eq
+#print axioms Aperanton.TwoBondsSummedOverTheSets4D.T2L_eq
+#print axioms Aperanton.TwoBondsSummedOverTheSets4D.Pt_nonneg_all
+#print axioms Aperanton.TwoBondsSummedOverTheSets4D.TtL_nonneg
+#print axioms Aperanton.TwoBondsSummedOverTheSets4D.T2L_nonneg
+#print axioms Aperanton.TwoBondsSummedOverTheSets4D.TtL_le
+#print axioms Aperanton.TwoBondsSummedOverTheSets4D.T2L_le
+#print axioms Aperanton.TwoBondsSummedOverTheSets4D.continuous_bondF_joint
+#print axioms Aperanton.TwoBondsSummedOverTheSets4D.continuous_TtL
+#print axioms Aperanton.TwoBondsSummedOverTheSets4D.continuous_T2L
+#print axioms Aperanton.TwoBondsSummedOverTheSets4D.TtL_update_field
+#print axioms Aperanton.TwoBondsSummedOverTheSets4D.MomentCeilingOff
+#print axioms Aperanton.TwoBondsSummedOverTheSets4D.wmean_half_sq_le
+#print axioms Aperanton.TwoBondsSummedOverTheSets4D.L1
+#print axioms Aperanton.TwoBondsSummedOverTheSets4D.L1_eq
+#print axioms Aperanton.TwoBondsSummedOverTheSets4D.L1_nonneg
+#print axioms Aperanton.TwoBondsSummedOverTheSets4D.sum_TtL_le
+#print axioms Aperanton.TwoBondsSummedOverTheSets4D.L2
+#print axioms Aperanton.TwoBondsSummedOverTheSets4D.L2_eq
+#print axioms Aperanton.TwoBondsSummedOverTheSets4D.ite_one_zero_nonneg
+#print axioms Aperanton.TwoBondsSummedOverTheSets4D.ite_eq_ind_mul
+#print axioms Aperanton.TwoBondsSummedOverTheSets4D.sum_T2L_le

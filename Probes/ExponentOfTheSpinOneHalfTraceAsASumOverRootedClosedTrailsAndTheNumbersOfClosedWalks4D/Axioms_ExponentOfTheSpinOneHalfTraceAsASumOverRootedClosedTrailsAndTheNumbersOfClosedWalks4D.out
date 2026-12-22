@@ -1,0 +1,89 @@
+'Aperanton.RootedClosedTrailsAndTheExponentOfTheTrace4D.chained_cons_iff' depends on axioms: [propext, Quot.sound]
+'Aperanton.RootedClosedTrailsAndTheExponentOfTheTrace4D.stepSrc_stepB' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RootedClosedTrailsAndTheExponentOfTheTrace4D.stepDst_stepB' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RootedClosedTrailsAndTheExponentOfTheTrace4D.mem_ite_nil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RootedClosedTrailsAndTheExponentOfTheTrace4D.conts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RootedClosedTrailsAndTheExponentOfTheTrace4D.conts_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RootedClosedTrailsAndTheExponentOfTheTrace4D.conts_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RootedClosedTrailsAndTheExponentOfTheTrace4D.conts_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RootedClosedTrailsAndTheExponentOfTheTrace4D.Lc_eq_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RootedClosedTrailsAndTheExponentOfTheTrace4D.rooted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RootedClosedTrailsAndTheExponentOfTheTrace4D.rooted_nil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RootedClosedTrailsAndTheExponentOfTheTrace4D.rooted_cons' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RootedClosedTrailsAndTheExponentOfTheTrace4D.rooted_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RootedClosedTrailsAndTheExponentOfTheTrace4D.rooted_length_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RootedClosedTrailsAndTheExponentOfTheTrace4D.xL_eq_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RootedClosedTrailsAndTheExponentOfTheTrace4D.xL_le_sum_of_counts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RootedClosedTrailsAndTheExponentOfTheTrace4D.revWalk_revWalk' depends on axioms: [propext, Quot.sound]
+'Aperanton.RootedClosedTrailsAndTheExponentOfTheTrace4D.isRotated_or_of_mem_orbit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RootedClosedTrailsAndTheExponentOfTheTrace4D.eq_of_isRotated_of_head' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RootedClosedTrailsAndTheExponentOfTheTrace4D.not_isRotated_revWalk' depends on axioms: [propext, Quot.sound]
+'Aperanton.RootedClosedTrailsAndTheExponentOfTheTrace4D.orbit_disjoint_of_head' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RootedClosedTrailsAndTheExponentOfTheTrace4D.orbit_disjoint_of_link' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RootedClosedTrailsAndTheExponentOfTheTrace4D.rooted_orbit_disjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RootedClosedTrailsAndTheExponentOfTheTrace4D.two_mul_card_le_of_orbits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RootedClosedTrailsAndTheExponentOfTheTrace4D.two_mul_card_rooted_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RootedClosedTrailsAndTheExponentOfTheTrace4D.card_rooted_le_div' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RootedClosedTrailsAndTheExponentOfTheTrace4D.xL_le_sum_closedWalks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RootedClosedTrailsAndTheExponentOfTheTrace4D.momentCeiling_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RootedClosedTrailsAndTheExponentOfTheTrace4D.IsClosedTrail' depends on axioms: [propext, Quot.sound]
+'Aperanton.RootedClosedTrailsAndTheExponentOfTheTrace4D.ceilOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RootedClosedTrailsAndTheExponentOfTheTrace4D.ceilOf_of_closedTrail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RootedClosedTrailsAndTheExponentOfTheTrace4D.halfLayer_le_closedWalks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

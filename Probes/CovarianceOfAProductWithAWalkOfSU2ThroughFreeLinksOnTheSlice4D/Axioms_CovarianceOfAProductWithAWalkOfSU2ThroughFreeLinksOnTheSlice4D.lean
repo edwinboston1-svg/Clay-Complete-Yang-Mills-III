@@ -1,0 +1,12 @@
+import Aperanton.CovarianceOfAProductWithAWalkOfSU2ThroughFreeLinksOnTheSlice4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.CovarianceWithAWalk4D.abs_level_one_four_le
+#print axioms Aperanton.CovarianceWithAWalk4D.su2_abs_integral_walk_le_window
+#print axioms Aperanton.CovarianceWithAWalk4D.su2_abs_integral_trace_le_window
+#print axioms Aperanton.CovarianceWithAWalk4D.su2_abs_cov_walk_le
+#print axioms Aperanton.CovarianceWithAWalk4D.su2_abs_cov_trace_le
+#print axioms Aperanton.CovarianceWithAWalk4D.su2_integral_walk_sq_ge_rep
+#print axioms Aperanton.CovarianceWithAWalk4D.su2_integral_walk_sq_ge_window_rep
+#print axioms Aperanton.CovarianceWithAWalk4D.su2_integral_trace_sq_ge_window_rep

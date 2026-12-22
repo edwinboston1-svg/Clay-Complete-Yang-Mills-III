@@ -1,0 +1,94 @@
+'Aperanton.DisplacementOfTheMinimiserOfALayeredEnergyUnderAChangeAtOneEndDecays4D.le_weight_of_system' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DisplacementOfTheMinimiserOfALayeredEnergyUnderAChangeAtOneEndDecays4D.setLayer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DisplacementOfTheMinimiserOfALayeredEnergyUnderAChangeAtOneEndDecays4D.hybrid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DisplacementOfTheMinimiserOfALayeredEnergyUnderAChangeAtOneEndDecays4D.setLayer_apply_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DisplacementOfTheMinimiserOfALayeredEnergyUnderAChangeAtOneEndDecays4D.setLayer_apply_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DisplacementOfTheMinimiserOfALayeredEnergyUnderAChangeAtOneEndDecays4D.hybrid_apply_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DisplacementOfTheMinimiserOfALayeredEnergyUnderAChangeAtOneEndDecays4D.hybrid_apply_not_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DisplacementOfTheMinimiserOfALayeredEnergyUnderAChangeAtOneEndDecays4D.setLayer_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DisplacementOfTheMinimiserOfALayeredEnergyUnderAChangeAtOneEndDecays4D.hybrid_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DisplacementOfTheMinimiserOfALayeredEnergyUnderAChangeAtOneEndDecays4D.hybrid_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DisplacementOfTheMinimiserOfALayeredEnergyUnderAChangeAtOneEndDecays4D.hybrid_eq_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DisplacementOfTheMinimiserOfALayeredEnergyUnderAChangeAtOneEndDecays4D.setLayer_hybrid_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DisplacementOfTheMinimiserOfALayeredEnergyUnderAChangeAtOneEndDecays4D.setLayer_hybrid_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DisplacementOfTheMinimiserOfALayeredEnergyUnderAChangeAtOneEndDecays4D.setLayer_eq_hybrid_erase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DisplacementOfTheMinimiserOfALayeredEnergyUnderAChangeAtOneEndDecays4D.setLayer_eq_hybrid_singleton' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DisplacementOfTheMinimiserOfALayeredEnergyUnderAChangeAtOneEndDecays4D.layerSq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DisplacementOfTheMinimiserOfALayeredEnergyUnderAChangeAtOneEndDecays4D.layerDist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DisplacementOfTheMinimiserOfALayeredEnergyUnderAChangeAtOneEndDecays4D.layerSq_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DisplacementOfTheMinimiserOfALayeredEnergyUnderAChangeAtOneEndDecays4D.layerSq_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DisplacementOfTheMinimiserOfALayeredEnergyUnderAChangeAtOneEndDecays4D.layerDist_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DisplacementOfTheMinimiserOfALayeredEnergyUnderAChangeAtOneEndDecays4D.layerDist_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DisplacementOfTheMinimiserOfALayeredEnergyUnderAChangeAtOneEndDecays4D.layerDist_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DisplacementOfTheMinimiserOfALayeredEnergyUnderAChangeAtOneEndDecays4D.sum_sq_setLayer_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DisplacementOfTheMinimiserOfALayeredEnergyUnderAChangeAtOneEndDecays4D.LayerCrossOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DisplacementOfTheMinimiserOfALayeredEnergyUnderAChangeAtOneEndDecays4D.LayerForceOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DisplacementOfTheMinimiserOfALayeredEnergyUnderAChangeAtOneEndDecays4D.abs_layerIncrement_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DisplacementOfTheMinimiserOfALayeredEnergyUnderAChangeAtOneEndDecays4D.layer_displacement_system' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DisplacementOfTheMinimiserOfALayeredEnergyUnderAChangeAtOneEndDecays4D.layer_displacement_le_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DisplacementOfTheMinimiserOfALayeredEnergyUnderAChangeAtOneEndDecays4D.growth_of_midConvexOn_of_min' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DisplacementOfTheMinimiserOfALayeredEnergyUnderAChangeAtOneEndDecays4D.exists_min_with_growth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DisplacementOfTheMinimiserOfALayeredEnergyUnderAChangeAtOneEndDecays4D.exists_minimisers_layer_le_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

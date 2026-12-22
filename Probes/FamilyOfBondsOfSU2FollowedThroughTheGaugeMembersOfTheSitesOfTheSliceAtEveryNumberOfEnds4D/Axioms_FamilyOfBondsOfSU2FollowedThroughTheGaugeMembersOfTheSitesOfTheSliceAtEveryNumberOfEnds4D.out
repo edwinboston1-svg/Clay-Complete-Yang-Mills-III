@@ -1,0 +1,109 @@
+'Aperanton.FamilyOfBondsThroughTheGaugeMembersOfTheSlice4D.othF' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FamilyOfBondsThroughTheGaugeMembersOfTheSlice4D.holF' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FamilyOfBondsThroughTheGaugeMembersOfTheSlice4D.atF' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FamilyOfBondsThroughTheGaugeMembersOfTheSlice4D.othF_base' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FamilyOfBondsThroughTheGaugeMembersOfTheSlice4D.othF_far' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FamilyOfBondsThroughTheGaugeMembersOfTheSlice4D.holF_base' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FamilyOfBondsThroughTheGaugeMembersOfTheSlice4D.holF_far' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FamilyOfBondsThroughTheGaugeMembersOfTheSlice4D.othF_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FamilyOfBondsThroughTheGaugeMembersOfTheSlice4D.atF_erase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FamilyOfBondsThroughTheGaugeMembersOfTheSlice4D.filter_not_erase_F' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FamilyOfBondsThroughTheGaugeMembersOfTheSlice4D.bond_update_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FamilyOfBondsThroughTheGaugeMembersOfTheSlice4D.prodF' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FamilyOfBondsThroughTheGaugeMembersOfTheSlice4D.continuous_prodF' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FamilyOfBondsThroughTheGaugeMembersOfTheSlice4D.prodF_update' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FamilyOfBondsThroughTheGaugeMembersOfTheSlice4D.integral_coef_first' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FamilyOfBondsThroughTheGaugeMembersOfTheSlice4D.integral_coef_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FamilyOfBondsThroughTheGaugeMembersOfTheSlice4D.inner_open_F' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FamilyOfBondsThroughTheGaugeMembersOfTheSlice4D.inner_closed_F' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FamilyOfBondsThroughTheGaugeMembersOfTheSlice4D.PtF' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FamilyOfBondsThroughTheGaugeMembersOfTheSlice4D.TtF' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FamilyOfBondsThroughTheGaugeMembersOfTheSlice4D.PtF_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FamilyOfBondsThroughTheGaugeMembersOfTheSlice4D.PtF_eq_TtF' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FamilyOfBondsThroughTheGaugeMembersOfTheSlice4D.TtF_open' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FamilyOfBondsThroughTheGaugeMembersOfTheSlice4D.TtF_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FamilyOfBondsThroughTheGaugeMembersOfTheSlice4D.PtF_TtF_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FamilyOfBondsThroughTheGaugeMembersOfTheSlice4D.PtF_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FamilyOfBondsThroughTheGaugeMembersOfTheSlice4D.TtF_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FamilyOfBondsThroughTheGaugeMembersOfTheSlice4D.TtF_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FamilyOfBondsThroughTheGaugeMembersOfTheSlice4D.prodLink_eq_prodF' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FamilyOfBondsThroughTheGaugeMembersOfTheSlice4D.Pt_eq_PtF' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FamilyOfBondsThroughTheGaugeMembersOfTheSlice4D.Tt_eq_TtF' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FamilyOfBondsThroughTheGaugeMembersOfTheSlice4D.copies' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FamilyOfBondsThroughTheGaugeMembersOfTheSlice4D.mem_copies' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FamilyOfBondsThroughTheGaugeMembersOfTheSlice4D.prodF_copies' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FamilyOfBondsThroughTheGaugeMembersOfTheSlice4D.PtF_copies' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FamilyOfBondsThroughTheGaugeMembersOfTheSlice4D.integral_prod_pow_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,17 @@
+'Aperanton.ExponentOfTheTraceWithFamilies4D.mem_orbit_of_isRotated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentOfTheTraceWithFamilies4D.mem_orbit_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExponentOfTheTraceWithFamilies4D.sum_le_sum_family_of_orbits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentOfTheTraceWithFamilies4D.sum_rooted_le_sum_family' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentOfTheTraceWithFamilies4D.xL_le_sum_families' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentOfTheTraceWithFamilies4D.halfLayer_le_families' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

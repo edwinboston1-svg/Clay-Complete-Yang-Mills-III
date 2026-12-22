@@ -1,0 +1,22 @@
+'Aperanton.DilationDefectOfAnIntegratedPotentialAsTheFibreMeanOfTheJointDefect4D.abs_boxFreeEnergy_add_sub_sub_mean_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DilationDefectOfAnIntegratedPotentialAsTheFibreMeanOfTheJointDefect4D.intPot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DilationDefectOfAnIntegratedPotentialAsTheFibreMeanOfTheJointDefect4D.jointDefect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DilationDefectOfAnIntegratedPotentialAsTheFibreMeanOfTheJointDefect4D.continuous_jointDefect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DilationDefectOfAnIntegratedPotentialAsTheFibreMeanOfTheJointDefect4D.abs_intPot_dilation_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DilationDefectOfAnIntegratedPotentialAsTheFibreMeanOfTheJointDefect4D.abs_famDefect_intPot_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DilationDefectOfAnIntegratedPotentialAsTheFibreMeanOfTheJointDefect4D.abs_famDefect_intPot_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

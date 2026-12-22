@@ -1,0 +1,160 @@
+'Aperanton.CyclesEightOnTheTorus4D.endC_sh' depends on axioms: [propext, Quot.sound]
+'Aperanton.CyclesEightOnTheTorus4D.nodupB_of_nodup' depends on axioms: [propext, Quot.sound]
+'Aperanton.CyclesEightOnTheTorus4D.code_decomp' depends on axioms: [propext, Quot.sound]
+'Aperanton.CyclesEightOnTheTorus4D.sc_mod_three' depends on axioms: [propext, Quot.sound]
+'Aperanton.CyclesEightOnTheTorus4D.sh_diff' depends on axioms: [propext, Quot.sound]
+'Aperanton.CyclesEightOnTheTorus4D.dAt_sc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CyclesEightOnTheTorus4D.adjC_sc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CyclesEightOnTheTorus4D.nonAdjB_map_sc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CyclesEightOnTheTorus4D.valid_of_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CyclesEightOnTheTorus4D.goodD_shiftD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CyclesEightOnTheTorus4D.digits6' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.bitsPos' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.shapeOf' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_0' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_1' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_2' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_3' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_4' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_5' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_6' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_7' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_8' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_9' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_10' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_11' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_12' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_13' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_14' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_15' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_16' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_17' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_18' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_19' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_20' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_21' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_22' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_23' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_24' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_25' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_26' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_27' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_28' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_29' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_30' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_31' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_32' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_33' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_34' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_35' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_36' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_37' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_38' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_39' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_40' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_41' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_42' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_43' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_44' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_45' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_46' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_47' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_48' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_49' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_50' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_51' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_52' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_53' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_54' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_55' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_56' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_57' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_58' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_59' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_60' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_61' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_62' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_63' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_64' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_65' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_66' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_67' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_68' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_69' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_70' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_71' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_72' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_73' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_74' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_75' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_76' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_77' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_78' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_79' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_80' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_81' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_82' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_83' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_84' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_85' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_86' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_87' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_88' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_89' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_90' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_91' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_92' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_93' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_94' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_95' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_96' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_97' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_98' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_99' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_100' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_101' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_102' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_103' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_104' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_105' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_106' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_107' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_108' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_109' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_110' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_111' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_112' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_113' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_114' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_115' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_116' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_117' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_118' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_119' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_120' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_121' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.oc_122' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.shapeCodesO' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.shapesO' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.descsO' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.length_shapesO' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.length_descsO' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.repsO_good' depends on axioms: [propext]
+'Aperanton.CyclesEightOnTheTorus4D.shapesO_shape' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.mem_ofShapes' depends on axioms: [propext, Quot.sound]
+'Aperanton.CyclesEightOnTheTorus4D.shape_of_mem_shapesO' depends on axioms: [propext, Quot.sound]
+'Aperanton.CyclesEightOnTheTorus4D.rep_good' depends on axioms: [propext, Quot.sound]
+'Aperanton.CyclesEightOnTheTorus4D.rep_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CyclesEightOnTheTorus4D.good_of_mem_descsO' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CyclesEightOnTheTorus4D.shape_of_mem_descsO' depends on axioms: [propext, Quot.sound]
+'Aperanton.CyclesEightOnTheTorus4D.valid_of_mem_descsO' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CyclesEightOnTheTorus4D.length_walkD_of_mem_descsO' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CyclesEightOnTheTorus4D.count_descsO_three' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.count_descsO_four' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.count_descsO_five' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.descs8' does not depend on any axioms
+'Aperanton.CyclesEightOnTheTorus4D.length_descs8' depends on axioms: [propext]
+'Aperanton.CyclesEightOnTheTorus4D.good_of_mem8' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

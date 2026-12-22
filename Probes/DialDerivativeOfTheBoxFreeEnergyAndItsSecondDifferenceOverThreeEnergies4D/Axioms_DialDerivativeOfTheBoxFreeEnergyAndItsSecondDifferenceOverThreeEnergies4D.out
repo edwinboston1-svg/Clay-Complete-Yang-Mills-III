@@ -1,0 +1,43 @@
+'Aperanton.DialDerivativeOfTheBoxFreeEnergyAndItsSecondDifferenceOverThreeEnergies4D.hasDerivAt_boxFreeEnergy_tilt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DialDerivativeOfTheBoxFreeEnergyAndItsSecondDifferenceOverThreeEnergies4D.hasDerivAt_boxFreeEnergy_dial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DialDerivativeOfTheBoxFreeEnergyAndItsSecondDifferenceOverThreeEnergies4D.freeSecondDiff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DialDerivativeOfTheBoxFreeEnergyAndItsSecondDifferenceOverThreeEnergies4D.excessSecondDiff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DialDerivativeOfTheBoxFreeEnergyAndItsSecondDifferenceOverThreeEnergies4D.boxProbExpect_sub_level' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DialDerivativeOfTheBoxFreeEnergyAndItsSecondDifferenceOverThreeEnergies4D.mean_second_difference_eq_levels_add_excess' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DialDerivativeOfTheBoxFreeEnergyAndItsSecondDifferenceOverThreeEnergies4D.hasDerivAt_freeSecondDiff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DialDerivativeOfTheBoxFreeEnergyAndItsSecondDifferenceOverThreeEnergies4D.abs_increment_sub_mul_le_of_majorant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DialDerivativeOfTheBoxFreeEnergyAndItsSecondDifferenceOverThreeEnergies4D.abs_increment_sub_mul_le_of_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DialDerivativeOfTheBoxFreeEnergyAndItsSecondDifferenceOverThreeEnergies4D.abs_increment_sub_mul_le_of_le_inv_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DialDerivativeOfTheBoxFreeEnergyAndItsSecondDifferenceOverThreeEnergies4D.freeSecondDiff_affine_of_excess_le_inv_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DialDerivativeOfTheBoxFreeEnergyAndItsSecondDifferenceOverThreeEnergies4D.freeSecondDiff_affine_of_excess_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DialDerivativeOfTheBoxFreeEnergyAndItsSecondDifferenceOverThreeEnergies4D.exists_dial_share_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DialDerivativeOfTheBoxFreeEnergyAndItsSecondDifferenceOverThreeEnergies4D.abs_excessSecondDiff_le_of_moving_centred' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,37 @@
+'Aperanton.CyclesFourSixEightDifferent4D.mem_codes_iff_of_mask' depends on axioms: [propext, Quot.sound]
+'Aperanton.CyclesFourSixEightDifferent4D.length_codes_eq_of_mask' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CyclesFourSixEightDifferent4D.maskD_shiftD_congr' depends on axioms: [propext, Quot.sound]
+'Aperanton.CyclesFourSixEightDifferent4D.sh_sh' depends on axioms: [propext, Quot.sound]
+'Aperanton.CyclesFourSixEightDifferent4D.shiftD_shiftD' depends on axioms: [propext, Quot.sound]
+'Aperanton.CyclesFourSixEightDifferent4D.negS' does not depend on any axioms
+'Aperanton.CyclesFourSixEightDifferent4D.sh_neg' depends on axioms: [propext, Quot.sound]
+'Aperanton.CyclesFourSixEightDifferent4D.shiftD_neg' depends on axioms: [propext, Quot.sound]
+'Aperanton.CyclesFourSixEightDifferent4D.pkey' depends on axioms: [propext]
+'Aperanton.CyclesFourSixEightDifferent4D.pkey_sc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CyclesFourSixEightDifferent4D.phi' depends on axioms: [propext]
+'Aperanton.CyclesFourSixEightDifferent4D.phi_def' depends on axioms: [propext]
+'Aperanton.CyclesFourSixEightDifferent4D.phiK' depends on axioms: [propext]
+'Aperanton.CyclesFourSixEightDifferent4D.phiK_eq' depends on axioms: [propext, Quot.sound]
+'Aperanton.CyclesFourSixEightDifferent4D.phi_perm' depends on axioms: [propext, Quot.sound]
+'Aperanton.CyclesFourSixEightDifferent4D.phi_map_sc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CyclesFourSixEightDifferent4D.shapesO_phi_sorted' depends on axioms: [propext]
+'Aperanton.CyclesFourSixEightDifferent4D.shapesO_phi_nodup' depends on axioms: [propext, Quot.sound]
+'Aperanton.CyclesFourSixEightDifferent4D.stabB' does not depend on any axioms
+'Aperanton.CyclesFourSixEightDifferent4D.shapesO_stab' does not depend on any axioms
+'Aperanton.CyclesFourSixEightDifferent4D.shift_eq_zero_of_mask' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CyclesFourSixEightDifferent4D.eq_of_maskD_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CyclesFourSixEightDifferent4D.nodup_ofShapes' depends on axioms: [propext, Quot.sound]
+'Aperanton.CyclesFourSixEightDifferent4D.descsO_masks_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CyclesFourSixEightDifferent4D.descs8_masks_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CyclesFourSixEightDifferent4D.descs8_pairwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CyclesFourSixEightDifferent4D.fam8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CyclesFourSixEightDifferent4D.length_fam8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CyclesFourSixEightDifferent4D.fam8_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CyclesFourSixEightDifferent4D.walkD_eq_of_linkSet_eq8' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

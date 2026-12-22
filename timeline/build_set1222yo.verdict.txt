@@ -1,0 +1,7 @@
+the set 1222yo: the build of the module of 2026-12-22 17:12:09 at HEAD 6d94137957; the root file is not rebuilt: another source's line stood uncommitted in it at every look of the hour before
+CB_RC=0 (lake build Aperanton.FlatChainOfLayersInTheLayerFormatAndTheCouplingsOfItsNeighbouringLayers4D)
+17652:✔ [9599/9599] Built Aperanton.FlatChainOfLayersInTheLayerFormatAndTheCouplingsOfItsNeighbouringLayers4D (23s)
+17653:Build completed successfully (9599 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2098 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1222yo.out)
+FlatChainOfLayersInTheLayerFormatAndTheCouplingsOfItsNeighbouringLayers4D: probe LEAN_RC=0, 29 questions, 29 answers, 29 with every axiom inside [propext, Classical.choice, Quot.sound], 0 with no axiom

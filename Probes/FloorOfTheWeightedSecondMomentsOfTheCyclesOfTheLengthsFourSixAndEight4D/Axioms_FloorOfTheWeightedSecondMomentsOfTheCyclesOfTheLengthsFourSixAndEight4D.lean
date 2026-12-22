@@ -1,0 +1,8 @@
+import Aperanton.FloorOfTheWeightedSecondMomentsOfTheCyclesOfTheLengthsFourSixAndEight4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.FloorOfTheFamilyEight4D.m2_oct_ge
+#print axioms Aperanton.FloorOfTheFamilyEight4D.sum_map_of_three_four_five
+#print axioms Aperanton.FloorOfTheFamilyEight4D.sum_descsO_by_free
+#print axioms Aperanton.FloorOfTheFamilyEight4D.floor8_le

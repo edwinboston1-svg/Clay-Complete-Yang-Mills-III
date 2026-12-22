@@ -1,0 +1,61 @@
+'Aperanton.CentredConditionFromTheTraceThePairsAndTheFloor4D.sq_add_le_of_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredConditionFromTheTraceThePairsAndTheFloor4D.continuous_diag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredConditionFromTheTraceThePairsAndTheFloor4D.wint_div_sub_one_add_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredConditionFromTheTraceThePairsAndTheFloor4D.optCoef' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredConditionFromTheTraceThePairsAndTheFloor4D.optFn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredConditionFromTheTraceThePairsAndTheFloor4D.remK' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredConditionFromTheTraceThePairsAndTheFloor4D.continuous_walkChar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredConditionFromTheTraceThePairsAndTheFloor4D.continuous_optFn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredConditionFromTheTraceThePairsAndTheFloor4D.vacLevel_wilsonP_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredConditionFromTheTraceThePairsAndTheFloor4D.halfTotal_wilsonP_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredConditionFromTheTraceThePairsAndTheFloor4D.continuous_remK' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredConditionFromTheTraceThePairsAndTheFloor4D.remK_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredConditionFromTheTraceThePairsAndTheFloor4D.remK_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredConditionFromTheTraceThePairsAndTheFloor4D.remK_posForm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredConditionFromTheTraceThePairsAndTheFloor4D.layerOf_eq_optSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredConditionFromTheTraceThePairsAndTheFloor4D.pairs_optSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredConditionFromTheTraceThePairsAndTheFloor4D.wint_remK_diag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredConditionFromTheTraceThePairsAndTheFloor4D.centred_le_of_trace_pairs_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredConditionFromTheTraceThePairsAndTheFloor4D.centred_lt_of_trace_pairs_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredConditionFromTheTraceThePairsAndTheFloor4D.su2_first_rung_from_tenth_of_pieces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

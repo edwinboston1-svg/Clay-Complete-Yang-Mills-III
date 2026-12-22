@@ -1,0 +1,113 @@
+'Aperanton.SiteIntegralOfCharactersOfSU2ByTheFirstFactor4D.rr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SiteIntegralOfCharactersOfSU2ByTheFirstFactor4D.rr_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SiteIntegralOfCharactersOfSU2ByTheFirstFactor4D.rr_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SiteIntegralOfCharactersOfSU2ByTheFirstFactor4D.chi_mul_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SiteIntegralOfCharactersOfSU2ByTheFirstFactor4D.chi_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SiteIntegralOfCharactersOfSU2ByTheFirstFactor4D.continuous_chi_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SiteIntegralOfCharactersOfSU2ByTheFirstFactor4D.integrable_of_continuous_su2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SiteIntegralOfCharactersOfSU2ByTheFirstFactor4D.continuous_prod_chi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SiteIntegralOfCharactersOfSU2ByTheFirstFactor4D.integral_chi_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SiteIntegralOfCharactersOfSU2ByTheFirstFactor4D.integral_chi_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SiteIntegralOfCharactersOfSU2ByTheFirstFactor4D.integral_chi_five' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SiteIntegralOfCharactersOfSU2ByTheFirstFactor4D.integral_chi_first_fin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SiteIntegralOfCharactersOfSU2ByTheFirstFactor4D.prod_erase_eq_prod_ite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SiteIntegralOfCharactersOfSU2ByTheFirstFactor4D.prod_eq_prod_fin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SiteIntegralOfCharactersOfSU2ByTheFirstFactor4D.sum_eq_sum_fin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SiteIntegralOfCharactersOfSU2ByTheFirstFactor4D.integral_chi_first' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SiteIntegralOfCharactersOfSU2ByTheFirstFactor4D.qUnit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SiteIntegralOfCharactersOfSU2ByTheFirstFactor4D.col_qUnit_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SiteIntegralOfCharactersOfSU2ByTheFirstFactor4D.col_qUnit_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SiteIntegralOfCharactersOfSU2ByTheFirstFactor4D.col_qUnit_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SiteIntegralOfCharactersOfSU2ByTheFirstFactor4D.col_qUnit_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SiteIntegralOfCharactersOfSU2ByTheFirstFactor4D.sum_qUnit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SiteIntegralOfCharactersOfSU2ByTheFirstFactor4D.chi_commutator_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SiteIntegralOfCharactersOfSU2ByTheFirstFactor4D.sum_qUnit_glue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SiteIntegralOfCharactersOfSU2ByTheFirstFactor4D.continuous_chi_commutator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SiteIntegralOfCharactersOfSU2ByTheFirstFactor4D.integral_commutator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SiteIntegralOfCharactersOfSU2ByTheFirstFactor4D.optSet' depends on axioms: [propext, Quot.sound]
+'Aperanton.SiteIntegralOfCharactersOfSU2ByTheFirstFactor4D.none_notMem_map' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SiteIntegralOfCharactersOfSU2ByTheFirstFactor4D.card_optSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SiteIntegralOfCharactersOfSU2ByTheFirstFactor4D.prod_optSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SiteIntegralOfCharactersOfSU2ByTheFirstFactor4D.sum_optSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SiteIntegralOfCharactersOfSU2ByTheFirstFactor4D.prod_optSet_erase_none' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SiteIntegralOfCharactersOfSU2ByTheFirstFactor4D.optSet_erase_some' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SiteIntegralOfCharactersOfSU2ByTheFirstFactor4D.optFun' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SiteIntegralOfCharactersOfSU2ByTheFirstFactor4D.optFun_none' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SiteIntegralOfCharactersOfSU2ByTheFirstFactor4D.optFun_some' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SiteIntegralOfCharactersOfSU2ByTheFirstFactor4D.integral_chi_first_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SiteIntegralOfCharactersOfSU2ByTheFirstFactor4D.integral_chi_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

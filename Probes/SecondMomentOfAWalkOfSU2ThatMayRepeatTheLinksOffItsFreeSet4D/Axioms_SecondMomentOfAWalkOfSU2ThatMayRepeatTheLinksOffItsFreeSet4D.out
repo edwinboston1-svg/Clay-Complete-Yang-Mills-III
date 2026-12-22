@@ -1,0 +1,21 @@
+'Aperanton.WalksThatRepeatLinks4D.length_filter_eq_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WalksThatRepeatLinks4D.su2_norm_integral_spin_walkMat_le_rep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalksThatRepeatLinks4D.su2_abs_integral_spinChar_walk_le_rep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalksThatRepeatLinks4D.su2_integral_walk_sq_le_rep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalksThatRepeatLinks4D.su2_integral_walk_sq_le_window_rep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalksThatRepeatLinks4D.su2_integral_trace_sq_le_window_rep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalksThatRepeatLinks4D.su2_walk_sq_bound_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WalksThatRepeatLinks4D.su2_integral_family_sq_le_window_rep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

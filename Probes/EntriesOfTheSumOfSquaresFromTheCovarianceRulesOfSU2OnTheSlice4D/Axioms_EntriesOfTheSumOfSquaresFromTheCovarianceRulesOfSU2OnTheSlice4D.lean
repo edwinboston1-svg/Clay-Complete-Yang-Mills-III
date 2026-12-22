@@ -1,0 +1,16 @@
+import Aperanton.EntriesOfTheSumOfSquaresFromTheCovarianceRulesOfSU2OnTheSlice4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.GramEntriesFromTheRules4D.weight_nonneg
+#print axioms Aperanton.GramEntriesFromTheRules4D.sq_integral_mul_weight_le
+#print axioms Aperanton.GramEntriesFromTheRules4D.sq_cov_le_mul
+#print axioms Aperanton.GramEntriesFromTheRules4D.sq_cov_le_mul_of_sq_le
+#print axioms Aperanton.GramEntriesFromTheRules4D.sq_le_of_abs_le_peel
+#print axioms Aperanton.GramEntriesFromTheRules4D.sq_le_of_abs_le_peel_of_sq_le
+#print axioms Aperanton.GramEntriesFromTheRules4D.su2_sq_cov_walk_le
+#print axioms Aperanton.GramEntriesFromTheRules4D.su2_sq_cov_square_le
+#print axioms Aperanton.GramEntriesFromTheRules4D.su2_sq_cov_square_one_link_le
+#print axioms Aperanton.GramEntriesFromTheRules4D.su2_sq_cov_square_two_links_le
+#print axioms Aperanton.GramEntriesFromTheRules4D.su2_integral_walk_sq_le_total
+#print axioms Aperanton.GramEntriesFromTheRules4D.su2_integral_square_sq_le_total

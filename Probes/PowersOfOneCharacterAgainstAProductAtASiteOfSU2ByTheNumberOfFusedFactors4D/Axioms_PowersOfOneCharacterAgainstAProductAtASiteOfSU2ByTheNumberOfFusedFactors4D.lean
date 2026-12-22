@@ -1,0 +1,32 @@
+import Aperanton.PowersOfOneCharacterAgainstAProductAtASiteOfSU2ByTheNumberOfFusedFactors4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.PowersOfOneCharacterAtASiteOfSU2.chi_one
+#print axioms Aperanton.PowersOfOneCharacterAtASiteOfSU2.copyFun
+#print axioms Aperanton.PowersOfOneCharacterAtASiteOfSU2.copySet
+#print axioms Aperanton.PowersOfOneCharacterAtASiteOfSU2.card_copySet
+#print axioms Aperanton.PowersOfOneCharacterAtASiteOfSU2.prod_copySet
+#print axioms Aperanton.PowersOfOneCharacterAtASiteOfSU2.copySet_erase_inl
+#print axioms Aperanton.PowersOfOneCharacterAtASiteOfSU2.copySet_erase_inr
+#print axioms Aperanton.PowersOfOneCharacterAtASiteOfSU2.prod_copySet_erase_inl
+#print axioms Aperanton.PowersOfOneCharacterAtASiteOfSU2.integral_chi_pow_succ
+#print axioms Aperanton.PowersOfOneCharacterAtASiteOfSU2.wF
+#print axioms Aperanton.PowersOfOneCharacterAtASiteOfSU2.wF_zero
+#print axioms Aperanton.PowersOfOneCharacterAtASiteOfSU2.wF_one
+#print axioms Aperanton.PowersOfOneCharacterAtASiteOfSU2.wF_succ_succ
+#print axioms Aperanton.PowersOfOneCharacterAtASiteOfSU2.wF_nonneg
+#print axioms Aperanton.PowersOfOneCharacterAtASiteOfSU2.wF_nonneg'
+#print axioms Aperanton.PowersOfOneCharacterAtASiteOfSU2.wF_anti
+#print axioms Aperanton.PowersOfOneCharacterAtASiteOfSU2.wF_succ
+#print axioms Aperanton.PowersOfOneCharacterAtASiteOfSU2.fuse
+#print axioms Aperanton.PowersOfOneCharacterAtASiteOfSU2.rest
+#print axioms Aperanton.PowersOfOneCharacterAtASiteOfSU2.fuse_mul_erase
+#print axioms Aperanton.PowersOfOneCharacterAtASiteOfSU2.erase_sdiff_erase
+#print axioms Aperanton.PowersOfOneCharacterAtASiteOfSU2.sum_fuse_erase
+#print axioms Aperanton.PowersOfOneCharacterAtASiteOfSU2.integral_chi_pow_prod_aux
+#print axioms Aperanton.PowersOfOneCharacterAtASiteOfSU2.integral_chi_pow_prod
+#print axioms Aperanton.PowersOfOneCharacterAtASiteOfSU2.rest_empty
+#print axioms Aperanton.PowersOfOneCharacterAtASiteOfSU2.wF_zero_zero
+#print axioms Aperanton.PowersOfOneCharacterAtASiteOfSU2.wF_one_one
+#print axioms Aperanton.PowersOfOneCharacterAtASiteOfSU2.integral_chi_pow_mul_chi

@@ -1,0 +1,59 @@
+'Aperanton.NumberOfTheExponentOnTheSliceOfSideFour4D.level_one_window_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumberOfTheExponentOnTheSliceOfSideFour4D.momentCeiling_generic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumberOfTheExponentOnTheSliceOfSideFour4D.closedN_values_to_fifty' depends on axioms: [propext]
+'Aperanton.NumberOfTheExponentOnTheSliceOfSideFour4D.card_closedWalks_four_to_fifty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumberOfTheExponentOnTheSliceOfSideFour4D.Ntab' does not depend on any axioms
+'Aperanton.NumberOfTheExponentOnTheSliceOfSideFour4D.card_closedWalks_eq_Ntab' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumberOfTheExponentOnTheSliceOfSideFour4D.sum_table_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumberOfTheExponentOnTheSliceOfSideFour4D.term_crude_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumberOfTheExponentOnTheSliceOfSideFour4D.sum_exponent_from_eight_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumberOfTheExponentOnTheSliceOfSideFour4D.muC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NumberOfTheExponentOnTheSliceOfSideFour4D.muC_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumberOfTheExponentOnTheSliceOfSideFour4D.muC_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumberOfTheExponentOnTheSliceOfSideFour4D.muC_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NumberOfTheExponentOnTheSliceOfSideFour4D.muC_of_eight_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumberOfTheExponentOnTheSliceOfSideFour4D.sum_low_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumberOfTheExponentOnTheSliceOfSideFour4D.exponent_uniform_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumberOfTheExponentOnTheSliceOfSideFour4D.exponent_family_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumberOfTheExponentOnTheSliceOfSideFour4D.exp_uniform_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumberOfTheExponentOnTheSliceOfSideFour4D.exp_family_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumberOfTheExponentOnTheSliceOfSideFour4D.card_link_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumberOfTheExponentOnTheSliceOfSideFour4D.halfLayer_side_four_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumberOfTheExponentOnTheSliceOfSideFour4D.halfLayer_side_four_le_of_family' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

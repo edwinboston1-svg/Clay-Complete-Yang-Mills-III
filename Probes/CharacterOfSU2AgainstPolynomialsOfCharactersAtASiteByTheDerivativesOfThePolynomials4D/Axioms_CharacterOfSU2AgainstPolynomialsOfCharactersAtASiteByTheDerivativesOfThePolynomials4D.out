@@ -1,0 +1,136 @@
+'Aperanton.CharacterAgainstPolynomialsOfCharactersAtASite.prodS' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharacterAgainstPolynomialsOfCharactersAtASite.polyProd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharacterAgainstPolynomialsOfCharactersAtASite.continuous_prodS' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharacterAgainstPolynomialsOfCharactersAtASite.continuous_eval_chi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharacterAgainstPolynomialsOfCharactersAtASite.continuous_polyProd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharacterAgainstPolynomialsOfCharactersAtASite.restI' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharacterAgainstPolynomialsOfCharactersAtASite.restId' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharacterAgainstPolynomialsOfCharactersAtASite.rest0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharacterAgainstPolynomialsOfCharactersAtASite.restF' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharacterAgainstPolynomialsOfCharactersAtASite.restG' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharacterAgainstPolynomialsOfCharactersAtASite.restGd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharacterAgainstPolynomialsOfCharactersAtASite.continuous_restI' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharacterAgainstPolynomialsOfCharactersAtASite.continuous_restId' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharacterAgainstPolynomialsOfCharactersAtASite.continuous_rest0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharacterAgainstPolynomialsOfCharactersAtASite.continuous_restF' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharacterAgainstPolynomialsOfCharactersAtASite.continuous_restG' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharacterAgainstPolynomialsOfCharactersAtASite.continuous_restGd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharacterAgainstPolynomialsOfCharactersAtASite.FirstRule' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharacterAgainstPolynomialsOfCharactersAtASite.PolyRuleAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharacterAgainstPolynomialsOfCharactersAtASite.integral_eval_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharacterAgainstPolynomialsOfCharactersAtASite.integral_eval_monomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharacterAgainstPolynomialsOfCharactersAtASite.eval_X_mul_derivative_monomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharacterAgainstPolynomialsOfCharactersAtASite.integral_eval_X_mul_derivative_monomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharacterAgainstPolynomialsOfCharactersAtASite.integral_eval_derivative_monomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharacterAgainstPolynomialsOfCharactersAtASite.restI_copy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharacterAgainstPolynomialsOfCharactersAtASite.restId_copy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharacterAgainstPolynomialsOfCharactersAtASite.rest0_copy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharacterAgainstPolynomialsOfCharactersAtASite.restGd_copy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharacterAgainstPolynomialsOfCharactersAtASite.restF_copy_inr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharacterAgainstPolynomialsOfCharactersAtASite.restF_copy_inl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharacterAgainstPolynomialsOfCharactersAtASite.polyRule_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharacterAgainstPolynomialsOfCharactersAtASite.restI_insert' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharacterAgainstPolynomialsOfCharactersAtASite.rest0_insert' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharacterAgainstPolynomialsOfCharactersAtASite.restF_insert' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharacterAgainstPolynomialsOfCharactersAtASite.restId_insert_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharacterAgainstPolynomialsOfCharactersAtASite.restGd_insert_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharacterAgainstPolynomialsOfCharactersAtASite.polyProd_erase_insert' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharacterAgainstPolynomialsOfCharactersAtASite.restId_insert_of_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharacterAgainstPolynomialsOfCharactersAtASite.restGd_insert_of_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharacterAgainstPolynomialsOfCharactersAtASite.polyRule' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharacterAgainstPolynomialsOfCharactersAtASite.firstRule_open' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharacterAgainstPolynomialsOfCharactersAtASite.firstRule_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharacterAgainstPolynomialsOfCharactersAtASite.polyRule_open' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharacterAgainstPolynomialsOfCharactersAtASite.continuous_chi_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CharacterAgainstPolynomialsOfCharactersAtASite.polyRule_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

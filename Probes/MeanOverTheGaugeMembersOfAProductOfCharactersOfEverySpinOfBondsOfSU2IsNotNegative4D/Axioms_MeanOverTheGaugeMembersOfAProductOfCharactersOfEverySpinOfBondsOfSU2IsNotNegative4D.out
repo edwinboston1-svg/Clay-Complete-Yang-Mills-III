@@ -1,0 +1,39 @@
+'Aperanton.PositivityOfTheSpinCharactersOfBonds4D.IsGram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PositivityOfTheSpinCharactersOfBonds4D.isGram_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PositivityOfTheSpinCharactersOfBonds4D.IsGram.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PositivityOfTheSpinCharactersOfBonds4D.IsGram.prod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivityOfTheSpinCharactersOfBonds4D.IsGram.integral_site' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivityOfTheSpinCharactersOfBonds4D.char_mul_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivityOfTheSpinCharactersOfBonds4D.gB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PositivityOfTheSpinCharactersOfBonds4D.continuous_gB' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivityOfTheSpinCharactersOfBonds4D.spinChar_translate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivityOfTheSpinCharactersOfBonds4D.isGram_bond' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivityOfTheSpinCharactersOfBonds4D.spinProd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PositivityOfTheSpinCharactersOfBonds4D.integral_prod_spinChar_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivityOfTheSpinCharactersOfBonds4D.spinChar_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivityOfTheSpinCharactersOfBonds4D.integral_spinChars_mul_prodF_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivityOfTheSpinCharactersOfBonds4D.integral_sq_sub_one_mul_prodF_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivityOfTheSpinCharactersOfBonds4D.integral_bond_mul_spinChars_mul_prodF_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

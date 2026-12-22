@@ -1,0 +1,74 @@
+'Aperanton.TelescopedSplitOfTheCutLayer4D.tiltB_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TelescopedSplitOfTheCutLayer4D.spinLevel_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TelescopedSplitOfTheCutLayer4D.cJ_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TelescopedSplitOfTheCutLayer4D.ballot_tabD' does not depend on any axioms
+'Aperanton.TelescopedSplitOfTheCutLayer4D.tiltZ_window_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TelescopedSplitOfTheCutLayer4D.cJ_le_of_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TelescopedSplitOfTheCutLayer4D.cJ_two_window_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TelescopedSplitOfTheCutLayer4D.cJ_three_window_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TelescopedSplitOfTheCutLayer4D.cJ_four_window_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TelescopedSplitOfTheCutLayer4D.cJ_five_window_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TelescopedSplitOfTheCutLayer4D.cJ_six_window_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TelescopedSplitOfTheCutLayer4D.prod_add_telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TelescopedSplitOfTheCutLayer4D.prod_full_eq_telescope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TelescopedSplitOfTheCutLayer4D.leadF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TelescopedSplitOfTheCutLayer4D.oneF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TelescopedSplitOfTheCutLayer4D.pairF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TelescopedSplitOfTheCutLayer4D.oneJ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TelescopedSplitOfTheCutLayer4D.pairJ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TelescopedSplitOfTheCutLayer4D.oneJ_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TelescopedSplitOfTheCutLayer4D.pairJ_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TelescopedSplitOfTheCutLayer4D.oneLayer_eq_integral_leadF' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TelescopedSplitOfTheCutLayer4D.continuous_halfOn_site' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TelescopedSplitOfTheCutLayer4D.continuous_cutOn_site' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TelescopedSplitOfTheCutLayer4D.continuous_halfOn_joint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TelescopedSplitOfTheCutLayer4D.continuous_cutOn_joint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TelescopedSplitOfTheCutLayer4D.continuous_leadF_joint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TelescopedSplitOfTheCutLayer4D.continuous_oneF_joint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TelescopedSplitOfTheCutLayer4D.continuous_pairF_joint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TelescopedSplitOfTheCutLayer4D.continuous_leadF_site' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TelescopedSplitOfTheCutLayer4D.continuous_oneF_site' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TelescopedSplitOfTheCutLayer4D.continuous_pairF_site' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TelescopedSplitOfTheCutLayer4D.integral_three_sums' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TelescopedSplitOfTheCutLayer4D.three_sums_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TelescopedSplitOfTheCutLayer4D.cutProd_sub_halfProd_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TelescopedSplitOfTheCutLayer4D.hiLayerJ_eq_leading_add_one_add_pairs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TelescopedSplitOfTheCutLayer4D.continuous_oneLayer_slice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TelescopedSplitOfTheCutLayer4D.continuous_oneJ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TelescopedSplitOfTheCutLayer4D.continuous_pairJ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TelescopedSplitOfTheCutLayer4D.integral_hiLayerJ_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

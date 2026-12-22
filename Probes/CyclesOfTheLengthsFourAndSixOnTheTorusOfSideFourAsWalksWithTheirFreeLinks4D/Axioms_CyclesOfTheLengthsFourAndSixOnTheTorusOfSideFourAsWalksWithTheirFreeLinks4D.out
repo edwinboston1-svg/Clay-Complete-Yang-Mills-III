@@ -1,0 +1,71 @@
+'Aperanton.CyclesFourSixOnTheTorus4D.codesD' does not depend on any axioms
+'Aperanton.CyclesFourSixOnTheTorus4D.tcodesD' depends on axioms: [propext]
+'Aperanton.CyclesFourSixOnTheTorus4D.nodupB' does not depend on any axioms
+'Aperanton.CyclesFourSixOnTheTorus4D.nodup_of_nodupB' depends on axioms: [propext, Quot.sound]
+'Aperanton.CyclesFourSixOnTheTorus4D.goodD' depends on axioms: [propext]
+'Aperanton.CyclesFourSixOnTheTorus4D.goodD_spec' depends on axioms: [propext, Quot.sound]
+'Aperanton.CyclesFourSixOnTheTorus4D.walkD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CyclesFourSixOnTheTorus4D.freeD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CyclesFourSixOnTheTorus4D.map_lcode_walkD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CyclesFourSixOnTheTorus4D.chained_walkD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CyclesFourSixOnTheTorus4D.nodup_links_walkD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CyclesFourSixOnTheTorus4D.length_walkD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CyclesFourSixOnTheTorus4D.walkD_ne_nil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CyclesFourSixOnTheTorus4D.mem_walkD_iff_testBit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CyclesFourSixOnTheTorus4D.mutuallyFree_freeD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CyclesFourSixOnTheTorus4D.freeD_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CyclesFourSixOnTheTorus4D.card_freeD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CyclesFourSixOnTheTorus4D.sites64' does not depend on any axioms
+'Aperanton.CyclesFourSixOnTheTorus4D.ofShapes' does not depend on any axioms
+'Aperanton.CyclesFourSixOnTheTorus4D.shapesP' does not depend on any axioms
+'Aperanton.CyclesFourSixOnTheTorus4D.shapesH' does not depend on any axioms
+'Aperanton.CyclesFourSixOnTheTorus4D.descsP' does not depend on any axioms
+'Aperanton.CyclesFourSixOnTheTorus4D.descsL' does not depend on any axioms
+'Aperanton.CyclesFourSixOnTheTorus4D.descsH' does not depend on any axioms
+'Aperanton.CyclesFourSixOnTheTorus4D.descs' does not depend on any axioms
+'Aperanton.CyclesFourSixOnTheTorus4D.length_descsP' does not depend on any axioms
+'Aperanton.CyclesFourSixOnTheTorus4D.length_descsL' does not depend on any axioms
+'Aperanton.CyclesFourSixOnTheTorus4D.length_descsH' does not depend on any axioms
+'Aperanton.CyclesFourSixOnTheTorus4D.length_descs' depends on axioms: [propext]
+'Aperanton.CyclesFourSixOnTheTorus4D.descsP_good' depends on axioms: [propext]
+'Aperanton.CyclesFourSixOnTheTorus4D.descsL_good' depends on axioms: [propext]
+'Aperanton.CyclesFourSixOnTheTorus4D.descsH_good' depends on axioms: [propext]
+'Aperanton.CyclesFourSixOnTheTorus4D.descs_good' depends on axioms: [propext]
+'Aperanton.CyclesFourSixOnTheTorus4D.good_of_mem' depends on axioms: [propext, Quot.sound]
+'Aperanton.CyclesFourSixOnTheTorus4D.mem_descs_of_mem_descsP' depends on axioms: [propext]
+'Aperanton.CyclesFourSixOnTheTorus4D.mem_descs_of_mem_descsL' depends on axioms: [propext]
+'Aperanton.CyclesFourSixOnTheTorus4D.mem_descs_of_mem_descsH' depends on axioms: [propext]
+'Aperanton.CyclesFourSixOnTheTorus4D.descsP_shape' does not depend on any axioms
+'Aperanton.CyclesFourSixOnTheTorus4D.descsL_shape' does not depend on any axioms
+'Aperanton.CyclesFourSixOnTheTorus4D.descsH_shape' does not depend on any axioms
+'Aperanton.CyclesFourSixOnTheTorus4D.count_descsH_two' does not depend on any axioms
+'Aperanton.CyclesFourSixOnTheTorus4D.count_descsH_three' does not depend on any axioms
+'Aperanton.CyclesFourSixOnTheTorus4D.count_descsH_four' does not depend on any axioms
+'Aperanton.CyclesFourSixOnTheTorus4D.mergeF' does not depend on any axioms
+'Aperanton.CyclesFourSixOnTheTorus4D.mergeF_perm' depends on axioms: [propext]
+'Aperanton.CyclesFourSixOnTheTorus4D.splitAlt' does not depend on any axioms
+'Aperanton.CyclesFourSixOnTheTorus4D.splitAlt_perm' does not depend on any axioms
+'Aperanton.CyclesFourSixOnTheTorus4D.msortF' does not depend on any axioms
+'Aperanton.CyclesFourSixOnTheTorus4D.msortF_perm' depends on axioms: [propext]
+'Aperanton.CyclesFourSixOnTheTorus4D.incB' does not depend on any axioms
+'Aperanton.CyclesFourSixOnTheTorus4D.pairwise_of_incB' depends on axioms: [propext, Quot.sound]
+'Aperanton.CyclesFourSixOnTheTorus4D.nodup_of_incB_msortF' depends on axioms: [propext, Quot.sound]
+'Aperanton.CyclesFourSixOnTheTorus4D.maskD' depends on axioms: [propext]
+'Aperanton.CyclesFourSixOnTheTorus4D.descs_masks_sorted' depends on axioms: [propext]
+'Aperanton.CyclesFourSixOnTheTorus4D.descs_masks_nodup' depends on axioms: [propext, Quot.sound]
+'Aperanton.CyclesFourSixOnTheTorus4D.maskD_eq_of_linkSet_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CyclesFourSixOnTheTorus4D.descs_pairwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CyclesFourSixOnTheTorus4D.fam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CyclesFourSixOnTheTorus4D.length_fam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CyclesFourSixOnTheTorus4D.fam_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CyclesFourSixOnTheTorus4D.axesD' depends on axioms: [propext]
+'Aperanton.CyclesFourSixOnTheTorus4D.plaqD' depends on axioms: [propext, Quot.sound]
+'Aperanton.CyclesFourSixOnTheTorus4D.mvs_of_mem_descsP' depends on axioms: [propext, Quot.sound]
+'Aperanton.CyclesFourSixOnTheTorus4D.walkD_of_mem_descsP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CyclesFourSixOnTheTorus4D.walkVal_walkD_of_mem_descsP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CyclesFourSixOnTheTorus4D.links_walkD_of_mem_descsP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0
