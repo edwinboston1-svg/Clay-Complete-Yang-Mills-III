@@ -1869,6 +1869,10 @@
 2096	cited, not imported by the main module	ColdSequenceFromAnyPowersAtFinitelyManyRungsAndLossesOfPowerThreeHalvesAfter4D	root 2096
 2097	cited, not imported by the main module	LayerWithTheSpinOneAtOneLinkOnTheSliceOfSideFourAtTheWindowIsAtMostANumber4D	root 2097
 2098	cited, not imported by the main module	FlatChainOfLayersInTheLayerFormatAndTheCouplingsOfItsNeighbouringLayers4D	root 2098
+2099	cited, not imported by the main module	PotentialsOfThePuncturedShellsAtTwoCoarseFieldsThatDifferOnTheInnermostShell4D	root 2099
+2100	cited, not imported by the main module	PolynomialsOfTheBondsOfAFamilyOfSU2WithABondThroughTheGaugeMembersAtASite4D	root 2100
+2101	cited, not imported by the main module	FirstRungOfSU2FromTheLeadingTermAndTheWeightOfTheTermsAfterItInTheCutLayer4D	root 2101
+2102	cited, not imported by the main module	PointOfMinimumOfAFlatChainMovesLittleFarFromAChangeOfItsHeadPotential4D	root 2102
 -	cited, not imported by the main module	AffineNodeDeterminant	
 -	cited, not imported by the main module	AffineNodeEdgeForm	
 -	imported by the main module	BlockedWitnessTransport	

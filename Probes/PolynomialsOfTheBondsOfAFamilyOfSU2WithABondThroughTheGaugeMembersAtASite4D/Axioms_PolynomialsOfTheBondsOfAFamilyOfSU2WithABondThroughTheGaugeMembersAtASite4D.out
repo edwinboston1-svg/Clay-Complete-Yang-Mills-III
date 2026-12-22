@@ -1,0 +1,36 @@
+'Aperanton.PolynomialsOfTheBondsOfAFamily4D.isGram_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PolynomialsOfTheBondsOfAFamily4D.isGram_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PolynomialsOfTheBondsOfAFamily4D.PosType' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PolynomialsOfTheBondsOfAFamily4D.posType_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PolynomialsOfTheBondsOfAFamily4D.posType_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PolynomialsOfTheBondsOfAFamily4D.posType_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PolynomialsOfTheBondsOfAFamily4D.posType_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PolynomialsOfTheBondsOfAFamily4D.posType_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PolynomialsOfTheBondsOfAFamily4D.posType_spinChar_bond' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PolynomialsOfTheBondsOfAFamily4D.posType_bond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PolynomialsOfTheBondsOfAFamily4D.integral_nonneg_of_posType' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PolynomialsOfTheBondsOfAFamily4D.polyF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PolynomialsOfTheBondsOfAFamily4D.continuous_polyF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PolynomialsOfTheBondsOfAFamily4D.PP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PolynomialsOfTheBondsOfAFamily4D.TP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PolynomialsOfTheBondsOfAFamily4D.posType_polyF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PolynomialsOfTheBondsOfAFamily4D.PP_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PolynomialsOfTheBondsOfAFamily4D.TP_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PolynomialsOfTheBondsOfAFamily4D.polyProd_update_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PolynomialsOfTheBondsOfAFamily4D.polyF_update' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PolynomialsOfTheBondsOfAFamily4D.prod_off_update' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PolynomialsOfTheBondsOfAFamily4D.poly_site_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PolynomialsOfTheBondsOfAFamily4D.poly_site_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PolynomialsOfTheBondsOfAFamily4D.inner_poly_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PolynomialsOfTheBondsOfAFamily4D.inner_poly_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PolynomialsOfTheBondsOfAFamily4D.TP_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PolynomialsOfTheBondsOfAFamily4D.TP_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

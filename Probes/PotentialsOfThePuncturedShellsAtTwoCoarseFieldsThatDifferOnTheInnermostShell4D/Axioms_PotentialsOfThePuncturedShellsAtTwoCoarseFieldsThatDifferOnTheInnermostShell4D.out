@@ -1,0 +1,22 @@
+'Aperanton.PuncturedPotentialsAtTwoCoarseFields4D.puncturedLayerCoupling_congr_coarse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PuncturedPotentialsAtTwoCoarseFields4D.puncturedOuterPot_congr_coarse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PuncturedPotentialsAtTwoCoarseFields4D.innerShellField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PuncturedPotentialsAtTwoCoarseFields4D.puncturedInnerPot_sub_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PuncturedPotentialsAtTwoCoarseFields4D.innerCoarseCrossConst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PuncturedPotentialsAtTwoCoarseFields4D.innerCoarseCrossConst_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PuncturedPotentialsAtTwoCoarseFields4D.puncturedInnerPot_cross_coarse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

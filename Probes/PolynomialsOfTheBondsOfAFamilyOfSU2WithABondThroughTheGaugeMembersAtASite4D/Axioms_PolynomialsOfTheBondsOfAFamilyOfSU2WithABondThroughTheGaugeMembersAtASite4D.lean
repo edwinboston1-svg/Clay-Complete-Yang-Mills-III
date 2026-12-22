@@ -1,0 +1,31 @@
+import Aperanton.PolynomialsOfTheBondsOfAFamilyOfSU2WithABondThroughTheGaugeMembersAtASite4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.PolynomialsOfTheBondsOfAFamily4D.isGram_add
+#print axioms Aperanton.PolynomialsOfTheBondsOfAFamily4D.isGram_const
+#print axioms Aperanton.PolynomialsOfTheBondsOfAFamily4D.PosType
+#print axioms Aperanton.PolynomialsOfTheBondsOfAFamily4D.posType_const
+#print axioms Aperanton.PolynomialsOfTheBondsOfAFamily4D.posType_add
+#print axioms Aperanton.PolynomialsOfTheBondsOfAFamily4D.posType_mul
+#print axioms Aperanton.PolynomialsOfTheBondsOfAFamily4D.posType_smul
+#print axioms Aperanton.PolynomialsOfTheBondsOfAFamily4D.posType_prod
+#print axioms Aperanton.PolynomialsOfTheBondsOfAFamily4D.posType_spinChar_bond
+#print axioms Aperanton.PolynomialsOfTheBondsOfAFamily4D.posType_bond
+#print axioms Aperanton.PolynomialsOfTheBondsOfAFamily4D.integral_nonneg_of_posType
+#print axioms Aperanton.PolynomialsOfTheBondsOfAFamily4D.polyF
+#print axioms Aperanton.PolynomialsOfTheBondsOfAFamily4D.continuous_polyF
+#print axioms Aperanton.PolynomialsOfTheBondsOfAFamily4D.PP
+#print axioms Aperanton.PolynomialsOfTheBondsOfAFamily4D.TP
+#print axioms Aperanton.PolynomialsOfTheBondsOfAFamily4D.posType_polyF
+#print axioms Aperanton.PolynomialsOfTheBondsOfAFamily4D.PP_nonneg
+#print axioms Aperanton.PolynomialsOfTheBondsOfAFamily4D.TP_nonneg
+#print axioms Aperanton.PolynomialsOfTheBondsOfAFamily4D.polyProd_update_mem
+#print axioms Aperanton.PolynomialsOfTheBondsOfAFamily4D.polyF_update
+#print axioms Aperanton.PolynomialsOfTheBondsOfAFamily4D.prod_off_update
+#print axioms Aperanton.PolynomialsOfTheBondsOfAFamily4D.poly_site_open
+#print axioms Aperanton.PolynomialsOfTheBondsOfAFamily4D.poly_site_closed
+#print axioms Aperanton.PolynomialsOfTheBondsOfAFamily4D.inner_poly_open
+#print axioms Aperanton.PolynomialsOfTheBondsOfAFamily4D.inner_poly_closed
+#print axioms Aperanton.PolynomialsOfTheBondsOfAFamily4D.TP_open
+#print axioms Aperanton.PolynomialsOfTheBondsOfAFamily4D.TP_closed

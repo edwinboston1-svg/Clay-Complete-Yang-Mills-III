@@ -1,0 +1,32 @@
+'Aperanton.PointOfMinimumOfAFlatChainMovesLittleFarFromAChangeOfItsHeadPotential4D.revLay' does not depend on any axioms
+'Aperanton.PointOfMinimumOfAFlatChainMovesLittleFarFromAChangeOfItsHeadPotential4D.setLayer_revLay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PointOfMinimumOfAFlatChainMovesLittleFarFromAChangeOfItsHeadPotential4D.setLayer_revLay_of_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PointOfMinimumOfAFlatChainMovesLittleFarFromAChangeOfItsHeadPotential4D.layerDist_revLay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PointOfMinimumOfAFlatChainMovesLittleFarFromAChangeOfItsHeadPotential4D.layerCrossOn_revLay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PointOfMinimumOfAFlatChainMovesLittleFarFromAChangeOfItsHeadPotential4D.layerForceOn_revLay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PointOfMinimumOfAFlatChainMovesLittleFarFromAChangeOfItsHeadPotential4D.sum_ite_eq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PointOfMinimumOfAFlatChainMovesLittleFarFromAChangeOfItsHeadPotential4D.flatHead_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PointOfMinimumOfAFlatChainMovesLittleFarFromAChangeOfItsHeadPotential4D.layerForceOn_comp_flatHead' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PointOfMinimumOfAFlatChainMovesLittleFarFromAChangeOfItsHeadPotential4D.chain_rows_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PointOfMinimumOfAFlatChainMovesLittleFarFromAChangeOfItsHeadPotential4D.flatChain_minimiser_displacement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

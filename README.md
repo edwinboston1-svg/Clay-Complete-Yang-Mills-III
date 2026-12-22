@@ -1,10 +1,10 @@
 # ClayMasterAssembly4D: the verification folder
 
 Main file: `Aperanton/ClayMasterAssembly4D.lean` (Lean 4.35.0, Mathlib at the revision pinned in
-`lake-manifest.json`). Library commit: `9e248e9e487238715fe50fa7579cd95650752333`, 2026-12-22.
+`lake-manifest.json`). Library commit: `da491dac370013b2371c0d1a16185c9d57ab8cf9`, 2026-12-22.
 The main file is the library's file as of commit `8fe940b75e1997b5697f10452d5dea5f543e1365`.
 
-The [index](INDEX.md) links all 1,995 Lean modules. Its first table lists the 995 files
+The [index](INDEX.md) links all 1,999 Lean modules. Its first table lists the 999 files
 beyond the first 1,000 shown on GitHub.
 
 The [sparse Wilson comparison](Aperanton/SparseWilson4D.lean) accompanies Sections 6.2
@@ -18,15 +18,15 @@ below).
 
 ## 1. What is in the folder
 
-* `Aperanton/`: 1,995 library modules. 914 are the main module and every library module it
-  imports, down to Mathlib. 1081 more are the modules cited beside the main file that it does not
+* `Aperanton/`: 1,999 library modules. 914 are the main module and every library module it
+  imports, down to Mathlib. 1085 more are the modules cited beside the main file that it does not
   import, with their imports; among them are the roots entered after the main file (section 4)
   and every module of the library that the preprint names.
   `MODULES.tab.txt` lists every module with its root line in the library and its place.
 * `Aperanton.lean`: the root file. It imports the main module, then the cited modules.
 * `lakefile.toml`, `lean-toolchain`, `lake-manifest.json`: the package files of the library.
 * `Probes/`: for each module that has one, the axiom probe `Axioms_<Module>.lean` and its
-  record `Axioms_<Module>.out` (2,750 files).
+  record `Axioms_<Module>.out` (2,758 files).
 * `records/`: the records of the five entries of the main module (the root builds, the probe
   runs, the compiles of the text alone before the entries).
 * `timeline/`: the dated records of the two folders of the library at the commit above. For each
@@ -48,7 +48,7 @@ files of the library at the commit above. The module list follows both `import` 
 1. Install `elan` (the Lean toolchain manager). The file `lean-toolchain` selects Lean 4.35.0.
 2. In this folder: `lake exe cache get` (the compiled files of Mathlib at the pinned revision).
 3. `lake build Aperanton.ClayMasterAssembly4D` compiles the main module and the 913 library
-   modules it imports. `lake build` compiles all 1,995.
+   modules it imports. `lake build` compiles all 1,999.
 4. The axioms: `lake env lean Probes/ClayMasterAssembly4D/Axioms_ClayMasterAssembly4D.lean`.
    Compare the output with `Probes/ClayMasterAssembly4D/Axioms_ClayMasterAssembly4D.out`:
    58 statements; 57 depend on `propext`, `Classical.choice`, `Quot.sound` and one
@@ -89,16 +89,16 @@ includes the exit code on the last line.
 A build of this folder from an empty `.lake` directory was not run before the folder was
 written. The files are the library's, and every import of a file of the folder is a file of the
 folder or of a pinned dependency (Mathlib, Batteries). The library's own records are the build of
-record. At the commit above the record of the last entry (`timeline/build_set1222yo.verdict.txt`)
-reads: the module of root 2098 built with no error line, and the root file of the commit, 2,098
+record. At the commit above the record of the last entry (`timeline/build_set1222yp.verdict.txt`)
+reads: the module of root 2102 built with no error line, and the root file of the commit, 2,102
 lines, elaborated as a file of imports with no error line.
 
 ## 4. The roots entered after the main file
 
-The library's root file has 2,098 lines at the commit above; the main file is root 1264. The
-834 modules of the roots 1265 to 2098 are in this folder with their imports and their probes.
+The library's root file has 2,102 lines at the commit above; the main file is root 1264. The
+838 modules of the roots 1265 to 2102 are in this folder with their imports and their probes.
 Each probe record `Probes/<Module>/Axioms_<Module>.out` lists the axioms of every statement of
-its module; for the roots 1338 to 2098 (18,243 statements in 761 modules) every statement
+its module; for the roots 1338 to 2102 (18,294 statements in 765 modules) every statement
 depends on `propext`, `Classical.choice` and `Quot.sound` only.
 
 The roots entered on 2026-12-15:
@@ -757,11 +757,11 @@ interval of root 1973.
   a block at a distance between `4` and `M − 1` from `z₀`, a set that carries no hypothesis
   (`concentricBall_second_variation_of_farPlaquettes_le`).
 
-The roots entered after those, later on 2026-12-22 (2020 to 2098), from 06:05:49 to 17:12:19 at
+The roots entered after those, later on 2026-12-22 (2020 to 2102), from 06:05:49 to 17:34:44 at
 the offset −05:00 from UTC. Each module's header states its statements with every hypothesis they
 take, and the table below lists the modules. For each root, `timeline/ROOTS.tsv` gives the commit
 of the library that entered it and the time of that commit; the second list below gives that time
-and the subject of the module for each of these 79 roots. The first bullets cite statements of
+and the subject of the module for each of these 83 roots. The first bullets cite statements of
 these roots on the first rung of SU(2), in the notation of the bullets on the roots 1978 to 2019:
 the slice is `fun _ : Fin 3 ↦ 2 * 2`, the weight of the slice is `spatW SU2Group (wilsonP χ β) V`,
 `q` is its integral over the slice, and the window is `32956/100000 ≤ β ≤ 32957/100000`.
@@ -800,14 +800,20 @@ the slice is `fun _ : Fin 3 ↦ 2 * 2`, the weight of the slice is `spatW SU2Gro
   (`oneLayer_side_four_window_le`), and the integral of the sum over the 192 links `e` of
   `3 * spinLevel 2 β * oneLayerAll (spinLevel 1 β) e V` is at most `1139/100000` times `q`
   (`lead_side_four_window_le`).
+* 2101, the first rung from the leading sum and the sums after it. On the slice of side four, for
+  an injective rank `ρ` of the links: if for every `β` of the window the sum over the links `e` of
+  the integrals of `oneJ β e V`, plus the sum over the pairs `ρ e < ρ e'` of the integrals of
+  `pairJ ρ β e e' V`, against the weight of the slice, is at most `191/10000` times the sum of the
+  integrals of `halfLayer (spinLevel 1 β) V` and of `hiLayerJ β V` against that weight, the first
+  rung of SU(2) from the start `1/10` holds (`su2_first_rung_from_tenth_of_rest`). The module
+  imports the roots 2094 and 2097: the split, and the ceiling `1139/100000` of its first sum
+  (`lead_family_eq`, `lead_side_four_window_le`).
 * The first rung at this commit. Every statement of the folder that concludes the first rung of
-  SU(2) takes a hypothesis. `su2_first_rung_from_tenth_of_hiLayerJ_number` takes the ceiling
-  `373/10000` of the integral of `hiLayerJ β V`; `integral_hiLayerJ_split` writes that integral as
-  three sums; `lead_side_four_window_le` bounds the first of the three, with
-  `oneLayerAll_eq_erase` and `cJ β 2 = 3 * spinLevel 2 β`. No statement of the folder bounds the
-  two other sums.
+  SU(2) takes a hypothesis. `su2_first_rung_from_tenth_of_rest` takes the one above: the bound, at
+  every `β` of the window, of the two sums after the leading one by `191/10000` of the integral of
+  the whole cut layer.
 
-The time of entry on 2026-12-22 (offset −05:00) and the subject of each root from 2020 to 2098:
+The time of entry on 2026-12-22 (offset −05:00) and the subject of each root from 2020 to 2102:
 
 * 2020, 06:05:49: the second moment of a walk of SU(2) that may repeat the links off its free set.
 * 2021, 06:19:00: the second difference of a box mean in a frame that moves with the parameter.
@@ -946,6 +952,14 @@ The time of entry on 2026-12-22 (offset −05:00) and the subject of each root f
   of the first rung, is at most a number.
 * 2098, 17:12:19: a flat chain of layers in the layer format, and the couplings of its
   neighbouring layers.
+* 2099, 17:15:02: the potentials of the punctured shells at two coarse fields that differ on the
+  innermost shell.
+* 2100, 17:26:12: polynomials of the bonds of a family of SU(2), with a bond through the gauge
+  members at a site.
+* 2101, 17:31:48: the first rung of SU(2) from the leading term and the weight of the terms after
+  it in the cut layer.
+* 2102, 17:34:44: the point of minimum of a flat chain moves little far from a change of its head
+  potential.
 
 | root | module |
 |---|---|
@@ -1783,3 +1797,7 @@ The time of entry on 2026-12-22 (offset −05:00) and the subject of each root f
 | 2096 | `ColdSequenceFromAnyPowersAtFinitelyManyRungsAndLossesOfPowerThreeHalvesAfter4D` |
 | 2097 | `LayerWithTheSpinOneAtOneLinkOnTheSliceOfSideFourAtTheWindowIsAtMostANumber4D` |
 | 2098 | `FlatChainOfLayersInTheLayerFormatAndTheCouplingsOfItsNeighbouringLayers4D` |
+| 2099 | `PotentialsOfThePuncturedShellsAtTwoCoarseFieldsThatDifferOnTheInnermostShell4D` |
+| 2100 | `PolynomialsOfTheBondsOfAFamilyOfSU2WithABondThroughTheGaugeMembersAtASite4D` |
+| 2101 | `FirstRungOfSU2FromTheLeadingTermAndTheWeightOfTheTermsAfterItInTheCutLayer4D` |
+| 2102 | `PointOfMinimumOfAFlatChainMovesLittleFarFromAChangeOfItsHeadPotential4D` |

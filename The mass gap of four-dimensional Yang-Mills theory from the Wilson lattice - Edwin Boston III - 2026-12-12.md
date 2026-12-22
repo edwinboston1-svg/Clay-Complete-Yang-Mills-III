@@ -4859,7 +4859,8 @@ of a walk are different. The expansion of the layer in powers of the character p
 strands on a link, and a walk of a family may pass a link more than once. The proof of the
 bound of a walk uses the hypothesis for the links of the walk in the mutually free set `T`
 only: the matrices of the other links stand between the slots of the word. So the statements
-hold for a walk whose links in `T` are different, its other links free to occur again. A list
+hold for a walk whose links in `T` are different, its other links free to occur again, on a
+slice of even sides at Wilson's weight with `β ≥ 0`. A list
 whose members in `T` are different and that holds every member of `T` has `card T` members in
 `T` (`length_filter_eq_card`). For such a walk `g` and a continuous `Φ` free of `T`, with `u`
 a bound of the level of the spin `m/2` on `[0, 4β]` and `k` the number of the links of `g` in
@@ -4873,13 +4874,15 @@ a bound of the level of the spin `m/2` on `[0, 4β]` and `k` the number of the l
 (`su2_integral_walk_sq_le_rep`). On the window `0.32956 ≤ β ≤ 0.32957` this holds with
 `u = 0.2035` (`su2_integral_walk_sq_le_window_rep`; in the form of the product of the matrices
 of the links, `su2_integral_trace_sq_le_window_rep`; as a factor, `su2_walk_sq_bound_rep`).
-For a list of such walks, no link of the set of a walk on a later walk of the list, the second
-moment of the product of their traces is at most the product of `1 + 3 (0.2035)^{card T}`
-over the walks.
+On the window, for a list of such walks, each holding every link of its set, no link of the
+set of a walk on a later walk of the list, and a continuous `Φ ≥ 0` free of every set, the
+integral against `ν` of the product of the squares of their traces times `Φ` is at most the
+product of `1 + 3 (0.2035)^{card T}` over the walks, times the integral of `Φ`.
 
 **Proven** (`su2_abs_cov_walk_le`, `su2_integral_walk_sq_ge_window_rep`). *A walk against what
-does not touch its free links, and the lower end of its second moment.* On the window
-`0.32956 ≤ β ≤ 0.32957`, for a walk `g` whose links in a mutually free set `T` are different
+does not touch its free links, and the lower end of its second moment.* On a slice of even
+sides at the window `0.32956 ≤ β ≤ 0.32957`, for a walk `g` whose links in a mutually free set
+`T` are different
 and that holds every link of `T`: the level of the spin one half is at most `0.5251` in size on
 `[0, 4β]` (`abs_level_one_four_le`), so for a continuous `Φ` free of `T`
 
@@ -4978,7 +4981,8 @@ ceilings.
 **Proven** (`su2_sq_cov_walk_le`, `su2_sq_cov_square_le`, `sq_cov_le_mul_of_sq_le`). *The
 entries of the sum of squares, from the rules.* With `q` the total of the slice and `⟨f⟩` the
 integral of `f` against its weight, the entry of two members `X`, `H` of the index set in the
-sum of squares of the centred form is the square of `q ⟨X H⟩ − ⟨X⟩ ⟨H⟩`. Since
+sum of squares of the centred form is the square of `q ⟨X H⟩ − ⟨X⟩ ⟨H⟩`. The weights of the
+planes are continuous and not negative, and the functions are continuous. Since
 `⟨f⟩² ≤ q ⟨f²⟩` (`sq_integral_mul_weight_le`, with `weight_nonneg`), a rule
 `|q ⟨X H⟩ − ⟨X⟩ ⟨H⟩| ≤ ω ⟨|q H − ⟨H⟩|⟩` gives
 
@@ -4986,11 +4990,14 @@ sum of squares of the centred form is the square of `q ⟨X H⟩ − ⟨X⟩ ⟨
 
 (`sq_le_of_abs_le_peel`, `sq_le_of_abs_le_peel_of_sq_le`), and with no rule the entry is at
 most `q ⟨F²⟩ · q ⟨H²⟩`, hence at most `m₁ m₂ q⁴` (`sq_cov_le_mul`, `sq_cov_le_mul_of_sq_le`). On
-the window `0.32956 ≤ β ≤ 0.32957`: `ω = 2 (0.5251)^{card T}` for a walk through a mutually
-free set `T` and an `H` free of `T` (`su2_sq_cov_walk_le`); `ω = 0.06485`, `0.15925`, `0.41605`
-for a square and an `H` free of its four links, of three of them, of two of them
+a slice of even sides at the window `0.32956 ≤ β ≤ 0.32957`: `ω = 2 (0.5251)^{card T}` for a
+walk whose links in a mutually free set `T` are different and that holds every link of `T`,
+and an `H` free of `T` (`su2_sq_cov_walk_le`); with sides at least three, `ω = 0.06485`,
+`0.15925`, `0.41605` for a square and an `H` free of its four links, of three of them, of two
+of them
 (`su2_sq_cov_square_le`, `su2_sq_cov_square_one_link_le`, `su2_sq_cov_square_two_links_le`).
-The second moments at their upper ends are `⟨χ_g²⟩ ≤ (1 + 3 (0.2035)^{card T}) q` for a walk
+Under the same conditions the second moments at their upper ends are
+`⟨χ_g²⟩ ≤ (1 + 3 (0.2035)^{card T}) q` for such a walk
 and `⟨χ_p²⟩ ≤ 1.0747 q` for a square (`su2_integral_walk_sq_le_total`,
 `su2_integral_square_sq_le_total`). So every entry has a ceiling in the units `q⁴` of the right
 side of the first rung, and the sum over the pairs of an index set is a finite sum of these
@@ -5712,7 +5719,8 @@ one walk (`walkD_eq_of_linkSet_eq8`). This is the condition of the positive type
 the index set: for two different members a link held by one and not by the other.
 
 **Proven** (`oo_sum_le`, `incO_le`, `entry_le_wSel`). *The sum over the pairs of two cycles of the
-length eight.* For two descriptors with the truth value and ceilings `m`, `m′` of their second
+length eight.* On the slice of side four at the window `0.32956 ≤ β ≤ 0.32957`: for two
+descriptors with the truth value and ceilings `m`, `m′` of their second
 moments in the units `10⁻¹²`, the entry with the first peeled is at most the walk rule at the number
 of the free links of the first that the second does not hold, times `m′` (`entry_le_wSel`; the walk
 rule is at most the value with no rule, `wSel_le_self`). For two cycles of the length eight the
@@ -5733,7 +5741,8 @@ kernel adds the rows (`sum_ooRow_eq`, `oo_nat_le`):
 (`oo_sum_le`), `7.1594 · 10⁻⁵`; the product of the two second-moment ceilings over all the pairs is
 `3.5058 · 10⁻⁴`.
 
-**Proven** (`floor8_le`). *The floor of the weighted second moments with the length eight.* A cycle
+**Proven** (`floor8_le`). *The floor of the weighted second moments with the length eight.* On the
+slice of side four at the window `0.32956 ≤ β ≤ 0.32957`, a cycle
 of the length eight of the list has its second moment at least `1 − 3 (0.2035)^k` times the total of
 the slice, `k` the number of its free links (`m2_oct_ge`); a sum over the 39360 cycles of a function
 of that number is `8448 F(3) + 23232 F(4) + 7680 F(5)` (`sum_map_of_three_four_five`,
@@ -5763,7 +5772,9 @@ with `N` the number of the closed walks with no backtracking of the length `n`: 
 members of `S` have disjoint lists of `2 n` walks each. The same holds for the closed trails of the
 list of a length (`sum_rooted_le_sum_partial`); it gives the exponent with such sets at the lengths
 of a finite set (`xL_le_sum_partial_families`) and the ceiling of the spin one half part of the
-trace of one step with them (`halfLayer_le_partial_families`). A family is taken with its own
+trace of one step with them (`halfLayer_le_partial_families`), on a slice of sides at least
+two, for `t ≥ 0`, continuous weights of the planes that are not negative, covered lengths
+`n ≥ 1` and ceilings that are not negative. A family is taken with its own
 ceilings at a length that it does not cover.
 
 **Proven** (`pair_sum8_le`, `sqrt_pair_sum8_le`). *The sum over the pairs with the length eight in
@@ -5803,7 +5814,8 @@ is at most `(1 + Uh) q` and the second at most `Uhi q`, the trace is at most `(1
 `(1 + (0.32257 + Uhi)) C q` (`trace_side_four_window_le`).
 
 **Proven** (`su2_first_rung_from_tenth_of_trace8`). *The first rung from the trace of one step, with
-the cycles of the lengths four, six and eight as the index set.* The index set of the statement of
+the cycles of the lengths four, six and eight as the index set.* On the slice of side four,
+the index set of the statement of
 the three numbers is the set of the 42160 walks `fam8`. Every member has a descriptor of the list
 that has it as its walk (`dOf`, `dOf_spec`), so it is a closed walk with different links, and two
 different members differ by a link held by one and not by the other (`exists_link_of_ne`). The
@@ -6037,6 +6049,27 @@ continuous in the gauge members and in the field (`continuous_halfOn_site`, `con
 (`continuous_oneLayer_slice`, `continuous_oneJ`, `continuous_pairJ`), and the integral of `hiLayerJ`
 against the weight of the slice is the same combination of the integrals of the three families
 (`integral_three_sums`, `three_sums_mul`, `integral_hiLayerJ_split`).
+
+**Proven** (`su2_first_rung_from_tenth_of_rest`). *The first rung from the weight of the terms
+after the leading sum.* Write `X` for the integral of `hiLayerJ` against the weight of the slice
+and `q` for the total of the weight, which is not negative (`integral_spatW_nonneg`). The first
+sum of the split, against the weight, is the integral of the sum over the links of
+`3 · spinLevel 2 β` times the layer with the spin one at the link (`lead_family_eq`). On the slice
+of side four at the window, let that integral be at most `lead · q`, and let the second and the
+third sum of the split be together at most `g` times the integral of the whole cut layer, the part
+of the spins zero and one half and `X` together, with `0 ≤ g < 1`. The part of the spins zero and
+one half is at most `1.31656 q`, so
+
+    X  ≤  lead · q + g · (1.31656 q + X),   and   X  ≤  (lead + 1.31656 g) / (1 − g) · q
+
+(`integral_hiLayerJ_le_of_parts`). With `lead + 1.31656 g ≤ 0.0373 (1 − g)` this is the hypothesis
+of the first rung from the cut layer, and the first rung follows
+(`su2_first_rung_from_tenth_of_parts`); `lead = 0.01139` and `g = 0.0191` pass
+(`su2_first_rung_from_tenth_of_parts_number`). The ceiling `0.01139` of the leading sum is proven
+(`lead_side_four_window_le`). So the first rung of SU(2) from the start `1/10` has one hypothesis
+(`su2_first_rung_from_tenth_of_rest`): with an injective rank of the links for the split, on
+the window, the layers with one link at a spin from
+three halves and the terms of the pairs are together at most `0.0191` of the whole cut layer.
 
 The numbers at the first rung (not statements of the library). For SU(2) the two-loop step is
 `T₂(y) = y + h + q/y` with `h = 0.128756` and `q = 0.010081`; it is least at `y = 0.100403`,
@@ -7943,6 +7976,7 @@ nothing else (4.5, 4.6).
 | `trace_side_four_window_le8`, `su2_first_rung_from_tenth_of_hiLayer`, `su2_first_rung_from_tenth_of_hiLayer_number` | `FirstRungOfSU2FromThePartOfTheTraceOfOneStepWithASpinFromOneOnALink4D` |
 | `chi_diagRot`, `exists_chi_eq`, `cJ`, `cJ_eq`, `cJ_zero`, `cJ_one`, `cJ_eq_div`, `rJ`, `continuous_rJ`, `rJ_chi`, `sum_range_seven`, `cut_weight_eq_sum`, `half_weight_eq_sum`, `full_weight_eq`, `rW_sub_rJ_chi`, `taylor_eq_sum_spinChar`, `abs_exp_sub_sum_tiltPoly_le`, `abs_exp_sub_sum_tiltB_le`, `ballot_tabC`, `tiltZ_window_ge`, `tiltZ_window_le`, `abs_exp_sub_sum_tiltB_window_le`, `abs_rW_sub_rJ_chi_le`, `exp_window_le`, `full_weight_ge`, `cut_weight_ge`, `full_weight_le_cut`, `abs_rW_sub_rJ_le`, `cut_weight_ge_real`, `full_weight_le_cut_real`, `hiLayerJ`, `hiTermJ`, `continuous_termJ_site`, `continuous_cutProd_site`, `continuous_cutProd_joint`, `half_add_hiJ`, `hiLayerJ_eq_sum`, `continuous_hiLayerJ`, `continuous_spinProd_site`, `cutProd_eq_sum`, `half_add_hiJ_eq_sum`, `halfProd_eq_sum`, `halfLayer_eq_sum_spins`, `filter_not_exists_eq`, `hiLayerJ_eq_sum_spins`, `fullProd_le_cutProd`, `pow_window_le`, `half_add_hi_le_cut`, `hiLayer_le_cut`, `integral_hiLayer_le_cut`, `integral_hiLayer_le_of_cut`, `su2_first_rung_from_tenth_of_hiLayerJ`, `su2_first_rung_from_tenth_of_hiLayerJ_number` | `PartOfTheTraceOfOneStepOfSU2WithASpinFromOneCutAtTheSpinThree4D` |
 | `tiltB_nonneg`, `spinLevel_nonneg`, `cJ_nonneg`, `ballot_tabD`, `tiltZ_window_floor`, `cJ_le_of_poly`, `cJ_two_window_le`, `cJ_three_window_le`, `cJ_four_window_le`, `cJ_five_window_le`, `cJ_six_window_le`, `prod_add_telescope`, `prod_full_eq_telescope`, `leadF`, `oneF`, `pairF`, `oneJ`, `pairJ`, `oneJ_eq`, `pairJ_eq`, `oneLayer_eq_integral_leadF`, `continuous_halfOn_site`, `continuous_cutOn_site`, `continuous_halfOn_joint`, `continuous_cutOn_joint`, `continuous_leadF_joint`, `continuous_oneF_joint`, `continuous_pairF_joint`, `continuous_leadF_site`, `continuous_oneF_site`, `continuous_pairF_site`, `integral_three_sums`, `three_sums_mul`, `cutProd_sub_halfProd_eq`, `hiLayerJ_eq_leading_add_one_add_pairs`, `continuous_oneLayer_slice`, `continuous_oneJ`, `continuous_pairJ`, `integral_hiLayerJ_split` | `LayerOfSU2CutAtTheSpinThreeSplitByTheFirstTwoLinksInARank4D` |
+| `lead_family_eq`, `integral_spatW_nonneg`, `integral_hiLayerJ_le_of_parts`, `su2_first_rung_from_tenth_of_parts`, `su2_first_rung_from_tenth_of_parts_number`, `su2_first_rung_from_tenth_of_rest` | `FirstRungOfSU2FromTheLeadingTermAndTheWeightOfTheTermsAfterItInTheCutLayer4D` |
 | `sq_add_le_of_le`, `continuous_diag`, `wint_div_sub_one_add_sum`, `optCoef`, `optFn`, `remK`, `continuous_walkChar`, `continuous_optFn`, `vacLevel_wilsonP_pos`, `halfTotal_wilsonP_pos`, `continuous_remK`, `remK_comm`, `remK_eq`, `remK_posForm`, `layerOf_eq_optSum`, `pairs_optSum`, `wint_remK_diag`, `centred_le_of_trace_pairs_floor`, `centred_lt_of_trace_pairs_floor`, `su2_first_rung_from_tenth_of_pieces` | `CentredConditionOfTheFirstRungFromTheTraceOfOneStepThePairsAndTheFloorOfAnIndexSet4D` |
 | `stapleAt`, `stapleAt_spec`, `stapleAt_update_of_forall_ne`, `continuous_stapleAt`, `plaqLinkSet`, `mem_plaqLinkSet`, `incid`, `mem_incid`, `self_mem_plaqLinkSet`, `starSet_eq_image`, `fst_injOn_incid`, `sum_starSet_eq`, `card_incid_le`, `nbhd`, `mem_nbhd_self`, `plaqLinkSet_subset_nbhd`, `norm_trace_le_two`, `slotRho`, `slotRho_cont`, `slotRho_shape`, `matCont_conjTranspose`, `matCont_stapleRho`, `stapleFill`, `QFill`, `qFill_stapleFill`, `stapleFill_update`, `Letter`, `letterVal`, `wordVal`, `slotLinks`, `letterVal_slot`, `letterVal_fill`, `wordVal_cons`, `slotLinks_slot`, `slotLinks_fill`, `wordVal_append`, `slotLinks_append`, `mem_slotLinks`, `GoodOff`, `letterVal_q`, `wordVal_q`, `wordVal_update`, `wordVal_update_of_not_mem`, `demoteLetter`, `demote`, `demoteLetter_slot_mem`, `demoteLetter_slot_not_mem`, `demoteLetter_fill`, `letterVal_demoteLetter`, `wordVal_demote`, `slotLinks_demote_sublist`, `mem_slotLinks_demote`, `fill_mem_demote`, `good_demote`, `goodOff_replace`, `slot_cond_replace`, `trailWord`, `slotLinks_trailWord`, `wordVal_trailWord`, `goodOff_trailWord`, `wilsonP_cont`, `wilsonP_pos`, `spatW_nonneg`, `stapleSum`, `starW_wilsonP_staples`, `su2_link_tilt_staples`, `su2_linkMean_staples`, `remMat`, `linkMean_eq_staples_add_rem`, `linkMean_conj_eq_staples_add_rem`, `remMat_shape`, `matCont_stapleSum`, `matCont_remMat`, `stapleSum_update`, `linkMean_update_of_not_mem_nbhd`, `remMat_update`, `remFill`, `qFill_remFill`, `remFill_update`, `linkMean_slotRho_eq`, `WordBound`, `norm_integral_le_of_bound`, `integral_lincomb`, `wordBound_two`, `wordBound_mono`, `wordBound_of_goodOff`, `wordBound_step`, `prod_le_prod_of_subset_of_one_le_real`, `wordBound_peel`, `wordBound_ranked`, `wordBound_chain`, `norm_integral_trail_le`, `wordBound_chain_numbers` | `FactorForEveryLinkOfAWordOfSU2OneLinkAtATimeOverAnySetOfLinks4D` |
 | `ballot_row_zero`, `ballot_row_one`, `factorial_values`, `tiltPoly_fourteen_zero`, `tiltPoly_fourteen_one`, `tangent_two`, `tangent_three`, `tangent_four`, `tangent_five`, `tangent_six`, `pow_add_le_mul`, `upFlat`, `upFlat_eq`, `upFlat_ge`, `loFlat`, `loFlat_eq`, `loFlat_ge`, `taylor_remainder_le`, `spinLevel_one_between`, `su2Level_re_eq`, `su2Level_norm_eq`, `su2Level_near_line`, `su2Level_four_norm_le`, `su2_wordBound_step`, `su2_wordBound_peel`, `su2_wordBound_ranked`, `chain_squares_of_links`, `su2_wordBound_chain`, `su2_norm_integral_trail_chain_le` | `LevelOfSU2NearALineOnTheWholeIntervalAndAFactorForEveryLinkOfAChain4D` |
