@@ -1,0 +1,10 @@
+import Aperanton.SecondMomentOfAFamilyOfWalksAndSquaresOfSU2OnTheSlice4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.SecondMomentOfAFamily4D.integral_prod_sq_le
+#print axioms Aperanton.SecondMomentOfAFamily4D.walkVal_update_of_not_mem
+#print axioms Aperanton.SecondMomentOfAFamily4D.su2_walk_sq_bound
+#print axioms Aperanton.SecondMomentOfAFamily4D.su2_square_sq_bound
+#print axioms Aperanton.SecondMomentOfAFamily4D.continuous_trace_re
+#print axioms Aperanton.SecondMomentOfAFamily4D.su2_integral_family_sq_le_window

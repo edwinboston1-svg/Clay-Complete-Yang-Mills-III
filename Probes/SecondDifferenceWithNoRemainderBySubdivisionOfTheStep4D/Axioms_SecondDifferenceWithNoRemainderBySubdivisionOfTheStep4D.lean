@@ -1,0 +1,6 @@
+import Aperanton.SecondDifferenceWithNoRemainderBySubdivisionOfTheStep4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.SecondDifferenceWithNoRemainderBySubdivisionOfTheStep4D.abs_second_difference_grid_le
+#print axioms Aperanton.SecondDifferenceWithNoRemainderBySubdivisionOfTheStep4D.abs_second_difference_le_of_local

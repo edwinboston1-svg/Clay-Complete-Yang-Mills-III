@@ -1,0 +1,6 @@
+import Aperanton.SecondDifferenceOfAPickupUnderAChangeOfTheOuterPotentialOnAFlatChain4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.SecondDifferenceOfAPickupUnderAChangeOfTheOuterPotentialOnAFlatChain4D.chainResponse
+#print axioms Aperanton.SecondDifferenceOfAPickupUnderAChangeOfTheOuterPotentialOnAFlatChain4D.flatChain_second_difference_le

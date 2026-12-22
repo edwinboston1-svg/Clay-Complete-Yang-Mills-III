@@ -1,0 +1,5 @@
+import Aperanton.SecondVariationAlongAOneParameterSubgroupAtACoarseLinkOfASumOverARegion4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.SecondVariationAlongAOneParameterSubgroupAtACoarseLinkOfASumOverARegion4D.concentricBall_second_variation_along_oneParam_region_le

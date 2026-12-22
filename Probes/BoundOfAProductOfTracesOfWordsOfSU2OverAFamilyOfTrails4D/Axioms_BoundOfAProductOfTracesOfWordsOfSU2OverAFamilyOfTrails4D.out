@@ -1,0 +1,65 @@
+'Aperanton.FamilyOfTrailsOfSU2OnTheSlice4D.trace_mul_trace_of_qShape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FamilyOfTrailsOfSU2OnTheSlice4D.daggerLetter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FamilyOfTrailsOfSU2OnTheSlice4D.daggerWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FamilyOfTrailsOfSU2OnTheSlice4D.letterVal_daggerLetter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FamilyOfTrailsOfSU2OnTheSlice4D.wordVal_singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FamilyOfTrailsOfSU2OnTheSlice4D.wordVal_daggerWord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FamilyOfTrailsOfSU2OnTheSlice4D.slotLinks_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FamilyOfTrailsOfSU2OnTheSlice4D.slotLinks_map_dagger' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FamilyOfTrailsOfSU2OnTheSlice4D.slotLinks_daggerWord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FamilyOfTrailsOfSU2OnTheSlice4D.fill_mem_daggerWord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FamilyOfTrailsOfSU2OnTheSlice4D.qFill_dagger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FamilyOfTrailsOfSU2OnTheSlice4D.goodOff_of_perm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FamilyOfTrailsOfSU2OnTheSlice4D.perm_slotLinks_dagger_middle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FamilyOfTrailsOfSU2OnTheSlice4D.fill_mem_dagger_middle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FamilyOfTrailsOfSU2OnTheSlice4D.goodOff_dagger_middle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FamilyOfTrailsOfSU2OnTheSlice4D.continuous_trace_wordVal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FamilyOfTrailsOfSU2OnTheSlice4D.norm_integral_add_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FamilyOfTrailsOfSU2OnTheSlice4D.wordBound_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FamilyOfTrailsOfSU2OnTheSlice4D.keepLetter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FamilyOfTrailsOfSU2OnTheSlice4D.walkWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FamilyOfTrailsOfSU2OnTheSlice4D.keepLetter_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FamilyOfTrailsOfSU2OnTheSlice4D.keepLetter_not_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FamilyOfTrailsOfSU2OnTheSlice4D.letterVal_keepLetter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FamilyOfTrailsOfSU2OnTheSlice4D.wordVal_walkWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FamilyOfTrailsOfSU2OnTheSlice4D.slotLinks_walkWord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FamilyOfTrailsOfSU2OnTheSlice4D.fill_mem_walkWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FamilyOfTrailsOfSU2OnTheSlice4D.goodOff_walkWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FamilyOfTrailsOfSU2OnTheSlice4D.walkWord_append_flatten' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FamilyOfTrailsOfSU2OnTheSlice4D.norm_integral_family_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FamilyOfTrailsOfSU2OnTheSlice4D.su2_norm_integral_family_chain_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

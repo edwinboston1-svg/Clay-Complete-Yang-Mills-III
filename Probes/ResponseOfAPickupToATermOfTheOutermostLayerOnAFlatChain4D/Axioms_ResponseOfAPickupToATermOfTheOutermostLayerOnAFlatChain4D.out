@@ -1,0 +1,10 @@
+'Aperanton.ResponseOfAPickupToATermOfTheOutermostLayerOnAFlatChain4D.flatLayeredDensity_sub_outer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResponseOfAPickupToATermOfTheOutermostLayerOnAFlatChain4D.flatChain_tilt_fading' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResponseOfAPickupToATermOfTheOutermostLayerOnAFlatChain4D.flatChain_response_to_outer_term' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

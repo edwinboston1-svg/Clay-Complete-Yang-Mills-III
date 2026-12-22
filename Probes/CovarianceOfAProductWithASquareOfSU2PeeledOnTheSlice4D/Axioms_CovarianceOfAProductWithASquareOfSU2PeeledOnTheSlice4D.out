@@ -1,0 +1,11 @@
+'Aperanton.CovarianceWithASquarePeeled4D.abs_cov_peel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CovarianceWithASquarePeeled4D.su2_abs_cov_square_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceWithASquarePeeled4D.su2_abs_cov_square_one_link_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceWithASquarePeeled4D.su2_abs_cov_square_two_links_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

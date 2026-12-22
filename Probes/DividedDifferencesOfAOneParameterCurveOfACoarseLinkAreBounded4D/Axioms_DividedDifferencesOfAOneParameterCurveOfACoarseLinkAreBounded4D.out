@@ -1,0 +1,13 @@
+'Aperanton.DividedDifferencesOfAOneParameterCurveOfACoarseLinkAreBounded4D.entrySum_le_frobNorm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DividedDifferencesOfAOneParameterCurveOfACoarseLinkAreBounded4D.frobNorm_exp_sub_one_sub_self_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DividedDifferencesOfAOneParameterCurveOfACoarseLinkAreBounded4D.exp_curve_divided_differences' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DividedDifferencesOfAOneParameterCurveOfACoarseLinkAreBounded4D.oneParam_curve_divided_differences' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

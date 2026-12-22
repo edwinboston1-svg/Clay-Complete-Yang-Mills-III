@@ -1,0 +1,13 @@
+import Aperanton.NoOtherSquareHoldsTwoLinksOfASquareOfTheSlice4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.TwoLinksOfASquare4D.offZ
+#print axioms Aperanton.TwoLinksOfASquare4D.dirAt
+#print axioms Aperanton.TwoLinksOfASquare4D.offZ_zero_or_one
+#print axioms Aperanton.TwoLinksOfASquare4D.two_links_core
+#print axioms Aperanton.TwoLinksOfASquare4D.shiftSite3D_apply
+#print axioms Aperanton.TwoLinksOfASquare4D.plaqLinks3D_eq_offZ
+#print axioms Aperanton.TwoLinksOfASquare4D.eq_of_two_common_links
+#print axioms Aperanton.TwoLinksOfASquare4D.mem_starSet_self
+#print axioms Aperanton.TwoLinksOfASquare4D.not_mem_starSet_of_ne

@@ -1,0 +1,26 @@
+'Aperanton.LineOrLevelOfSU2OnTheSlice4D.su2Level_re_abs_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LineOrLevelOfSU2OnTheSlice4D.su2_wordBound_level_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LineOrLevelOfSU2OnTheSlice4D.goodOff_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LineOrLevelOfSU2OnTheSlice4D.wordBound_of_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LineOrLevelOfSU2OnTheSlice4D.sdiff_nbhd_of_mutuallyFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LineOrLevelOfSU2OnTheSlice4D.su2_wordBound_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LineOrLevelOfSU2OnTheSlice4D.su2_wordBound_quarter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LineOrLevelOfSU2OnTheSlice4D.su2_wordBound_peel_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LineOrLevelOfSU2OnTheSlice4D.su2_wordBound_ranked_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LineOrLevelOfSU2OnTheSlice4D.su2_norm_integral_family_free_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LineOrLevelOfSU2OnTheSlice4D.su2_norm_integral_family_quarter_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

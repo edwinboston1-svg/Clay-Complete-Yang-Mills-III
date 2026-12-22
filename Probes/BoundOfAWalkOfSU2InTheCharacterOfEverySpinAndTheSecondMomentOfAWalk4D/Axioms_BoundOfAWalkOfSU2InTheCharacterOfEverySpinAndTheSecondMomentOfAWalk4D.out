@@ -1,0 +1,100 @@
+'Aperanton.WalksOfEverySpinOfSU2OnTheSlice4D.dirRho' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WalksOfEverySpinOfSU2OnTheSlice4D.dirRho_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WalksOfEverySpinOfSU2OnTheSlice4D.dirRho_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WalksOfEverySpinOfSU2OnTheSlice4D.dirRho_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WalksOfEverySpinOfSU2OnTheSlice4D.dirVal' depends on axioms: [propext]
+'Aperanton.WalksOfEverySpinOfSU2OnTheSlice4D.dirRho_eq_rho_dirVal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalksOfEverySpinOfSU2OnTheSlice4D.continuous_dirVal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalksOfEverySpinOfSU2OnTheSlice4D.walkVal' depends on axioms: [propext]
+'Aperanton.WalksOfEverySpinOfSU2OnTheSlice4D.walkVal_cons' depends on axioms: [propext]
+'Aperanton.WalksOfEverySpinOfSU2OnTheSlice4D.continuous_walkVal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalksOfEverySpinOfSU2OnTheSlice4D.walkMat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WalksOfEverySpinOfSU2OnTheSlice4D.walkMat_cons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WalksOfEverySpinOfSU2OnTheSlice4D.walkMat_eq_rho' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WalksOfEverySpinOfSU2OnTheSlice4D.splitPre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WalksOfEverySpinOfSU2OnTheSlice4D.splitSlots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WalksOfEverySpinOfSU2OnTheSlice4D.splitPre_cons_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalksOfEverySpinOfSU2OnTheSlice4D.splitPre_cons_not_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalksOfEverySpinOfSU2OnTheSlice4D.splitSlots_cons_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalksOfEverySpinOfSU2OnTheSlice4D.splitSlots_cons_not_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalksOfEverySpinOfSU2OnTheSlice4D.walkMat_eq_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalksOfEverySpinOfSU2OnTheSlice4D.matCont_splitPre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalksOfEverySpinOfSU2OnTheSlice4D.matFree_splitPre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalksOfEverySpinOfSU2OnTheSlice4D.splitPre_unitary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalksOfEverySpinOfSU2OnTheSlice4D.slotsOver_splitSlots' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalksOfEverySpinOfSU2OnTheSlice4D.splitSlots_rho' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WalksOfEverySpinOfSU2OnTheSlice4D.splitSlots_unitary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalksOfEverySpinOfSU2OnTheSlice4D.splitSlots_links' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalksOfEverySpinOfSU2OnTheSlice4D.length_filter_mem_eq_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalksOfEverySpinOfSU2OnTheSlice4D.su2_spin_linkMean_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalksOfEverySpinOfSU2OnTheSlice4D.su2_spin_scaledUnitary_linkMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalksOfEverySpinOfSU2OnTheSlice4D.su2_norm_integral_spin_walkMat_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalksOfEverySpinOfSU2OnTheSlice4D.trace_walkMat_spin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalksOfEverySpinOfSU2OnTheSlice4D.su2_abs_integral_spinChar_walk_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalksOfEverySpinOfSU2OnTheSlice4D.charPlaq_sq_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WalksOfEverySpinOfSU2OnTheSlice4D.su2_integral_walk_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalksOfEverySpinOfSU2OnTheSlice4D.level_one_four_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalksOfEverySpinOfSU2OnTheSlice4D.level_two_four_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalksOfEverySpinOfSU2OnTheSlice4D.level_three_four_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalksOfEverySpinOfSU2OnTheSlice4D.level_four_four_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalksOfEverySpinOfSU2OnTheSlice4D.slotRho_prod_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WalksOfEverySpinOfSU2OnTheSlice4D.trace_slotRho_prod_re' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalksOfEverySpinOfSU2OnTheSlice4D.su2_integral_walk_sq_le_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalksOfEverySpinOfSU2OnTheSlice4D.su2_integral_trace_sq_le_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

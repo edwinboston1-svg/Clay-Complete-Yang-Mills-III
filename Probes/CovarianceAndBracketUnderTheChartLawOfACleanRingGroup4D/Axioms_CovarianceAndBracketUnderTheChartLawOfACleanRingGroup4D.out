@@ -1,0 +1,16 @@
+'Aperanton.CovarianceAndBracketUnderTheChartLawOfACleanRingGroup4D.boxCov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAndBracketUnderTheChartLawOfACleanRingGroup4D.boxBracket' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAndBracketUnderTheChartLawOfACleanRingGroup4D.boxCoeff_one_eq_boxCov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAndBracketUnderTheChartLawOfACleanRingGroup4D.boxCoeff_two_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceAndBracketUnderTheChartLawOfACleanRingGroup4D.puncturedChartLaw_cov_and_bracket_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

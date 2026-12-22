@@ -1,0 +1,33 @@
+import Aperanton.LevelOfSU2NearALineOnTheWholeIntervalAndAFactorForEveryLinkOfAChain4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.LevelOfSU2NearALine4D.ballot_row_zero
+#print axioms Aperanton.LevelOfSU2NearALine4D.ballot_row_one
+#print axioms Aperanton.LevelOfSU2NearALine4D.factorial_values
+#print axioms Aperanton.LevelOfSU2NearALine4D.tiltPoly_fourteen_zero
+#print axioms Aperanton.LevelOfSU2NearALine4D.tiltPoly_fourteen_one
+#print axioms Aperanton.LevelOfSU2NearALine4D.tangent_two
+#print axioms Aperanton.LevelOfSU2NearALine4D.tangent_three
+#print axioms Aperanton.LevelOfSU2NearALine4D.tangent_four
+#print axioms Aperanton.LevelOfSU2NearALine4D.tangent_five
+#print axioms Aperanton.LevelOfSU2NearALine4D.tangent_six
+#print axioms Aperanton.LevelOfSU2NearALine4D.pow_add_le_mul
+#print axioms Aperanton.LevelOfSU2NearALine4D.upFlat
+#print axioms Aperanton.LevelOfSU2NearALine4D.upFlat_eq
+#print axioms Aperanton.LevelOfSU2NearALine4D.upFlat_ge
+#print axioms Aperanton.LevelOfSU2NearALine4D.loFlat
+#print axioms Aperanton.LevelOfSU2NearALine4D.loFlat_eq
+#print axioms Aperanton.LevelOfSU2NearALine4D.loFlat_ge
+#print axioms Aperanton.LevelOfSU2NearALine4D.taylor_remainder_le
+#print axioms Aperanton.LevelOfSU2NearALine4D.spinLevel_one_between
+#print axioms Aperanton.LevelOfSU2NearALine4D.su2Level_re_eq
+#print axioms Aperanton.LevelOfSU2NearALine4D.su2Level_norm_eq
+#print axioms Aperanton.LevelOfSU2NearALine4D.su2Level_near_line
+#print axioms Aperanton.LevelOfSU2NearALine4D.su2Level_four_norm_le
+#print axioms Aperanton.LevelOfSU2NearALine4D.su2_wordBound_step
+#print axioms Aperanton.LevelOfSU2NearALine4D.su2_wordBound_peel
+#print axioms Aperanton.LevelOfSU2NearALine4D.su2_wordBound_ranked
+#print axioms Aperanton.LevelOfSU2NearALine4D.chain_squares_of_links
+#print axioms Aperanton.LevelOfSU2NearALine4D.su2_wordBound_chain
+#print axioms Aperanton.LevelOfSU2NearALine4D.su2_norm_integral_trail_chain_le

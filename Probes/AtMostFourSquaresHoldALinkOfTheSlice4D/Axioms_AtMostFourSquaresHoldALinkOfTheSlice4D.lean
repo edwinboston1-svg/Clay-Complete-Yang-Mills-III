@@ -1,0 +1,13 @@
+import Aperanton.AtMostFourSquaresHoldALinkOfTheSlice4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.FourSquaresOfALink4D.backSite3D
+#print axioms Aperanton.FourSquaresOfALink4D.backSite3D_shiftSite3D
+#print axioms Aperanton.FourSquaresOfALink4D.mkPlane
+#print axioms Aperanton.FourSquaresOfALink4D.mkPlane_fst
+#print axioms Aperanton.FourSquaresOfALink4D.mkPlane_snd
+#print axioms Aperanton.FourSquaresOfALink4D.candSquare
+#print axioms Aperanton.FourSquaresOfALink4D.starSet_subset_image
+#print axioms Aperanton.FourSquaresOfALink4D.card_starSet_le
+#print axioms Aperanton.FourSquaresOfALink4D.su2_norm_integral_wordProd_le_four

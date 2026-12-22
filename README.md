@@ -1,10 +1,10 @@
 # ClayMasterAssembly4D: the verification folder
 
 Main file: `Aperanton/ClayMasterAssembly4D.lean` (Lean 4.35.0, Mathlib at the revision pinned in
-`lake-manifest.json`). Library commit: `697966063b77d4b3f72bc65866ec7a161d42860e`, 2026-12-22.
+`lake-manifest.json`). Library commit: `4fbeff93ce0fbea97c75f85c6a271578ec6e65d0`, 2026-12-22.
 The main file is the library's file as of commit `8fe940b75e1997b5697f10452d5dea5f543e1365`.
 
-The [index](INDEX.md) links all 1,874 Lean modules. Its first table lists the 874 files
+The [index](INDEX.md) links all 1,916 Lean modules. Its first table lists the 916 files
 beyond the first 1,000 shown on GitHub.
 
 The [sparse Wilson comparison](Aperanton/SparseWilson4D.lean) accompanies Sections 6.2
@@ -18,22 +18,22 @@ below).
 
 ## 1. What is in the folder
 
-* `Aperanton/`: 1,874 library modules. 914 are the main module and every library module it
-  imports, down to Mathlib. 960 more are the modules cited beside the main file that it does not
+* `Aperanton/`: 1,916 library modules. 914 are the main module and every library module it
+  imports, down to Mathlib. 1002 more are the modules cited beside the main file that it does not
   import, with their imports; among them are the roots entered after the main file (section 4)
   and every module of the library that the preprint names.
   `MODULES.tab.txt` lists every module with its root line in the library and its place.
 * `Aperanton.lean`: the root file. It imports the main module, then the cited modules.
 * `lakefile.toml`, `lean-toolchain`, `lake-manifest.json`: the package files of the library.
 * `Probes/`: for each module that has one, the axiom probe `Axioms_<Module>.lean` and its
-  record `Axioms_<Module>.out` (2,508 files).
+  record `Axioms_<Module>.out` (2,592 files).
 * `records/`: the records of the five entries of the main module (the root builds, the probe
   runs, the compiles of the text alone before the entries).
 * `timeline/`: the dated records of the two folders of the library at the commit above. For each
   root, the commit that entered it and the time of that commit; for each file, the commit that
   created it, the time of that commit, and the SHA-256 of its content (`timeline/README.md`).
 * `The mass gap of four-dimensional Yang-Mills theory from the Wilson lattice - Edwin Boston III - 2026-12-12.md`:
-  the preprint, as its text stood on 2026-12-21. Each statement it marks **Proven** names the
+  the preprint, as its text stood on 2026-12-22. Each statement it marks **Proven** names the
   Lean declarations that state it.
 * `MANIFEST.sha256.txt`: every file with its SHA-256, its size and, for a library file, its git
   blob at the library commit above. `SHA256SUMS`: the same digests in the form `sha256sum -c`
@@ -48,7 +48,7 @@ files of the library at the commit above. The module list follows both `import` 
 1. Install `elan` (the Lean toolchain manager). The file `lean-toolchain` selects Lean 4.35.0.
 2. In this folder: `lake exe cache get` (the compiled files of Mathlib at the pinned revision).
 3. `lake build Aperanton.ClayMasterAssembly4D` compiles the main module and the 913 library
-   modules it imports. `lake build` compiles all 1,874.
+   modules it imports. `lake build` compiles all 1,916.
 4. The axioms: `lake env lean Probes/ClayMasterAssembly4D/Axioms_ClayMasterAssembly4D.lean`.
    Compare the output with `Probes/ClayMasterAssembly4D/Axioms_ClayMasterAssembly4D.out`:
    58 statements; 57 depend on `propext`, `Classical.choice`, `Quot.sound` and one
@@ -89,16 +89,16 @@ includes the exit code on the last line.
 A build of this folder from an empty `.lake` directory was not run before the folder was
 written. The files are the library's, and every import of a file of the folder is a file of the
 folder or of a pinned dependency (Mathlib, Batteries). The library's own records are the build of
-record. At the commit above the record of the last entry (`timeline/build_set1222vg.verdict.txt`)
-reads: the module of root 1977 built with no error line, and the root file of the commit, 1,977
+record. At the commit above the record of the last entry (`timeline/build_set1222wb.verdict.txt`)
+reads: the module of root 2019 built with no error line, and the root file of the commit, 2,019
 lines, elaborated as a file of imports with no error line.
 
 ## 4. The roots entered after the main file
 
-The library's root file has 1,977 lines at the commit above; the main file is root 1264. The
-713 modules of the roots 1265 to 1977 are in this folder with their imports and their probes.
+The library's root file has 2,019 lines at the commit above; the main file is root 1264. The
+755 modules of the roots 1265 to 2019 are in this folder with their imports and their probes.
 Each probe record `Probes/<Module>/Axioms_<Module>.out` lists the axioms of every statement of
-its module; for the roots 1338 to 1977 (15,292 statements in 640 modules) every statement
+its module; for the roots 1338 to 2019 (15,952 statements in 682 modules) every statement
 depends on `propext`, `Classical.choice` and `Quot.sound` only.
 
 The roots entered on 2026-12-15:
@@ -525,6 +525,237 @@ the conclusion: the coupling `x₁ = carrierTwoLoopStep x₀` has a cold box, an
   `|φ| ≤ a` and `|V| ≤ b` on the box and the same `R` and `K`, `boxProbExpect D lo hi (Q − V) φ`
   and the sum of `boxCoeff D lo hi Q φ V k` over `k < K` differ by at most `6 a / R ^ K`
   (`boxProbExpect_sub_coeffs_le`).
+
+The roots entered after those, later on 2026-12-22 (1978 to 2019). Each module's header states its
+statements with every hypothesis they take, and the table below lists the modules. For each root,
+`timeline/ROOTS.tsv` gives the commit of the library that entered it and the time of that commit.
+The bullets below cite statements of these roots, in the notation of the bullets on the roots 1969
+to 1977. The weight of the slice is `spatW G w V`, the product of `w` over the spatial squares at
+their holonomies; an integral against the weight of the slice is the integral of a function of the
+field times that weight under `sliceHaar3D G M`, the Haar measure of the links of the slice. A
+function `Φ` of the field is free of a link `e` when `Φ (Function.update V e x) = Φ V` for every
+field `V` and every `x`. `χ` is the character of the defining representation of SU(2), Wilson's
+weight of SU(2) is `wilsonP χ β`, and the window is `32956/100000 ≤ β ≤ 32957/100000`, the
+interval of root 1973.
+
+* 1978, 1979, the weight of the slice one link at a time, for a compact group with a second
+  countable Hausdorff topology, a slice of even sides and continuous positive weights of the
+  planes. `condLink G w e X V` is the mean of `X` over the link `e` under the weight of the slice,
+  the other links given. For continuous `X` and `Φ` with `Φ` free of `e`, the integral of `X Φ`
+  against the weight of the slice is the integral of `condLink G w e X` times `Φ` against it
+  (`integral_condLink`). Take a set `T` of links with `MutuallyFree T`, a list of slots at
+  different links `e₁, …, e_r` of `T`, each with a continuous matrix function `ρ_i` of the group
+  and a continuous matrix function `W_i` of the field that is free of the links of `T`, a
+  continuous matrix function `A` and a continuous `Φ`, both free of the links of `T`. Then the
+  integral of the trace of `A ρ₁(V e₁) W₁ ⋯ ρ_r(V e_r) W_r` times `Φ` against the weight of the
+  slice does not change when every `ρ_i (V e_i)` is replaced by its mean over the link `e_i`
+  (`integral_wordProd_eq_integral_meanProd`). If `A` and every `W_i` are unitary and every one of
+  these means is `c U` with `U` unitary and `‖c‖ ≤ u`, the norm of that integral is at most
+  `u ^ r * d` times the integral of `‖Φ‖` against the weight, `d` the dimension of the matrices
+  (`norm_integral_wordProd_le_pow`).
+* 1983, 1992, two counts of squares. At most four squares hold a link of a slice
+  (`card_starSet_le`). On a slice with every side at least three, a square that holds two
+  different links of a square `p` is `p` (`eq_of_two_common_links`).
+* 1997, 2011, the weight of the slice at a square, for a compact group with a second countable
+  Hausdorff topology. `condList G w l X V` is the mean of `X` over the links of the list `l` under
+  the weight of the slice, the other links given. For continuous positive weights of the planes
+  and continuous real `X`, `Φ` with `Φ` free of the links of `l`, the integral of `X Φ` against
+  the weight of the slice is the integral of `condList G w l X` times `Φ` against it
+  (`integral_condList`). On a slice with every side at least three and for every square `p`, the
+  weight of the slice is the product of three factors: the weights of the squares that hold no
+  link of `p`, the weight of `p` at its holonomy, and for each of the four links of `p` the
+  weights of the other squares at that link, its outer factor (`spatW_eq_square_form`). For a
+  positive weight the mean over the four links of `p` of a function `ψ` of the holonomy of `p` is
+  then the ratio of two integrals over the four links against the four outer factors: of `ψ` times
+  the weight of `p`, and of the weight of `p` (`condList_sq_eq`). Root 2011 states the same ratio
+  for the links of `p` at a list of its places, the other links of `p` given (`condList_some_eq`).
+* 1981, 1985, the mean of a link of SU(2). On a slice of even sides at Wilson's weight with
+  `β ≥ 0`, for every link `e` and every field there are a number `κ` with `0 ≤ κ ≤ β n`, `n` the
+  number of squares that hold `e`, and a member `u` of SU(2) such that the mean over `e` of the
+  matrix of the link, the other links given, is `su2Level κ` times the matrix of `u⁻¹`
+  (`su2_linkMean_eq`). `su2Level κ` is half the ratio of the Haar integrals of `χ exp (κ χ)` and
+  of `exp (κ χ)` (`su2Level_eq`), and `‖su2Level κ‖ ≤ ‖su2Level K‖` for `0 ≤ κ ≤ K`
+  (`su2Level_norm_le`).
+* 1989, 1999, the characters of SU(2) and the moments of `χ`. `spinChar m` is the character of the
+  representation `spinRep m` of the spin `m / 2` (`spinRep_char`). At every member,
+  `χ * spinChar (m + 1) = spinChar (m + 2) + spinChar m` (`charPlaq_mul_spinChar`). The Haar
+  integral of `spinChar m * spinChar n` is one for `m = n` and zero for `m ≠ n`
+  (`integral_spinChar_mul_self`, `integral_spinChar_mul_of_ne`), and the Haar integral of
+  `χ ^ n * spinChar m` is `ballot n m`, the entry of the ballot triangle
+  (`integral_charPlaq_pow_mul_spinChar`). With `tiltB m κ` the Haar integral of
+  `exp (κ χ) * spinChar m` and `tiltPoly K m κ` the sum over `n < K` of `κ ^ n / n! * ballot n m`:
+  `|tiltB m κ − tiltPoly K m κ| ≤ 2 (2 |κ|) ^ K / K!` when `2 |κ| ≤ (K + 1) / 2`
+  (`abs_tiltB_sub_le`). `spinLevel m κ` is `tiltB m κ` over `m + 1` times the Haar integral of
+  `exp (κ χ)` (`spinLevel_eq`).
+* 2000, 2005, 2012, a square of SU(2), on a slice of even sides with every side at least three. At
+  Wilson's weight with `β ≥ 0`, for every square `p` and every field there are four numbers `κ i`
+  with `0 ≤ κ i ≤ 3 β` and a member `v` such that, for every `m`, the integral over the four links
+  of `p` of `spinChar m` at the holonomy of `p` against the four outer factors is the product over
+  `i` of `spinLevel m (κ i) * tiltZ χ (κ i)` times `spinChar m v` (`su2_sqE_spinChar`). On the
+  window, for every square `p` and every field, the mean of `χ` at the holonomy of `p` over the
+  four links of `p`, the other links given, lies between `2575/10000` and `3872/10000`, and the
+  mean of its square between `10301/10000` and `10747/10000` (`su2_square_mean_bounds`). On the
+  window, for a continuous real `Φ` free of the four links of `p`, with `χ_p` for `χ` at the
+  holonomy of `p`, the integral of `(χ_p − 32235/100000) Φ` against the weight of the slice is at
+  most `6485/100000` times the integral of `|Φ|` against it, in absolute value
+  (`su2_integral_square_sub_le`). Over three different links of `p` the two means lie in
+  `[1631/10000, 4687/10000]` and `[9929/10000, 11070/10000]`, and over two in
+  `[−937/10000, 6504/10000]` and `[8554/10000, 12074/10000]` (`su2_three_links_mean_bounds`,
+  `su2_two_links_mean_bounds`). The constant `6485/100000` becomes `15925/100000` when `Φ` is free
+  of the links of `p` but one, and `41605/100000` when `Φ` is free of the links of `p` but two
+  (`su2_integral_square_sub_le_of_free_off_one`, `su2_integral_square_sub_le_of_free_off_two`).
+* 2016, a walk of SU(2) in the character of every spin. For a list `g` of links with directions,
+  `walkVal g V` is the product along `g` of the values of the links, a link against its direction
+  entering by its inverse. On a slice of even sides at Wilson's weight with `β ≥ 0`, let the links
+  of `g` be different, `T` a set of links of `g` with `MutuallyFree T`, `Φ` a continuous real
+  function free of the links of `T`, and `u` a bound of `|spinLevel m κ|` for `0 ≤ κ ≤ 4 β`. Then
+  the integral of `spinChar m (walkVal g V)` times `Φ` against the weight of the slice is at most
+  `u ^ card T * (m + 1)` times the integral of `|Φ|` against it, in absolute value
+  (`su2_abs_integral_spinChar_walk_le`). On the window, for `Φ ≥ 0`, the integral of
+  `χ (walkVal g V) ^ 2` times `Φ` is at most `1 + 3 (2035/10000) ^ card T` times the integral of
+  `Φ` (`su2_integral_walk_sq_le_window`).
+* 1998, 2007, 2010, 2014, a factor for every link of a word of SU(2), at Wilson's weight. A word
+  is a list of letters; a letter is a link in a slot, in the defining representation or in its
+  conjugate transpose, or a matrix function `F` of the field that is continuous, of the shape
+  `QShape` of the real combinations of members of SU(2), and with `qn (F V) ≤ 1`.
+  `WordBound β T K` says: for every word whose slots hold the links of the finite set `T`, each
+  once, and whose matrix functions are free of those links, and for every continuous `Φ` free of
+  the links of `T`, the norm of the integral of the trace of the word times `Φ` against the weight
+  of the slice is at most `K` times the integral of `‖Φ‖` against it. On a slice of even sides,
+  let `0 ≤ c`, `0 < η` and `|Re su2Level (β r) − c r| ≤ η` for `0 ≤ r ≤ 4`; then for a link `e` of
+  `T`, a bound `K q` of the words over `T` less the links of `q`, for every square `q` at `e`, and
+  a bound `K₀` of the words over `T` less the links of all the squares at `e`, give
+  `WordBound β T (c ∑ K q + η K₀)` (`wordBound_step`). On the window that enclosure holds with
+  `c = 139/1000` and `η = 33/1000` (`su2Level_near_line`), and `‖su2Level (4 β)‖ ≤ 5251/10000` for
+  `0 ≤ β ≤ 32957/100000` (`su2Level_four_norm_le`). On the window, on a slice of even sides with
+  every side at least three: if, for an order of the links, every link `e` of a set `U` has at
+  most one other link of `U` not before `e` on the squares at `e`, then
+  `WordBound β T (2 (27/40) ^ card T)` for every subset `T` of `U` (`su2_wordBound_chain`). For 2
+  by 2 complex matrices `A`, `B` with `QShape B`, the product of the traces of `A` and of `B` is
+  the sum of the traces of `A B` and of `A Bᴴ` (`trace_mul_trace_of_qShape`). With it
+  `WordBound β T K` gives, for a walk `g` and a list `G` of walks in which every link of `T`
+  occurs once, and a continuous `Φ` free of the links of `T`: the norm of the integral of the
+  product of the traces of the walks times `Φ` against the weight of the slice is at most
+  `2 ^ length G * K` times the integral of `‖Φ‖` against it, the trace of a walk being the trace
+  of the product of the matrices of its links, a link against its direction entering by the
+  conjugate transpose (`norm_integral_family_le`). On a slice of even sides, for
+  `0 ≤ β ≤ 32957/100000`: a bound `K₀` of the words over `T` less the links of the squares at a
+  link `e` of `T` gives `WordBound β T ((5251/10000) K₀)` (`su2_wordBound_level_step`);
+  `MutuallyFree T` gives `WordBound β T (2 (5251/10000) ^ card T)` (`su2_wordBound_free`); and for
+  every finite set `T` of links there is a natural `n` with `card T ≤ 4 n` and
+  `WordBound β T (2 (5251/10000) ^ n)` (`su2_wordBound_quarter`). A bound of the words over a
+  subset of `T` is a bound of the words over `T` (`wordBound_of_subset`).
+* 1994, 2015, the first rung of SU(2). If on the slice `4³`, at Wilson's weight for every `β` of
+  the window, `kernelSq w q² − 2 halfImageSq w q + t² < (1/50) (vacLevel w q²)²`, then the first
+  rung of SU(2) from the start `1/10` holds (`su2_first_rung_from_tenth_of_centred_fiftieth`):
+  `1/50` stands in the place of `exp (1/90) − 1` of root 1976. For a compact Hausdorff second
+  countable group, every slice and every weight `w ≥ 0` of the planes, the left side of that
+  inequality is `cenForm` of the layer `layerOf w` with itself under the weight of the slice
+  (`centred_eq_cenForm`). Here, on a compact space with a finite measure, `cenForm μ ρ ℓ₁ ℓ₂` is
+  `Q² ∫∫ ρ ρ ℓ₁ ℓ₂ − 2 Q ∫ ρ a₁ a₂ + b₁ b₂`, with `Q` the integral of `ρ`, `a_i x` the integral of
+  `ℓ_i x y * ρ y` over `y` and `b_i` the integral of `ρ a_i`; for a continuous `ρ ≥ 0` and a
+  continuous symmetric kernel `ℓ`, `cenForm μ ρ ℓ ℓ ≥ 0` (`cenForm_self_nonneg`). If the weights
+  of the planes are continuous and not negative and
+  `layerOf w V W = C (∑ a_i F_i V F_i W + Δ V W)` for a finite family of continuous `F_i` and a
+  continuous symmetric `Δ`, the left side is at most
+  `C² (sqrt (∑ a_i a_j (q G_ij − g_i g_j)²) + q sqrt D)²`, where `G_ij = ∫ F_i F_j` and
+  `g_i = ∫ F_i` are integrals against the weight of the slice and `D` is the double integral of
+  `Δ²` against the weight of the slice in both fields (`centred_le_of_expansion`).
+* 2017, 2018, second moments and covariances under the weight of the slice. For a compact group
+  with a second countable Hausdorff topology, a weight `w` of the planes, a list of continuous
+  real functions `X i` of the field with sets `S i` of links and numbers `c i ≥ 0`: if for every
+  `i` the integral of `(X i)² Ψ` against the weight of the slice is at most `c i` times the
+  integral of `Ψ` against it, for every continuous `Ψ ≥ 0` free of the links of `S i`, and every
+  later `X j` of the list is free of the links of `S i`, then for a continuous `Φ ≥ 0` free of the
+  links of every `S i` the integral of the product of the `(X i)²` times `Φ` is at most the
+  product of the `c i` times the integral of `Φ` (`integral_prod_sq_le`). For SU(2) on the window,
+  on a slice of even sides: take a list of walks, each with different links and with a set `T_p`
+  of its links such that `MutuallyFree T_p`, no link of the set of a walk lying on a later walk,
+  and a continuous `Φ ≥ 0` free of the links of these sets; then the integral of the product of
+  the squares of the real parts of the traces of the walks times `Φ` is at most the product over
+  the walks of `1 + 3 (2035/10000) ^ card T_p` times the integral of `Φ`
+  (`su2_integral_family_sq_le_window`). For continuous weights of the planes and continuous real
+  `X`, `F`, `H`, with `q` the integral of the weight of the slice and `⟨f⟩` the integral of `f`
+  against it: if `|⟨(X − c) Ψ⟩| ≤ ω ⟨|Ψ|⟩` at `Ψ = F (q H − ⟨H⟩)`, then
+  `|q ⟨X F H⟩ − ⟨X F⟩ ⟨H⟩| ≤ ω ⟨|F (q H − ⟨H⟩)|⟩ + |c| |q ⟨F H⟩ − ⟨F⟩ ⟨H⟩|` (`abs_cov_peel`). For
+  SU(2) on the window, on a slice of even sides with every side at least three, with `X` the
+  character `χ_p` of a square `p` and continuous `F`, `H` free of the four links of `p`, the
+  conclusion holds with `ω = 6485/100000` and `c = 32235/100000` (`su2_abs_cov_square_le`).
+* 1980, 1984, 2002, three statements with no lattice in them. For a probability measure `μ`,
+  measurable `A`, `V` with `|A| ≤ a` and `|V| ≤ b`, `0 < R`, `R b ≤ 1/4`, `0 < s` and `2 s ≤ R`:
+  if `tiltedMean μ A (s V)` and `tiltedMean μ A (−s V)` are within `ε` of the integral of `A`,
+  then `|tiltCoeff μ A V 1| ≤ (ε + 6 a (s/R)³) / s` and
+  `|tiltCoeff μ A V 2| ≤ (ε + 6 a (s/R)³) / s²` (`coeff_one_two_le_of_fading`). For a finite set
+  `S`, a distance `d` on `S` with natural values, `0 ≤ B`, `0 ≤ N`, `0 ≤ θ < 1`, numbers `c q`
+  with `|c q| ≤ B θ ^ d q`, and at most `N (k + 1) ^ p` points of `S` at each distance `k`:
+  `|∑ c q| ≤ B N shellConst p θ`, where `shellConst p θ` is the sum of the series of
+  `(k + 1) ^ p θ ^ k` (`abs_sum_le_of_shell_decay`). For a real function `f`, `0 ≤ t`, reals `K`,
+  `C` and `0 < τ₀`: if `|f (s + τ) + f (s − τ) − 2 f s| ≤ K τ² + C τ³` for every `s` and every
+  `0 < τ ≤ τ₀` with `|s| + τ ≤ t`, then `|f t + f (−t) − 2 f 0| ≤ K t²`
+  (`abs_second_difference_le_of_local`).
+* 1982, the excess energy of a box law. For `0 < κ`, `lo < hi`, a function `w` on `ℝ^(n+1)` that
+  is differentiable at every point with a continuous derivative `w'`, every centre `c` and every
+  number `m`: under the box law of `κ w` on the box of sides `[lo, hi]`, the mean of `w − m` is
+  `((n + 1) − faceDefect lo hi κ w c) / (2 κ)` minus half the mean of `virialDefect w w' c m`
+  (`integral_boxLaw_excess_energy`).
+* 1986 to 1988, 1990, 1991, 1993, 1995, 1996, the covariance of a pickup with a distant term.
+  `boxCov D lo hi Q φ V` is the covariance `E[φ V] − E[φ] E[V]` of the box means under the
+  potential `Q`, and `boxBracket D lo hi Q φ V` is
+  `E[φ V²] − 2 E[φ V] E[V] − E[φ] E[V²] + 2 E[φ] E[V]²`; the bracket is the covariance of `φ` with
+  `V²` minus twice the mean of `V` times the covariance of `φ` with `V` (`boxBracket_eq_cov_sq`).
+  On a box with `lo < hi`, for continuous `Q`, `φ`, `U₊`, `U₋`, `U₂` with `|φ| ≤ a` and
+  `|U₊|, |U₋| ≤ b` on the box, `U₊ + U₋ = t U₂`, `0 ≤ t`, `2 ≤ R` and `R t b ≤ 1/4`: if the
+  covariance of `φ` with `U₂` is at most `c₂` in absolute value, those with `U₊` and `U₋` at most
+  `c₁` and those with their squares at most `c₃`, then the box mean of `φ` under `Q − t U₊` plus
+  its box mean under `Q − t U₋` minus twice its box mean under `Q` is at most
+  `t² (c₂ + c₃ + 2 b c₁) + 12 a / R³` in absolute value
+  (`boxProbExpect_second_difference_of_cov_le`). For every compact connected simple Lie group
+  there is a radius `r₀ > 0` such that, under the chart density of the ball of radius
+  `j + (n + 1) + 1 + r_core` around a coarse site of a doubled torus, at an exterior and a coarse
+  field that meet the hypotheses the statement lists (the sharpness `0 < a_ker ≤ 1 / (10¹⁷ d²)`,
+  `0 < β`, the chart radius and the two radii of the collar under their caps, the plaquettes of
+  the collar within `2 r_plaq` of the unit and the stapled paths of the active coarse links within
+  `2 r_align` of the coarse field): a continuous pickup `Ψ_F` that reads the core ball, is
+  `L_F`-Lipschitz in the chart coordinates of the core and is bounded by `b`, and a continuous
+  pickup `Ψ_G` that reads the `j + 1` outermost shells and is `L_H`-Lipschitz in their chart
+  coordinates, have `|boxCov chart Ψ_G Ψ_F| ≤ c` and `|boxBracket chart Ψ_G Ψ_F| ≤ 4 b c`, with
+  `c = (L_F ℓ_c chainSlopeConst κ ℓ_c 1 n / κ) L_H / κ`, `κ = kappaStapledChart L a_ker β` and
+  `ℓ_c = annulusCleanCrossConst L (a_ker β) β`
+  (`concentricFatBall_cov_and_bracket_outer_core_le`). `chainSlopeConst κ ℓ 1 n` is
+  `(ℓ / κ) θ ^ n` with `θ = sqrt (ℓ² / (ℓ² + κ²))` (`chainSlopeConst_one_eq`).
+* 2001 to 2004, 2006, 2008, 2009, 2013, 2019, the second variation in a coarse link, with no size
+  of the ball in the bound. If two coarse fields agree off one coarse link `ℓ₀`, the chart
+  densities of a region at the two fields differ by the difference of the link actions of `ℓ₀` at
+  its two values, read on the chart field (`regStapledChartNegLogDensity_change_at_link`). For
+  unitary matrices `E s` with `E (s + τ) = E s * exp (τ X)` for all `s`, `τ`, and for `0 < τ` with
+  `τ ‖X‖ ≤ 1/2`, there are matrices `A₊`, `A₋`, `A₂` with `E (s + τ) − E s = τ A₊`,
+  `E (s − τ) − E s = τ A₋`, `A₊ + A₋ = τ A₂`, `‖A₊‖ ≤ 2 ‖X‖`, `‖A₋‖ ≤ 2 ‖X‖` and `‖A₂‖ ≤ 4 ‖X‖²`,
+  in the Frobenius norm (`exp_curve_divided_differences`). For every compact connected simple Lie
+  group there is a radius `r₀ > 0` such that, on the chart of the ball of a radius `M` around a
+  coarse site `z₀` of a doubled torus, under the hypotheses on the exterior of the bullet before,
+  held along a curve of coarse fields that moves the link `(z₀, μ)` alone with the matrix of that
+  link `v₀ exp (s X)`, with `0 ≤ t` and `t ‖X‖ ≤ 1/2`: take a finite family of continuous bounded
+  pickups, the pickup `i` reading the `jj i + 1` outermost shells with
+  `M = jj i + (nn i + 1) + 1 + 1` and Lipschitz in the chart coordinates of those shells with a
+  constant at most `Λ`, and at most `Nn (k + 1) ^ p` pickups with `nn i = k` for every `k`. Then
+  the box mean of the sum of the pickups under the chart density at `t` plus its box mean at `−t`
+  minus twice its box mean at `0` is at most
+  `C_X ℓ_c (ℓ_c / κ) / κ * Λ / κ * Nn * shellConst p θ * t²` in absolute value, with
+  `C_X = 60 |a| ‖X‖² + 240 d² |a|² ‖X‖²`, `a = a_ker β`, and `κ`, `ℓ_c`, `θ` as in the bullet
+  before (`concentricBall_second_variation_along_oneParam_region_le`). The bound holds no radius
+  of the ball, no number of pickups and no supremum of a pickup. The plaquette function of a fine
+  plaquette at the chart field of an outer block is Lipschitz in the chart coordinates of the
+  block with the constant `6 sqrt d`, on a box of radius `r` with
+  `sqrt (blockFibreLieDim L) * r ≤ 1/16` (`plaquette_outerBlock_chart_lipschitz`), and the bound
+  above holds with `Λ = 6 sqrt d` for the sum of the deficits `d − Re tr U_p` over a finite set of
+  fine plaquettes, each with its three corner sites that carry its links in blocks at a distance
+  between `M − jj p` and `M` from `z₀`
+  (`concentricBall_second_variation_of_plaquetteDeficits_le`). At most `96 (2 R + 1) ^ 4` fine
+  plaquettes have their base site in a block within the distance `R` of a coarse site
+  (`card_plaquettes_blockDist_le`), and the bound holds with `Nn = 629856`, `p = 4` and
+  `Λ = 6 sqrt d` for the sum of the deficits over all the fine plaquettes whose base site lies in
+  a block at a distance between `4` and `M − 1` from `z₀`, a set that carries no hypothesis
+  (`concentricBall_second_variation_of_farPlaquettes_le`).
 
 | root | module |
 |---|---|
@@ -1241,3 +1472,45 @@ the conclusion: the coupling `x₁ = carrierTwoLoopStep x₀` has a cold box, an
 | 1975 | `VolumeFreeRemainderOfALocalTiltByCauchyEstimates4D` |
 | 1976 | `TrialWaveProjectedOutOfTheWilsonSliceAtTheTimeTwoCarriedToEveryLargeTruncation4D` |
 | 1977 | `BoxMeanExpansionWithARemainderFreeOfTheDimension4D` |
+| 1978 | `ProductFormOfTheSliceWeightOnMutuallyFreeLinksAndTheMeanOverOneLink4D` |
+| 1979 | `MeanOfAWordOfMutuallyFreeLinksUnderTheLawOfTheSliceOneLinkAtATime4D` |
+| 1980 | `DecayOfTheSecondResponseOfAMeanToADistantTerm4D` |
+| 1981 | `MeanOfALinkOfSU2OnTheSliceAtWilsonsWeightIsALevelTimesAMember4D` |
+| 1982 | `ExcessEnergyOfABoxLawByTheVirialIdentityInEveryCoordinate4D` |
+| 1983 | `AtMostFourSquaresHoldALinkOfTheSlice4D` |
+| 1984 | `SumOverARegionOfDecayingLocalTermsHoldsNoSizeOfTheRegion4D` |
+| 1985 | `LevelOfSU2RisesWithTheTiltAndTheBoundOfAWordAtTheLevelOfFourCouplings4D` |
+| 1986 | `ResponseOfAPickupToATermOfTheOutermostLayerOnAFlatChain4D` |
+| 1987 | `ConvexityOfAFlatChainUnderATermOfTheOutermostLayer4D` |
+| 1988 | `ResponseToATermOfTheOutermostShellOnTheChartOfACleanRingGroup4D` |
+| 1989 | `CharactersOfEverySpinOfSU2OnTheLatticeAndTheirOrthonormality4D` |
+| 1990 | `CovarianceAndBracketUnderTheChartLawOfACleanRingGroup4D` |
+| 1991 | `SecondDifferenceOfABoxMeanInTheCovarianceAndTheBracket4D` |
+| 1992 | `NoOtherSquareHoldsTwoLinksOfASquareOfTheSlice4D` |
+| 1993 | `SecondDifferenceOfAPickupUnderAChangeOfTheOuterPotentialOnAFlatChain4D` |
+| 1994 | `RelaxedBarOfAColdCouplingByOneSideEnlargementsOfTheSliceAndLongerTimes4D` |
+| 1995 | `SecondDifferenceOfABoxMeanFromCovariancesWithTheChangesAndTheirSquares4D` |
+| 1996 | `MixedThirdCumulantAndSecondDifferenceOfAnOuterPickupOnTheCleanBall4D` |
+| 1997 | `MeanOverTheFourLinksOfASquareOfTheSliceTheLinksOffItGiven4D` |
+| 1998 | `FactorForEveryLinkOfAWordOfSU2OneLinkAtATimeOverAnySetOfLinks4D` |
+| 1999 | `MomentsOfTheCharacterOfSU2AreBallotNumbersAndTheLevelsOfATilt4D` |
+| 2000 | `ChainRuleForTheSpinCharactersOfASquareOfSU2OnTheSlice4D` |
+| 2001 | `SecondDifferenceInACoarseLinkOfTheMeanOfAnOuterPickupOnTheCleanBall4D` |
+| 2002 | `SecondDifferenceWithNoRemainderBySubdivisionOfTheStep4D` |
+| 2003 | `SecondDifferenceAlongACurveOfCoarseFieldsOnTheCleanBallWithNoRemainder4D` |
+| 2004 | `SecondDifferenceInACoarseLinkOfTheMeanOfASumOfLocalTermsOnTheCleanBall4D` |
+| 2005 | `MeanOfTheCharacterOfASquareOfSU2OnTheSliceGivenTheLinksOffIt4D` |
+| 2006 | `SecondDifferenceOfTheMeanOfASumOverARegionHoldsNoSizeOfTheBall4D` |
+| 2007 | `LevelOfSU2NearALineOnTheWholeIntervalAndAFactorForEveryLinkOfAChain4D` |
+| 2008 | `DividedDifferencesOfAOneParameterCurveOfACoarseLinkAreBounded4D` |
+| 2009 | `SecondVariationAlongAOneParameterSubgroupAtACoarseLinkOfASumOverARegion4D` |
+| 2010 | `BoundOfAProductOfTracesOfWordsOfSU2OverAFamilyOfTrails4D` |
+| 2011 | `MeanOfAFunctionOfTheHolonomyOfASquareOverSomeOfItsLinksTheOthersGiven4D` |
+| 2012 | `MeanOfTheCharacterOfASquareOfSU2OverThreeAndOverTwoOfItsLinks4D` |
+| 2013 | `SecondVariationAtACoarseLinkOfTheMeanOfThePlaquetteDeficitsOfARegion4D` |
+| 2014 | `LineOrLevelAtEveryLinkOfAWordOfSU2AndAFactorForEveryFiniteSetOfLinks4D` |
+| 2015 | `CentredTotalsOfASliceAreASumOfSquaresOverAnExpansionOfTheLayer4D` |
+| 2016 | `BoundOfAWalkOfSU2InTheCharacterOfEverySpinAndTheSecondMomentOfAWalk4D` |
+| 2017 | `SecondMomentOfAFamilyOfWalksAndSquaresOfSU2OnTheSlice4D` |
+| 2018 | `CovarianceOfAProductWithASquareOfSU2PeeledOnTheSlice4D` |
+| 2019 | `SecondVariationAtACoarseLinkOfTheDeficitsOfThePlaquettesFarFromTheLink4D` |

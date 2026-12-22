@@ -1,0 +1,12 @@
+'Aperanton.FourSquaresOfALink4D.backSite3D' depends on axioms: [propext, Quot.sound]
+'Aperanton.FourSquaresOfALink4D.backSite3D_shiftSite3D' depends on axioms: [propext, Quot.sound]
+'Aperanton.FourSquaresOfALink4D.mkPlane' depends on axioms: [propext]
+'Aperanton.FourSquaresOfALink4D.mkPlane_fst' depends on axioms: [propext]
+'Aperanton.FourSquaresOfALink4D.mkPlane_snd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FourSquaresOfALink4D.candSquare' depends on axioms: [propext, Quot.sound]
+'Aperanton.FourSquaresOfALink4D.starSet_subset_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FourSquaresOfALink4D.card_starSet_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FourSquaresOfALink4D.su2_norm_integral_wordProd_le_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

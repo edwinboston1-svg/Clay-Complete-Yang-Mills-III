@@ -1,0 +1,4 @@
+'Aperanton.SecondDifferenceAlongACurveOfCoarseFieldsOnTheCleanBallWithNoRemainder4D.concentricBall_second_difference_along_coarseLink_curve_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

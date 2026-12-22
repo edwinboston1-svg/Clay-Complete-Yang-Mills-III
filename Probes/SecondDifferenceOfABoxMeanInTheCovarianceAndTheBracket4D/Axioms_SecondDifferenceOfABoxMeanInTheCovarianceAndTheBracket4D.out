@@ -1,0 +1,16 @@
+'Aperanton.SecondDifferenceOfABoxMeanInTheCovarianceAndTheBracket4D.boxCov_add_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferenceOfABoxMeanInTheCovarianceAndTheBracket4D.boxCov_const_mul_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferenceOfABoxMeanInTheCovarianceAndTheBracket4D.boxBracket_const_mul_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferenceOfABoxMeanInTheCovarianceAndTheBracket4D.boxProbExpect_second_difference_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferenceOfABoxMeanInTheCovarianceAndTheBracket4D.boxProbExpect_second_difference_scaled_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

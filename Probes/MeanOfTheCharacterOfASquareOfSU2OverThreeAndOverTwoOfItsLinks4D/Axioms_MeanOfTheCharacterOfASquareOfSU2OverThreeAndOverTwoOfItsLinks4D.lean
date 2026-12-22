@@ -1,0 +1,20 @@
+import Aperanton.MeanOfTheCharacterOfASquareOfSU2OverThreeAndOverTwoOfItsLinks4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.ThreeAndTwoLinksOfASquare4D.three_core
+#print axioms Aperanton.ThreeAndTwoLinksOfASquare4D.two_core
+#print axioms Aperanton.ThreeAndTwoLinksOfASquare4D.su2_three_links_mean_bounds
+#print axioms Aperanton.ThreeAndTwoLinksOfASquare4D.su2_two_links_mean_bounds
+#print axioms Aperanton.ThreeAndTwoLinksOfASquare4D.su2_integral_three_links_sub_le
+#print axioms Aperanton.ThreeAndTwoLinksOfASquare4D.su2_integral_three_links_moments_le
+#print axioms Aperanton.ThreeAndTwoLinksOfASquare4D.su2_integral_two_links_sub_le
+#print axioms Aperanton.ThreeAndTwoLinksOfASquare4D.su2_integral_two_links_moments_le
+#print axioms Aperanton.ThreeAndTwoLinksOfASquare4D.othersOf
+#print axioms Aperanton.ThreeAndTwoLinksOfASquare4D.othersOfTwo
+#print axioms Aperanton.ThreeAndTwoLinksOfASquare4D.othersOf_spec
+#print axioms Aperanton.ThreeAndTwoLinksOfASquare4D.othersOfTwo_spec
+#print axioms Aperanton.ThreeAndTwoLinksOfASquare4D.mem_othersOf
+#print axioms Aperanton.ThreeAndTwoLinksOfASquare4D.mem_othersOfTwo
+#print axioms Aperanton.ThreeAndTwoLinksOfASquare4D.su2_integral_square_sub_le_of_free_off_one
+#print axioms Aperanton.ThreeAndTwoLinksOfASquare4D.su2_integral_square_sub_le_of_free_off_two

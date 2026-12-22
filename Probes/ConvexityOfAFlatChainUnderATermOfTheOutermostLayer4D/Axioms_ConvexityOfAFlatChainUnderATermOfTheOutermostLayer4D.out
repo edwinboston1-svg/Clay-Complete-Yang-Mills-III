@@ -1,0 +1,22 @@
+'Aperanton.ConvexityOfAFlatChainUnderATermOfTheOutermostLayer4D.flatOuter_midpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvexityOfAFlatChainUnderATermOfTheOutermostLayer4D.flatOuter_mem_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvexityOfAFlatChainUnderATermOfTheOutermostLayer4D.sum_sq_flatOuter_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvexityOfAFlatChainUnderATermOfTheOutermostLayer4D.midConvexOn_comp_flatOuter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvexityOfAFlatChainUnderATermOfTheOutermostLayer4D.flatChainConvex_sub_outer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvexityOfAFlatChainUnderATermOfTheOutermostLayer4D.midConvexOn_neg_mul_of_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvexityOfAFlatChainUnderATermOfTheOutermostLayer4D.flatChain_response_of_second_differences' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

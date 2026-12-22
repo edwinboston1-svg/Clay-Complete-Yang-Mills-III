@@ -1,0 +1,31 @@
+'Aperanton.DecayOfTheSecondResponseOfAMeanToADistantTerm4D.tiltRatio_ofReal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheSecondResponseOfAMeanToADistantTerm4D.tiltedMean_smul_sub_coeffs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheSecondResponseOfAMeanToADistantTerm4D.tiltCoeff_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheSecondResponseOfAMeanToADistantTerm4D.coeffs_le_of_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheSecondResponseOfAMeanToADistantTerm4D.coeff_one_two_le_of_fading' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheSecondResponseOfAMeanToADistantTerm4D.boxProbExpect_tilt_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheSecondResponseOfAMeanToADistantTerm4D.boxCoeff_one_two_le_of_fading' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheSecondResponseOfAMeanToADistantTerm4D.abs_boxCov_le_of_fading' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheSecondResponseOfAMeanToADistantTerm4D.expLayerForceLipOn_tilt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheSecondResponseOfAMeanToADistantTerm4D.flatLayered_second_response_decay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

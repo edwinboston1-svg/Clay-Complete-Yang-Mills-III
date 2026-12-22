@@ -1,0 +1,38 @@
+import Aperanton.MomentsOfTheCharacterOfSU2AreBallotNumbersAndTheLevelsOfATilt4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.BallotMomentsOfSU2.ballot
+#print axioms Aperanton.BallotMomentsOfSU2.ballot_zero_zero
+#print axioms Aperanton.BallotMomentsOfSU2.ballot_zero_succ
+#print axioms Aperanton.BallotMomentsOfSU2.ballot_succ_zero
+#print axioms Aperanton.BallotMomentsOfSU2.ballot_succ_succ
+#print axioms Aperanton.BallotMomentsOfSU2.ballot_eq_zero
+#print axioms Aperanton.BallotMomentsOfSU2.pow_eq_sum_ballot
+#print axioms Aperanton.BallotMomentsOfSU2.charPlaq_pow_eq_sum
+#print axioms Aperanton.BallotMomentsOfSU2.charPlaq_pow_eq_sum_range
+#print axioms Aperanton.BallotMomentsOfSU2.integrable_pow_mul_spinChar
+#print axioms Aperanton.BallotMomentsOfSU2.integral_charPlaq_pow_mul_spinChar
+#print axioms Aperanton.BallotMomentsOfSU2.div_factorial_le
+#print axioms Aperanton.BallotMomentsOfSU2.abs_exp_sub_taylor_le
+#print axioms Aperanton.BallotMomentsOfSU2.tiltB
+#print axioms Aperanton.BallotMomentsOfSU2.tiltB_zero
+#print axioms Aperanton.BallotMomentsOfSU2.spinLevel_eq
+#print axioms Aperanton.BallotMomentsOfSU2.spinLevel_zero
+#print axioms Aperanton.BallotMomentsOfSU2.integral_abs_spinChar_le
+#print axioms Aperanton.BallotMomentsOfSU2.abs_spinChar_le
+#print axioms Aperanton.BallotMomentsOfSU2.tiltPoly
+#print axioms Aperanton.BallotMomentsOfSU2.tiltPoly_nonneg
+#print axioms Aperanton.BallotMomentsOfSU2.tiltPoly_mono
+#print axioms Aperanton.BallotMomentsOfSU2.abs_tiltB_sub_le
+#print axioms Aperanton.BallotMomentsOfSU2.one_le_tiltZ
+#print axioms Aperanton.BallotMomentsOfSU2.abs_tiltB_le
+#print axioms Aperanton.BallotMomentsOfSU2.abs_spinLevel_le
+#print axioms Aperanton.BallotMomentsOfSU2.spinLevel_one_eq
+#print axioms Aperanton.BallotMomentsOfSU2.spinLevel_one_nonneg
+#print axioms Aperanton.BallotMomentsOfSU2.spinLevel_one_mono
+#print axioms Aperanton.BallotMomentsOfSU2.spinLevel_one_le
+#print axioms Aperanton.BallotMomentsOfSU2.spinLevel_one_ge
+#print axioms Aperanton.BallotMomentsOfSU2.ballot_two_ge
+#print axioms Aperanton.BallotMomentsOfSU2.tiltPoly_two_sub_mono
+#print axioms Aperanton.BallotMomentsOfSU2.spinLevel_two_le

@@ -1,0 +1,70 @@
+'Aperanton.RelaxedBarOfAColdCouplingByOneSideEnlargementsOfTheSliceAndLongerTimes4D.sum_pow_pow_le_pow_sum_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelaxedBarOfAColdCouplingByOneSideEnlargementsOfTheSliceAndLongerTimes4D.apriori_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelaxedBarOfAColdCouplingByOneSideEnlargementsOfTheSliceAndLongerTimes4D.lin_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelaxedBarOfAColdCouplingByOneSideEnlargementsOfTheSliceAndLongerTimes4D.oneSide_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelaxedBarOfAColdCouplingByOneSideEnlargementsOfTheSliceAndLongerTimes4D.longerTime_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelaxedBarOfAColdCouplingByOneSideEnlargementsOfTheSliceAndLongerTimes4D.update_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelaxedBarOfAColdCouplingByOneSideEnlargementsOfTheSliceAndLongerTimes4D.normTrace_eq_one_add_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelaxedBarOfAColdCouplingByOneSideEnlargementsOfTheSliceAndLongerTimes4D.sliceTrace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelaxedBarOfAColdCouplingByOneSideEnlargementsOfTheSliceAndLongerTimes4D.sliceTrace_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelaxedBarOfAColdCouplingByOneSideEnlargementsOfTheSliceAndLongerTimes4D.sliceTrace_facts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelaxedBarOfAColdCouplingByOneSideEnlargementsOfTheSliceAndLongerTimes4D.twoTime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelaxedBarOfAColdCouplingByOneSideEnlargementsOfTheSliceAndLongerTimes4D.twoTime_enlarge_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelaxedBarOfAColdCouplingByOneSideEnlargementsOfTheSliceAndLongerTimes4D.tendsto_sliceTrace_twoTime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelaxedBarOfAColdCouplingByOneSideEnlargementsOfTheSliceAndLongerTimes4D.eventually_enlarge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelaxedBarOfAColdCouplingByOneSideEnlargementsOfTheSliceAndLongerTimes4D.eventually_longerTime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelaxedBarOfAColdCouplingByOneSideEnlargementsOfTheSliceAndLongerTimes4D.eventually_oneSide' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelaxedBarOfAColdCouplingByOneSideEnlargementsOfTheSliceAndLongerTimes4D.eventually_side_five' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelaxedBarOfAColdCouplingByOneSideEnlargementsOfTheSliceAndLongerTimes4D.swapDefect4D_five_le_of_eventually_excited_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelaxedBarOfAColdCouplingByOneSideEnlargementsOfTheSliceAndLongerTimes4D.coldCoupling_of_eventually_excited_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelaxedBarOfAColdCouplingByOneSideEnlargementsOfTheSliceAndLongerTimes4D.su2_first_rung_of_excited_fiftieth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelaxedBarOfAColdCouplingByOneSideEnlargementsOfTheSliceAndLongerTimes4D.su2_first_rung_of_projected_totals_fiftieth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelaxedBarOfAColdCouplingByOneSideEnlargementsOfTheSliceAndLongerTimes4D.su2_first_rung_of_centred_fiftieth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelaxedBarOfAColdCouplingByOneSideEnlargementsOfTheSliceAndLongerTimes4D.su2_first_rung_from_tenth_of_centred_fiftieth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

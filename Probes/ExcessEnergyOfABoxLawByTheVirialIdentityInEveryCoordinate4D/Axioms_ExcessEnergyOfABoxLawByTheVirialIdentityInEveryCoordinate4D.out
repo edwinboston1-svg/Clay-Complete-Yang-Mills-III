@@ -1,0 +1,22 @@
+'Aperanton.ExcessEnergyOfABoxLawByTheVirialIdentityInEveryCoordinate4D.boxSet_eq_Icc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessEnergyOfABoxLawByTheVirialIdentityInEveryCoordinate4D.setIntegral_virial_eq_faces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessEnergyOfABoxLawByTheVirialIdentityInEveryCoordinate4D.virialDefect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessEnergyOfABoxLawByTheVirialIdentityInEveryCoordinate4D.faceDefect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessEnergyOfABoxLawByTheVirialIdentityInEveryCoordinate4D.continuous_virialDefect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessEnergyOfABoxLawByTheVirialIdentityInEveryCoordinate4D.setIntegral_excess_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessEnergyOfABoxLawByTheVirialIdentityInEveryCoordinate4D.integral_boxLaw_excess_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

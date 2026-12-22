@@ -1,0 +1,7 @@
+'Aperanton.SecondDifferenceOfAPickupUnderAChangeOfTheOuterPotentialOnAFlatChain4D.chainResponse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferenceOfAPickupUnderAChangeOfTheOuterPotentialOnAFlatChain4D.flatChain_second_difference_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

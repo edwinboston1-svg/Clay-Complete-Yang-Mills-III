@@ -1,0 +1,18 @@
+'Aperanton.LinkOfSU2OnTheSlice4D.class_comm'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LinkOfSU2OnTheSlice4D.staple_case0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LinkOfSU2OnTheSlice4D.staple_case1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LinkOfSU2OnTheSlice4D.staple_case2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LinkOfSU2OnTheSlice4D.staple_case3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LinkOfSU2OnTheSlice4D.plaqLinks3D_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LinkOfSU2OnTheSlice4D.exists_staple3D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LinkOfSU2OnTheSlice4D.starW_wilsonP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LinkOfSU2OnTheSlice4D.condLink_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LinkOfSU2OnTheSlice4D.linkMean_conjTranspose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LinkOfSU2OnTheSlice4D.su2Level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LinkOfSU2OnTheSlice4D.su2_exists_link_tilt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LinkOfSU2OnTheSlice4D.su2_linkMean_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LinkOfSU2OnTheSlice4D.su2_scaledUnitary_linkMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LinkOfSU2OnTheSlice4D.su2_norm_integral_wordProd_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

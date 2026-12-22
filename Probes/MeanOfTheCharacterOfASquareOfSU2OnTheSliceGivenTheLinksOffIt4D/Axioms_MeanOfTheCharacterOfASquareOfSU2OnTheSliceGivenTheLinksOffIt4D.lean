@@ -1,0 +1,24 @@
+import Aperanton.MeanOfTheCharacterOfASquareOfSU2OnTheSliceGivenTheLinksOffIt4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.SquareMeanOfSU2OnTheSlice4D.ballot_tab
+#print axioms Aperanton.SquareMeanOfSU2OnTheSlice4D.shiftPoly
+#print axioms Aperanton.SquareMeanOfSU2OnTheSlice4D.shiftPoly_nonneg
+#print axioms Aperanton.SquareMeanOfSU2OnTheSlice4D.shiftPoly_mono
+#print axioms Aperanton.SquareMeanOfSU2OnTheSlice4D.pow_mul_taylor_eq
+#print axioms Aperanton.SquareMeanOfSU2OnTheSlice4D.level_one_le
+#print axioms Aperanton.SquareMeanOfSU2OnTheSlice4D.level_two_le
+#print axioms Aperanton.SquareMeanOfSU2OnTheSlice4D.level_three_le
+#print axioms Aperanton.SquareMeanOfSU2OnTheSlice4D.level_four_le
+#print axioms Aperanton.SquareMeanOfSU2OnTheSlice4D.level_high_le
+#print axioms Aperanton.SquareMeanOfSU2OnTheSlice4D.shiftPoly_upper
+#print axioms Aperanton.SquareMeanOfSU2OnTheSlice4D.shiftPoly_lower
+#print axioms Aperanton.SquareMeanOfSU2OnTheSlice4D.mul_le_mul_of_abs_le
+#print axioms Aperanton.SquareMeanOfSU2OnTheSlice4D.abs_mul_le_of_nonneg
+#print axioms Aperanton.SquareMeanOfSU2OnTheSlice4D.square_core
+#print axioms Aperanton.SquareMeanOfSU2OnTheSlice4D.continuous_wilsonP
+#print axioms Aperanton.SquareMeanOfSU2OnTheSlice4D.su2_sqE_pow_exp
+#print axioms Aperanton.SquareMeanOfSU2OnTheSlice4D.su2_square_mean_bounds
+#print axioms Aperanton.SquareMeanOfSU2OnTheSlice4D.su2_integral_square_sub_le
+#print axioms Aperanton.SquareMeanOfSU2OnTheSlice4D.su2_integral_square_moments_le

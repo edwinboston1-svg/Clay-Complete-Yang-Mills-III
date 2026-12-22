@@ -1,0 +1,32 @@
+'Aperanton.LevelOfSU2NearALine4D.ballot_row_zero' does not depend on any axioms
+'Aperanton.LevelOfSU2NearALine4D.ballot_row_one' does not depend on any axioms
+'Aperanton.LevelOfSU2NearALine4D.factorial_values' does not depend on any axioms
+'Aperanton.LevelOfSU2NearALine4D.tiltPoly_fourteen_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LevelOfSU2NearALine4D.tiltPoly_fourteen_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LevelOfSU2NearALine4D.tangent_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LevelOfSU2NearALine4D.tangent_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LevelOfSU2NearALine4D.tangent_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LevelOfSU2NearALine4D.tangent_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LevelOfSU2NearALine4D.tangent_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LevelOfSU2NearALine4D.pow_add_le_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LevelOfSU2NearALine4D.upFlat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LevelOfSU2NearALine4D.upFlat_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LevelOfSU2NearALine4D.upFlat_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LevelOfSU2NearALine4D.loFlat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LevelOfSU2NearALine4D.loFlat_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LevelOfSU2NearALine4D.loFlat_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LevelOfSU2NearALine4D.taylor_remainder_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LevelOfSU2NearALine4D.spinLevel_one_between' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LevelOfSU2NearALine4D.su2Level_re_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LevelOfSU2NearALine4D.su2Level_norm_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LevelOfSU2NearALine4D.su2Level_near_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LevelOfSU2NearALine4D.su2Level_four_norm_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LevelOfSU2NearALine4D.su2_wordBound_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LevelOfSU2NearALine4D.su2_wordBound_peel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LevelOfSU2NearALine4D.su2_wordBound_ranked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LevelOfSU2NearALine4D.chain_squares_of_links' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LevelOfSU2NearALine4D.su2_wordBound_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LevelOfSU2NearALine4D.su2_norm_integral_trail_chain_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

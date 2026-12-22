@@ -1,0 +1,7 @@
+'Aperanton.ResponseToATermOfTheOutermostShellOnTheChartOfACleanRingGroup4D.puncturedChart_flatChainConvex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResponseToATermOfTheOutermostShellOnTheChartOfACleanRingGroup4D.puncturedChart_response_to_outer_term' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

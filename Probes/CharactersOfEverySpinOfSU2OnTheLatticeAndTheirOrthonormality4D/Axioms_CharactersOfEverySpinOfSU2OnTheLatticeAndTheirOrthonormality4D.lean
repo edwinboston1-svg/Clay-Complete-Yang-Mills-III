@@ -1,0 +1,21 @@
+import Aperanton.CharactersOfEverySpinOfSU2OnTheLatticeAndTheirOrthonormality4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.SpinsOfSU2OnTheLattice4D.spinRep
+#print axioms Aperanton.SpinsOfSU2OnTheLattice4D.spinRep_isSchurIrreducible
+#print axioms Aperanton.SpinsOfSU2OnTheLattice4D.spinChar
+#print axioms Aperanton.SpinsOfSU2OnTheLattice4D.spinRep_char
+#print axioms Aperanton.SpinsOfSU2OnTheLattice4D.spinChar_zero
+#print axioms Aperanton.SpinsOfSU2OnTheLattice4D.spinChar_one
+#print axioms Aperanton.SpinsOfSU2OnTheLattice4D.spinChar_add_two
+#print axioms Aperanton.SpinsOfSU2OnTheLattice4D.charPlaq_mul_spinChar
+#print axioms Aperanton.SpinsOfSU2OnTheLattice4D.continuous_spinChar
+#print axioms Aperanton.SpinsOfSU2OnTheLattice4D.spinChar_conj
+#print axioms Aperanton.SpinsOfSU2OnTheLattice4D.spinChar_inv
+#print axioms Aperanton.SpinsOfSU2OnTheLattice4D.integral_spinChar_mul_self
+#print axioms Aperanton.SpinsOfSU2OnTheLattice4D.integral_spinChar_mul_of_ne
+#print axioms Aperanton.SpinsOfSU2OnTheLattice4D.spinLevel
+#print axioms Aperanton.SpinsOfSU2OnTheLattice4D.integral_exp_mul_spinRep_char
+#print axioms Aperanton.SpinsOfSU2OnTheLattice4D.spin_tilted_link
+#print axioms Aperanton.SpinsOfSU2OnTheLattice4D.spin_tilted_link_inv

@@ -1,0 +1,5 @@
+import Aperanton.SecondDifferenceAlongACurveOfCoarseFieldsOnTheCleanBallWithNoRemainder4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.SecondDifferenceAlongACurveOfCoarseFieldsOnTheCleanBallWithNoRemainder4D.concentricBall_second_difference_along_coarseLink_curve_le

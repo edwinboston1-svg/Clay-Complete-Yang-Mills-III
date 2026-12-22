@@ -1,0 +1,44 @@
+import Aperanton.MeanOfAFunctionOfTheHolonomyOfASquareOverSomeOfItsLinksTheOthersGiven4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.SomeLinksOfASquare4D.someLinks
+#print axioms Aperanton.SomeLinksOfASquare4D.mem_someLinks
+#print axioms Aperanton.SomeLinksOfASquare4D.word4
+#print axioms Aperanton.SomeLinksOfASquare4D.tupField
+#print axioms Aperanton.SomeLinksOfASquare4D.tupOf
+#print axioms Aperanton.SomeLinksOfASquare4D.tupField_link
+#print axioms Aperanton.SomeLinksOfASquare4D.tupField_of_forall_ne
+#print axioms Aperanton.SomeLinksOfASquare4D.tupField_ext
+#print axioms Aperanton.SomeLinksOfASquare4D.tupField_tupOf
+#print axioms Aperanton.SomeLinksOfASquare4D.update_tupField
+#print axioms Aperanton.SomeLinksOfASquare4D.hol_tupField
+#print axioms Aperanton.SomeLinksOfASquare4D.outerW_tupField
+#print axioms Aperanton.SomeLinksOfASquare4D.outerW_update_of_ne
+#print axioms Aperanton.SomeLinksOfASquare4D.someOuter
+#print axioms Aperanton.SomeLinksOfASquare4D.someE
+#print axioms Aperanton.SomeLinksOfASquare4D.someRest
+#print axioms Aperanton.SomeLinksOfASquare4D.someOuter_pos
+#print axioms Aperanton.SomeLinksOfASquare4D.continuous_someIntegrand
+#print axioms Aperanton.SomeLinksOfASquare4D.spatW_eq_some_form
+#print axioms Aperanton.SomeLinksOfASquare4D.someRest_update
+#print axioms Aperanton.SomeLinksOfASquare4D.listInt_some_weight
+#print axioms Aperanton.SomeLinksOfASquare4D.condList_some_eq
+#print axioms Aperanton.SomeLinksOfASquare4D.someE_add
+#print axioms Aperanton.SomeLinksOfASquare4D.someE_sum
+#print axioms Aperanton.SomeLinksOfASquare4D.someE_one_pos
+#print axioms Aperanton.SomeLinksOfASquare4D.abs_someE_le
+#print axioms Aperanton.SomeLinksOfASquare4D.abs_integral_sub_mul_free_le
+#print axioms Aperanton.SomeLinksOfASquare4D.integral_mul_free_mem_Icc
+#print axioms Aperanton.SomeLinksOfASquare4D.subst4
+#print axioms Aperanton.SomeLinksOfASquare4D.subst4_nil
+#print axioms Aperanton.SomeLinksOfASquare4D.subst4_update_of_not_mem
+#print axioms Aperanton.SomeLinksOfASquare4D.subst4_cons
+#print axioms Aperanton.SomeLinksOfASquare4D.word4_update0
+#print axioms Aperanton.SomeLinksOfASquare4D.word4_update1
+#print axioms Aperanton.SomeLinksOfASquare4D.word4_update2
+#print axioms Aperanton.SomeLinksOfASquare4D.word4_update3
+#print axioms Aperanton.SomeLinksOfASquare4D.word4_tilted
+#print axioms Aperanton.SomeLinksOfASquare4D.su2_some_chain
+#print axioms Aperanton.SomeLinksOfASquare4D.su2_someE_spinChar
+#print axioms Aperanton.SomeLinksOfASquare4D.su2_someE_pow_exp

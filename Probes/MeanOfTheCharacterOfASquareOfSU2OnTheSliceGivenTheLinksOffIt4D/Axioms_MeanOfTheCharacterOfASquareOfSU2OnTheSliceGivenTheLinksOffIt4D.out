@@ -1,0 +1,27 @@
+'Aperanton.SquareMeanOfSU2OnTheSlice4D.ballot_tab' does not depend on any axioms
+'Aperanton.SquareMeanOfSU2OnTheSlice4D.shiftPoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SquareMeanOfSU2OnTheSlice4D.shiftPoly_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SquareMeanOfSU2OnTheSlice4D.shiftPoly_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SquareMeanOfSU2OnTheSlice4D.pow_mul_taylor_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SquareMeanOfSU2OnTheSlice4D.level_one_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SquareMeanOfSU2OnTheSlice4D.level_two_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SquareMeanOfSU2OnTheSlice4D.level_three_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SquareMeanOfSU2OnTheSlice4D.level_four_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SquareMeanOfSU2OnTheSlice4D.level_high_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SquareMeanOfSU2OnTheSlice4D.shiftPoly_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SquareMeanOfSU2OnTheSlice4D.shiftPoly_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SquareMeanOfSU2OnTheSlice4D.mul_le_mul_of_abs_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SquareMeanOfSU2OnTheSlice4D.abs_mul_le_of_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SquareMeanOfSU2OnTheSlice4D.square_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SquareMeanOfSU2OnTheSlice4D.continuous_wilsonP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SquareMeanOfSU2OnTheSlice4D.su2_sqE_pow_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SquareMeanOfSU2OnTheSlice4D.su2_square_mean_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquareMeanOfSU2OnTheSlice4D.su2_integral_square_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquareMeanOfSU2OnTheSlice4D.su2_integral_square_moments_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

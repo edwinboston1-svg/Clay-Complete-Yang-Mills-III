@@ -1,0 +1,206 @@
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.stapleAt' depends on axioms: [propext, Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.stapleAt_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.stapleAt_update_of_forall_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.continuous_stapleAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.plaqLinkSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.mem_plaqLinkSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.incid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.mem_incid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.self_mem_plaqLinkSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.starSet_eq_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.fst_injOn_incid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.sum_starSet_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.card_incid_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.nbhd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.mem_nbhd_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.plaqLinkSet_subset_nbhd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.norm_trace_le_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.slotRho' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.slotRho_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.slotRho_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.matCont_conjTranspose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.matCont_stapleRho' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.stapleFill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.QFill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.qFill_stapleFill' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.stapleFill_update' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.Letter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.letterVal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.wordVal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.slotLinks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.letterVal_slot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.letterVal_fill' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.wordVal_cons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.slotLinks_slot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.slotLinks_fill' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.wordVal_append' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.slotLinks_append' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.mem_slotLinks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.GoodOff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.letterVal_q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.wordVal_q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.wordVal_update' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.wordVal_update_of_not_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.demoteLetter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.demote' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.demoteLetter_slot_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.demoteLetter_slot_not_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.demoteLetter_fill' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.letterVal_demoteLetter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.wordVal_demote' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.slotLinks_demote_sublist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.mem_slotLinks_demote' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.fill_mem_demote' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.good_demote' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.goodOff_replace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.slot_cond_replace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.trailWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.slotLinks_trailWord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.wordVal_trailWord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.goodOff_trailWord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.wilsonP_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.wilsonP_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.spatW_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.stapleSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.starW_wilsonP_staples' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.su2_link_tilt_staples' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.su2_linkMean_staples' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.remMat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.linkMean_eq_staples_add_rem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.linkMean_conj_eq_staples_add_rem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.remMat_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.matCont_stapleSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.matCont_remMat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.stapleSum_update' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.linkMean_update_of_not_mem_nbhd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.remMat_update' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.remFill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.qFill_remFill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.remFill_update' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.linkMean_slotRho_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.WordBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.norm_integral_le_of_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.integral_lincomb' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.wordBound_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.wordBound_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.wordBound_of_goodOff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.wordBound_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.prod_le_prod_of_subset_of_one_le_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.wordBound_peel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.wordBound_ranked' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.wordBound_chain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.norm_integral_trail_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FactorForEveryLinkOfSU2OnTheSlice4D.wordBound_chain_numbers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

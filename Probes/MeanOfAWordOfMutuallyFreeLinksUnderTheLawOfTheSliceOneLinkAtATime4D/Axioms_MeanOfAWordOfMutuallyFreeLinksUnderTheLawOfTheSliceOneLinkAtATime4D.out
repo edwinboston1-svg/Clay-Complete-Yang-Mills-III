@@ -1,0 +1,45 @@
+'Aperanton.WordOfMutuallyFreeLinks4D.MatCont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WordOfMutuallyFreeLinks4D.MatFree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WordOfMutuallyFreeLinks4D.matCont_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WordOfMutuallyFreeLinks4D.matCont_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WordOfMutuallyFreeLinks4D.matCont_link' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WordOfMutuallyFreeLinks4D.matCont_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WordOfMutuallyFreeLinks4D.trace_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WordOfMutuallyFreeLinks4D.ScaledUnitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WordOfMutuallyFreeLinks4D.unitary_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WordOfMutuallyFreeLinks4D.scaledUnitary_of_unitary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WordOfMutuallyFreeLinks4D.scaledUnitary_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WordOfMutuallyFreeLinks4D.norm_entry_le_one_of_unitary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WordOfMutuallyFreeLinks4D.norm_trace_le_of_unitary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WordOfMutuallyFreeLinks4D.norm_trace_mul_le_of_scaledUnitary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WordOfMutuallyFreeLinks4D.linkMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WordOfMutuallyFreeLinks4D.matCont_linkMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WordOfMutuallyFreeLinks4D.matFree_linkMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WordOfMutuallyFreeLinks4D.condLink_trace_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WordOfMutuallyFreeLinks4D.wordProd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WordOfMutuallyFreeLinks4D.meanProd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WordOfMutuallyFreeLinks4D.SlotsOver' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WordOfMutuallyFreeLinks4D.wordProd_update_of_not_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WordOfMutuallyFreeLinks4D.matCont_wordProd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WordOfMutuallyFreeLinks4D.matCont_meanProd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WordOfMutuallyFreeLinks4D.integral_wordProd_eq_integral_meanProd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WordOfMutuallyFreeLinks4D.norm_integral_wordProd_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WordOfMutuallyFreeLinks4D.scaledUnitary_meanProd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WordOfMutuallyFreeLinks4D.norm_integral_wordProd_le_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

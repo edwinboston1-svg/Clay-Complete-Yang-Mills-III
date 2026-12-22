@@ -1,0 +1,20 @@
+'Aperanton.SpinCharactersOfASquare4D.continuous_plaquetteHolonomy3D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinCharactersOfASquare4D.continuous_outerW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SpinCharactersOfASquare4D.continuous_sqIntegrand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SpinCharactersOfASquare4D.outerW_prod_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SpinCharactersOfASquare4D.sqE_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SpinCharactersOfASquare4D.sqE_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SpinCharactersOfASquare4D.sqE_one_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SpinCharactersOfASquare4D.abs_sqE_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SpinCharactersOfASquare4D.su2_exists_tilt_of_squares' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinCharactersOfASquare4D.card_outerSet_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SpinCharactersOfASquare4D.su2_exists_outer_tilt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SpinCharactersOfASquare4D.spinChar_tilted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SpinCharactersOfASquare4D.spinChar_tilted_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SpinCharactersOfASquare4D.four_link_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SpinCharactersOfASquare4D.su2_sqE_spinChar' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,26 @@
+'Aperanton.SpinsOfSU2OnTheLattice4D.spinRep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SpinsOfSU2OnTheLattice4D.spinRep_isSchurIrreducible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinsOfSU2OnTheLattice4D.spinChar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SpinsOfSU2OnTheLattice4D.spinRep_char' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SpinsOfSU2OnTheLattice4D.spinChar_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SpinsOfSU2OnTheLattice4D.spinChar_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SpinsOfSU2OnTheLattice4D.spinChar_add_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SpinsOfSU2OnTheLattice4D.charPlaq_mul_spinChar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SpinsOfSU2OnTheLattice4D.continuous_spinChar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SpinsOfSU2OnTheLattice4D.spinChar_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SpinsOfSU2OnTheLattice4D.spinChar_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SpinsOfSU2OnTheLattice4D.integral_spinChar_mul_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinsOfSU2OnTheLattice4D.integral_spinChar_mul_of_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinsOfSU2OnTheLattice4D.spinLevel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SpinsOfSU2OnTheLattice4D.integral_exp_mul_spinRep_char' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinsOfSU2OnTheLattice4D.spin_tilted_link' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SpinsOfSU2OnTheLattice4D.spin_tilted_link_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,14 @@
+import Aperanton.LevelOfSU2RisesWithTheTiltAndTheBoundOfAWordAtTheLevelOfFourCouplings4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.LevelOfSU2Rises4D.tiltZ
+#print axioms Aperanton.LevelOfSU2Rises4D.tiltN
+#print axioms Aperanton.LevelOfSU2Rises4D.tiltZ_pos
+#print axioms Aperanton.LevelOfSU2Rises4D.tiltN_mul_tiltZ_le
+#print axioms Aperanton.LevelOfSU2Rises4D.su2_char_eq
+#print axioms Aperanton.LevelOfSU2Rises4D.su2Level_eq
+#print axioms Aperanton.LevelOfSU2Rises4D.su2_tiltN_zero
+#print axioms Aperanton.LevelOfSU2Rises4D.su2_tiltN_nonneg
+#print axioms Aperanton.LevelOfSU2Rises4D.su2Level_norm_le
+#print axioms Aperanton.LevelOfSU2Rises4D.su2_norm_integral_wordProd_le_level

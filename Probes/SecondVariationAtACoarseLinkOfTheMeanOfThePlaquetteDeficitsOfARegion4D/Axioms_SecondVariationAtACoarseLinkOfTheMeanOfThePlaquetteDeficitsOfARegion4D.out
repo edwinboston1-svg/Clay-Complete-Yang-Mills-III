@@ -1,0 +1,34 @@
+'Aperanton.SecondVariationAtACoarseLinkOfTheMeanOfThePlaquetteDeficitsOfARegion4D.pickOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondVariationAtACoarseLinkOfTheMeanOfThePlaquetteDeficitsOfARegion4D.pickOf_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondVariationAtACoarseLinkOfTheMeanOfThePlaquetteDeficitsOfARegion4D.sum_range_card_pickOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondVariationAtACoarseLinkOfTheMeanOfThePlaquetteDeficitsOfARegion4D.card_filter_range_pickOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondVariationAtACoarseLinkOfTheMeanOfThePlaquetteDeficitsOfARegion4D.concentricBall_second_variation_along_oneParam_family_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondVariationAtACoarseLinkOfTheMeanOfThePlaquetteDeficitsOfARegion4D.flatSplitOutVec_apply_equiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondVariationAtACoarseLinkOfTheMeanOfThePlaquetteDeficitsOfARegion4D.sum_sq_flatSplitOutVec_zero_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondVariationAtACoarseLinkOfTheMeanOfThePlaquetteDeficitsOfARegion4D.flatSplitOutVec_zero_mem_Icc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondVariationAtACoarseLinkOfTheMeanOfThePlaquetteDeficitsOfARegion4D.plaquette_outerBlock_chart_lipschitz' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondVariationAtACoarseLinkOfTheMeanOfThePlaquetteDeficitsOfARegion4D.abs_repDim_sub_matrixPlaq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondVariationAtACoarseLinkOfTheMeanOfThePlaquetteDeficitsOfARegion4D.concentricBall_second_variation_of_plaquetteDeficits_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

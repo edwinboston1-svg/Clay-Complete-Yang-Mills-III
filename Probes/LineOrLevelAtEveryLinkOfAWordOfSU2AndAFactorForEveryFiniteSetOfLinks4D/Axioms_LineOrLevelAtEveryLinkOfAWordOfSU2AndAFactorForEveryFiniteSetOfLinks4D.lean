@@ -1,0 +1,15 @@
+import Aperanton.LineOrLevelAtEveryLinkOfAWordOfSU2AndAFactorForEveryFiniteSetOfLinks4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.LineOrLevelOfSU2OnTheSlice4D.su2Level_re_abs_le
+#print axioms Aperanton.LineOrLevelOfSU2OnTheSlice4D.su2_wordBound_level_step
+#print axioms Aperanton.LineOrLevelOfSU2OnTheSlice4D.goodOff_mono
+#print axioms Aperanton.LineOrLevelOfSU2OnTheSlice4D.wordBound_of_subset
+#print axioms Aperanton.LineOrLevelOfSU2OnTheSlice4D.sdiff_nbhd_of_mutuallyFree
+#print axioms Aperanton.LineOrLevelOfSU2OnTheSlice4D.su2_wordBound_free
+#print axioms Aperanton.LineOrLevelOfSU2OnTheSlice4D.su2_wordBound_quarter
+#print axioms Aperanton.LineOrLevelOfSU2OnTheSlice4D.su2_wordBound_peel_two
+#print axioms Aperanton.LineOrLevelOfSU2OnTheSlice4D.su2_wordBound_ranked_two
+#print axioms Aperanton.LineOrLevelOfSU2OnTheSlice4D.su2_norm_integral_family_free_le
+#print axioms Aperanton.LineOrLevelOfSU2OnTheSlice4D.su2_norm_integral_family_quarter_le

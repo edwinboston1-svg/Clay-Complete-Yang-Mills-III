@@ -3691,6 +3691,1021 @@ the first inequality of the one-sided matching holds. In a sample of the slice `
 layer weight `t⁴` of such a loop turns into `6.9·10⁻⁴`; with the means left in, the same matrix
 has the top level `21.1`, that is `1.45·10⁻²`; the trace, times `t⁴`, is `0.158`.
 
+**Proven** (`eventually_layer_bound_of_wilson`, `eventually_layer_bound_of_shifted`,
+`layer_bound_of_exact`, `topTraceBound_le_of_exact`, `tendsto_carried_bound`,
+`carriedTop_nonneg`, `sum_avgSliceFeat_mul`, `sum_sq_avgSliceFeat_eq`,
+`polyPartition4D_one_eq_kernelTrace`, `zeroModeVec_form_eq_halfTotal`,
+`zeroModeVec_image_sq_eq_kernelForm`, `kernelOf_wilsonP`, `polyP_sandwich`,
+`tendsto_truncGap`, `truncGap_nonneg`, `shiftedP_bounds`, `continuous_shiftedP`,
+`shiftedP_eq_mul_wilsonP`, `sandwich_nonneg`, `sandwich_polyP_shiftedP`,
+`sandwich_shiftedP_self`, `sum_sq_le_of_sandwich`, `exactTopTraceBound_le_of_sandwich`,
+`kernelForm_le_add`, `kernelForm_le_of_nonneg`, `kernelForm_half_ge`,
+`kernelForm_half_one_le`, `inner_half_sq_le`, `halfTotal_le`, `halfTotal_one_le`,
+`kernelTrace_le`, `kernelOf_sandwich`, `kernelOf_bounds`, `layerOf_sandwich`,
+`layerOf_bounds`, `layerOf_gauge_left`, `continuous_halfOf`, `continuous_layerOf`,
+`continuous_kernelOf`, `continuous_kernelOf_left`, `continuous_kernelOf_diag`,
+`continuous_kernel_integral`, `halfOf_sandwich`, `halfOf_bounds`, `halfOf_scale`,
+`tempW_sandwich`, `spatW_sandwich`, `tempW_bounds`, `spatW_bounds`, `tempW_scale`,
+`spatW_scale`, `layerOf_scale`, `kernelOf_scale`, `kernelForm_scale`, `kernelForm_smul`,
+`kernelTrace_scale`, `halfTotal_scale`, `layerBound_scale`, `exactTopTraceBound_scale`,
+`swapDefect4D_two_le_of_exact_layer_bound`, `su2_first_rung_of_exact_layer_bound`; the
+definitions `truncGap`, `polyP`, `shiftedP`, `halfOf`, `layerOf`, `kernelOf`, `kernelForm`,
+`kernelTrace`, `halfTotal`, `exactTopTraceBound`, `LayerBound`, `halfFactor`, `layerFactor`,
+`kernelFactor`, `formFactor`, `kernelCeil`, `carriedTop`; the structure `Sandwich`).
+*The two conditions of the passage above stand on Wilson's weight itself, with no truncation
+in them.* On a slice write `w` for Wilson's weight of one square, `exp(β χ)`, `h` for the
+square root of the weight of the slice, the product of `w` over its squares, and
+
+    T(x, z) = h(x) h(z) L(x, z),
+
+with `L(x, z)` the mean, over the couplers that join the slices `x` and `z` along the time
+knob, of the product of `w` over the squares between the two slices: `T` is the weight of one
+stop of the time knob with half of each of its two slices (`wilsonLayer`). Put
+
+    τ = ∫ T(x, x),        q = ∫ h²,        R = ( ∫∫ h(x) T(x, z) h(z) ) / q,
+
+the total of one stop of the time knob over the slice, the total of the slice alone, and the
+mean of `T` at the trial function `h`. Let `ρ ≥ 0` be such that every continuous function `f`
+of the slice with `∫ f h = 0` has
+
+    ∫∫ f(x) T(x, z) f(z)  ≤  ρ ∫ f²,        and let        ρ · ( τ − R ) / R²  <  ε.
+
+Then at every large truncation `K` there is `ρ′ ≥ 0` that bounds the truncated layer on the
+functions orthogonal to the truncated `h`, with
+`ρ′ · ( Z_K(1) − (t·t)/q ) · ( q/(t·t) )² ≤ ε` in the notation of the passage above: its two
+conditions, for every compact group, every continuous unitary representation, every `β ≥ 0`
+and every slice. When `w` is multiplied by a constant `c > 0`, the numbers `ρ`, `τ` and `R`
+are multiplied by the same power of `c`, and the two hypotheses say the same.
+
+The truncated weight of one square is the series of `exp(β (d + 1 + χ))` cut at the degree
+`K`, with `d` the size of the matrices. For `β ≥ 0`, at every element of the group it lies
+between `1 − δ_K` times that exponential and the exponential, with
+`δ_K = exp(4 β (2d + 1)) / 4^(K+1)`. So each truncated quantity lies between a power of
+`1 − δ_K` times the exact one and the exact one: the square root of the weight of the slice,
+the layer, `T`, and the three totals. The products of the features of a truncation add up to
+the truncated `T`, its total of one stop is `Z_K(1)`, and at the trial vector of the passage
+above `q` and `t·t` are the truncated `q` and `∫∫ h T h`. A function orthogonal to the
+truncated `h` is a function orthogonal to the exact `h` plus a multiple of the exact `h`; the
+square of that multiple, times `q`, is at most `(1 − (1 − δ_K)^P)²` times the integral of the
+square of the function, with `P` the number of squares of the slice. On the first part the
+exact bound `ρ` acts, with the largest difference of the two weights `T` added; the second
+part is paid by a free number `s > 0`:
+
+    ρ′ = (1 + s) ( ρ + (1 − κ_K) B ) + (1 + 1/s) (1 − σ_K)² R,
+
+with `σ_K` and `κ_K` powers of `1 − δ_K` and `B` a ceiling of `T`. As `K` grows `ρ′` tends to
+`(1 + s) ρ`, and `s` is taken from the room that the strict inequality leaves.
+
+For every compact group and every continuous unitary representation, the two statements on
+the slice `4³` make the box of side 2 read at most `2 ε`. For SU(2), `0 < x₀ ≤ 241/2000` and
+`x₁ = T₂(x₀)`: if on the slice `4³` at the setting `x₁` some `ρ ≥ 0` bounds Wilson's `T` on
+the functions orthogonal to `h` and has `ρ · ( τ − R ) / R² < exp(1/90) − 1`, then `x₁` has a
+cold box and the first inequality of the one-sided matching holds. The first rung of SU(2)
+now stands on these two statements about Wilson's weight on the slice `4³`. In the units of
+the law of the slice (not statements of the library): with `c₀` the mean of `w` over the
+group, `n` the number of couplers of the slice and `k = L / c₀ⁿ`, the first asks
+`E[ ψ(x) k(x, z) ψ(z) ] ≤ ρ̃ · E[ψ²]` for the functions `ψ` of mean zero under that law, over
+two independent slices, and the second reads `ρ̃ · ( Θ − α ) / (1 + α)² < exp(1/90) − 1`,
+with `1 + Θ` the mean of `k(x, x)` and `1 + α` the mean of `k` over two independent slices.
+In the sample of the passage above the two factors read `6.9·10⁻⁴` and `0.158` to the leading
+order, a product of `1.1·10⁻⁴`, against `exp(1/90) − 1 = 1.117·10⁻²`.
+
+**Proven** (`eventually_normTrace_two_le_of_wilson`, `eventually_normTrace_two_le_of_shifted`,
+`normTrace_two_le_of_exact_totals`, `tendsto_formFactor`, `polyPartition4D_two_eq_kernelSq`,
+`kernelSq_wilsonP`, `kernelSq_le`, `kernelSq_scale`, `threeTotals_scale`,
+`continuous_kernelSq_inner`, `swapDefect4D_two_le_of_three_totals`,
+`su2_first_rung_of_three_totals`; the definitions `kernelSq`, `threeTotals`). *The first rung
+as one inequality among three totals of the slice.* Keep `w`, `h` and `T` of the passage
+above, on Wilson's weight itself. Three totals of the slice:
+
+    Z₂ = ∫∫ T(x, z)²,        q = ∫ h²,        Z₁ = ∫∫ h(x) T(x, z) h(z).
+
+`Z₂` is the total of two stops of the time knob over the slice (for the weight of a carrier it
+is the total of 1.6 on the box of two stops, `kernelSq_wilsonP`); `q` is the total of the slice
+alone;
+`Z₁` is the total of two slices joined by one stop, with nothing beyond them. For every
+compact group, every continuous unitary representation, every `β ≥ 0` and every slice:
+
+    Z₂ · ( q / Z₁ )²  <  E        gives        1 + r_2 ≤ E at every large truncation,
+
+with `1 + r_2` the sum of the squares of the levels of the slice over the square of its top
+level, as above. This is the bound of the trial vector before any level is taken out: at a
+truncation `1 + r_2 ≤ Z_K(2) · ( q/(t·t) )²`, and the truncated `Z_K(2)`, `q` and `t·t` lie
+between powers of `1 − δ_K` times `Z₂`, `q`, `Z₁` and these three. A constant factor of `w`
+does not change the left side.
+
+On the slice `4³`, `Z₂ · ( q / Z₁ )² < exp(a/2)` makes the box of side 2 read at most `a`. For
+SU(2), `0 < x₀ ≤ 241/2000` and `x₁ = T₂(x₀)`: if at the setting `x₁` on the slice `4³`
+
+    Z₂ · q²  <  exp(1/90) · Z₁²,
+
+then `x₁` has a cold box and the first inequality of the one-sided matching holds. No
+orthogonality and no top level stand in this condition. In the units of the law of the slice
+(not statements of the library) the left side over `Z₁²` is `E[k²] / E[k]²` for the weight `k`
+of one stop over two independent slices: the condition asks that the variance of `k` be below
+`exp(1/90) − 1 = 1.117·10⁻²` times the square of its mean. To the leading orders that ratio is
+`1.2·10⁻⁴` at `0.3296`.
+
+**Proven** (`integral_layerOf_right`, `integral_layerOf_left`, `integral_tempW_right`,
+`integral_tempW_left`, `kernelForm_shiftedP_nonneg`, `kernelForm_wilsonP_nonneg`,
+`posLayer_wilsonP`, `vacLevel_mul_sq_le_layer_form`, `vacLevel_mul_sq_le_kernelForm_half`,
+`vacLevel_pos`, `halfTotal_pos`, `halfOf_pos`, `threeTotals_lt_of_variance`,
+`exactTopTraceBound_lt_of_units`, `swapDefect4D_two_le_of_variance`,
+`swapDefect4D_two_le_of_units`, `su2_first_rung_of_variance`, `su2_first_rung_of_units`; the
+definition `vacLevel`; the structure `PosLayer`). *One stop carries the constant function to
+itself, and what it holds beyond it is of positive type.* Keep `w`, `h`, `L` and `T` of the
+two passages above, on Wilson's weight itself, and let `c` be the product, over the couplers
+of the slice, of the mean of `w` over the group. For every slice `x`, and for every slice `z`,
+
+    ∫ L(x, z) dz = c,        ∫ L(x, z) dx = c.
+
+For `β ≥ 0` the weight `T` is of positive type: `∫∫ f(x) T(x, z) f(z) ≥ 0` for every
+continuous function `f` of the slice. (At a truncation this double integral is a sum of
+squares, one for each feature, and the truncated weights tend to the exact one.) The two
+facts together give, for every continuous function `φ` of the slice,
+
+    c · ( ∫ φ )²  ≤  ∫∫ φ(x) L(x, z) φ(z).
+
+At `φ = h²` this reads `c q² ≤ Z₁`. With `k = L / c`: under the law of the slice, the slice
+drawn with the weight `h²`, the mean of `k` over two independent slices is at least one.
+
+So the conditions of the two passages above follow from conditions with no denominator but
+`c` and `q`. For `E ≥ 1`, and for `ρ ≥ 0` and `ε > 0`:
+
+    Z₂ q² − Z₁²  <  (E − 1) ( c q² )²        gives        Z₂ · ( q / Z₁ )²  <  E,
+    ρ ( τ − c q )  <  ε ( c q )²             gives        ρ · ( τ − R ) / R²  <  ε.
+
+The first hypothesis says that the variance of `k` over two independent slices is below
+`E − 1`. The second says `ρ̃ Θ < ε`, with `ρ̃ = ρ / (c q)` and `1 + Θ = τ / (c q)` the mean
+of `k(x, x)`. For every compact group and every continuous unitary representation, on the
+slice `4³`: the first at `E = exp(a/2)` with `a ≥ 0` makes the box of side 2 read at most `a`;
+the second, with `ρ` a bound of `T` on the functions orthogonal to `h`, makes it read at most
+`2 ε`. For SU(2), `0 < x₀ ≤ 241/2000` and `x₁ = T₂(x₀)`: if at the setting `x₁` on the slice
+`4³` the variance of `k` over two independent slices is below `exp(1/90) − 1`, or if
+`ρ̃ Θ < exp(1/90) − 1` for such a `ρ`, then `x₁` has a cold box and the first inequality of
+the one-sided matching holds. A ceiling of the variance of `k`, or a ceiling of `ρ̃` and a
+ceiling of `Θ`, gives the first rung; no floor of the mean of `k` is asked beside them.
+
+**Proven** (`su2_carrierTwoLoopStep_tenth_bounds`,
+`su2_first_rung_from_tenth_of_three_totals`, `su2_first_rung_from_tenth_of_variance`,
+`su2_first_rung_from_tenth_of_units`). *The first rung on an explicit window of settings.* The
+two-loop step of SU(2) is `T₂(y) = y + a + b/y` with `a = (11/(6π²)) log 2` and
+`b = (51/121) (11/(6π²))² log 2`, so the setting `x₁ = T₂(x₀)` of the first rung is not a
+rational number. From the start `x₀ = 1/10`:
+
+    0.32956  ≤  T₂(1/10)  ≤  0.32957.
+
+So for SU(2): if on the slice `4³` one of the three conditions of the passages above holds at
+every setting `β` of the window `0.32956 ≤ β ≤ 0.32957` (the three totals,
+`Z₂ · ( q / Z₁ )² < exp(1/90)`; the variance of `k` over two independent slices below
+`exp(1/90) − 1`; or `ρ̃ Θ < exp(1/90) − 1` for a `ρ` that bounds `T` on the functions
+orthogonal to `h`), then the setting `T₂(1/10)` has a cold box and the first inequality of the
+one-sided matching holds from the start `1/10`. The condition names no step: it is a statement
+about Wilson's weight on the slice `4³` over a window of settings of length `10⁻⁵`, and the
+window lies below `0.3296`.
+
+**Proven** (`eventually_excited_le_of_wilson`, `eventually_excited_le_of_shifted`,
+`excited_le_of_exact_projected`, `tendsto_imageFactor`, `trialBound_zeroModeVec_eq`,
+`image_form_eq_halfImageSq`, `liftWave_image_zeroModeVec`, `halfImageSq_ge`, `halfTotal_ge`,
+`kernelForm_half_le`, `halfImageSq_scale`, `projectedTotals_scale`,
+`projectedTotals_lt_of_centred`, `swapDefect4D_two_le_of_projected_totals`,
+`su2_first_rung_of_projected_totals`, `su2_first_rung_of_centred`,
+`su2_first_rung_from_tenth_of_centred`; the definitions `halfImageSq`, `projectedTotals`,
+`imageFactor`). *The first rung with the trial function taken out on both sides.* Keep `w`,
+`h`, `T`, `q`, `Z₁`, `Z₂` and `c` of the passages above, on Wilson's weight itself, and add a
+fourth total of the slice,
+
+    Z₃ = ∫ ( ∫ T(x, z) h(z) dz )² dx,
+
+the total of three slices joined by two stops, with nothing beyond them. For every compact
+group, every continuous unitary representation, every `β ≥ 0` and every slice:
+
+    Z₂ · ( q / Z₁ )² − 2 Z₃ q / Z₁² + 1  <  ε        gives        r_2 ≤ ε at every large truncation.
+
+The left side is the sum of the squares of `T` with `h` projected out on both sides, times
+`( q / Z₁ )²`: the bound of the trial vector with its own level taken out, carried from the
+truncations to Wilson's weight as the three totals were. In the units of the law of the slice,
+with `k = L / c` and `ψ(x)` the mean of `k(x, z)` over the slice `z`:
+
+    Z₂ q² − 2 Z₃ q + Z₁²  =  ( c q² )² · ( Var(k) − 2 Var(ψ) ),
+
+and `Var(k) − 2 Var(ψ)` is the mean, over two independent slices, of the square of
+`k(x, z) − ψ(x) − ψ(z) + E[k]`: the weight of one stop with its two one-slice means taken out
+(this reading is not a statement of the library). In the library:
+
+    Z₂ q² − 2 Z₃ q + Z₁²  <  ε ( c q² )²        gives        the left side above  <  ε.
+
+For SU(2), `0 < x₀ ≤ 241/2000` and `x₁ = T₂(x₀)`: if at the setting `x₁` on the slice `4³`
+this holds with `ε = exp(1/90) − 1`, then `x₁` has a cold box and the first inequality of the
+one-sided matching holds; from the start `1/10` it is enough that it holds at every setting of
+the window `0.32956 ≤ β ≤ 0.32957`. Against the condition on the variance of `k`, the part
+`2 Var(ψ)` is no longer owed.
+
+**Proven** (`sum_pow_pow_le_pow_sum_pow`, `apriori_bound`, `lin_bound`, `oneSide_bound`,
+`longerTime_bound`, `update_three`, `normTrace_eq_one_add_sum`, `sliceTrace_eq`,
+`sliceTrace_facts`, `twoTime_enlarge_le`, `tendsto_sliceTrace_twoTime`, `eventually_enlarge`,
+`eventually_longerTime`, `eventually_oneSide`, `eventually_side_five`,
+`swapDefect4D_five_le_of_eventually_excited_le`, `coldCoupling_of_eventually_excited_le`,
+`su2_first_rung_of_excited_fiftieth`, `su2_first_rung_of_projected_totals_fiftieth`,
+`su2_first_rung_of_centred_fiftieth`, `su2_first_rung_from_tenth_of_centred_fiftieth`; the
+definitions `sliceTrace`, `twoTime`). *The first rung at the bar `1/50`: one side of the slice
+at a time.* The bar `exp(1/90) − 1 = 0.01117` on the sum of the slice `4³` with 2 stops is the
+price of doubling the three sides of the slice and the number of stops at once. Two facts of
+the library give a finer move (`zt_swap`, `zt_upper`). Write `Z(t; M)` for the box of `t` stops
+over a slice `M`, and `M'` for `M` with one side `s` made `z ≥ s`. The box reads the same with
+either knob as the time knob, so `Z(s; M') = Z(z; M)`; and the free energy of a site does not
+rise when a side grows. With `D(a, b; M) = b log Z(a; M) − a log Z(b; M)`, for every number of
+stops `h > 0`:
+
+    D(h, s; M')  ≤  D(h, z; M).
+
+At a truncation `D(a, b; M) = b log(1 + r_a) − a log(1 + r_b)`, the top level cancelling, and
+the truncated values tend to the exact one. The ratios of the levels lie between zero and
+one, so for `a ≤ b`
+
+    (r_b)^a  ≤  (r_a)^b        (more stops on one slice).
+
+Let `h ≤ s`, let `X` and `Y` be the values of `1 + r` on `M'` at `h` and at `s` stops, and `A`
+a bound of `1 + r` on `M` at `h` stops. For every `c > 1`, at every large truncation
+
+    X^s  ≤  c A^z Y^h,        (Y − 1)^h  ≤  (X − 1)^s,        1 ≤ Y ≤ X.
+
+For `h < s` these bound `X`. First `X^(s−h) ≤ c A^z`. Then, where `X − 1 ≤ ρ` and
+`ρ^(s−h) ≤ κ^h` with `κ ≤ 1`, the excess `Y − 1` is at most `κ (X − 1)`, and `X ≤ 1 + ρ'` as
+soon as `c A^z (1 + κ ρ')^h < (1 + ρ')^s`, because `(1 + x)^s / (1 + κ x)^h` does not fall in
+`x`. The chain from the slice `4³` with 2 stops: 3 stops; the slice `6³`, one side after the
+other; 4 stops; the slice `8³`; 5 stops; the slice `10³`. Every number of the chain is a
+fraction over `10⁶`, with `c = 1 + 10⁻⁶`, and every step is closed by arithmetic in the
+library; the chain ends at `8683/10⁶`, under `1/90`:
+
+    r ≤ 1/50 on 4³ with 2 stops, at every large truncation     gives     r ≤ 1/90 on 10³ with 5 stops.
+
+So the box of side 5 reads at most `1/45`, and the box of side 80 is cold. For SU(2),
+`0 < x₀ ≤ 241/2000` and `x₁ = T₂(x₀)`: if at the setting `x₁` the slice `4³` with 2 stops has
+that sum at most `1/50` at every large truncation, then `x₁` has a cold box and the first
+inequality of the one-sided matching holds. The same follows from the condition of the passage
+above with `ε = 1/50` in the place of `exp(1/90) − 1`, and from the start `1/10` when that
+condition holds at every setting of the window `0.32956 ≤ β ≤ 0.32957`. With the exact solution
+of each step the same two moves carry a sum of `0.0227` on slices of even sides up to 16 (a
+number at the desk, not a statement of the library).
+
+**Proven** (`wint_add`, `wint_const_mul`, `wint_one`, `wint_mono`, `wint_sq_le`,
+`continuous_rowMean`, `dblInt_eq_wint`, `dblInt_add`, `dblInt_const_mul`, `rowMean_eq_wint`,
+`rowMean_add`, `rowMean_const_mul`, `cenForm_comm`, `cenForm_add_left`,
+`cenForm_const_mul_left`, `cenForm_const_mul_self`, `cenForm_add_const_mul_self`,
+`cenForm_self_nonneg`, `cenForm_self_le`, `cenForm_add_self_le`, `cenForm_sum_left`,
+`cenForm_sum_sum`, `cenForm_rankOne`, `cenForm_rankOne_sum`, `spatW_nonneg`, `halfOf_mul_self`,
+`halfTotal_eq_integral_spatW`, `centred_eq_cenForm`, `centred_le_of_expansion`,
+`centred_eq_of_expansion`; the definitions `wint`, `dblInt`, `rowMean`, `cenForm`). *The
+condition of the first rung as a sum of squares.* Write `ρ` for the weight of the slice, `q`
+for its total, `L(x, z)` for the layer, `a(x)` for the integral of `L(x, z) ρ(z)` over `z`, and
+`b` for the integral of `ρ a`. The left side of the condition above is
+
+    q² ∫∫ ρ(x) ρ(z) L(x, z)²  −  2 q ∫ ρ a²  +  b².
+
+For a symmetric kernel this is `q²` times the double integral, under `ρ` in both slices, of the
+square of `L(x, z) − a(x)/q − a(z)/q + b/q²`: the layer with its mean in each slice taken out.
+It is the square of a seminorm of the kernel. It is not negative, it is at most `q²` times the
+double integral of `ρ ρ L²`, and the square root of it obeys the triangle inequality. For a
+kernel of rank one `F(x) F(z)` it is the square of `q` times the integral of `ρ F²` minus the
+square of the integral of `ρ F`, which is `q²` times the variance of `F` under the law of the
+slice. Hence the weld. If
+
+    L(x, z)  =  C ( Σ_i a_i F_i(x) F_i(z)  +  Δ(x, z) )
+
+with finitely many continuous `F_i` and a continuous symmetric `Δ`, then, with `Cov` the
+covariance under the law of the slice and `‖Δ‖` the mean-square norm of `Δ` under the law of
+two independent slices,
+
+    (left side) / (C q²)²   ≤   ( sqrt( Σ_ij a_i a_j Cov(F_i, F_j)² )  +  ‖Δ‖ )²,
+
+and with no `Δ` the two sides are equal. With `C` the level of the constant function this is
+the condition of the first rung in the terms of an expansion of the layer: it holds as soon as
+the right side is under `1/50`. The statements hold for every compact group, every slice and
+every weight of the planes that is continuous and not negative.
+
+**Proven** (`linkColour_injective_on_plaquette`, `exists_mutuallyFree_subset`,
+`plaquetteHolonomy3D_update_two_of_mutuallyFree`). *Four colours of the links of the slice.*
+The lemmas with which the condition above is taken up at the desk are entered in the library
+one by one; this is the first. On a slice of even sides give the link at the site of parities
+`(x, y, z)` a colour in the group of four elements (`linkColour`, from `sitePar`, `bump`,
+`sitePar_shiftSite3D` and `colourOfParity`):
+
+    x-link  (y, z),        y-link  (x + z, 1 + z),        z-link  (1 + y, 1 + x + y).
+
+The four links of every square (`plaqLinks3D`, in the order in which its holonomy is taken,
+`plaquetteHolonomy3D_eq_plaqLinks3D`) have four different colours (`colourOfParity_proper_vec`,
+`colourOfParity_proper`). Call a set of links mutually free when no square holds two of them
+(`MutuallyFree`). Every colour class is mutually free (`mutuallyFree_colour_class`), so every
+set of `n` links holds a mutually free set of at least `n/4` links
+(`exists_mutuallyFree_subset_slice` on the slices `(2N)³`). The holonomy of a square does not
+change when a link off the square is changed (`plaquetteHolonomy3D_update_of_forall_ne`), and
+it sees at most one link of a mutually free set.
+
+**Proven** (`repMean_eq_smul_one`, `integral_translate_sandwich`, `tilted_link_mean`,
+`su2_tilted_link_mean`). *The mean of a tilted link.* Take a compact group with its Haar
+measure, a continuous function `f` that is constant on conjugacy classes, and a continuous
+unitary representation `ρ` of dimension `d` in which every matrix that commutes with all the
+`ρ(g)` is a multiple of the unit. The matrix of the integrals of `f(g) ρ(g)` (`repMean`)
+commutes with every `ρ(h)` (`repMean_comm`), so it is a multiple of the unit, and by its trace
+(`repMean_trace`) the multiple is the integral of `f` against the character, over `d`. Fixed
+matrices on the two sides pass under the integral (`mul_repMean_apply`,
+`sandwich_repMean_apply`), and for every `S` of the group and all matrices `A`, `B`:
+
+    ∫ f(x S) · A ρ(x) B dx   =   ( ∫ f χ_ρ / d ) · A ρ(S⁻¹) B.
+
+For a real weight `w` of the same kind with a total that is not zero, the mean of `A ρ(x) B`
+under the density `w(x S)` is the level `∫ w χ_ρ / (d ∫ w)` (`tiltLevel`) times
+`A ρ(S⁻¹) B`. The spins of SU(2) are representations of this kind
+(`su2SpinRep_isSchurIrreducible`). A link `x` whose weight, the other links given, is a class
+function of `x S` has therefore in every spin the mean of its level times the matrix of `S⁻¹`,
+and the form between two matrices lets the mean of a product of several such links be taken
+one link at a time.
+
+**Proven** (`spatW_eq_restW_mul_prod_starW`, `integral_condLink`, `condLink_update_of_ne`).
+*The weight of the slice on mutually free links, and the mean over one link.* For a link `e`
+let `starW` be the product of the weights of the squares that hold `e` (`starSet`,
+`mem_starSet`), and for a set `T` of links let `restW` be the product over the squares that
+hold no link of `T` (`restSet`, `mem_restSet`). For a mutually free `T` the sets of squares
+around its links are disjoint (`starSet_pairwiseDisjoint`) and every product over the squares
+splits (`prod_eq_rest_mul_stars`): the weight of the slice is
+
+    weight of the slice   =   restW(T) · ∏ over e in T of starW(e),
+
+where `restW(T)` does not change when a link of `T` is changed (`restW_update_of_mem`) and
+`starW(e)` does not change when another link of `T` is changed (`starW_update_of_ne`). One
+link of a slice of even sides is a mutually free set (`mutuallyFree_singleton`,
+`spatW_update_eq`). Given the links off `T`, the links of `T` are then independent, each with
+the density `starW` over its total.
+
+In integrals: one link of the slice can be integrated first (`integral_slice_resample`, with
+`continuous_update_pair`). For continuous positive weights let `linkTotal` be the integral of
+`starW(e)` over the value of the link `e`, and `condLink` the integral of `X · starW(e)` over
+that value, over `linkTotal`: the mean of `X` over the link `e`, the other links given
+(`linkTotal_pos`, `continuous_starW`, `continuous_starW_update`, `continuous_linkTotal`,
+`continuous_condLink`, `continuous_integral_compact_complex`). It does not depend on the link
+`e` (`linkTotal_update_self`, `condLink_update_self`), it is additive (`condLink_add`,
+`condLink_sum`), it leaves a factor that does not depend on `e` in its place
+(`condLink_indep_mul`) and it fixes a function that does not depend on `e`
+(`condLink_of_indep`). For continuous `X` and `Φ`, with `Φ` free of the link `e`
+(`integral_mul_spatW_eq`):
+
+    ∫ X Φ · weight   =   ∫ (mean of X over e) Φ · weight        over the slice.
+
+For two different links `e`, `e′` of a mutually free set and `X` free of `e′`, the mean of `X`
+over `e` does not change when `e′` is changed (`linkTotal_update_of_ne`).
+
+**Proven** (`integral_wordProd_eq_integral_meanProd`, `norm_integral_wordProd_le_pow`). *The
+mean of a word of mutually free links, one link at a time.* On a slice of even sides with
+continuous positive weights of the planes, take `r` different links `e₁, …, e_r` of a mutually
+free set `T`. A slot (`Slot`) is a link `e_i`, a continuous matrix
+function `ρ_i` of the group, and a continuous matrix function `W_i` of the slice that does not
+see the links of `T` (`SlotsOver`, `MatCont`, `MatFree`, `matCont_mul`, `matCont_trace`,
+`matCont_link`, `matCont_one`). The word (`wordProd`) and the word of means (`meanProd`) are
+
+    ρ₁(x₁) W₁ ρ₂(x₂) W₂ ⋯ ρ_r(x_r) W_r        and        m₁ W₁ m₂ W₂ ⋯ m_r W_r,
+
+with `x_i` the value of the link `e_i` and `m_i` the matrix of the means of the entries of
+`ρ_i(x_i)` over the link `e_i`, the other links given (`linkMean`, `matCont_linkMean`,
+`matCont_wordProd`, `matCont_meanProd`, `wordProd_update_of_not_mem`). The mean over a link
+of `tr(A ρ(x) B)` is `tr(A m B)` when `A` and `B` do not see the link (`trace_sandwich`,
+`condLink_trace_sandwich`), and `m_i` does not see the links of `T` (`matFree_linkMean`). So
+for continuous `A` and `Φ` free of the links of `T`:
+
+    ∫ tr(A · word) Φ · weight   =   ∫ tr(A · word of means) Φ · weight        over the slice,
+
+and a bound `C` of the size of `tr(A · word of means)` at every slice bounds the left side by
+`C` times the integral of `|Φ|` against the weight (`norm_integral_wordProd_le`). Call a
+matrix a scaled unitary of size `u` when it is a scalar of size at most `u` times a unitary
+matrix (`ScaledUnitary`, `scaledUnitary_of_unitary`, `unitary_mul`, `scaledUnitary_mul`). An
+entry of a unitary matrix is at most one in size and its trace at most the dimension `d`
+(`norm_entry_le_one_of_unitary`, `norm_trace_le_of_unitary`,
+`norm_trace_mul_le_of_scaledUnitary`). If every `m_i` is a scaled unitary of size `u` and `A`
+and the `W_i` are unitary, the word of means is a scaled unitary of size `u^r`
+(`scaledUnitary_meanProd`) and
+
+    | ∫ tr(A · word) Φ · weight |   ≤   u^r · d · ∫ |Φ| · weight.
+
+The character of a closed trail through `r` mutually free links is such a trace, with `ρ_i`
+the representation or its conjugate transpose by the direction of the link in the trail.
+
+**Proven** (`su2_linkMean_eq`, `su2_norm_integral_wordProd_le`). *The link of SU(2) at
+Wilson's weight.* For a class function `s` with `s(u⁻¹) = s(u)` and a square of a slice of
+even sides that holds the link `e`, the value of `s` at the holonomy of the square, as a
+function of the value `x` of the link, is `s(v x)` for a member `v` of the group
+(`exists_staple3D`; the four places of the link in the square are `staple_case0`,
+`staple_case1`, `staple_case2`, `staple_case3`, with `class_comm'` and
+`plaqLinks3D_injective`). At Wilson's weight the weight of a link is the exponential of `β`
+times the sum of `s` over the squares that hold it (`starW_wilsonP`). For SU(2), with `χ` the
+character of the defining representation, the sum of the matrices of the `v` over those
+squares is a number `r ≥ 0` times the matrix of one member of SU(2), so the weight of the link
+is
+
+    exp( β r χ(x u) ),        u a member of SU(2),   0 ≤ r ≤ the number of squares that hold it
+
+(`su2_exists_link_tilt`): a class function of `x u`. By the mean of a tilted link, for
+`β ≥ 0` the mean of the matrix of the link is the level of the weight `exp(κ χ)` at `κ = β r`
+(`su2Level`) times the matrix of `u⁻¹`; the mean of its conjugate transpose is the conjugate
+transpose of that mean (`condLink_star`, `linkMean_conjTranspose`). With `n` a bound of the
+number of squares that hold a link and `u₀` a bound of the size of the level on
+`0 ≤ κ ≤ β n`, both means are scaled unitaries of size `u₀` (`su2_scaledUnitary_linkMean`),
+and the bound of the word holds for SU(2): for a word of `r` different links of a mutually
+free set, each slot the defining representation or its conjugate transpose, with `A` and the
+`W_i` unitary and `Φ` continuous and free of the links of the set,
+
+    | ∫ tr(A · word) Φ · weight |   ≤   2 u₀^r ∫ |Φ| · weight.
+
+**Proven** (`card_starSet_le`, `su2_norm_integral_wordProd_le_four`). *At most four squares
+hold a link.* A square that holds the link at the site `x` in the direction `a` is, for one of
+the two other directions `o`, the square of the plane of `a` and `o` (`mkPlane`, `mkPlane_fst`,
+`mkPlane_snd`) at the site `x`, or the same square at the site one step back in the direction
+`o` (`backSite3D`, `backSite3D_shiftSite3D`, `candSquare`, `starSet_subset_image`). So the
+number `n` above is four, and on a slice of even sides with `β ≥ 0` the bound of the word of `r`
+different links of a mutually free set, with `Φ` continuous and free of the links of the set,
+holds for SU(2) with `u₀` a bound of the size of the level on `0 ≤ κ ≤ 4β`.
+
+**Proven** (`tiltN_mul_tiltZ_le`, `su2Level_norm_le`, `su2_norm_integral_wordProd_le_level`).
+*The level rises with the tilt.* For a compact group and a continuous real `s`, let `Z(κ)` be
+the integral of `exp(κ s)` (`tiltZ`, positive: `tiltZ_pos`) and `N(κ)` the integral of
+`s exp(κ s)` (`tiltN`). For `a ≤ b`,
+
+    N(a) Z(b)   ≤   N(b) Z(a):
+
+the mean `N/Z` of `s` under the weight `exp(κ s)` rises with `κ`. (With `c` the mean at `a`,
+the product `(s − c)(exp((b − a) s) − exp((b − a) c)) exp(a s)` is not negative at every
+point, and its integral is `N(b) − c Z(b)`.) The character `χ` of SU(2) is real
+(`su2_char_eq`), the level is the real number `N(κ) / (2 Z(κ))` at `s = χ` (`su2Level_eq`),
+it is zero at `κ = 0` (`su2_tiltN_zero`), not negative for `κ ≥ 0` (`su2_tiltN_nonneg`), and
+for `0 ≤ κ ≤ K` it is at most the level at `K`. So `u₀` above is the level at `4β`, and the
+bound of the word holds for SU(2) with no number left open: on a slice of even sides with
+`β ≥ 0`, for a word of `r` different links of a mutually free set and a continuous `Φ` free of
+the links of the set,
+
+    | ∫ tr(A · word) Φ · weight |   ≤   2 u^r ∫ |Φ| · weight,        u the level at 4β.
+
+The value of `u` is `0.5250` at `β = 0.3296` (a number at the desk, not a statement of the
+library).
+
+**Proven** (`wordBound_step`, `wordBound_peel`, `wordBound_ranked`, `wordBound_chain`,
+`wordBound_chain_numbers`, `norm_integral_trail_le`). *A factor for every link, one link at a
+time.* The bound of a word above gives one factor for every link of a set of which no square holds
+two, and a set of links holds such a set with a quarter of its links: for a closed trail, one
+factor for four links in the worst case. The statement here gives a factor for every link of any
+finite set of links, whether squares hold two of them or not. It takes one enclosure of the level
+as a hypothesis, written below, and it is stated on a slice of even sides at Wilson's weight of
+SU(2).
+
+The staple of the square `p` at its link number `i` is the product of its three other links for
+which a class function at the holonomy is the function at the staple times the link (`stapleAt`,
+`stapleAt_spec`; it is continuous and does not see the links off the square:
+`continuous_stapleAt`, `stapleAt_update_of_forall_ne`). Let `incid e` be the squares at the link
+`e`, each with the place of `e` among its four links (`incid`, `mem_incid`, `fst_injOn_incid`,
+`starSet_eq_image`, `sum_starSet_eq`; at most four, `card_incid_le`), `plaqLinkSet` the four links
+of a square (`mem_plaqLinkSet`, `self_mem_plaqLinkSet`) and `nbhd e` the link `e` with the links
+of the squares at it (`nbhd`, `mem_nbhd_self`, `plaqLinkSet_subset_nbhd`). The sum of the matrices
+of the staples at `e` (`stapleSum`, `starW_wilsonP_staples`) is `r` times the matrix of a member
+`u` with `0 ≤ r ≤ 4` (`su2_link_tilt_staples`), and the mean of the matrix of the link, the other
+links given, is (`su2_linkMean_staples`)
+
+    mean of ρ(x)   =   level(β r) · ρ(u⁻¹).
+
+Now `r ρ(u⁻¹)` is the sum of the conjugate transposes of the staples. So if, for numbers `c ≥ 0`
+and `η > 0`, the level stays within `η` of a line,
+
+    | level(β r) − c r |   ≤   η        for 0 ≤ r ≤ 4,
+
+the mean is `c` times that sum plus a remainder (`remMat`, `linkMean_eq_staples_add_rem`,
+`linkMean_conj_eq_staples_add_rem`) that is a real number of size at most `η` times the matrix of
+a member (`remMat_shape`), is continuous (`matCont_remMat`, `matCont_stapleSum`,
+`matCont_stapleRho`, `matCont_conjTranspose`) and does not see the links off the squares at `e`
+(`stapleSum_update`, `linkMean_update_of_not_mem_nbhd`, `remMat_update`). The main part is linear
+in the staples, and that is what lets the other links keep their factors.
+
+A word is a list of letters (`Letter`, `letterVal`, `wordVal`, `slotLinks`, with `letterVal_slot`,
+`letterVal_fill`, `wordVal_cons`, `wordVal_append`, `slotLinks_slot`, `slotLinks_fill`,
+`slotLinks_append`, `mem_slotLinks`). A letter is a link in a slot, in the defining representation
+or in its conjugate transpose (`slotRho`, `slotRho_cont`, `slotRho_shape`), or a matrix function
+of the field that is continuous, of quaternion shape and of size at most one (`QFill`; such a
+matrix has a trace of size at most two, `norm_trace_le_two`, and a word of such letters is of the
+same kind, `letterVal_q`, `wordVal_q`). A word is good off a set `S` (`GoodOff`) when its slots
+hold different links and its matrix functions do not see the links of the slots off `S`
+(`wordVal_update`, `wordVal_update_of_not_mem`). A slot is turned into a matrix function with no
+change of the value of the word (`demoteLetter`, `demote`, `demoteLetter_slot_mem`,
+`demoteLetter_slot_not_mem`, `demoteLetter_fill`, `letterVal_demoteLetter`, `wordVal_demote`,
+`slotLinks_demote_sublist`, `mem_slotLinks_demote`, `fill_mem_demote`, `good_demote`), and the
+slot of a link is replaced by a matrix function (`goodOff_replace`, `slot_cond_replace`): by the
+staple of a square (`stapleFill`, `qFill_stapleFill`, `stapleFill_update`) or by the remainder
+over `η` (`remFill`, `qFill_remFill`, `remFill_update`, `linkMean_slotRho_eq`).
+
+`WordBound β T K` is the statement: for every good word whose slots hold the links of `T`, and
+every continuous `Φ` that does not see the links of `T`,
+
+    | ∫ tr(word) Φ · weight |   ≤   K ∫ |Φ| · weight
+
+(`WordBound`; it holds with `K = 2` for every `T`, `wordBound_two`; also `wordBound_mono`,
+`wordBound_of_goodOff`, `norm_integral_le_of_bound`, `integral_lincomb`, `wilsonP_cont`,
+`wilsonP_pos`, `spatW_nonneg`). Integrate a link `e` of `T` first, by the mean over one link of
+the passages above. The word becomes a sum: for each square `q` at `e`, `c` times the word with
+the staple of `q` in the slot of `e`, and `η` times the word with the remainder in that slot. In
+the word of `q` the other links of `T` on `q` stand inside the staple, so they are turned into
+matrix functions and counted no longer; in the word of the remainder the same is done with the
+links of `T` on all the squares at `e`. Hence, with `K(S)` a bound of the words over `S`,
+
+    c Σ_q K(T less the links of q)   +   η K(T less the links of the squares at e)
+
+is a bound of the words over `T`. By induction over the subsets of a set `U`
+(`prod_le_prod_of_subset_of_one_le_real`), with a number `lam x` of `(0, 1]` for every link and an
+order of the links: if at every link `e` of `U`, over the links of `U` not before `e`,
+
+    c Σ_q Π_{x on q} (lam x)⁻¹   +   η Π_{x on the squares at e} (lam x)⁻¹   ≤   1,
+
+then for every subset `T` of `U`
+
+    | ∫ tr(word) Φ · weight |   ≤   2 Π_{x ∈ T} lam x · ∫ |Φ| · weight.
+
+In a chain, where at most one other link not before `e` lies on the squares at `e`, and on one
+square only, the condition is `3 c lam + c + η ≤ lam²` for one number `lam` of `(0, 1]`, and the
+bound is `2 lam^n` for `n` links;
+with `c = 139/1000` and `η = 31/1000` it holds at `lam = 27/40`. The bound holds for the trace of
+the product of the matrices of the links of a list of different links that holds `T` (`trailWord`,
+`slotLinks_trailWord`, `wordVal_trailWord`, `goodOff_trailWord`), which for a closed trail is its
+character.
+
+At `β = 0.3296` the line `c = 0.139` leaves `η = 0.0310`, and the chain reads `0.525`, `0.389`,
+`0.251`, `0.171`, `0.114`, `0.077` for one to six links, `0.67` a link, where the free links of
+such a chain give `0.725` a link and a quarter of the links `0.851` a link. The three links of one
+square that a trail runs through read `0.332` by the same step, and the boundary of two squares on
+a common link, through its six links, `0.22` in the place of `0.5514`. Sampled means of chains of
+two, three and four links at aligned fields read `0.326`, `0.203` and `0.108`, each under its
+bound (numbers at the desk, not statements of the library).
+
+**Proven** (`su2Level_near_line`, `spinLevel_one_between`, `su2Level_four_norm_le`,
+`su2_wordBound_chain`, `su2_norm_integral_trail_chain_le`). *The level near a line on the whole
+interval, and the factor for every link with no hypothesis on numbers.* The factor for every link
+above took one enclosure as a hypothesis: the level within `η` of the line `c r` for `0 ≤ r ≤ 4`.
+It is proved here at `c = 139/1000` and `η = 33/1000` for `32956/100000 ≤ β ≤ 32957/100000`, the
+window of the first rung (`su2Level_near_line`), with no grid of points: one statement on the
+whole interval for each of the two lines.
+
+The Taylor polynomials of order fourteen of the two integrals of the weight, `tiltPoly` at the
+spin zero and at the spin one half, are in closed form (`ballot_row_zero`, `ballot_row_one`,
+`factorial_values`, `tiltPoly_fourteen_zero`, `tiltPoly_fourteen_one`)
+
+    Z(κ)   =   1 + κ²/2 + κ⁴/12 + κ⁶/144 + κ⁸/2880 + κ¹⁰/86400 + κ¹²/3628800,
+
+    N(κ)   =   κ + κ³/3 + κ⁵/24 + κ⁷/360 + κ⁹/8640 + κ¹¹/302400 + κ¹³/14515200,
+
+and for `0 ≤ κ ≤ 33/25` each integral is within `1/50000` of its polynomial
+(`taylor_remainder_le`). The level is the ratio of the two integrals over two; its real part and,
+for `κ ≥ 0`, its norm are the level of the spin one half (`su2Level_re_eq`, `su2Level_norm_eq`).
+So the level is at most `g κ + η` when `2 (η + g κ) Z − N` exceeds the share of the remainder, and
+at least `g′ κ − η` when `N − 2 (g′ κ − η) Z` does. Both are polynomials of order thirteen
+(`upFlat`, `upFlat_eq`, `loFlat`, `loFlat_eq`). A power lies above its tangent lines
+(`tangent_two`, `tangent_three`, `tangent_four`, `tangent_five`, `tangent_six`). In the first
+polynomial every coefficient but the one of `κ` is positive, and the tangent lines of `κ²`, `κ³`
+and `κ⁵` at `3/5` leave a line that is at least `3/1000` at the end of the interval (`upFlat_ge`).
+In the second the odd coefficients from `κ³` on are negative: with the tangent lines of `κ⁴` and
+`κ⁶` at `33/25`, an odd power from `κ⁵` on at most a power of `33/25` times `κ³`
+(`pow_add_le_mul`), then `κ³ ≤ (33/25) κ²` and `κ² ≤ (33/25) κ`, it is at least `3/1000` as well
+(`loFlat_ge`). The remainder asks less than `1/20000` of each. Hence (`spinLevel_one_between`)
+
+    (21089/50000) κ − 33/1000   ≤   level(κ)   ≤   (1318/3125) κ + 33/1000        for 0 ≤ κ ≤ 33/25,
+
+and on the window the two slopes times `β` enclose `139/1000`. The same polynomials at `κ =
+32957/25000` give the level at `4β` at most `5251/10000` for `0 ≤ β ≤ 32957/100000`
+(`su2Level_four_norm_le`): the factor `u` of the bound of a word above, as a number of the
+library.
+
+With the enclosure, the step of one more link, the factor for every link over the subsets of a set
+of links and its form along an order hold on the window, on a slice of even sides, at
+`c = 139/1000` and `η = 33/1000` with no hypothesis on numbers (`su2_wordBound_step`,
+`su2_wordBound_peel`, `su2_wordBound_ranked`). For a chain one count of links is enough. On sides
+at least three a square that holds two links of a square is that square
+(`eq_of_two_common_links`), so if at most one other link not before `e` lies on the squares at
+`e`, it lies on one of them only (`chain_squares_of_links`). Then `3 c lam + c + η ≤ lam²` holds
+at `lam = 27/40`, and on the window, on a slice of even sides with every side at least three, for
+every set `T` of `n` links of the chain, every good word over `T` and every continuous `Φ` that
+does not see the links of `T` (`su2_wordBound_chain`)
+
+    | ∫ tr(word) Φ · weight |   ≤   2 (27/40)ⁿ ∫ |Φ| · weight,
+
+and the same holds for the trace of the product of the matrices of the links of a list of
+different links that holds `T` (`su2_norm_integral_trail_chain_le`): the links of the list outside
+`T` are given, and `Φ` may see them.
+
+**Proven** (`trace_mul_trace_of_qShape`, `wordBound_family`, `norm_integral_family_le`,
+`su2_norm_integral_family_chain_le`). *The product of the traces of a family of walks.* The factor
+for every link above bounds the integral of the trace of one word. The character of a family of
+closed walks is a product of traces, one for each walk. For 2 by 2 matrices `A` and `B`, with `B`
+of quaternion shape, the sum of `B` and its conjugate transpose is the trace of `B` times the unit
+matrix, so (`trace_mul_trace_of_qShape`)
+
+    tr A · tr B   =   tr (A B)  +  tr (A Bᴴ).
+
+The conjugate transpose of a word is the word of its conjugate transposed letters in the opposite
+order, a slot in the other direction and a matrix function conjugate transposed (`daggerLetter`,
+`daggerWord`, `letterVal_daggerLetter`, `wordVal_singleton`, `wordVal_daggerWord`); it has the
+links of the word in its slots, in the opposite order (`slotLinks_reverse`,
+`slotLinks_map_dagger`, `slotLinks_daggerWord`), and its matrix functions are of the same kind
+(`fill_mem_daggerWord`, `qFill_dagger`). A good word stays good when a part of it is conjugate
+transposed (`goodOff_of_perm`, `perm_slotLinks_dagger_middle`, `fill_mem_dagger_middle`,
+`goodOff_dagger_middle`). So the product of the traces of two words `l` and `m` is the sum of the
+traces of two single words, `l` followed by `m` and `l` followed by the conjugate transpose of
+`m`, each with the slots of both; the product of the traces of `n` words is a sum of `2ⁿ⁻¹` traces
+of single words (`continuous_trace_wordVal`, `norm_integral_add_le`). Hence, with `K` a bound of
+the words over `T`, for words that are good together with the links of `T` in their slots and a
+continuous `Φ` that does not see the links of `T` (`wordBound_family`)
+
+    | ∫ Π tr(word) Φ · weight |   ≤   2ⁿ⁻¹ K ∫ |Φ| · weight.
+
+For walks, each a list of links with directions, the word of a walk holds the links of `T` in
+slots and its other links as matrix functions (`keepLetter`, `walkWord`, `keepLetter_mem`,
+`keepLetter_not_mem`, `letterVal_keepLetter`, `wordVal_walkWord`, `slotLinks_walkWord`,
+`fill_mem_walkWord`, `walkWord_append_flatten`); it is good when the links of `T` occur once
+(`goodOff_walkWord`). So the bound holds for the product of the traces of a family of `n` walks in
+which the links of `T` occur once (`norm_integral_family_le`): a link off `T` may occur more than
+once, and `Φ` may see it. On the window of the first rung, on a slice of even sides with every
+side at least three, for `T` a subset of a chain, the bound is `2ⁿ (27/40)^m` with `m` the number
+of links of `T` (`su2_norm_integral_family_chain_le`). This
+is the form in which the bound enters a covariance of two families of closed trails: `T` the links
+of one family that are not links of the other, and `Φ` the centred character of the other.
+
+**Proven** (`su2_wordBound_level_step`, `wordBound_of_subset`, `su2_wordBound_free`,
+`su2_wordBound_quarter`, `su2_wordBound_peel_two`, `su2_norm_integral_family_quarter_le`). *The
+line or the level at every link, and a factor for every finite set of links.* The chain above
+gives the factor `27/40` for every link of a set of links in which every link has at most one
+later link on its squares: the graph that joins two links of the set on a common square has no
+cycle. For three links of one square, or the four links of a square, the step of one more link
+does not give that rate. Three statements cover every finite set.
+
+First, a bound of the words over a subset of `T` is a bound of the words over `T`: the slots of
+the other links are turned into matrix functions (`goodOff_mono`, `wordBound_of_subset`). So any
+chain inside `T` gives its bound for `T`, with the same `Φ`.
+
+Second, the level step, on a slice of even sides. For `0 ≤ β ≤ 32957/100000` the level at `β r`
+is at most `5251/10000` for
+`0 ≤ r ≤ 4`, because the level rises with the tilt (`su2Level_re_abs_le`). The step of one more
+link with the line of slope zero then reads: for a link `e` of `T`, a bound `K` of the words over
+`T` less the links of the squares at `e` gives the bound `(5251/10000) K` of the words over `T`
+(`su2_wordBound_level_step`). In a set of which no square holds two links, the squares at a link
+hold no other link of the set (`sdiff_nbhd_of_mutuallyFree`), so every link takes the level
+(`su2_wordBound_free`). A quarter of the links of any finite set of links lie two on no square, so
+for every finite set `T` of links, with no hypothesis on its shape (`su2_wordBound_quarter`),
+
+    | ∫ tr(word) Φ · weight |   ≤   2 (5251/10000)ⁿ ∫ |Φ| · weight        for an n with card T ≤ 4 n.
+
+Third, the rule, on the window `32956/100000 ≤ β ≤ 32957/100000` and on a slice of even sides.
+With a number `lam x` of `(0, 1]` for every link, each link `e`, in an order of
+the links, takes one of two conditions over the links not before it: the line,
+
+    (139/1000) Σ_q Π_{x on q} (lam x)⁻¹   +   (33/1000) Π_{x on the squares at e} (lam x)⁻¹   ≤   1,
+
+which keeps the factors of the links on the other squares, or the level,
+
+    (5251/10000) Π_{x on the squares at e} (lam x)⁻¹   ≤   1,
+
+which gives up the links on the squares at `e`. Then the words over every subset `T` are bounded
+by `2` times the product of the `lam x` over `T` (`su2_wordBound_peel_two`,
+`su2_wordBound_ranked_two`). Along a chain whose last link takes the level and whose other links
+take the line, the products are `0.5251`, `0.391`, `0.2534`, `0.1729` for one to four links; for
+three links of one square the rule gives `0.335` and for the four links of a square `0.312`
+(numbers at the desk, not statements of the library). The bounds of the second statement hold for
+the product of the traces of a family of walks in which the links of `T` occur once, with the
+factor two for every walk and a continuous `Φ` free of the links of `T`
+(`su2_norm_integral_family_free_le`, `su2_norm_integral_family_quarter_le`).
+
+**Proven** (`spinRep_char`, `charPlaq_mul_spinChar`, `integral_spinChar_mul_self`,
+`integral_spinChar_mul_of_ne`, `spin_tilted_link`, `spin_tilted_link_inv`). *The characters of
+every spin on the group of the lattice.* On the copy of SU(2) on which the weight of the slice
+lives, `spinRep` at `m` is the representation of the spin `m/2`, with the scalar commutant
+(`spinRep_isSchurIrreducible`). Its character is real and equal to `spinChar` at `m`, the
+Chebyshev polynomial of the second kind, in the form `S`, of the character `χ` of the defining
+representation: `spinChar 0 = 1` (`spinChar_zero`), `spinChar 1 = χ` (`spinChar_one`), and
+(`spinChar_add_two`)
+
+    χ · spinChar (m + 1)   =   spinChar (m + 2) + spinChar m.
+
+`spinChar m` is continuous (`continuous_spinChar`), constant on conjugacy classes
+(`spinChar_conj`) and equal at `g` and `g⁻¹` (`spinChar_inv`). Under the Haar measure the
+integral of `spinChar m · spinChar n` is one for `m = n` and zero otherwise. The level of the
+weight `exp(κ χ)` in the spin `m/2` is the real number
+
+    spinLevel m κ   =   ∫ exp(κ χ) spinChar m  /  ((m + 1) ∫ exp(κ χ)),
+
+named `spinLevel`; the integral of the weight against the character of `spinRep m`, over the
+dimension, is the level times the total of the weight (`integral_exp_mul_spinRep_char`). For a
+link `x` with the weight `exp(κ χ(x S))` the integral of `A ρ(x) B`, `ρ` the matrices of
+`spinRep m`, is `spinLevel m κ` times the total of the weight times `A ρ(S⁻¹) B`, and the
+integral of `A ρ(x⁻¹) B` is the same number times `A ρ(S) B`: the mean of one tilted link in
+every spin, for a link in either direction of a square.
+
+**Proven** (`eq_of_two_common_links`, `not_mem_starSet_of_ne`). *No other square holds two
+links of a square.* On a slice with every side at least three, a square that holds two
+different links of a square `p` is `p`; so a square other than `p` that lies around the link at
+one place of `p` lies around the link at no other place of `p`, and `p` lies around each of its
+four links (`mem_starSet_self`). The link at the place `k` of a square is the site of the
+square moved by an offset of entries zero and one (`offZ`, `offZ_zero_or_one`,
+`shiftSite3D_apply`), with the direction `dirAt` (`plaqLinks3D_eq_offZ`). Two common links
+give, in every direction, a difference of offsets that the side divides and that is at most
+two in size, hence zero on a side of at least three; the statement on integers that remains is
+decided over the planes and the places (`two_links_core`). On a side of length two the
+statement fails: the square two steps away is the square one step back.
+
+**Proven** (`integral_condList`, `spatW_eq_square_form`, `condList_sq_eq`). *The mean over the
+four links of a square, the links off it given.* For every compact group, `listInt` is the
+integral of a function over the links of a list, one after the other, under the Haar measure
+(`integral_slice_resample_real`). For a continuous function it is continuous
+(`continuous_listInt`), its integral over the slice is the integral of the function
+(`integral_listInt`), it does not see the links of the list (`listInt_update_of_mem`), a factor
+free of those links leaves it (`listInt_mul_of_free`, `listInt_const_mul`), and it is additive,
+monotone and positive on positive functions (`listInt_add`, `listInt_sum`, `listInt_mono`,
+`abs_listInt_le`, `listInt_pos`). The mean of `X` over the links of a list `l`, the other links
+given, is
+
+    condList X   =   listInt (X · weight)  /  listInt (weight)
+
+(`condList`, free of the links of `l`: `condList_update_of_mem`; continuous:
+`continuous_condList`). For continuous positive weights of the planes and continuous `X` and
+`Φ`, with `Φ` free of the links of `l`,
+
+    ∫ X Φ · weight   =   ∫ condList X · Φ · weight.
+
+The four links of a square `p` are `sqLinks` (`plaqLinks3D_mem_sqLinks`, `mem_sqLinks`, as a
+set `sqSet`, `mem_sqSet`); on even sides they are different (`plaqLinks3D_ne`), and `sqField`
+is the field with them replaced (`sqField_link0`, `sqField_link1`, `sqField_link2`,
+`sqField_link3`, `sqField_of_forall_ne`, `sqField_eq_update_of`,
+`plaquetteHolonomy3D_sqField`). On sides at least three every square holds no link of `p`, is
+`p`, or lies around exactly one link of `p` (`outerSet`, `mem_outerSet`,
+`prod_eq_rest_mul_square_mul_outer`), so
+
+    weight   =   (squares with no link of p) · w(U_p) · ∏_i outerW_i,
+
+with `outerW` at the place `i` the product of the weights of the other squares around that
+link; it sees, of the links of `p`, only that link (`outerW_congr`, `outerW_sqField0`,
+`outerW_sqField1`, `outerW_sqField2`, `outerW_sqField3`). With `sqE φ` the integral over the
+four links of `φ(U_p)` against the four outer factors (`sqE`, `listInt_sq_weight`),
+
+    condList ψ(U_p)   =   sqE (ψ · w)  /  sqE (w),
+
+and `sqE` is four Haar integrals of `φ(x₀ x₁ x₂⁻¹ x₃⁻¹)`, each link against its own outer
+factor (`sqE_eq_iterated`). The one-link mean above cannot give this by repetition: the four
+links of a square are not mutually free.
+
+**Proven** (`charPlaq_pow_eq_sum`, `integral_charPlaq_pow_mul_spinChar`, `abs_tiltB_sub_le`,
+`spinLevel_one_mono`, `spinLevel_two_le`). *The moments of the character are ballot numbers.*
+Let `ballot` be the triangle with the rows `1`; `0 1`; `1 0 1`; `0 2 0 1`; `2 0 3 0 1`
+(`ballot_zero_zero`, `ballot_zero_succ`, `ballot_succ_zero`, `ballot_succ_succ`; zero above
+the diagonal: `ballot_eq_zero`). For every member of SU(2) (`pow_eq_sum_ballot`,
+`charPlaq_pow_eq_sum_range`),
+
+    χⁿ   =   Σ_{m ≤ n} ballot(n, m) · spinChar m,        ∫ χⁿ spinChar m   =   ballot(n, m)
+
+(`integrable_pow_mul_spinChar`). The exponential series has the remainder
+`|exp x − Σ_{n < K} xⁿ/n!| ≤ 2 |x|^K / K!` on `|x| ≤ (K + 1)/2` (`abs_exp_sub_taylor_le`,
+`div_factorial_le`). So with `tiltB` the integral of `exp(κ χ)` against the character of the
+spin `m/2` and `tiltPoly` the sum of `κⁿ/n! · ballot(n, m)` over `n < K` (`tiltPoly_nonneg`,
+`tiltPoly_mono`),
+
+    | tiltB m κ − tiltPoly K m κ |   ≤   2 (2|κ|)^K / K!        for 2|κ| ≤ (K + 1)/2.
+
+The level is `tiltB` over `m + 1` times the total (`spinLevel_eq`, `tiltB_zero`,
+`spinLevel_zero`); a character is at most its dimension in size (`abs_spinChar_le`), the
+integral of its size is at most one (`integral_abs_spinChar_le`), and the total of the tilt is
+at least one (`one_le_tiltZ`). Hence on `0 ≤ κ ≤ κ'` every level is at most the Taylor
+polynomial at `κ'` plus the remainder, over `m + 1` (`abs_tiltB_le`, `abs_spinLevel_le`). The
+level of the spin one half is the ratio above (`spinLevel_one_eq`), not negative
+(`spinLevel_one_nonneg`) and rising, with an upper bound at the end of an interval and a lower
+bound at a point from the two Taylor polynomials (`spinLevel_one_le`, `spinLevel_one_ge`). For
+the spin one, the coefficients of `tiltPoly K 2 − 3ρ tiltPoly K 0` after the first are not
+negative when `ρ ≤ 1/3` (`ballot_two_ge`, `tiltPoly_two_sub_mono`), so its level on an interval
+is bounded by one inequality of rationals at the end of the interval.
+
+**Proven** (`four_link_chain`, `su2_sqE_spinChar`). *The chain rule at a square.* For every
+compact group with continuous weights, the holonomy of a square, the outer factors and the
+integrand of `sqE` are continuous in the field (`continuous_plaquetteHolonomy3D`,
+`continuous_outerW`, `continuous_sqIntegrand`), the product of the four outer factors is
+positive (`outerW_prod_pos`), and `sqE` is additive, linear on finite sums, positive at the
+constant one and bounded by the supremum of its argument times that value (`sqE_add`,
+`sqE_sum`, `sqE_one_pos`, `abs_sqE_le`). For SU(2) at Wilson's weight on even sides, the
+product of the weights of a set of squares around a link, as a function of the value `x` of
+the link, is `exp(β r χ(x u))` with `u` a member and `0 ≤ r ≤` the number of the squares
+(`su2_exists_tilt_of_squares`); at most three other squares lie around a link of a square
+(`card_outerSet_le`), so each outer factor is such a tilt with `0 ≤ r ≤ 3`
+(`su2_exists_outer_tilt`). A tilted link in a word, against the character of a spin
+(`spinChar_tilted`, `spinChar_tilted_inv`):
+
+    ∫ exp(κ χ(x S)) spinChar m (a x b) dx   =   spinLevel m κ · Z(κ) · spinChar m (a S⁻¹ b),
+
+and with `x⁻¹` in the place of `x` the same number times `spinChar m (a S b)`. Four links one
+after the other give, on a slice of even sides at least three with `β ≥ 0`, for every square
+`p` and every field: four tilts `0 ≤ κ_i ≤ 3β` and a member `v`, the same for every spin, with
+
+    sqE (spinChar m)   =   ∏_i spinLevel m (κ_i) Z(κ_i)  ·  spinChar m (v).
+
+This is `Q_J = ∏ u_J(κ_i) χ_J(V)` of the page: given the links off `p`, the mean of the
+character of every spin at the holonomy of `p`, under the product of the four outer factors,
+is the product of the four levels times the character at one member.
+
+**Proven** (`su2_square_mean_bounds`, `su2_integral_square_sub_le`). *Lemma S: the mean of a
+square, the links off it given.* For SU(2) at Wilson's weight with `0.32956 ≤ β ≤ 0.32957` on a
+slice of even sides at least three, for every square `p` and every field, the means of `χ` and
+of `χ²` of the holonomy of `p` over the four links of `p`, the links off `p` given (`condList`
+over the four links), satisfy
+
+    0.2575 ≤ E[χ_p | off p] ≤ 0.3872,        1.0301 ≤ E[χ_p² | off p] ≤ 1.0747.
+
+For a continuous `Φ` that does not depend on the four links of `p`, with `ν` the weight of the
+slice:
+
+    | ∫ (χ_p − 0.32235) Φ dν |   ≤   0.06485 ∫ |Φ| dν,
+
+and for such a `Φ ≥ 0` the integral of `χ_p Φ` lies between `0.2575` and `0.3872` times the
+integral of `Φ`, and that of `χ_p² Φ` between `1.0301` and `1.0747` times it
+(`su2_integral_square_moments_le`). The proof takes the Taylor polynomial of order 8 of
+`exp(β χ)` in the weight of the square, whose remainder is under `1.77·10⁻⁶`. A power `χ^k`
+times that polynomial is a sum over the spins `m < 10` of the characters with the coefficients
+
+    shiftPoly 8 k m β   =   Σ_{n<8} βⁿ/n! · ballot (n+k) m
+
+(`shiftPoly`, `pow_mul_taylor_eq`; the ballot triangle to the row thirteen is `ballot_tab`).
+The coefficients are not negative and rise with `β` (`shiftPoly_nonneg`, `shiftPoly_mono`), so
+on the window they lie between their values at its two ends (`shiftPoly_upper`,
+`shiftPoly_lower`). By the chain rule the integral `sqE` of `χ^k exp(β χ)` over the four links
+is a positive number times the sum of the coefficients times the means of the characters, plus
+a remainder (`su2_sqE_pow_exp`, with `continuous_wilsonP`); the mean of the character of the
+spin zero is one, and that of the spin `m/2` is at most `m + 1` times the product of four
+levels at tilts in `[0, 3β]`. On `0 ≤ κ ≤ 0.98871` the levels satisfy
+`spinLevel 1 κ ≤ 0.42944`, `|spinLevel 2 κ| ≤ 0.13132`, `|spinLevel 3 κ| ≤ 1/20`,
+`|spinLevel 4 κ| ≤ 1/100` and `|spinLevel m κ| ≤ 9/100` for `5 ≤ m < 10` (`level_one_le`,
+`level_two_le`, `level_three_le`, `level_four_le`, `level_high_le`). The two ratios follow by
+linear arithmetic (`square_core`, with `mul_le_mul_of_abs_le` and `abs_mul_le_of_nonneg`). The
+corner values by the series are `0.2575315` and `0.3871277` for the mean and `1.0301850` and
+`1.0745848` for the second moment on this window; the page reads `0.257545` and `0.387173` at
+`β = 0.3296`.
+
+**Proven** (`condList_some_eq`, `su2_someE_spinChar`). *The mean over some links of a square.*
+Lemma O of the page asks the law of a square `p` when a trail of the other family runs through
+some of its links. The links of `p` that the trail uses stay given, and the mean is taken over
+the other links of `p`. For a list of places of `p` (`someLinks`, `mem_someLinks`), with the
+four values of a field at `p` and the word of its holonomy (`word4`, `tupField`, `tupOf`,
+`tupField_link`, `tupField_of_forall_ne`, `tupField_ext`, `tupField_tupOf`, `update_tupField`,
+`hol_tupField`), each outer factor sees its own link only (`outerW_tupField`,
+`outerW_update_of_ne`). For every compact group with continuous positive weights, on a slice of
+even sides at least three, the weight of the slice is a factor free of the links at the places
+of the list times the weight of `p` times the outer factors at those places (`someOuter`,
+`someRest`, `someOuter_pos`, `spatW_eq_some_form`, `someRest_update`), so the mean of a
+function `ψ` of the holonomy of `p` over those links, all other links given, is a ratio
+
+    E[ψ(U_p) | the links off the list]   =   someE(ψ · w_p) / someE(w_p),
+
+with `someE` the integral over those links against their outer factors (`someE`,
+`continuous_someIntegrand`, `listInt_some_weight`); the integral is additive, linear on finite
+sums, positive at the constant one and bounded by the supremum of its argument times that
+value (`someE_add`, `someE_sum`, `someE_one_pos`, `abs_someE_le`). For every list of links: if
+the mean of `X` over the list lies within `ω` of `c` at every field, then for a continuous `Φ`
+free of those links
+
+    | ∫ (X − c) Φ dν |   ≤   ω ∫ |Φ| dν
+
+(`abs_integral_sub_mul_free_le`), and if it lies in `[lo, hi]` then for such a `Φ ≥ 0` the
+integral of `X Φ` lies between `lo` and `hi` times the integral of `Φ`
+(`integral_mul_free_mem_Icc`). For SU(2), one tilted link of the word against the character of
+a spin replaces the link by the inverse of the member of the tilt (`word4_update0`,
+`word4_update1`, `word4_update2`, `word4_update3`, `word4_tilted`):
+
+    ∫ exp(κ χ(y S)) spinChar m (word with y at the place i) dy
+        =   spinLevel m κ · Z(κ) · spinChar m (word with S⁻¹ at the place i).
+
+By induction on the list of the integrated places (`subst4`, `subst4_nil`,
+`subst4_update_of_not_mem`, `subst4_cons`, `su2_some_chain`), on a slice of even sides at least
+three, for `β ≥ 0` and a list of different places there are tilts `0 ≤ κ_i ≤ 3β` and a member
+`v`, the same for every spin, with
+
+    someE (spinChar m)   =   ∏_{i in the list} spinLevel m (κ_i) Z(κ_i)  ·  spinChar m (v).
+
+Hence the integral of `χ^k exp(β χ)` over those links is a positive number times a finite sum
+over the spins and a remainder, in which the mean of the character of the spin `m/2` is at
+most `m + 1` times the power of any bound of its level on `[0, 3β]`, the exponent being the
+number of the integrated links (`su2_someE_pow_exp`).
+
+**Proven** (`su2_three_links_mean_bounds`, `su2_two_links_mean_bounds`). *Lemma O in the
+conditional form: a square against a function that holds some of its links.* For SU(2) at
+Wilson's weight with `0.32956 ≤ β ≤ 0.32957` on a slice of even sides at least three, for
+every square `p` and every field: the mean of `χ` of the holonomy of `p` over three of its
+links, the fourth link and the links off `p` given, and the mean of `χ²`, satisfy
+
+    0.1631 ≤ E[χ_p | all links but three of p] ≤ 0.4687,     0.9929 ≤ E[χ_p² | the same] ≤ 1.1070,
+
+and over two of its links
+
+    −0.0937 ≤ E[χ_p | all links but two of p] ≤ 0.6504,     0.8554 ≤ E[χ_p² | the same] ≤ 1.2074.
+
+Hence for a continuous `Φ` free of the links of `p` at three different places, with `ν` the
+weight of the slice,
+
+    | ∫ (χ_p − 0.32235) Φ dν |   ≤   0.15925 ∫ |Φ| dν,
+
+and `0.41605` in the place of `0.15925` for a `Φ` free of the links at two different places
+(`su2_integral_three_links_sub_le`, `su2_integral_two_links_sub_le`); for such a `Φ ≥ 0` the
+integrals of `χ_p Φ` and of `χ_p² Φ` lie in the same intervals times the integral of `Φ`
+(`su2_integral_three_links_moments_le`, `su2_integral_two_links_moments_le`). The same two
+bounds are stated for a `Φ` that depends on at most one given link of `p`, or on at most two
+(`su2_integral_square_sub_le_of_free_off_one`, `su2_integral_square_sub_le_of_free_off_two`,
+with the lists of the other places `othersOf`, `othersOfTwo`, `othersOf_spec`,
+`othersOfTwo_spec`, `mem_othersOf`, `mem_othersOfTwo`). This is the use of Lemma O in the sum
+over pairs of families: if a trail of the other family runs through `r` links of `p`, then
+with `H` free of the other `4 − r` links of `p` and `F` free of all four,
+
+    |Cov(χ_p F, H)|   ≤   0.32235 |Cov(F, H)|  +  ω_{4−r} E|F H|  +  0.06485 E|F| E|H|,
+
+`ω_3 = 0.15925`, `ω_2 = 0.41605`. The proof is that of Lemma S with the third, or the second,
+powers of the levels in the place of the fourth: the two ratios follow by linear arithmetic
+from the coefficients on the window and the sizes of the means of the characters
+(`three_core`, `two_core`). The page of the lemmas has `0.168375` and `0.219383` for the
+conditional covariance with one trail at `r = 1` and `r = 2`, by the decomposition of the
+product of two representations; the form here uses the characters only and takes any function
+of the kept links.
+
+**Proven** (`su2_abs_integral_spinChar_walk_le`, `su2_integral_walk_sq_le_window`). *Lemma F (b)
+in every spin, and the second moment of a walk.* A walk is a list of links with directions.
+For every group and every continuous unitary representation, the matrix of a walk is the
+representation at the member of the group along the walk (`dirRho`, `dirRho_unitary`,
+`dirRho_cont`, `dirRho_eq`, `dirVal`, `dirRho_eq_rho_dirVal`, `continuous_dirVal`, `walkVal`,
+`walkVal_cons`, `continuous_walkVal`, `walkMat`, `walkMat_cons`, `walkMat_eq_rho`), and for
+every set `T` of links it is a word over the links of the walk in `T`: those links in slots,
+the matrices of the other links between them, continuous, unitary and free of `T`
+(`splitPre`, `splitSlots`, `splitPre_cons_mem`, `splitPre_cons_not_mem`,
+`splitSlots_cons_mem`, `splitSlots_cons_not_mem`, `walkMat_eq_split`, `matCont_splitPre`,
+`matFree_splitPre`, `splitPre_unitary`, `slotsOver_splitSlots`, `splitSlots_rho`,
+`splitSlots_unitary`, `splitSlots_links`, `length_filter_mem_eq_card`). For SU(2) at Wilson's
+weight on a slice of even sides with `β ≥ 0`, the mean of the matrix of a link in the spin
+`m/2`, the other links given, is the level of that spin at a tilt `κ ≤ 4β` times the matrix
+of a member (`su2_spin_linkMean_eq`, `su2_spin_scaledUnitary_linkMean`). So for a walk `g`
+with different links, a mutually free set `T` of links of the walk and a continuous `Φ` free
+of `T`, with `u` a bound of the level of the spin `m/2` on `[0, 4β]`
+(`su2_norm_integral_spin_walkMat_le`, `trace_walkMat_spin`):
+
+    | ∫ χ_{m/2}(U_g) Φ dν |   ≤   (m + 1) u^{card T} ∫ |Φ| dν.
+
+Since `χ² = 1 + χ_1` (`charPlaq_sq_eq`), for such a `Φ ≥ 0`, with `u` a bound of the level of
+the spin one on `[0, 4β]` (`su2_integral_walk_sq_le`):
+
+    ∫ χ(U_g)² Φ dν   ≤   (1 + 3 u^{card T}) ∫ Φ dν.
+
+On `0 ≤ κ ≤ 1.31828` the levels of the spins one half, one, three halves and two are at most
+`0.5251`, `0.2035`, `0.134` and `0.034` (`level_one_four_le`, `level_two_four_le`,
+`level_three_four_le`, `level_four_four_le`), so on the window `0.32956 ≤ β ≤ 0.32957`
+
+    ∫ χ(U_g)² Φ dν   ≤   (1 + 3 (0.2035)^{card T}) ∫ Φ dν,
+
+which is `1.1243` for a walk with two mutually free links, in the place of the `4` that the
+bound of a product of two traces gives when every link occurs twice. The statement is entered
+for the character at the member along the walk and for the square of the real part of the
+trace of the product of the matrices of the links, the form of the words of the slice
+(`slotRho_prod_eq`, `trace_slotRho_prod_re`, `su2_integral_trace_sq_le_window`).
+
+**Proven** (`integral_prod_sq_le`, `su2_integral_family_sq_le_window`). *The second moment of a
+family of walks and squares.* For every compact group: let every factor `X_i` of a list have
+its square bounded by `c_i` against every continuous non-negative function free of a set `S_i`
+of links, and let the later factors of the list be free of `S_i`. Then for a continuous
+`Φ ≥ 0` free of all the sets, with `ν` the weight of the slice,
+
+    ∫ (∏_i X_i²) Φ dν   ≤   (∏_i c_i) ∫ Φ dν.
+
+The proof is by induction on the list: the first factor against the product of the squares of
+the others times `Φ`. For SU(2) on the window `0.32956 ≤ β ≤ 0.32957`, on a slice of even sides
+(with every side at least three for a square), the two factors are a
+walk with different links that holds its mutually free set `T` of links, with
+`c = 1 + 3 (0.2035)^{card T}` and `S = T` (`su2_walk_sq_bound`; the member along a walk does
+not see a link off the walk, `walkVal_update_of_not_mem`), and a square `p`, with `c = 1.0747`
+and `S` the four links of `p` (`su2_square_sq_bound`). For a list of walks, each with its
+mutually free set, no link of the set of a walk on a later walk of the list, the second moment
+of the product of the traces of the walks is at most the product of `1 + 3 (0.2035)^{card T}`
+over the walks; the trace of a walk is continuous in the field (`continuous_trace_re`). In the
+sum of squares of the centred form the character of a family of closed walks is such a
+product, and this is the diagonal of the Gram matrix of the families; with the
+Cauchy–Schwarz inequality it bounds the other entries.
+
+**Proven** (`abs_cov_peel`, `su2_abs_cov_square_le`). *The covariance of a product with a
+square, the square peeled.* With `q` the integral of the weight of the slice and `⟨f⟩` the
+integral of `f` against it, for every compact group, continuous weights of the planes and
+continuous `X`, `F`, `H`: if `|⟨(X − c) Ψ⟩| ≤ ω ⟨|Ψ|⟩` at `Ψ = F (q H − ⟨H⟩)`, then
+
+    | q ⟨X F H⟩ − ⟨X F⟩ ⟨H⟩ |   ≤   ω ⟨|F (q H − ⟨H⟩)|⟩  +  |c| | q ⟨F H⟩ − ⟨F⟩ ⟨H⟩ |.
+
+The left side is `q²` times the covariance of `X F` and `H` under the law of the slice, and
+the last term is `|c| q²` times the covariance of `F` and `H`; the proof is the identity
+`⟨(X − c) F (q H − ⟨H⟩)⟩ = q ⟨X F H⟩ − ⟨H⟩ ⟨X F⟩ − c (q ⟨F H⟩ − ⟨H⟩ ⟨F⟩)`. For SU(2) on the
+window `0.32956 ≤ β ≤ 0.32957`, on a slice of even sides with every side at least three, with
+`X` the character at the holonomy of a square `p` and `c = 0.32235`: `ω = 0.06485` when `F` and
+`H` are continuous and free of the four links of `p`, `ω = 0.15925`
+when they may hold one link of `p` (`su2_abs_cov_square_one_link_le`), and `ω = 0.41605` when
+they may hold two (`su2_abs_cov_square_two_links_le`). This is the consequence of Lemma S,
+`Cov(χ_p F, H) = m₀ Cov(F, H) + E[F (m_p − m₀)(H − E H)]`, in the units of the weight of the
+slice: the entry of the sum of squares of the centred form for two families of which one holds
+a square, the other members of the two families in `F` and `H`. Applied once for every square
+of a family it gives the factor `0.32235` for each square already peeled.
+
 The numbers at the first rung (not statements of the library). For SU(2) the two-loop step is
 `T₂(y) = y + h + q/y` with `h = 0.128756` and `q = 0.010081`; it is least at `y = 0.100403`,
 where it is `0.329562`. The criterion that carries the window of SU(2) to `187/1000`,
@@ -5531,6 +6546,35 @@ nothing else (4.5, 4.6).
 | `swapDefect4D_le_of_eventually_normTrace_le_exp`, `swapDefect4D_le_two_mul_of_eventually_excited_le`, `eventually_normTrace_le_exp_of_swapDefect4D_le`, `su2_first_rung_of_normTrace` | `FirstRungOfSU2FromTheNormalisedTraceOfTheSliceAtTheTimeTwo4D` |
 | `form_le_of_eigenvalues_le`, `mulVec_sq_le_of_eigenvalues`, `dotProduct_mulVec_self_pos`, `deflate`, `deflatedSq`, `trialBound`, `sum_sq_deflate`, `deflatedSq_nonneg`, `sum_sq_sub_sq_le_deflatedSq`, `exists_unit_eigenvector`, `trialBound_of_eigenvector`, `mulVec_sq_le_gramTopEig_mul`, `trace_mul_self_eq_sum_gramEig_sq`, `normTrace_two_sub_one_le_trialBound`, `normTrace_two_le_polyPartition4D_mul_sq`, `exists_trialBound_eq_excited_trace`, `swapDefect4D_two_le_of_eventually_trialBound_le`, `eventually_exists_trialBound_le_of_swapDefect4D_two_le`, `su2_first_rung_of_trial_vectors` | `TrialVectorBoundOfTheExcitedTraceOfTheGramSliceAtTheTimeTwo4D` |
 | `dotProduct_deflate_mulVec`, `trace_deflate`, `deflate_isHermitian`, `deflate_form_nonneg`, `sum_sq_le_top_mul_trace`, `deflatedSq_le_top_mul_trace`, `topTraceBound`, `liftWave`, `dotProduct_gramSlice_mulVec`, `gramSlice_form_nonneg`, `deflate_form_eq_integral`, `trace_gramSlice_eq_polyPartition4D`, `normTrace_two_sub_one_le_topTraceBound`, `continuous_liftWave`, `integral_mul_liftWave`, `deflate_form_le_of_layer_bound`, `zeroModeVec`, `polyModeFn_default`, `avgSliceFeat_default`, `liftWave_zeroModeVec`, `gramSlice_mulVec_zeroModeVec`, `zeroModeVec_form_pos`, `normTrace_two_sub_one_le_of_layer_bound`, `swapDefect4D_two_le_of_eventually_topTraceBound_le`, `su2_first_rung_of_top_and_trace`, `su2_first_rung_of_layer_bound` | `TopLevelTimesTraceBoundOfTheDeflatedGramSliceAtTheTimeTwo4D` |
+| `truncGap`, `truncGap_nonneg`, `tendsto_truncGap`, `polyP`, `shiftedP`, `polyP_sandwich`, `shiftedP_bounds`, `continuous_shiftedP`, `shiftedP_eq_mul_wilsonP`, `Sandwich`, `sandwich_nonneg`, `sandwich_polyP_shiftedP`, `sandwich_shiftedP_self`, `halfOf`, `layerOf`, `kernelOf`, `kernelForm`, `kernelTrace`, `halfTotal`, `exactTopTraceBound`, `LayerBound`, `halfFactor`, `layerFactor`, `kernelFactor`, `formFactor`, `kernelCeil`, `carriedTop`, `tempW_sandwich`, `spatW_sandwich`, `tempW_bounds`, `spatW_bounds`, `tempW_scale`, `spatW_scale`, `halfOf_sandwich`, `halfOf_bounds`, `halfOf_scale`, `continuous_halfOf`, `continuous_layerOf`, `continuous_kernelOf`, `continuous_kernelOf_left`, `continuous_kernelOf_diag`, `continuous_kernel_integral`, `layerOf_gauge_left`, `layerOf_sandwich`, `layerOf_bounds`, `kernelOf_bounds`, `kernelOf_sandwich`, `kernelTrace_le`, `halfTotal_le`, `halfTotal_one_le`, `kernelForm_half_one_le`, `kernelForm_half_ge`, `kernelForm_le_of_nonneg`, `kernelForm_le_add`, `inner_half_sq_le`, `sum_sq_le_of_sandwich`, `exactTopTraceBound_le_of_sandwich`, `layerOf_scale`, `kernelOf_scale`, `kernelForm_scale`, `kernelForm_smul`, `kernelTrace_scale`, `halfTotal_scale`, `layerBound_scale`, `exactTopTraceBound_scale`, `sum_avgSliceFeat_mul`, `sum_sq_avgSliceFeat_eq`, `polyPartition4D_one_eq_kernelTrace`, `zeroModeVec_form_eq_halfTotal`, `zeroModeVec_image_sq_eq_kernelForm`, `layer_bound_of_exact`, `topTraceBound_le_of_exact`, `carriedTop_nonneg`, `tendsto_carried_bound`, `eventually_layer_bound_of_shifted`, `eventually_layer_bound_of_wilson`, `kernelOf_wilsonP`, `swapDefect4D_two_le_of_exact_layer_bound`, `su2_first_rung_of_exact_layer_bound` | `ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D` |
+| `kernelSq`, `threeTotals`, `continuous_kernelSq_inner`, `kernelSq_le`, `kernelSq_scale`, `threeTotals_scale`, `polyPartition4D_two_eq_kernelSq`, `tendsto_formFactor`, `normTrace_two_le_of_exact_totals`, `eventually_normTrace_two_le_of_shifted`, `eventually_normTrace_two_le_of_wilson`, `kernelSq_wilsonP`, `swapDefect4D_two_le_of_three_totals`, `su2_first_rung_of_three_totals` | `ThreeTotalsOfTheWilsonSliceAtTheTimeTwoCarriedToEveryLargeTruncation4D` |
+| `vacLevel`, `PosLayer`, `halfOf_pos`, `integral_tempW_right`, `integral_tempW_left`, `integral_layerOf_right`, `integral_layerOf_left`, `vacLevel_pos`, `halfTotal_pos`, `vacLevel_mul_sq_le_layer_form`, `vacLevel_mul_sq_le_kernelForm_half`, `threeTotals_lt_of_variance`, `exactTopTraceBound_lt_of_units`, `kernelForm_shiftedP_nonneg`, `kernelForm_wilsonP_nonneg`, `posLayer_wilsonP`, `swapDefect4D_two_le_of_variance`, `swapDefect4D_two_le_of_units`, `su2_first_rung_of_variance`, `su2_first_rung_of_units` | `VacuumOfTheWilsonLayerAndTheFirstRungInTheUnitsOfTheLawOfTheSlice4D` |
+| `su2_carrierTwoLoopStep_tenth_bounds`, `su2_first_rung_from_tenth_of_three_totals`, `su2_first_rung_from_tenth_of_variance`, `su2_first_rung_from_tenth_of_units` | `FirstRungOfSU2FromTheStartOneTenthOnAnIntervalOfCouplings4D` |
+| `halfImageSq`, `projectedTotals`, `imageFactor`, `halfImageSq_ge`, `halfTotal_ge`, `kernelForm_half_le`, `halfImageSq_scale`, `projectedTotals_scale`, `projectedTotals_lt_of_centred`, `liftWave_image_zeroModeVec`, `image_form_eq_halfImageSq`, `trialBound_zeroModeVec_eq`, `tendsto_imageFactor`, `excited_le_of_exact_projected`, `eventually_excited_le_of_shifted`, `eventually_excited_le_of_wilson`, `swapDefect4D_two_le_of_projected_totals`, `su2_first_rung_of_projected_totals`, `su2_first_rung_of_centred`, `su2_first_rung_from_tenth_of_centred` | `TrialWaveProjectedOutOfTheWilsonSliceAtTheTimeTwoCarriedToEveryLargeTruncation4D` |
+| `sum_pow_pow_le_pow_sum_pow`, `apriori_bound`, `lin_bound`, `oneSide_bound`, `longerTime_bound`, `update_three`, `normTrace_eq_one_add_sum`, `sliceTrace`, `sliceTrace_eq`, `sliceTrace_facts`, `twoTime`, `twoTime_enlarge_le`, `tendsto_sliceTrace_twoTime`, `eventually_enlarge`, `eventually_longerTime`, `eventually_oneSide`, `eventually_side_five`, `swapDefect4D_five_le_of_eventually_excited_le`, `coldCoupling_of_eventually_excited_le`, `su2_first_rung_of_excited_fiftieth`, `su2_first_rung_of_projected_totals_fiftieth`, `su2_first_rung_of_centred_fiftieth`, `su2_first_rung_from_tenth_of_centred_fiftieth` | `RelaxedBarOfAColdCouplingByOneSideEnlargementsOfTheSliceAndLongerTimes4D` |
+| `wint`, `dblInt`, `rowMean`, `cenForm`, `wint_add`, `wint_const_mul`, `wint_one`, `wint_mono`, `wint_sq_le`, `continuous_rowMean`, `dblInt_eq_wint`, `dblInt_add`, `dblInt_const_mul`, `rowMean_eq_wint`, `rowMean_add`, `rowMean_const_mul`, `cenForm_comm`, `cenForm_add_left`, `cenForm_const_mul_left`, `cenForm_const_mul_self`, `cenForm_add_const_mul_self`, `cenForm_self_nonneg`, `cenForm_self_le`, `cenForm_add_self_le`, `cenForm_sum_left`, `cenForm_sum_sum`, `cenForm_rankOne`, `cenForm_rankOne_sum`, `spatW_nonneg`, `halfOf_mul_self`, `halfTotal_eq_integral_spatW`, `centred_eq_cenForm`, `centred_le_of_expansion`, `centred_eq_of_expansion` | `CentredTotalsOfASliceAreASumOfSquaresOverAnExpansionOfTheLayer4D` |
+| `plaqLinks3D`, `plaquetteHolonomy3D_eq_plaqLinks3D`, `sitePar`, `bump`, `sitePar_shiftSite3D`, `colourOfParity`, `colourOfParity_proper_vec`, `colourOfParity_proper`, `linkColour`, `linkColour_injective_on_plaquette`, `MutuallyFree`, `mutuallyFree_colour_class`, `exists_mutuallyFree_subset`, `exists_mutuallyFree_subset_slice`, `plaquetteHolonomy3D_update_of_forall_ne`, `plaquetteHolonomy3D_update_two_of_mutuallyFree` | `FourColouringOfTheLinksOfTheSliceAndMutuallyFreeLinks4D` |
+| `repMean`, `mul_repMean_apply`, `sandwich_repMean_apply`, `repMean_trace`, `repMean_comm`, `repMean_eq_smul_one`, `integral_translate_sandwich`, `tiltLevel`, `tilted_link_mean`, `su2SpinRep_isSchurIrreducible`, `su2_tilted_link_mean` | `MeanOfATiltedLinkInEveryIrreducibleRepresentation4D` |
+| `starSet`, `restSet`, `mem_starSet`, `mem_restSet`, `starSet_pairwiseDisjoint`, `prod_eq_rest_mul_stars`, `starW`, `restW`, `starW_update_of_ne`, `restW_update_of_mem`, `mutuallyFree_singleton`, `spatW_eq_restW_mul_prod_starW`, `spatW_update_eq`, `continuous_integral_compact_complex`, `continuous_update_pair`, `integral_slice_resample`, `linkTotal`, `condLink`, `linkTotal_update_self`, `condLink_update_self`, `continuous_starW`, `continuous_starW_update`, `linkTotal_pos`, `continuous_linkTotal`, `continuous_condLink`, `condLink_indep_mul`, `condLink_add`, `condLink_sum`, `condLink_of_indep`, `integral_mul_spatW_eq`, `integral_condLink`, `linkTotal_update_of_ne`, `condLink_update_of_ne` | `ProductFormOfTheSliceWeightOnMutuallyFreeLinksAndTheMeanOverOneLink4D` |
+| `MatCont`, `MatFree`, `matCont_mul`, `matCont_trace`, `matCont_link`, `matCont_one`, `trace_sandwich`, `ScaledUnitary`, `unitary_mul`, `scaledUnitary_of_unitary`, `scaledUnitary_mul`, `norm_entry_le_one_of_unitary`, `norm_trace_le_of_unitary`, `norm_trace_mul_le_of_scaledUnitary`, `linkMean`, `matCont_linkMean`, `matFree_linkMean`, `condLink_trace_sandwich`, `Slot`, `wordProd`, `meanProd`, `SlotsOver`, `wordProd_update_of_not_mem`, `matCont_wordProd`, `matCont_meanProd`, `integral_wordProd_eq_integral_meanProd`, `norm_integral_wordProd_le`, `scaledUnitary_meanProd`, `norm_integral_wordProd_le_pow` | `MeanOfAWordOfMutuallyFreeLinksUnderTheLawOfTheSliceOneLinkAtATime4D` |
+| `class_comm'`, `staple_case0`, `staple_case1`, `staple_case2`, `staple_case3`, `plaqLinks3D_injective`, `exists_staple3D`, `starW_wilsonP`, `condLink_star`, `linkMean_conjTranspose`, `su2Level`, `su2_exists_link_tilt`, `su2_linkMean_eq`, `su2_scaledUnitary_linkMean`, `su2_norm_integral_wordProd_le` | `MeanOfALinkOfSU2OnTheSliceAtWilsonsWeightIsALevelTimesAMember4D` |
+| `backSite3D`, `backSite3D_shiftSite3D`, `mkPlane`, `mkPlane_fst`, `mkPlane_snd`, `candSquare`, `starSet_subset_image`, `card_starSet_le`, `su2_norm_integral_wordProd_le_four` | `AtMostFourSquaresHoldALinkOfTheSlice4D` |
+| `tiltZ`, `tiltN`, `tiltZ_pos`, `tiltN_mul_tiltZ_le`, `su2_char_eq`, `su2Level_eq`, `su2_tiltN_zero`, `su2_tiltN_nonneg`, `su2Level_norm_le`, `su2_norm_integral_wordProd_le_level` | `LevelOfSU2RisesWithTheTiltAndTheBoundOfAWordAtTheLevelOfFourCouplings4D` |
+| `spinRep`, `spinRep_isSchurIrreducible`, `spinChar`, `spinRep_char`, `spinChar_zero`, `spinChar_one`, `spinChar_add_two`, `charPlaq_mul_spinChar`, `continuous_spinChar`, `spinChar_conj`, `spinChar_inv`, `integral_spinChar_mul_self`, `integral_spinChar_mul_of_ne`, `spinLevel`, `integral_exp_mul_spinRep_char`, `spin_tilted_link`, `spin_tilted_link_inv` | `CharactersOfEverySpinOfSU2OnTheLatticeAndTheirOrthonormality4D` |
+| `offZ`, `dirAt`, `offZ_zero_or_one`, `two_links_core`, `shiftSite3D_apply`, `plaqLinks3D_eq_offZ`, `eq_of_two_common_links`, `mem_starSet_self`, `not_mem_starSet_of_ne` | `NoOtherSquareHoldsTwoLinksOfASquareOfTheSlice4D` |
+| `integral_slice_resample_real`, `listInt`, `continuous_listInt`, `integral_listInt`, `listInt_update_of_mem`, `listInt_mul_of_free`, `listInt_const_mul`, `listInt_add`, `listInt_sum`, `listInt_mono`, `abs_listInt_le`, `listInt_pos`, `condList`, `condList_update_of_mem`, `continuous_condList`, `integral_condList`, `sqLinks`, `plaqLinks3D_mem_sqLinks`, `mem_sqLinks`, `sqSet`, `mem_sqSet`, `plaqLinks3D_ne`, `sqField`, `sqField_link0`, `sqField_link1`, `sqField_link2`, `sqField_link3`, `sqField_of_forall_ne`, `sqField_eq_update_of`, `plaquetteHolonomy3D_sqField`, `outerSet`, `mem_outerSet`, `outerW`, `prod_eq_rest_mul_square_mul_outer`, `outerW_congr`, `outerW_sqField0`, `outerW_sqField1`, `outerW_sqField2`, `outerW_sqField3`, `spatW_eq_square_form`, `sqE`, `listInt_sq_weight`, `condList_sq_eq`, `sqE_eq_iterated` | `MeanOverTheFourLinksOfASquareOfTheSliceTheLinksOffItGiven4D` |
+| `ballot`, `ballot_zero_zero`, `ballot_zero_succ`, `ballot_succ_zero`, `ballot_succ_succ`, `ballot_eq_zero`, `pow_eq_sum_ballot`, `charPlaq_pow_eq_sum`, `charPlaq_pow_eq_sum_range`, `integrable_pow_mul_spinChar`, `integral_charPlaq_pow_mul_spinChar`, `div_factorial_le`, `abs_exp_sub_taylor_le`, `tiltB`, `tiltB_zero`, `spinLevel_eq`, `spinLevel_zero`, `integral_abs_spinChar_le`, `abs_spinChar_le`, `tiltPoly`, `tiltPoly_nonneg`, `tiltPoly_mono`, `abs_tiltB_sub_le`, `one_le_tiltZ`, `abs_tiltB_le`, `abs_spinLevel_le`, `spinLevel_one_eq`, `spinLevel_one_nonneg`, `spinLevel_one_mono`, `spinLevel_one_le`, `spinLevel_one_ge`, `ballot_two_ge`, `tiltPoly_two_sub_mono`, `spinLevel_two_le` | `MomentsOfTheCharacterOfSU2AreBallotNumbersAndTheLevelsOfATilt4D` |
+| `continuous_plaquetteHolonomy3D`, `continuous_outerW`, `continuous_sqIntegrand`, `outerW_prod_pos`, `sqE_add`, `sqE_sum`, `sqE_one_pos`, `abs_sqE_le`, `su2_exists_tilt_of_squares`, `card_outerSet_le`, `su2_exists_outer_tilt`, `spinChar_tilted`, `spinChar_tilted_inv`, `four_link_chain`, `su2_sqE_spinChar` | `ChainRuleForTheSpinCharactersOfASquareOfSU2OnTheSlice4D` |
+| `ballot_tab`, `shiftPoly`, `shiftPoly_nonneg`, `shiftPoly_mono`, `pow_mul_taylor_eq`, `level_one_le`, `level_two_le`, `level_three_le`, `level_four_le`, `level_high_le`, `shiftPoly_upper`, `shiftPoly_lower`, `mul_le_mul_of_abs_le`, `abs_mul_le_of_nonneg`, `square_core`, `continuous_wilsonP`, `su2_sqE_pow_exp`, `su2_square_mean_bounds`, `su2_integral_square_sub_le`, `su2_integral_square_moments_le` | `MeanOfTheCharacterOfASquareOfSU2OnTheSliceGivenTheLinksOffIt4D` |
+| `someLinks`, `mem_someLinks`, `word4`, `tupField`, `tupOf`, `tupField_link`, `tupField_of_forall_ne`, `tupField_ext`, `tupField_tupOf`, `update_tupField`, `hol_tupField`, `outerW_tupField`, `outerW_update_of_ne`, `someOuter`, `someE`, `someRest`, `someOuter_pos`, `continuous_someIntegrand`, `spatW_eq_some_form`, `someRest_update`, `listInt_some_weight`, `condList_some_eq`, `someE_add`, `someE_sum`, `someE_one_pos`, `abs_someE_le`, `abs_integral_sub_mul_free_le`, `integral_mul_free_mem_Icc`, `subst4`, `subst4_nil`, `subst4_update_of_not_mem`, `subst4_cons`, `word4_update0`, `word4_update1`, `word4_update2`, `word4_update3`, `word4_tilted`, `su2_some_chain`, `su2_someE_spinChar`, `su2_someE_pow_exp` | `MeanOfAFunctionOfTheHolonomyOfASquareOverSomeOfItsLinksTheOthersGiven4D` |
+| `three_core`, `two_core`, `su2_three_links_mean_bounds`, `su2_two_links_mean_bounds`, `su2_integral_three_links_sub_le`, `su2_integral_three_links_moments_le`, `su2_integral_two_links_sub_le`, `su2_integral_two_links_moments_le`, `othersOf`, `othersOfTwo`, `othersOf_spec`, `othersOfTwo_spec`, `mem_othersOf`, `mem_othersOfTwo`, `su2_integral_square_sub_le_of_free_off_one`, `su2_integral_square_sub_le_of_free_off_two` | `MeanOfTheCharacterOfASquareOfSU2OverThreeAndOverTwoOfItsLinks4D` |
+| `dirRho`, `dirRho_unitary`, `dirRho_cont`, `dirRho_eq`, `dirVal`, `dirRho_eq_rho_dirVal`, `continuous_dirVal`, `walkVal`, `walkVal_cons`, `continuous_walkVal`, `walkMat`, `walkMat_cons`, `walkMat_eq_rho`, `splitPre`, `splitSlots`, `splitPre_cons_mem`, `splitPre_cons_not_mem`, `splitSlots_cons_mem`, `splitSlots_cons_not_mem`, `walkMat_eq_split`, `matCont_splitPre`, `matFree_splitPre`, `splitPre_unitary`, `slotsOver_splitSlots`, `splitSlots_rho`, `splitSlots_unitary`, `splitSlots_links`, `length_filter_mem_eq_card`, `su2_spin_linkMean_eq`, `su2_spin_scaledUnitary_linkMean`, `su2_norm_integral_spin_walkMat_le`, `trace_walkMat_spin`, `su2_abs_integral_spinChar_walk_le`, `charPlaq_sq_eq`, `su2_integral_walk_sq_le`, `level_one_four_le`, `level_two_four_le`, `level_three_four_le`, `level_four_four_le`, `slotRho_prod_eq`, `trace_slotRho_prod_re`, `su2_integral_walk_sq_le_window`, `su2_integral_trace_sq_le_window` | `BoundOfAWalkOfSU2InTheCharacterOfEverySpinAndTheSecondMomentOfAWalk4D` |
+| `integral_prod_sq_le`, `walkVal_update_of_not_mem`, `su2_walk_sq_bound`, `su2_square_sq_bound`, `continuous_trace_re`, `su2_integral_family_sq_le_window` | `SecondMomentOfAFamilyOfWalksAndSquaresOfSU2OnTheSlice4D` |
+| `abs_cov_peel`, `su2_abs_cov_square_le`, `su2_abs_cov_square_one_link_le`, `su2_abs_cov_square_two_links_le` | `CovarianceOfAProductWithASquareOfSU2PeeledOnTheSlice4D` |
+| `stapleAt`, `stapleAt_spec`, `stapleAt_update_of_forall_ne`, `continuous_stapleAt`, `plaqLinkSet`, `mem_plaqLinkSet`, `incid`, `mem_incid`, `self_mem_plaqLinkSet`, `starSet_eq_image`, `fst_injOn_incid`, `sum_starSet_eq`, `card_incid_le`, `nbhd`, `mem_nbhd_self`, `plaqLinkSet_subset_nbhd`, `norm_trace_le_two`, `slotRho`, `slotRho_cont`, `slotRho_shape`, `matCont_conjTranspose`, `matCont_stapleRho`, `stapleFill`, `QFill`, `qFill_stapleFill`, `stapleFill_update`, `Letter`, `letterVal`, `wordVal`, `slotLinks`, `letterVal_slot`, `letterVal_fill`, `wordVal_cons`, `slotLinks_slot`, `slotLinks_fill`, `wordVal_append`, `slotLinks_append`, `mem_slotLinks`, `GoodOff`, `letterVal_q`, `wordVal_q`, `wordVal_update`, `wordVal_update_of_not_mem`, `demoteLetter`, `demote`, `demoteLetter_slot_mem`, `demoteLetter_slot_not_mem`, `demoteLetter_fill`, `letterVal_demoteLetter`, `wordVal_demote`, `slotLinks_demote_sublist`, `mem_slotLinks_demote`, `fill_mem_demote`, `good_demote`, `goodOff_replace`, `slot_cond_replace`, `trailWord`, `slotLinks_trailWord`, `wordVal_trailWord`, `goodOff_trailWord`, `wilsonP_cont`, `wilsonP_pos`, `spatW_nonneg`, `stapleSum`, `starW_wilsonP_staples`, `su2_link_tilt_staples`, `su2_linkMean_staples`, `remMat`, `linkMean_eq_staples_add_rem`, `linkMean_conj_eq_staples_add_rem`, `remMat_shape`, `matCont_stapleSum`, `matCont_remMat`, `stapleSum_update`, `linkMean_update_of_not_mem_nbhd`, `remMat_update`, `remFill`, `qFill_remFill`, `remFill_update`, `linkMean_slotRho_eq`, `WordBound`, `norm_integral_le_of_bound`, `integral_lincomb`, `wordBound_two`, `wordBound_mono`, `wordBound_of_goodOff`, `wordBound_step`, `prod_le_prod_of_subset_of_one_le_real`, `wordBound_peel`, `wordBound_ranked`, `wordBound_chain`, `norm_integral_trail_le`, `wordBound_chain_numbers` | `FactorForEveryLinkOfAWordOfSU2OneLinkAtATimeOverAnySetOfLinks4D` |
+| `ballot_row_zero`, `ballot_row_one`, `factorial_values`, `tiltPoly_fourteen_zero`, `tiltPoly_fourteen_one`, `tangent_two`, `tangent_three`, `tangent_four`, `tangent_five`, `tangent_six`, `pow_add_le_mul`, `upFlat`, `upFlat_eq`, `upFlat_ge`, `loFlat`, `loFlat_eq`, `loFlat_ge`, `taylor_remainder_le`, `spinLevel_one_between`, `su2Level_re_eq`, `su2Level_norm_eq`, `su2Level_near_line`, `su2Level_four_norm_le`, `su2_wordBound_step`, `su2_wordBound_peel`, `su2_wordBound_ranked`, `chain_squares_of_links`, `su2_wordBound_chain`, `su2_norm_integral_trail_chain_le` | `LevelOfSU2NearALineOnTheWholeIntervalAndAFactorForEveryLinkOfAChain4D` |
+| `trace_mul_trace_of_qShape`, `daggerLetter`, `daggerWord`, `letterVal_daggerLetter`, `wordVal_singleton`, `wordVal_daggerWord`, `slotLinks_reverse`, `slotLinks_map_dagger`, `slotLinks_daggerWord`, `fill_mem_daggerWord`, `qFill_dagger`, `goodOff_of_perm`, `perm_slotLinks_dagger_middle`, `fill_mem_dagger_middle`, `goodOff_dagger_middle`, `continuous_trace_wordVal`, `norm_integral_add_le`, `wordBound_family`, `keepLetter`, `walkWord`, `keepLetter_mem`, `keepLetter_not_mem`, `letterVal_keepLetter`, `wordVal_walkWord`, `slotLinks_walkWord`, `fill_mem_walkWord`, `goodOff_walkWord`, `walkWord_append_flatten`, `norm_integral_family_le`, `su2_norm_integral_family_chain_le` | `BoundOfAProductOfTracesOfWordsOfSU2OverAFamilyOfTrails4D` |
+| `su2Level_re_abs_le`, `su2_wordBound_level_step`, `goodOff_mono`, `wordBound_of_subset`, `sdiff_nbhd_of_mutuallyFree`, `su2_wordBound_free`, `su2_wordBound_quarter`, `su2_wordBound_peel_two`, `su2_wordBound_ranked_two`, `su2_norm_integral_family_free_le`, `su2_norm_integral_family_quarter_le` | `LineOrLevelAtEveryLinkOfAWordOfSU2AndAFactorForEveryFiniteSetOfLinks4D` |
 | `ymExpect4D_polymerRem_stapled_congr_coarse`, `continuous_polymerRem_stapled`, `tiltSlope_zero_le_of_twoSlice_sandwich`, `swapDefect4D_le_of_twoSlice_sandwich_and_curvature`, `StapledTwoSliceSandwich`, `swapDefect4D_le_of_stapledTwoSliceSandwich`, `simple_gap_along_lastCold_and_tendsto_of_stapledTwoSliceSandwich_where_cold_at_a_depth` | `SlopeAtTiltZeroOfTheStapledStepFromTermsOnTwoSlicesAndTheStepWithTheCurvature4D` |
 | `abs_two_mul_mean_sub_mean_of_slab_terms`, `comparison_step_le_of_slab_terms`, `tiltSlope_zero_le_of_energy_sandwich`, `swapDefect4D_le_of_energy_sandwich_and_curvature`, `tiltSlope_zero_le_of_slab_sandwich`, `swapDefect4D_le_of_slab_sandwich_and_curvature`, `SlabTermStep`, `swapDefect4D_le_of_slabTermStep`, `slabTermStep_of_tiltVar`, `StapledSlabSandwich`, `swapDefect4D_le_of_stapledSlabSandwich`, `simple_gap_along_lastCold_and_tendsto_of_slabTermStep_where_cold_at_a_depth`, `simple_gap_along_lastCold_and_tendsto_of_stapledSlabSandwich_where_cold_at_a_depth` | `StepOfTheComparisonFromTermsOfSlabsWithTheFirstOrderPartPaid4D` |
 | `tiltMean_wilson_zero`, `comparison_step_le_of_energy_bounds_slope_and_curvature`, `comparison_step_le_of_slab_terms_and_curvature`, `SlabTermCurvatureStep`, `swapDefect4D_le_of_slabTermCurvatureStep`, `simple_gap_along_lastCold_and_tendsto_of_slabTermCurvatureStep_where_cold_at_a_depth` | `StepFromTermsOfSlabsWithTheCurvatureOfTheTiltOfTheTwoEnergies4D` |
@@ -13510,6 +14554,421 @@ rung-proxy statement with identical constants, and the two separate sign-pure pr
 `E[ χ · Π_j E[exp(± 2 a d_j) | off Q_{j+1}] ] ≤ M_W` (`RungMomentSignProductsUVWindowHyp`,
 `a = (c_R C_ann₀)⁻¹ R⁴`) imply both large-radius pyramid bounds with no depth factor.
 
+**The remainder of a local tilt does not hold the volume.** The third statement asks, at every
+rung, the response of the mean of a local term of the fibre to the coarse field, with an error
+that can be summed over the rungs and with constants that do not hold the box. The first step is
+an expansion whose remainder holds a supremum only. On a probability space, for measurable real
+functions A and V with |A| ≤ a and |V| ≤ b, `tiltInt` is the integral of a function times
+exp(z V) at a complex z; it is entire in z (`measurable_tilt`, `norm_tilt_le`,
+`integrable_tilt`, `hasDerivAt_tiltInt`, `differentiable_tiltInt`). `tiltRatio` is the ratio of
+the integrals of A exp(z V) and of exp(z V). On |z| b ≤ 1/4 the denominator is within 1/2 of 1
+and the ratio is at most 3 a (`norm_cexp_tilt_sub_one_le`, `norm_tiltDen_sub_one_le`,
+`half_le_norm_tiltDen`, `norm_tiltNum_le`, `norm_tiltRatio_le`, `differentiableOn_tiltRatio`),
+so by Cauchy's estimate its derivative of the order k at 0 is at most k! 3 a / R^k when
+R b ≤ 1/4 (`norm_iteratedDeriv_tiltRatio_le`). With `tiltedMean` the mean of A under exp(V) dμ
+normalised (`tiltRatio_one`) and `tiltCoeff` the Taylor coefficients of the ratio at 0, for
+2 ≤ R, R b ≤ 1/4 and every K:
+
+    |tiltedMean μ A V − (the sum over k < K of tiltCoeff μ A V k)| ≤ 6 a / R^K
+
+(`tiltedMean_sub_coeffs_le`). The coefficient of the order 0 is the mean of A and the one of the
+order 1 the covariance of A and V (`tiltCoeff_zero`, `tiltCoeff_one`). If the mean of A under a
+second exponent W is within δ of its mean under V, the expansion holds for W up to
+δ + 6 a / R^K, also for finitely many observables with weights (`shielded_expansion`,
+`shielded_sum_expansion`). A kernel and its expansion that differ entrywise by ρ, with the row
+and the column sums of ρ at most S, give quadratic forms that differ by at most S times the sum
+of the squares of the coefficients (`schur_quadratic_bound`, `kernel_remainder_le`).
+
+**The same expansion on the box means of the library.** For a box [lo, hi]^D with lo < hi and a
+continuous Q, `boxLaw` is the Lebesgue measure of the box tilted by −Q, a probability measure
+(`measurableSet_boxSet`, `corner_mem_boxSet`, `volume_boxSet_ne_zero`,
+`isProbabilityMeasure_boxLaw`). The integral under it of a function that equals a continuous g
+on the box is the box integral of g exp(−Q) over the box integral of exp(−Q)
+(`integral_boxLaw`), and its mean tilted by V is the box mean of the potential Q − V
+(`tiltedMean_boxLaw_eq`). With `boxCoeff` the Taylor coefficients of that mean in V: for
+continuous Q, V, φ with |φ| ≤ a and |V| ≤ b on the box (`abs_indicator_le` carries the two
+bounds to the whole space), 2 ≤ R, R b ≤ 1/4 and every K, the box mean of φ under Q − V is
+within 6 a / R^K of the sum of the first K coefficients (`boxProbExpect_sub_coeffs_le`). The
+bound holds neither the dimension nor the side of the box. The coefficient of the order 0 is
+the box mean under Q, and the one of the order 1 the covariance of φ and V under it
+(`boxCoeff_zero`, `boxCoeff_one`). Under a potential whose box mean of φ is within δ of the one
+of Q − V the expansion holds up to δ + 6 a / R^K (`shielded_box_expansion`).
+
+**The second response to a distant term.** At a real tilt s the ratio is the mean under
+exp(s V) dμ normalised (`tiltRatio_ofReal`), and for 2 |s| ≤ R the expansion holds at s with the
+remainder 6 a (|s|/R)^K (`tiltedMean_smul_sub_coeffs_le`). The coefficient of the order 2 is
+half of E[A V²] − 2 E[A V] E[V] − E[A] E[V²] + 2 E[A] E[V]² (`tiltCoeff_two`): the bracket of
+the second variation of the pinned block of a rung in a coarse link. Two values of a function
+at s and −s, each within m of a quadratic polynomial and within ε of its constant term, bound
+the two other coefficients by (ε + m)/s and (ε + m)/s² (`coeffs_le_of_values`). So if the means
+of A under the tilts s V and −s V are within ε of the mean of A, the covariance is at most
+(ε + 6 a (s/R)³)/s and the coefficient of the order 2 at most (ε + 6 a (s/R)³)/s²
+(`coeff_one_two_le_of_fading`; for the box means `boxProbExpect_tilt_eq`,
+`boxCoeff_one_two_le_of_fading`, `abs_boxCov_le_of_fading`). On a flat chain of M + 1 layers of
+any dimensions, take a density Q and its tilts by s V and −s V that are midpoint convex with
+the modulus κ and coupled between the layers with a decay γ, a term V with the layer force
+constant Λ₀ (`expLayerForceLipOn_tilt` gives the constant s Λ₀ of the difference of two of the
+densities), and an L-Lipschitz pickup of the innermost layer bounded by a. With
+E = 2 L Λ₀ ρ^M / (√(1 − γ²) κ), ρ the rate of the fading through the layers:
+
+    |covariance| ≤ E + 6 a s² / R³,      |coefficient of the order 2| ≤ E / s + 6 a s / R³
+
+(`flatLayered_second_response_decay`). No dimension of a layer stands in the two bounds.
+
+**The excess energy of a box law.** The box is the order interval of two constant vectors
+(`boxSet_eq_Icc`). For u differentiable on ℝ^(n+1) with a continuous derivative and every
+centre c, the divergence theorem for the field (x − c) exp(−u) is the virial identity in every
+coordinate, with its faces (`setIntegral_virial_eq_faces`): the integral over the box of
+((n+1) − Σᵢ (xᵢ − cᵢ) ∂ᵢu) exp(−u) is the sum over the coordinates i of (hi − cᵢ) times the
+integral of exp(−u) over the face xᵢ = hi minus (lo − cᵢ) times the integral over the face
+xᵢ = lo. `virialDefect` is the function Σᵢ (xᵢ − cᵢ) ∂ᵢw − 2 (w − m), continuous with w and its
+derivative (`continuous_virialDefect`); `faceDefect` is the sum of the face terms of κ w over
+the box integral of exp(−κ w). The identity at u = κ w (`setIntegral_excess_energy`) reads,
+under the box law of κ w with κ > 0:
+
+    E[w − m] = ((n+1) − faceDefect) / (2 κ) − ½ E[virialDefect]
+
+(`integral_boxLaw_excess_energy`). For w = m + ½ (x − c)·H(x − c) + r(x − c) the virial defect
+is (x − c)·∇r − 2 r: the quadratic part drops out. With c a minimiser of the fibre energy at a
+coarse field and m its minimum, the mean energy is the energy of the minimiser plus (n+1)/(2κ),
+up to the face terms and half of a mean of terms of the third order. The derivative of the
+stiffness of a rung in the dial of the fine weight is then the share up to the variation of
+these two in the coarse field.
+
+**A sum over a region.** Since (k + 1)^p ≤ 2^p (1 + k^p) (`add_one_pow_le`), the series of
+(k + 1)^p θ^k converges for 0 ≤ θ < 1 (`summable_shell_weight`); `shellConst` is its sum, a
+number that depends on p and θ alone (`shellConst_nonneg`). For numbers c(q) over a finite set
+with |c(q)| ≤ B θ^d(q), d a distance, and at most N (k + 1)^p points of the set at each
+distance k, the sum of the c(q) is at most B N times that number in absolute value
+(`abs_sum_le_of_shell_decay`). No size of the set stands in the bound: with the counts of the
+shells of the lattice in four dimensions, the response of the mean of a sum of local terms over
+a region is bounded with no size of the region.
+
+**The response on the chain of the chart.** The chart potential of the fibre on a punctured
+ring group is a flat chain of layers with an inner potential at the innermost shell and an
+outer potential B₀ at the outermost one. The chain with the outer potential B₀ − σ V₀ is the
+chain with the outer potential B₀ minus σ V₀ at the outermost layer
+(`flatLayeredDensity_sub_outer`). If both chains are midpoint convex with the modulus κ, the
+couplings of consecutive layers have the cross constant ℓ, V₀ is Λ₀-Lipschitz and G is a pickup
+of the innermost layer bounded by BG, the box means of the pickup under the two densities
+differ by at most 2 BG (exp(2 c(|σ|)) − 1), with c(t) = (ℓ t Λ₀ / κ) √((ℓ²/(ℓ² + κ²))^N) times
+the root of the dimension of the innermost layer times the side of the box
+(`flatChain_tilt_fading`). With ε that bound at σ = s, |V₀| ≤ bV, R bV ≤ 1/4 and 2 s ≤ R, the
+covariance of the pickup with the term is at most (ε + 6 BG (s/R)³)/s and the coefficient of
+the order 2 at most (ε + 6 BG (s/R)³)/s² (`flatChain_response_to_outer_term`). The factor
+√((ℓ²/(ℓ² + κ²))^N) falls geometrically in the number N of the layers between the pickup and
+the term at every ratio of ℓ and κ, and holds no dimension of a layer.
+
+**One convexity is enough.** The outermost layer of a midpoint is the midpoint of the outermost
+layers, it keeps the box, and its squared distance is at most that of the flat vectors
+(`flatOuter_midpoint`, `flatOuter_mem_box`, `sum_sq_flatOuter_le`); so a function of the
+outermost layer with the modulus −c, c ≥ 0, has the modulus −c on the flat box
+(`midConvexOn_comp_flatOuter`). If the chain with the outer potential B₀ is midpoint convex
+with the modulus κ and the function −σ V₀ has the modulus −c, the chain with the outer
+potential B₀ − σ V₀ is midpoint convex with the modulus κ − c (`flatChainConvex_sub_outer`).
+If V₀ and −V₀ have the modulus −cV, that is, the second differences of V₀ are bounded by cV,
+the two tilts by s V₀ and −s V₀ have the modulus −s cV (`midConvexOn_neg_mul_of_bounds`). So
+for a chain that is midpoint convex with the modulus κ₀ and a term V₀ of the outermost layer
+that is Λ₀-Lipschitz, bounded by bV and with second differences bounded by cV, with
+s cV < κ₀, the bounds of the covariance and of the coefficient of the order 2 hold with the
+modulus κ₀ − s cV (`flatChain_response_of_second_differences`). On the chart of a clean
+punctured ring group the convexity of the chain is the library's, at every exterior; the
+response of a pickup at the centre to a term of the outermost shell then asks bounds of the
+term alone.
+
+**On the chart of Wilson's fibre.** For every compact connected simple Lie group, on every
+doubled torus and every punctured ring group of n + 2 shells whose collar is clean at one
+exterior and one coarse field (the hypotheses of the fading of the exterior on the chart), the
+chain of the chart potential of the fibre is midpoint convex with the modulus κ of the stapled
+chart, its couplings have the clean cross constant ℓ, and its three components are continuous
+(`puncturedChart_flatChainConvex`). So for every term V₀ of the outermost shell that is
+Λ₀-Lipschitz, bounded by bV and with second differences bounded by cV, and every continuous
+pickup of the innermost shell bounded by BG, with R bV ≤ 1/4, 2 s ≤ R and s cV < κ:
+
+    |covariance| ≤ (ε + 6 BG (s/R)³) / s,      |coefficient of the order 2| ≤ (ε + 6 BG (s/R)³) / s²,
+
+    ε = 2 BG (exp(2 (ℓ s Λ₀ / (κ − s cV)) √((ℓ² / (ℓ² + (κ − s cV)²))^n) √D 2 r) − 1),
+
+D the dimension of the innermost shell and r the radius of the box
+(`puncturedChart_response_to_outer_term`). The response of a pickup at the centre to a term at
+the outermost shell falls geometrically in the number of the shells, on Wilson's weight with
+the stapled kernel in the chart, at every exterior, with no dimension of a shell in the rate.
+The second variation of the pinned block of a rung in a coarse link is a sum over the region
+of such responses, and the sum over the shells converges with no size of the region.
+
+**Under the chart law itself.** For a box potential Q and two functions φ and V, `boxCov` is
+E[φ V] − E[φ] E[V] and `boxBracket` is E[φ V²] − 2 E[φ V] E[V] − E[φ] E[V²] + 2 E[φ] E[V]², with
+E the box mean under Q. The coefficient of the order 1 of the box mean of φ in V is the
+covariance and the one of the order 2 is half of the bracket (`boxCoeff_one_eq_boxCov`,
+`boxCoeff_two_eq`). The box mean of the chart potential of a punctured ring group, on the chart
+coordinates of the region, equals the box mean of its flat chain under the relabelling of the
+coordinates; so the two bounds hold under the chart law of the fibre itself
+(`puncturedChartLaw_cov_and_bracket_le`): for a continuous pickup φ of the innermost shell
+bounded by BG and a term W of the outermost shell that is Λ₀-Lipschitz, bounded by bV and with
+second differences bounded by cV, both read in the chart coordinates of the ring group,
+
+    |boxCov| ≤ (ε + 6 BG (s/R)³) / s,      |boxBracket| ≤ 2 (ε + 6 BG (s/R)³) / s²,
+
+with ε as before. The covariance is the first variation of the mean of the pickup in the term,
+and the bracket, with the covariance of the second derivative of the kernel, the second
+variation of the pinned block of a rung in a coarse link.
+
+**The second difference.** The covariance is additive and homogeneous of the degree 1 in its
+second function, and the bracket is homogeneous of the degree 2 (`boxCov_add_right`,
+`boxCov_const_mul_right`, `boxBracket_const_mul_right`). For continuous Q, φ and two changes
+W₊, W₋ of the potential with |φ| ≤ a and |W₊|, |W₋| ≤ b on the box, 2 ≤ R and R b ≤ 1/4, the box
+mean of φ under Q − W₊ plus the box mean under Q − W₋ minus twice the box mean under Q is
+
+    boxCov(φ, W₊) + boxCov(φ, W₋) + ½ (boxBracket(φ, W₊) + boxBracket(φ, W₋))
+
+up to 12 a / R³ (`boxProbExpect_second_difference_le`). If the two changes are t U₊ and t U₋
+and cancel at the first order, U₊ + U₋ = t U₂, the second difference is
+
+    t² (boxCov(φ, U₂) + ½ (boxBracket(φ, U₊) + boxBracket(φ, U₋)))
+
+up to 12 a / R³ with R of the order 1/(t b), that is, up to the order t³
+(`boxProbExpect_second_difference_scaled_le`). A change of a coarse link by exp(t X) and by
+exp(−t X) is of this form on the outer potential of the chart of a ring group round a pickup:
+the second difference of the pinned block in the coarse link is t² times a covariance and two
+brackets of terms of the outermost shell, which fall geometrically in the number of the shells.
+
+**The second difference on a chain.** Write `chainResponse` for the number
+2 BG (exp(2 c w) − 1) + 6 BG (s/R)³, with c the slope constant of the chain at the tilt s Λ and
+w the width √D (hi − lo) of the innermost layer. Take a chain of N + 2 layers that is midpoint
+convex with the modulus κ₀ at the outer potential B₀, and two changed outer potentials
+B₀ − t U₊ and B₀ − t U₋ whose changes cancel at the first order, U₊ + U₋ = t U₂. Let U₊, U₋
+be Λ₁-Lipschitz, bounded by b₁, with second differences bounded by c₁, and U₂ be Λ₂-Lipschitz,
+bounded by b₂, with second differences bounded by c₂. For a continuous pickup of the innermost
+layer bounded by BG, the sum of its box means under the two changed chains minus twice its box
+mean under the chain is at most
+
+    t² (ρ₂ / s₂ + 2 ρ₁ / s₁²) + 12 BG / R³
+
+with ρ₂ the response number at the modulus κ₀ − s₂ c₂ and ρ₁ the one at κ₀ − s₁ c₁
+(`flatChain_second_difference_le`). The two response numbers carry the factor
+√((ℓ²/(ℓ² + κ²))^N) of the layers, and the last term is of the order t³: the second difference
+of the mean of the pickup under a change of the outermost layer of the size t is t² times a
+number that falls geometrically in the number of the layers. One convexity of the chain is asked.
+
+**The second difference from covariances.** The bracket of φ in V is the covariance of φ with
+V² minus twice the mean of V times the covariance of φ with V (`boxBracket_eq_cov_sq`; the
+covariance is symmetric, `boxCov_comm`). A vector with every coordinate in the interval is in
+the box (`mem_boxSet_of_forall`), and the box mean of a continuous function bounded by B on the
+box is bounded by B (`abs_boxProbExpect_le_of_abs_le`). So with |V| ≤ b on the box, the
+covariance of φ with V at most c₁ and with V² at most c₃, the bracket is at most c₃ + 2 b c₁
+(`abs_boxBracket_le_of_cov`). For continuous Q, φ and two changes t U₊, t U₋ of the potential
+with |φ| ≤ a and |U₊|, |U₋| ≤ b on the box, U₊ + U₋ = t U₂, 2 ≤ R and R t b ≤ 1/4: if the
+covariance of φ with U₂ is at most c₂, with U₊ and with U₋ at most c₁, and with their squares
+at most c₃, the second difference of the box mean of φ is at most
+
+    t² (c₂ + c₃ + 2 b c₁) + 12 a / R³
+
+(`boxProbExpect_second_difference_of_cov_le`). On the chart of a clean ball round a coarse link
+the two changes are functions of the core and a local term far from the link is a function of
+the outer shells; the covariance of a function of the core with a function of the outer shells
+is at most the product of their Lipschitz constants times a number that falls geometrically in
+the number of the shells between them, with no size of the ball in it.
+
+**The mixed third cumulant on the clean ball.** Two bounds of numbers enter:
+|u² − v²| ≤ 2 b d when |u|, |v| ≤ b and |u − v| ≤ d (`abs_mul_self_sub_mul_self_le`), and a
+number within r of t² (C + ½ (B₁ + B₂)) is at most t² (c₂ + c₁) + r when |C| ≤ c₂ and
+|B₁|, |B₂| ≤ c₁ (`abs_le_of_second_order_expansion`). Take the chart density of the ball of
+radius j + (n + 1) + 1 + r around a coarse site at an exterior with a clean collar, a continuous
+pickup F that reads the core ball of radius r, is L_F-Lipschitz in the chart coordinates of the
+core and bounded by b, and a continuous pickup G that reads the j + 1 outermost shells and is
+L_H-Lipschitz in their chart coordinates. With
+
+    c = (L_F ℓ_c chainSlopeConst(κ, ℓ_c, 1, n) / κ) L_H / κ,
+
+the covariance of G with F is at most c, and the bracket of G in F, which is the joint cumulant
+of F, F and G, is at most 4 b c (`concentricFatBall_cov_and_bracket_outer_core_le`): the square
+of F is a pickup of the core with the Lipschitz constant 2 b L_F, and the bracket is two
+covariances. For three pickups F₊, F₋, F₂ of the core with F₊ + F₋ = t F₂, the first two bounded
+by b and L₁-Lipschitz, the third L₂-Lipschitz, and |G| ≤ a, the second difference of the box
+mean of G under the changes t F₊ and t F₋ of the chart density is at most
+
+    t² ((L₂ + 4 b L₁) ℓ_c chainSlopeConst(κ, ℓ_c, 1, n) / κ) L_H / κ + 12 a / R³
+
+(`concentricFatBall_second_difference_outer_pickup_le`). The derivative of the stiffness of a
+rung in a dial of a region's action is α² times the joint cumulant of h, h and the action of the
+region, h the function of the fine links round the coarse link that the block kernel pairs with
+the link. The action is a sum of local terms; the cumulant with a local term n + 1 shells away
+from the core carries the factor √((ℓ_c²/(ℓ_c² + κ²))ⁿ) and no size of the ball.
+
+**The second difference in a coarse link.** The link action is linear in its function
+(`stapledLinkAct_add_fun`, `stapledLinkAct_const_mul_fun`), so the kernel force of a coarse
+link, the link action of the pairing with a matrix A, is linear in A (`kernelForce_add`,
+`kernelForce_smul`). The link action of the plaquette function at two values v′, v of the coarse
+link differs by the kernel force, at the unit, of the matrix v′ − v
+(`stapledLinkAct_matrixPlaq_sub_eq`), and the logarithms of the link kernel at the two values
+differ by the same amount (`log_stapledLinkKer_sub_eq`). The block kernel is the product of the
+link kernels, so if two coarse fields agree off one coarse link, the chart densities of a block
+region at the two fields differ by the difference of the link actions of that link, read on the
+chart field (`regStapledChartNegLogDensity_change_at_link`). Take the ball of radius
+j + (n + 1) + 2 around a coarse site z₀ at an exterior that is clean at the coarse field V, and
+two coarse fields V₊, V₋ that agree with V off the link (z₀, μ), with the matrices of that link
+V₊ − V = t A₊, V₋ − V = t A₋ and A₊ + A₋ = t A₂; let the entry sums of A₊, A₋ be at most e₁ and
+the Frobenius norms at most f₁, f₁, f₂. For a continuous pickup G of the j + 1 outermost shells
+that is L_H-Lipschitz in their chart coordinates and bounded by a_G, the box mean of G under the
+chart density at V₊ plus its box mean at V₋ minus twice its box mean at V is at most
+
+    t² ((15 |a| f₂ + 60 |a|² e₁ f₁) ℓ_c chainSlopeConst(κ, ℓ_c, 1, n) / κ) L_H / κ + 12 a_G / R³,
+
+with a = a_ker β the sharpness of the kernel, for 2 ≤ R and R t |a| e₁ ≤ 1/4
+(`concentricBall_second_difference_in_coarseLink_outer_pickup_le`). A move of the link by
+exp(t X) and by exp(−t X) is of this form. The second variation, in a coarse link, of the mean
+of a local term n + 1 shells away falls geometrically in n, and the constant holds no size of
+the ball.
+
+**No remainder, by subdivision of the step.** Let p, q be two real sequences with q(0) = p(0),
+the values of a function at the points n τ and −n τ. If the second difference at the origin
+and the second differences at the grid points between −N and N are at most δ in absolute value,
+then |p(N) + q(N) − 2 p(0)| ≤ N² δ (`abs_second_difference_grid_le`): the first differences on
+the two sides differ by at most (2n + 1) δ at the distance n. Hence, for a real function f,
+t ≥ 0 and τ₀ > 0: if for every base point s and every step 0 < τ ≤ τ₀ with |s| + τ ≤ t
+
+    |f(s + τ) + f(s − τ) − 2 f(s)| ≤ K τ² + C τ³,
+
+then |f(t) + f(−t) − 2 f(0)| ≤ K t² (`abs_second_difference_le_of_local`): on the grid of the
+step t/N the bound is K t² + C t³/N, for every large N. The remainder of the expansion of a
+second difference of a box mean carries the supremum of the observable, which grows with the
+number of the local terms of a sum over a region; its coefficient of the second order carries
+Lipschitz constants and the decay through the shells. When the expansion holds at every base
+point of a curve of coarse fields, the second difference along the curve is at most the
+coefficient times t², and the supremum of the observable has left the bound.
+
+**No remainder along a curve of coarse fields.** Take the ball of radius j + (n + 1) + 2 around
+a coarse site z₀ and a curve s ↦ V(s) of coarse fields that moves the link (z₀, μ) alone, with
+the exterior of the ball clean at V(s) for every |s| ≤ t. Let the matrices of the link have, at
+every base point s and every step τ > 0 with |s| + τ ≤ t, the form V(s + τ) − V(s) = τ A₊,
+V(s − τ) − V(s) = τ A₋ and A₊ + A₋ = τ A₂, with the entry sums of A₊, A₋ at most e₁ and the
+Frobenius norms at most f₁, f₁, f₂. For a continuous bounded pickup G of the j + 1 outermost
+shells that is L_H-Lipschitz in their chart coordinates, the box mean of G under the chart
+density at V(t) plus its box mean at V(−t) minus twice its box mean at V(0) is at most
+
+    ((15 |a| f₂ + 60 |a|² e₁ f₁) ℓ_c chainSlopeConst(κ, ℓ_c, 1, n) / κ) L_H / κ · t²
+
+(`concentricBall_second_difference_along_coarseLink_curve_le`): the expansion of the second
+difference holds at every base point of the curve with a remainder of the third order, and the
+subdivision of the step removes the remainder. The bound of the pickup is asked and does not
+enter: the second variation of the mean of a local term in a coarse link is bounded by the
+Lipschitz constant of the term and the factor of the shells between the term and the link. For
+a sum of local terms over a region the bounds add, and the series over the shells converges
+with no size of the region.
+
+**A sum of local terms.** The bound along the curve holds on the ball of a radius M with
+M = j + (n + 1) + 2 as a hypothesis (`concentricBall_second_difference_along_curve_at_radius_le`),
+so pickups with different numbers j, n are read on one ball. Let Gᵢ, i in a finite set, be
+continuous bounded pickups, Gᵢ reading the jᵢ + 1 outermost shells of the ball of radius
+M = jᵢ + (nᵢ + 1) + 2 and Lᵢ-Lipschitz in their chart coordinates. Along a curve of coarse
+fields that moves the link (z₀, μ) alone, the box mean of the sum of the Gᵢ under the chart
+density at V(t) plus its box mean at V(−t) minus twice its box mean at V(0) is at most
+
+    t² Σᵢ ((15 |a| f₂ + 60 |a|² e₁ f₁) ℓ_c chainSlopeConst(κ, ℓ_c, 1, nᵢ) / κ) Lᵢ / κ
+
+(`concentricBall_second_difference_along_curve_sum_le`): the box mean of a finite sum is the sum
+of the box means, and the bound of each term holds no supremum of the term. The action of a
+region and the virial defect of the chart potential are sums of local terms; a local term at
+the distance of d shells from the coarse site has n = d − 3 shells between it and the core, so
+its weight is geometric in d. With at most a power of d terms at each distance, the series over
+the shells bounds the second variation of the mean of the sum with no size of the ball.
+
+**No size of the ball.** The slope constant at the unit Lipschitz constant is geometric in the
+number of the shells: chainSlopeConst(κ, ℓ, 1, n) = (ℓ/κ) θⁿ with θ = √(ℓ²/(ℓ² + κ²))
+(`sqrt_pow_eq_pow_sqrt`, `chainSlopeConst_one_eq`). So for Lipschitz constants Lᵢ ≤ Lmax and
+numbers of shells nᵢ with at most N (k + 1)ᵖ indices at each number k, the sum over i of
+(K ℓ chainSlopeConst(κ, ℓ, 1, nᵢ)/κ) Lᵢ/κ is at most (K ℓ (ℓ/κ)/κ · Lmax/κ) N times the series
+Σ (k + 1)ᵖ θᵏ of the shells (`sum_chainSlope_weights_le`). On the clean ball of a radius M,
+along a curve of coarse fields that moves the link (z₀, μ) alone, for a finite family of
+continuous bounded pickups of outer blocks of shells with Lipschitz constants at most Lmax and
+at most N (k + 1)ᵖ of them with k shells between the pickup and the core, the second difference
+of the box mean of their sum is at most
+
+    ((15 |a| f₂ + 60 |a|² e₁ f₁) ℓ_c (ℓ_c/κ)/κ · Lmax/κ) N · Σₖ (k + 1)ᵖ θᵏ · t²
+
+(`concentricBall_second_difference_along_curve_region_le`), θ = √(ℓ_c²/(ℓ_c² + κ²)) < 1. The
+fine cells at the distance of d shells from a coarse site of the four-dimensional lattice are
+at most a constant times d³ in number, so p = 3 serves the local terms of the action of a
+region. The bound holds no radius of the ball and no count of the local terms: the second
+variation, in a coarse link, of the mean of an extensive sum of local terms is at most the
+largest Lipschitz constant of a term times a constant of the rung.
+
+**The curve of a coarse link.** The entry sum of a d × d matrix is at most d² times its
+Frobenius norm (`entrySum_le_frobNorm`), and ‖exp A − 1 − A‖ ≤ 2 ‖A‖² for ‖A‖ ≤ 1/2
+(`frobNorm_exp_sub_one_sub_self_le`). Let E(s) be unitary matrices with
+E(s + τ) = E(s) exp(τ X) for all s, τ. For τ > 0 with τ ‖X‖ ≤ 1/2 there are matrices A₊, A₋, A₂
+with E(s + τ) − E(s) = τ A₊, E(s − τ) − E(s) = τ A₋, A₊ + A₋ = τ A₂, ‖A₊‖, ‖A₋‖ ≤ 2 ‖X‖ and
+‖A₂‖ ≤ 4 ‖X‖² (`exp_curve_divided_differences`): the two increments are E(s) (exp(±τ X) − 1), a
+unitary factor does not change the Frobenius norm, and the sum of the two increments is the sum
+of two remainders of the second order. For a member v₀ of the matrix range and a tangent vector
+X, the curve s ↦ v₀ exp(s X) of a coarse link has such divided differences at every base point,
+with the entry sums of A₊, A₋ at most 2 d² ‖X‖ (`oneParam_curve_divided_differences`). So along
+a one-parameter subgroup at one coarse link the bound of the second variation of the mean of a
+sum of local terms holds with e₁ = 2 d² ‖X‖, f₁ = 2 ‖X‖ and f₂ = 4 ‖X‖², for the steps up to
+1/(2 ‖X‖).
+
+**Along a one-parameter subgroup.** Take, on the clean ball of a radius M around a coarse site
+z₀, a curve s ↦ V(s) of coarse fields that moves the link (z₀, μ) alone, with the matrix of
+that link v₀ exp(s X) for a member v₀ of the matrix range and a tangent vector X, t ‖X‖ ≤ 1/2,
+and the exterior of the ball clean along the curve. For a finite family of continuous bounded
+pickups of outer blocks of shells with Lipschitz constants at most Lmax and at most N (k + 1)ᵖ
+of them with k shells between the pickup and the core, the second difference of the box mean of
+their sum along the curve is at most
+
+    (60 |a| ‖X‖² + 240 d² |a|² ‖X‖²) ℓ_c (ℓ_c/κ)/κ · Lmax/κ · N · Σₖ (k + 1)ᵖ θᵏ · t²
+
+(`concentricBall_second_variation_along_oneParam_region_le`), with a = a_ker β and
+θ = √(ℓ_c²/(ℓ_c² + κ²)). The stiffness of the coarse weight in a coarse link is its second
+variation along the one-parameter subgroups of the link; the response of that stiffness to a
+dial of the action of a region is the second variation of the mean of the action, a sum of
+local terms. For the terms at least three shells from the link it is bounded by the square of
+the norm of X times one constant of the rung, with no size of the ball.
+
+**The plaquette deficits of a region.** The action of a region is its coupling times the sum of
+the deficits d − Re tr U_p of its plaquettes, so the response of the stiffness of a coarse link
+to a dial of the fine weight in a region is the second variation in that link of the mean of
+the sum of the deficits. The four hypotheses of the statement above on a local term hold for a
+plaquette deficit. It is continuous and at most d + ‖1‖₁ in size
+(`abs_repDim_sub_matrixPlaq_le`); it reads the four links of its plaquette; and at the chart
+field of an outer block of shells it is Lipschitz in the chart coordinates of the block with
+the constant 6 √d (`plaquette_outerBlock_chart_lipschitz`): the chart vector of the block is
+the chart vector of the ball extended by zero, and the extension keeps the Euclidean distance
+of two vectors and the box (`flatSplitOutVec_apply_equiv`, `sum_sq_flatSplitOutVec_zero_sub`,
+`flatSplitOutVec_zero_mem_Icc`). The family of local terms may be indexed by objects of the
+lattice (`concentricBall_second_variation_along_oneParam_family_le`; a finite set with a member
+is listed by the naturals below its number of members: `pickOf`, `pickOf_mem`,
+`sum_range_card_pickOf`, `card_filter_range_pickOf`). So, on the clean ball of a radius M
+around z₀ and along the curve v₀ exp(s X) of the link (z₀, μ), for every finite set P of fine
+plaquettes whose links sit in blocks at least three shells from z₀, with at most N (k + 1)^q
+of them at k shells from the core,
+
+    |E_t[Σ_P (d − Re tr U_p)] + E_{−t}[Σ_P (d − Re tr U_p)] − 2 E_0[Σ_P (d − Re tr U_p)]|
+        ≤ (60 |a| + 240 d² |a|²) ‖X‖² ℓ_c (ℓ_c/κ)/κ · 6 √d/κ · N · Σₖ (k + 1)^q θᵏ · t²
+
+(`concentricBall_second_variation_of_plaquetteDeficits_le`), with a = a_ker β and
+θ = √(ℓ_c²/(ℓ_c² + κ²)). No radius of the ball and no number of plaquettes enters the bound.
+
+**All plaquettes beyond the third shell.** On a periodic lattice of any sides at most
+(2R + 1)⁴ coarse sites lie within the distance R of a coarse site
+(`card_ball_siteInfDist_le`), so at most 16 (2R + 1)⁴ fine sites and 96 (2R + 1)⁴ fine
+plaquettes, counted by their base sites, lie in blocks within that distance
+(`card_fineSites_blockDist_le`, `card_plaquettes_blockDist_le`). The three corner sites that
+carry the links of a plaquette lie in blocks within one step of the block of its base site
+(`corner_blockDist_near`). Let the far plaquettes of the ball of the radius M around z₀ be
+those whose base block is at a distance between 4 and M − 1 from z₀ (`farPlaquettes`,
+`mem_farPlaquettes`). A far plaquette with its base block at the distance D reads the shells
+from D − 1 to M, and at most 629856 (k + 1)⁴ far plaquettes have D = k + 4
+(`card_farPlaquettes_shell_le`). The two hypotheses of the statement above on the set of
+plaquettes therefore hold for the set of all far plaquettes, and
+
+    |E_t[Σ_far (d − Re tr U_p)] + E_{−t}[Σ_far (d − Re tr U_p)] − 2 E_0[Σ_far (d − Re tr U_p)]|
+        ≤ (60 |a| + 240 d² |a|²) ‖X‖² ℓ_c (ℓ_c/κ)/κ · 6 √d/κ · 629856 · Σₖ (k + 1)⁴ θᵏ · t²
+
+(`concentricBall_second_variation_of_farPlaquettes_le`). The right side holds no radius of
+the ball: the response of the stiffness of a coarse link to a dial of the fine weight on the
+plaquettes beyond the third shell is bounded by one constant of the rung, however large the
+dialled region.
+
 ### 7.3 Hyperoctahedral isotropy, Brillouin dispersion, Weyl `7/11` contraction, and the test-free midpoint reduction
 
 **Proven** (`siteCorr_offGrid_and_latticeSchwinger_signedPerm4_eq`,
@@ -14040,6 +15499,28 @@ consistency (7.5).
 | `hmatch_uvWindow_of_spanningCutSet_logSubgrid`, `hcoarse_af_of_hmatch_uvWindow`, `uvWindowSpanningCutSet_and_goodEvent_of_clauses`, `zero_beta_refutes_latticeTwoPointMatch_twoLoop` | `UVLogSubgridTwoLoopTwoPointMatch4D` |
 | `spanningCutSetGoodEvent4D_eq_univ`, `condPlanarSquareBox_of_wilson_box`, `logSubgridTwoLoopCoarse_of_latticeTwoPointMatch` | `GoodEventIsEverythingAboveTwiceTheCarrierDimension4D` |
 | `two_le_trajCondExpect_exp_add_exp`, `two_pow_mul_iterTowerExpect4D_le_of_prod_sum`, `RungMomentMaxProductUVWindowHyp`, `rungMomentMaxProductUVWindow_iff_rungProxies`, `RungMomentSignProductsUVWindowHyp`, `largeRadius_pyramid_bounds_of_rungMomentSignProducts` | `LargerConditionalMomentProductIsTheRungProxiesAndTheSumFormDepthFactor4D` |
+| `tiltInt`, `tiltRatio`, `tiltCoeff`, `tiltedMean`, `measurable_tilt`, `norm_tilt_le`, `integrable_tilt`, `hasDerivAt_tiltInt`, `differentiable_tiltInt`, `norm_cexp_tilt_sub_one_le`, `norm_tiltDen_sub_one_le`, `half_le_norm_tiltDen`, `norm_tiltNum_le`, `norm_tiltRatio_le`, `differentiableOn_tiltRatio`, `norm_iteratedDeriv_tiltRatio_le`, `tiltRatio_one`, `tiltedMean_sub_coeffs_le`, `tiltCoeff_zero`, `tiltCoeff_one`, `shielded_expansion`, `shielded_sum_expansion`, `schur_quadratic_bound`, `kernel_remainder_le` | `VolumeFreeRemainderOfALocalTiltByCauchyEstimates4D` |
+| `measurableSet_boxSet`, `corner_mem_boxSet`, `volume_boxSet_ne_zero`, `boxLaw`, `isProbabilityMeasure_boxLaw`, `integral_boxLaw`, `tiltedMean_boxLaw_eq`, `boxCoeff`, `abs_indicator_le`, `boxProbExpect_sub_coeffs_le`, `boxCoeff_zero`, `boxCoeff_one`, `shielded_box_expansion` | `BoxMeanExpansionWithARemainderFreeOfTheDimension4D` |
+| `tiltRatio_ofReal`, `tiltedMean_smul_sub_coeffs_le`, `tiltCoeff_two`, `coeffs_le_of_values`, `coeff_one_two_le_of_fading`, `boxProbExpect_tilt_eq`, `boxCoeff_one_two_le_of_fading`, `abs_boxCov_le_of_fading`, `expLayerForceLipOn_tilt`, `flatLayered_second_response_decay` | `DecayOfTheSecondResponseOfAMeanToADistantTerm4D` |
+| `boxSet_eq_Icc`, `setIntegral_virial_eq_faces`, `virialDefect`, `faceDefect`, `continuous_virialDefect`, `setIntegral_excess_energy`, `integral_boxLaw_excess_energy` | `ExcessEnergyOfABoxLawByTheVirialIdentityInEveryCoordinate4D` |
+| `add_one_pow_le`, `summable_shell_weight`, `shellConst`, `shellConst_nonneg`, `abs_sum_le_of_shell_decay` | `SumOverARegionOfDecayingLocalTermsHoldsNoSizeOfTheRegion4D` |
+| `flatLayeredDensity_sub_outer`, `flatChain_tilt_fading`, `flatChain_response_to_outer_term` | `ResponseOfAPickupToATermOfTheOutermostLayerOnAFlatChain4D` |
+| `flatOuter_midpoint`, `flatOuter_mem_box`, `sum_sq_flatOuter_le`, `midConvexOn_comp_flatOuter`, `flatChainConvex_sub_outer`, `midConvexOn_neg_mul_of_bounds`, `flatChain_response_of_second_differences` | `ConvexityOfAFlatChainUnderATermOfTheOutermostLayer4D` |
+| `puncturedChart_flatChainConvex`, `puncturedChart_response_to_outer_term` | `ResponseToATermOfTheOutermostShellOnTheChartOfACleanRingGroup4D` |
+| `boxCov`, `boxBracket`, `boxCoeff_one_eq_boxCov`, `boxCoeff_two_eq`, `puncturedChartLaw_cov_and_bracket_le` | `CovarianceAndBracketUnderTheChartLawOfACleanRingGroup4D` |
+| `boxCov_add_right`, `boxCov_const_mul_right`, `boxBracket_const_mul_right`, `boxProbExpect_second_difference_le`, `boxProbExpect_second_difference_scaled_le` | `SecondDifferenceOfABoxMeanInTheCovarianceAndTheBracket4D` |
+| `chainResponse`, `flatChain_second_difference_le` | `SecondDifferenceOfAPickupUnderAChangeOfTheOuterPotentialOnAFlatChain4D` |
+| `mem_boxSet_of_forall`, `abs_boxProbExpect_le_of_abs_le`, `boxCov_comm`, `boxBracket_eq_cov_sq`, `abs_boxBracket_le_of_cov`, `boxProbExpect_second_difference_of_cov_le` | `SecondDifferenceOfABoxMeanFromCovariancesWithTheChangesAndTheirSquares4D` |
+| `abs_mul_self_sub_mul_self_le`, `abs_le_of_second_order_expansion`, `concentricFatBall_cov_and_bracket_outer_core_le`, `concentricFatBall_second_difference_outer_pickup_le` | `MixedThirdCumulantAndSecondDifferenceOfAnOuterPickupOnTheCleanBall4D` |
+| `stapledLinkAct_add_fun`, `stapledLinkAct_const_mul_fun`, `kernelForce_add`, `kernelForce_smul`, `stapledLinkAct_matrixPlaq_sub_eq`, `log_stapledLinkKer_sub_eq`, `regStapledChartNegLogDensity_change_at_link`, `concentricBall_second_difference_in_coarseLink_outer_pickup_le` | `SecondDifferenceInACoarseLinkOfTheMeanOfAnOuterPickupOnTheCleanBall4D` |
+| `abs_second_difference_grid_le`, `abs_second_difference_le_of_local` | `SecondDifferenceWithNoRemainderBySubdivisionOfTheStep4D` |
+| `concentricBall_second_difference_along_coarseLink_curve_le` | `SecondDifferenceAlongACurveOfCoarseFieldsOnTheCleanBallWithNoRemainder4D` |
+| `concentricBall_second_difference_along_curve_at_radius_le`, `concentricBall_second_difference_along_curve_sum_le` | `SecondDifferenceInACoarseLinkOfTheMeanOfASumOfLocalTermsOnTheCleanBall4D` |
+| `sqrt_pow_eq_pow_sqrt`, `chainSlopeConst_one_eq`, `sum_chainSlope_weights_le`, `concentricBall_second_difference_along_curve_region_le` | `SecondDifferenceOfTheMeanOfASumOverARegionHoldsNoSizeOfTheBall4D` |
+| `entrySum_le_frobNorm`, `frobNorm_exp_sub_one_sub_self_le`, `exp_curve_divided_differences`, `oneParam_curve_divided_differences` | `DividedDifferencesOfAOneParameterCurveOfACoarseLinkAreBounded4D` |
+| `concentricBall_second_variation_along_oneParam_region_le` | `SecondVariationAlongAOneParameterSubgroupAtACoarseLinkOfASumOverARegion4D` |
+| `pickOf`, `pickOf_mem`, `sum_range_card_pickOf`, `card_filter_range_pickOf`, `concentricBall_second_variation_along_oneParam_family_le`, `flatSplitOutVec_apply_equiv`, `sum_sq_flatSplitOutVec_zero_sub`, `flatSplitOutVec_zero_mem_Icc`, `plaquette_outerBlock_chart_lipschitz`, `abs_repDim_sub_matrixPlaq_le`, `concentricBall_second_variation_of_plaquetteDeficits_le` | `SecondVariationAtACoarseLinkOfTheMeanOfThePlaquetteDeficitsOfARegion4D` |
+| `card_ball_siteInfDist_le`, `card_fineSites_blockDist_le`, `card_plaquettes_blockDist_le`, `corner_blockDist_near`, `farPlaquettes`, `mem_farPlaquettes`, `card_farPlaquettes_shell_le`, `concentricBall_second_variation_of_farPlaquettes_le` | `SecondVariationAtACoarseLinkOfTheDeficitsOfThePlaquettesFarFromTheLink4D` |
 | `greenLaplace4D_derivs_harmonic_and_gluonCurvCov`, `freeOrderedCurvSqTwoPoint_eq_twelve_div_pi4`, `plaqCubeCellField_rescaled_const_curv_o2_bound`, `cAFCube_first_principles_1loop_and_2loop_derivation`, `no_cellIdx_step_o2_approx_of_twoPointRadialAF`, `measurePreserving_cellReflectN`, `integral_cellIdx_mul_eq_midpoint_avg_and_o2_bound`, `o4HaarIsoSchwinger_symanzik_of_midpoint_kernel`, `gaussian_multidim_quadSum_centred_subexp_mgf_le`, `anharmonic_smallCube_quadSum_multipole_mgf_le`, `faithful_layer2A_of_collar_mgf_midpoint_symanzik_and_af`, `d_ne_four_green_not_harmonic_and_corner_shift_o1_foils` | `UVMultiscaleCollarAndSymanzikAF4D` |
 | `cAFCube`, `twoPointRadialAF`, `cAFCube_and_twoPointRadialAF_laws`, `twoPointRadialAF_window_lower_bound`, `shortDistanceAF_of_offDiag_lattice_siteCorr_radialAF`, `afAlignedRefBump4D`, `faithful_hv_floor_of_offDiag_hLat_af`, `hann_uv_of_subexp_mgf_and_largeField_event`, `faithful_hoffB_of_subexp_annulus_and_largeField`, `faithful_layer2A_bundle_of_three_uv_inputs`, `offDiag_delta_lt_r_coincidence_and_cAFCube_foils` | `UVShortDistanceAFAndAnnulus4D` |
 | `siteCorr_offGrid_and_latticeSchwinger_signedPerm4_eq`, `gridMidpointN_signedPerm4_equivariant_and_siteCorr_eq`, `signedPerm4_polynomial_selection_rules_deg3_and_deg4`, `midpoint_siteCorrSites_tendsto_implies_o4Haar_and_hrot` | `UVSignedPerm384AndLayer2ASynthesis4D` |

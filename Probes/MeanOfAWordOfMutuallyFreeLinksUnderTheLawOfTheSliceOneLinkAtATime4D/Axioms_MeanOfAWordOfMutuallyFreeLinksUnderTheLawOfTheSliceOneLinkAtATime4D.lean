@@ -1,0 +1,32 @@
+import Aperanton.MeanOfAWordOfMutuallyFreeLinksUnderTheLawOfTheSliceOneLinkAtATime4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.WordOfMutuallyFreeLinks4D.MatCont
+#print axioms Aperanton.WordOfMutuallyFreeLinks4D.MatFree
+#print axioms Aperanton.WordOfMutuallyFreeLinks4D.matCont_mul
+#print axioms Aperanton.WordOfMutuallyFreeLinks4D.matCont_trace
+#print axioms Aperanton.WordOfMutuallyFreeLinks4D.matCont_link
+#print axioms Aperanton.WordOfMutuallyFreeLinks4D.matCont_one
+#print axioms Aperanton.WordOfMutuallyFreeLinks4D.trace_sandwich
+#print axioms Aperanton.WordOfMutuallyFreeLinks4D.ScaledUnitary
+#print axioms Aperanton.WordOfMutuallyFreeLinks4D.unitary_mul
+#print axioms Aperanton.WordOfMutuallyFreeLinks4D.scaledUnitary_of_unitary
+#print axioms Aperanton.WordOfMutuallyFreeLinks4D.scaledUnitary_mul
+#print axioms Aperanton.WordOfMutuallyFreeLinks4D.norm_entry_le_one_of_unitary
+#print axioms Aperanton.WordOfMutuallyFreeLinks4D.norm_trace_le_of_unitary
+#print axioms Aperanton.WordOfMutuallyFreeLinks4D.norm_trace_mul_le_of_scaledUnitary
+#print axioms Aperanton.WordOfMutuallyFreeLinks4D.linkMean
+#print axioms Aperanton.WordOfMutuallyFreeLinks4D.matCont_linkMean
+#print axioms Aperanton.WordOfMutuallyFreeLinks4D.matFree_linkMean
+#print axioms Aperanton.WordOfMutuallyFreeLinks4D.condLink_trace_sandwich
+#print axioms Aperanton.WordOfMutuallyFreeLinks4D.wordProd
+#print axioms Aperanton.WordOfMutuallyFreeLinks4D.meanProd
+#print axioms Aperanton.WordOfMutuallyFreeLinks4D.SlotsOver
+#print axioms Aperanton.WordOfMutuallyFreeLinks4D.wordProd_update_of_not_mem
+#print axioms Aperanton.WordOfMutuallyFreeLinks4D.matCont_wordProd
+#print axioms Aperanton.WordOfMutuallyFreeLinks4D.matCont_meanProd
+#print axioms Aperanton.WordOfMutuallyFreeLinks4D.integral_wordProd_eq_integral_meanProd
+#print axioms Aperanton.WordOfMutuallyFreeLinks4D.norm_integral_wordProd_le
+#print axioms Aperanton.WordOfMutuallyFreeLinks4D.scaledUnitary_meanProd
+#print axioms Aperanton.WordOfMutuallyFreeLinks4D.norm_integral_wordProd_le_pow

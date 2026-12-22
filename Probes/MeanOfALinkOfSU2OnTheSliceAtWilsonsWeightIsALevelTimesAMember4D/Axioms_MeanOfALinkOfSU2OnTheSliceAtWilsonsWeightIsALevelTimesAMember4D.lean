@@ -1,0 +1,19 @@
+import Aperanton.MeanOfALinkOfSU2OnTheSliceAtWilsonsWeightIsALevelTimesAMember4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.LinkOfSU2OnTheSlice4D.class_comm'
+#print axioms Aperanton.LinkOfSU2OnTheSlice4D.staple_case0
+#print axioms Aperanton.LinkOfSU2OnTheSlice4D.staple_case1
+#print axioms Aperanton.LinkOfSU2OnTheSlice4D.staple_case2
+#print axioms Aperanton.LinkOfSU2OnTheSlice4D.staple_case3
+#print axioms Aperanton.LinkOfSU2OnTheSlice4D.plaqLinks3D_injective
+#print axioms Aperanton.LinkOfSU2OnTheSlice4D.exists_staple3D
+#print axioms Aperanton.LinkOfSU2OnTheSlice4D.starW_wilsonP
+#print axioms Aperanton.LinkOfSU2OnTheSlice4D.condLink_star
+#print axioms Aperanton.LinkOfSU2OnTheSlice4D.linkMean_conjTranspose
+#print axioms Aperanton.LinkOfSU2OnTheSlice4D.su2Level
+#print axioms Aperanton.LinkOfSU2OnTheSlice4D.su2_exists_link_tilt
+#print axioms Aperanton.LinkOfSU2OnTheSlice4D.su2_linkMean_eq
+#print axioms Aperanton.LinkOfSU2OnTheSlice4D.su2_scaledUnitary_linkMean
+#print axioms Aperanton.LinkOfSU2OnTheSlice4D.su2_norm_integral_wordProd_le

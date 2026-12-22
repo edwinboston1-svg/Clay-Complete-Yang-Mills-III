@@ -1,0 +1,9 @@
+'Aperanton.SecondMomentOfAFamily4D.integral_prod_sq_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SecondMomentOfAFamily4D.walkVal_update_of_not_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SecondMomentOfAFamily4D.su2_walk_sq_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SecondMomentOfAFamily4D.su2_square_sq_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SecondMomentOfAFamily4D.continuous_trace_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SecondMomentOfAFamily4D.su2_integral_family_sq_le_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

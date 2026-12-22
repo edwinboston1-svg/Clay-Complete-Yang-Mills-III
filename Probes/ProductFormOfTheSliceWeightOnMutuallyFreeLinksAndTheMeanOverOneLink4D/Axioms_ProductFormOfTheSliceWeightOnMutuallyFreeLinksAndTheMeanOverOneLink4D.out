@@ -1,0 +1,90 @@
+'Aperanton.ProductFormOfTheSliceWeightOnFreeLinks4D.starSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ProductFormOfTheSliceWeightOnFreeLinks4D.restSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ProductFormOfTheSliceWeightOnFreeLinks4D.mem_starSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ProductFormOfTheSliceWeightOnFreeLinks4D.mem_restSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ProductFormOfTheSliceWeightOnFreeLinks4D.starSet_pairwiseDisjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ProductFormOfTheSliceWeightOnFreeLinks4D.prod_eq_rest_mul_stars' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ProductFormOfTheSliceWeightOnFreeLinks4D.starW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ProductFormOfTheSliceWeightOnFreeLinks4D.restW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ProductFormOfTheSliceWeightOnFreeLinks4D.starW_update_of_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ProductFormOfTheSliceWeightOnFreeLinks4D.restW_update_of_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ProductFormOfTheSliceWeightOnFreeLinks4D.mutuallyFree_singleton' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ProductFormOfTheSliceWeightOnFreeLinks4D.spatW_eq_restW_mul_prod_starW' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ProductFormOfTheSliceWeightOnFreeLinks4D.spatW_update_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ProductFormOfTheSliceWeightOnFreeLinks4D.continuous_integral_compact_complex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ProductFormOfTheSliceWeightOnFreeLinks4D.continuous_update_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ProductFormOfTheSliceWeightOnFreeLinks4D.integral_slice_resample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ProductFormOfTheSliceWeightOnFreeLinks4D.linkTotal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ProductFormOfTheSliceWeightOnFreeLinks4D.condLink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ProductFormOfTheSliceWeightOnFreeLinks4D.linkTotal_update_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ProductFormOfTheSliceWeightOnFreeLinks4D.condLink_update_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ProductFormOfTheSliceWeightOnFreeLinks4D.continuous_starW' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ProductFormOfTheSliceWeightOnFreeLinks4D.continuous_starW_update' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ProductFormOfTheSliceWeightOnFreeLinks4D.linkTotal_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ProductFormOfTheSliceWeightOnFreeLinks4D.continuous_linkTotal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ProductFormOfTheSliceWeightOnFreeLinks4D.continuous_condLink' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ProductFormOfTheSliceWeightOnFreeLinks4D.condLink_indep_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ProductFormOfTheSliceWeightOnFreeLinks4D.condLink_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ProductFormOfTheSliceWeightOnFreeLinks4D.condLink_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ProductFormOfTheSliceWeightOnFreeLinks4D.condLink_of_indep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ProductFormOfTheSliceWeightOnFreeLinks4D.integral_mul_spatW_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ProductFormOfTheSliceWeightOnFreeLinks4D.integral_condLink' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ProductFormOfTheSliceWeightOnFreeLinks4D.linkTotal_update_of_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ProductFormOfTheSliceWeightOnFreeLinks4D.condLink_update_of_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

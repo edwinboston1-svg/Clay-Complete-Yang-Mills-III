@@ -1,0 +1,19 @@
+import Aperanton.ChainRuleForTheSpinCharactersOfASquareOfSU2OnTheSlice4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.SpinCharactersOfASquare4D.continuous_plaquetteHolonomy3D
+#print axioms Aperanton.SpinCharactersOfASquare4D.continuous_outerW
+#print axioms Aperanton.SpinCharactersOfASquare4D.continuous_sqIntegrand
+#print axioms Aperanton.SpinCharactersOfASquare4D.outerW_prod_pos
+#print axioms Aperanton.SpinCharactersOfASquare4D.sqE_add
+#print axioms Aperanton.SpinCharactersOfASquare4D.sqE_sum
+#print axioms Aperanton.SpinCharactersOfASquare4D.sqE_one_pos
+#print axioms Aperanton.SpinCharactersOfASquare4D.abs_sqE_le
+#print axioms Aperanton.SpinCharactersOfASquare4D.su2_exists_tilt_of_squares
+#print axioms Aperanton.SpinCharactersOfASquare4D.card_outerSet_le
+#print axioms Aperanton.SpinCharactersOfASquare4D.su2_exists_outer_tilt
+#print axioms Aperanton.SpinCharactersOfASquare4D.spinChar_tilted
+#print axioms Aperanton.SpinCharactersOfASquare4D.spinChar_tilted_inv
+#print axioms Aperanton.SpinCharactersOfASquare4D.four_link_chain
+#print axioms Aperanton.SpinCharactersOfASquare4D.su2_sqE_spinChar

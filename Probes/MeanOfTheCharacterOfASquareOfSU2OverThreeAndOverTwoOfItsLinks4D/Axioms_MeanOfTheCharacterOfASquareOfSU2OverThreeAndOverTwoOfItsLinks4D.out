@@ -1,0 +1,33 @@
+'Aperanton.ThreeAndTwoLinksOfASquare4D.three_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ThreeAndTwoLinksOfASquare4D.two_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ThreeAndTwoLinksOfASquare4D.su2_three_links_mean_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeAndTwoLinksOfASquare4D.su2_two_links_mean_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeAndTwoLinksOfASquare4D.su2_integral_three_links_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeAndTwoLinksOfASquare4D.su2_integral_three_links_moments_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeAndTwoLinksOfASquare4D.su2_integral_two_links_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeAndTwoLinksOfASquare4D.su2_integral_two_links_moments_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeAndTwoLinksOfASquare4D.othersOf' depends on axioms: [propext]
+'Aperanton.ThreeAndTwoLinksOfASquare4D.othersOfTwo' depends on axioms: [propext]
+'Aperanton.ThreeAndTwoLinksOfASquare4D.othersOf_spec' depends on axioms: [propext]
+'Aperanton.ThreeAndTwoLinksOfASquare4D.othersOfTwo_spec' depends on axioms: [propext]
+'Aperanton.ThreeAndTwoLinksOfASquare4D.mem_othersOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ThreeAndTwoLinksOfASquare4D.mem_othersOfTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ThreeAndTwoLinksOfASquare4D.su2_integral_square_sub_le_of_free_off_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeAndTwoLinksOfASquare4D.su2_integral_square_sub_le_of_free_off_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

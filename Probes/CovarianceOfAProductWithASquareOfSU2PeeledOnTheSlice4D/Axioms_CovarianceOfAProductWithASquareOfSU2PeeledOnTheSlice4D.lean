@@ -1,0 +1,8 @@
+import Aperanton.CovarianceOfAProductWithASquareOfSU2PeeledOnTheSlice4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.CovarianceWithASquarePeeled4D.abs_cov_peel
+#print axioms Aperanton.CovarianceWithASquarePeeled4D.su2_abs_cov_square_le
+#print axioms Aperanton.CovarianceWithASquarePeeled4D.su2_abs_cov_square_one_link_le
+#print axioms Aperanton.CovarianceWithASquarePeeled4D.su2_abs_cov_square_two_links_le

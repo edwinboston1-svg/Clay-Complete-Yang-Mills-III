@@ -1,0 +1,13 @@
+'Aperanton.LevelOfSU2Rises4D.tiltZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LevelOfSU2Rises4D.tiltN' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LevelOfSU2Rises4D.tiltZ_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LevelOfSU2Rises4D.tiltN_mul_tiltZ_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LevelOfSU2Rises4D.su2_char_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LevelOfSU2Rises4D.su2Level_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LevelOfSU2Rises4D.su2_tiltN_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LevelOfSU2Rises4D.su2_tiltN_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LevelOfSU2Rises4D.su2Level_norm_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LevelOfSU2Rises4D.su2_norm_integral_wordProd_le_level' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

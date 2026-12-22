@@ -1,0 +1,37 @@
+'Aperanton.BallotMomentsOfSU2.ballot' does not depend on any axioms
+'Aperanton.BallotMomentsOfSU2.ballot_zero_zero' does not depend on any axioms
+'Aperanton.BallotMomentsOfSU2.ballot_zero_succ' does not depend on any axioms
+'Aperanton.BallotMomentsOfSU2.ballot_succ_zero' does not depend on any axioms
+'Aperanton.BallotMomentsOfSU2.ballot_succ_succ' does not depend on any axioms
+'Aperanton.BallotMomentsOfSU2.ballot_eq_zero' depends on axioms: [propext, Quot.sound]
+'Aperanton.BallotMomentsOfSU2.pow_eq_sum_ballot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BallotMomentsOfSU2.charPlaq_pow_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BallotMomentsOfSU2.charPlaq_pow_eq_sum_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BallotMomentsOfSU2.integrable_pow_mul_spinChar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BallotMomentsOfSU2.integral_charPlaq_pow_mul_spinChar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BallotMomentsOfSU2.div_factorial_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BallotMomentsOfSU2.abs_exp_sub_taylor_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BallotMomentsOfSU2.tiltB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BallotMomentsOfSU2.tiltB_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BallotMomentsOfSU2.spinLevel_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BallotMomentsOfSU2.spinLevel_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BallotMomentsOfSU2.integral_abs_spinChar_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BallotMomentsOfSU2.abs_spinChar_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BallotMomentsOfSU2.tiltPoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BallotMomentsOfSU2.tiltPoly_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BallotMomentsOfSU2.tiltPoly_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BallotMomentsOfSU2.abs_tiltB_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BallotMomentsOfSU2.one_le_tiltZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BallotMomentsOfSU2.abs_tiltB_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BallotMomentsOfSU2.abs_spinLevel_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BallotMomentsOfSU2.spinLevel_one_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BallotMomentsOfSU2.spinLevel_one_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BallotMomentsOfSU2.spinLevel_one_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BallotMomentsOfSU2.spinLevel_one_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BallotMomentsOfSU2.spinLevel_one_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BallotMomentsOfSU2.ballot_two_ge' does not depend on any axioms
+'Aperanton.BallotMomentsOfSU2.tiltPoly_two_sub_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BallotMomentsOfSU2.spinLevel_two_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0
