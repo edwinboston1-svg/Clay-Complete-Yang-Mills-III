@@ -1,10 +1,10 @@
 # ClayMasterAssembly4D: the verification folder
 
 Main file: `Aperanton/ClayMasterAssembly4D.lean` (Lean 4.35.0, Mathlib at the revision pinned in
-`lake-manifest.json`). Library commit: `d25baaef4decad8aec02d290e0700bdbd621f6a0`, 2026-12-21.
+`lake-manifest.json`). Library commit: `697966063b77d4b3f72bc65866ec7a161d42860e`, 2026-12-22.
 The main file is the library's file as of commit `8fe940b75e1997b5697f10452d5dea5f543e1365`.
 
-The [index](INDEX.md) links all 1,865 Lean modules. Its first table lists the 865 files
+The [index](INDEX.md) links all 1,874 Lean modules. Its first table lists the 874 files
 beyond the first 1,000 shown on GitHub.
 
 The [sparse Wilson comparison](Aperanton/SparseWilson4D.lean) accompanies Sections 6.2
@@ -18,15 +18,15 @@ below).
 
 ## 1. What is in the folder
 
-* `Aperanton/`: 1,865 library modules. 914 are the main module and every library module it
-  imports, down to Mathlib. 951 more are the modules cited beside the main file that it does not
+* `Aperanton/`: 1,874 library modules. 914 are the main module and every library module it
+  imports, down to Mathlib. 960 more are the modules cited beside the main file that it does not
   import, with their imports; among them are the roots entered after the main file (section 4)
   and every module of the library that the preprint names.
   `MODULES.tab.txt` lists every module with its root line in the library and its place.
 * `Aperanton.lean`: the root file. It imports the main module, then the cited modules.
 * `lakefile.toml`, `lean-toolchain`, `lake-manifest.json`: the package files of the library.
 * `Probes/`: for each module that has one, the axiom probe `Axioms_<Module>.lean` and its
-  record `Axioms_<Module>.out` (2,490 files).
+  record `Axioms_<Module>.out` (2,508 files).
 * `records/`: the records of the five entries of the main module (the root builds, the probe
   runs, the compiles of the text alone before the entries).
 * `timeline/`: the dated records of the two folders of the library at the commit above. For each
@@ -48,7 +48,7 @@ files of the library at the commit above. The module list follows both `import` 
 1. Install `elan` (the Lean toolchain manager). The file `lean-toolchain` selects Lean 4.35.0.
 2. In this folder: `lake exe cache get` (the compiled files of Mathlib at the pinned revision).
 3. `lake build Aperanton.ClayMasterAssembly4D` compiles the main module and the 913 library
-   modules it imports. `lake build` compiles all 1,865.
+   modules it imports. `lake build` compiles all 1,874.
 4. The axioms: `lake env lean Probes/ClayMasterAssembly4D/Axioms_ClayMasterAssembly4D.lean`.
    Compare the output with `Probes/ClayMasterAssembly4D/Axioms_ClayMasterAssembly4D.out`:
    58 statements; 57 depend on `propext`, `Classical.choice`, `Quot.sound` and one
@@ -89,16 +89,16 @@ includes the exit code on the last line.
 A build of this folder from an empty `.lake` directory was not run before the folder was
 written. The files are the library's, and every import of a file of the folder is a file of the
 folder or of a pinned dependency (Mathlib, Batteries). The library's own records are the build of
-record. At the commit above the record of the last entry (`timeline/build_set1221dw.verdict.txt`)
-reads: the module of root 1968 built with no error line, and the root file of the commit, 1,968
+record. At the commit above the record of the last entry (`timeline/build_set1222vg.verdict.txt`)
+reads: the module of root 1977 built with no error line, and the root file of the commit, 1,977
 lines, elaborated as a file of imports with no error line.
 
 ## 4. The roots entered after the main file
 
-The library's root file has 1,968 lines at the commit above; the main file is root 1264. The
-704 modules of the roots 1265 to 1968 are in this folder with their imports and their probes.
+The library's root file has 1,977 lines at the commit above; the main file is root 1264. The
+713 modules of the roots 1265 to 1977 are in this folder with their imports and their probes.
 Each probe record `Probes/<Module>/Axioms_<Module>.out` lists the axioms of every statement of
-its module; for the roots 1338 to 1968 (15,091 statements in 631 modules) every statement
+its module; for the roots 1338 to 1977 (15,292 statements in 640 modules) every statement
 depends on `propext`, `Classical.choice` and `Quot.sound` only.
 
 The roots entered on 2026-12-15:
@@ -454,6 +454,77 @@ times the restricted mean square of the shell signal at the radius `2^k`, at the
   number, `c ≥ 1` and `A ≥ 0`, `ordersInUnit` at the inner radius `2^n` in the unit `b (j − n)`
   gives `largeOrders` at every `R` with `2^n ≤ R < 2 · 2^n` (`su2_largeOrders_of_ordersInUnit`,
   root 1965).
+
+The roots entered after those, to 2026-12-22 (1969 to 1977). Each module's header states its
+statements with every hypothesis they take, and the table below lists the modules. For each root,
+`timeline/ROOTS.tsv` gives the commit of the library that entered it and the time of that commit.
+The bullets below cite statements of these roots. In them `w` is a weight of the planes on a
+spatial slice, Wilson's weight is `exp (β χ)`, and the slice `4³` is the slice of the three sides
+`2 * 2`. `halfOf w` is the square root of the product of `w` over the spatial squares;
+`layerOf w V W` is the mean over the time-like links of the product of `w` over the time-like
+squares between the slices `V` and `W`; `kernelOf w V W` is
+`halfOf w V * halfOf w W * layerOf w V W`; `kernelForm w f` is the double integral of
+`f V * kernelOf w V W * f W`; `kernelTrace w` is the integral of `kernelOf w V V`; `halfTotal w`
+is the integral of the square of `halfOf w`. Below `q` stands for `halfTotal w` and `t` for
+`kernelForm w (halfOf w)`. The first rung of SU(2) from a start `x₀` with `0 < x₀ ≤ 241/2000` is
+the conclusion: the coupling `x₁ = carrierTwoLoopStep x₀` has a cold box, and there is a base side
+`M₁ > 0` such that for every `M ≥ M₁` the box of the side `M` at `x₀` reads at most `1/700` and
+`A(x₁; 2M) ≤ A(x₀; M) + 1/700`.
+
+* 1969, the bound of the layer and the trace, on Wilson's weight with no truncation.
+  `LayerBound w ρ` says that every continuous `f` of the slice with the integral of `f * halfOf w`
+  equal to zero has `kernelForm w f` at most `ρ` times the integral of `f * f`;
+  `exactTopTraceBound w ρ` is `ρ (kernelTrace w − t / q) (q / t)²`. For `ρ ≥ 0`, `LayerBound w ρ`
+  and `exactTopTraceBound w ρ < exp (1/90) − 1` on the slice `4³` at Wilson's weight of the
+  coupling `x₁` give the first rung of SU(2) (`su2_first_rung_of_exact_layer_bound`).
+* 1970, three totals of the slice. `kernelSq w` is the double integral of the square of
+  `kernelOf w V W`, and `threeTotals w` is `kernelSq w (q / t)²`. On the slice `4³` at Wilson's
+  weight of the coupling `x₁`, `threeTotals w < exp (1/90)` gives the first rung of SU(2)
+  (`su2_first_rung_of_three_totals`).
+* 1971, the level of the layer at the constant function. `vacLevel w` is the product over the
+  links of the slice of the Haar integral of the weight of the time-like plane of the link, and
+  for a continuous weight the integral of `layerOf w V W` over `W` is `vacLevel w` at every `V`
+  (`integral_layerOf_right`). For a compact Hausdorff second countable group, a continuous unitary
+  representation and `β ≥ 0`, `kernelForm w f ≥ 0` at Wilson's weight for every continuous `f`
+  (`kernelForm_wilsonP_nonneg`); for a continuous positive weight with that property,
+  `vacLevel w q² ≤ t` (`vacLevel_mul_sq_le_kernelForm_half`). On the slice `4³` at Wilson's weight
+  of the coupling `x₁`, `kernelSq w q² − t² < (exp (1/90) − 1) (vacLevel w q²)²` gives the first
+  rung of SU(2) (`su2_first_rung_of_variance`).
+* 1973, the start `1/10`. For the carrier of SU(2),
+  `32956/100000 ≤ carrierTwoLoopStep (1/10) ≤ 32957/100000`
+  (`su2_carrierTwoLoopStep_tenth_bounds`). The first rung from the start `1/10` follows from
+  `threeTotals w < exp (1/90)`, and from the inequality of root 1971, at Wilson's weight for every
+  `β` of that interval (`su2_first_rung_from_tenth_of_three_totals`,
+  `su2_first_rung_from_tenth_of_variance`).
+* 1976, the trial wave projected out. `halfImageSq w` is the integral over `V` of the square of
+  the integral over `W` of `kernelOf w V W * halfOf w W`, and `projectedTotals w` is
+  `kernelSq w (q / t)² − 2 halfImageSq w q / t² + 1`. For `β ≥ 0`, at every truncation of Wilson's
+  weight, the trial bound of root 1967 at the zero mode is `projectedTotals` of the truncated
+  weight (`trialBound_zeroModeVec_eq`). If on the slice `4³`, at Wilson's weight for every `β`
+  with `32956/100000 ≤ β ≤ 32957/100000`,
+  `kernelSq w q² − 2 halfImageSq w q + t² < (exp (1/90) − 1) (vacLevel w q²)²`, then the first
+  rung of SU(2) from the start `1/10` holds (`su2_first_rung_from_tenth_of_centred`).
+* 1972, 1974, the links of the slice. On a slice of even sides the links have a colouring with
+  four colours in which the four links of every square differ
+  (`linkColour_injective_on_plaquette`). `MutuallyFree T` says that no square holds two links of
+  `T`; on such a slice every finite set `S` of links holds a subset `T` of that kind with
+  `|S| ≤ 4 |T|` (`exists_mutuallyFree_subset`). For a compact group, a continuous unitary
+  representation `R` of dimension `d > 0` with the scalar commutant, a continuous real class
+  function `w` with a Haar integral that is not zero, an element `S` and matrices `A`, `B`: the
+  integral of `w (x S)` times an entry of `A R(x) B`, over the integral of `w (x S)`, is
+  `tiltLevel R w` times that entry of `A R(S⁻¹) B`, where `tiltLevel R w` is the integral of `w`
+  times the character of `R` over `d` times the integral of `w` (`tilted_link_mean`).
+* 1975, 1977, the remainder of a local tilt. `tiltedMean μ A V` is the mean of `A` under the law
+  `exp V dμ` over its total, and `tiltCoeff μ A V k` is the Taylor coefficient of the order `k` at
+  zero of the ratio of the integrals of `A exp (z V)` and of `exp (z V)`. For a probability
+  measure `μ`, measurable `A` and `V` with `|A| ≤ a` and `|V| ≤ b`, `2 ≤ R`, `R b ≤ 1/4` and every
+  `K`, `tiltedMean μ A V` and the sum of `tiltCoeff μ A V k` over `k < K` differ by at most
+  `6 a / R ^ K` (`tiltedMean_sub_coeffs_le`); if `tiltedMean μ A W` is within `δ` of
+  `tiltedMean μ A V`, it is within `δ + 6 a / R ^ K` of that sum (`shielded_expansion`). On a box
+  of sides `[lo, hi]` with `lo < hi` in any dimension `D`, for continuous `Q`, `V`, `φ` with
+  `|φ| ≤ a` and `|V| ≤ b` on the box and the same `R` and `K`, `boxProbExpect D lo hi (Q − V) φ`
+  and the sum of `boxCoeff D lo hi Q φ V k` over `k < K` differ by at most `6 a / R ^ K`
+  (`boxProbExpect_sub_coeffs_le`).
 
 | root | module |
 |---|---|
@@ -1161,3 +1232,12 @@ times the restricted mean square of the shell signal at the radius `2^k`, at the
 | 1966 | `FirstRungOfSU2FromTheNormalisedTraceOfTheSliceAtTheTimeTwo4D` |
 | 1967 | `TrialVectorBoundOfTheExcitedTraceOfTheGramSliceAtTheTimeTwo4D` |
 | 1968 | `TopLevelTimesTraceBoundOfTheDeflatedGramSliceAtTheTimeTwo4D` |
+| 1969 | `ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D` |
+| 1970 | `ThreeTotalsOfTheWilsonSliceAtTheTimeTwoCarriedToEveryLargeTruncation4D` |
+| 1971 | `VacuumOfTheWilsonLayerAndTheFirstRungInTheUnitsOfTheLawOfTheSlice4D` |
+| 1972 | `FourColouringOfTheLinksOfTheSliceAndMutuallyFreeLinks4D` |
+| 1973 | `FirstRungOfSU2FromTheStartOneTenthOnAnIntervalOfCouplings4D` |
+| 1974 | `MeanOfATiltedLinkInEveryIrreducibleRepresentation4D` |
+| 1975 | `VolumeFreeRemainderOfALocalTiltByCauchyEstimates4D` |
+| 1976 | `TrialWaveProjectedOutOfTheWilsonSliceAtTheTimeTwoCarriedToEveryLargeTruncation4D` |
+| 1977 | `BoxMeanExpansionWithARemainderFreeOfTheDimension4D` |

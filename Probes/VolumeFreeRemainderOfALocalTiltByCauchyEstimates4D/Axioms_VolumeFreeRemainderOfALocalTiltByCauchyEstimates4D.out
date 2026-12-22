@@ -1,0 +1,73 @@
+'Aperanton.VolumeFreeRemainderOfALocalTiltByCauchyEstimates4D.tiltInt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VolumeFreeRemainderOfALocalTiltByCauchyEstimates4D.tiltRatio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VolumeFreeRemainderOfALocalTiltByCauchyEstimates4D.tiltCoeff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VolumeFreeRemainderOfALocalTiltByCauchyEstimates4D.tiltedMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VolumeFreeRemainderOfALocalTiltByCauchyEstimates4D.measurable_tilt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VolumeFreeRemainderOfALocalTiltByCauchyEstimates4D.norm_tilt_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VolumeFreeRemainderOfALocalTiltByCauchyEstimates4D.integrable_tilt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VolumeFreeRemainderOfALocalTiltByCauchyEstimates4D.hasDerivAt_tiltInt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VolumeFreeRemainderOfALocalTiltByCauchyEstimates4D.differentiable_tiltInt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VolumeFreeRemainderOfALocalTiltByCauchyEstimates4D.norm_cexp_tilt_sub_one_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VolumeFreeRemainderOfALocalTiltByCauchyEstimates4D.norm_tiltDen_sub_one_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VolumeFreeRemainderOfALocalTiltByCauchyEstimates4D.half_le_norm_tiltDen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VolumeFreeRemainderOfALocalTiltByCauchyEstimates4D.norm_tiltNum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VolumeFreeRemainderOfALocalTiltByCauchyEstimates4D.norm_tiltRatio_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VolumeFreeRemainderOfALocalTiltByCauchyEstimates4D.differentiableOn_tiltRatio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VolumeFreeRemainderOfALocalTiltByCauchyEstimates4D.norm_iteratedDeriv_tiltRatio_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VolumeFreeRemainderOfALocalTiltByCauchyEstimates4D.tiltRatio_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VolumeFreeRemainderOfALocalTiltByCauchyEstimates4D.tiltedMean_sub_coeffs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VolumeFreeRemainderOfALocalTiltByCauchyEstimates4D.tiltCoeff_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VolumeFreeRemainderOfALocalTiltByCauchyEstimates4D.tiltCoeff_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VolumeFreeRemainderOfALocalTiltByCauchyEstimates4D.shielded_expansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VolumeFreeRemainderOfALocalTiltByCauchyEstimates4D.shielded_sum_expansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VolumeFreeRemainderOfALocalTiltByCauchyEstimates4D.schur_quadratic_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VolumeFreeRemainderOfALocalTiltByCauchyEstimates4D.kernel_remainder_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,61 @@
+'Aperanton.VacuumOfTheWilsonLayerAndTheFirstRungInTheUnitsOfTheLawOfTheSlice4D.vacLevel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VacuumOfTheWilsonLayerAndTheFirstRungInTheUnitsOfTheLawOfTheSlice4D.PosLayer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VacuumOfTheWilsonLayerAndTheFirstRungInTheUnitsOfTheLawOfTheSlice4D.halfOf_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VacuumOfTheWilsonLayerAndTheFirstRungInTheUnitsOfTheLawOfTheSlice4D.integral_tempW_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VacuumOfTheWilsonLayerAndTheFirstRungInTheUnitsOfTheLawOfTheSlice4D.integral_tempW_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VacuumOfTheWilsonLayerAndTheFirstRungInTheUnitsOfTheLawOfTheSlice4D.integral_layerOf_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VacuumOfTheWilsonLayerAndTheFirstRungInTheUnitsOfTheLawOfTheSlice4D.integral_layerOf_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VacuumOfTheWilsonLayerAndTheFirstRungInTheUnitsOfTheLawOfTheSlice4D.vacLevel_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VacuumOfTheWilsonLayerAndTheFirstRungInTheUnitsOfTheLawOfTheSlice4D.halfTotal_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VacuumOfTheWilsonLayerAndTheFirstRungInTheUnitsOfTheLawOfTheSlice4D.vacLevel_mul_sq_le_layer_form' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VacuumOfTheWilsonLayerAndTheFirstRungInTheUnitsOfTheLawOfTheSlice4D.vacLevel_mul_sq_le_kernelForm_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VacuumOfTheWilsonLayerAndTheFirstRungInTheUnitsOfTheLawOfTheSlice4D.threeTotals_lt_of_variance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VacuumOfTheWilsonLayerAndTheFirstRungInTheUnitsOfTheLawOfTheSlice4D.exactTopTraceBound_lt_of_units' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VacuumOfTheWilsonLayerAndTheFirstRungInTheUnitsOfTheLawOfTheSlice4D.kernelForm_shiftedP_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VacuumOfTheWilsonLayerAndTheFirstRungInTheUnitsOfTheLawOfTheSlice4D.kernelForm_wilsonP_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VacuumOfTheWilsonLayerAndTheFirstRungInTheUnitsOfTheLawOfTheSlice4D.posLayer_wilsonP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VacuumOfTheWilsonLayerAndTheFirstRungInTheUnitsOfTheLawOfTheSlice4D.swapDefect4D_two_le_of_variance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VacuumOfTheWilsonLayerAndTheFirstRungInTheUnitsOfTheLawOfTheSlice4D.swapDefect4D_two_le_of_units' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VacuumOfTheWilsonLayerAndTheFirstRungInTheUnitsOfTheLawOfTheSlice4D.su2_first_rung_of_variance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VacuumOfTheWilsonLayerAndTheFirstRungInTheUnitsOfTheLawOfTheSlice4D.su2_first_rung_of_units' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

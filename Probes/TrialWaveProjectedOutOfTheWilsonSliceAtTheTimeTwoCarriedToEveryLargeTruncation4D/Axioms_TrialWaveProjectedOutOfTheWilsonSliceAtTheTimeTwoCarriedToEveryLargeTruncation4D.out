@@ -1,0 +1,61 @@
+'Aperanton.TrialWaveProjectedOutOfTheWilsonSliceAtTheTimeTwo4D.halfImageSq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TrialWaveProjectedOutOfTheWilsonSliceAtTheTimeTwo4D.projectedTotals' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TrialWaveProjectedOutOfTheWilsonSliceAtTheTimeTwo4D.imageFactor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TrialWaveProjectedOutOfTheWilsonSliceAtTheTimeTwo4D.halfImageSq_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TrialWaveProjectedOutOfTheWilsonSliceAtTheTimeTwo4D.halfTotal_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TrialWaveProjectedOutOfTheWilsonSliceAtTheTimeTwo4D.kernelForm_half_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TrialWaveProjectedOutOfTheWilsonSliceAtTheTimeTwo4D.halfImageSq_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TrialWaveProjectedOutOfTheWilsonSliceAtTheTimeTwo4D.projectedTotals_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TrialWaveProjectedOutOfTheWilsonSliceAtTheTimeTwo4D.projectedTotals_lt_of_centred' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TrialWaveProjectedOutOfTheWilsonSliceAtTheTimeTwo4D.liftWave_image_zeroModeVec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TrialWaveProjectedOutOfTheWilsonSliceAtTheTimeTwo4D.image_form_eq_halfImageSq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TrialWaveProjectedOutOfTheWilsonSliceAtTheTimeTwo4D.trialBound_zeroModeVec_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TrialWaveProjectedOutOfTheWilsonSliceAtTheTimeTwo4D.tendsto_imageFactor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TrialWaveProjectedOutOfTheWilsonSliceAtTheTimeTwo4D.excited_le_of_exact_projected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TrialWaveProjectedOutOfTheWilsonSliceAtTheTimeTwo4D.eventually_excited_le_of_shifted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TrialWaveProjectedOutOfTheWilsonSliceAtTheTimeTwo4D.eventually_excited_le_of_wilson' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TrialWaveProjectedOutOfTheWilsonSliceAtTheTimeTwo4D.swapDefect4D_two_le_of_projected_totals' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TrialWaveProjectedOutOfTheWilsonSliceAtTheTimeTwo4D.su2_first_rung_of_projected_totals' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TrialWaveProjectedOutOfTheWilsonSliceAtTheTimeTwo4D.su2_first_rung_of_centred' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TrialWaveProjectedOutOfTheWilsonSliceAtTheTimeTwo4D.su2_first_rung_from_tenth_of_centred' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

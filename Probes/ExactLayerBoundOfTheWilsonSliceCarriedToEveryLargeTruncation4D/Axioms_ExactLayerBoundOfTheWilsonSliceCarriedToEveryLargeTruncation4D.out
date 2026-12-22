@@ -1,0 +1,238 @@
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.truncGap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.truncGap_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.tendsto_truncGap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.polyP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.shiftedP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.polyP_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.shiftedP_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.continuous_shiftedP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.shiftedP_eq_mul_wilsonP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.Sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.sandwich_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.sandwich_polyP_shiftedP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.sandwich_shiftedP_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.halfOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.layerOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.kernelOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.kernelForm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.kernelTrace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.halfTotal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.exactTopTraceBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.LayerBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.halfFactor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.layerFactor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.kernelFactor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.formFactor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.kernelCeil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.carriedTop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.tempW_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.spatW_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.tempW_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.spatW_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.tempW_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.spatW_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.halfOf_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.halfOf_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.halfOf_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.continuous_halfOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.continuous_layerOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.continuous_kernelOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.continuous_kernelOf_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.continuous_kernelOf_diag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.continuous_kernel_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.layerOf_gauge_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.layerOf_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.layerOf_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.kernelOf_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.kernelOf_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.kernelTrace_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.halfTotal_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.halfTotal_one_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.kernelForm_half_one_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.kernelForm_half_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.kernelForm_le_of_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.kernelForm_le_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.inner_half_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.sum_sq_le_of_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.exactTopTraceBound_le_of_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.layerOf_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.kernelOf_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.kernelForm_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.kernelForm_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.kernelTrace_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.halfTotal_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.layerBound_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.exactTopTraceBound_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.sum_avgSliceFeat_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.sum_sq_avgSliceFeat_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.polyPartition4D_one_eq_kernelTrace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.zeroModeVec_form_eq_halfTotal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.zeroModeVec_image_sq_eq_kernelForm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.layer_bound_of_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.topTraceBound_le_of_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.carriedTop_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.tendsto_carried_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.eventually_layer_bound_of_shifted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.eventually_layer_bound_of_wilson' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.kernelOf_wilsonP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.swapDefect4D_two_le_of_exact_layer_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D.su2_first_rung_of_exact_layer_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

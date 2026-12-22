@@ -1,0 +1,38 @@
+'Aperanton.FourColouringOfTheLinksOfTheSlice4D.plaqLinks3D' depends on axioms: [propext, Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheSlice4D.plaquetteHolonomy3D_eq_plaqLinks3D' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheSlice4D.sitePar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheSlice4D.bump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheSlice4D.sitePar_shiftSite3D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheSlice4D.colourOfParity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheSlice4D.colourOfParity_proper_vec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheSlice4D.colourOfParity_proper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheSlice4D.linkColour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheSlice4D.linkColour_injective_on_plaquette' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheSlice4D.MutuallyFree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheSlice4D.mutuallyFree_colour_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheSlice4D.exists_mutuallyFree_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheSlice4D.exists_mutuallyFree_subset_slice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheSlice4D.plaquetteHolonomy3D_update_of_forall_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheSlice4D.plaquetteHolonomy3D_update_two_of_mutuallyFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

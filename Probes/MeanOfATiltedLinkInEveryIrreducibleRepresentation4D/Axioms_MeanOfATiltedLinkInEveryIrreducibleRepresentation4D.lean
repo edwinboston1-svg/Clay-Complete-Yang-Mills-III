@@ -1,0 +1,15 @@
+import Aperanton.MeanOfATiltedLinkInEveryIrreducibleRepresentation4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.MeanOfATiltedLink4D.repMean
+#print axioms Aperanton.MeanOfATiltedLink4D.mul_repMean_apply
+#print axioms Aperanton.MeanOfATiltedLink4D.sandwich_repMean_apply
+#print axioms Aperanton.MeanOfATiltedLink4D.repMean_trace
+#print axioms Aperanton.MeanOfATiltedLink4D.repMean_comm
+#print axioms Aperanton.MeanOfATiltedLink4D.repMean_eq_smul_one
+#print axioms Aperanton.MeanOfATiltedLink4D.integral_translate_sandwich
+#print axioms Aperanton.MeanOfATiltedLink4D.tiltLevel
+#print axioms Aperanton.MeanOfATiltedLink4D.tilted_link_mean
+#print axioms Aperanton.MeanOfATiltedLink4D.su2SpinRep_isSchurIrreducible
+#print axioms Aperanton.MeanOfATiltedLink4D.su2_tilted_link_mean

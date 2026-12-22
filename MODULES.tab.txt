@@ -1739,6 +1739,15 @@
 1966	cited, not imported by the main module	FirstRungOfSU2FromTheNormalisedTraceOfTheSliceAtTheTimeTwo4D	root 1966
 1967	cited, not imported by the main module	TrialVectorBoundOfTheExcitedTraceOfTheGramSliceAtTheTimeTwo4D	root 1967
 1968	cited, not imported by the main module	TopLevelTimesTraceBoundOfTheDeflatedGramSliceAtTheTimeTwo4D	root 1968
+1969	cited, not imported by the main module	ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D	root 1969
+1970	cited, not imported by the main module	ThreeTotalsOfTheWilsonSliceAtTheTimeTwoCarriedToEveryLargeTruncation4D	root 1970
+1971	cited, not imported by the main module	VacuumOfTheWilsonLayerAndTheFirstRungInTheUnitsOfTheLawOfTheSlice4D	root 1971
+1972	cited, not imported by the main module	FourColouringOfTheLinksOfTheSliceAndMutuallyFreeLinks4D	root 1972
+1973	cited, not imported by the main module	FirstRungOfSU2FromTheStartOneTenthOnAnIntervalOfCouplings4D	root 1973
+1974	cited, not imported by the main module	MeanOfATiltedLinkInEveryIrreducibleRepresentation4D	root 1974
+1975	cited, not imported by the main module	VolumeFreeRemainderOfALocalTiltByCauchyEstimates4D	root 1975
+1976	cited, not imported by the main module	TrialWaveProjectedOutOfTheWilsonSliceAtTheTimeTwoCarriedToEveryLargeTruncation4D	root 1976
+1977	cited, not imported by the main module	BoxMeanExpansionWithARemainderFreeOfTheDimension4D	root 1977
 -	cited, not imported by the main module	AffineNodeDeterminant	
 -	cited, not imported by the main module	AffineNodeEdgeForm	
 -	imported by the main module	BlockedWitnessTransport	

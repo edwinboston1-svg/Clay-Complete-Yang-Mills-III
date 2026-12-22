@@ -1,0 +1,12 @@
+'Aperanton.MeanOfATiltedLink4D.repMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.MeanOfATiltedLink4D.mul_repMean_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.MeanOfATiltedLink4D.sandwich_repMean_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.MeanOfATiltedLink4D.repMean_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.MeanOfATiltedLink4D.repMean_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.MeanOfATiltedLink4D.repMean_eq_smul_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.MeanOfATiltedLink4D.integral_translate_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.MeanOfATiltedLink4D.tiltLevel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.MeanOfATiltedLink4D.tilted_link_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.MeanOfATiltedLink4D.su2SpinRep_isSchurIrreducible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.MeanOfATiltedLink4D.su2_tilted_link_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

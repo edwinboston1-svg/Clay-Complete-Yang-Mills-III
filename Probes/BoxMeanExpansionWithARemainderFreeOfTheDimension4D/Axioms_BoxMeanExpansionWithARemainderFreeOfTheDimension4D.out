@@ -1,0 +1,40 @@
+'Aperanton.BoxMeanExpansionWithARemainderFreeOfTheDimension4D.measurableSet_boxSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxMeanExpansionWithARemainderFreeOfTheDimension4D.corner_mem_boxSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxMeanExpansionWithARemainderFreeOfTheDimension4D.volume_boxSet_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxMeanExpansionWithARemainderFreeOfTheDimension4D.boxLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxMeanExpansionWithARemainderFreeOfTheDimension4D.isProbabilityMeasure_boxLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxMeanExpansionWithARemainderFreeOfTheDimension4D.integral_boxLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxMeanExpansionWithARemainderFreeOfTheDimension4D.tiltedMean_boxLaw_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxMeanExpansionWithARemainderFreeOfTheDimension4D.boxCoeff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxMeanExpansionWithARemainderFreeOfTheDimension4D.abs_indicator_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxMeanExpansionWithARemainderFreeOfTheDimension4D.boxProbExpect_sub_coeffs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxMeanExpansionWithARemainderFreeOfTheDimension4D.boxCoeff_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxMeanExpansionWithARemainderFreeOfTheDimension4D.boxCoeff_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoxMeanExpansionWithARemainderFreeOfTheDimension4D.shielded_box_expansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0
