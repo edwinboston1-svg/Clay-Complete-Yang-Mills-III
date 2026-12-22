@@ -1,0 +1,243 @@
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.pad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.factor_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.pad_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.pointwise_taylor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.center' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.center_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.put' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.put_center' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.put_off' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.put_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.put_twice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.put_ignore' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.put_slice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.put_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.integral_put' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.Window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.Window.up' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.Window.scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.Window.cancel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.Window.integrate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.Window.change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.outside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.average' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.average_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.average_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.average_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.compare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.Middle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.sample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.sample_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.read_put' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.PrivateLinks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.observed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.washed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.observed_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.washed_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.exterior_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.cut_taylor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.charge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.charge_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.fixed_outside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.poly_fixed_outside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.raw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.raw_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.raw_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.raw_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.raw_same' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.raw_project' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.ends' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.circle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.bridge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.raw_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.mix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.mix_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.Window.multiply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.project_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.project_both' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.bridge_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.layer_joint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.predict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.vacuum_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.contraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.contraction_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.contraction_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.window_signed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.Centered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.signed_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.transition_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.centered_prediction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.centered_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.centered_eigenvalue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.Slots' depends on axioms: [propext, Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.tiles' depends on axioms: [propext, Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.in_middle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.tiles_middle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.volume_charge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.price_summable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightTransportsBetweenTwoPrescribedWilsonSlices4D.at_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

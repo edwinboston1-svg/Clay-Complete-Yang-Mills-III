@@ -1,0 +1,46 @@
+'Aperanton.DistantTestsOfAConditionallyResampledWilsonLine4D.Bounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DistantTestsOfAConditionallyResampledWilsonLine4D.renew_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DistantTestsOfAConditionallyResampledWilsonLine4D.renew_bounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DistantTestsOfAConditionallyResampledWilsonLine4D.cost_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DistantTestsOfAConditionallyResampledWilsonLine4D.gap_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DistantTestsOfAConditionallyResampledWilsonLine4D.gap_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DistantTestsOfAConditionallyResampledWilsonLine4D.marginal_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DistantTestsOfAConditionallyResampledWilsonLine4D.gap_marginal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DistantTestsOfAConditionallyResampledWilsonLine4D.side_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DistantTestsOfAConditionallyResampledWilsonLine4D.crossing_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DistantTestsOfAConditionallyResampledWilsonLine4D.cylinder_gap_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DistantTestsOfAConditionallyResampledWilsonLine4D.Reads' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DistantTestsOfAConditionallyResampledWilsonLine4D.distant_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DistantTestsOfAConditionallyResampledWilsonLine4D.separated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DistantTestsOfAConditionallyResampledWilsonLine4D.uniform_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

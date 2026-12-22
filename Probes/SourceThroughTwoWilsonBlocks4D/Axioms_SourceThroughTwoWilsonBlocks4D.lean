@@ -1,0 +1,15 @@
+import Aperanton.SourceThroughTwoWilsonBlocks4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.SourceThroughTwoWilsonBlocks4D.fine_cont
+#print axioms Aperanton.SourceThroughTwoWilsonBlocks4D.middle_cont
+#print axioms Aperanton.SourceThroughTwoWilsonBlocks4D.middle_pos
+#print axioms Aperanton.SourceThroughTwoWilsonBlocks4D.score_cont
+#print axioms Aperanton.SourceThroughTwoWilsonBlocks4D.second_pos
+#print axioms Aperanton.SourceThroughTwoWilsonBlocks4D.middle_mul_score
+#print axioms Aperanton.SourceThroughTwoWilsonBlocks4D.transpose_step
+#print axioms Aperanton.SourceThroughTwoWilsonBlocks4D.test_derivative
+#print axioms Aperanton.SourceThroughTwoWilsonBlocks4D.second_derivative
+#print axioms Aperanton.SourceThroughTwoWilsonBlocks4D.log_second_derivative
+#print axioms Aperanton.SourceThroughTwoWilsonBlocks4D.fibre_derivative

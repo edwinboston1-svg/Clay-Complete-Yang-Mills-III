@@ -1,0 +1,52 @@
+'Aperanton.TheSpeedForcedByTheCappedAreaOfTheWilsonCrossings4D.tangent_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSpeedForcedByTheCappedAreaOfTheWilsonCrossings4D.price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSpeedForcedByTheCappedAreaOfTheWilsonCrossings4D.clock_margin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSpeedForcedByTheCappedAreaOfTheWilsonCrossings4D.wall_of_margin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSpeedForcedByTheCappedAreaOfTheWilsonCrossings4D.offset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSpeedForcedByTheCappedAreaOfTheWilsonCrossings4D.capped_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSpeedForcedByTheCappedAreaOfTheWilsonCrossings4D.first_margin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSpeedForcedByTheCappedAreaOfTheWilsonCrossings4D.compare_sides' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSpeedForcedByTheCappedAreaOfTheWilsonCrossings4D.excess_at_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSpeedForcedByTheCappedAreaOfTheWilsonCrossings4D.last_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSpeedForcedByTheCappedAreaOfTheWilsonCrossings4D.excess_of_last_cold_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSpeedForcedByTheCappedAreaOfTheWilsonCrossings4D.wall_and_no_cap_of_last_cold_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSpeedForcedByTheCappedAreaOfTheWilsonCrossings4D.capped_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSpeedForcedByTheCappedAreaOfTheWilsonCrossings4D.finite_volume_alternative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSpeedForcedByTheCappedAreaOfTheWilsonCrossings4D.actual_alternative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSpeedForcedByTheCappedAreaOfTheWilsonCrossings4D.uniform_decay_of_cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSpeedForcedByTheCappedAreaOfTheWilsonCrossings4D.all_chains_of_cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

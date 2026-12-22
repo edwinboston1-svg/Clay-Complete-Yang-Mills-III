@@ -1,0 +1,197 @@
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.unit_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.univ_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.univ_project' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.shell_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.shell_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.shell_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.raw_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.raw_anti' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.raw_full' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.successive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.shell_patch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.shell_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.shell_collar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.shell_footprint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.shell_reads' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.patch_contains' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.full_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.raw_excision' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.prob_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.gains_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.gains_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.log_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.gains_room' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.width_room' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.reach_room' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.count_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.inner_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.inner_fits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.collar_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.count_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.count_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.full_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.slope_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.index_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.box_side' depends on axioms: [propext]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.box_volume' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.total_volume' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.seats_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.seats_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.cap_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.witness_room' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.sparse_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.half_even' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.half_volume' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.half_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.linear_cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.factor_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.coupling_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.factor_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.amount_anti' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.amount_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.charge_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.loss_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.relative_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.step_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.dyadic_head' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.geometric_share' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.exponential_share' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.sum_share' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.horizon_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.uniform_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.terminal_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.late_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRetainedContributionToTheWilsonShellGains4D.sums_or_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

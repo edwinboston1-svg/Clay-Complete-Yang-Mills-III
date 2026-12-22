@@ -1,0 +1,11 @@
+import Aperanton.TheIntegerMarginInTheSparseWilsonAnnulusCap4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.TheIntegerMarginInTheSparseWilsonAnnulusCap4D.entropy_pos
+#print axioms Aperanton.TheIntegerMarginInTheSparseWilsonAnnulusCap4D.strict_cost
+#print axioms Aperanton.TheIntegerMarginInTheSparseWilsonAnnulusCap4D.margin
+#print axioms Aperanton.TheIntegerMarginInTheSparseWilsonAnnulusCap4D.logarithmic_room
+#print axioms Aperanton.TheIntegerMarginInTheSparseWilsonAnnulusCap4D.volume_room
+#print axioms Aperanton.TheIntegerMarginInTheSparseWilsonAnnulusCap4D.exponential
+#print axioms Aperanton.TheIntegerMarginInTheSparseWilsonAnnulusCap4D.all_radii

@@ -1,0 +1,193 @@
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.target' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.target_gt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.allowed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.nextCoupling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.next_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.next_strict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.adaptiveOrbit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.orbit_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.orbit_strict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.orbit_gain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.delay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.delay_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.error_eq_delay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.orbit_cold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.response' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.response_eq_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.response_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.response_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.response_double' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.rejection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.rejection_all_earlier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.permanent_hot_of_finite_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.rejection_response' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.work' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.work_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.excess' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.area' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.excess_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.area_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.work_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.W' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.potential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.signedSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.baseCorrection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.D_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.W_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.W_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.W_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.delay_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.adaptive_trajectory' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.wall1_of_delay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.wall1_of_signedSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.speed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.logWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.clock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.orbit_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.target_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.clock_full_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.clock_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.D_clock_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.W_le_D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.W_clock_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.summable_iff_cofinal_W' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.lag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.lowerClock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.lowerClock_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.lag_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.summable_iff_cofinal_lag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.wall1_of_cofinal_lag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.orbit_linear_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.W_endpoint_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D.wall1_of_cofinal_endpoints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

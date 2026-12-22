@@ -1,0 +1,55 @@
+'Aperanton.TheUnnormalizedWilsonSlopeAfterCancellationOfTheFullPrincipalTrace4D.loss_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheUnnormalizedWilsonSlopeAfterCancellationOfTheFullPrincipalTrace4D.reverse_potential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheUnnormalizedWilsonSlopeAfterCancellationOfTheFullPrincipalTrace4D.lap_symmetric' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheUnnormalizedWilsonSlopeAfterCancellationOfTheFullPrincipalTrace4D.test_lap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheUnnormalizedWilsonSlopeAfterCancellationOfTheFullPrincipalTrace4D.test_rhs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheUnnormalizedWilsonSlopeAfterCancellationOfTheFullPrincipalTrace4D.one_plane' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheUnnormalizedWilsonSlopeAfterCancellationOfTheFullPrincipalTrace4D.action_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheUnnormalizedWilsonSlopeAfterCancellationOfTheFullPrincipalTrace4D.higher_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheUnnormalizedWilsonSlopeAfterCancellationOfTheFullPrincipalTrace4D.residue_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheUnnormalizedWilsonSlopeAfterCancellationOfTheFullPrincipalTrace4D.residue_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheUnnormalizedWilsonSlopeAfterCancellationOfTheFullPrincipalTrace4D.residue_saving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheUnnormalizedWilsonSlopeAfterCancellationOfTheFullPrincipalTrace4D.mean_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheUnnormalizedWilsonSlopeAfterCancellationOfTheFullPrincipalTrace4D.mean_action' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheUnnormalizedWilsonSlopeAfterCancellationOfTheFullPrincipalTrace4D.signed_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheUnnormalizedWilsonSlopeAfterCancellationOfTheFullPrincipalTrace4D.signed_residue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheUnnormalizedWilsonSlopeAfterCancellationOfTheFullPrincipalTrace4D.signed_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheUnnormalizedWilsonSlopeAfterCancellationOfTheFullPrincipalTrace4D.signed_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheUnnormalizedWilsonSlopeAfterCancellationOfTheFullPrincipalTrace4D.signed_summable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

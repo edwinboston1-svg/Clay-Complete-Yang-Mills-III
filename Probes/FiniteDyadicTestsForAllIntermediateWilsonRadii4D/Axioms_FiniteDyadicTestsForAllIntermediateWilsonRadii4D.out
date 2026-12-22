@@ -1,0 +1,16 @@
+'Aperanton.FiniteDyadicTestsForAllIntermediateWilsonRadii4D.inner_radius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteDyadicTestsForAllIntermediateWilsonRadii4D.marked_power_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteDyadicTestsForAllIntermediateWilsonRadii4D.marked_power_ceiling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteDyadicTestsForAllIntermediateWilsonRadii4D.all_orders_of_inner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteDyadicTestsForAllIntermediateWilsonRadii4D.dyadic_radii_suffice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

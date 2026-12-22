@@ -1,0 +1,154 @@
+'Aperanton.OptimalTrialDurationsAndTheSignedSeamSumOnWilsonCrossings4D.best' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimalTrialDurationsAndTheSignedSeamSumOnWilsonCrossings4D.best_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimalTrialDurationsAndTheSignedSeamSumOnWilsonCrossings4D.quadratic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimalTrialDurationsAndTheSignedSeamSumOnWilsonCrossings4D.complete_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimalTrialDurationsAndTheSignedSeamSumOnWilsonCrossings4D.best_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimalTrialDurationsAndTheSignedSeamSumOnWilsonCrossings4D.trial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimalTrialDurationsAndTheSignedSeamSumOnWilsonCrossings4D.trial_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimalTrialDurationsAndTheSignedSeamSumOnWilsonCrossings4D.elapsed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimalTrialDurationsAndTheSignedSeamSumOnWilsonCrossings4D.elapsed_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimalTrialDurationsAndTheSignedSeamSumOnWilsonCrossings4D.incurred' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimalTrialDurationsAndTheSignedSeamSumOnWilsonCrossings4D.loss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimalTrialDurationsAndTheSignedSeamSumOnWilsonCrossings4D.error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimalTrialDurationsAndTheSignedSeamSumOnWilsonCrossings4D.error_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimalTrialDurationsAndTheSignedSeamSumOnWilsonCrossings4D.error_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimalTrialDurationsAndTheSignedSeamSumOnWilsonCrossings4D.compare_quadratic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimalTrialDurationsAndTheSignedSeamSumOnWilsonCrossings4D.comparison_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimalTrialDurationsAndTheSignedSeamSumOnWilsonCrossings4D.comparison_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimalTrialDurationsAndTheSignedSeamSumOnWilsonCrossings4D.threshold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimalTrialDurationsAndTheSignedSeamSumOnWilsonCrossings4D.horizon' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimalTrialDurationsAndTheSignedSeamSumOnWilsonCrossings4D.horizon_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimalTrialDurationsAndTheSignedSeamSumOnWilsonCrossings4D.demand' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimalTrialDurationsAndTheSignedSeamSumOnWilsonCrossings4D.cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimalTrialDurationsAndTheSignedSeamSumOnWilsonCrossings4D.cost_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimalTrialDurationsAndTheSignedSeamSumOnWilsonCrossings4D.cost_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimalTrialDurationsAndTheSignedSeamSumOnWilsonCrossings4D.force_required' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimalTrialDurationsAndTheSignedSeamSumOnWilsonCrossings4D.late_tangent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimalTrialDurationsAndTheSignedSeamSumOnWilsonCrossings4D.early_tangent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimalTrialDurationsAndTheSignedSeamSumOnWilsonCrossings4D.early_peak' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimalTrialDurationsAndTheSignedSeamSumOnWilsonCrossings4D.fraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimalTrialDurationsAndTheSignedSeamSumOnWilsonCrossings4D.signedCharge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimalTrialDurationsAndTheSignedSeamSumOnWilsonCrossings4D.allowance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimalTrialDurationsAndTheSignedSeamSumOnWilsonCrossings4D.totalAllowance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimalTrialDurationsAndTheSignedSeamSumOnWilsonCrossings4D.late_quadratic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimalTrialDurationsAndTheSignedSeamSumOnWilsonCrossings4D.paid_trial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimalTrialDurationsAndTheSignedSeamSumOnWilsonCrossings4D.step_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimalTrialDurationsAndTheSignedSeamSumOnWilsonCrossings4D.total_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimalTrialDurationsAndTheSignedSeamSumOnWilsonCrossings4D.signed_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimalTrialDurationsAndTheSignedSeamSumOnWilsonCrossings4D.fraction_required' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimalTrialDurationsAndTheSignedSeamSumOnWilsonCrossings4D.marked' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimalTrialDurationsAndTheSignedSeamSumOnWilsonCrossings4D.marked_peak' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimalTrialDurationsAndTheSignedSeamSumOnWilsonCrossings4D.marked_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimalTrialDurationsAndTheSignedSeamSumOnWilsonCrossings4D.interval_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimalTrialDurationsAndTheSignedSeamSumOnWilsonCrossings4D.clock_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimalTrialDurationsAndTheSignedSeamSumOnWilsonCrossings4D.wall_of_charges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimalTrialDurationsAndTheSignedSeamSumOnWilsonCrossings4D.concentration_required' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimalTrialDurationsAndTheSignedSeamSumOnWilsonCrossings4D.interval_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimalTrialDurationsAndTheSignedSeamSumOnWilsonCrossings4D.interval_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimalTrialDurationsAndTheSignedSeamSumOnWilsonCrossings4D.interval_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimalTrialDurationsAndTheSignedSeamSumOnWilsonCrossings4D.intervals_required' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimalTrialDurationsAndTheSignedSeamSumOnWilsonCrossings4D.many_required' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OptimalTrialDurationsAndTheSignedSeamSumOnWilsonCrossings4D.actual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

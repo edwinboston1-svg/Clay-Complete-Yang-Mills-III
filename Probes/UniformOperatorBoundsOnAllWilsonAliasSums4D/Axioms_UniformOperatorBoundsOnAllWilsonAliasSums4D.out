@@ -1,0 +1,16 @@
+'Aperanton.UniformOperatorBoundsOnAllWilsonAliasSums4D.length_of_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformOperatorBoundsOnAllWilsonAliasSums4D.alias_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformOperatorBoundsOnAllWilsonAliasSums4D.norm_alias_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformOperatorBoundsOnAllWilsonAliasSums4D.alias_coefficient_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformOperatorBoundsOnAllWilsonAliasSums4D.alias_pair_contraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

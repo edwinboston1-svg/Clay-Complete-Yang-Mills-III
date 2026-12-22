@@ -1,0 +1,61 @@
+'Aperanton.LinearDegreeControlOfTheSignedWilsonComparisonOnTheTwoLoopIntervals4D.band_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinearDegreeControlOfTheSignedWilsonComparisonOnTheTwoLoopIntervals4D.wPoly_chernoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinearDegreeControlOfTheSignedWilsonComparisonOnTheTwoLoopIntervals4D.localError' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinearDegreeControlOfTheSignedWilsonComparisonOnTheTwoLoopIntervals4D.local_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinearDegreeControlOfTheSignedWilsonComparisonOnTheTwoLoopIntervals4D.log_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinearDegreeControlOfTheSignedWilsonComparisonOnTheTwoLoopIntervals4D.axis_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinearDegreeControlOfTheSignedWilsonComparisonOnTheTwoLoopIntervals4D.signed_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinearDegreeControlOfTheSignedWilsonComparisonOnTheTwoLoopIntervals4D.matrixError' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinearDegreeControlOfTheSignedWilsonComparisonOnTheTwoLoopIntervals4D.matrixError_summable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinearDegreeControlOfTheSignedWilsonComparisonOnTheTwoLoopIntervals4D.readout' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinearDegreeControlOfTheSignedWilsonComparisonOnTheTwoLoopIntervals4D.wilson_matrix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinearDegreeControlOfTheSignedWilsonComparisonOnTheTwoLoopIntervals4D.retained_matrix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinearDegreeControlOfTheSignedWilsonComparisonOnTheTwoLoopIntervals4D.first_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinearDegreeControlOfTheSignedWilsonComparisonOnTheTwoLoopIntervals4D.trace_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinearDegreeControlOfTheSignedWilsonComparisonOnTheTwoLoopIntervals4D.lowTrace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinearDegreeControlOfTheSignedWilsonComparisonOnTheTwoLoopIntervals4D.trace_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinearDegreeControlOfTheSignedWilsonComparisonOnTheTwoLoopIntervals4D.retained_low' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinearDegreeControlOfTheSignedWilsonComparisonOnTheTwoLoopIntervals4D.retained_of_low' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinearDegreeControlOfTheSignedWilsonComparisonOnTheTwoLoopIntervals4D.wall1_of_low' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinearDegreeControlOfTheSignedWilsonComparisonOnTheTwoLoopIntervals4D.fixedBoxes_iff_low' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,15 @@
+'Aperanton.FourierSymbolOfTheCentredWilsonCellFromItsExactRows4D.cell_coordinate' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.FourierSymbolOfTheCentredWilsonCellFromItsExactRows4D.box_phase_block' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourierSymbolOfTheCentredWilsonCellFromItsExactRows4D.box_phase_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourierSymbolOfTheCentredWilsonCellFromItsExactRows4D.complex_cell_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourierSymbolOfTheCentredWilsonCellFromItsExactRows4D.box_symbol' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

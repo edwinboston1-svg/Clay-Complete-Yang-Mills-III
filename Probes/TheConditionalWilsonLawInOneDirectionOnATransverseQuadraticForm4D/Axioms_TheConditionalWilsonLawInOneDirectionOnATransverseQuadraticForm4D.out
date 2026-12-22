@@ -1,0 +1,133 @@
+'Aperanton.TheConditionalWilsonLawInOneDirectionOnATransverseQuadraticForm4D.metric_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalWilsonLawInOneDirectionOnATransverseQuadraticForm4D.as_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalWilsonLawInOneDirectionOnATransverseQuadraticForm4D.flip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalWilsonLawInOneDirectionOnATransverseQuadraticForm4D.diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalWilsonLawInOneDirectionOnATransverseQuadraticForm4D.as_loss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalWilsonLawInOneDirectionOnATransverseQuadraticForm4D.off_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalWilsonLawInOneDirectionOnATransverseQuadraticForm4D.difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalWilsonLawInOneDirectionOnATransverseQuadraticForm4D.pasted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalWilsonLawInOneDirectionOnATransverseQuadraticForm4D.paste_same' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalWilsonLawInOneDirectionOnATransverseQuadraticForm4D.paste_twice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalWilsonLawInOneDirectionOnATransverseQuadraticForm4D.paste_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalWilsonLawInOneDirectionOnATransverseQuadraticForm4D.paste_axis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalWilsonLawInOneDirectionOnATransverseQuadraticForm4D.quadratic_off' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalWilsonLawInOneDirectionOnATransverseQuadraticForm4D.action_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalWilsonLawInOneDirectionOnATransverseQuadraticForm4D.paste_action' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalWilsonLawInOneDirectionOnATransverseQuadraticForm4D.split_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalWilsonLawInOneDirectionOnATransverseQuadraticForm4D.quat_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalWilsonLawInOneDirectionOnATransverseQuadraticForm4D.u_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalWilsonLawInOneDirectionOnATransverseQuadraticForm4D.quadratic_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalWilsonLawInOneDirectionOnATransverseQuadraticForm4D.weight_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalWilsonLawInOneDirectionOnATransverseQuadraticForm4D.paste_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalWilsonLawInOneDirectionOnATransverseQuadraticForm4D.integrate_paste' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalWilsonLawInOneDirectionOnATransverseQuadraticForm4D.weight_cont_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalWilsonLawInOneDirectionOnATransverseQuadraticForm4D.normalizer_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalWilsonLawInOneDirectionOnATransverseQuadraticForm4D.normalizer_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalWilsonLawInOneDirectionOnATransverseQuadraticForm4D.inside_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalWilsonLawInOneDirectionOnATransverseQuadraticForm4D.conditional_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalWilsonLawInOneDirectionOnATransverseQuadraticForm4D.weight_paste' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalWilsonLawInOneDirectionOnATransverseQuadraticForm4D.conditional_paste' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalWilsonLawInOneDirectionOnATransverseQuadraticForm4D.inside_conditional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalWilsonLawInOneDirectionOnATransverseQuadraticForm4D.split_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalWilsonLawInOneDirectionOnATransverseQuadraticForm4D.wilson_conditional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalWilsonLawInOneDirectionOnATransverseQuadraticForm4D.partition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalWilsonLawInOneDirectionOnATransverseQuadraticForm4D.conditional_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalWilsonLawInOneDirectionOnATransverseQuadraticForm4D.conditional_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalWilsonLawInOneDirectionOnATransverseQuadraticForm4D.outside_off' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalWilsonLawInOneDirectionOnATransverseQuadraticForm4D.outside_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalWilsonLawInOneDirectionOnATransverseQuadraticForm4D.outside_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalWilsonLawInOneDirectionOnATransverseQuadraticForm4D.outside_expect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalWilsonLawInOneDirectionOnATransverseQuadraticForm4D.good_extension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalWilsonLawInOneDirectionOnATransverseQuadraticForm4D.conditional_gap_all' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalWilsonLawInOneDirectionOnATransverseQuadraticForm4D.conditional_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalWilsonLawInOneDirectionOnATransverseQuadraticForm4D.all_integrated_links' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalWilsonLawInOneDirectionOnATransverseQuadraticForm4D.normalizer_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

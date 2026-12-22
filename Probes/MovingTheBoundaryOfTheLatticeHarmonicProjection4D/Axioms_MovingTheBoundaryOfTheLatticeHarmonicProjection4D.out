@@ -1,0 +1,25 @@
+'Aperanton.MovingTheBoundaryOfTheLatticeHarmonicProjection4D.minimum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MovingTheBoundaryOfTheLatticeHarmonicProjection4D.projected_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MovingTheBoundaryOfTheLatticeHarmonicProjection4D.difference_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MovingTheBoundaryOfTheLatticeHarmonicProjection4D.remove_layer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MovingTheBoundaryOfTheLatticeHarmonicProjection4D.remove_layers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MovingTheBoundaryOfTheLatticeHarmonicProjection4D.move_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MovingTheBoundaryOfTheLatticeHarmonicProjection4D.nearby' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MovingTheBoundaryOfTheLatticeHarmonicProjection4D.compare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

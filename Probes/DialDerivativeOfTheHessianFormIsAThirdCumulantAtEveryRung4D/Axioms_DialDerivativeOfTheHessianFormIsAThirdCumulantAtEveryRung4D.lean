@@ -1,0 +1,12 @@
+import Aperanton.DialDerivativeOfTheHessianFormIsAThirdCumulantAtEveryRung4D
+
+set_option autoImplicit false
+
+open Aperanton.DialDerivativeOfTheHessianFormIsAThirdCumulantAtEveryRung4D
+
+#print axioms hasDerivAt_softFibreMean_sinDial
+#print axioms dialCumulantForm_eq
+#print axioms hasDerivAt_covForm_sinDial
+#print axioms hasDerivAt_hessFormW_sinDial
+#print axioms hasDerivAt_hessFormW_dial
+#print axioms hasDerivAt_hessFormW_dial_iterStapledBoltzmann4D

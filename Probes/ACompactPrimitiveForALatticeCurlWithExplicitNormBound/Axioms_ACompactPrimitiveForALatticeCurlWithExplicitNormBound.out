@@ -1,0 +1,58 @@
+'Aperanton.ACompactPrimitiveForALatticeCurlWithExplicitNormBound.from_span' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACompactPrimitiveForALatticeCurlWithExplicitNormBound.replace_curl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACompactPrimitiveForALatticeCurlWithExplicitNormBound.along_low' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACompactPrimitiveForALatticeCurlWithExplicitNormBound.along_diff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACompactPrimitiveForALatticeCurlWithExplicitNormBound.fixed_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACompactPrimitiveForALatticeCurlWithExplicitNormBound.fixed_low' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACompactPrimitiveForALatticeCurlWithExplicitNormBound.fixed_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACompactPrimitiveForALatticeCurlWithExplicitNormBound.fixed_aux' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACompactPrimitiveForALatticeCurlWithExplicitNormBound.fixed_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACompactPrimitiveForALatticeCurlWithExplicitNormBound.along_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACompactPrimitiveForALatticeCurlWithExplicitNormBound.local_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACompactPrimitiveForALatticeCurlWithExplicitNormBound.trim_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACompactPrimitiveForALatticeCurlWithExplicitNormBound.local_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACompactPrimitiveForALatticeCurlWithExplicitNormBound.compact_primitive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACompactPrimitiveForALatticeCurlWithExplicitNormBound.curl_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACompactPrimitiveForALatticeCurlWithExplicitNormBound.impulse_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACompactPrimitiveForALatticeCurlWithExplicitNormBound.val_curl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACompactPrimitiveForALatticeCurlWithExplicitNormBound.curl_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACompactPrimitiveForALatticeCurlWithExplicitNormBound.bounded_combination' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

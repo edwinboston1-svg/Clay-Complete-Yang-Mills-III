@@ -1,0 +1,8 @@
+import Aperanton.SmoothingAndConservationOfIntegrableWilsonSources4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.SmoothingAndConservationOfIntegrableWilsonSources4D.smooth_step
+#print axioms Aperanton.SmoothingAndConservationOfIntegrableWilsonSources4D.step_mass_of_integrable
+#print axioms Aperanton.SmoothingAndConservationOfIntegrableWilsonSources4D.two_mass_of_integrable
+#print axioms Aperanton.SmoothingAndConservationOfIntegrableWilsonSources4D.ladder_mass_of_integrable

@@ -1,0 +1,53 @@
+'Aperanton.InformationOfSeparatedPatchesAgainstTheOppositeWilsonCut4D.block_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InformationOfSeparatedPatchesAgainstTheOppositeWilsonCut4D.opposite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InformationOfSeparatedPatchesAgainstTheOppositeWilsonCut4D.observed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InformationOfSeparatedPatchesAgainstTheOppositeWilsonCut4D.knows_links' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InformationOfSeparatedPatchesAgainstTheOppositeWilsonCut4D.observe_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InformationOfSeparatedPatchesAgainstTheOppositeWilsonCut4D.time_distance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InformationOfSeparatedPatchesAgainstTheOppositeWilsonCut4D.distant_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InformationOfSeparatedPatchesAgainstTheOppositeWilsonCut4D.patch_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InformationOfSeparatedPatchesAgainstTheOppositeWilsonCut4D.cell' depends on axioms: [propext, Quot.sound]
+'Aperanton.InformationOfSeparatedPatchesAgainstTheOppositeWilsonCut4D.close' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InformationOfSeparatedPatchesAgainstTheOppositeWilsonCut4D.apart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InformationOfSeparatedPatchesAgainstTheOppositeWilsonCut4D.spaced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InformationOfSeparatedPatchesAgainstTheOppositeWilsonCut4D.one_patch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InformationOfSeparatedPatchesAgainstTheOppositeWilsonCut4D.many_patches' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InformationOfSeparatedPatchesAgainstTheOppositeWilsonCut4D.margin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InformationOfSeparatedPatchesAgainstTheOppositeWilsonCut4D.count_patches' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InformationOfSeparatedPatchesAgainstTheOppositeWilsonCut4D.decay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InformationOfSeparatedPatchesAgainstTheOppositeWilsonCut4D.all_spaced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

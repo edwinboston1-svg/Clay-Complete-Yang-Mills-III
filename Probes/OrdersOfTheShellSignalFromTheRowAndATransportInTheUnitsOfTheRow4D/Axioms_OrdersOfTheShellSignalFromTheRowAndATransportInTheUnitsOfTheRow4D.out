@@ -1,0 +1,34 @@
+'Aperanton.OrdersOfTheShellSignalFromTheRowAndATransportInTheUnitsOfTheRow4D.signal_orders_of_absolute_transport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrdersOfTheShellSignalFromTheRowAndATransportInTheUnitsOfTheRow4D.absoluteOrderTransport_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrdersOfTheShellSignalFromTheRowAndATransportInTheUnitsOfTheRow4D.absolute_of_weighted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrdersOfTheShellSignalFromTheRowAndATransportInTheUnitsOfTheRow4D.signal_orders_of_weighted_transport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrdersOfTheShellSignalFromTheRowAndATransportInTheUnitsOfTheRow4D.innerOrders_of_absolute_transport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrdersOfTheShellSignalFromTheRowAndATransportInTheUnitsOfTheRow4D.dyadicBound_of_absolute_transport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrdersOfTheShellSignalFromTheRowAndATransportInTheUnitsOfTheRow4D.rowUnit_two_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrdersOfTheShellSignalFromTheRowAndATransportInTheUnitsOfTheRow4D.weightedSecondOrders_of_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrdersOfTheShellSignalFromTheRowAndATransportInTheUnitsOfTheRow4D.unweighted_constant_ge_of_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrdersOfTheShellSignalFromTheRowAndATransportInTheUnitsOfTheRow4D.su2_largeOrders_of_row_and_transport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrdersOfTheShellSignalFromTheRowAndATransportInTheUnitsOfTheRow4D.su2_spanning_estimate_of_row_and_transport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,67 @@
+'Aperanton.ReplicaSecondMomentAtDoublingAndTheTwoLoopWilsonIncrement4D.envelope_at_cold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaSecondMomentAtDoublingAndTheTwoLoopWilsonIncrement4D.envelope_on_cold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaSecondMomentAtDoublingAndTheTwoLoopWilsonIncrement4D.replicaSecondMoment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaSecondMomentAtDoublingAndTheTwoLoopWilsonIncrement4D.replicaSecondMoment_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaSecondMomentAtDoublingAndTheTwoLoopWilsonIncrement4D.wilson_double_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaSecondMomentAtDoublingAndTheTwoLoopWilsonIncrement4D.wilson_double_cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaSecondMomentAtDoublingAndTheTwoLoopWilsonIncrement4D.replicaSecondMoment_double' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaSecondMomentAtDoublingAndTheTwoLoopWilsonIncrement4D.cold_next_of_cgf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaSecondMomentAtDoublingAndTheTwoLoopWilsonIncrement4D.rungGain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaSecondMomentAtDoublingAndTheTwoLoopWilsonIncrement4D.rungGain_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaSecondMomentAtDoublingAndTheTwoLoopWilsonIncrement4D.cold_next_of_rungGain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaSecondMomentAtDoublingAndTheTwoLoopWilsonIncrement4D.replica_all_of_rungGain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaSecondMomentAtDoublingAndTheTwoLoopWilsonIncrement4D.rungGain_double_of_cold_next' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaSecondMomentAtDoublingAndTheTwoLoopWilsonIncrement4D.wall1_iff_replica_second_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaSecondMomentAtDoublingAndTheTwoLoopWilsonIncrement4D.su2F' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaSecondMomentAtDoublingAndTheTwoLoopWilsonIncrement4D.su2_replica_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaSecondMomentAtDoublingAndTheTwoLoopWilsonIncrement4D.su2_exact_first_exit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaSecondMomentAtDoublingAndTheTwoLoopWilsonIncrement4D.su2StepError' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaSecondMomentAtDoublingAndTheTwoLoopWilsonIncrement4D.finiteWilsonPath' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaSecondMomentAtDoublingAndTheTwoLoopWilsonIncrement4D.finiteWilsonPath_of_wall1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaSecondMomentAtDoublingAndTheTwoLoopWilsonIncrement4D.replica_path_of_finiteWilsonPath' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaSecondMomentAtDoublingAndTheTwoLoopWilsonIncrement4D.su2_wall1_iff_finiteWilsonPaths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

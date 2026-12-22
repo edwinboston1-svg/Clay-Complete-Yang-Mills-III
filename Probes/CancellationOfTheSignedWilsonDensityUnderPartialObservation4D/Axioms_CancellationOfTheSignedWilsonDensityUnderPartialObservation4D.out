@@ -1,0 +1,46 @@
+'Aperanton.CancellationOfTheSignedWilsonDensityUnderPartialObservation4D.signal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheSignedWilsonDensityUnderPartialObservation4D.hidden' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheSignedWilsonDensityUnderPartialObservation4D.hidden_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheSignedWilsonDensityUnderPartialObservation4D.signal_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheSignedWilsonDensityUnderPartialObservation4D.project_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheSignedWilsonDensityUnderPartialObservation4D.project_signal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheSignedWilsonDensityUnderPartialObservation4D.exact_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheSignedWilsonDensityUnderPartialObservation4D.testLoss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheSignedWilsonDensityUnderPartialObservation4D.test_loss_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheSignedWilsonDensityUnderPartialObservation4D.test_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheSignedWilsonDensityUnderPartialObservation4D.test_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheSignedWilsonDensityUnderPartialObservation4D.visible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheSignedWilsonDensityUnderPartialObservation4D.visible_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheSignedWilsonDensityUnderPartialObservation4D.visible_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheSignedWilsonDensityUnderPartialObservation4D.two_terms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

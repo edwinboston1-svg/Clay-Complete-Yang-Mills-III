@@ -1,0 +1,18 @@
+import Aperanton.CentreFluxEaterRate4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.CentreFluxEaterRate4D.rho_twisted_hol_le
+#print axioms Aperanton.CentreFluxEaterRate4D.continuous_linkWeight
+#print axioms Aperanton.CentreFluxEaterRate4D.linkWeight_eq
+#print axioms Aperanton.CentreFluxEaterRate4D.integral_linkWeight
+#print axioms Aperanton.CentreFluxEaterRate4D.sum_charPlaq_eq
+#print axioms Aperanton.CentreFluxEaterRate4D.weight_le_aux
+#print axioms Aperanton.CentreFluxEaterRate4D.twBoltzmann_lower
+#print axioms Aperanton.CentreFluxEaterRate4D.twPartition_lower
+#print axioms Aperanton.CentreFluxEaterRate4D.twPartition_upper
+#print axioms Aperanton.CentreFluxEaterRate4D.coupling_nonneg
+#print axioms Aperanton.CentreFluxEaterRate4D.vortex_le_pow
+#print axioms Aperanton.CentreFluxEaterRate4D.su2_vortex_le_pow
+#print axioms Aperanton.CentreFluxEaterRate4D.su2_swapDefect4D_le_log
+#print axioms Aperanton.CentreFluxEaterRate4D.z2_vortex_ge_exp

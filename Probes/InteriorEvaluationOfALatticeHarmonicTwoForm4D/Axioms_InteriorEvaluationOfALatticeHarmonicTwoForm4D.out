@@ -1,0 +1,43 @@
+'Aperanton.InteriorEvaluationOfALatticeHarmonicTwoForm4D.ramp_inner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteriorEvaluationOfALatticeHarmonicTwoForm4D.test_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteriorEvaluationOfALatticeHarmonicTwoForm4D.ramp_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteriorEvaluationOfALatticeHarmonicTwoForm4D.test_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteriorEvaluationOfALatticeHarmonicTwoForm4D.test_inner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteriorEvaluationOfALatticeHarmonicTwoForm4D.trial_inner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteriorEvaluationOfALatticeHarmonicTwoForm4D.trial_harmonic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteriorEvaluationOfALatticeHarmonicTwoForm4D.trial_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteriorEvaluationOfALatticeHarmonicTwoForm4D.trial_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteriorEvaluationOfALatticeHarmonicTwoForm4D.diagonal_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteriorEvaluationOfALatticeHarmonicTwoForm4D.finite_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteriorEvaluationOfALatticeHarmonicTwoForm4D.local_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteriorEvaluationOfALatticeHarmonicTwoForm4D.diagonal_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteriorEvaluationOfALatticeHarmonicTwoForm4D.kernel_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

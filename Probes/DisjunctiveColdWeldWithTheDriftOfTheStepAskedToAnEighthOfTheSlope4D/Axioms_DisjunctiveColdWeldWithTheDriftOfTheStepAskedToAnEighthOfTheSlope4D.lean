@@ -1,0 +1,5 @@
+import Aperanton.DisjunctiveColdWeldWithTheDriftOfTheStepAskedToAnEighthOfTheSlope4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.DisjunctiveColdWeldEighthSlope.disjunctive_unboundedCold_weld_of_eighthSlopeDrift

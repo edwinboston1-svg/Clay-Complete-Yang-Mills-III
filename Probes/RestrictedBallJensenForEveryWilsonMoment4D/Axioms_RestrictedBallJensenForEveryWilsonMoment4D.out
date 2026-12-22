@@ -1,0 +1,13 @@
+'Aperanton.RestrictedBallJensenForEveryWilsonMoment4D.projected_average' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedBallJensenForEveryWilsonMoment4D.average_abs_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedBallJensenForEveryWilsonMoment4D.restricted_jensen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedBallJensenForEveryWilsonMoment4D.nested_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

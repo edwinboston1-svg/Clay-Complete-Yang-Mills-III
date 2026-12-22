@@ -1,0 +1,102 @@
+'Aperanton.TheLeadingContactOfTheWilsonCurrentWithAUniformPowerSaving4D.even_lower' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheLeadingContactOfTheWilsonCurrentWithAUniformPowerSaving4D.second_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeadingContactOfTheWilsonCurrentWithAUniformPowerSaving4D.square_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeadingContactOfTheWilsonCurrentWithAUniformPowerSaving4D.face_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeadingContactOfTheWilsonCurrentWithAUniformPowerSaving4D.upper_face' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeadingContactOfTheWilsonCurrentWithAUniformPowerSaving4D.face_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeadingContactOfTheWilsonCurrentWithAUniformPowerSaving4D.part_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeadingContactOfTheWilsonCurrentWithAUniformPowerSaving4D.power_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeadingContactOfTheWilsonCurrentWithAUniformPowerSaving4D.load_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeadingContactOfTheWilsonCurrentWithAUniformPowerSaving4D.load_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeadingContactOfTheWilsonCurrentWithAUniformPowerSaving4D.centered_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeadingContactOfTheWilsonCurrentWithAUniformPowerSaving4D.local_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeadingContactOfTheWilsonCurrentWithAUniformPowerSaving4D.budget_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeadingContactOfTheWilsonCurrentWithAUniformPowerSaving4D.budget_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeadingContactOfTheWilsonCurrentWithAUniformPowerSaving4D.mean_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeadingContactOfTheWilsonCurrentWithAUniformPowerSaving4D.far_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeadingContactOfTheWilsonCurrentWithAUniformPowerSaving4D.far_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeadingContactOfTheWilsonCurrentWithAUniformPowerSaving4D.far_green' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeadingContactOfTheWilsonCurrentWithAUniformPowerSaving4D.cross_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeadingContactOfTheWilsonCurrentWithAUniformPowerSaving4D.cross_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeadingContactOfTheWilsonCurrentWithAUniformPowerSaving4D.local_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeadingContactOfTheWilsonCurrentWithAUniformPowerSaving4D.at_contact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeadingContactOfTheWilsonCurrentWithAUniformPowerSaving4D.mixed_point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeadingContactOfTheWilsonCurrentWithAUniformPowerSaving4D.mixed_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeadingContactOfTheWilsonCurrentWithAUniformPowerSaving4D.residual_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeadingContactOfTheWilsonCurrentWithAUniformPowerSaving4D.contact_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeadingContactOfTheWilsonCurrentWithAUniformPowerSaving4D.exact_contact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeadingContactOfTheWilsonCurrentWithAUniformPowerSaving4D.product_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeadingContactOfTheWilsonCurrentWithAUniformPowerSaving4D.residual_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeadingContactOfTheWilsonCurrentWithAUniformPowerSaving4D.length_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeadingContactOfTheWilsonCurrentWithAUniformPowerSaving4D.error_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeadingContactOfTheWilsonCurrentWithAUniformPowerSaving4D.contact_power_saving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeadingContactOfTheWilsonCurrentWithAUniformPowerSaving4D.contact_band' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLeadingContactOfTheWilsonCurrentWithAUniformPowerSaving4D.contact_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

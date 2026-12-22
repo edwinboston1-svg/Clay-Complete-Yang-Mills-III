@@ -1,0 +1,133 @@
+'Aperanton.ResolvingTheWilsonCutLawOneLinkOnEachSideAtATime4D.splice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResolvingTheWilsonCutLawOneLinkOnEachSideAtATime4D.splice_joint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResolvingTheWilsonCutLawOneLinkOnEachSideAtATime4D.viewed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResolvingTheWilsonCutLawOneLinkOnEachSideAtATime4D.Knows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResolvingTheWilsonCutLawOneLinkOnEachSideAtATime4D.viewed_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResolvingTheWilsonCutLawOneLinkOnEachSideAtATime4D.viewed_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResolvingTheWilsonCutLawOneLinkOnEachSideAtATime4D.twice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResolvingTheWilsonCutLawOneLinkOnEachSideAtATime4D.known' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResolvingTheWilsonCutLawOneLinkOnEachSideAtATime4D.viewed_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResolvingTheWilsonCutLawOneLinkOnEachSideAtATime4D.collapse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResolvingTheWilsonCutLawOneLinkOnEachSideAtATime4D.view_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResolvingTheWilsonCutLawOneLinkOnEachSideAtATime4D.viewed_full' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResolvingTheWilsonCutLawOneLinkOnEachSideAtATime4D.viewed_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResolvingTheWilsonCutLawOneLinkOnEachSideAtATime4D.ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResolvingTheWilsonCutLawOneLinkOnEachSideAtATime4D.ratio_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResolvingTheWilsonCutLawOneLinkOnEachSideAtATime4D.ratio_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResolvingTheWilsonCutLawOneLinkOnEachSideAtATime4D.inter_link' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResolvingTheWilsonCutLawOneLinkOnEachSideAtATime4D.reciprocal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResolvingTheWilsonCutLawOneLinkOnEachSideAtATime4D.score' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResolvingTheWilsonCutLawOneLinkOnEachSideAtATime4D.increase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResolvingTheWilsonCutLawOneLinkOnEachSideAtATime4D.chi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResolvingTheWilsonCutLawOneLinkOnEachSideAtATime4D.log_increment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResolvingTheWilsonCutLawOneLinkOnEachSideAtATime4D.scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResolvingTheWilsonCutLawOneLinkOnEachSideAtATime4D.information_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResolvingTheWilsonCutLawOneLinkOnEachSideAtATime4D.crossSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResolvingTheWilsonCutLawOneLinkOnEachSideAtATime4D.decomposition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResolvingTheWilsonCutLawOneLinkOnEachSideAtATime4D.crossSum_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResolvingTheWilsonCutLawOneLinkOnEachSideAtATime4D.information' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResolvingTheWilsonCutLawOneLinkOnEachSideAtATime4D.information_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResolvingTheWilsonCutLawOneLinkOnEachSideAtATime4D.information_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResolvingTheWilsonCutLawOneLinkOnEachSideAtATime4D.root_scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResolvingTheWilsonCutLawOneLinkOnEachSideAtATime4D.density' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResolvingTheWilsonCutLawOneLinkOnEachSideAtATime4D.density_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResolvingTheWilsonCutLawOneLinkOnEachSideAtATime4D.density_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResolvingTheWilsonCutLawOneLinkOnEachSideAtATime4D.first' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResolvingTheWilsonCutLawOneLinkOnEachSideAtATime4D.second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResolvingTheWilsonCutLawOneLinkOnEachSideAtATime4D.likelihood' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResolvingTheWilsonCutLawOneLinkOnEachSideAtATime4D.missing_le_information' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResolvingTheWilsonCutLawOneLinkOnEachSideAtATime4D.cut_of_information' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResolvingTheWilsonCutLawOneLinkOnEachSideAtATime4D.cut_of_chi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResolvingTheWilsonCutLawOneLinkOnEachSideAtATime4D.pairSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResolvingTheWilsonCutLawOneLinkOnEachSideAtATime4D.cut_of_pairs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResolvingTheWilsonCutLawOneLinkOnEachSideAtATime4D.low_of_pairs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResolvingTheWilsonCutLawOneLinkOnEachSideAtATime4D.wall1_of_pairs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

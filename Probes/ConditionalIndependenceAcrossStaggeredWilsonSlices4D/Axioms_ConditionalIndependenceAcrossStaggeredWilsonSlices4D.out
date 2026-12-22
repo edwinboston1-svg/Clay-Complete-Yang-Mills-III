@@ -1,0 +1,91 @@
+'Aperanton.ConditionalIndependenceAcrossStaggeredWilsonSlices4D.tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalIndependenceAcrossStaggeredWilsonSlices4D.tail_within' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalIndependenceAcrossStaggeredWilsonSlices4D.join' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalIndependenceAcrossStaggeredWilsonSlices4D.first_join' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalIndependenceAcrossStaggeredWilsonSlices4D.second_join' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalIndependenceAcrossStaggeredWilsonSlices4D.join_links' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalIndependenceAcrossStaggeredWilsonSlices4D.join_sites' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalIndependenceAcrossStaggeredWilsonSlices4D.splice_links' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalIndependenceAcrossStaggeredWilsonSlices4D.splice_sites' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalIndependenceAcrossStaggeredWilsonSlices4D.Screen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalIndependenceAcrossStaggeredWilsonSlices4D.Cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalIndependenceAcrossStaggeredWilsonSlices4D.cut_of_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalIndependenceAcrossStaggeredWilsonSlices4D.cut_of_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalIndependenceAcrossStaggeredWilsonSlices4D.cut_of_stagger' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalIndependenceAcrossStaggeredWilsonSlices4D.tile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalIndependenceAcrossStaggeredWilsonSlices4D.tile_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalIndependenceAcrossStaggeredWilsonSlices4D.face' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalIndependenceAcrossStaggeredWilsonSlices4D.face_early' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalIndependenceAcrossStaggeredWilsonSlices4D.face_late' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalIndependenceAcrossStaggeredWilsonSlices4D.site_early' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalIndependenceAcrossStaggeredWilsonSlices4D.site_late' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalIndependenceAcrossStaggeredWilsonSlices4D.through_early' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalIndependenceAcrossStaggeredWilsonSlices4D.through_late' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalIndependenceAcrossStaggeredWilsonSlices4D.face_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalIndependenceAcrossStaggeredWilsonSlices4D.halves_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalIndependenceAcrossStaggeredWilsonSlices4D.edge_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalIndependenceAcrossStaggeredWilsonSlices4D.body_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalIndependenceAcrossStaggeredWilsonSlices4D.tail_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalIndependenceAcrossStaggeredWilsonSlices4D.read_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalIndependenceAcrossStaggeredWilsonSlices4D.cut_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

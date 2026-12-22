@@ -1,0 +1,108 @@
+'Aperanton.AnUnnormalizedSumOverCovariantHeatTimesForTheWilsonSlope4D.component_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnUnnormalizedSumOverCovariantHeatTimesForTheWilsonSlope4D.reverse_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnUnnormalizedSumOverCovariantHeatTimesForTheWilsonSlope4D.mass_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnUnnormalizedSumOverCovariantHeatTimesForTheWilsonSlope4D.lap4_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnUnnormalizedSumOverCovariantHeatTimesForTheWilsonSlope4D.step_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnUnnormalizedSumOverCovariantHeatTimesForTheWilsonSlope4D.dissipation4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnUnnormalizedSumOverCovariantHeatTimesForTheWilsonSlope4D.evolve_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnUnnormalizedSumOverCovariantHeatTimesForTheWilsonSlope4D.evolve_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnUnnormalizedSumOverCovariantHeatTimesForTheWilsonSlope4D.evolve_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnUnnormalizedSumOverCovariantHeatTimesForTheWilsonSlope4D.step_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnUnnormalizedSumOverCovariantHeatTimesForTheWilsonSlope4D.evolve_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnUnnormalizedSumOverCovariantHeatTimesForTheWilsonSlope4D.evolve_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnUnnormalizedSumOverCovariantHeatTimesForTheWilsonSlope4D.contraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnUnnormalizedSumOverCovariantHeatTimesForTheWilsonSlope4D.decay4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnUnnormalizedSumOverCovariantHeatTimesForTheWilsonSlope4D.all_fields' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnUnnormalizedSumOverCovariantHeatTimesForTheWilsonSlope4D.down_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnUnnormalizedSumOverCovariantHeatTimesForTheWilsonSlope4D.lap4_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnUnnormalizedSumOverCovariantHeatTimesForTheWilsonSlope4D.evolve_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnUnnormalizedSumOverCovariantHeatTimesForTheWilsonSlope4D.offset_ne' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.AnUnnormalizedSumOverCovariantHeatTimesForTheWilsonSlope4D.face_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnUnnormalizedSumOverCovariantHeatTimesForTheWilsonSlope4D.transported_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnUnnormalizedSumOverCovariantHeatTimesForTheWilsonSlope4D.remainder_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnUnnormalizedSumOverCovariantHeatTimesForTheWilsonSlope4D.remainder_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnUnnormalizedSumOverCovariantHeatTimesForTheWilsonSlope4D.transport_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnUnnormalizedSumOverCovariantHeatTimesForTheWilsonSlope4D.next_time' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnUnnormalizedSumOverCovariantHeatTimesForTheWilsonSlope4D.increment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnUnnormalizedSumOverCovariantHeatTimesForTheWilsonSlope4D.square_time' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnUnnormalizedSumOverCovariantHeatTimesForTheWilsonSlope4D.overlap_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnUnnormalizedSumOverCovariantHeatTimesForTheWilsonSlope4D.item_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnUnnormalizedSumOverCovariantHeatTimesForTheWilsonSlope4D.sum_time' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnUnnormalizedSumOverCovariantHeatTimesForTheWilsonSlope4D.partial_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnUnnormalizedSumOverCovariantHeatTimesForTheWilsonSlope4D.partial_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnUnnormalizedSumOverCovariantHeatTimesForTheWilsonSlope4D.length_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnUnnormalizedSumOverCovariantHeatTimesForTheWilsonSlope4D.partial_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnUnnormalizedSumOverCovariantHeatTimesForTheWilsonSlope4D.unnormalized_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnUnnormalizedSumOverCovariantHeatTimesForTheWilsonSlope4D.summable_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

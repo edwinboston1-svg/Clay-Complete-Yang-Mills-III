@@ -1,0 +1,22 @@
+'Aperanton.ProjectedMarkOnInnerWilsonBallMoments4D.measurable_mark' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ProjectedMarkOnInnerWilsonBallMoments4D.projected_mark_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ProjectedMarkOnInnerWilsonBallMoments4D.projected_mark_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ProjectedMarkOnInnerWilsonBallMoments4D.marked_product_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ProjectedMarkOnInnerWilsonBallMoments4D.marked_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ProjectedMarkOnInnerWilsonBallMoments4D.project_mark' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ProjectedMarkOnInnerWilsonBallMoments4D.marked_power_inner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,43 @@
+'Aperanton.TheSignedWilsonPairAndTheLatticeProjection4D.tile_offset' depends on axioms: [propext, Quot.sound]
+'Aperanton.TheSignedWilsonPairAndTheLatticeProjection4D.tile_moved' depends on axioms: [propext, Quot.sound]
+'Aperanton.TheSignedWilsonPairAndTheLatticeProjection4D.tile_origin' depends on axioms: [propext, Quot.sound]
+'Aperanton.TheSignedWilsonPairAndTheLatticeProjection4D.signed_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonPairAndTheLatticeProjection4D.difference_skew' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonPairAndTheLatticeProjection4D.four_edges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonPairAndTheLatticeProjection4D.chart_impulse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonPairAndTheLatticeProjection4D.projection_div' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonPairAndTheLatticeProjection4D.difference_div' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonPairAndTheLatticeProjection4D.difference_cycle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonPairAndTheLatticeProjection4D.difference_lap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonPairAndTheLatticeProjection4D.stencilWeight_dot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonPairAndTheLatticeProjection4D.stencilWeight_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonPairAndTheLatticeProjection4D.free_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonPairAndTheLatticeProjection4D.law_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonPairAndTheLatticeProjection4D.free_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

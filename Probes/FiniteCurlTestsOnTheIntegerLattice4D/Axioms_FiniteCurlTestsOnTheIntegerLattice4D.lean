@@ -1,0 +1,29 @@
+import Aperanton.FiniteCurlTestsOnTheIntegerLattice4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.FiniteCurlTestsOnTheIntegerLattice4D.faces_count
+#print axioms Aperanton.FiniteCurlTestsOnTheIntegerLattice4D.edges_count
+#print axioms Aperanton.FiniteCurlTestsOnTheIntegerLattice4D.face_mem
+#print axioms Aperanton.FiniteCurlTestsOnTheIntegerLattice4D.edge_mem
+#print axioms Aperanton.FiniteCurlTestsOnTheIntegerLattice4D.InBox.mono
+#print axioms Aperanton.FiniteCurlTestsOnTheIntegerLattice4D.InBox.sub
+#print axioms Aperanton.FiniteCurlTestsOnTheIntegerLattice4D.basis_in
+#print axioms Aperanton.FiniteCurlTestsOnTheIntegerLattice4D.inside_in
+#print axioms Aperanton.FiniteCurlTestsOnTheIntegerLattice4D.remnant_in
+#print axioms Aperanton.FiniteCurlTestsOnTheIntegerLattice4D.remnant_orthogonal
+#print axioms Aperanton.FiniteCurlTestsOnTheIntegerLattice4D.remnant_norm
+#print axioms Aperanton.FiniteCurlTestsOnTheIntegerLattice4D.remnant_global
+#print axioms Aperanton.FiniteCurlTestsOnTheIntegerLattice4D.sample_at
+#print axioms Aperanton.FiniteCurlTestsOnTheIntegerLattice4D.sample_in
+#print axioms Aperanton.FiniteCurlTestsOnTheIntegerLattice4D.sample_eq
+#print axioms Aperanton.FiniteCurlTestsOnTheIntegerLattice4D.sample_dot
+#print axioms Aperanton.FiniteCurlTestsOnTheIntegerLattice4D.dot_sum
+#print axioms Aperanton.FiniteCurlTestsOnTheIntegerLattice4D.sample_val
+#print axioms Aperanton.FiniteCurlTestsOnTheIntegerLattice4D.sq_sum_le
+#print axioms Aperanton.FiniteCurlTestsOnTheIntegerLattice4D.sample_sq
+#print axioms Aperanton.FiniteCurlTestsOnTheIntegerLattice4D.clip_support
+#print axioms Aperanton.FiniteCurlTestsOnTheIntegerLattice4D.curl_clip
+#print axioms Aperanton.FiniteCurlTestsOnTheIntegerLattice4D.test_curl
+#print axioms Aperanton.FiniteCurlTestsOnTheIntegerLattice4D.column_bound
+#print axioms Aperanton.FiniteCurlTestsOnTheIntegerLattice4D.exterior_test

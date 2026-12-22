@@ -1,0 +1,189 @@
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.haar_auto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.Route' does not depend on any axioms
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.patch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.exchange' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.replace_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.patch_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.exchange_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.replace_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.patch_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.patch_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.patches' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.patch_over' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.patch_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.exchange_twice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.integral_exchange' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.pairWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.norm_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.norm_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.norm_fix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.pair_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.pair_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.pair_first' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.CutBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.cut_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.bill' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.bill_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.front' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.front_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.advance_front' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.mark' depends on axioms: [propext, Quot.sound]
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.next_patch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.sum_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.step_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.bill_le_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.step_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.bill_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.weight_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.swap_site' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.cross' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.at_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.at_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.one_link' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.edge_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.body_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.no_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.cylinder_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.sequence_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.used' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.sum_mark' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.family_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.coefficient_ceiling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.short_increment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.refined_band' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.exceeds_sqrt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.allowance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.allowance_summable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.compensation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.comparison_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.Stable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.stable_of_slow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.resistant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D.hot_stable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

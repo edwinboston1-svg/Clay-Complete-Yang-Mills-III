@@ -1,0 +1,25 @@
+'Aperanton.MicroscopicStiffnessAtArbitraryWilsonDepth4D.running_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MicroscopicStiffnessAtArbitraryWilsonDepth4D.running_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MicroscopicStiffnessAtArbitraryWilsonDepth4D.runningScore_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MicroscopicStiffnessAtArbitraryWilsonDepth4D.running_mul_score' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MicroscopicStiffnessAtArbitraryWilsonDepth4D.running_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MicroscopicStiffnessAtArbitraryWilsonDepth4D.running_fibre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MicroscopicStiffnessAtArbitraryWilsonDepth4D.moving_hessian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MicroscopicStiffnessAtArbitraryWilsonDepth4D.moving_stiffness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

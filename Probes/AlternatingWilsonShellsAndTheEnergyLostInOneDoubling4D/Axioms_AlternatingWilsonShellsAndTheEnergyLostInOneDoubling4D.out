@@ -1,0 +1,109 @@
+'Aperanton.AlternatingWilsonShellsAndTheEnergyLostInOneDoubling4D.pair_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingWilsonShellsAndTheEnergyLostInOneDoubling4D.pair_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingWilsonShellsAndTheEnergyLostInOneDoubling4D.pair_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingWilsonShellsAndTheEnergyLostInOneDoubling4D.pair_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingWilsonShellsAndTheEnergyLostInOneDoubling4D.norm_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingWilsonShellsAndTheEnergyLostInOneDoubling4D.norm_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingWilsonShellsAndTheEnergyLostInOneDoubling4D.norm_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingWilsonShellsAndTheEnergyLostInOneDoubling4D.norm_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingWilsonShellsAndTheEnergyLostInOneDoubling4D.norm_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingWilsonShellsAndTheEnergyLostInOneDoubling4D.scale_cts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingWilsonShellsAndTheEnergyLostInOneDoubling4D.shell_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingWilsonShellsAndTheEnergyLostInOneDoubling4D.shell_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingWilsonShellsAndTheEnergyLostInOneDoubling4D.diff_cts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingWilsonShellsAndTheEnergyLostInOneDoubling4D.diff_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingWilsonShellsAndTheEnergyLostInOneDoubling4D.diff_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingWilsonShellsAndTheEnergyLostInOneDoubling4D.block_cts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingWilsonShellsAndTheEnergyLostInOneDoubling4D.block_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingWilsonShellsAndTheEnergyLostInOneDoubling4D.block_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingWilsonShellsAndTheEnergyLostInOneDoubling4D.blend_cts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingWilsonShellsAndTheEnergyLostInOneDoubling4D.blend_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingWilsonShellsAndTheEnergyLostInOneDoubling4D.blend_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingWilsonShellsAndTheEnergyLostInOneDoubling4D.blend_diff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingWilsonShellsAndTheEnergyLostInOneDoubling4D.blend_norm_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingWilsonShellsAndTheEnergyLostInOneDoubling4D.dissipation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingWilsonShellsAndTheEnergyLostInOneDoubling4D.even_cts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingWilsonShellsAndTheEnergyLostInOneDoubling4D.odd_cts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingWilsonShellsAndTheEnergyLostInOneDoubling4D.telescope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingWilsonShellsAndTheEnergyLostInOneDoubling4D.angle_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingWilsonShellsAndTheEnergyLostInOneDoubling4D.price_lb' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingWilsonShellsAndTheEnergyLostInOneDoubling4D.balance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingWilsonShellsAndTheEnergyLostInOneDoubling4D.disjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingWilsonShellsAndTheEnergyLostInOneDoubling4D.even_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingWilsonShellsAndTheEnergyLostInOneDoubling4D.odd_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingWilsonShellsAndTheEnergyLostInOneDoubling4D.even_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingWilsonShellsAndTheEnergyLostInOneDoubling4D.odd_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingWilsonShellsAndTheEnergyLostInOneDoubling4D.surplus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

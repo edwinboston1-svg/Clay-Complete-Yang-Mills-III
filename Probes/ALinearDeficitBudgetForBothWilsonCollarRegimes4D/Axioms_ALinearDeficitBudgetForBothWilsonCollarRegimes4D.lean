@@ -1,0 +1,6 @@
+import Aperanton.ALinearDeficitBudgetForBothWilsonCollarRegimes4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.ALinearDeficitBudgetForBothWilsonCollarRegimes4D.threshold_payment
+#print axioms Aperanton.ALinearDeficitBudgetForBothWilsonCollarRegimes4D.linear_threshold

@@ -1,0 +1,52 @@
+'Aperanton.FirstAndSecondCharacterResponseOfConditionalWilsonTransports4D.adj_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstAndSecondCharacterResponseOfConditionalWilsonTransports4D.spin_one_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstAndSecondCharacterResponseOfConditionalWilsonTransports4D.spin_two_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstAndSecondCharacterResponseOfConditionalWilsonTransports4D.resolve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstAndSecondCharacterResponseOfConditionalWilsonTransports4D.total_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstAndSecondCharacterResponseOfConditionalWilsonTransports4D.total_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstAndSecondCharacterResponseOfConditionalWilsonTransports4D.class_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstAndSecondCharacterResponseOfConditionalWilsonTransports4D.translated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstAndSecondCharacterResponseOfConditionalWilsonTransports4D.shifted_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstAndSecondCharacterResponseOfConditionalWilsonTransports4D.convolve_mode' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstAndSecondCharacterResponseOfConditionalWilsonTransports4D.Pair.convolution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstAndSecondCharacterResponseOfConditionalWilsonTransports4D.staple_pole' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstAndSecondCharacterResponseOfConditionalWilsonTransports4D.bond_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstAndSecondCharacterResponseOfConditionalWilsonTransports4D.line_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstAndSecondCharacterResponseOfConditionalWilsonTransports4D.Pair.bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstAndSecondCharacterResponseOfConditionalWilsonTransports4D.line_margin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstAndSecondCharacterResponseOfConditionalWilsonTransports4D.wilson_margin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

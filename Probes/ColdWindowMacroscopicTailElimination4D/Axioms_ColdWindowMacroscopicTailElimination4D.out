@@ -1,0 +1,41 @@
+'Aperanton.ColdWindowMacroscopicTailElimination4D.mesoConfCutoff' depends on axioms: [propext]
+'Aperanton.ColdWindowMacroscopicTailElimination4D.sixteen_mul_seventeen_twentieths_pow_eighteen_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdWindowMacroscopicTailElimination4D.tendsto_sixteen_pow_mul_coldRate_eighteen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdWindowMacroscopicTailElimination4D.mesoConfCutoff_eight_fit_eventually' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdWindowMacroscopicTailElimination4D.mesoConfCutoff_badTail_eventually_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdWindowMacroscopicTailElimination4D.ballCondExpect_eq_regionCondExpect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdWindowMacroscopicTailElimination4D.ballCondExpect_gaugeTransform4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdWindowMacroscopicTailElimination4D.ballCondExpect_plaqCubeCellField_gauge_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdWindowMacroscopicTailElimination4D.coldWindow_regionCondExpect_reflPair_cluster' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdWindowMacroscopicTailElimination4D.real_exp_half_le_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdWindowMacroscopicTailElimination4D.riccati_mesoShell_step_sum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdWindowMacroscopicTailElimination4D.ColdCollarCondExpectDecayHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdWindowMacroscopicTailElimination4D.mesoConfCutoff_ir_mgf_eventually_le_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdWindowMacroscopicTailElimination4D.spanningCutSet_hmgf_and_hoffB_of_mesoBandRiccatiShells_only' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

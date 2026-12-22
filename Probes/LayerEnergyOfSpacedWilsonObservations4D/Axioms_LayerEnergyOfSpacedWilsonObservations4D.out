@@ -1,0 +1,45 @@
+'Aperanton.LayerEnergyOfSpacedWilsonObservations4D.average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LayerEnergyOfSpacedWilsonObservations4D.average_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LayerEnergyOfSpacedWilsonObservations4D.average_bounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LayerEnergyOfSpacedWilsonObservations4D.pairing_minus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LayerEnergyOfSpacedWilsonObservations4D.pairing_average' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LayerEnergyOfSpacedWilsonObservations4D.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LayerEnergyOfSpacedWilsonObservations4D.residual_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LayerEnergyOfSpacedWilsonObservations4D.residual_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LayerEnergyOfSpacedWilsonObservations4D.residual_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LayerEnergyOfSpacedWilsonObservations4D.residual_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LayerEnergyOfSpacedWilsonObservations4D.residual_minus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LayerEnergyOfSpacedWilsonObservations4D.residual_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LayerEnergyOfSpacedWilsonObservations4D.residual_average' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LayerEnergyOfSpacedWilsonObservations4D.mean_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LayerEnergyOfSpacedWilsonObservations4D.energy_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LayerEnergyOfSpacedWilsonObservations4D.spaced_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

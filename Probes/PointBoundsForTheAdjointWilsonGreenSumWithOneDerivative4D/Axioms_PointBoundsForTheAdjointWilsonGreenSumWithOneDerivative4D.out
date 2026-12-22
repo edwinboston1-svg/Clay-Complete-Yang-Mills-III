@@ -1,0 +1,55 @@
+'Aperanton.PointBoundsForTheAdjointWilsonGreenSumWithOneDerivative4D.first' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PointBoundsForTheAdjointWilsonGreenSumWithOneDerivative4D.restrict_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PointBoundsForTheAdjointWilsonGreenSumWithOneDerivative4D.stage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PointBoundsForTheAdjointWilsonGreenSumWithOneDerivative4D.price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PointBoundsForTheAdjointWilsonGreenSumWithOneDerivative4D.shifted_reading' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PointBoundsForTheAdjointWilsonGreenSumWithOneDerivative4D.one_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PointBoundsForTheAdjointWilsonGreenSumWithOneDerivative4D.all_scales' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PointBoundsForTheAdjointWilsonGreenSumWithOneDerivative4D.site_estimate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PointBoundsForTheAdjointWilsonGreenSumWithOneDerivative4D.site_green' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PointBoundsForTheAdjointWilsonGreenSumWithOneDerivative4D.gradient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PointBoundsForTheAdjointWilsonGreenSumWithOneDerivative4D.differentiated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PointBoundsForTheAdjointWilsonGreenSumWithOneDerivative4D.spike_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PointBoundsForTheAdjointWilsonGreenSumWithOneDerivative4D.kernel_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PointBoundsForTheAdjointWilsonGreenSumWithOneDerivative4D.trace_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PointBoundsForTheAdjointWilsonGreenSumWithOneDerivative4D.principal_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PointBoundsForTheAdjointWilsonGreenSumWithOneDerivative4D.symmetric' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PointBoundsForTheAdjointWilsonGreenSumWithOneDerivative4D.localized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PointBoundsForTheAdjointWilsonGreenSumWithOneDerivative4D.mean_principal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

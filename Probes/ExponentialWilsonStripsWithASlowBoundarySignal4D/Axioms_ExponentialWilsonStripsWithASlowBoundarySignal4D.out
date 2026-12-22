@@ -1,0 +1,193 @@
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.History' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.body' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.wilson' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.poly_raw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.half_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.factor_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.edge_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.body_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.wilson_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.factor_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.body_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.ends' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.ends_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.ends_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.step_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.path_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.Tube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.Tube.mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.Tube.prod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.Tube.root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.Tube.enlarge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.Tube.rescale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.plaquette' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.edge_tube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.body_tube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.size_space' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.weight_tube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.cost_tube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.center_min' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.window_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.window_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.Interior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.trim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.trimTest' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.trimmed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.trim_interior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.trim_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.trim_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.trim_centered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.trim_cross' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.trim_loss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.trim_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.interior_signal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.cylinder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.cylinder_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.cylinder_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.exponential_signal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.Slow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.slow_of_hot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.physical_tube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.hot_interval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.BulkBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.excludes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.bulkAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.low_of_bulk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialWilsonStripsWithASlowBoundarySignal4D.wall1_of_bulk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

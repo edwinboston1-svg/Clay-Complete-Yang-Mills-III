@@ -1,0 +1,139 @@
+'Aperanton.UniformWilsonBoundsForOneGreenVariationAndTheEntireSpinTrace4D.walk_formula' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformWilsonBoundsForOneGreenVariationAndTheEntireSpinTrace4D.scalar_walk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformWilsonBoundsForOneGreenVariationAndTheEntireSpinTrace4D.compare_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformWilsonBoundsForOneGreenVariationAndTheEntireSpinTrace4D.spike_diamagnetic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformWilsonBoundsForOneGreenVariationAndTheEntireSpinTrace4D.occupation_next' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformWilsonBoundsForOneGreenVariationAndTheEntireSpinTrace4D.occupation_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformWilsonBoundsForOneGreenVariationAndTheEntireSpinTrace4D.kernel_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformWilsonBoundsForOneGreenVariationAndTheEntireSpinTrace4D.change_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformWilsonBoundsForOneGreenVariationAndTheEntireSpinTrace4D.change_back_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformWilsonBoundsForOneGreenVariationAndTheEntireSpinTrace4D.local_insertion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformWilsonBoundsForOneGreenVariationAndTheEntireSpinTrace4D.local_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformWilsonBoundsForOneGreenVariationAndTheEntireSpinTrace4D.derivative_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformWilsonBoundsForOneGreenVariationAndTheEntireSpinTrace4D.constant_evolve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformWilsonBoundsForOneGreenVariationAndTheEntireSpinTrace4D.constant_green' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformWilsonBoundsForOneGreenVariationAndTheEntireSpinTrace4D.BoundedTest.fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformWilsonBoundsForOneGreenVariationAndTheEntireSpinTrace4D.BoundedTest.sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformWilsonBoundsForOneGreenVariationAndTheEntireSpinTrace4D.BoundedTest.mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformWilsonBoundsForOneGreenVariationAndTheEntireSpinTrace4D.BoundedTest.sum_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformWilsonBoundsForOneGreenVariationAndTheEntireSpinTrace4D.change_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformWilsonBoundsForOneGreenVariationAndTheEntireSpinTrace4D.link_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformWilsonBoundsForOneGreenVariationAndTheEntireSpinTrace4D.inverse_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformWilsonBoundsForOneGreenVariationAndTheEntireSpinTrace4D.pauli_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformWilsonBoundsForOneGreenVariationAndTheEntireSpinTrace4D.stream_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformWilsonBoundsForOneGreenVariationAndTheEntireSpinTrace4D.spin_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformWilsonBoundsForOneGreenVariationAndTheEntireSpinTrace4D.spin_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformWilsonBoundsForOneGreenVariationAndTheEntireSpinTrace4D.derivative_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformWilsonBoundsForOneGreenVariationAndTheEntireSpinTrace4D.derivative_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformWilsonBoundsForOneGreenVariationAndTheEntireSpinTrace4D.weighted_second_rotation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformWilsonBoundsForOneGreenVariationAndTheEntireSpinTrace4D.weighted_site_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformWilsonBoundsForOneGreenVariationAndTheEntireSpinTrace4D.axis_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformWilsonBoundsForOneGreenVariationAndTheEntireSpinTrace4D.total_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformWilsonBoundsForOneGreenVariationAndTheEntireSpinTrace4D.total_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformWilsonBoundsForOneGreenVariationAndTheEntireSpinTrace4D.torque_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformWilsonBoundsForOneGreenVariationAndTheEntireSpinTrace4D.work_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformWilsonBoundsForOneGreenVariationAndTheEntireSpinTrace4D.work_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformWilsonBoundsForOneGreenVariationAndTheEntireSpinTrace4D.contact_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformWilsonBoundsForOneGreenVariationAndTheEntireSpinTrace4D.contact_regular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformWilsonBoundsForOneGreenVariationAndTheEntireSpinTrace4D.scalar_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformWilsonBoundsForOneGreenVariationAndTheEntireSpinTrace4D.scalar_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformWilsonBoundsForOneGreenVariationAndTheEntireSpinTrace4D.lossContact_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformWilsonBoundsForOneGreenVariationAndTheEntireSpinTrace4D.lossContact_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformWilsonBoundsForOneGreenVariationAndTheEntireSpinTrace4D.first_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformWilsonBoundsForOneGreenVariationAndTheEntireSpinTrace4D.first_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformWilsonBoundsForOneGreenVariationAndTheEntireSpinTrace4D.first_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformWilsonBoundsForOneGreenVariationAndTheEntireSpinTrace4D.higher_rotated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformWilsonBoundsForOneGreenVariationAndTheEntireSpinTrace4D.signed_rotation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

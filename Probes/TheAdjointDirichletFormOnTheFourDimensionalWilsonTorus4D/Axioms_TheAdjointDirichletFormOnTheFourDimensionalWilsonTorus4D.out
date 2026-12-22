@@ -1,0 +1,68 @@
+'Aperanton.TheAdjointDirichletFormOnTheFourDimensionalWilsonTorus4D.cross_a' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointDirichletFormOnTheFourDimensionalWilsonTorus4D.cross_b' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointDirichletFormOnTheFourDimensionalWilsonTorus4D.private_grid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointDirichletFormOnTheFourDimensionalWilsonTorus4D.patch_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointDirichletFormOnTheFourDimensionalWilsonTorus4D.exception_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointDirichletFormOnTheFourDimensionalWilsonTorus4D.patch_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointDirichletFormOnTheFourDimensionalWilsonTorus4D.exception_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointDirichletFormOnTheFourDimensionalWilsonTorus4D.patch_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointDirichletFormOnTheFourDimensionalWilsonTorus4D.expectation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointDirichletFormOnTheFourDimensionalWilsonTorus4D.dense' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointDirichletFormOnTheFourDimensionalWilsonTorus4D.radius_pos' does not depend on any axioms
+'Aperanton.TheAdjointDirichletFormOnTheFourDimensionalWilsonTorus4D.small_exception' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointDirichletFormOnTheFourDimensionalWilsonTorus4D.probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointDirichletFormOnTheFourDimensionalWilsonTorus4D.loop_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointDirichletFormOnTheFourDimensionalWilsonTorus4D.point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointDirichletFormOnTheFourDimensionalWilsonTorus4D.total_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointDirichletFormOnTheFourDimensionalWilsonTorus4D.cell_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointDirichletFormOnTheFourDimensionalWilsonTorus4D.price_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointDirichletFormOnTheFourDimensionalWilsonTorus4D.adjoint_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointDirichletFormOnTheFourDimensionalWilsonTorus4D.adjoint_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointDirichletFormOnTheFourDimensionalWilsonTorus4D.adjoint_band' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointDirichletFormOnTheFourDimensionalWilsonTorus4D.all_displacements' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointDirichletFormOnTheFourDimensionalWilsonTorus4D.exception_union' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

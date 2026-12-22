@@ -1,0 +1,40 @@
+'Aperanton.SecondGreenSumAndSpreadOfTheCenteredWilsonCurrent4D.mass_plus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondGreenSumAndSpreadOfTheCenteredWilsonCurrent4D.mass_sums' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondGreenSumAndSpreadOfTheCenteredWilsonCurrent4D.scaled_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondGreenSumAndSpreadOfTheCenteredWilsonCurrent4D.green_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondGreenSumAndSpreadOfTheCenteredWilsonCurrent4D.green_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondGreenSumAndSpreadOfTheCenteredWilsonCurrent4D.next_piece' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondGreenSumAndSpreadOfTheCenteredWilsonCurrent4D.on_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondGreenSumAndSpreadOfTheCenteredWilsonCurrent4D.twice_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondGreenSumAndSpreadOfTheCenteredWilsonCurrent4D.radial_contact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondGreenSumAndSpreadOfTheCenteredWilsonCurrent4D.radial_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondGreenSumAndSpreadOfTheCenteredWilsonCurrent4D.mixed_response' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondGreenSumAndSpreadOfTheCenteredWilsonCurrent4D.scale_spread' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondGreenSumAndSpreadOfTheCenteredWilsonCurrent4D.diffusive_spread' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

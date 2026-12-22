@@ -1,0 +1,10 @@
+'Aperanton.ShellRowOfTheSparseEventFromTheLossOfTheFullWilsonLaw4D.endpoint_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShellRowOfTheSparseEventFromTheLossOfTheFullWilsonLaw4D.su2_run_full' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShellRowOfTheSparseEventFromTheLossOfTheFullWilsonLaw4D.su2_marked_estimate_full' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

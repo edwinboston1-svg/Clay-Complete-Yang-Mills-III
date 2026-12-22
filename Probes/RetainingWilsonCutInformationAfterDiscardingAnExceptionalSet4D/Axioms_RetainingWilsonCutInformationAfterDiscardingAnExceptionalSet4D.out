@@ -1,0 +1,55 @@
+'Aperanton.RetainingWilsonCutInformationAfterDiscardingAnExceptionalSet4D.retained_scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RetainingWilsonCutInformationAfterDiscardingAnExceptionalSet4D.total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RetainingWilsonCutInformationAfterDiscardingAnExceptionalSet4D.total_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RetainingWilsonCutInformationAfterDiscardingAnExceptionalSet4D.view_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RetainingWilsonCutInformationAfterDiscardingAnExceptionalSet4D.info_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RetainingWilsonCutInformationAfterDiscardingAnExceptionalSet4D.total_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RetainingWilsonCutInformationAfterDiscardingAnExceptionalSet4D.ratio_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RetainingWilsonCutInformationAfterDiscardingAnExceptionalSet4D.full_deficit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RetainingWilsonCutInformationAfterDiscardingAnExceptionalSet4D.shortfall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RetainingWilsonCutInformationAfterDiscardingAnExceptionalSet4D.mixedSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RetainingWilsonCutInformationAfterDiscardingAnExceptionalSet4D.shortfall_of_mixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RetainingWilsonCutInformationAfterDiscardingAnExceptionalSet4D.Retains' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RetainingWilsonCutInformationAfterDiscardingAnExceptionalSet4D.sumOnPins' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RetainingWilsonCutInformationAfterDiscardingAnExceptionalSet4D.comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RetainingWilsonCutInformationAfterDiscardingAnExceptionalSet4D.regularTest' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RetainingWilsonCutInformationAfterDiscardingAnExceptionalSet4D.cut_regular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RetainingWilsonCutInformationAfterDiscardingAnExceptionalSet4D.low_regular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RetainingWilsonCutInformationAfterDiscardingAnExceptionalSet4D.wall1_regular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

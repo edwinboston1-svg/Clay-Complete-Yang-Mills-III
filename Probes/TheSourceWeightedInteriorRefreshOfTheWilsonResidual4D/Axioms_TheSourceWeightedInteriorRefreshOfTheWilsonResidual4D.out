@@ -1,0 +1,25 @@
+'Aperanton.TheSourceWeightedInteriorRefreshOfTheWilsonResidual4D.fourth_mark' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSourceWeightedInteriorRefreshOfTheWilsonResidual4D.fourth_source' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSourceWeightedInteriorRefreshOfTheWilsonResidual4D.model_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSourceWeightedInteriorRefreshOfTheWilsonResidual4D.weighted_point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSourceWeightedInteriorRefreshOfTheWilsonResidual4D.weighted_refresh' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSourceWeightedInteriorRefreshOfTheWilsonResidual4D.weighted_refresh_model' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSourceWeightedInteriorRefreshOfTheWilsonResidual4D.pairing_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSourceWeightedInteriorRefreshOfTheWilsonResidual4D.energy_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

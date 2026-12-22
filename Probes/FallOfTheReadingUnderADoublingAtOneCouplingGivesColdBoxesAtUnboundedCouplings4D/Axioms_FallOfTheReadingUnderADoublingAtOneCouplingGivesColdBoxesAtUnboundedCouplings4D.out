@@ -1,0 +1,28 @@
+'Aperanton.FallOfTheReadingUnderADoublingAtOneCouplingGivesColdBoxesAtUnboundedCouplings4D.exists_le_of_fall_while_above' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FallOfTheReadingUnderADoublingAtOneCouplingGivesColdBoxesAtUnboundedCouplings4D.unboundedCold_of_fall_under_doubling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FallOfTheReadingUnderADoublingAtOneCouplingGivesColdBoxesAtUnboundedCouplings4D.swapDefect4D_cold_of_fall_above_one_fortyfifth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FallOfTheReadingUnderADoublingAtOneCouplingGivesColdBoxesAtUnboundedCouplings4D.unboundedCold_of_fall_above_one_fortyfifth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FallOfTheReadingUnderADoublingAtOneCouplingGivesColdBoxesAtUnboundedCouplings4D.swapDefect4D_double_sub_eq_equalCoupling_tilt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FallOfTheReadingUnderADoublingAtOneCouplingGivesColdBoxesAtUnboundedCouplings4D.swapDefect4D_double_le_of_equalCoupling_tilt_ceiling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FallOfTheReadingUnderADoublingAtOneCouplingGivesColdBoxesAtUnboundedCouplings4D.unboundedCold_of_equalCoupling_stapled_fall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FallOfTheReadingUnderADoublingAtOneCouplingGivesColdBoxesAtUnboundedCouplings4D.simple_gap_along_lastCold_and_tendsto_of_fall_under_doubling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FallOfTheReadingUnderADoublingAtOneCouplingGivesColdBoxesAtUnboundedCouplings4D.simple_gap_along_lastCold_and_tendsto_of_equalCoupling_stapled_fall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

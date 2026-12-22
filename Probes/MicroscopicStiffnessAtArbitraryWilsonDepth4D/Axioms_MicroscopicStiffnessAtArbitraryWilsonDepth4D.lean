@@ -1,0 +1,12 @@
+import Aperanton.MicroscopicStiffnessAtArbitraryWilsonDepth4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.MicroscopicStiffnessAtArbitraryWilsonDepth4D.running_cont
+#print axioms Aperanton.MicroscopicStiffnessAtArbitraryWilsonDepth4D.running_pos
+#print axioms Aperanton.MicroscopicStiffnessAtArbitraryWilsonDepth4D.runningScore_cont
+#print axioms Aperanton.MicroscopicStiffnessAtArbitraryWilsonDepth4D.running_mul_score
+#print axioms Aperanton.MicroscopicStiffnessAtArbitraryWilsonDepth4D.running_test
+#print axioms Aperanton.MicroscopicStiffnessAtArbitraryWilsonDepth4D.running_fibre
+#print axioms Aperanton.MicroscopicStiffnessAtArbitraryWilsonDepth4D.moving_hessian
+#print axioms Aperanton.MicroscopicStiffnessAtArbitraryWilsonDepth4D.moving_stiffness

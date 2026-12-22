@@ -1,0 +1,40 @@
+'Aperanton.AWeightedCentralProjectionInTheConditionalWilsonCube4D.signed_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AWeightedCentralProjectionInTheConditionalWilsonCube4D.one_curl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AWeightedCentralProjectionInTheConditionalWilsonCube4D.strengthened' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AWeightedCentralProjectionInTheConditionalWilsonCube4D.pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AWeightedCentralProjectionInTheConditionalWilsonCube4D.face' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AWeightedCentralProjectionInTheConditionalWilsonCube4D.shell_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AWeightedCentralProjectionInTheConditionalWilsonCube4D.remove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AWeightedCentralProjectionInTheConditionalWilsonCube4D.signed_reduced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AWeightedCentralProjectionInTheConditionalWilsonCube4D.one_remainder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AWeightedCentralProjectionInTheConditionalWilsonCube4D.residual_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AWeightedCentralProjectionInTheConditionalWilsonCube4D.rem_reduced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AWeightedCentralProjectionInTheConditionalWilsonCube4D.common_cross' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AWeightedCentralProjectionInTheConditionalWilsonCube4D.common_sumCross' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

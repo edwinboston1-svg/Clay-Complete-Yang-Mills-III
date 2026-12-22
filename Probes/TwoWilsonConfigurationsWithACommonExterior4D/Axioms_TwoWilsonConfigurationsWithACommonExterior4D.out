@@ -1,0 +1,53 @@
+'Aperanton.TwoWilsonConfigurationsWithACommonExterior4D.len_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoWilsonConfigurationsWithACommonExterior4D.len_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoWilsonConfigurationsWithACommonExterior4D.len_char' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoWilsonConfigurationsWithACommonExterior4D.len_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoWilsonConfigurationsWithACommonExterior4D.len_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoWilsonConfigurationsWithACommonExterior4D.len_conj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoWilsonConfigurationsWithACommonExterior4D.len_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoWilsonConfigurationsWithACommonExterior4D.coord_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoWilsonConfigurationsWithACommonExterior4D.coord_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoWilsonConfigurationsWithACommonExterior4D.four_factors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoWilsonConfigurationsWithACommonExterior4D.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoWilsonConfigurationsWithACommonExterior4D.aligned' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoWilsonConfigurationsWithACommonExterior4D.exterior_linear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoWilsonConfigurationsWithACommonExterior4D.face_linear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoWilsonConfigurationsWithACommonExterior4D.face_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoWilsonConfigurationsWithACommonExterior4D.signed_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoWilsonConfigurationsWithACommonExterior4D.signed_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoWilsonConfigurationsWithACommonExterior4D.power_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,136 @@
+'Aperanton.TheQuadraticForceTestForDissipationInAWilsonShell4D.Along.mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheQuadraticForceTestForDissipationInAWilsonShell4D.Along.sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheQuadraticForceTestForDissipationInAWilsonShell4D.Along.const_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheQuadraticForceTestForDissipationInAWilsonShell4D.thirdTerm_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheQuadraticForceTestForDissipationInAWilsonShell4D.thirdTerm_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheQuadraticForceTestForDissipationInAWilsonShell4D.thirdTerm_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheQuadraticForceTestForDissipationInAWilsonShell4D.third_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheQuadraticForceTestForDissipationInAWilsonShell4D.third_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheQuadraticForceTestForDissipationInAWilsonShell4D.third_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheQuadraticForceTestForDissipationInAWilsonShell4D.second_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheQuadraticForceTestForDissipationInAWilsonShell4D.second_along' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheQuadraticForceTestForDissipationInAWilsonShell4D.second_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheQuadraticForceTestForDissipationInAWilsonShell4D.full' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheQuadraticForceTestForDissipationInAWilsonShell4D.integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheQuadraticForceTestForDissipationInAWilsonShell4D.by_parts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheQuadraticForceTestForDissipationInAWilsonShell4D.rowTest_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheQuadraticForceTestForDissipationInAWilsonShell4D.rowDeriv_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheQuadraticForceTestForDissipationInAWilsonShell4D.rowTest_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheQuadraticForceTestForDissipationInAWilsonShell4D.pairTerm_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheQuadraticForceTestForDissipationInAWilsonShell4D.pair_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheQuadraticForceTestForDissipationInAWilsonShell4D.test_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheQuadraticForceTestForDissipationInAWilsonShell4D.test_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheQuadraticForceTestForDissipationInAWilsonShell4D.gradient_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheQuadraticForceTestForDissipationInAWilsonShell4D.trace_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheQuadraticForceTestForDissipationInAWilsonShell4D.pair_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheQuadraticForceTestForDissipationInAWilsonShell4D.full_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheQuadraticForceTestForDissipationInAWilsonShell4D.test_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheQuadraticForceTestForDissipationInAWilsonShell4D.shell_turn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheQuadraticForceTestForDissipationInAWilsonShell4D.row_orthogonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheQuadraticForceTestForDissipationInAWilsonShell4D.test_orthogonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheQuadraticForceTestForDissipationInAWilsonShell4D.shell_drop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheQuadraticForceTestForDissipationInAWilsonShell4D.probe_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheQuadraticForceTestForDissipationInAWilsonShell4D.row_linear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheQuadraticForceTestForDissipationInAWilsonShell4D.row_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheQuadraticForceTestForDissipationInAWilsonShell4D.lost_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheQuadraticForceTestForDissipationInAWilsonShell4D.residual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheQuadraticForceTestForDissipationInAWilsonShell4D.detector_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheQuadraticForceTestForDissipationInAWilsonShell4D.detector_pairing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheQuadraticForceTestForDissipationInAWilsonShell4D.dissipation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheQuadraticForceTestForDissipationInAWilsonShell4D.dyadic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheQuadraticForceTestForDissipationInAWilsonShell4D.initial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheQuadraticForceTestForDissipationInAWilsonShell4D.uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheQuadraticForceTestForDissipationInAWilsonShell4D.detected_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheQuadraticForceTestForDissipationInAWilsonShell4D.one_loss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheQuadraticForceTestForDissipationInAWilsonShell4D.sum_loss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

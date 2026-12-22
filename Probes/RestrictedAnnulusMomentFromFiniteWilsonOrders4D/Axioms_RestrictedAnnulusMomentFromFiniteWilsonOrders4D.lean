@@ -1,0 +1,7 @@
+import Aperanton.RestrictedAnnulusMomentFromFiniteWilsonOrders4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.RestrictedAnnulusMomentFromFiniteWilsonOrders4D.marked_integral
+#print axioms Aperanton.RestrictedAnnulusMomentFromFiniteWilsonOrders4D.marked_integrable
+#print axioms Aperanton.RestrictedAnnulusMomentFromFiniteWilsonOrders4D.restricted_mgf_of_dyadic

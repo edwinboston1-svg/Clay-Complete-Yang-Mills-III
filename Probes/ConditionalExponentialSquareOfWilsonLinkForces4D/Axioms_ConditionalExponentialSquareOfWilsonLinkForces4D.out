@@ -1,0 +1,79 @@
+'Aperanton.ConditionalExponentialSquareOfWilsonLinkForces4D.turns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalExponentialSquareOfWilsonLinkForces4D.deficit_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalExponentialSquareOfWilsonLinkForces4D.mixed_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalExponentialSquareOfWilsonLinkForces4D.mixed_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalExponentialSquareOfWilsonLinkForces4D.entry_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalExponentialSquareOfWilsonLinkForces4D.force_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalExponentialSquareOfWilsonLinkForces4D.overlap_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalExponentialSquareOfWilsonLinkForces4D.overlap_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalExponentialSquareOfWilsonLinkForces4D.overlap_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalExponentialSquareOfWilsonLinkForces4D.overlap_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalExponentialSquareOfWilsonLinkForces4D.abs_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalExponentialSquareOfWilsonLinkForces4D.value_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalExponentialSquareOfWilsonLinkForces4D.gradient_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalExponentialSquareOfWilsonLinkForces4D.form_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalExponentialSquareOfWilsonLinkForces4D.value_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalExponentialSquareOfWilsonLinkForces4D.form_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalExponentialSquareOfWilsonLinkForces4D.conditional_stein' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalExponentialSquareOfWilsonLinkForces4D.exp_tangent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalExponentialSquareOfWilsonLinkForces4D.exponential_barrier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalExponentialSquareOfWilsonLinkForces4D.exponential_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalExponentialSquareOfWilsonLinkForces4D.mean_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalExponentialSquareOfWilsonLinkForces4D.single_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalExponentialSquareOfWilsonLinkForces4D.exp_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalExponentialSquareOfWilsonLinkForces4D.corner_exponential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalExponentialSquareOfWilsonLinkForces4D.mean_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalExponentialSquareOfWilsonLinkForces4D.source_exponential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

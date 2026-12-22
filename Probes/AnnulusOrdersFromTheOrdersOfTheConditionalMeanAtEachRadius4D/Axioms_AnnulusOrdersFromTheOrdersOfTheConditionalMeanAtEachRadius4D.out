@@ -1,0 +1,10 @@
+'Aperanton.AnnulusOrdersFromTheOrdersOfTheConditionalMeanAtEachRadius4D.orders_of_average' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnulusOrdersFromTheOrdersOfTheConditionalMeanAtEachRadius4D.annulus_orders_of_orders_at_each_radius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnulusOrdersFromTheOrdersOfTheConditionalMeanAtEachRadius4D.joint_moment_of_orders_at_each_radius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

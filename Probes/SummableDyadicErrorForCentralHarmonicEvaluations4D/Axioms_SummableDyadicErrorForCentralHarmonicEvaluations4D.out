@@ -1,0 +1,37 @@
+'Aperanton.SummableDyadicErrorForCentralHarmonicEvaluations4D.cap_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SummableDyadicErrorForCentralHarmonicEvaluations4D.inner_geometry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SummableDyadicErrorForCentralHarmonicEvaluations4D.penalty_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SummableDyadicErrorForCentralHarmonicEvaluations4D.size_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SummableDyadicErrorForCentralHarmonicEvaluations4D.boundaryConstant_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SummableDyadicErrorForCentralHarmonicEvaluations4D.evaluationConstant_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SummableDyadicErrorForCentralHarmonicEvaluations4D.boundary_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SummableDyadicErrorForCentralHarmonicEvaluations4D.sampling_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SummableDyadicErrorForCentralHarmonicEvaluations4D.normalized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SummableDyadicErrorForCentralHarmonicEvaluations4D.central_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SummableDyadicErrorForCentralHarmonicEvaluations4D.dyadic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SummableDyadicErrorForCentralHarmonicEvaluations4D.doubled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

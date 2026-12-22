@@ -1,0 +1,101 @@
+'Aperanton.UniformCubicDegreeForTheSignedResponseAtAllWilsonCrossings4D.series' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformCubicDegreeForTheSignedResponseAtAllWilsonCrossings4D.rhs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformCubicDegreeForTheSignedResponseAtAllWilsonCrossings4D.series_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformCubicDegreeForTheSignedResponseAtAllWilsonCrossings4D.series_first' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformCubicDegreeForTheSignedResponseAtAllWilsonCrossings4D.coefficient_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformCubicDegreeForTheSignedResponseAtAllWilsonCrossings4D.rhs_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformCubicDegreeForTheSignedResponseAtAllWilsonCrossings4D.solve_rhs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformCubicDegreeForTheSignedResponseAtAllWilsonCrossings4D.capSource' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformCubicDegreeForTheSignedResponseAtAllWilsonCrossings4D.cap_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformCubicDegreeForTheSignedResponseAtAllWilsonCrossings4D.cap_solve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformCubicDegreeForTheSignedResponseAtAllWilsonCrossings4D.series_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformCubicDegreeForTheSignedResponseAtAllWilsonCrossings4D.tail_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformCubicDegreeForTheSignedResponseAtAllWilsonCrossings4D.degree' depends on axioms: [propext]
+'Aperanton.UniformCubicDegreeForTheSignedResponseAtAllWilsonCrossings4D.weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformCubicDegreeForTheSignedResponseAtAllWilsonCrossings4D.weight_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformCubicDegreeForTheSignedResponseAtAllWilsonCrossings4D.row_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformCubicDegreeForTheSignedResponseAtAllWilsonCrossings4D.exp_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformCubicDegreeForTheSignedResponseAtAllWilsonCrossings4D.damp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformCubicDegreeForTheSignedResponseAtAllWilsonCrossings4D.damped_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformCubicDegreeForTheSignedResponseAtAllWilsonCrossings4D.tol' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformCubicDegreeForTheSignedResponseAtAllWilsonCrossings4D.box_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformCubicDegreeForTheSignedResponseAtAllWilsonCrossings4D.signed_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformCubicDegreeForTheSignedResponseAtAllWilsonCrossings4D.totalPrice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformCubicDegreeForTheSignedResponseAtAllWilsonCrossings4D.price_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformCubicDegreeForTheSignedResponseAtAllWilsonCrossings4D.volume_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformCubicDegreeForTheSignedResponseAtAllWilsonCrossings4D.all_couplings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformCubicDegreeForTheSignedResponseAtAllWilsonCrossings4D.readout' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformCubicDegreeForTheSignedResponseAtAllWilsonCrossings4D.geometric_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformCubicDegreeForTheSignedResponseAtAllWilsonCrossings4D.arbitrary_intervals' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformCubicDegreeForTheSignedResponseAtAllWilsonCrossings4D.polynomialPart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformCubicDegreeForTheSignedResponseAtAllWilsonCrossings4D.uniform_moment_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformCubicDegreeForTheSignedResponseAtAllWilsonCrossings4D.uniform_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformCubicDegreeForTheSignedResponseAtAllWilsonCrossings4D.bounded_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformCubicDegreeForTheSignedResponseAtAllWilsonCrossings4D.actual_crossings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

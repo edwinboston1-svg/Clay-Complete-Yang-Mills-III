@@ -1,0 +1,58 @@
+'Aperanton.TrialVectorBoundOfTheExcitedTraceOfTheGramSliceAtTheTimeTwo4D.form_le_of_eigenvalues_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TrialVectorBoundOfTheExcitedTraceOfTheGramSliceAtTheTimeTwo4D.mulVec_sq_le_of_eigenvalues' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TrialVectorBoundOfTheExcitedTraceOfTheGramSliceAtTheTimeTwo4D.dotProduct_mulVec_self_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TrialVectorBoundOfTheExcitedTraceOfTheGramSliceAtTheTimeTwo4D.deflate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TrialVectorBoundOfTheExcitedTraceOfTheGramSliceAtTheTimeTwo4D.deflatedSq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TrialVectorBoundOfTheExcitedTraceOfTheGramSliceAtTheTimeTwo4D.trialBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TrialVectorBoundOfTheExcitedTraceOfTheGramSliceAtTheTimeTwo4D.sum_sq_deflate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TrialVectorBoundOfTheExcitedTraceOfTheGramSliceAtTheTimeTwo4D.deflatedSq_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TrialVectorBoundOfTheExcitedTraceOfTheGramSliceAtTheTimeTwo4D.sum_sq_sub_sq_le_deflatedSq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TrialVectorBoundOfTheExcitedTraceOfTheGramSliceAtTheTimeTwo4D.exists_unit_eigenvector' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TrialVectorBoundOfTheExcitedTraceOfTheGramSliceAtTheTimeTwo4D.trialBound_of_eigenvector' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TrialVectorBoundOfTheExcitedTraceOfTheGramSliceAtTheTimeTwo4D.mulVec_sq_le_gramTopEig_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TrialVectorBoundOfTheExcitedTraceOfTheGramSliceAtTheTimeTwo4D.trace_mul_self_eq_sum_gramEig_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TrialVectorBoundOfTheExcitedTraceOfTheGramSliceAtTheTimeTwo4D.normTrace_two_sub_one_le_trialBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TrialVectorBoundOfTheExcitedTraceOfTheGramSliceAtTheTimeTwo4D.normTrace_two_le_polyPartition4D_mul_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TrialVectorBoundOfTheExcitedTraceOfTheGramSliceAtTheTimeTwo4D.exists_trialBound_eq_excited_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TrialVectorBoundOfTheExcitedTraceOfTheGramSliceAtTheTimeTwo4D.swapDefect4D_two_le_of_eventually_trialBound_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TrialVectorBoundOfTheExcitedTraceOfTheGramSliceAtTheTimeTwo4D.eventually_exists_trialBound_le_of_swapDefect4D_two_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TrialVectorBoundOfTheExcitedTraceOfTheGramSliceAtTheTimeTwo4D.su2_first_rung_of_trial_vectors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

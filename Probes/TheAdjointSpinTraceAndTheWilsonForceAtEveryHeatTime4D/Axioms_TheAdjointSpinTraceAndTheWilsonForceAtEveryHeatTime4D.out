@@ -1,0 +1,121 @@
+'Aperanton.TheAdjointSpinTraceAndTheWilsonForceAtEveryHeatTime4D.comm_pure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointSpinTraceAndTheWilsonForceAtEveryHeatTime4D.tangent_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointSpinTraceAndTheWilsonForceAtEveryHeatTime4D.in_basis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointSpinTraceAndTheWilsonForceAtEveryHeatTime4D.stream_pure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointSpinTraceAndTheWilsonForceAtEveryHeatTime4D.at_site' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointSpinTraceAndTheWilsonForceAtEveryHeatTime4D.scalar_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointSpinTraceAndTheWilsonForceAtEveryHeatTime4D.spin_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointSpinTraceAndTheWilsonForceAtEveryHeatTime4D.at_basis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointSpinTraceAndTheWilsonForceAtEveryHeatTime4D.difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointSpinTraceAndTheWilsonForceAtEveryHeatTime4D.spin_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointSpinTraceAndTheWilsonForceAtEveryHeatTime4D.first_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointSpinTraceAndTheWilsonForceAtEveryHeatTime4D.initial_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointSpinTraceAndTheWilsonForceAtEveryHeatTime4D.initial_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointSpinTraceAndTheWilsonForceAtEveryHeatTime4D.reflect_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointSpinTraceAndTheWilsonForceAtEveryHeatTime4D.reflect_spike' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointSpinTraceAndTheWilsonForceAtEveryHeatTime4D.reflect_pauli' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointSpinTraceAndTheWilsonForceAtEveryHeatTime4D.reflect_advance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointSpinTraceAndTheWilsonForceAtEveryHeatTime4D.reflect_retreat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointSpinTraceAndTheWilsonForceAtEveryHeatTime4D.reflect_axis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointSpinTraceAndTheWilsonForceAtEveryHeatTime4D.reflect_heat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointSpinTraceAndTheWilsonForceAtEveryHeatTime4D.reflect_evolve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointSpinTraceAndTheWilsonForceAtEveryHeatTime4D.reflect_green' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointSpinTraceAndTheWilsonForceAtEveryHeatTime4D.reflect_stream' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointSpinTraceAndTheWilsonForceAtEveryHeatTime4D.reflect_pairing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointSpinTraceAndTheWilsonForceAtEveryHeatTime4D.polar_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointSpinTraceAndTheWilsonForceAtEveryHeatTime4D.green_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointSpinTraceAndTheWilsonForceAtEveryHeatTime4D.stream_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointSpinTraceAndTheWilsonForceAtEveryHeatTime4D.polarized_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointSpinTraceAndTheWilsonForceAtEveryHeatTime4D.component_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointSpinTraceAndTheWilsonForceAtEveryHeatTime4D.mean_component' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointSpinTraceAndTheWilsonForceAtEveryHeatTime4D.torque_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointSpinTraceAndTheWilsonForceAtEveryHeatTime4D.torque_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointSpinTraceAndTheWilsonForceAtEveryHeatTime4D.mean_torque' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointSpinTraceAndTheWilsonForceAtEveryHeatTime4D.pair_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointSpinTraceAndTheWilsonForceAtEveryHeatTime4D.correction_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointSpinTraceAndTheWilsonForceAtEveryHeatTime4D.angular_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointSpinTraceAndTheWilsonForceAtEveryHeatTime4D.work_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointSpinTraceAndTheWilsonForceAtEveryHeatTime4D.residual_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointSpinTraceAndTheWilsonForceAtEveryHeatTime4D.spin_force' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointSpinTraceAndTheWilsonForceAtEveryHeatTime4D.mean_correction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

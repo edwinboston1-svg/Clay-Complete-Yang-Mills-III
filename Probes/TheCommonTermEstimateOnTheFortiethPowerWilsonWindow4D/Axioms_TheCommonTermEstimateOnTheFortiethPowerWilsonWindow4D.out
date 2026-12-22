@@ -1,0 +1,37 @@
+'Aperanton.TheCommonTermEstimateOnTheFortiethPowerWilsonWindow4D.curl_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCommonTermEstimateOnTheFortiethPowerWilsonWindow4D.signed_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCommonTermEstimateOnTheFortiethPowerWilsonWindow4D.error_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCommonTermEstimateOnTheFortiethPowerWilsonWindow4D.chart_sizes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCommonTermEstimateOnTheFortiethPowerWilsonWindow4D.entry_growth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCommonTermEstimateOnTheFortiethPowerWilsonWindow4D.energy_growth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCommonTermEstimateOnTheFortiethPowerWilsonWindow4D.power_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCommonTermEstimateOnTheFortiethPowerWilsonWindow4D.power_eight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCommonTermEstimateOnTheFortiethPowerWilsonWindow4D.with_offset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCommonTermEstimateOnTheFortiethPowerWilsonWindow4D.common_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCommonTermEstimateOnTheFortiethPowerWilsonWindow4D.price40_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCommonTermEstimateOnTheFortiethPowerWilsonWindow4D.simultaneous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

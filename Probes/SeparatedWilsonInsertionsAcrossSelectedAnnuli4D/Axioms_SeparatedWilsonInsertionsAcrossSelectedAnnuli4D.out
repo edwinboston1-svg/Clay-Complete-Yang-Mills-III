@@ -1,0 +1,134 @@
+'Aperanton.SeparatedWilsonInsertionsAcrossSelectedAnnuli4D.annular_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedWilsonInsertionsAcrossSelectedAnnuli4D.selected_pin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedWilsonInsertionsAcrossSelectedAnnuli4D.selected_covariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedWilsonInsertionsAcrossSelectedAnnuli4D.Pin.covariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedWilsonInsertionsAcrossSelectedAnnuli4D.decay_by_selection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedWilsonInsertionsAcrossSelectedAnnuli4D.Pin.hessian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedWilsonInsertionsAcrossSelectedAnnuli4D.reach_mono' depends on axioms: [propext, Quot.sound]
+'Aperanton.SeparatedWilsonInsertionsAcrossSelectedAnnuli4D.choose_groups' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedWilsonInsertionsAcrossSelectedAnnuli4D.smooth_face' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedWilsonInsertionsAcrossSelectedAnnuli4D.sparse_pin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedWilsonInsertionsAcrossSelectedAnnuli4D.many_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedWilsonInsertionsAcrossSelectedAnnuli4D.crowded_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedWilsonInsertionsAcrossSelectedAnnuli4D.uncrowded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedWilsonInsertionsAcrossSelectedAnnuli4D.discard_many' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedWilsonInsertionsAcrossSelectedAnnuli4D.discard_crowded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedWilsonInsertionsAcrossSelectedAnnuli4D.log_width' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedWilsonInsertionsAcrossSelectedAnnuli4D.log_room' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedWilsonInsertionsAcrossSelectedAnnuli4D.exp_room' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedWilsonInsertionsAcrossSelectedAnnuli4D.width_volume' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedWilsonInsertionsAcrossSelectedAnnuli4D.horizon_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedWilsonInsertionsAcrossSelectedAnnuli4D.horizon_rates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedWilsonInsertionsAcrossSelectedAnnuli4D.exp_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedWilsonInsertionsAcrossSelectedAnnuli4D.many_centres' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedWilsonInsertionsAcrossSelectedAnnuli4D.pickupRate_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedWilsonInsertionsAcrossSelectedAnnuli4D.retained_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedWilsonInsertionsAcrossSelectedAnnuli4D.average_with_exception' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedWilsonInsertionsAcrossSelectedAnnuli4D.average_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedWilsonInsertionsAcrossSelectedAnnuli4D.abs_sliceCov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedWilsonInsertionsAcrossSelectedAnnuli4D.integrated_covariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedWilsonInsertionsAcrossSelectedAnnuli4D.wilson_covariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedWilsonInsertionsAcrossSelectedAnnuli4D.clipped_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedWilsonInsertionsAcrossSelectedAnnuli4D.clipped_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedWilsonInsertionsAcrossSelectedAnnuli4D.clip_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedWilsonInsertionsAcrossSelectedAnnuli4D.Pin.compare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedWilsonInsertionsAcrossSelectedAnnuli4D.Pin.comparison_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedWilsonInsertionsAcrossSelectedAnnuli4D.Pin.relative_variance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedWilsonInsertionsAcrossSelectedAnnuli4D.Pin.relative_covariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedWilsonInsertionsAcrossSelectedAnnuli4D.pickup_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedWilsonInsertionsAcrossSelectedAnnuli4D.pickup_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedWilsonInsertionsAcrossSelectedAnnuli4D.average_pickup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedWilsonInsertionsAcrossSelectedAnnuli4D.pickup_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedWilsonInsertionsAcrossSelectedAnnuli4D.pair_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedWilsonInsertionsAcrossSelectedAnnuli4D.average_scale_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedWilsonInsertionsAcrossSelectedAnnuli4D.integrated_relative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedWilsonInsertionsAcrossSelectedAnnuli4D.wilson_relative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

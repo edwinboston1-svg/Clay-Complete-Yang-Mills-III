@@ -1,0 +1,82 @@
+'Aperanton.FromDiffusiveWilsonRelaxationToTheEighthPowerWithoutLogLoss4D.avg_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FromDiffusiveWilsonRelaxationToTheEighthPowerWithoutLogLoss4D.avg_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FromDiffusiveWilsonRelaxationToTheEighthPowerWithoutLogLoss4D.avg_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FromDiffusiveWilsonRelaxationToTheEighthPowerWithoutLogLoss4D.avg_equation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FromDiffusiveWilsonRelaxationToTheEighthPowerWithoutLogLoss4D.smooth_equation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FromDiffusiveWilsonRelaxationToTheEighthPowerWithoutLogLoss4D.smooth_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FromDiffusiveWilsonRelaxationToTheEighthPowerWithoutLogLoss4D.smooth_drop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FromDiffusiveWilsonRelaxationToTheEighthPowerWithoutLogLoss4D.smooth_over_time' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FromDiffusiveWilsonRelaxationToTheEighthPowerWithoutLogLoss4D.root_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FromDiffusiveWilsonRelaxationToTheEighthPowerWithoutLogLoss4D.root_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FromDiffusiveWilsonRelaxationToTheEighthPowerWithoutLogLoss4D.root_prev' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FromDiffusiveWilsonRelaxationToTheEighthPowerWithoutLogLoss4D.root_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FromDiffusiveWilsonRelaxationToTheEighthPowerWithoutLogLoss4D.root_horizon' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FromDiffusiveWilsonRelaxationToTheEighthPowerWithoutLogLoss4D.scale_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FromDiffusiveWilsonRelaxationToTheEighthPowerWithoutLogLoss4D.scale_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FromDiffusiveWilsonRelaxationToTheEighthPowerWithoutLogLoss4D.fourth_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FromDiffusiveWilsonRelaxationToTheEighthPowerWithoutLogLoss4D.outer_cts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FromDiffusiveWilsonRelaxationToTheEighthPowerWithoutLogLoss4D.outer_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FromDiffusiveWilsonRelaxationToTheEighthPowerWithoutLogLoss4D.reverse_odd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FromDiffusiveWilsonRelaxationToTheEighthPowerWithoutLogLoss4D.overlap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FromDiffusiveWilsonRelaxationToTheEighthPowerWithoutLogLoss4D.heat_equation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FromDiffusiveWilsonRelaxationToTheEighthPowerWithoutLogLoss4D.square_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FromDiffusiveWilsonRelaxationToTheEighthPowerWithoutLogLoss4D.reading_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FromDiffusiveWilsonRelaxationToTheEighthPowerWithoutLogLoss4D.eighth_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FromDiffusiveWilsonRelaxationToTheEighthPowerWithoutLogLoss4D.peak_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FromDiffusiveWilsonRelaxationToTheEighthPowerWithoutLogLoss4D.peak_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FromDiffusiveWilsonRelaxationToTheEighthPowerWithoutLogLoss4D.all_radii' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,34 @@
+'Aperanton.AmplitudeSubstitutionAtEveryGaussianWilsonLevel4D.level_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AmplitudeSubstitutionAtEveryGaussianWilsonLevel4D.level_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AmplitudeSubstitutionAtEveryGaussianWilsonLevel4D.amplitude_comp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AmplitudeSubstitutionAtEveryGaussianWilsonLevel4D.amplitude_c0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AmplitudeSubstitutionAtEveryGaussianWilsonLevel4D.amplitude_c1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AmplitudeSubstitutionAtEveryGaussianWilsonLevel4D.amplitude_c2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AmplitudeSubstitutionAtEveryGaussianWilsonLevel4D.amplitude_adjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AmplitudeSubstitutionAtEveryGaussianWilsonLevel4D.amplitude_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AmplitudeSubstitutionAtEveryGaussianWilsonLevel4D.amplitude_logDet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AmplitudeSubstitutionAtEveryGaussianWilsonLevel4D.amplitude_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AmplitudeSubstitutionAtEveryGaussianWilsonLevel4D.amplitude_level_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

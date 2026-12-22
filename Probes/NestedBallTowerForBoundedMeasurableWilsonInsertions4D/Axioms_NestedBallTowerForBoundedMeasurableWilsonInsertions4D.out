@@ -1,0 +1,25 @@
+'Aperanton.NestedBallTowerForBoundedMeasurableWilsonInsertions4D.freeze_integral_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallTowerForBoundedMeasurableWilsonInsertions4D.average_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallTowerForBoundedMeasurableWilsonInsertions4D.average_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallTowerForBoundedMeasurableWilsonInsertions4D.patch_inside_freeze' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallTowerForBoundedMeasurableWilsonInsertions4D.average_tower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallTowerForBoundedMeasurableWilsonInsertions4D.average_pull' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallTowerForBoundedMeasurableWilsonInsertions4D.ball_patch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NestedBallTowerForBoundedMeasurableWilsonInsertions4D.measurable_nested' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

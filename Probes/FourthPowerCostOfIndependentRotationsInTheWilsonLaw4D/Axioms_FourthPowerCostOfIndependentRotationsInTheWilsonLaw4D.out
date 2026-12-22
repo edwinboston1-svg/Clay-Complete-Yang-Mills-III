@@ -1,0 +1,209 @@
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.loss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.loss_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.reciprocal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.evenRatio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.Bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.ratio_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.even_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.inv_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.ratio_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.even_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.square_move' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.even_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.tilt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.Separate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.expense' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.tilt_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.tilt_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.tilt_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.tilt_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.even_move' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.product_response' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.ratio_action' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.action_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.wilson_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.target' depends on axioms: [propext, Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.rotate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.restrictTo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.Incident' depends on axioms: [propext, Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.Spaced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.restrict_insert' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.outside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.inv_rotate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.commute_rotate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.ratio_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.wilson_separate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.single_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.swap_diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.reversible_rotation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.frame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.flipAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.flip_same' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.flip_other' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.flip_other_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.density_flip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.tilt_flip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.even_removal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.removal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.mass_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.sign_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.small_loss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.expense_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.rate_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.fourth_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.parity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.parity_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.parallel_targets' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.parallel_face' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.color_spaced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.fourth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.fourth_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.bounded_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.flip_external' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.split_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.parallel_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.cost_summable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.thin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D.interval_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

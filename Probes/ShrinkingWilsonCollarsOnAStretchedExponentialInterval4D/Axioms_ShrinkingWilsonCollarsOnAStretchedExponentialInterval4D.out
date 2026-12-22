@@ -1,0 +1,26 @@
+'Aperanton.ShrinkingWilsonCollarsOnAStretchedExponentialInterval4D.units_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShrinkingWilsonCollarsOnAStretchedExponentialInterval4D.units_cost' depends on axioms: [propext]
+'Aperanton.ShrinkingWilsonCollarsOnAStretchedExponentialInterval4D.toll_pos_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShrinkingWilsonCollarsOnAStretchedExponentialInterval4D.toll_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShrinkingWilsonCollarsOnAStretchedExponentialInterval4D.width_short' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShrinkingWilsonCollarsOnAStretchedExponentialInterval4D.short_fit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShrinkingWilsonCollarsOnAStretchedExponentialInterval4D.exception_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShrinkingWilsonCollarsOnAStretchedExponentialInterval4D.eventual_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShrinkingWilsonCollarsOnAStretchedExponentialInterval4D.mixing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

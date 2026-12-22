@@ -1,0 +1,110 @@
+'Aperanton.ACommonEnergyWindowForTheTwoWilsonBoxes4D.contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ACommonEnergyWindowForTheTwoWilsonBoxes4D.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ACommonEnergyWindowForTheTwoWilsonBoxes4D.window_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACommonEnergyWindowForTheTwoWilsonBoxes4D.tails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ACommonEnergyWindowForTheTwoWilsonBoxes4D.volume_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACommonEnergyWindowForTheTwoWilsonBoxes4D.pressure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACommonEnergyWindowForTheTwoWilsonBoxes4D.pressure_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACommonEnergyWindowForTheTwoWilsonBoxes4D.pressure_lipschitz' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACommonEnergyWindowForTheTwoWilsonBoxes4D.width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ACommonEnergyWindowForTheTwoWilsonBoxes4D.width_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACommonEnergyWindowForTheTwoWilsonBoxes4D.curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ACommonEnergyWindowForTheTwoWilsonBoxes4D.volume_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACommonEnergyWindowForTheTwoWilsonBoxes4D.volume_full' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACommonEnergyWindowForTheTwoWilsonBoxes4D.pressure_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACommonEnergyWindowForTheTwoWilsonBoxes4D.pressure_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACommonEnergyWindowForTheTwoWilsonBoxes4D.centered_tails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACommonEnergyWindowForTheTwoWilsonBoxes4D.center_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACommonEnergyWindowForTheTwoWilsonBoxes4D.volume_ceiling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACommonEnergyWindowForTheTwoWilsonBoxes4D.center_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACommonEnergyWindowForTheTwoWilsonBoxes4D.defect_surface' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACommonEnergyWindowForTheTwoWilsonBoxes4D.half_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACommonEnergyWindowForTheTwoWilsonBoxes4D.full_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACommonEnergyWindowForTheTwoWilsonBoxes4D.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ACommonEnergyWindowForTheTwoWilsonBoxes4D.two_descriptions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACommonEnergyWindowForTheTwoWilsonBoxes4D.center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ACommonEnergyWindowForTheTwoWilsonBoxes4D.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ACommonEnergyWindowForTheTwoWilsonBoxes4D.common_tails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACommonEnergyWindowForTheTwoWilsonBoxes4D.width_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACommonEnergyWindowForTheTwoWilsonBoxes4D.radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ACommonEnergyWindowForTheTwoWilsonBoxes4D.radius_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACommonEnergyWindowForTheTwoWilsonBoxes4D.radius_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACommonEnergyWindowForTheTwoWilsonBoxes4D.radius_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACommonEnergyWindowForTheTwoWilsonBoxes4D.loss_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACommonEnergyWindowForTheTwoWilsonBoxes4D.error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ACommonEnergyWindowForTheTwoWilsonBoxes4D.bound_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACommonEnergyWindowForTheTwoWilsonBoxes4D.error_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACommonEnergyWindowForTheTwoWilsonBoxes4D.error_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACommonEnergyWindowForTheTwoWilsonBoxes4D.simultaneous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACommonEnergyWindowForTheTwoWilsonBoxes4D.restrictedZ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACommonEnergyWindowForTheTwoWilsonBoxes4D.restricted_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACommonEnergyWindowForTheTwoWilsonBoxes4D.truncated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACommonEnergyWindowForTheTwoWilsonBoxes4D.signed_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACommonEnergyWindowForTheTwoWilsonBoxes4D.signed_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

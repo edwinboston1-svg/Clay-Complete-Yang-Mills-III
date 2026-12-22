@@ -1,0 +1,7 @@
+import Aperanton.UniformExponentialMomentForTheActualStapledWilsonLink4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.UniformExponentialMomentForTheActualStapledWilsonLink4D.link_numerator
+#print axioms Aperanton.UniformExponentialMomentForTheActualStapledWilsonLink4D.link_exp
+#print axioms Aperanton.UniformExponentialMomentForTheActualStapledWilsonLink4D.corner_link_exp

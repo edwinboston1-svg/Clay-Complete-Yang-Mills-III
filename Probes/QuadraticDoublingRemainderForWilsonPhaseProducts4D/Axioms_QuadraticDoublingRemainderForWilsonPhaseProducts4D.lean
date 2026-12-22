@@ -1,0 +1,10 @@
+import Aperanton.QuadraticDoublingRemainderForWilsonPhaseProducts4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.QuadraticDoublingRemainderForWilsonPhaseProducts4D.constant_control
+#print axioms Aperanton.QuadraticDoublingRemainderForWilsonPhaseProducts4D.coordinate_control
+#print axioms Aperanton.QuadraticDoublingRemainderForWilsonPhaseProducts4D.Control.add
+#print axioms Aperanton.QuadraticDoublingRemainderForWilsonPhaseProducts4D.Control.neg
+#print axioms Aperanton.QuadraticDoublingRemainderForWilsonPhaseProducts4D.Control.conjugate
+#print axioms Aperanton.QuadraticDoublingRemainderForWilsonPhaseProducts4D.Control.mul

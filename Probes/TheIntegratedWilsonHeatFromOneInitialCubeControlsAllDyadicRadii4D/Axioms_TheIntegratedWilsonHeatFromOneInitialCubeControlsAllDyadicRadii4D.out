@@ -1,0 +1,61 @@
+'Aperanton.TheIntegratedWilsonHeatFromOneInitialCubeControlsAllDyadicRadii4D.update_diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheIntegratedWilsonHeatFromOneInitialCubeControlsAllDyadicRadii4D.step_diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheIntegratedWilsonHeatFromOneInitialCubeControlsAllDyadicRadii4D.step_between' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheIntegratedWilsonHeatFromOneInitialCubeControlsAllDyadicRadii4D.bathe_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheIntegratedWilsonHeatFromOneInitialCubeControlsAllDyadicRadii4D.back_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheIntegratedWilsonHeatFromOneInitialCubeControlsAllDyadicRadii4D.back_even' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheIntegratedWilsonHeatFromOneInitialCubeControlsAllDyadicRadii4D.back_odd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheIntegratedWilsonHeatFromOneInitialCubeControlsAllDyadicRadii4D.back_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheIntegratedWilsonHeatFromOneInitialCubeControlsAllDyadicRadii4D.back_anti' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheIntegratedWilsonHeatFromOneInitialCubeControlsAllDyadicRadii4D.potential_cts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheIntegratedWilsonHeatFromOneInitialCubeControlsAllDyadicRadii4D.potential_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheIntegratedWilsonHeatFromOneInitialCubeControlsAllDyadicRadii4D.corner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheIntegratedWilsonHeatFromOneInitialCubeControlsAllDyadicRadii4D.drive_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheIntegratedWilsonHeatFromOneInitialCubeControlsAllDyadicRadii4D.remaining_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheIntegratedWilsonHeatFromOneInitialCubeControlsAllDyadicRadii4D.remaining_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheIntegratedWilsonHeatFromOneInitialCubeControlsAllDyadicRadii4D.against_return' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheIntegratedWilsonHeatFromOneInitialCubeControlsAllDyadicRadii4D.tail_paid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheIntegratedWilsonHeatFromOneInitialCubeControlsAllDyadicRadii4D.accumulated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheIntegratedWilsonHeatFromOneInitialCubeControlsAllDyadicRadii4D.dyadic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheIntegratedWilsonHeatFromOneInitialCubeControlsAllDyadicRadii4D.response_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

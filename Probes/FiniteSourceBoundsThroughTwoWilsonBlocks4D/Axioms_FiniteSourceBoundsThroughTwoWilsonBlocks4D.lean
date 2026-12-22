@@ -1,0 +1,12 @@
+import Aperanton.FiniteSourceBoundsThroughTwoWilsonBlocks4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.FiniteSourceBoundsThroughTwoWilsonBlocks4D.log_window
+#print axioms Aperanton.FiniteSourceBoundsThroughTwoWilsonBlocks4D.retained_window
+#print axioms Aperanton.FiniteSourceBoundsThroughTwoWilsonBlocks4D.mass_window
+#print axioms Aperanton.FiniteSourceBoundsThroughTwoWilsonBlocks4D.signed_mass_window
+#print axioms Aperanton.FiniteSourceBoundsThroughTwoWilsonBlocks4D.ball_window
+#print axioms Aperanton.FiniteSourceBoundsThroughTwoWilsonBlocks4D.annulus_window
+#print axioms Aperanton.FiniteSourceBoundsThroughTwoWilsonBlocks4D.annulus_scaled_window
+#print axioms Aperanton.FiniteSourceBoundsThroughTwoWilsonBlocks4D.annulus_exponential_comparison

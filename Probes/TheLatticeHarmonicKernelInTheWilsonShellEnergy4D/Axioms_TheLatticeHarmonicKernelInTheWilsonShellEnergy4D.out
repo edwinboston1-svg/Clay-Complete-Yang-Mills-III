@@ -1,0 +1,34 @@
+'Aperanton.TheLatticeHarmonicKernelInTheWilsonShellEnergy4D.simple_contact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLatticeHarmonicKernelInTheWilsonShellEnergy4D.expand_remainder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLatticeHarmonicKernelInTheWilsonShellEnergy4D.sum_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLatticeHarmonicKernelInTheWilsonShellEnergy4D.sum_contact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLatticeHarmonicKernelInTheWilsonShellEnergy4D.kernel_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLatticeHarmonicKernelInTheWilsonShellEnergy4D.kernel_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLatticeHarmonicKernelInTheWilsonShellEnergy4D.sum_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLatticeHarmonicKernelInTheWilsonShellEnergy4D.response_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLatticeHarmonicKernelInTheWilsonShellEnergy4D.cross_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLatticeHarmonicKernelInTheWilsonShellEnergy4D.sum_kernel_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLatticeHarmonicKernelInTheWilsonShellEnergy4D.wilson_shell_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,91 @@
+'Aperanton.AbsoluteDifferenceOfOppositeWilsonCutsAndTheExactColdCriterion4D.joint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AbsoluteDifferenceOfOppositeWilsonCutsAndTheExactColdCriterion4D.product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AbsoluteDifferenceOfOppositeWilsonCutsAndTheExactColdCriterion4D.variation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AbsoluteDifferenceOfOppositeWilsonCutsAndTheExactColdCriterion4D.overlap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AbsoluteDifferenceOfOppositeWilsonCutsAndTheExactColdCriterion4D.joint_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AbsoluteDifferenceOfOppositeWilsonCutsAndTheExactColdCriterion4D.product_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AbsoluteDifferenceOfOppositeWilsonCutsAndTheExactColdCriterion4D.joint_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AbsoluteDifferenceOfOppositeWilsonCutsAndTheExactColdCriterion4D.joint_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AbsoluteDifferenceOfOppositeWilsonCutsAndTheExactColdCriterion4D.product_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AbsoluteDifferenceOfOppositeWilsonCutsAndTheExactColdCriterion4D.overlap_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AbsoluteDifferenceOfOppositeWilsonCutsAndTheExactColdCriterion4D.row_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AbsoluteDifferenceOfOppositeWilsonCutsAndTheExactColdCriterion4D.row_overlap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AbsoluteDifferenceOfOppositeWilsonCutsAndTheExactColdCriterion4D.loss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AbsoluteDifferenceOfOppositeWilsonCutsAndTheExactColdCriterion4D.loss_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AbsoluteDifferenceOfOppositeWilsonCutsAndTheExactColdCriterion4D.weights' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AbsoluteDifferenceOfOppositeWilsonCutsAndTheExactColdCriterion4D.loss_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AbsoluteDifferenceOfOppositeWilsonCutsAndTheExactColdCriterion4D.distance_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AbsoluteDifferenceOfOppositeWilsonCutsAndTheExactColdCriterion4D.capture_loss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AbsoluteDifferenceOfOppositeWilsonCutsAndTheExactColdCriterion4D.variation_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AbsoluteDifferenceOfOppositeWilsonCutsAndTheExactColdCriterion4D.variation_to_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AbsoluteDifferenceOfOppositeWilsonCutsAndTheExactColdCriterion4D.defect_to_variation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AbsoluteDifferenceOfOppositeWilsonCutsAndTheExactColdCriterion4D.difference_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AbsoluteDifferenceOfOppositeWilsonCutsAndTheExactColdCriterion4D.small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AbsoluteDifferenceOfOppositeWilsonCutsAndTheExactColdCriterion4D.low_of_variation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AbsoluteDifferenceOfOppositeWilsonCutsAndTheExactColdCriterion4D.all_larger' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AbsoluteDifferenceOfOppositeWilsonCutsAndTheExactColdCriterion4D.all_precisions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AbsoluteDifferenceOfOppositeWilsonCutsAndTheExactColdCriterion4D.cold_of_variation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AbsoluteDifferenceOfOppositeWilsonCutsAndTheExactColdCriterion4D.failure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AbsoluteDifferenceOfOppositeWilsonCutsAndTheExactColdCriterion4D.low_iff_variation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AbsoluteDifferenceOfOppositeWilsonCutsAndTheExactColdCriterion4D.wall1_of_variation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

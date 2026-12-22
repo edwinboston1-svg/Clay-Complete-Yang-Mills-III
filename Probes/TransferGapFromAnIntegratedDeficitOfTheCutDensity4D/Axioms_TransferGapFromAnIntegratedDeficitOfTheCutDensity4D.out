@@ -1,0 +1,118 @@
+'Aperanton.TransferGapFromAnIntegratedDeficitOfTheCutDensity4D.amplitude' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransferGapFromAnIntegratedDeficitOfTheCutDensity4D.radius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransferGapFromAnIntegratedDeficitOfTheCutDensity4D.missing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransferGapFromAnIntegratedDeficitOfTheCutDensity4D.Shortfall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransferGapFromAnIntegratedDeficitOfTheCutDensity4D.form' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransferGapFromAnIntegratedDeficitOfTheCutDensity4D.Ceiling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransferGapFromAnIntegratedDeficitOfTheCutDensity4D.amplitude_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransferGapFromAnIntegratedDeficitOfTheCutDensity4D.radius_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransferGapFromAnIntegratedDeficitOfTheCutDensity4D.amplitude_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransferGapFromAnIntegratedDeficitOfTheCutDensity4D.amplitude_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransferGapFromAnIntegratedDeficitOfTheCutDensity4D.missing_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransferGapFromAnIntegratedDeficitOfTheCutDensity4D.form_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransferGapFromAnIntegratedDeficitOfTheCutDensity4D.product_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransferGapFromAnIntegratedDeficitOfTheCutDensity4D.pair_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransferGapFromAnIntegratedDeficitOfTheCutDensity4D.form_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransferGapFromAnIntegratedDeficitOfTheCutDensity4D.form_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransferGapFromAnIntegratedDeficitOfTheCutDensity4D.point_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransferGapFromAnIntegratedDeficitOfTheCutDensity4D.form_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransferGapFromAnIntegratedDeficitOfTheCutDensity4D.excess' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransferGapFromAnIntegratedDeficitOfTheCutDensity4D.excess_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransferGapFromAnIntegratedDeficitOfTheCutDensity4D.excess_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransferGapFromAnIntegratedDeficitOfTheCutDensity4D.excess_form' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransferGapFromAnIntegratedDeficitOfTheCutDensity4D.form_abs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransferGapFromAnIntegratedDeficitOfTheCutDensity4D.loss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransferGapFromAnIntegratedDeficitOfTheCutDensity4D.vacuum_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransferGapFromAnIntegratedDeficitOfTheCutDensity4D.centered_gain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransferGapFromAnIntegratedDeficitOfTheCutDensity4D.centered_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransferGapFromAnIntegratedDeficitOfTheCutDensity4D.schur' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransferGapFromAnIntegratedDeficitOfTheCutDensity4D.linear_evolve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransferGapFromAnIntegratedDeficitOfTheCutDensity4D.linear_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransferGapFromAnIntegratedDeficitOfTheCutDensity4D.combo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransferGapFromAnIntegratedDeficitOfTheCutDensity4D.two_modes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransferGapFromAnIntegratedDeficitOfTheCutDensity4D.two_mode_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransferGapFromAnIntegratedDeficitOfTheCutDensity4D.amplitude_compare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransferGapFromAnIntegratedDeficitOfTheCutDensity4D.radius_compare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransferGapFromAnIntegratedDeficitOfTheCutDensity4D.missing_compare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransferGapFromAnIntegratedDeficitOfTheCutDensity4D.shortfall_compare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransferGapFromAnIntegratedDeficitOfTheCutDensity4D.ratio_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransferGapFromAnIntegratedDeficitOfTheCutDensity4D.gap_of_shortfall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,85 @@
+'Aperanton.ThePositiveTimeCriterionAtTheActualWilsonComparison4D.toPositive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePositiveTimeCriterionAtTheActualWilsonComparison4D.ofPositive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePositiveTimeCriterionAtTheActualWilsonComparison4D.sameChain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePositiveTimeCriterionAtTheActualWilsonComparison4D.wall1_equivalent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePositiveTimeCriterionAtTheActualWilsonComparison4D.every_volume_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePositiveTimeCriterionAtTheActualWilsonComparison4D.expectation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePositiveTimeCriterionAtTheActualWilsonComparison4D.expectation_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePositiveTimeCriterionAtTheActualWilsonComparison4D.expectation_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePositiveTimeCriterionAtTheActualWilsonComparison4D.corr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePositiveTimeCriterionAtTheActualWilsonComparison4D.wilson_product_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePositiveTimeCriterionAtTheActualWilsonComparison4D.schwinger_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePositiveTimeCriterionAtTheActualWilsonComparison4D.corr_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePositiveTimeCriterionAtTheActualWilsonComparison4D.periodOne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePositiveTimeCriterionAtTheActualWilsonComparison4D.schwinger' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePositiveTimeCriterionAtTheActualWilsonComparison4D.positive_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePositiveTimeCriterionAtTheActualWilsonComparison4D.schwinger_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePositiveTimeCriterionAtTheActualWilsonComparison4D.agrees_on_real_fields' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePositiveTimeCriterionAtTheActualWilsonComparison4D.infinite_of_connected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePositiveTimeCriterionAtTheActualWilsonComparison4D.wilson' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePositiveTimeCriterionAtTheActualWilsonComparison4D.actual_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePositiveTimeCriterionAtTheActualWilsonComparison4D.actual_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePositiveTimeCriterionAtTheActualWilsonComparison4D.actual_schwinger' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePositiveTimeCriterionAtTheActualWilsonComparison4D.actual_real_schwinger' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePositiveTimeCriterionAtTheActualWilsonComparison4D.wall1_iff_sequence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePositiveTimeCriterionAtTheActualWilsonComparison4D.concrete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePositiveTimeCriterionAtTheActualWilsonComparison4D.positive_wall1_of_low' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePositiveTimeCriterionAtTheActualWilsonComparison4D.positive_wall1_of_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThePositiveTimeCriterionAtTheActualWilsonComparison4D.from_low_and_correlators' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

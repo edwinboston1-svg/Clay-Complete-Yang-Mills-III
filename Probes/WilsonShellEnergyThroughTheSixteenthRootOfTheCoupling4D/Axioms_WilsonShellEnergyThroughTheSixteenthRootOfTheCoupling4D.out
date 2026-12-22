@@ -1,0 +1,34 @@
+'Aperanton.WilsonShellEnergyThroughTheSixteenthRootOfTheCoupling4D.radius_choice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonShellEnergyThroughTheSixteenthRootOfTheCoupling4D.parameters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonShellEnergyThroughTheSixteenthRootOfTheCoupling4D.sliceConstant_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonShellEnergyThroughTheSixteenthRootOfTheCoupling4D.scaled_planes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonShellEnergyThroughTheSixteenthRootOfTheCoupling4D.scaled_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonShellEnergyThroughTheSixteenthRootOfTheCoupling4D.scaled_shell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonShellEnergyThroughTheSixteenthRootOfTheCoupling4D.constant_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonShellEnergyThroughTheSixteenthRootOfTheCoupling4D.inner_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonShellEnergyThroughTheSixteenthRootOfTheCoupling4D.joint_estimate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonShellEnergyThroughTheSixteenthRootOfTheCoupling4D.through_sixteen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonShellEnergyThroughTheSixteenthRootOfTheCoupling4D.restricted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

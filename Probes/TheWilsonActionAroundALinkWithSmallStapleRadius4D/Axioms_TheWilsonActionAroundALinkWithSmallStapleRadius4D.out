@@ -1,0 +1,105 @@
+'Aperanton.TheWilsonActionAroundALinkWithSmallStapleRadius4D.transpose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionAroundALinkWithSmallStapleRadius4D.turn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionAroundALinkWithSmallStapleRadius4D.reverse_leg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionAroundALinkWithSmallStapleRadius4D.start_leg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionAroundALinkWithSmallStapleRadius4D.corners' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionAroundALinkWithSmallStapleRadius4D.loss_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionAroundALinkWithSmallStapleRadius4D.loss_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionAroundALinkWithSmallStapleRadius4D.center' depends on axioms: [propext, Quot.sound]
+'Aperanton.TheWilsonActionAroundALinkWithSmallStapleRadius4D.unit_val' depends on axioms: [propext, Quot.sound]
+'Aperanton.TheWilsonActionAroundALinkWithSmallStapleRadius4D.advance' depends on axioms: [propext, Quot.sound]
+'Aperanton.TheWilsonActionAroundALinkWithSmallStapleRadius4D.axis_step' depends on axioms: [propext, Quot.sound]
+'Aperanton.TheWilsonActionAroundALinkWithSmallStapleRadius4D.axis_bottom' depends on axioms: [propext, Quot.sound]
+'Aperanton.TheWilsonActionAroundALinkWithSmallStapleRadius4D.fixed_sym' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionAroundALinkWithSmallStapleRadius4D.pull_time' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionAroundALinkWithSmallStapleRadius4D.pull_space' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionAroundALinkWithSmallStapleRadius4D.total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionAroundALinkWithSmallStapleRadius4D.patch_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionAroundALinkWithSmallStapleRadius4D.in_core' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionAroundALinkWithSmallStapleRadius4D.point_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionAroundALinkWithSmallStapleRadius4D.no_repeat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionAroundALinkWithSmallStapleRadius4D.image_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionAroundALinkWithSmallStapleRadius4D.nn_loss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionAroundALinkWithSmallStapleRadius4D.patch_to_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionAroundALinkWithSmallStapleRadius4D.at_origin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionAroundALinkWithSmallStapleRadius4D.image_incident' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionAroundALinkWithSmallStapleRadius4D.incident_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionAroundALinkWithSmallStapleRadius4D.key_inj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionAroundALinkWithSmallStapleRadius4D.incident_inj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionAroundALinkWithSmallStapleRadius4D.six_faces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionAroundALinkWithSmallStapleRadius4D.central_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionAroundALinkWithSmallStapleRadius4D.not_origin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionAroundALinkWithSmallStapleRadius4D.fixed_staples' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionAroundALinkWithSmallStapleRadius4D.star_formula' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionAroundALinkWithSmallStapleRadius4D.keep_merge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionAroundALinkWithSmallStapleRadius4D.staple_response' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionAroundALinkWithSmallStapleRadius4D.pole_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionAroundALinkWithSmallStapleRadius4D.length_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonActionAroundALinkWithSmallStapleRadius4D.action_at_small_radius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

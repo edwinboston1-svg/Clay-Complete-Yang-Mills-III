@@ -1,0 +1,86 @@
+'Aperanton.TheDistinctPlaquettesAroundTheSixWilsonStaples4D.horizontal_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheDistinctPlaquettesAroundTheSixWilsonStaples4D.tile_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheDistinctPlaquettesAroundTheSixWilsonStaples4D.valid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheDistinctPlaquettesAroundTheSixWilsonStaples4D.reorder' depends on axioms: [propext]
+'Aperanton.TheDistinctPlaquettesAroundTheSixWilsonStaples4D.strict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheDistinctPlaquettesAroundTheSixWilsonStaples4D.distinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheDistinctPlaquettesAroundTheSixWilsonStaples4D.patch_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheDistinctPlaquettesAroundTheSixWilsonStaples4D.patch_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheDistinctPlaquettesAroundTheSixWilsonStaples4D.adj_valid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheDistinctPlaquettesAroundTheSixWilsonStaples4D.triad_valid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheDistinctPlaquettesAroundTheSixWilsonStaples4D.arms_valid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheDistinctPlaquettesAroundTheSixWilsonStaples4D.value_append' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheDistinctPlaquettesAroundTheSixWilsonStaples4D.value_bind' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheDistinctPlaquettesAroundTheSixWilsonStaples4D.value_arms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheDistinctPlaquettesAroundTheSixWilsonStaples4D.value_adj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheDistinctPlaquettesAroundTheSixWilsonStaples4D.value_triad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheDistinctPlaquettesAroundTheSixWilsonStaples4D.half_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheDistinctPlaquettesAroundTheSixWilsonStaples4D.half_edges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheDistinctPlaquettesAroundTheSixWilsonStaples4D.half_ring' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheDistinctPlaquettesAroundTheSixWilsonStaples4D.level_sym' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheDistinctPlaquettesAroundTheSixWilsonStaples4D.base_sym' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheDistinctPlaquettesAroundTheSixWilsonStaples4D.outerV_sym' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheDistinctPlaquettesAroundTheSixWilsonStaples4D.outerH_sym' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheDistinctPlaquettesAroundTheSixWilsonStaples4D.post_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheDistinctPlaquettesAroundTheSixWilsonStaples4D.turns_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheDistinctPlaquettesAroundTheSixWilsonStaples4D.turns3_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheDistinctPlaquettesAroundTheSixWilsonStaples4D.turns3_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheDistinctPlaquettesAroundTheSixWilsonStaples4D.turns3_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheDistinctPlaquettesAroundTheSixWilsonStaples4D.eval_patch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

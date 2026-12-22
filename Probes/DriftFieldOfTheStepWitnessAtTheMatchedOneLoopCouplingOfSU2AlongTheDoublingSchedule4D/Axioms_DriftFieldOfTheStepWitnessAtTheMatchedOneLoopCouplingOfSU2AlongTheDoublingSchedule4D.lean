@@ -1,0 +1,12 @@
+import Aperanton.DriftFieldOfTheStepWitnessAtTheMatchedOneLoopCouplingOfSU2AlongTheDoublingSchedule4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.MatchedDrift.faithfulOneLoopSlope_su2F
+#print axioms Aperanton.MatchedDrift.faithfulOneLoopShift2_su2F
+#print axioms Aperanton.MatchedDrift.coarseCoupling_sub_eq
+#print axioms Aperanton.MatchedDrift.drift_field_at_matched_coupling
+#print axioms Aperanton.MatchedDrift.coarseCoupling_dyadic_error
+#print axioms Aperanton.MatchedDrift.sq_mul_three_quarters_pow_le
+#print axioms Aperanton.MatchedDrift.drift_field_along_doubling_schedule
+#print axioms Aperanton.MatchedDrift.drift_field_along_doubling_schedule_with_two_loop

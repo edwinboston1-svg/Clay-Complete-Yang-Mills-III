@@ -1,0 +1,91 @@
+'Aperanton.LocalRigidityOfSurvivingWilsonTransferModes4D.ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalRigidityOfSurvivingWilsonTransferModes4D.ratio_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalRigidityOfSurvivingWilsonTransferModes4D.mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalRigidityOfSurvivingWilsonTransferModes4D.cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalRigidityOfSurvivingWilsonTransferModes4D.transition_joint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalRigidityOfSurvivingWilsonTransferModes4D.mean_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalRigidityOfSurvivingWilsonTransferModes4D.cost_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalRigidityOfSurvivingWilsonTransferModes4D.cost_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalRigidityOfSurvivingWilsonTransferModes4D.stationary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalRigidityOfSurvivingWilsonTransferModes4D.cost_expand' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalRigidityOfSurvivingWilsonTransferModes4D.dirichlet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalRigidityOfSurvivingWilsonTransferModes4D.patch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalRigidityOfSurvivingWilsonTransferModes4D.envelope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalRigidityOfSurvivingWilsonTransferModes4D.one_link' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalRigidityOfSurvivingWilsonTransferModes4D.packet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalRigidityOfSurvivingWilsonTransferModes4D.packet_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalRigidityOfSurvivingWilsonTransferModes4D.mean_packet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalRigidityOfSurvivingWilsonTransferModes4D.packet_inner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalRigidityOfSurvivingWilsonTransferModes4D.packet_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalRigidityOfSurvivingWilsonTransferModes4D.packet_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalRigidityOfSurvivingWilsonTransferModes4D.evolve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalRigidityOfSurvivingWilsonTransferModes4D.packet_iterate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalRigidityOfSurvivingWilsonTransferModes4D.smoothing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalRigidityOfSurvivingWilsonTransferModes4D.variationRate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalRigidityOfSurvivingWilsonTransferModes4D.variationRate_summable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalRigidityOfSurvivingWilsonTransferModes4D.interval_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalRigidityOfSurvivingWilsonTransferModes4D.evolved_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalRigidityOfSurvivingWilsonTransferModes4D.envelope_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalRigidityOfSurvivingWilsonTransferModes4D.interval_smoothing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalRigidityOfSurvivingWilsonTransferModes4D.wilson_variation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

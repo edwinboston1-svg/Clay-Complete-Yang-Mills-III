@@ -1,0 +1,660 @@
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.curve_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.curve_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.sample_curve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.curl_velocity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.forward_velocity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.staple_velocity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.right_from_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.tangent_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.wilson_jet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.staple_jet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.pairing_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.pairing_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.pairing_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.pairing_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.path_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.centered_pairing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.pathCost_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.one_motion_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.curve_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.wire_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.wire_min' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.wire_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.path_additive' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.path_sub' depends on axioms: [propext, Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.lift_paths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.lift_reads' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.subtract_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.total_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.total_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.total_tree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.coupled_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.generator_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.generate_tree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.Scales.smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.Scales.mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.Scales.raise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.Scales.sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.Scales.diff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.scales_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.mass_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.height_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.height_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.norm_le_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.norm_sq_le_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.height_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.height_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.Scales.bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.Scales.add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.damped_of_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.gaussian_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.weighted_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.weighted_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.Inside.pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.Inside.down' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.Inside.small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.Controlled.congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.controlled_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.Controlled.add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.Controlled.sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.Controlled.mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.Controlled.inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.controlled_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.Controlled.limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.box_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.exterior_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.gaussian_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.controlled_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.partition_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.partition_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.controlled_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.controlled_derivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.controlled_stiffness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.contraction_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.sixth_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.Regular.uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.window_inside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.window_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.weighted_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.transport_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.Regular.coefficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.Regular.weighted_coefficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.Regular.expansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.scales_radial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.Scales.pull' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.Scales.slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.slice_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.scales_tilt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.sample_rescale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.density_rescale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.tilt_rescale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.scales_main' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.scales_log_radius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.scales_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.scales_volume' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.scales_vacuum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.scales_current' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.scales_contact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.bare_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.bare_min' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.bare_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.bare_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.penalty_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.penalty_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.penalty_min' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.penalty_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.motion_null' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.penalty_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.reduced_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.reduced_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.reduced_parity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.leading_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.leading_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.leading_min' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.leading_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.scales_correction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.vacuum_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.correction_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.correction_parity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.vacuum_decomposition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.vacuum_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.vacuum_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.one_regular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.mass_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.middle_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.fine_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.splitFields_preserving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.splitFields_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.join_fields' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.append_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.append_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.split_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.incoming_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.pairLeading_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.pairLeading_scales' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.pairLeading_parity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.pairLeading_curve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.pairLeading_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.pairLeading_min' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.pairEnergy_scales' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.pairEnergy_parity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.pairEnergy_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.pairEnergy_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.pairEnergy_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.pairTilt_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.pairTilt_scales' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.pairTilt_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.pairTilt_centred' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.pair_regular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.fits_domain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.Fits.point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.Fits.weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.kernel_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.angularCost_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.Fits.arbitrary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.topFactor_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.bare_boltzmann' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.Fits.kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.firstWeight_target' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.pairFactor_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.pairBiased_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.split_append' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.pairBiased_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.pair_integrand' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.secondWeight_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.ratio_curvature' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.Inside.mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.Regular.transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.Fits.curvature' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.Fits.pair_curvature' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.one_block_expansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.second_block_expansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.gauge_apply' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.gauge_curl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.gauge_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.fix_tree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.gauge_average' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.gauge_mismatch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.curl_axial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.retained_curl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.neutral_motion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.neutral_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.target_curve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.neutral_curl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.neutral_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.curl_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.wave_curl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.normalization_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.transmission_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.transmit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.transmission_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.reduced_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.adjusted_midpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.finite_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.Regular.whole_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.penalty_external' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.one_line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.one_hess_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.jointPair_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.jointPair_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.jointPair_fine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.jointPair_mixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.pair_contact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.jointPair_coarse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.pair_line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.pair_hess_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.one_window_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.one_coefficient_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.pair_window_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.pair_coefficient_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.wave_floors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.nested_windows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.Expands.reads' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.Regular.derivative_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.Regular.increasing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.UniformReading.matching' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.Matches.limits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.one_reading' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.pair_reading' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.two_to_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.positive_wave' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D.cosine_matches' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

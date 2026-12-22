@@ -1,0 +1,54 @@
+'Aperanton.BoundedCoefficients.integral_mul_of_disjoint_complex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundedCoefficients.totalC_rec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BoundedCoefficients.eq_polymerZ_of_rec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BoundedCoefficients.polymerZ_clusters_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BoundedCoefficients.measurable_prod_fns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BoundedCoefficients.prod_fns_dep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BoundedCoefficients.integrable_prod_fns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BoundedCoefficients.mayerC_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BoundedCoefficients.integral_prod_one_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BoundedCoefficients.totalC_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BoundedCoefficients.integral_eq_polymerZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BoundedCoefficients.norm_mayerC_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BoundedCoefficients.norm_activityC_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BoundedCoefficients.integral_prod_one_add_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BoundedCoefficients.localFns_plaq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BoundedCoefficients.wilsonPartition4DComplex_eq_integral_prod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundedCoefficients.wilsonPartition4DComplex_ne_zero_of_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundedCoefficients.bounded_coefficients_of_no_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundedCoefficients.bounded_coefficients_at_every_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundedCoefficients.bounded_coefficients_of_variance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundedCoefficients.bounded_coefficients_at_small_coupling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundedCoefficients.eventually_bounded_coefficients_at_small_coupling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundedCoefficients.survivorCount_eq_zero_of_bounded_coefficients' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundedCoefficients.unbounded_coefficients_at_first_failure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundedCoefficients.unbounded_coefficients_at_sup_of_bounded_cold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundedCoefficients.unboundedCold_iff_bounded_coefficients_at_hot_ends' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundedCoefficients.hasCumulantRadius_at_small_coupling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

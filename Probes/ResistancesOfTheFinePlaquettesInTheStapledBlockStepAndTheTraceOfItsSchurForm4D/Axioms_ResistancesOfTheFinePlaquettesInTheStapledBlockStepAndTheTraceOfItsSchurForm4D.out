@@ -1,0 +1,15 @@
+'Aperanton.PlaquetteResistances.nonTreeHessMat_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PlaquetteResistances.nonTreeHessMat_form_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PlaquetteResistances.plaqResistance_nonneg_and_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteResistances.stapledResistance_nonneg_and_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteResistances.sum_plaqResistance_add_stapled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteResistances.schurCoarseMat_trace_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PlaquetteResistances.sum_plaqResistance_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PlaquetteResistances.sum_plaqResistance_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

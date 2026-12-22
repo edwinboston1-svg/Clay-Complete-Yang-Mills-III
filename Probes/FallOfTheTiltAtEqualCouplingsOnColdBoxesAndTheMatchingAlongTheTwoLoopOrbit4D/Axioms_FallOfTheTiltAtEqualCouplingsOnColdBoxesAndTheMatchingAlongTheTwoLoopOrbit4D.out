@@ -1,0 +1,31 @@
+'Aperanton.FallOfTheTiltAtEqualCouplingsOnColdBoxesAndTheMatchingAlongTheTwoLoopOrbit4D.equalCoupling_tilt_fall_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FallOfTheTiltAtEqualCouplingsOnColdBoxesAndTheMatchingAlongTheTwoLoopOrbit4D.equalCoupling_tilt_le_of_le_one_fortyfifth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FallOfTheTiltAtEqualCouplingsOnColdBoxesAndTheMatchingAlongTheTwoLoopOrbit4D.fall_on_base_iff_coldCoupling_and_strict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FallOfTheTiltAtEqualCouplingsOnColdBoxesAndTheMatchingAlongTheTwoLoopOrbit4D.equalCoupling_tilt_le_of_step_and_rise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FallOfTheTiltAtEqualCouplingsOnColdBoxesAndTheMatchingAlongTheTwoLoopOrbit4D.swapDefect4D_add_le_of_defectSlope_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FallOfTheTiltAtEqualCouplingsOnColdBoxesAndTheMatchingAlongTheTwoLoopOrbit4D.equalCoupling_tilt_le_of_step_and_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FallOfTheTiltAtEqualCouplingsOnColdBoxesAndTheMatchingAlongTheTwoLoopOrbit4D.EqualCouplingTiltPaysTheRise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FallOfTheTiltAtEqualCouplingsOnColdBoxesAndTheMatchingAlongTheTwoLoopOrbit4D.equalCouplingTiltPaysTheRise_iff_oneSided_matching' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FallOfTheTiltAtEqualCouplingsOnColdBoxesAndTheMatchingAlongTheTwoLoopOrbit4D.coldSequence_of_entry_and_equalCoupling_tilt_paying_the_rise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FallOfTheTiltAtEqualCouplingsOnColdBoxesAndTheMatchingAlongTheTwoLoopOrbit4D.su2_coldSequence_of_equalCoupling_tilt_paying_the_rise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

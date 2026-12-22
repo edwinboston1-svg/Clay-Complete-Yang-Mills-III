@@ -1,0 +1,25 @@
+'Aperanton.TheCentredFourierMultiplierGainsTheParentDifference4D.row_budget_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCentredFourierMultiplierGainsTheParentDifference4D.polynomial_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCentredFourierMultiplierGainsTheParentDifference4D.energy_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCentredFourierMultiplierGainsTheParentDifference4D.chord_le_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCentredFourierMultiplierGainsTheParentDifference4D.energy_ceiling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCentredFourierMultiplierGainsTheParentDifference4D.corner_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCentredFourierMultiplierGainsTheParentDifference4D.symbol_remainder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCentredFourierMultiplierGainsTheParentDifference4D.symbol_gain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

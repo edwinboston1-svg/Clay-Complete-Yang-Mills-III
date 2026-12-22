@@ -1,0 +1,427 @@
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.unequal_adjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.unequal_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.block_adjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.transfer_blocks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.regroup_multiplier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.children_inverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.fixed_size_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.block_defect_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.inverse_rule' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.defect_blocks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.inverse_defect_linear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.half_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.half_gram' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.average_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.row_error_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.average_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.gram_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.gram_cost_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.gram_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.gram_inverse_linear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.gram_blocks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.gram_action' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.first_defect_c0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.second_defect_c0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.modeBand_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.first_bands' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.second_bands' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.size_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.size_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.size_chord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.size_cancel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.size_inverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.twist_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.twist_distance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.shift_distance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.first_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.second_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.four_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.band_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.first_matrix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.second_matrix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.inv_band' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.wave_decreases' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.pole_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.pole_products' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.linear_products' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.quadratic_vertex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.free_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.quadratic_products' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.amplitude_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.collect_growth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.collect_linear_growth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.right_linear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.right_quadratic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.tower_inverse_errors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.scale_first' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.scale_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.left_free_first' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.left_free_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.right_free_first' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.right_free_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.product_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.gram_positive_orders' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.gram_positive_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.level_gram' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.level_first_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.tower_first_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.corner_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.corner_lipschitz' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.doubled_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.reading_variation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.rebuild_index' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.fold_tuple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.twist_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.transfer_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.first_mode_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.second_mode_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.first_doubling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.second_doubling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.shifted_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.branch_radius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.branch_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.reading_first_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.reading_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.two_readings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.first_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.second_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.first_inverse_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.second_inverse_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.parent_fineIndex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.shifted_blocks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.shifted_fibre_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.flat_reverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.flat_col' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.flat_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.flat_action' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.flat_inverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.flat_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.flat_band' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.flat_conjugate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.fine_first_action' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.fine_second_action' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.mode_after_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.read_after_mode' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.frequency_error_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.first_frequency' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.second_frequency' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.remove_zero_factors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.scaled_first' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.scaled_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.sandwich_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.sandwich_action' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.site_first' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.site_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.fine_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.mixed_linear_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.reading_terms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.mixed_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.scaled_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.scaled_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.fine_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.fine_amplitude' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.free_reindex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.free_amplitude' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.fine_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.reindex_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.tower_difference_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.tower_second_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.limit_with_rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.GeometricError.bounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.GeometricError.product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.GeometricError.inverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.GeometricError.trace_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.GeometricError.sub_complex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.GeometricError.scale_complex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.components_with_rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.top_rate_of_increments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.geometric_of_four_defects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.scalar_convergence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.matrix_penalty_convergence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.centred_wilson_logDetJet2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D.summed_wilson_logDetJet2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

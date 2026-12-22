@@ -1,0 +1,25 @@
+'Aperanton.TwoBlockedLogarithmsOfTheRestrictedWilsonAnnulus4D.cutLog_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoBlockedLogarithmsOfTheRestrictedWilsonAnnulus4D.cutLog_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoBlockedLogarithmsOfTheRestrictedWilsonAnnulus4D.cutLog_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoBlockedLogarithmsOfTheRestrictedWilsonAnnulus4D.cutMean_formula' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoBlockedLogarithmsOfTheRestrictedWilsonAnnulus4D.cutMean_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoBlockedLogarithmsOfTheRestrictedWilsonAnnulus4D.cutMean_ball' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoBlockedLogarithmsOfTheRestrictedWilsonAnnulus4D.cutAnnulus_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoBlockedLogarithmsOfTheRestrictedWilsonAnnulus4D.cutAnnulus_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

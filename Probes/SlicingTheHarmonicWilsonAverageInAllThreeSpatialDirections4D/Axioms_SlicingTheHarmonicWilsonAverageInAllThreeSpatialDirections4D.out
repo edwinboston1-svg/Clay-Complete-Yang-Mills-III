@@ -1,0 +1,61 @@
+'Aperanton.SlicingTheHarmonicWilsonAverageInAllThreeSpatialDirections4D.spot_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlicingTheHarmonicWilsonAverageInAllThreeSpatialDirections4D.spot_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlicingTheHarmonicWilsonAverageInAllThreeSpatialDirections4D.spot_inj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlicingTheHarmonicWilsonAverageInAllThreeSpatialDirections4D.spot_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlicingTheHarmonicWilsonAverageInAllThreeSpatialDirections4D.slices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlicingTheHarmonicWilsonAverageInAllThreeSpatialDirections4D.path_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlicingTheHarmonicWilsonAverageInAllThreeSpatialDirections4D.path_no_normal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlicingTheHarmonicWilsonAverageInAllThreeSpatialDirections4D.path_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlicingTheHarmonicWilsonAverageInAllThreeSpatialDirections4D.paths_fit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlicingTheHarmonicWilsonAverageInAllThreeSpatialDirections4D.advance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlicingTheHarmonicWilsonAverageInAllThreeSpatialDirections4D.reach' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlicingTheHarmonicWilsonAverageInAllThreeSpatialDirections4D.anchor_room' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlicingTheHarmonicWilsonAverageInAllThreeSpatialDirections4D.reach_inj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlicingTheHarmonicWilsonAverageInAllThreeSpatialDirections4D.weights3_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlicingTheHarmonicWilsonAverageInAllThreeSpatialDirections4D.at_plane' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlicingTheHarmonicWilsonAverageInAllThreeSpatialDirections4D.one_reading' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlicingTheHarmonicWilsonAverageInAllThreeSpatialDirections4D.as_axial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlicingTheHarmonicWilsonAverageInAllThreeSpatialDirections4D.one_plane' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlicingTheHarmonicWilsonAverageInAllThreeSpatialDirections4D.sliced_displaced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SlicingTheHarmonicWilsonAverageInAllThreeSpatialDirections4D.sliced_outer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

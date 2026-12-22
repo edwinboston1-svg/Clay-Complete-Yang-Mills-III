@@ -1,0 +1,26 @@
+'Aperanton.DoubleSmoothingOfTheSignedWilsonPair4D.global_flip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoubleSmoothingOfTheSignedWilsonPair4D.shift_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DoubleSmoothingOfTheSignedWilsonPair4D.smear_err' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DoubleSmoothingOfTheSignedWilsonPair4D.once_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DoubleSmoothingOfTheSignedWilsonPair4D.twice_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoubleSmoothingOfTheSignedWilsonPair4D.twice_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DoubleSmoothingOfTheSignedWilsonPair4D.pairMean_expand' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoubleSmoothingOfTheSignedWilsonPair4D.mean_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DoubleSmoothingOfTheSignedWilsonPair4D.read_slide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DoubleSmoothingOfTheSignedWilsonPair4D.twice_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DoubleSmoothingOfTheSignedWilsonPair4D.uniform_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoubleSmoothingOfTheSignedWilsonPair4D.pairMean_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoubleSmoothingOfTheSignedWilsonPair4D.combo_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

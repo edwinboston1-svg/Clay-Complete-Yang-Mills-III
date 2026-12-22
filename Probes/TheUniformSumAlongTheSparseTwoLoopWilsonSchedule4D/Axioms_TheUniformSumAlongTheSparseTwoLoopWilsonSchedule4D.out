@@ -1,0 +1,31 @@
+'Aperanton.TheUniformSumAlongTheSparseTwoLoopWilsonSchedule4D.room' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheUniformSumAlongTheSparseTwoLoopWilsonSchedule4D.little_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheUniformSumAlongTheSparseTwoLoopWilsonSchedule4D.torus_room' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheUniformSumAlongTheSparseTwoLoopWilsonSchedule4D.late' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheUniformSumAlongTheSparseTwoLoopWilsonSchedule4D.crude_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheUniformSumAlongTheSparseTwoLoopWilsonSchedule4D.single' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheUniformSumAlongTheSparseTwoLoopWilsonSchedule4D.all_indices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheUniformSumAlongTheSparseTwoLoopWilsonSchedule4D.extra' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheUniformSumAlongTheSparseTwoLoopWilsonSchedule4D.uniform_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheUniformSumAlongTheSparseTwoLoopWilsonSchedule4D.uniform_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

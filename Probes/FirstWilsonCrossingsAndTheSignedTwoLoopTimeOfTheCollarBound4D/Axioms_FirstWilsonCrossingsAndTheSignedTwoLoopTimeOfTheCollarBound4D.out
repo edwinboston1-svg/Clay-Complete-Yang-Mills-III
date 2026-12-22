@@ -1,0 +1,167 @@
+'Aperanton.FirstWilsonCrossingsAndTheSignedTwoLoopTimeOfTheCollarBound4D.cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstWilsonCrossingsAndTheSignedTwoLoopTimeOfTheCollarBound4D.cap_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstWilsonCrossingsAndTheSignedTwoLoopTimeOfTheCollarBound4D.doubled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstWilsonCrossingsAndTheSignedTwoLoopTimeOfTheCollarBound4D.first' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstWilsonCrossingsAndTheSignedTwoLoopTimeOfTheCollarBound4D.least' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstWilsonCrossingsAndTheSignedTwoLoopTimeOfTheCollarBound4D.before' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstWilsonCrossingsAndTheSignedTwoLoopTimeOfTheCollarBound4D.first_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstWilsonCrossingsAndTheSignedTwoLoopTimeOfTheCollarBound4D.closed_interval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstWilsonCrossingsAndTheSignedTwoLoopTimeOfTheCollarBound4D.starting_sides' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstWilsonCrossingsAndTheSignedTwoLoopTimeOfTheCollarBound4D.dyadic_start' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstWilsonCrossingsAndTheSignedTwoLoopTimeOfTheCollarBound4D.growth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstWilsonCrossingsAndTheSignedTwoLoopTimeOfTheCollarBound4D.lastCap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstWilsonCrossingsAndTheSignedTwoLoopTimeOfTheCollarBound4D.ascent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstWilsonCrossingsAndTheSignedTwoLoopTimeOfTheCollarBound4D.coefficients' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstWilsonCrossingsAndTheSignedTwoLoopTimeOfTheCollarBound4D.time_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstWilsonCrossingsAndTheSignedTwoLoopTimeOfTheCollarBound4D.time_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstWilsonCrossingsAndTheSignedTwoLoopTimeOfTheCollarBound4D.rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstWilsonCrossingsAndTheSignedTwoLoopTimeOfTheCollarBound4D.sample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstWilsonCrossingsAndTheSignedTwoLoopTimeOfTheCollarBound4D.first_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstWilsonCrossingsAndTheSignedTwoLoopTimeOfTheCollarBound4D.exists_sample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstWilsonCrossingsAndTheSignedTwoLoopTimeOfTheCollarBound4D.samples' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstWilsonCrossingsAndTheSignedTwoLoopTimeOfTheCollarBound4D.successor' depends on axioms: [propext]
+'Aperanton.FirstWilsonCrossingsAndTheSignedTwoLoopTimeOfTheCollarBound4D.can_sample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstWilsonCrossingsAndTheSignedTwoLoopTimeOfTheCollarBound4D.ordered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstWilsonCrossingsAndTheSignedTwoLoopTimeOfTheCollarBound4D.credit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstWilsonCrossingsAndTheSignedTwoLoopTimeOfTheCollarBound4D.credit_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstWilsonCrossingsAndTheSignedTwoLoopTimeOfTheCollarBound4D.drift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstWilsonCrossingsAndTheSignedTwoLoopTimeOfTheCollarBound4D.time_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstWilsonCrossingsAndTheSignedTwoLoopTimeOfTheCollarBound4D.reference_time' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstWilsonCrossingsAndTheSignedTwoLoopTimeOfTheCollarBound4D.band_time' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstWilsonCrossingsAndTheSignedTwoLoopTimeOfTheCollarBound4D.budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstWilsonCrossingsAndTheSignedTwoLoopTimeOfTheCollarBound4D.safe_prefix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstWilsonCrossingsAndTheSignedTwoLoopTimeOfTheCollarBound4D.sixteen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstWilsonCrossingsAndTheSignedTwoLoopTimeOfTheCollarBound4D.uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstWilsonCrossingsAndTheSignedTwoLoopTimeOfTheCollarBound4D.at_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstWilsonCrossingsAndTheSignedTwoLoopTimeOfTheCollarBound4D.work' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstWilsonCrossingsAndTheSignedTwoLoopTimeOfTheCollarBound4D.refund' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstWilsonCrossingsAndTheSignedTwoLoopTimeOfTheCollarBound4D.balance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstWilsonCrossingsAndTheSignedTwoLoopTimeOfTheCollarBound4D.net_le_work' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstWilsonCrossingsAndTheSignedTwoLoopTimeOfTheCollarBound4D.enough' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstWilsonCrossingsAndTheSignedTwoLoopTimeOfTheCollarBound4D.choose_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstWilsonCrossingsAndTheSignedTwoLoopTimeOfTheCollarBound4D.one_multiplier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstWilsonCrossingsAndTheSignedTwoLoopTimeOfTheCollarBound4D.via_collars' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstWilsonCrossingsAndTheSignedTwoLoopTimeOfTheCollarBound4D.wall1_of_work' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstWilsonCrossingsAndTheSignedTwoLoopTimeOfTheCollarBound4D.compensation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstWilsonCrossingsAndTheSignedTwoLoopTimeOfTheCollarBound4D.slice_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstWilsonCrossingsAndTheSignedTwoLoopTimeOfTheCollarBound4D.records' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstWilsonCrossingsAndTheSignedTwoLoopTimeOfTheCollarBound4D.record_of_unbounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstWilsonCrossingsAndTheSignedTwoLoopTimeOfTheCollarBound4D.alternative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstWilsonCrossingsAndTheSignedTwoLoopTimeOfTheCollarBound4D.necessary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstWilsonCrossingsAndTheSignedTwoLoopTimeOfTheCollarBound4D.tangent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstWilsonCrossingsAndTheSignedTwoLoopTimeOfTheCollarBound4D.actual_action' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstWilsonCrossingsAndTheSignedTwoLoopTimeOfTheCollarBound4D.tangent_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstWilsonCrossingsAndTheSignedTwoLoopTimeOfTheCollarBound4D.excess' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstWilsonCrossingsAndTheSignedTwoLoopTimeOfTheCollarBound4D.excess_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstWilsonCrossingsAndTheSignedTwoLoopTimeOfTheCollarBound4D.action_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

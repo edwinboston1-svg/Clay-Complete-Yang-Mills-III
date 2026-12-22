@@ -1,0 +1,10 @@
+'Aperanton.OneAndTwoDifferencesOnTheFreeVectorPropagator4D.direction_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneAndTwoDifferencesOnTheFreeVectorPropagator4D.two_differences' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneAndTwoDifferencesOnTheFreeVectorPropagator4D.vector_differences' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

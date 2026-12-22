@@ -1,0 +1,25 @@
+'Aperanton.AWeightedExteriorComparisonForTheCentralWilsonResidual4D.erase_outside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AWeightedExteriorComparisonForTheCentralWilsonResidual4D.new_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AWeightedExteriorComparisonForTheCentralWilsonResidual4D.retain_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AWeightedExteriorComparisonForTheCentralWilsonResidual4D.retain_model' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AWeightedExteriorComparisonForTheCentralWilsonResidual4D.weighted_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AWeightedExteriorComparisonForTheCentralWilsonResidual4D.weighted_refresh_model' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AWeightedExteriorComparisonForTheCentralWilsonResidual4D.pairing_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AWeightedExteriorComparisonForTheCentralWilsonResidual4D.energy_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

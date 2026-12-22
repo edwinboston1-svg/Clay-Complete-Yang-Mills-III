@@ -1,0 +1,133 @@
+'Aperanton.TowerWithTheMatrixPenaltyIsTheScalarTowerOfTheConjugatedMaps4D.vstep_conj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithTheMatrixPenaltyIsTheScalarTowerOfTheConjugatedMaps4D.inv_mul_mul_mul_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithTheMatrixPenaltyIsTheScalarTowerOfTheConjugatedMaps4D.vstep_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithTheMatrixPenaltyIsTheScalarTowerOfTheConjugatedMaps4D.vdescend_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithTheMatrixPenaltyIsTheScalarTowerOfTheConjugatedMaps4D.conj_step_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithTheMatrixPenaltyIsTheScalarTowerOfTheConjugatedMaps4D.vdescend_eq_descend' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithTheMatrixPenaltyIsTheScalarTowerOfTheConjugatedMaps4D.logDetJet2_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithTheMatrixPenaltyIsTheScalarTowerOfTheConjugatedMaps4D.logDetJet2_conj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithTheMatrixPenaltyIsTheScalarTowerOfTheConjugatedMaps4D.logDetJet2_vdescend' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithTheMatrixPenaltyIsTheScalarTowerOfTheConjugatedMaps4D.tendsto_logDetJet2_vdescend' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithTheMatrixPenaltyIsTheScalarTowerOfTheConjugatedMaps4D.diagJet_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithTheMatrixPenaltyIsTheScalarTowerOfTheConjugatedMaps4D.diagJet_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithTheMatrixPenaltyIsTheScalarTowerOfTheConjugatedMaps4D.diagJet_mul_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithTheMatrixPenaltyIsTheScalarTowerOfTheConjugatedMaps4D.isUnit_det_diagJet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithTheMatrixPenaltyIsTheScalarTowerOfTheConjugatedMaps4D.inv_diagJet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithTheMatrixPenaltyIsTheScalarTowerOfTheConjugatedMaps4D.diagJet_c0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithTheMatrixPenaltyIsTheScalarTowerOfTheConjugatedMaps4D.diagJet_c1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithTheMatrixPenaltyIsTheScalarTowerOfTheConjugatedMaps4D.diagJet_c2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithTheMatrixPenaltyIsTheScalarTowerOfTheConjugatedMaps4D.coefficientNorm_diagJet_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithTheMatrixPenaltyIsTheScalarTowerOfTheConjugatedMaps4D.coefficientNorm_nonneg'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithTheMatrixPenaltyIsTheScalarTowerOfTheConjugatedMaps4D.coefficientNorm_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithTheMatrixPenaltyIsTheScalarTowerOfTheConjugatedMaps4D.jn_opLevelNorm_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithTheMatrixPenaltyIsTheScalarTowerOfTheConjugatedMaps4D.allT_eq_diagJet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithTheMatrixPenaltyIsTheScalarTowerOfTheConjugatedMaps4D.isUnit_det_allT' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithTheMatrixPenaltyIsTheScalarTowerOfTheConjugatedMaps4D.inv_allT' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithTheMatrixPenaltyIsTheScalarTowerOfTheConjugatedMaps4D.allT_c0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithTheMatrixPenaltyIsTheScalarTowerOfTheConjugatedMaps4D.oneQ_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithTheMatrixPenaltyIsTheScalarTowerOfTheConjugatedMaps4D.oneQd_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithTheMatrixPenaltyIsTheScalarTowerOfTheConjugatedMaps4D.allQ_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithTheMatrixPenaltyIsTheScalarTowerOfTheConjugatedMaps4D.allQd_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithTheMatrixPenaltyIsTheScalarTowerOfTheConjugatedMaps4D.conjQ_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithTheMatrixPenaltyIsTheScalarTowerOfTheConjugatedMaps4D.conjQd_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithTheMatrixPenaltyIsTheScalarTowerOfTheConjugatedMaps4D.centred_tower_eq_descend' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithTheMatrixPenaltyIsTheScalarTowerOfTheConjugatedMaps4D.cQ_c0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithTheMatrixPenaltyIsTheScalarTowerOfTheConjugatedMaps4D.cQd_c0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithTheMatrixPenaltyIsTheScalarTowerOfTheConjugatedMaps4D.cQd_adjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithTheMatrixPenaltyIsTheScalarTowerOfTheConjugatedMaps4D.cG_posRe' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithTheMatrixPenaltyIsTheScalarTowerOfTheConjugatedMaps4D.norm_allV_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithTheMatrixPenaltyIsTheScalarTowerOfTheConjugatedMaps4D.w1_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithTheMatrixPenaltyIsTheScalarTowerOfTheConjugatedMaps4D.w1_le_towerWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithTheMatrixPenaltyIsTheScalarTowerOfTheConjugatedMaps4D.sq_mul_le_of_le_w1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithTheMatrixPenaltyIsTheScalarTowerOfTheConjugatedMaps4D.coefficientNorm_inv_allT_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithTheMatrixPenaltyIsTheScalarTowerOfTheConjugatedMaps4D.jn_cQ_mul_jn_cQd_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TowerWithTheMatrixPenaltyIsTheScalarTowerOfTheConjugatedMaps4D.tendsto_logDetJet2_top_matrixPenalty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

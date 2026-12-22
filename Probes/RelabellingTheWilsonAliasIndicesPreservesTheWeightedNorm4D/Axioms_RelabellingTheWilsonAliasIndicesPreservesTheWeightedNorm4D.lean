@@ -1,0 +1,7 @@
+import Aperanton.RelabellingTheWilsonAliasIndicesPreservesTheWeightedNorm4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.RelabellingTheWilsonAliasIndicesPreservesTheWeightedNorm4D.op_relabel_le
+#print axioms Aperanton.RelabellingTheWilsonAliasIndicesPreservesTheWeightedNorm4D.op_relabel
+#print axioms Aperanton.RelabellingTheWilsonAliasIndicesPreservesTheWeightedNorm4D.weighted_relabel

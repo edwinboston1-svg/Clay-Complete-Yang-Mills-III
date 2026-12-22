@@ -1,0 +1,48 @@
+'Aperanton.LocalRelativeMixingForRawWilsonLinksAtFixedRetainedField4D.clip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalRelativeMixingForRawWilsonLinksAtFixedRetainedField4D.clip_origin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalRelativeMixingForRawWilsonLinksAtFixedRetainedField4D.clip_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalRelativeMixingForRawWilsonLinksAtFixedRetainedField4D.clip_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalRelativeMixingForRawWilsonLinksAtFixedRetainedField4D.avg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalRelativeMixingForRawWilsonLinksAtFixedRetainedField4D.avg_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalRelativeMixingForRawWilsonLinksAtFixedRetainedField4D.avg_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalRelativeMixingForRawWilsonLinksAtFixedRetainedField4D.touches' depends on axioms: [propext, Quot.sound]
+'Aperanton.LocalRelativeMixingForRawWilsonLinksAtFixedRetainedField4D.reads' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalRelativeMixingForRawWilsonLinksAtFixedRetainedField4D.inner_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalRelativeMixingForRawWilsonLinksAtFixedRetainedField4D.avg_reads' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalRelativeMixingForRawWilsonLinksAtFixedRetainedField4D.insert_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalRelativeMixingForRawWilsonLinksAtFixedRetainedField4D.pickup_avg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalRelativeMixingForRawWilsonLinksAtFixedRetainedField4D.avoids' depends on axioms: [propext, Quot.sound]
+'Aperanton.LocalRelativeMixingForRawWilsonLinksAtFixedRetainedField4D.avg_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalRelativeMixingForRawWilsonLinksAtFixedRetainedField4D.raw_product_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalRelativeMixingForRawWilsonLinksAtFixedRetainedField4D.regular_product_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

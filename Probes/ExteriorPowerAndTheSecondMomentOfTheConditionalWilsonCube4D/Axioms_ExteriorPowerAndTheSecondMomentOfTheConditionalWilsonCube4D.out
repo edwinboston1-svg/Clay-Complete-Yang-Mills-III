@@ -1,0 +1,40 @@
+'Aperanton.ExteriorPowerAndTheSecondMomentOfTheConditionalWilsonCube4D.same_exterior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorPowerAndTheSecondMomentOfTheConditionalWilsonCube4D.refresh_point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorPowerAndTheSecondMomentOfTheConditionalWilsonCube4D.refresh' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorPowerAndTheSecondMomentOfTheConditionalWilsonCube4D.refresh_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorPowerAndTheSecondMomentOfTheConditionalWilsonCube4D.predict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorPowerAndTheSecondMomentOfTheConditionalWilsonCube4D.source_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorPowerAndTheSecondMomentOfTheConditionalWilsonCube4D.cube_marks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorPowerAndTheSecondMomentOfTheConditionalWilsonCube4D.source_at_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorPowerAndTheSecondMomentOfTheConditionalWilsonCube4D.source_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorPowerAndTheSecondMomentOfTheConditionalWilsonCube4D.source_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorPowerAndTheSecondMomentOfTheConditionalWilsonCube4D.raw_source' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorPowerAndTheSecondMomentOfTheConditionalWilsonCube4D.dot_model' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorPowerAndTheSecondMomentOfTheConditionalWilsonCube4D.energy_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

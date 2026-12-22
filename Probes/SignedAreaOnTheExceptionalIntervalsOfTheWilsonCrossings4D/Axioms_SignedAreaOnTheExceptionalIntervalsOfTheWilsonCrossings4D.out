@@ -1,0 +1,145 @@
+'Aperanton.SignedAreaOnTheExceptionalIntervalsOfTheWilsonCrossings4D.density_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOnTheExceptionalIntervalsOfTheWilsonCrossings4D.damping_explicit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOnTheExceptionalIntervalsOfTheWilsonCrossings4D.late_damping' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOnTheExceptionalIntervalsOfTheWilsonCrossings4D.slope_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOnTheExceptionalIntervalsOfTheWilsonCrossings4D.forcing_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOnTheExceptionalIntervalsOfTheWilsonCrossings4D.lastLow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOnTheExceptionalIntervalsOfTheWilsonCrossings4D.terminal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOnTheExceptionalIntervalsOfTheWilsonCrossings4D.short' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOnTheExceptionalIntervalsOfTheWilsonCrossings4D.weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOnTheExceptionalIntervalsOfTheWilsonCrossings4D.source' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOnTheExceptionalIntervalsOfTheWilsonCrossings4D.area' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOnTheExceptionalIntervalsOfTheWilsonCrossings4D.source_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOnTheExceptionalIntervalsOfTheWilsonCrossings4D.area_nonpositive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOnTheExceptionalIntervalsOfTheWilsonCrossings4D.primitive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOnTheExceptionalIntervalsOfTheWilsonCrossings4D.integrand' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOnTheExceptionalIntervalsOfTheWilsonCrossings4D.primitive_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOnTheExceptionalIntervalsOfTheWilsonCrossings4D.area_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOnTheExceptionalIntervalsOfTheWilsonCrossings4D.late_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOnTheExceptionalIntervalsOfTheWilsonCrossings4D.charge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOnTheExceptionalIntervalsOfTheWilsonCrossings4D.charge_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOnTheExceptionalIntervalsOfTheWilsonCrossings4D.charge_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOnTheExceptionalIntervalsOfTheWilsonCrossings4D.late_saving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOnTheExceptionalIntervalsOfTheWilsonCrossings4D.early_saving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOnTheExceptionalIntervalsOfTheWilsonCrossings4D.bill' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOnTheExceptionalIntervalsOfTheWilsonCrossings4D.payment_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOnTheExceptionalIntervalsOfTheWilsonCrossings4D.tangent_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOnTheExceptionalIntervalsOfTheWilsonCrossings4D.earlyBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOnTheExceptionalIntervalsOfTheWilsonCrossings4D.total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOnTheExceptionalIntervalsOfTheWilsonCrossings4D.capped' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOnTheExceptionalIntervalsOfTheWilsonCrossings4D.support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOnTheExceptionalIntervalsOfTheWilsonCrossings4D.capped_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOnTheExceptionalIntervalsOfTheWilsonCrossings4D.area_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOnTheExceptionalIntervalsOfTheWilsonCrossings4D.exceptional_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOnTheExceptionalIntervalsOfTheWilsonCrossings4D.clock_increment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOnTheExceptionalIntervalsOfTheWilsonCrossings4D.clock_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOnTheExceptionalIntervalsOfTheWilsonCrossings4D.wall_of_area' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOnTheExceptionalIntervalsOfTheWilsonCrossings4D.wall_of_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOnTheExceptionalIntervalsOfTheWilsonCrossings4D.no_joint_of_area' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOnTheExceptionalIntervalsOfTheWilsonCrossings4D.heavy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOnTheExceptionalIntervalsOfTheWilsonCrossings4D.strong_peak' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOnTheExceptionalIntervalsOfTheWilsonCrossings4D.heavy_exceptional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOnTheExceptionalIntervalsOfTheWilsonCrossings4D.light_saving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOnTheExceptionalIntervalsOfTheWilsonCrossings4D.light_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOnTheExceptionalIntervalsOfTheWilsonCrossings4D.selected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOnTheExceptionalIntervalsOfTheWilsonCrossings4D.selected_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOnTheExceptionalIntervalsOfTheWilsonCrossings4D.selectedSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOnTheExceptionalIntervalsOfTheWilsonCrossings4D.remove_light' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedAreaOnTheExceptionalIntervalsOfTheWilsonCrossings4D.actual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

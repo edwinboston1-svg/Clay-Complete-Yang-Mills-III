@@ -1,0 +1,7 @@
+import Aperanton.AllAnnulusRadiiFromOneInnerRestrictedWilsonProjection4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.AllAnnulusRadiiFromOneInnerRestrictedWilsonProjection4D.marked_annulus_average
+#print axioms Aperanton.AllAnnulusRadiiFromOneInnerRestrictedWilsonProjection4D.power_of_average
+#print axioms Aperanton.AllAnnulusRadiiFromOneInnerRestrictedWilsonProjection4D.annulus_inner_moment

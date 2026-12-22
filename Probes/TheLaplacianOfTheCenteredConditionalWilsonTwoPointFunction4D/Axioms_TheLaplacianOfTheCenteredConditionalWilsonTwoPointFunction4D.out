@@ -1,0 +1,89 @@
+'Aperanton.TheLaplacianOfTheCenteredConditionalWilsonTwoPointFunction4D.row_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLaplacianOfTheCenteredConditionalWilsonTwoPointFunction4D.signs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLaplacianOfTheCenteredConditionalWilsonTwoPointFunction4D.row_explicit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLaplacianOfTheCenteredConditionalWilsonTwoPointFunction4D.atSite_zero' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheLaplacianOfTheCenteredConditionalWilsonTwoPointFunction4D.atSite_shift' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheLaplacianOfTheCenteredConditionalWilsonTwoPointFunction4D.atSite_unshift' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheLaplacianOfTheCenteredConditionalWilsonTwoPointFunction4D.contrast_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLaplacianOfTheCenteredConditionalWilsonTwoPointFunction4D.contrast_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLaplacianOfTheCenteredConditionalWilsonTwoPointFunction4D.average_full' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLaplacianOfTheCenteredConditionalWilsonTwoPointFunction4D.contrast_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLaplacianOfTheCenteredConditionalWilsonTwoPointFunction4D.twoPoint_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLaplacianOfTheCenteredConditionalWilsonTwoPointFunction4D.twoPoint_skew' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLaplacianOfTheCenteredConditionalWilsonTwoPointFunction4D.twoPoint_div' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLaplacianOfTheCenteredConditionalWilsonTwoPointFunction4D.cycle_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLaplacianOfTheCenteredConditionalWilsonTwoPointFunction4D.twoPoint_cycle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLaplacianOfTheCenteredConditionalWilsonTwoPointFunction4D.SqCost.nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLaplacianOfTheCenteredConditionalWilsonTwoPointFunction4D.SqCost.mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLaplacianOfTheCenteredConditionalWilsonTwoPointFunction4D.SqCost.neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLaplacianOfTheCenteredConditionalWilsonTwoPointFunction4D.SqCost.smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLaplacianOfTheCenteredConditionalWilsonTwoPointFunction4D.SqCost.sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLaplacianOfTheCenteredConditionalWilsonTwoPointFunction4D.SqCost.add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLaplacianOfTheCenteredConditionalWilsonTwoPointFunction4D.SqCost.sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLaplacianOfTheCenteredConditionalWilsonTwoPointFunction4D.div_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLaplacianOfTheCenteredConditionalWilsonTwoPointFunction4D.cycle_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLaplacianOfTheCenteredConditionalWilsonTwoPointFunction4D.lap_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLaplacianOfTheCenteredConditionalWilsonTwoPointFunction4D.dist_integer' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheLaplacianOfTheCenteredConditionalWilsonTwoPointFunction4D.atSite_dist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLaplacianOfTheCenteredConditionalWilsonTwoPointFunction4D.chart_formula' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheLaplacianOfTheCenteredConditionalWilsonTwoPointFunction4D.chart_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLaplacianOfTheCenteredConditionalWilsonTwoPointFunction4D.chart_stencil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLaplacianOfTheCenteredConditionalWilsonTwoPointFunction4D.lap_on_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

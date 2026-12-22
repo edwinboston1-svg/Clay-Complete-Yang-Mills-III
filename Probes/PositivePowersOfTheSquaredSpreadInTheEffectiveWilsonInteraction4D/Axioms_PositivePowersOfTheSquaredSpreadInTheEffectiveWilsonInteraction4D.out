@@ -1,0 +1,187 @@
+'Aperanton.PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D.spread_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D.spread_six' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D.spread_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D.v_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D.d_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D.v_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D.d_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D.v_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D.v_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D.rate_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D.W_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D.W_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D.j_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D.W_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D.j_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D.weighted_drop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D.saving_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D.d_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D.rescale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D.solve_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D.solve_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D.solve_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D.solve_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D.solve_diff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D.solve_drop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D.firstSource_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D.first_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D.d_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D.first_source_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D.first_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D.first_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D.first_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D.row_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D.row_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D.row_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D.source_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D.row_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D.row_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D.first_diff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D.source_diff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D.row_diff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D.low_t' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D.low_r' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D.high_t' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D.high_r' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D.expansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D.mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D.row_le_twelve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D.sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D.action_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D.action_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D.action_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D.action_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D.coefficient_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D.rest_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D.rest_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D.basePart_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D.upper_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D.basePart_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D.upper_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D.interaction_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D.endpoints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

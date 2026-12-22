@@ -1,0 +1,13 @@
+'Aperanton.FirstEntryFromTheFallOfTheCoupling.twoSidedFall_of_eighthSlope_constant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstEntryFromTheFallOfTheCoupling.iterated_threeZone_firstEntry_of_twoSidedFall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstEntryFromTheFallOfTheCoupling.faithful_threeZone_unboundedCold_of_twoSidedFall_weld' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstEntryFromTheFallOfTheCoupling.disjunctive_unboundedCold_weld_of_twoSidedFall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

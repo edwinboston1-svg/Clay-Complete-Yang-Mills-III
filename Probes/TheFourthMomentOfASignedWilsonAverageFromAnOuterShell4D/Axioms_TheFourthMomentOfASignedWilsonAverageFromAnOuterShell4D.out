@@ -1,0 +1,75 @@
+'Aperanton.TheFourthMomentOfASignedWilsonAverageFromAnOuterShell4D.norm_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFourthMomentOfASignedWilsonAverageFromAnOuterShell4D.offset_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFourthMomentOfASignedWilsonAverageFromAnOuterShell4D.atSite_add' depends on axioms: [propext, Quot.sound]
+'Aperanton.TheFourthMomentOfASignedWilsonAverageFromAnOuterShell4D.atSite_inj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFourthMomentOfASignedWilsonAverageFromAnOuterShell4D.weight_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFourthMomentOfASignedWilsonAverageFromAnOuterShell4D.weight_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFourthMomentOfASignedWilsonAverageFromAnOuterShell4D.weight_average' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFourthMomentOfASignedWilsonAverageFromAnOuterShell4D.moved_eq' depends on axioms: [propext, Quot.sound]
+'Aperanton.TheFourthMomentOfASignedWilsonAverageFromAnOuterShell4D.weights_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFourthMomentOfASignedWilsonAverageFromAnOuterShell4D.weight_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFourthMomentOfASignedWilsonAverageFromAnOuterShell4D.weight_plane' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFourthMomentOfASignedWilsonAverageFromAnOuterShell4D.column' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFourthMomentOfASignedWilsonAverageFromAnOuterShell4D.div_expression' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFourthMomentOfASignedWilsonAverageFromAnOuterShell4D.plane_expression' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFourthMomentOfASignedWilsonAverageFromAnOuterShell4D.local_stencil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFourthMomentOfASignedWilsonAverageFromAnOuterShell4D.readFace_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFourthMomentOfASignedWilsonAverageFromAnOuterShell4D.response_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFourthMomentOfASignedWilsonAverageFromAnOuterShell4D.inner_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFourthMomentOfASignedWilsonAverageFromAnOuterShell4D.distant_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFourthMomentOfASignedWilsonAverageFromAnOuterShell4D.mean_value_wilson' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFourthMomentOfASignedWilsonAverageFromAnOuterShell4D.fourth_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFourthMomentOfASignedWilsonAverageFromAnOuterShell4D.mean_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFourthMomentOfASignedWilsonAverageFromAnOuterShell4D.young' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFourthMomentOfASignedWilsonAverageFromAnOuterShell4D.mixed_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFourthMomentOfASignedWilsonAverageFromAnOuterShell4D.absorb' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFourthMomentOfASignedWilsonAverageFromAnOuterShell4D.fourth_from_outer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

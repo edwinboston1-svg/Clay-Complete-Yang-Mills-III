@@ -1,0 +1,13 @@
+'Aperanton.FirstEntryWithTheFirstStepsFree.firstSteps_invariant_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstEntryWithTheFirstStepsFree.iterated_threeZone_firstEntry_of_fallAfterFirstSteps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstEntryWithTheFirstStepsFree.faithful_threeZone_unboundedCold_of_fallAfterFirstSteps_weld' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstEntryWithTheFirstStepsFree.disjunctive_unboundedCold_weld_of_fallAfterFirstSteps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

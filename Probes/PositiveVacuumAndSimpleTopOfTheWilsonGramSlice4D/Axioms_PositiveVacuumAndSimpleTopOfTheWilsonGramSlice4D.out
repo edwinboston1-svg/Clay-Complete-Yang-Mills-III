@@ -1,0 +1,122 @@
+'Aperanton.PositiveVacuumAndSimpleTopOfTheWilsonGramSlice4D.Config' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositiveVacuumAndSimpleTopOfTheWilsonGramSlice4D.Modes' does not depend on any axioms
+'Aperanton.PositiveVacuumAndSimpleTopOfTheWilsonGramSlice4D.layer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositiveVacuumAndSimpleTopOfTheWilsonGramSlice4D.transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositiveVacuumAndSimpleTopOfTheWilsonGramSlice4D.wave' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositiveVacuumAndSimpleTopOfTheWilsonGramSlice4D.layer_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositiveVacuumAndSimpleTopOfTheWilsonGramSlice4D.layer_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositiveVacuumAndSimpleTopOfTheWilsonGramSlice4D.wave_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositiveVacuumAndSimpleTopOfTheWilsonGramSlice4D.wave_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositiveVacuumAndSimpleTopOfTheWilsonGramSlice4D.transfer_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositiveVacuumAndSimpleTopOfTheWilsonGramSlice4D.transfer_wave' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositiveVacuumAndSimpleTopOfTheWilsonGramSlice4D.wave_inner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositiveVacuumAndSimpleTopOfTheWilsonGramSlice4D.wPoly_compare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositiveVacuumAndSimpleTopOfTheWilsonGramSlice4D.spatial_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositiveVacuumAndSimpleTopOfTheWilsonGramSlice4D.layer_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositiveVacuumAndSimpleTopOfTheWilsonGramSlice4D.layer_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositiveVacuumAndSimpleTopOfTheWilsonGramSlice4D.layer_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositiveVacuumAndSimpleTopOfTheWilsonGramSlice4D.transfer_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositiveVacuumAndSimpleTopOfTheWilsonGramSlice4D.vacuum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositiveVacuumAndSimpleTopOfTheWilsonGramSlice4D.vacuum_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositiveVacuumAndSimpleTopOfTheWilsonGramSlice4D.vacuum_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositiveVacuumAndSimpleTopOfTheWilsonGramSlice4D.transfer_abs_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositiveVacuumAndSimpleTopOfTheWilsonGramSlice4D.vacuum_eigen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositiveVacuumAndSimpleTopOfTheWilsonGramSlice4D.vacuum_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositiveVacuumAndSimpleTopOfTheWilsonGramSlice4D.transition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositiveVacuumAndSimpleTopOfTheWilsonGramSlice4D.relative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositiveVacuumAndSimpleTopOfTheWilsonGramSlice4D.relative_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositiveVacuumAndSimpleTopOfTheWilsonGramSlice4D.transition_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositiveVacuumAndSimpleTopOfTheWilsonGramSlice4D.transition_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositiveVacuumAndSimpleTopOfTheWilsonGramSlice4D.transition_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositiveVacuumAndSimpleTopOfTheWilsonGramSlice4D.relative_eigen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositiveVacuumAndSimpleTopOfTheWilsonGramSlice4D.reversible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositiveVacuumAndSimpleTopOfTheWilsonGramSlice4D.boundaryScale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositiveVacuumAndSimpleTopOfTheWilsonGramSlice4D.boundaryScale_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositiveVacuumAndSimpleTopOfTheWilsonGramSlice4D.transition_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositiveVacuumAndSimpleTopOfTheWilsonGramSlice4D.edgeFactor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositiveVacuumAndSimpleTopOfTheWilsonGramSlice4D.edgeFactor_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositiveVacuumAndSimpleTopOfTheWilsonGramSlice4D.excited_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositiveVacuumAndSimpleTopOfTheWilsonGramSlice4D.vacuum_simple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositiveVacuumAndSimpleTopOfTheWilsonGramSlice4D.trace_decay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PositiveVacuumAndSimpleTopOfTheWilsonGramSlice4D.lowTrace_decay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

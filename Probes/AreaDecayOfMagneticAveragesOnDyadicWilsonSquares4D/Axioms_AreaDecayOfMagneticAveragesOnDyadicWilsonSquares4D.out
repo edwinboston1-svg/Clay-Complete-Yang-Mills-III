@@ -1,0 +1,172 @@
+'Aperanton.AreaDecayOfMagneticAveragesOnDyadicWilsonSquares4D.front_rear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaDecayOfMagneticAveragesOnDyadicWilsonSquares4D.front_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaDecayOfMagneticAveragesOnDyadicWilsonSquares4D.rear_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaDecayOfMagneticAveragesOnDyadicWilsonSquares4D.mid_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaDecayOfMagneticAveragesOnDyadicWilsonSquares4D.mid_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaDecayOfMagneticAveragesOnDyadicWilsonSquares4D.mirror_mid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaDecayOfMagneticAveragesOnDyadicWilsonSquares4D.mirror_front' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaDecayOfMagneticAveragesOnDyadicWilsonSquares4D.mirror_rear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaDecayOfMagneticAveragesOnDyadicWilsonSquares4D.other_front' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaDecayOfMagneticAveragesOnDyadicWilsonSquares4D.other_rear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaDecayOfMagneticAveragesOnDyadicWilsonSquares4D.mirror_raw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaDecayOfMagneticAveragesOnDyadicWilsonSquares4D.mirror_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaDecayOfMagneticAveragesOnDyadicWilsonSquares4D.own_rotation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaDecayOfMagneticAveragesOnDyadicWilsonSquares4D.rear_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaDecayOfMagneticAveragesOnDyadicWilsonSquares4D.odd_centre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaDecayOfMagneticAveragesOnDyadicWilsonSquares4D.seed_first' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaDecayOfMagneticAveragesOnDyadicWilsonSquares4D.seed_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaDecayOfMagneticAveragesOnDyadicWilsonSquares4D.extend_odd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaDecayOfMagneticAveragesOnDyadicWilsonSquares4D.tile_odd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaDecayOfMagneticAveragesOnDyadicWilsonSquares4D.raw_field' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaDecayOfMagneticAveragesOnDyadicWilsonSquares4D.mid_field' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaDecayOfMagneticAveragesOnDyadicWilsonSquares4D.front_field' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaDecayOfMagneticAveragesOnDyadicWilsonSquares4D.rear_field' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaDecayOfMagneticAveragesOnDyadicWilsonSquares4D.forward_field' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaDecayOfMagneticAveragesOnDyadicWilsonSquares4D.backward_field' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaDecayOfMagneticAveragesOnDyadicWilsonSquares4D.extend_field' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaDecayOfMagneticAveragesOnDyadicWilsonSquares4D.centre_field' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaDecayOfMagneticAveragesOnDyadicWilsonSquares4D.tile_field' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaDecayOfMagneticAveragesOnDyadicWilsonSquares4D.fits_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaDecayOfMagneticAveragesOnDyadicWilsonSquares4D.fits_mid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaDecayOfMagneticAveragesOnDyadicWilsonSquares4D.fits_front' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaDecayOfMagneticAveragesOnDyadicWilsonSquares4D.fits_rear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaDecayOfMagneticAveragesOnDyadicWilsonSquares4D.fits_across' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaDecayOfMagneticAveragesOnDyadicWilsonSquares4D.across_extend' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaDecayOfMagneticAveragesOnDyadicWilsonSquares4D.fits_forward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaDecayOfMagneticAveragesOnDyadicWilsonSquares4D.fits_backward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaDecayOfMagneticAveragesOnDyadicWilsonSquares4D.fits_extend' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaDecayOfMagneticAveragesOnDyadicWilsonSquares4D.fits_centre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaDecayOfMagneticAveragesOnDyadicWilsonSquares4D.raw_fits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaDecayOfMagneticAveragesOnDyadicWilsonSquares4D.tile_first' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaDecayOfMagneticAveragesOnDyadicWilsonSquares4D.tile_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaDecayOfMagneticAveragesOnDyadicWilsonSquares4D.bracket_at_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaDecayOfMagneticAveragesOnDyadicWilsonSquares4D.opposite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaDecayOfMagneticAveragesOnDyadicWilsonSquares4D.halves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaDecayOfMagneticAveragesOnDyadicWilsonSquares4D.front_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaDecayOfMagneticAveragesOnDyadicWilsonSquares4D.rear_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaDecayOfMagneticAveragesOnDyadicWilsonSquares4D.forward_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaDecayOfMagneticAveragesOnDyadicWilsonSquares4D.backward_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaDecayOfMagneticAveragesOnDyadicWilsonSquares4D.mid_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaDecayOfMagneticAveragesOnDyadicWilsonSquares4D.moment_mid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaDecayOfMagneticAveragesOnDyadicWilsonSquares4D.centre_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaDecayOfMagneticAveragesOnDyadicWilsonSquares4D.extend_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaDecayOfMagneticAveragesOnDyadicWilsonSquares4D.tile_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaDecayOfMagneticAveragesOnDyadicWilsonSquares4D.area' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaDecayOfMagneticAveragesOnDyadicWilsonSquares4D.area_estimate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaDecayOfMagneticAveragesOnDyadicWilsonSquares4D.at_site' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaDecayOfMagneticAveragesOnDyadicWilsonSquares4D.area_per_site' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,25 @@
+'Aperanton.UniformRowAndColumnSumsOfTheCentredMapAndItsAdjoint4D.sum_weighted_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformRowAndColumnSumsOfTheCentredMapAndItsAdjoint4D.sum_centre_reading' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformRowAndColumnSumsOfTheCentredMapAndItsAdjoint4D.sum_wire_reading' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformRowAndColumnSumsOfTheCentredMapAndItsAdjoint4D.reading_cost_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformRowAndColumnSumsOfTheCentredMapAndItsAdjoint4D.sum_centred_reading' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformRowAndColumnSumsOfTheCentredMapAndItsAdjoint4D.reading_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformRowAndColumnSumsOfTheCentredMapAndItsAdjoint4D.reading_columns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformRowAndColumnSumsOfTheCentredMapAndItsAdjoint4D.normalized_entries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,172 @@
+'Aperanton.TheSignedWilsonResponseAndTheDerivativeOfItsRadialCorrection4D.J_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonResponseAndTheDerivativeOfItsRadialCorrection4D.J_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonResponseAndTheDerivativeOfItsRadialCorrection4D.K_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonResponseAndTheDerivativeOfItsRadialCorrection4D.response_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonResponseAndTheDerivativeOfItsRadialCorrection4D.residual_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonResponseAndTheDerivativeOfItsRadialCorrection4D.J_deriv_response' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonResponseAndTheDerivativeOfItsRadialCorrection4D.response_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonResponseAndTheDerivativeOfItsRadialCorrection4D.riccati' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonResponseAndTheDerivativeOfItsRadialCorrection4D.response_eq_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonResponseAndTheDerivativeOfItsRadialCorrection4D.error_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonResponseAndTheDerivativeOfItsRadialCorrection4D.loss_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonResponseAndTheDerivativeOfItsRadialCorrection4D.weighted_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonResponseAndTheDerivativeOfItsRadialCorrection4D.loss_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonResponseAndTheDerivativeOfItsRadialCorrection4D.response_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonResponseAndTheDerivativeOfItsRadialCorrection4D.loss_le_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonResponseAndTheDerivativeOfItsRadialCorrection4D.residual_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonResponseAndTheDerivativeOfItsRadialCorrection4D.remaining_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonResponseAndTheDerivativeOfItsRadialCorrection4D.loss_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonResponseAndTheDerivativeOfItsRadialCorrection4D.loss_rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonResponseAndTheDerivativeOfItsRadialCorrection4D.weightedBend_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonResponseAndTheDerivativeOfItsRadialCorrection4D.bend_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonResponseAndTheDerivativeOfItsRadialCorrection4D.loss_decreasing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonResponseAndTheDerivativeOfItsRadialCorrection4D.value_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonResponseAndTheDerivativeOfItsRadialCorrection4D.value_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonResponseAndTheDerivativeOfItsRadialCorrection4D.value_increments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonResponseAndTheDerivativeOfItsRadialCorrection4D.sharp_increment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonResponseAndTheDerivativeOfItsRadialCorrection4D.real_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonResponseAndTheDerivativeOfItsRadialCorrection4D.log_factor_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonResponseAndTheDerivativeOfItsRadialCorrection4D.log_cover_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonResponseAndTheDerivativeOfItsRadialCorrection4D.conditional_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonResponseAndTheDerivativeOfItsRadialCorrection4D.response_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonResponseAndTheDerivativeOfItsRadialCorrection4D.loss_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonResponseAndTheDerivativeOfItsRadialCorrection4D.response_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonResponseAndTheDerivativeOfItsRadialCorrection4D.loss_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonResponseAndTheDerivativeOfItsRadialCorrection4D.kernel_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonResponseAndTheDerivativeOfItsRadialCorrection4D.kernel_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonResponseAndTheDerivativeOfItsRadialCorrection4D.kernel_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonResponseAndTheDerivativeOfItsRadialCorrection4D.kernel_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonResponseAndTheDerivativeOfItsRadialCorrection4D.kernel_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonResponseAndTheDerivativeOfItsRadialCorrection4D.kernel_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonResponseAndTheDerivativeOfItsRadialCorrection4D.marked_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonResponseAndTheDerivativeOfItsRadialCorrection4D.profile_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonResponseAndTheDerivativeOfItsRadialCorrection4D.marked_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonResponseAndTheDerivativeOfItsRadialCorrection4D.marked_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonResponseAndTheDerivativeOfItsRadialCorrection4D.mean_action' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonResponseAndTheDerivativeOfItsRadialCorrection4D.half_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonResponseAndTheDerivativeOfItsRadialCorrection4D.full_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonResponseAndTheDerivativeOfItsRadialCorrection4D.half_even' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonResponseAndTheDerivativeOfItsRadialCorrection4D.full_even' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonResponseAndTheDerivativeOfItsRadialCorrection4D.shift_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonResponseAndTheDerivativeOfItsRadialCorrection4D.signed_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonResponseAndTheDerivativeOfItsRadialCorrection4D.mean_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonResponseAndTheDerivativeOfItsRadialCorrection4D.two_thresholds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonResponseAndTheDerivativeOfItsRadialCorrection4D.shift_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonResponseAndTheDerivativeOfItsRadialCorrection4D.peak_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonResponseAndTheDerivativeOfItsRadialCorrection4D.signed_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedWilsonResponseAndTheDerivativeOfItsRadialCorrection4D.tangent_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

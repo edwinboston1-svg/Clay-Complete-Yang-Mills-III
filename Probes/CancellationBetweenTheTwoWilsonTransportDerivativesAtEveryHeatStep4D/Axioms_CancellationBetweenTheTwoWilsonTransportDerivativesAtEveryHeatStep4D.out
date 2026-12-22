@@ -1,0 +1,148 @@
+'Aperanton.CancellationBetweenTheTwoWilsonTransportDerivativesAtEveryHeatStep4D.spin_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationBetweenTheTwoWilsonTransportDerivativesAtEveryHeatStep4D.spin_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationBetweenTheTwoWilsonTransportDerivativesAtEveryHeatStep4D.drift_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationBetweenTheTwoWilsonTransportDerivativesAtEveryHeatStep4D.insertion_drift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationBetweenTheTwoWilsonTransportDerivativesAtEveryHeatStep4D.term_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationBetweenTheTwoWilsonTransportDerivativesAtEveryHeatStep4D.fixed_basis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationBetweenTheTwoWilsonTransportDerivativesAtEveryHeatStep4D.term_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationBetweenTheTwoWilsonTransportDerivativesAtEveryHeatStep4D.paired' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationBetweenTheTwoWilsonTransportDerivativesAtEveryHeatStep4D.walk_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationBetweenTheTwoWilsonTransportDerivativesAtEveryHeatStep4D.green_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationBetweenTheTwoWilsonTransportDerivativesAtEveryHeatStep4D.alternating_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationBetweenTheTwoWilsonTransportDerivativesAtEveryHeatStep4D.alternating_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationBetweenTheTwoWilsonTransportDerivativesAtEveryHeatStep4D.square_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationBetweenTheTwoWilsonTransportDerivativesAtEveryHeatStep4D.skew_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationBetweenTheTwoWilsonTransportDerivativesAtEveryHeatStep4D.step_error_formula' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationBetweenTheTwoWilsonTransportDerivativesAtEveryHeatStep4D.read_pauli' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationBetweenTheTwoWilsonTransportDerivativesAtEveryHeatStep4D.pauli_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationBetweenTheTwoWilsonTransportDerivativesAtEveryHeatStep4D.pauli_pure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationBetweenTheTwoWilsonTransportDerivativesAtEveryHeatStep4D.green_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationBetweenTheTwoWilsonTransportDerivativesAtEveryHeatStep4D.row_cauchy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationBetweenTheTwoWilsonTransportDerivativesAtEveryHeatStep4D.square_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationBetweenTheTwoWilsonTransportDerivativesAtEveryHeatStep4D.one_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationBetweenTheTwoWilsonTransportDerivativesAtEveryHeatStep4D.reverse_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationBetweenTheTwoWilsonTransportDerivativesAtEveryHeatStep4D.test_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationBetweenTheTwoWilsonTransportDerivativesAtEveryHeatStep4D.test_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationBetweenTheTwoWilsonTransportDerivativesAtEveryHeatStep4D.test_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationBetweenTheTwoWilsonTransportDerivativesAtEveryHeatStep4D.test_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationBetweenTheTwoWilsonTransportDerivativesAtEveryHeatStep4D.step_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationBetweenTheTwoWilsonTransportDerivativesAtEveryHeatStep4D.source_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationBetweenTheTwoWilsonTransportDerivativesAtEveryHeatStep4D.spin_pauli' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationBetweenTheTwoWilsonTransportDerivativesAtEveryHeatStep4D.spin_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationBetweenTheTwoWilsonTransportDerivativesAtEveryHeatStep4D.spin_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationBetweenTheTwoWilsonTransportDerivativesAtEveryHeatStep4D.curl_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationBetweenTheTwoWilsonTransportDerivativesAtEveryHeatStep4D.gradient_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationBetweenTheTwoWilsonTransportDerivativesAtEveryHeatStep4D.difference_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationBetweenTheTwoWilsonTransportDerivativesAtEveryHeatStep4D.box_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationBetweenTheTwoWilsonTransportDerivativesAtEveryHeatStep4D.box_move' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationBetweenTheTwoWilsonTransportDerivativesAtEveryHeatStep4D.nash4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationBetweenTheTwoWilsonTransportDerivativesAtEveryHeatStep4D.step_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationBetweenTheTwoWilsonTransportDerivativesAtEveryHeatStep4D.evolve_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationBetweenTheTwoWilsonTransportDerivativesAtEveryHeatStep4D.smoothed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationBetweenTheTwoWilsonTransportDerivativesAtEveryHeatStep4D.from_double' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationBetweenTheTwoWilsonTransportDerivativesAtEveryHeatStep4D.later' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationBetweenTheTwoWilsonTransportDerivativesAtEveryHeatStep4D.dyadic_nash' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationBetweenTheTwoWilsonTransportDerivativesAtEveryHeatStep4D.spreads_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationBetweenTheTwoWilsonTransportDerivativesAtEveryHeatStep4D.spreads_nash' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationBetweenTheTwoWilsonTransportDerivativesAtEveryHeatStep4D.spreads_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationBetweenTheTwoWilsonTransportDerivativesAtEveryHeatStep4D.gradient_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationBetweenTheTwoWilsonTransportDerivativesAtEveryHeatStep4D.paired_transport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

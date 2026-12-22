@@ -1,0 +1,17 @@
+import Aperanton.DoubleSmoothingOfTheSignedWilsonPair4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.DoubleSmoothingOfTheSignedWilsonPair4D.global_flip
+#print axioms Aperanton.DoubleSmoothingOfTheSignedWilsonPair4D.shift_flip
+#print axioms Aperanton.DoubleSmoothingOfTheSignedWilsonPair4D.smear_err
+#print axioms Aperanton.DoubleSmoothingOfTheSignedWilsonPair4D.once_shift
+#print axioms Aperanton.DoubleSmoothingOfTheSignedWilsonPair4D.twice_shift
+#print axioms Aperanton.DoubleSmoothingOfTheSignedWilsonPair4D.twice_free
+#print axioms Aperanton.DoubleSmoothingOfTheSignedWilsonPair4D.pairMean_expand
+#print axioms Aperanton.DoubleSmoothingOfTheSignedWilsonPair4D.mean_bound
+#print axioms Aperanton.DoubleSmoothingOfTheSignedWilsonPair4D.read_slide
+#print axioms Aperanton.DoubleSmoothingOfTheSignedWilsonPair4D.twice_law
+#print axioms Aperanton.DoubleSmoothingOfTheSignedWilsonPair4D.uniform_shift
+#print axioms Aperanton.DoubleSmoothingOfTheSignedWilsonPair4D.pairMean_identity
+#print axioms Aperanton.DoubleSmoothingOfTheSignedWilsonPair4D.combo_bound

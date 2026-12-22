@@ -1,0 +1,215 @@
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.rate_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.rate_anti' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.deriv_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.deriv_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.log_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.taylor_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.response' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.score' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.response_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.score_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.value_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.value_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.value_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.value_linear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.response_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.score_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.score_cross' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.score_variance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.form' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.form_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.form_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.summed_score' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.moving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.centered_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.summed_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.law' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.law_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.law_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.face' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.log_law' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.second_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.face_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.side_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.law_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.rotate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.inv_rotate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.Incident' depends on axioms: [propext, Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.parity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.parity_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.parallel_face' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.colour' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.fixed_face' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.fixed_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.commute' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.diff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.diff_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.log_diff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.ratio_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.separate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.single_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.one_sided' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.transfer_nonpos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.spread' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.transfer_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.spread_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.spread_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.one_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.allResponses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.all_links' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.expense' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.drop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.telescope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.summable_expense' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.fourth_telescope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.mode_response' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousLocalRotationResponsesOfTheWilsonTransition4D.interval_all' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,92 @@
+'Aperanton.ConsecutiveHaarVolumeDiscrepanciesInTheWilsonComparison4D.Stable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConsecutiveHaarVolumeDiscrepanciesInTheWilsonComparison4D.variation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConsecutiveHaarVolumeDiscrepanciesInTheWilsonComparison4D.expense' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConsecutiveHaarVolumeDiscrepanciesInTheWilsonComparison4D.expense_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConsecutiveHaarVolumeDiscrepanciesInTheWilsonComparison4D.shifted_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConsecutiveHaarVolumeDiscrepanciesInTheWilsonComparison4D.expenses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConsecutiveHaarVolumeDiscrepanciesInTheWilsonComparison4D.stable_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConsecutiveHaarVolumeDiscrepanciesInTheWilsonComparison4D.starts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConsecutiveHaarVolumeDiscrepanciesInTheWilsonComparison4D.run_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConsecutiveHaarVolumeDiscrepanciesInTheWilsonComparison4D.weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConsecutiveHaarVolumeDiscrepanciesInTheWilsonComparison4D.weight_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConsecutiveHaarVolumeDiscrepanciesInTheWilsonComparison4D.unit_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConsecutiveHaarVolumeDiscrepanciesInTheWilsonComparison4D.outside_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConsecutiveHaarVolumeDiscrepanciesInTheWilsonComparison4D.staircase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConsecutiveHaarVolumeDiscrepanciesInTheWilsonComparison4D.measurable_staircase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConsecutiveHaarVolumeDiscrepanciesInTheWilsonComparison4D.shift_cells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConsecutiveHaarVolumeDiscrepanciesInTheWilsonComparison4D.stable_cells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConsecutiveHaarVolumeDiscrepanciesInTheWilsonComparison4D.depth' depends on axioms: [propext]
+'Aperanton.ConsecutiveHaarVolumeDiscrepanciesInTheWilsonComparison4D.runs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConsecutiveHaarVolumeDiscrepanciesInTheWilsonComparison4D.depth_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConsecutiveHaarVolumeDiscrepanciesInTheWilsonComparison4D.small_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConsecutiveHaarVolumeDiscrepanciesInTheWilsonComparison4D.split_partition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConsecutiveHaarVolumeDiscrepanciesInTheWilsonComparison4D.good_volume' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConsecutiveHaarVolumeDiscrepanciesInTheWilsonComparison4D.good_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConsecutiveHaarVolumeDiscrepanciesInTheWilsonComparison4D.hot_run' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConsecutiveHaarVolumeDiscrepanciesInTheWilsonComparison4D.late_runs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConsecutiveHaarVolumeDiscrepanciesInTheWilsonComparison4D.runs_required' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConsecutiveHaarVolumeDiscrepanciesInTheWilsonComparison4D.trace_from_runs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConsecutiveHaarVolumeDiscrepanciesInTheWilsonComparison4D.wall1_of_runs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConsecutiveHaarVolumeDiscrepanciesInTheWilsonComparison4D.simultaneous_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConsecutiveHaarVolumeDiscrepanciesInTheWilsonComparison4D.marked_run' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,7 @@
+import Aperanton.OneFixedSparseEventForAllAnnulusStrengths4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.OneFixedSparseEventForAllAnnulusStrengths4D.sparse_mass_pos
+#print axioms Aperanton.OneFixedSparseEventForAllAnnulusStrengths4D.reference_cap_pos
+#print axioms Aperanton.OneFixedSparseEventForAllAnnulusStrengths4D.fixed_sparse_change

@@ -1,0 +1,9 @@
+import Aperanton.IntegrableInsertionsAtEverySecondWilsonField4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.IntegrableInsertionsAtEverySecondWilsonField4D.test_transpose
+#print axioms Aperanton.IntegrableInsertionsAtEverySecondWilsonField4D.test_chain
+#print axioms Aperanton.IntegrableInsertionsAtEverySecondWilsonField4D.test_score_eq
+#print axioms Aperanton.IntegrableInsertionsAtEverySecondWilsonField4D.test_score_derivative
+#print axioms Aperanton.IntegrableInsertionsAtEverySecondWilsonField4D.test_score_mass

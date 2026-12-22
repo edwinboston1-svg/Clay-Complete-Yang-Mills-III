@@ -1,0 +1,16 @@
+'Aperanton.BlockDiagonalActionOfTheCentredWilsonReadingInFrequencySpace4D.waves_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockDiagonalActionOfTheCentredWilsonReadingInFrequencySpace4D.child_waves_reverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockDiagonalActionOfTheCentredWilsonReadingInFrequencySpace4D.child_waves_col' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockDiagonalActionOfTheCentredWilsonReadingInFrequencySpace4D.parent_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockDiagonalActionOfTheCentredWilsonReadingInFrequencySpace4D.block_action' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

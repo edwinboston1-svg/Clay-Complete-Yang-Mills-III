@@ -1,0 +1,73 @@
+'Aperanton.ACommonWilsonModeForAllExteriorTransportTests4D.mass_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACommonWilsonModeForAllExteriorTransportTests4D.mass_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACommonWilsonModeForAllExteriorTransportTests4D.coordinate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACommonWilsonModeForAllExteriorTransportTests4D.synthesis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACommonWilsonModeForAllExteriorTransportTests4D.synthesis_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACommonWilsonModeForAllExteriorTransportTests4D.synthesis_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACommonWilsonModeForAllExteriorTransportTests4D.synthesis_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACommonWilsonModeForAllExteriorTransportTests4D.young' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACommonWilsonModeForAllExteriorTransportTests4D.mass_young' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACommonWilsonModeForAllExteriorTransportTests4D.integrated_young' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACommonWilsonModeForAllExteriorTransportTests4D.overlap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACommonWilsonModeForAllExteriorTransportTests4D.overlap_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACommonWilsonModeForAllExteriorTransportTests4D.independent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACommonWilsonModeForAllExteriorTransportTests4D.discount' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACommonWilsonModeForAllExteriorTransportTests4D.by_volume' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACommonWilsonModeForAllExteriorTransportTests4D.total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACommonWilsonModeForAllExteriorTransportTests4D.total_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACommonWilsonModeForAllExteriorTransportTests4D.total_summable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACommonWilsonModeForAllExteriorTransportTests4D.total_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACommonWilsonModeForAllExteriorTransportTests4D.Test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACommonWilsonModeForAllExteriorTransportTests4D.test_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACommonWilsonModeForAllExteriorTransportTests4D.diagonal_tests' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACommonWilsonModeForAllExteriorTransportTests4D.link_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ACommonWilsonModeForAllExteriorTransportTests4D.common_mode' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

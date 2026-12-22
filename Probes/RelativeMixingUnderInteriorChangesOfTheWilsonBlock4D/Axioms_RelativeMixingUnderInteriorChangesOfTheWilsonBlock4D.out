@@ -1,0 +1,79 @@
+'Aperanton.RelativeMixingUnderInteriorChangesOfTheWilsonBlock4D.weighted_enclosure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeMixingUnderInteriorChangesOfTheWilsonBlock4D.larger_enclosure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeMixingUnderInteriorChangesOfTheWilsonBlock4D.first_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeMixingUnderInteriorChangesOfTheWilsonBlock4D.patch_away' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeMixingUnderInteriorChangesOfTheWilsonBlock4D.exponent_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeMixingUnderInteriorChangesOfTheWilsonBlock4D.first_groups' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeMixingUnderInteriorChangesOfTheWilsonBlock4D.amplify' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeMixingUnderInteriorChangesOfTheWilsonBlock4D.collar_inclusion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeMixingUnderInteriorChangesOfTheWilsonBlock4D.relative_selection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeMixingUnderInteriorChangesOfTheWilsonBlock4D.Relative.product_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeMixingUnderInteriorChangesOfTheWilsonBlock4D.Relative.tilt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeMixingUnderInteriorChangesOfTheWilsonBlock4D.likelihood_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeMixingUnderInteriorChangesOfTheWilsonBlock4D.likelihood_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeMixingUnderInteriorChangesOfTheWilsonBlock4D.likelihood_reads' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeMixingUnderInteriorChangesOfTheWilsonBlock4D.likelihood_insert' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeMixingUnderInteriorChangesOfTheWilsonBlock4D.likelihood_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeMixingUnderInteriorChangesOfTheWilsonBlock4D.retained_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeMixingUnderInteriorChangesOfTheWilsonBlock4D.likelihood_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeMixingUnderInteriorChangesOfTheWilsonBlock4D.Relative.replace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeMixingUnderInteriorChangesOfTheWilsonBlock4D.simultaneous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeMixingUnderInteriorChangesOfTheWilsonBlock4D.continuous_erase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeMixingUnderInteriorChangesOfTheWilsonBlock4D.erase_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeMixingUnderInteriorChangesOfTheWilsonBlock4D.pickup_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeMixingUnderInteriorChangesOfTheWilsonBlock4D.average_times' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeMixingUnderInteriorChangesOfTheWilsonBlock4D.integrated_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeMixingUnderInteriorChangesOfTheWilsonBlock4D.wilson_erase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

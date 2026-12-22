@@ -1,0 +1,45 @@
+'Aperanton.AnOuterCoefficientOfTheLatticeProjection4D.zero_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnOuterCoefficientOfTheLatticeProjection4D.wt_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnOuterCoefficientOfTheLatticeProjection4D.wt_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.AnOuterCoefficientOfTheLatticeProjection4D.blade_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnOuterCoefficientOfTheLatticeProjection4D.shifted_blade' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnOuterCoefficientOfTheLatticeProjection4D.panel_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnOuterCoefficientOfTheLatticeProjection4D.panel_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnOuterCoefficientOfTheLatticeProjection4D.panel_in' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnOuterCoefficientOfTheLatticeProjection4D.panel_inner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnOuterCoefficientOfTheLatticeProjection4D.boundary_closed_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnOuterCoefficientOfTheLatticeProjection4D.boundary_agrees' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnOuterCoefficientOfTheLatticeProjection4D.outside_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnOuterCoefficientOfTheLatticeProjection4D.outside_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnOuterCoefficientOfTheLatticeProjection4D.paired' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.AnOuterCoefficientOfTheLatticeProjection4D.shellPrice_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnOuterCoefficientOfTheLatticeProjection4D.outer_face' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,73 @@
+'Aperanton.AnAllTimeBoundForTheTangentTraceOfTheWilsonCurvature4D.reversed_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnAllTimeBoundForTheTangentTraceOfTheWilsonCurvature4D.normal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnAllTimeBoundForTheTangentTraceOfTheWilsonCurvature4D.against_source' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnAllTimeBoundForTheTangentTraceOfTheWilsonCurvature4D.identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnAllTimeBoundForTheTangentTraceOfTheWilsonCurvature4D.step_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnAllTimeBoundForTheTangentTraceOfTheWilsonCurvature4D.even_overlap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnAllTimeBoundForTheTangentTraceOfTheWilsonCurvature4D.odd_overlap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnAllTimeBoundForTheTangentTraceOfTheWilsonCurvature4D.heat_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnAllTimeBoundForTheTangentTraceOfTheWilsonCurvature4D.heat_decreases' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnAllTimeBoundForTheTangentTraceOfTheWilsonCurvature4D.lap_primitive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnAllTimeBoundForTheTangentTraceOfTheWilsonCurvature4D.primitive_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnAllTimeBoundForTheTangentTraceOfTheWilsonCurvature4D.primitive_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnAllTimeBoundForTheTangentTraceOfTheWilsonCurvature4D.gradient_primitive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnAllTimeBoundForTheTangentTraceOfTheWilsonCurvature4D.bump_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnAllTimeBoundForTheTangentTraceOfTheWilsonCurvature4D.single_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnAllTimeBoundForTheTangentTraceOfTheWilsonCurvature4D.trace_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnAllTimeBoundForTheTangentTraceOfTheWilsonCurvature4D.trace_decrease' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnAllTimeBoundForTheTangentTraceOfTheWilsonCurvature4D.trace_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnAllTimeBoundForTheTangentTraceOfTheWilsonCurvature4D.trace_at_time' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnAllTimeBoundForTheTangentTraceOfTheWilsonCurvature4D.initial_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnAllTimeBoundForTheTangentTraceOfTheWilsonCurvature4D.trace_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnAllTimeBoundForTheTangentTraceOfTheWilsonCurvature4D.trace_after_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnAllTimeBoundForTheTangentTraceOfTheWilsonCurvature4D.integrated_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnAllTimeBoundForTheTangentTraceOfTheWilsonCurvature4D.trace_summable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,9 @@
+import Aperanton.FiniteDyadicTestsForAllIntermediateWilsonRadii4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.FiniteDyadicTestsForAllIntermediateWilsonRadii4D.inner_radius
+#print axioms Aperanton.FiniteDyadicTestsForAllIntermediateWilsonRadii4D.marked_power_scale
+#print axioms Aperanton.FiniteDyadicTestsForAllIntermediateWilsonRadii4D.marked_power_ceiling
+#print axioms Aperanton.FiniteDyadicTestsForAllIntermediateWilsonRadii4D.all_orders_of_inner
+#print axioms Aperanton.FiniteDyadicTestsForAllIntermediateWilsonRadii4D.dyadic_radii_suffice

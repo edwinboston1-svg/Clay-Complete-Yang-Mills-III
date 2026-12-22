@@ -1,0 +1,28 @@
+'Aperanton.ActionOfTheCentredWilsonMatrixOnEverySingleAliasWave4D.child_phase_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ActionOfTheCentredWilsonMatrixOnEverySingleAliasWave4D.child_period' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ActionOfTheCentredWilsonMatrixOnEverySingleAliasWave4D.signed_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ActionOfTheCentredWilsonMatrixOnEverySingleAliasWave4D.pure_plane' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ActionOfTheCentredWilsonMatrixOnEverySingleAliasWave4D.axis_value' depends on axioms: [propext, Quot.sound]
+'Aperanton.ActionOfTheCentredWilsonMatrixOnEverySingleAliasWave4D.axis_position' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ActionOfTheCentredWilsonMatrixOnEverySingleAliasWave4D.axis_phase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ActionOfTheCentredWilsonMatrixOnEverySingleAliasWave4D.box_axis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ActionOfTheCentredWilsonMatrixOnEverySingleAliasWave4D.single_alias_action' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ActionOfTheCentredWilsonMatrixOnEverySingleAliasWave4D.normalized_alias_action' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,134 @@
+'Aperanton.NonpositiveMagneticCorrelationsAlongEveryWilsonLine4D.line_start' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonpositiveMagneticCorrelationsAlongEveryWilsonLine4D.line_next' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonpositiveMagneticCorrelationsAlongEveryWilsonLine4D.line_pure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonpositiveMagneticCorrelationsAlongEveryWilsonLine4D.line_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonpositiveMagneticCorrelationsAlongEveryWilsonLine4D.pair_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonpositiveMagneticCorrelationsAlongEveryWilsonLine4D.square_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonpositiveMagneticCorrelationsAlongEveryWilsonLine4D.line_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonpositiveMagneticCorrelationsAlongEveryWilsonLine4D.pair_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonpositiveMagneticCorrelationsAlongEveryWilsonLine4D.pair_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonpositiveMagneticCorrelationsAlongEveryWilsonLine4D.reflect_forward' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.NonpositiveMagneticCorrelationsAlongEveryWilsonLine4D.reflect_other' depends on axioms: [propext, Quot.sound]
+'Aperanton.NonpositiveMagneticCorrelationsAlongEveryWilsonLine4D.reversed_axis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonpositiveMagneticCorrelationsAlongEveryWilsonLine4D.reversed_transverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonpositiveMagneticCorrelationsAlongEveryWilsonLine4D.reversed_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonpositiveMagneticCorrelationsAlongEveryWilsonLine4D.reversed_magnetic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonpositiveMagneticCorrelationsAlongEveryWilsonLine4D.rotate_back' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonpositiveMagneticCorrelationsAlongEveryWilsonLine4D.mirrored_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonpositiveMagneticCorrelationsAlongEveryWilsonLine4D.reads_line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonpositiveMagneticCorrelationsAlongEveryWilsonLine4D.pauli_dot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonpositiveMagneticCorrelationsAlongEveryWilsonLine4D.reflected_vector' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonpositiveMagneticCorrelationsAlongEveryWilsonLine4D.odd_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonpositiveMagneticCorrelationsAlongEveryWilsonLine4D.gauge_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonpositiveMagneticCorrelationsAlongEveryWilsonLine4D.gauge_magnetic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonpositiveMagneticCorrelationsAlongEveryWilsonLine4D.gauge_line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonpositiveMagneticCorrelationsAlongEveryWilsonLine4D.positive_aligned' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonpositiveMagneticCorrelationsAlongEveryWilsonLine4D.bottom_rotation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonpositiveMagneticCorrelationsAlongEveryWilsonLine4D.top_rotation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonpositiveMagneticCorrelationsAlongEveryWilsonLine4D.cut_site' depends on axioms: [propext, Quot.sound]
+'Aperanton.NonpositiveMagneticCorrelationsAlongEveryWilsonLine4D.cut_link' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonpositiveMagneticCorrelationsAlongEveryWilsonLine4D.one_time' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonpositiveMagneticCorrelationsAlongEveryWilsonLine4D.cut_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonpositiveMagneticCorrelationsAlongEveryWilsonLine4D.component_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonpositiveMagneticCorrelationsAlongEveryWilsonLine4D.read_component' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonpositiveMagneticCorrelationsAlongEveryWilsonLine4D.left_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonpositiveMagneticCorrelationsAlongEveryWilsonLine4D.right_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonpositiveMagneticCorrelationsAlongEveryWilsonLine4D.crossed_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonpositiveMagneticCorrelationsAlongEveryWilsonLine4D.crossed_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonpositiveMagneticCorrelationsAlongEveryWilsonLine4D.crossed_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonpositiveMagneticCorrelationsAlongEveryWilsonLine4D.even_cons' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonpositiveMagneticCorrelationsAlongEveryWilsonLine4D.even_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonpositiveMagneticCorrelationsAlongEveryWilsonLine4D.perm_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonpositiveMagneticCorrelationsAlongEveryWilsonLine4D.perm_magnetic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonpositiveMagneticCorrelationsAlongEveryWilsonLine4D.perm_line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonpositiveMagneticCorrelationsAlongEveryWilsonLine4D.perm_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonpositiveMagneticCorrelationsAlongEveryWilsonLine4D.even_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NonpositiveMagneticCorrelationsAlongEveryWilsonLine4D.pair_nonpos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

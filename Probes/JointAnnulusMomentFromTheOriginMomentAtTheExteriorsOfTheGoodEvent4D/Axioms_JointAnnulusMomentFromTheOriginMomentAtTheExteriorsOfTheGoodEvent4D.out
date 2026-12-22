@@ -1,0 +1,10 @@
+'Aperanton.JointAnnulusMomentFromTheOriginMomentAtTheExteriorsOfTheGoodEvent4D.ball_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.JointAnnulusMomentFromTheOriginMomentAtTheExteriorsOfTheGoodEvent4D.ball_le_of_bound_at_the_exteriors_of_the_event' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.JointAnnulusMomentFromTheOriginMomentAtTheExteriorsOfTheGoodEvent4D.joint_moment_of_origin_moment_at_good_exteriors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

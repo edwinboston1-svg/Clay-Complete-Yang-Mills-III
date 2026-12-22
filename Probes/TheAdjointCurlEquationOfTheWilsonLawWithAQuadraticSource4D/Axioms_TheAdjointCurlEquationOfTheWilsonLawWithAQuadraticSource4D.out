@@ -1,0 +1,127 @@
+'Aperanton.TheAdjointCurlEquationOfTheWilsonLawWithAQuadraticSource4D.square_formula' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointCurlEquationOfTheWilsonLawWithAQuadraticSource4D.square_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointCurlEquationOfTheWilsonLawWithAQuadraticSource4D.square_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointCurlEquationOfTheWilsonLawWithAQuadraticSource4D.unit_star' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointCurlEquationOfTheWilsonLawWithAQuadraticSource4D.square_reverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointCurlEquationOfTheWilsonLawWithAQuadraticSource4D.magnetic_anti' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointCurlEquationOfTheWilsonLawWithAQuadraticSource4D.magnetic_pure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointCurlEquationOfTheWilsonLawWithAQuadraticSource4D.close_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointCurlEquationOfTheWilsonLawWithAQuadraticSource4D.loss_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointCurlEquationOfTheWilsonLawWithAQuadraticSource4D.loss_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointCurlEquationOfTheWilsonLawWithAQuadraticSource4D.magnetic_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointCurlEquationOfTheWilsonLawWithAQuadraticSource4D.magnetic_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointCurlEquationOfTheWilsonLawWithAQuadraticSource4D.square_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointCurlEquationOfTheWilsonLawWithAQuadraticSource4D.magnetic_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointCurlEquationOfTheWilsonLawWithAQuadraticSource4D.rotate_im' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointCurlEquationOfTheWilsonLawWithAQuadraticSource4D.close_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointCurlEquationOfTheWilsonLawWithAQuadraticSource4D.local_div' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointCurlEquationOfTheWilsonLawWithAQuadraticSource4D.imaginary_val' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointCurlEquationOfTheWilsonLawWithAQuadraticSource4D.force_div' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointCurlEquationOfTheWilsonLawWithAQuadraticSource4D.force_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointCurlEquationOfTheWilsonLawWithAQuadraticSource4D.inner_pure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointCurlEquationOfTheWilsonLawWithAQuadraticSource4D.adjoint_noise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointCurlEquationOfTheWilsonLawWithAQuadraticSource4D.cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointCurlEquationOfTheWilsonLawWithAQuadraticSource4D.advanced_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointCurlEquationOfTheWilsonLawWithAQuadraticSource4D.advanced_magnetic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointCurlEquationOfTheWilsonLawWithAQuadraticSource4D.triple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointCurlEquationOfTheWilsonLawWithAQuadraticSource4D.cube_linear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointCurlEquationOfTheWilsonLawWithAQuadraticSource4D.cube_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointCurlEquationOfTheWilsonLawWithAQuadraticSource4D.two_squares' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointCurlEquationOfTheWilsonLawWithAQuadraticSource4D.skew_formula' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointCurlEquationOfTheWilsonLawWithAQuadraticSource4D.rotate_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointCurlEquationOfTheWilsonLawWithAQuadraticSource4D.skew_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointCurlEquationOfTheWilsonLawWithAQuadraticSource4D.second_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointCurlEquationOfTheWilsonLawWithAQuadraticSource4D.shift_distance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointCurlEquationOfTheWilsonLawWithAQuadraticSource4D.cube_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointCurlEquationOfTheWilsonLawWithAQuadraticSource4D.single_equation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointCurlEquationOfTheWilsonLawWithAQuadraticSource4D.adjoint_curl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointCurlEquationOfTheWilsonLawWithAQuadraticSource4D.source_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointCurlEquationOfTheWilsonLawWithAQuadraticSource4D.adv_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointCurlEquationOfTheWilsonLawWithAQuadraticSource4D.rise_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointCurlEquationOfTheWilsonLawWithAQuadraticSource4D.fall_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAdjointCurlEquationOfTheWilsonLawWithAQuadraticSource4D.quadratic_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

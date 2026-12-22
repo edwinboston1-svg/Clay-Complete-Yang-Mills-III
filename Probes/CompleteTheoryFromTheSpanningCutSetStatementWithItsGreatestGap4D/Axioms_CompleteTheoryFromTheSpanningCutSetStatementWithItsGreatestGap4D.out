@@ -1,0 +1,10 @@
+'Aperanton.CompleteTheoryFromTheSpanningCutSetStatementWithItsGreatestGap4D.complete_of_cold_schedule_and_spanning_cut_set' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompleteTheoryFromTheSpanningCutSetStatementWithItsGreatestGap4D.least_positive_energy_is_the_greatest_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompleteTheoryFromTheSpanningCutSetStatementWithItsGreatestGap4D.su2_least_positive_energy_is_the_greatest_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

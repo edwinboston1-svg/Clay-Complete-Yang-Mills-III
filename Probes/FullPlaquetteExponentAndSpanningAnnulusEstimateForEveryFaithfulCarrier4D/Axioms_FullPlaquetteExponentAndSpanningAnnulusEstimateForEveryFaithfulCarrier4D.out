@@ -1,0 +1,51 @@
+'Aperanton.FullPlaquetteExponentAndSpanningAnnulusEstimateForEveryFaithfulCarrier4D.sqrt_sum_sq_add_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FullPlaquetteExponentAndSpanningAnnulusEstimateForEveryFaithfulCarrier4D.embedded_deficit_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FullPlaquetteExponentAndSpanningAnnulusEstimateForEveryFaithfulCarrier4D.embedded_deficit_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FullPlaquetteExponentAndSpanningAnnulusEstimateForEveryFaithfulCarrier4D.sqrt_deficit_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FullPlaquetteExponentAndSpanningAnnulusEstimateForEveryFaithfulCarrier4D.embedded_cube_bianchi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FullPlaquetteExponentAndSpanningAnnulusEstimateForEveryFaithfulCarrier4D.embedded_exp_plaquette_deficit_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FullPlaquetteExponentAndSpanningAnnulusEstimateForEveryFaithfulCarrier4D.carrierEmbed_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FullPlaquetteExponentAndSpanningAnnulusEstimateForEveryFaithfulCarrier4D.carrierEmbed_dist_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FullPlaquetteExponentAndSpanningAnnulusEstimateForEveryFaithfulCarrier4D.carrier_exp_plaquette_deficit_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FullPlaquetteExponentAndSpanningAnnulusEstimateForEveryFaithfulCarrier4D.carrier_plaquette_largeField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FullPlaquetteExponentAndSpanningAnnulusEstimateForEveryFaithfulCarrier4D.simple_exp_plaquette_deficit_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FullPlaquetteExponentAndSpanningAnnulusEstimateForEveryFaithfulCarrier4D.simple_plaquette_largeField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FullPlaquetteExponentAndSpanningAnnulusEstimateForEveryFaithfulCarrier4D.third_axis' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.FullPlaquetteExponentAndSpanningAnnulusEstimateForEveryFaithfulCarrier4D.carrier_annulus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FullPlaquetteExponentAndSpanningAnnulusEstimateForEveryFaithfulCarrier4D.carrier_diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FullPlaquetteExponentAndSpanningAnnulusEstimateForEveryFaithfulCarrier4D.carrier_orders_all_radii' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FullPlaquetteExponentAndSpanningAnnulusEstimateForEveryFaithfulCarrier4D.carrier_spanning_estimate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

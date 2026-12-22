@@ -1,0 +1,158 @@
+'Aperanton.AnEntropyObstructionOnOneWilsonColumnInEveryHotBox4D.level' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEntropyObstructionOnOneWilsonColumnInEveryHotBox4D.height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEntropyObstructionOnOneWilsonColumnInEveryHotBox4D.log_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEntropyObstructionOnOneWilsonColumnInEveryHotBox4D.floor_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEntropyObstructionOnOneWilsonColumnInEveryHotBox4D.level_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEntropyObstructionOnOneWilsonColumnInEveryHotBox4D.height_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEntropyObstructionOnOneWilsonColumnInEveryHotBox4D.normalize_drop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEntropyObstructionOnOneWilsonColumnInEveryHotBox4D.price_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEntropyObstructionOnOneWilsonColumnInEveryHotBox4D.price_cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEntropyObstructionOnOneWilsonColumnInEveryHotBox4D.expense' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEntropyObstructionOnOneWilsonColumnInEveryHotBox4D.rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEntropyObstructionOnOneWilsonColumnInEveryHotBox4D.edge_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEntropyObstructionOnOneWilsonColumnInEveryHotBox4D.less' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEntropyObstructionOnOneWilsonColumnInEveryHotBox4D.less_initial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEntropyObstructionOnOneWilsonColumnInEveryHotBox4D.one_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEntropyObstructionOnOneWilsonColumnInEveryHotBox4D.rate_drop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEntropyObstructionOnOneWilsonColumnInEveryHotBox4D.choose_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEntropyObstructionOnOneWilsonColumnInEveryHotBox4D.pin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEntropyObstructionOnOneWilsonColumnInEveryHotBox4D.pin_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEntropyObstructionOnOneWilsonColumnInEveryHotBox4D.pin_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEntropyObstructionOnOneWilsonColumnInEveryHotBox4D.pin_next' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEntropyObstructionOnOneWilsonColumnInEveryHotBox4D.pin_start' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEntropyObstructionOnOneWilsonColumnInEveryHotBox4D.pin_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEntropyObstructionOnOneWilsonColumnInEveryHotBox4D.pin_energy_anti' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEntropyObstructionOnOneWilsonColumnInEveryHotBox4D.pin_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEntropyObstructionOnOneWilsonColumnInEveryHotBox4D.pin_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEntropyObstructionOnOneWilsonColumnInEveryHotBox4D.initial_cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEntropyObstructionOnOneWilsonColumnInEveryHotBox4D.pin_anti' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEntropyObstructionOnOneWilsonColumnInEveryHotBox4D.time_choice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEntropyObstructionOnOneWilsonColumnInEveryHotBox4D.pin_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEntropyObstructionOnOneWilsonColumnInEveryHotBox4D.hot_pin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEntropyObstructionOnOneWilsonColumnInEveryHotBox4D.entropy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEntropyObstructionOnOneWilsonColumnInEveryHotBox4D.entropy_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEntropyObstructionOnOneWilsonColumnInEveryHotBox4D.depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEntropyObstructionOnOneWilsonColumnInEveryHotBox4D.depth_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEntropyObstructionOnOneWilsonColumnInEveryHotBox4D.depth_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEntropyObstructionOnOneWilsonColumnInEveryHotBox4D.depth_anti' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEntropyObstructionOnOneWilsonColumnInEveryHotBox4D.height_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEntropyObstructionOnOneWilsonColumnInEveryHotBox4D.normalize_cubic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEntropyObstructionOnOneWilsonColumnInEveryHotBox4D.cubic_drop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEntropyObstructionOnOneWilsonColumnInEveryHotBox4D.pin_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEntropyObstructionOnOneWilsonColumnInEveryHotBox4D.density' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEntropyObstructionOnOneWilsonColumnInEveryHotBox4D.signal_entropy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEntropyObstructionOnOneWilsonColumnInEveryHotBox4D.toll' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEntropyObstructionOnOneWilsonColumnInEveryHotBox4D.potential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEntropyObstructionOnOneWilsonColumnInEveryHotBox4D.potential_drop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEntropyObstructionOnOneWilsonColumnInEveryHotBox4D.bounded_drop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEntropyObstructionOnOneWilsonColumnInEveryHotBox4D.entropyRatio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEntropyObstructionOnOneWilsonColumnInEveryHotBox4D.Obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEntropyObstructionOnOneWilsonColumnInEveryHotBox4D.obstruction_of_pin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEntropyObstructionOnOneWilsonColumnInEveryHotBox4D.large_side' depends on axioms: [propext, Quot.sound]
+'Aperanton.AnEntropyObstructionOnOneWilsonColumnInEveryHotBox4D.height_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnEntropyObstructionOnOneWilsonColumnInEveryHotBox4D.hot_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

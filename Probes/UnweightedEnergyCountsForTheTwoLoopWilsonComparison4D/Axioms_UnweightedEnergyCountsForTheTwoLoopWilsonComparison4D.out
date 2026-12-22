@@ -1,0 +1,145 @@
+'Aperanton.UnweightedEnergyCountsForTheTwoLoopWilsonComparison4D.scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnweightedEnergyCountsForTheTwoLoopWilsonComparison4D.cell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnweightedEnergyCountsForTheTwoLoopWilsonComparison4D.count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnweightedEnergyCountsForTheTwoLoopWilsonComparison4D.term' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnweightedEnergyCountsForTheTwoLoopWilsonComparison4D.cell_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnweightedEnergyCountsForTheTwoLoopWilsonComparison4D.cell_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnweightedEnergyCountsForTheTwoLoopWilsonComparison4D.partition_cells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnweightedEnergyCountsForTheTwoLoopWilsonComparison4D.cell_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnweightedEnergyCountsForTheTwoLoopWilsonComparison4D.weighted_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnweightedEnergyCountsForTheTwoLoopWilsonComparison4D.together' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnweightedEnergyCountsForTheTwoLoopWilsonComparison4D.together_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnweightedEnergyCountsForTheTwoLoopWilsonComparison4D.score_abs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnweightedEnergyCountsForTheTwoLoopWilsonComparison4D.together_partition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnweightedEnergyCountsForTheTwoLoopWilsonComparison4D.pair_level' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnweightedEnergyCountsForTheTwoLoopWilsonComparison4D.mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnweightedEnergyCountsForTheTwoLoopWilsonComparison4D.mass_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnweightedEnergyCountsForTheTwoLoopWilsonComparison4D.mass_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnweightedEnergyCountsForTheTwoLoopWilsonComparison4D.midpoint_loss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnweightedEnergyCountsForTheTwoLoopWilsonComparison4D.mesh' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnweightedEnergyCountsForTheTwoLoopWilsonComparison4D.point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnweightedEnergyCountsForTheTwoLoopWilsonComparison4D.size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnweightedEnergyCountsForTheTwoLoopWilsonComparison4D.mesh_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnweightedEnergyCountsForTheTwoLoopWilsonComparison4D.many_points' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnweightedEnergyCountsForTheTwoLoopWilsonComparison4D.in_band' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnweightedEnergyCountsForTheTwoLoopWilsonComparison4D.spread' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnweightedEnergyCountsForTheTwoLoopWilsonComparison4D.halves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnweightedEnergyCountsForTheTwoLoopWilsonComparison4D.geometric_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnweightedEnergyCountsForTheTwoLoopWilsonComparison4D.mass_exponential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnweightedEnergyCountsForTheTwoLoopWilsonComparison4D.mass_midpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnweightedEnergyCountsForTheTwoLoopWilsonComparison4D.separated_masses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnweightedEnergyCountsForTheTwoLoopWilsonComparison4D.mass_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnweightedEnergyCountsForTheTwoLoopWilsonComparison4D.bins' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnweightedEnergyCountsForTheTwoLoopWilsonComparison4D.index_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnweightedEnergyCountsForTheTwoLoopWilsonComparison4D.index_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnweightedEnergyCountsForTheTwoLoopWilsonComparison4D.index_single' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnweightedEnergyCountsForTheTwoLoopWilsonComparison4D.size_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnweightedEnergyCountsForTheTwoLoopWilsonComparison4D.pair_terms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnweightedEnergyCountsForTheTwoLoopWilsonComparison4D.full_terms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnweightedEnergyCountsForTheTwoLoopWilsonComparison4D.term_cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnweightedEnergyCountsForTheTwoLoopWilsonComparison4D.active' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnweightedEnergyCountsForTheTwoLoopWilsonComparison4D.bad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnweightedEnergyCountsForTheTwoLoopWilsonComparison4D.inactive_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnweightedEnergyCountsForTheTwoLoopWilsonComparison4D.signed_terms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnweightedEnergyCountsForTheTwoLoopWilsonComparison4D.purity_of_small_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnweightedEnergyCountsForTheTwoLoopWilsonComparison4D.choose_point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnweightedEnergyCountsForTheTwoLoopWilsonComparison4D.density_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnweightedEnergyCountsForTheTwoLoopWilsonComparison4D.wall1_of_counts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UnweightedEnergyCountsForTheTwoLoopWilsonComparison4D.extensive_failure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

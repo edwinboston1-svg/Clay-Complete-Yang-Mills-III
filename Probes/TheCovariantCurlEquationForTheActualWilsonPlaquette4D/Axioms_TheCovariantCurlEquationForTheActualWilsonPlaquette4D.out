@@ -1,0 +1,124 @@
+'Aperanton.TheCovariantCurlEquationForTheActualWilsonPlaquette4D.comm_val' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCovariantCurlEquationForTheActualWilsonPlaquette4D.anti' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCovariantCurlEquationForTheActualWilsonPlaquette4D.jacobi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCovariantCurlEquationForTheActualWilsonPlaquette4D.up_grad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCovariantCurlEquationForTheActualWilsonPlaquette4D.face_anti' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCovariantCurlEquationForTheActualWilsonPlaquette4D.face_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCovariantCurlEquationForTheActualWilsonPlaquette4D.face_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCovariantCurlEquationForTheActualWilsonPlaquette4D.reversed_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCovariantCurlEquationForTheActualWilsonPlaquette4D.reversed_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCovariantCurlEquationForTheActualWilsonPlaquette4D.bianchi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCovariantCurlEquationForTheActualWilsonPlaquette4D.lap4_val' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCovariantCurlEquationForTheActualWilsonPlaquette4D.lap4_part' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCovariantCurlEquationForTheActualWilsonPlaquette4D.divergence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCovariantCurlEquationForTheActualWilsonPlaquette4D.lap4_link' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCovariantCurlEquationForTheActualWilsonPlaquette4D.commute' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCovariantCurlEquationForTheActualWilsonPlaquette4D.branch_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCovariantCurlEquationForTheActualWilsonPlaquette4D.curvature_equation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCovariantCurlEquationForTheActualWilsonPlaquette4D.centered_equation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCovariantCurlEquationForTheActualWilsonPlaquette4D.up_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCovariantCurlEquationForTheActualWilsonPlaquette4D.continuous_face' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCovariantCurlEquationForTheActualWilsonPlaquette4D.continuous_reverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCovariantCurlEquationForTheActualWilsonPlaquette4D.product_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCovariantCurlEquationForTheActualWilsonPlaquette4D.second_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCovariantCurlEquationForTheActualWilsonPlaquette4D.fourth_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCovariantCurlEquationForTheActualWilsonPlaquette4D.two_terms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCovariantCurlEquationForTheActualWilsonPlaquette4D.two_factors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCovariantCurlEquationForTheActualWilsonPlaquette4D.face_fourth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCovariantCurlEquationForTheActualWilsonPlaquette4D.reversed_fourth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCovariantCurlEquationForTheActualWilsonPlaquette4D.product_estimate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCovariantCurlEquationForTheActualWilsonPlaquette4D.nonlinear_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCovariantCurlEquationForTheActualWilsonPlaquette4D.nonlinear_estimate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCovariantCurlEquationForTheActualWilsonPlaquette4D.radial_estimate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCovariantCurlEquationForTheActualWilsonPlaquette4D.radial_up_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCovariantCurlEquationForTheActualWilsonPlaquette4D.radial_up_estimate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCovariantCurlEquationForTheActualWilsonPlaquette4D.half_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCovariantCurlEquationForTheActualWilsonPlaquette4D.half_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCovariantCurlEquationForTheActualWilsonPlaquette4D.source_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCovariantCurlEquationForTheActualWilsonPlaquette4D.half_estimate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCovariantCurlEquationForTheActualWilsonPlaquette4D.source_estimate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCovariantCurlEquationForTheActualWilsonPlaquette4D.integrated_source' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCovariantCurlEquationForTheActualWilsonPlaquette4D.wilson_plaquette_equation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

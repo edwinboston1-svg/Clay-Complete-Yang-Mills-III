@@ -1,0 +1,13 @@
+'Aperanton.TheExteriorTestCostOfReplacingAWilsonSliceByItsReference4D.weighted_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExteriorTestCostOfReplacingAWilsonSliceByItsReference4D.slice_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExteriorTestCostOfReplacingAWilsonSliceByItsReference4D.inserted_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExteriorTestCostOfReplacingAWilsonSliceByItsReference4D.inserted_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,10 @@
+'Aperanton.JointAnnulusMomentFromConditionalOrdersUpToAnExplicitCutoff4D.stretched_le_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.JointAnnulusMomentFromConditionalOrdersUpToAnExplicitCutoff4D.abs_annulus_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.JointAnnulusMomentFromConditionalOrdersUpToAnExplicitCutoff4D.joint_moment_of_conditional_orders_up_to_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,87 @@
+'Aperanton.ShrinkingAnInteriorLatticeCurlWithoutLosingTheCentre4D.rise_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShrinkingAnInteriorLatticeCurlWithoutLosingTheCentre4D.rise_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShrinkingAnInteriorLatticeCurlWithoutLosingTheCentre4D.rise_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShrinkingAnInteriorLatticeCurlWithoutLosingTheCentre4D.rise_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShrinkingAnInteriorLatticeCurlWithoutLosingTheCentre4D.rise_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShrinkingAnInteriorLatticeCurlWithoutLosingTheCentre4D.middle_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShrinkingAnInteriorLatticeCurlWithoutLosingTheCentre4D.factor_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShrinkingAnInteriorLatticeCurlWithoutLosingTheCentre4D.rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShrinkingAnInteriorLatticeCurlWithoutLosingTheCentre4D.columns_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShrinkingAnInteriorLatticeCurlWithoutLosingTheCentre4D.mix_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShrinkingAnInteriorLatticeCurlWithoutLosingTheCentre4D.central' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShrinkingAnInteriorLatticeCurlWithoutLosingTheCentre4D.outward_high' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShrinkingAnInteriorLatticeCurlWithoutLosingTheCentre4D.outward_low' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShrinkingAnInteriorLatticeCurlWithoutLosingTheCentre4D.mix_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShrinkingAnInteriorLatticeCurlWithoutLosingTheCentre4D.mix_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShrinkingAnInteriorLatticeCurlWithoutLosingTheCentre4D.transverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShrinkingAnInteriorLatticeCurlWithoutLosingTheCentre4D.longitudinal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShrinkingAnInteriorLatticeCurlWithoutLosingTheCentre4D.move_strength' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShrinkingAnInteriorLatticeCurlWithoutLosingTheCentre4D.move_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShrinkingAnInteriorLatticeCurlWithoutLosingTheCentre4D.transverse_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShrinkingAnInteriorLatticeCurlWithoutLosingTheCentre4D.move_inside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShrinkingAnInteriorLatticeCurlWithoutLosingTheCentre4D.up_inj' depends on axioms: [propext, Quot.sound]
+'Aperanton.ShrinkingAnInteriorLatticeCurlWithoutLosingTheCentre4D.down_inj' depends on axioms: [propext, Quot.sound]
+'Aperanton.ShrinkingAnInteriorLatticeCurlWithoutLosingTheCentre4D.enlarge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShrinkingAnInteriorLatticeCurlWithoutLosingTheCentre4D.energy_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShrinkingAnInteriorLatticeCurlWithoutLosingTheCentre4D.move_curl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShrinkingAnInteriorLatticeCurlWithoutLosingTheCentre4D.move_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShrinkingAnInteriorLatticeCurlWithoutLosingTheCentre4D.move_set' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShrinkingAnInteriorLatticeCurlWithoutLosingTheCentre4D.shrink' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShrinkingAnInteriorLatticeCurlWithoutLosingTheCentre4D.loss_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

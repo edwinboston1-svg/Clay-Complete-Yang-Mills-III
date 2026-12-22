@@ -1,0 +1,19 @@
+import Aperanton.TheExteriorOfAFourDimensionalLinkBox
+
+set_option autoImplicit false
+
+#print axioms Aperanton.TheExteriorOfAFourDimensionalLinkBox.coord
+#print axioms Aperanton.TheExteriorOfAFourDimensionalLinkBox.by_coord
+#print axioms Aperanton.TheExteriorOfAFourDimensionalLinkBox.outside
+#print axioms Aperanton.TheExteriorOfAFourDimensionalLinkBox.outside_of
+#print axioms Aperanton.TheExteriorOfAFourDimensionalLinkBox.exposed_left
+#print axioms Aperanton.TheExteriorOfAFourDimensionalLinkBox.exposed_right
+#print axioms Aperanton.TheExteriorOfAFourDimensionalLinkBox.exposed_iff
+#print axioms Aperanton.TheExteriorOfAFourDimensionalLinkBox.lower_le
+#print axioms Aperanton.TheExteriorOfAFourDimensionalLinkBox.back_le
+#print axioms Aperanton.TheExteriorOfAFourDimensionalLinkBox.lower_back
+#print axioms Aperanton.TheExteriorOfAFourDimensionalLinkBox.down_aux
+#print axioms Aperanton.TheExteriorOfAFourDimensionalLinkBox.down
+#print axioms Aperanton.TheExteriorOfAFourDimensionalLinkBox.down_set
+#print axioms Aperanton.TheExteriorOfAFourDimensionalLinkBox.exterior
+#print axioms Aperanton.TheExteriorOfAFourDimensionalLinkBox.boundary

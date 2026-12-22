@@ -1,0 +1,19 @@
+'Aperanton.FreeLinkComparisonForTheExactStapledWilsonNormalizer4D.path_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeLinkComparisonForTheExactStapledWilsonNormalizer4D.free_translate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeLinkComparisonForTheExactStapledWilsonNormalizer4D.free_envelope_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeLinkComparisonForTheExactStapledWilsonNormalizer4D.action_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeLinkComparisonForTheExactStapledWilsonNormalizer4D.normalizer_ge_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeLinkComparisonForTheExactStapledWilsonNormalizer4D.quarter_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

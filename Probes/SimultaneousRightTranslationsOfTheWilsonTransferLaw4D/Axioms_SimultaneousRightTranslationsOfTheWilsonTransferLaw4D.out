@@ -1,0 +1,223 @@
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.Triple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.Triple.mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.Triple.const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.Triple.scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.Triple.half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.Triple.prod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.Triple.line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.Triple.average' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.term' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.first' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.term_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.total_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.slope_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.support_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.tangent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.turn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.factor_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.charge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.log_char' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.poly_char' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.pathCost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.plaq_close' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.edge_close' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.spatialPrice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.timePrice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.spatial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.through' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.temporal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.distanceSq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.shifted_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.path_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.totalPrice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.price_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.mixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.layer_average' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.mixed_average' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.through_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.mixed_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.mixed_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.layer_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.vacuum_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.transition_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.translated_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.excess' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.excess_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.pull' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.likelihood_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.translated_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.arithmetic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.nth_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.likelihood_moments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.Triple.enlarge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.slice_likelihood' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.slice_moments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.shifted_prediction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.all_translations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.distance4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.price4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.plaquette_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.score_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.density' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.density_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.density_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.density_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.wilson_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.expect_density' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.wilson_moments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousRightTranslationsOfTheWilsonTransferLaw4D.wilson_response' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

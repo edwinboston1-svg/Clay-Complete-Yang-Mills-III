@@ -1,0 +1,14 @@
+'Aperanton.EveryLinkOverACoarseWilsonBallFitsItsDoubledFineBall4D.distance_from_origin' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.EveryLinkOverACoarseWilsonBallFitsItsDoubledFineBall4D.coordinate_lift' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.EveryLinkOverACoarseWilsonBallFitsItsDoubledFineBall4D.doubled' does not depend on any axioms
+'Aperanton.EveryLinkOverACoarseWilsonBallFitsItsDoubledFineBall4D.fine_footprint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryLinkOverACoarseWilsonBallFitsItsDoubledFineBall4D.slice_inside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryLinkOverACoarseWilsonBallFitsItsDoubledFineBall4D.doubled_origin' depends on axioms: [propext,
+ Quot.sound]
+LEAN_RC=0

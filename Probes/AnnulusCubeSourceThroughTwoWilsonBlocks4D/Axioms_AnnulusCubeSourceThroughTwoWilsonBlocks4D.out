@@ -1,0 +1,22 @@
+'Aperanton.AnnulusCubeSourceThroughTwoWilsonBlocks4D.freeze_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnulusCubeSourceThroughTwoWilsonBlocks4D.freeze_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnulusCubeSourceThroughTwoWilsonBlocks4D.ball_response' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnulusCubeSourceThroughTwoWilsonBlocks4D.ball_from_readout' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnulusCubeSourceThroughTwoWilsonBlocks4D.annulus_response' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnulusCubeSourceThroughTwoWilsonBlocks4D.cube_readout_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnulusCubeSourceThroughTwoWilsonBlocks4D.annulus_mgf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,94 @@
+'Aperanton.TransportOfTheMidpointMagneticRemainderThroughTheWilsonSwap4D.radial' depends on axioms: [propext]
+'Aperanton.TransportOfTheMidpointMagneticRemainderThroughTheWilsonSwap4D.radial_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransportOfTheMidpointMagneticRemainderThroughTheWilsonSwap4D.radial_radius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransportOfTheMidpointMagneticRemainderThroughTheWilsonSwap4D.radial_slice' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TransportOfTheMidpointMagneticRemainderThroughTheWilsonSwap4D.seam_exterior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransportOfTheMidpointMagneticRemainderThroughTheWilsonSwap4D.mid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransportOfTheMidpointMagneticRemainderThroughTheWilsonSwap4D.midFull' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransportOfTheMidpointMagneticRemainderThroughTheWilsonSwap4D.remnant_firstBlock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransportOfTheMidpointMagneticRemainderThroughTheWilsonSwap4D.seam' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransportOfTheMidpointMagneticRemainderThroughTheWilsonSwap4D.seam_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransportOfTheMidpointMagneticRemainderThroughTheWilsonSwap4D.seam_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransportOfTheMidpointMagneticRemainderThroughTheWilsonSwap4D.seam_cov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransportOfTheMidpointMagneticRemainderThroughTheWilsonSwap4D.seam_exchange' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransportOfTheMidpointMagneticRemainderThroughTheWilsonSwap4D.seam_loss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransportOfTheMidpointMagneticRemainderThroughTheWilsonSwap4D.response' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransportOfTheMidpointMagneticRemainderThroughTheWilsonSwap4D.slope_transport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransportOfTheMidpointMagneticRemainderThroughTheWilsonSwap4D.terminal_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransportOfTheMidpointMagneticRemainderThroughTheWilsonSwap4D.runLength' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransportOfTheMidpointMagneticRemainderThroughTheWilsonSwap4D.seam_absolute' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransportOfTheMidpointMagneticRemainderThroughTheWilsonSwap4D.absolute_terminal_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransportOfTheMidpointMagneticRemainderThroughTheWilsonSwap4D.terminal_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransportOfTheMidpointMagneticRemainderThroughTheWilsonSwap4D.slope_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransportOfTheMidpointMagneticRemainderThroughTheWilsonSwap4D.eventually_interior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransportOfTheMidpointMagneticRemainderThroughTheWilsonSwap4D.budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransportOfTheMidpointMagneticRemainderThroughTheWilsonSwap4D.budget_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransportOfTheMidpointMagneticRemainderThroughTheWilsonSwap4D.signed_midpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransportOfTheMidpointMagneticRemainderThroughTheWilsonSwap4D.seamRate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransportOfTheMidpointMagneticRemainderThroughTheWilsonSwap4D.crossingError' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransportOfTheMidpointMagneticRemainderThroughTheWilsonSwap4D.crossing_error_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransportOfTheMidpointMagneticRemainderThroughTheWilsonSwap4D.seamStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransportOfTheMidpointMagneticRemainderThroughTheWilsonSwap4D.crossing_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransportOfTheMidpointMagneticRemainderThroughTheWilsonSwap4D.wall_of_seam' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

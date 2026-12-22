@@ -1,0 +1,8 @@
+import Aperanton.RestrictedBallJensenForEveryWilsonMoment4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.RestrictedBallJensenForEveryWilsonMoment4D.projected_average
+#print axioms Aperanton.RestrictedBallJensenForEveryWilsonMoment4D.average_abs_pow
+#print axioms Aperanton.RestrictedBallJensenForEveryWilsonMoment4D.restricted_jensen
+#print axioms Aperanton.RestrictedBallJensenForEveryWilsonMoment4D.nested_power

@@ -1,0 +1,8 @@
+import Aperanton.DecayOfTheKernelOfTheDeterminantSplitForABandedCoercivePair4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.DeterminantSplitDecay.abs_entry_le_of_abs_form_le
+#print axioms Aperanton.DeterminantSplitDecay.inv_mul_sub_entry_decay
+#print axioms Aperanton.DeterminantSplitDecay.card_index_near_le
+#print axioms Aperanton.DeterminantSplitDecay.posDef_logDet_polymer_split_of_range

@@ -1,0 +1,8 @@
+import Aperanton.AFreeExponentialBudgetForEveryWilsonCellAndItsFourLinks4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.AFreeExponentialBudgetForEveryWilsonCellAndItsFourLinks4D.cell_one
+#print axioms Aperanton.AFreeExponentialBudgetForEveryWilsonCellAndItsFourLinks4D.face_le_cell
+#print axioms Aperanton.AFreeExponentialBudgetForEveryWilsonCellAndItsFourLinks4D.read_charge
+#print axioms Aperanton.AFreeExponentialBudgetForEveryWilsonCellAndItsFourLinks4D.local_face_exp

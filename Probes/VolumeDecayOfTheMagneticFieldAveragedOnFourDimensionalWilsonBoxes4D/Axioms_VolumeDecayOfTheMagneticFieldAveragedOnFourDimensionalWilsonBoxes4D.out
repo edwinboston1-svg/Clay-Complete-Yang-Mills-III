@@ -1,0 +1,85 @@
+'Aperanton.VolumeDecayOfTheMagneticFieldAveragedOnFourDimensionalWilsonBoxes4D.span_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VolumeDecayOfTheMagneticFieldAveragedOnFourDimensionalWilsonBoxes4D.grow_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VolumeDecayOfTheMagneticFieldAveragedOnFourDimensionalWilsonBoxes4D.grow_other' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VolumeDecayOfTheMagneticFieldAveragedOnFourDimensionalWilsonBoxes4D.grow_bounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VolumeDecayOfTheMagneticFieldAveragedOnFourDimensionalWilsonBoxes4D.frame_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VolumeDecayOfTheMagneticFieldAveragedOnFourDimensionalWilsonBoxes4D.frame_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VolumeDecayOfTheMagneticFieldAveragedOnFourDimensionalWilsonBoxes4D.frame_even' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VolumeDecayOfTheMagneticFieldAveragedOnFourDimensionalWilsonBoxes4D.frame_normal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VolumeDecayOfTheMagneticFieldAveragedOnFourDimensionalWilsonBoxes4D.frame_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VolumeDecayOfTheMagneticFieldAveragedOnFourDimensionalWilsonBoxes4D.frame_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VolumeDecayOfTheMagneticFieldAveragedOnFourDimensionalWilsonBoxes4D.disjoint_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VolumeDecayOfTheMagneticFieldAveragedOnFourDimensionalWilsonBoxes4D.frame_separated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VolumeDecayOfTheMagneticFieldAveragedOnFourDimensionalWilsonBoxes4D.expand_field' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VolumeDecayOfTheMagneticFieldAveragedOnFourDimensionalWilsonBoxes4D.expand_odd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VolumeDecayOfTheMagneticFieldAveragedOnFourDimensionalWilsonBoxes4D.expand_fits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VolumeDecayOfTheMagneticFieldAveragedOnFourDimensionalWilsonBoxes4D.expand_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VolumeDecayOfTheMagneticFieldAveragedOnFourDimensionalWilsonBoxes4D.collect_odd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VolumeDecayOfTheMagneticFieldAveragedOnFourDimensionalWilsonBoxes4D.weighted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VolumeDecayOfTheMagneticFieldAveragedOnFourDimensionalWilsonBoxes4D.sample_field' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VolumeDecayOfTheMagneticFieldAveragedOnFourDimensionalWilsonBoxes4D.block_regular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VolumeDecayOfTheMagneticFieldAveragedOnFourDimensionalWilsonBoxes4D.rectangular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VolumeDecayOfTheMagneticFieldAveragedOnFourDimensionalWilsonBoxes4D.spatial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VolumeDecayOfTheMagneticFieldAveragedOnFourDimensionalWilsonBoxes4D.volume_decay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VolumeDecayOfTheMagneticFieldAveragedOnFourDimensionalWilsonBoxes4D.at_each_site' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VolumeDecayOfTheMagneticFieldAveragedOnFourDimensionalWilsonBoxes4D.shifted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VolumeDecayOfTheMagneticFieldAveragedOnFourDimensionalWilsonBoxes4D.growth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VolumeDecayOfTheMagneticFieldAveragedOnFourDimensionalWilsonBoxes4D.sample_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VolumeDecayOfTheMagneticFieldAveragedOnFourDimensionalWilsonBoxes4D.sample_next' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

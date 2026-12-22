@@ -1,0 +1,669 @@
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.wave_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.wave_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.wave_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.wave_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.wave_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.wave_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.Band.const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.Band.id' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.Band.mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.Band.scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.Band.neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.Band.sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.Band.conjugate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.Band.mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.Band.shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.Band.sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.tick_primitive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.grid_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.grid_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.average_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.average_tone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.Band.grid_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.Band.recover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.Band.constant_of_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.drift_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.matrix_recover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.norm_frequency' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.norm_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.phase_diag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.phase_star' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.phase_chain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.Local.const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.Local.zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.Local.mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.Local.add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.Local.scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.Local.neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.Local.sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.Local.star' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.Local.mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.Local.sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.Local.rotate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.Local.transverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.Local.forward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.JetLocal.const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.JetLocal.vanish' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.JetLocal.lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.JetLocal.mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.JetLocal.add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.JetLocal.neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.JetLocal.sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.JetLocal.star' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.JetLocal.mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.JetLocal.left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.JetLocal.right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.JetLocal.sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.JetLocal.list' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.average_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.average_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.density_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.average_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.Local.grid_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.Kernel.zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.Kernel.one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.Kernel.mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.Kernel.add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.Kernel.sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.Kernel.scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.Kernel.mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.Kernel.trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.Kernel.grid_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.Kernel.move_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.Kernel.transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.Kernel.step_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.Kernel.truncation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.inverseCost_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.inverse_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.norm_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.response_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.logDet_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.JetKernel.constant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.JetKernel.first' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.JetKernel.second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.JetKernel.truncated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.subgrid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.periodic_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.periodic_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.relax_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.shrink_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.length_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.step_contraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.sample_slack' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.grid_phase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.sample_momentum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.forward_index' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.link_phase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.factor_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.reverse_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.single_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.walk_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.path_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.wire_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.corner_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.two_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.read_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.sample_step_phase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.sample_inverse_phase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.sample_factors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.sample_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.reading_at_samples' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.compatible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.turn_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.turn_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.localCoef_eval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.twisted_eval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.coef_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.term_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.twisted_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.transverse_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.Diag.neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.Diag.sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.Diag.one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.Diag.C' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.Diag.exponential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.short_nil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.short_cons' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.ghost_short' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.vector_short' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.block_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.penalty_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.vector_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.ghost_pickup_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.ghost_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.vector_grid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.ghost_grid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.vector_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.BoundedJet.nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.BoundedJet.mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.BoundedJet.add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.BoundedJet.adjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.BoundedJet.mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.BoundedJet.scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.BoundedJet.rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.BoundedJet.blocks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.vector_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.centred_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.radius_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.penalty_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.vector_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.scalar_here' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.scalar_chain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.scalar_transverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.ghost_site' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.ghost_gram' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.ghostStep_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.ghost_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.after_double' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.paired_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.pickup_row_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.pickup_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.pickup_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.ghost_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.energy_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.gap3_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.gap_flip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.gap_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.normSq_sub_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.cost_of_others' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.eight_at_a_site' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.scalar_gradient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.energy_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.scalar_form' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.densityAt_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.ghost_form' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.pair_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.scalar_pickup_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.ghost_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.half_geometry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.full_geometry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.circle_arg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.boundary_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.longitudinal_holonomy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.transverse_holonomy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.boundary_distance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.boundary_drift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.rate_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.sumRung_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.card_block' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.uniform_rungs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.vector_periodic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.ghost_periodic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.flipped_twice' depends on axioms: [propext]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.flip_bits' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.bits_small' depends on axioms: [propext]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.baseE_bit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.flip_base' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.negate_chain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.flip_momentum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.flip_multipliers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.flip_factors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.flip_twoLinks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.flip_reading' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.twisted_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.flip_twisted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.flip_vector' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.flip_ghost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.flip_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.vector_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.ghost_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.grid_negate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.sum_grid_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.point_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.sumRung_reps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.rungSum_reps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.zero_mode_phase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.boundary_mode' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.mode_holonomy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.boundary_link' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.colour_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.signed_periodic_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.signed_periodic_summable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.radius_reps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.radius_cancels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.fluctuation_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D.signed_fluctuation_summable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

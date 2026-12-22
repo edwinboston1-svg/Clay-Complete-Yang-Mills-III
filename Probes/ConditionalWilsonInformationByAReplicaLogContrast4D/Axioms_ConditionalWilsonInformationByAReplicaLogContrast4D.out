@@ -1,0 +1,100 @@
+'Aperanton.ConditionalWilsonInformationByAReplicaLogContrast4D.exchange' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonInformationByAReplicaLogContrast4D.exchange_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonInformationByAReplicaLogContrast4D.exchange_twice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonInformationByAReplicaLogContrast4D.exchange_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonInformationByAReplicaLogContrast4D.exchange_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonInformationByAReplicaLogContrast4D.exchange_int' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonInformationByAReplicaLogContrast4D.joint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonInformationByAReplicaLogContrast4D.joint_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonInformationByAReplicaLogContrast4D.joint_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonInformationByAReplicaLogContrast4D.joint_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonInformationByAReplicaLogContrast4D.marginal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonInformationByAReplicaLogContrast4D.across' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonInformationByAReplicaLogContrast4D.crossed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonInformationByAReplicaLogContrast4D.pair_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonInformationByAReplicaLogContrast4D.crossed_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonInformationByAReplicaLogContrast4D.ratio_knows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonInformationByAReplicaLogContrast4D.crossed_nonpos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonInformationByAReplicaLogContrast4D.tangent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonInformationByAReplicaLogContrast4D.two_point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonInformationByAReplicaLogContrast4D.contrast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonInformationByAReplicaLogContrast4D.moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonInformationByAReplicaLogContrast4D.contrast_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonInformationByAReplicaLogContrast4D.contrast_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonInformationByAReplicaLogContrast4D.antisymmetry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonInformationByAReplicaLogContrast4D.contrast_score' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonInformationByAReplicaLogContrast4D.contrast_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonInformationByAReplicaLogContrast4D.moment_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonInformationByAReplicaLogContrast4D.sum_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonInformationByAReplicaLogContrast4D.information_le_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonInformationByAReplicaLogContrast4D.squareSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonInformationByAReplicaLogContrast4D.cut_of_squares' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonInformationByAReplicaLogContrast4D.low_of_squares' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonInformationByAReplicaLogContrast4D.wall1_of_squares' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

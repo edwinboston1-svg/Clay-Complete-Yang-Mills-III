@@ -1,0 +1,13 @@
+'Aperanton.TheDisplacedProjectionBoundFromTwoWilsonBalls4D.comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheDisplacedProjectionBoundFromTwoWilsonBalls4D.pairKernel_le_kernelEnergy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheDisplacedProjectionBoundFromTwoWilsonBalls4D.pairKernel_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheDisplacedProjectionBoundFromTwoWilsonBalls4D.global_projection_entry_decay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,55 @@
+'Aperanton.TheConditionalWilsonCubeAndTheNonlinearResponseOnEveryOuterAnnulus4D.projection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalWilsonCubeAndTheNonlinearResponseOnEveryOuterAnnulus4D.centered_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalWilsonCubeAndTheNonlinearResponseOnEveryOuterAnnulus4D.shell_center' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalWilsonCubeAndTheNonlinearResponseOnEveryOuterAnnulus4D.shell_exterior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalWilsonCubeAndTheNonlinearResponseOnEveryOuterAnnulus4D.centered_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalWilsonCubeAndTheNonlinearResponseOnEveryOuterAnnulus4D.centered_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalWilsonCubeAndTheNonlinearResponseOnEveryOuterAnnulus4D.centered_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalWilsonCubeAndTheNonlinearResponseOnEveryOuterAnnulus4D.shell_eq_response' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalWilsonCubeAndTheNonlinearResponseOnEveryOuterAnnulus4D.annulus_eq_response' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalWilsonCubeAndTheNonlinearResponseOnEveryOuterAnnulus4D.centered_abs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalWilsonCubeAndTheNonlinearResponseOnEveryOuterAnnulus4D.annulus_abs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalWilsonCubeAndTheNonlinearResponseOnEveryOuterAnnulus4D.annulus_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalWilsonCubeAndTheNonlinearResponseOnEveryOuterAnnulus4D.project_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalWilsonCubeAndTheNonlinearResponseOnEveryOuterAnnulus4D.shell_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalWilsonCubeAndTheNonlinearResponseOnEveryOuterAnnulus4D.shell_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalWilsonCubeAndTheNonlinearResponseOnEveryOuterAnnulus4D.powers_absorbed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalWilsonCubeAndTheNonlinearResponseOnEveryOuterAnnulus4D.outer_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalWilsonCubeAndTheNonlinearResponseOnEveryOuterAnnulus4D.outer_annulus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

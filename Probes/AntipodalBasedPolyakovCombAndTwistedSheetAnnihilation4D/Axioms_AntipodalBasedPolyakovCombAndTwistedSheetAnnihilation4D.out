@@ -1,0 +1,16 @@
+'Aperanton.AntipodalBasedPolyakovCombAndTwistedSheetAnnihilation4D.basedAxis1Polyakov_and_combSheetWeight_gaugeTransform4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AntipodalBasedPolyakovCombAndTwistedSheetAnnihilation4D.combSheetWeight_center_eq_plain_and_su2_nonconstant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AntipodalBasedPolyakovCombAndTwistedSheetAnnihilation4D.combTwoSheetTwistedZ_one_eq_center_involution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AntipodalBasedPolyakovCombAndTwistedSheetAnnihilation4D.combTwoSheetZ_diff_eq_two_wilson_sub_twBoltzmann_sinh' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AntipodalBasedPolyakovCombAndTwistedSheetAnnihilation4D.combTwoSheetZ_degenerate_pinZero_and_betaZero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

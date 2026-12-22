@@ -1,0 +1,151 @@
+'Aperanton.SignedHeatIntegralsAndTheDriftOfTheFirstWilsonCrossings4D.higher_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedHeatIntegralsAndTheDriftOfTheFirstWilsonCrossings4D.response_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedHeatIntegralsAndTheDriftOfTheFirstWilsonCrossings4D.integrated_response' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedHeatIntegralsAndTheDriftOfTheFirstWilsonCrossings4D.radius_fits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedHeatIntegralsAndTheDriftOfTheFirstWilsonCrossings4D.heatIntegral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedHeatIntegralsAndTheDriftOfTheFirstWilsonCrossings4D.noise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedHeatIntegralsAndTheDriftOfTheFirstWilsonCrossings4D.noise_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedHeatIntegralsAndTheDriftOfTheFirstWilsonCrossings4D.noise_dominates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedHeatIntegralsAndTheDriftOfTheFirstWilsonCrossings4D.initial_decay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedHeatIntegralsAndTheDriftOfTheFirstWilsonCrossings4D.heat_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedHeatIntegralsAndTheDriftOfTheFirstWilsonCrossings4D.reading' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedHeatIntegralsAndTheDriftOfTheFirstWilsonCrossings4D.reading_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedHeatIntegralsAndTheDriftOfTheFirstWilsonCrossings4D.single_reading' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedHeatIntegralsAndTheDriftOfTheFirstWilsonCrossings4D.time_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedHeatIntegralsAndTheDriftOfTheFirstWilsonCrossings4D.force_hit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedHeatIntegralsAndTheDriftOfTheFirstWilsonCrossings4D.below_hit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedHeatIntegralsAndTheDriftOfTheFirstWilsonCrossings4D.heatBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedHeatIntegralsAndTheDriftOfTheFirstWilsonCrossings4D.drift_iff_heat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedHeatIntegralsAndTheDriftOfTheFirstWilsonCrossings4D.control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedHeatIntegralsAndTheDriftOfTheFirstWilsonCrossings4D.bounded_iff_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedHeatIntegralsAndTheDriftOfTheFirstWilsonCrossings4D.every_choice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedHeatIntegralsAndTheDriftOfTheFirstWilsonCrossings4D.wall_of_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedHeatIntegralsAndTheDriftOfTheFirstWilsonCrossings4D.simultaneous_excess' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedHeatIntegralsAndTheDriftOfTheFirstWilsonCrossings4D.blockBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedHeatIntegralsAndTheDriftOfTheFirstWilsonCrossings4D.control_of_block' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedHeatIntegralsAndTheDriftOfTheFirstWilsonCrossings4D.absoluteControl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedHeatIntegralsAndTheDriftOfTheFirstWilsonCrossings4D.absolute_of_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedHeatIntegralsAndTheDriftOfTheFirstWilsonCrossings4D.block_of_absolute' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedHeatIntegralsAndTheDriftOfTheFirstWilsonCrossings4D.drift_iff_block' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedHeatIntegralsAndTheDriftOfTheFirstWilsonCrossings4D.wall_of_block' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedHeatIntegralsAndTheDriftOfTheFirstWilsonCrossings4D.boxVolume' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedHeatIntegralsAndTheDriftOfTheFirstWilsonCrossings4D.commonAction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedHeatIntegralsAndTheDriftOfTheFirstWilsonCrossings4D.simultaneous_centering' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedHeatIntegralsAndTheDriftOfTheFirstWilsonCrossings4D.nonlinear_cancellation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedHeatIntegralsAndTheDriftOfTheFirstWilsonCrossings4D.mixedAction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedHeatIntegralsAndTheDriftOfTheFirstWilsonCrossings4D.mixedVariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedHeatIntegralsAndTheDriftOfTheFirstWilsonCrossings4D.mixed_derivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedHeatIntegralsAndTheDriftOfTheFirstWilsonCrossings4D.variance_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedHeatIntegralsAndTheDriftOfTheFirstWilsonCrossings4D.variance_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedHeatIntegralsAndTheDriftOfTheFirstWilsonCrossings4D.square_balance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedHeatIntegralsAndTheDriftOfTheFirstWilsonCrossings4D.first_ascent_balance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedHeatIntegralsAndTheDriftOfTheFirstWilsonCrossings4D.squareError' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedHeatIntegralsAndTheDriftOfTheFirstWilsonCrossings4D.square_error_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedHeatIntegralsAndTheDriftOfTheFirstWilsonCrossings4D.square_integral_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedHeatIntegralsAndTheDriftOfTheFirstWilsonCrossings4D.centeredVariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedHeatIntegralsAndTheDriftOfTheFirstWilsonCrossings4D.centered_cancellation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedHeatIntegralsAndTheDriftOfTheFirstWilsonCrossings4D.square_errors_summable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedHeatIntegralsAndTheDriftOfTheFirstWilsonCrossings4D.short_of_positive_drift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedHeatIntegralsAndTheDriftOfTheFirstWilsonCrossings4D.signed_square_on_crossings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedHeatIntegralsAndTheDriftOfTheFirstWilsonCrossings4D.rising_square_saving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

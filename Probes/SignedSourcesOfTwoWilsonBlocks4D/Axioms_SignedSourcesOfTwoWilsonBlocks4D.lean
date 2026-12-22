@@ -1,0 +1,17 @@
+import Aperanton.SignedSourcesOfTwoWilsonBlocks4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.SignedSourcesOfTwoWilsonBlocks4D.integral_pushTwo
+#print axioms Aperanton.SignedSourcesOfTwoWilsonBlocks4D.second_mul_posterior
+#print axioms Aperanton.SignedSourcesOfTwoWilsonBlocks4D.log_response
+#print axioms Aperanton.SignedSourcesOfTwoWilsonBlocks4D.twiceMean_eq
+#print axioms Aperanton.SignedSourcesOfTwoWilsonBlocks4D.logMass_eq
+#print axioms Aperanton.SignedSourcesOfTwoWilsonBlocks4D.mass_response
+#print axioms Aperanton.SignedSourcesOfTwoWilsonBlocks4D.score_response
+#print axioms Aperanton.SignedSourcesOfTwoWilsonBlocks4D.logMass_shift
+#print axioms Aperanton.SignedSourcesOfTwoWilsonBlocks4D.signed_zero
+#print axioms Aperanton.SignedSourcesOfTwoWilsonBlocks4D.signed_plaquette
+#print axioms Aperanton.SignedSourcesOfTwoWilsonBlocks4D.signed_response
+#print axioms Aperanton.SignedSourcesOfTwoWilsonBlocks4D.signed_curvature
+#print axioms Aperanton.SignedSourcesOfTwoWilsonBlocks4D.signed_shift

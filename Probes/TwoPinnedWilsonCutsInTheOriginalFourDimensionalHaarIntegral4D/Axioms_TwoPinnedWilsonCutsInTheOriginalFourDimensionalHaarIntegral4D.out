@@ -1,0 +1,101 @@
+'Aperanton.TwoPinnedWilsonCutsInTheOriginalFourDimensionalHaarIntegral4D.lo' depends on axioms: [propext, Quot.sound]
+'Aperanton.TwoPinnedWilsonCutsInTheOriginalFourDimensionalHaarIntegral4D.hi' depends on axioms: [propext, Quot.sound]
+'Aperanton.TwoPinnedWilsonCutsInTheOriginalFourDimensionalHaarIntegral4D.different' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPinnedWilsonCutsInTheOriginalFourDimensionalHaarIntegral4D.location' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TwoPinnedWilsonCutsInTheOriginalFourDimensionalHaarIntegral4D.location_inj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPinnedWilsonCutsInTheOriginalFourDimensionalHaarIntegral4D.readPair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPinnedWilsonCutsInTheOriginalFourDimensionalHaarIntegral4D.put' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPinnedWilsonCutsInTheOriginalFourDimensionalHaarIntegral4D.put_in' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPinnedWilsonCutsInTheOriginalFourDimensionalHaarIntegral4D.put_off' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPinnedWilsonCutsInTheOriginalFourDimensionalHaarIntegral4D.put_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPinnedWilsonCutsInTheOriginalFourDimensionalHaarIntegral4D.put_twice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPinnedWilsonCutsInTheOriginalFourDimensionalHaarIntegral4D.read_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPinnedWilsonCutsInTheOriginalFourDimensionalHaarIntegral4D.read_location' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPinnedWilsonCutsInTheOriginalFourDimensionalHaarIntegral4D.read_put' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPinnedWilsonCutsInTheOriginalFourDimensionalHaarIntegral4D.swapCuts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPinnedWilsonCutsInTheOriginalFourDimensionalHaarIntegral4D.swap_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPinnedWilsonCutsInTheOriginalFourDimensionalHaarIntegral4D.twice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPinnedWilsonCutsInTheOriginalFourDimensionalHaarIntegral4D.multiplicative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPinnedWilsonCutsInTheOriginalFourDimensionalHaarIntegral4D.preserve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPinnedWilsonCutsInTheOriginalFourDimensionalHaarIntegral4D.pinned' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPinnedWilsonCutsInTheOriginalFourDimensionalHaarIntegral4D.pinned_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPinnedWilsonCutsInTheOriginalFourDimensionalHaarIntegral4D.pinned_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPinnedWilsonCutsInTheOriginalFourDimensionalHaarIntegral4D.pinned_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPinnedWilsonCutsInTheOriginalFourDimensionalHaarIntegral4D.change_of_variables' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPinnedWilsonCutsInTheOriginalFourDimensionalHaarIntegral4D.tested' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPinnedWilsonCutsInTheOriginalFourDimensionalHaarIntegral4D.pinned_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPinnedWilsonCutsInTheOriginalFourDimensionalHaarIntegral4D.install' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPinnedWilsonCutsInTheOriginalFourDimensionalHaarIntegral4D.install_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPinnedWilsonCutsInTheOriginalFourDimensionalHaarIntegral4D.partial_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPinnedWilsonCutsInTheOriginalFourDimensionalHaarIntegral4D.original' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPinnedWilsonCutsInTheOriginalFourDimensionalHaarIntegral4D.partition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPinnedWilsonCutsInTheOriginalFourDimensionalHaarIntegral4D.integral_cuts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPinnedWilsonCutsInTheOriginalFourDimensionalHaarIntegral4D.weight_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPinnedWilsonCutsInTheOriginalFourDimensionalHaarIntegral4D.density_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPinnedWilsonCutsInTheOriginalFourDimensionalHaarIntegral4D.wilson_partial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

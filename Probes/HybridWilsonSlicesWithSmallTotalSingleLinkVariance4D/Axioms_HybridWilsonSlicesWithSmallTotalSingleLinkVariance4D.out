@@ -1,0 +1,280 @@
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.bit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.ballot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.flip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.flip_twice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.ballot_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.partialWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.delta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.edgeTotal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.poll' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.reindex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.poll_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.endpoints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.choose_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.ballot_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.weight_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.poll_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.weight_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.weighted_edges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.patch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.patch_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.patch_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.resample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.Reads' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.Reads.mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.Reads.mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.Reads.sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.center' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.center_reads' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.denom_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.center_joint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.center_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.Fits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.center_fits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.Fits.scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.err' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.err_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.Fits.pythagoras' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.Fits.split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.Fits.tower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.Fits.gain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.err_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.compare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.strip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.back' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.front' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.strip_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.strip_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.back_joint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.back_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.back_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.front_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.front_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.front_reads' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.pair_joint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.pair_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.pair_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.forecast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.without' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.forecast_fits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.forecast_joint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.without_joint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.forecast_patch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.without_patch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.insertion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.adjacent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.one_link' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.Invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.raw_on_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.pair_action' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.pair_marginal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.forecast_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.forecast_full' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.gain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.damage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.mass_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.gain_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.gain_edges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.damage_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.simultaneous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.shared' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.risk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.risk_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.risk_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.packet_risk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.smoothing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.interval_risk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D.wilson_erasure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

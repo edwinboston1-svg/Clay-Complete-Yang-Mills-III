@@ -1,0 +1,19 @@
+'Aperanton.DialDerivativeOfTheHessianFormIsAThirdCumulantAtEveryRung4D.hasDerivAt_softFibreMean_sinDial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DialDerivativeOfTheHessianFormIsAThirdCumulantAtEveryRung4D.dialCumulantForm_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DialDerivativeOfTheHessianFormIsAThirdCumulantAtEveryRung4D.hasDerivAt_covForm_sinDial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DialDerivativeOfTheHessianFormIsAThirdCumulantAtEveryRung4D.hasDerivAt_hessFormW_sinDial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DialDerivativeOfTheHessianFormIsAThirdCumulantAtEveryRung4D.hasDerivAt_hessFormW_dial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DialDerivativeOfTheHessianFormIsAThirdCumulantAtEveryRung4D.hasDerivAt_hessFormW_dial_iterStapledBoltzmann4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

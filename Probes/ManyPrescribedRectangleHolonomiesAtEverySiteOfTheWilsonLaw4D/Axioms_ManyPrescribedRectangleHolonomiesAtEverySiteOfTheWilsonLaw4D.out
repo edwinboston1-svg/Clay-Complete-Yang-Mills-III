@@ -1,0 +1,126 @@
+'Aperanton.ManyPrescribedRectangleHolonomiesAtEverySiteOfTheWilsonLaw4D.up' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ManyPrescribedRectangleHolonomiesAtEverySiteOfTheWilsonLaw4D.back' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ManyPrescribedRectangleHolonomiesAtEverySiteOfTheWilsonLaw4D.rectangle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ManyPrescribedRectangleHolonomiesAtEverySiteOfTheWilsonLaw4D.up_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ManyPrescribedRectangleHolonomiesAtEverySiteOfTheWilsonLaw4D.back_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ManyPrescribedRectangleHolonomiesAtEverySiteOfTheWilsonLaw4D.rectangle_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ManyPrescribedRectangleHolonomiesAtEverySiteOfTheWilsonLaw4D.corner' depends on axioms: [propext, Quot.sound]
+'Aperanton.ManyPrescribedRectangleHolonomiesAtEverySiteOfTheWilsonLaw4D.rectangle_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ManyPrescribedRectangleHolonomiesAtEverySiteOfTheWilsonLaw4D.upperLink' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ManyPrescribedRectangleHolonomiesAtEverySiteOfTheWilsonLaw4D.up_update' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ManyPrescribedRectangleHolonomiesAtEverySiteOfTheWilsonLaw4D.horizontal_update' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ManyPrescribedRectangleHolonomiesAtEverySiteOfTheWilsonLaw4D.back_update' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ManyPrescribedRectangleHolonomiesAtEverySiteOfTheWilsonLaw4D.rectangle_update' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ManyPrescribedRectangleHolonomiesAtEverySiteOfTheWilsonLaw4D.tally' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ManyPrescribedRectangleHolonomiesAtEverySiteOfTheWilsonLaw4D.tally_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ManyPrescribedRectangleHolonomiesAtEverySiteOfTheWilsonLaw4D.tally_update' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ManyPrescribedRectangleHolonomiesAtEverySiteOfTheWilsonLaw4D.gain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ManyPrescribedRectangleHolonomiesAtEverySiteOfTheWilsonLaw4D.rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ManyPrescribedRectangleHolonomiesAtEverySiteOfTheWilsonLaw4D.gain_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ManyPrescribedRectangleHolonomiesAtEverySiteOfTheWilsonLaw4D.gain_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ManyPrescribedRectangleHolonomiesAtEverySiteOfTheWilsonLaw4D.rate_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ManyPrescribedRectangleHolonomiesAtEverySiteOfTheWilsonLaw4D.integral_gain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ManyPrescribedRectangleHolonomiesAtEverySiteOfTheWilsonLaw4D.damp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ManyPrescribedRectangleHolonomiesAtEverySiteOfTheWilsonLaw4D.damp_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ManyPrescribedRectangleHolonomiesAtEverySiteOfTheWilsonLaw4D.damp_diff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ManyPrescribedRectangleHolonomiesAtEverySiteOfTheWilsonLaw4D.line_minor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ManyPrescribedRectangleHolonomiesAtEverySiteOfTheWilsonLaw4D.one_more' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ManyPrescribedRectangleHolonomiesAtEverySiteOfTheWilsonLaw4D.many' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ManyPrescribedRectangleHolonomiesAtEverySiteOfTheWilsonLaw4D.thin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ManyPrescribedRectangleHolonomiesAtEverySiteOfTheWilsonLaw4D.missed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ManyPrescribedRectangleHolonomiesAtEverySiteOfTheWilsonLaw4D.thin_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ManyPrescribedRectangleHolonomiesAtEverySiteOfTheWilsonLaw4D.missed_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ManyPrescribedRectangleHolonomiesAtEverySiteOfTheWilsonLaw4D.ample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ManyPrescribedRectangleHolonomiesAtEverySiteOfTheWilsonLaw4D.thin_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ManyPrescribedRectangleHolonomiesAtEverySiteOfTheWilsonLaw4D.missed_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ManyPrescribedRectangleHolonomiesAtEverySiteOfTheWilsonLaw4D.lengthIndex' does not depend on any axioms
+'Aperanton.ManyPrescribedRectangleHolonomiesAtEverySiteOfTheWilsonLaw4D.reach' depends on axioms: [propext]
+'Aperanton.ManyPrescribedRectangleHolonomiesAtEverySiteOfTheWilsonLaw4D.reach_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ManyPrescribedRectangleHolonomiesAtEverySiteOfTheWilsonLaw4D.reach_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ManyPrescribedRectangleHolonomiesAtEverySiteOfTheWilsonLaw4D.Fits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ManyPrescribedRectangleHolonomiesAtEverySiteOfTheWilsonLaw4D.both_fit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ManyPrescribedRectangleHolonomiesAtEverySiteOfTheWilsonLaw4D.enough' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ManyPrescribedRectangleHolonomiesAtEverySiteOfTheWilsonLaw4D.frequent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ManyPrescribedRectangleHolonomiesAtEverySiteOfTheWilsonLaw4D.quadratic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

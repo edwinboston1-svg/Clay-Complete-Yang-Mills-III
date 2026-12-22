@@ -1,0 +1,88 @@
+'Aperanton.SeparatedPatchComparisonOnTheActualHalfAndFullWilsonBoxes4D.length' does not depend on any axioms
+'Aperanton.SeparatedPatchComparisonOnTheActualHalfAndFullWilsonBoxes4D.upper' depends on axioms: [propext]
+'Aperanton.SeparatedPatchComparisonOnTheActualHalfAndFullWilsonBoxes4D.lower' depends on axioms: [propext]
+'Aperanton.SeparatedPatchComparisonOnTheActualHalfAndFullWilsonBoxes4D.twice' depends on axioms: [propext, Quot.sound]
+'Aperanton.SeparatedPatchComparisonOnTheActualHalfAndFullWilsonBoxes4D.even' depends on axioms: [propext, Quot.sound]
+'Aperanton.SeparatedPatchComparisonOnTheActualHalfAndFullWilsonBoxes4D.dimensions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedPatchComparisonOnTheActualHalfAndFullWilsonBoxes4D.volume_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedPatchComparisonOnTheActualHalfAndFullWilsonBoxes4D.appropriate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedPatchComparisonOnTheActualHalfAndFullWilsonBoxes4D.works' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedPatchComparisonOnTheActualHalfAndFullWilsonBoxes4D.every_band' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedPatchComparisonOnTheActualHalfAndFullWilsonBoxes4D.cell' depends on axioms: [propext, Quot.sound]
+'Aperanton.SeparatedPatchComparisonOnTheActualHalfAndFullWilsonBoxes4D.gapped' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedPatchComparisonOnTheActualHalfAndFullWilsonBoxes4D.dispersed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedPatchComparisonOnTheActualHalfAndFullWilsonBoxes4D.covers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedPatchComparisonOnTheActualHalfAndFullWilsonBoxes4D.patches' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedPatchComparisonOnTheActualHalfAndFullWilsonBoxes4D.exists_centres' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedPatchComparisonOnTheActualHalfAndFullWilsonBoxes4D.patches_gapped' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedPatchComparisonOnTheActualHalfAndFullWilsonBoxes4D.patches_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedPatchComparisonOnTheActualHalfAndFullWilsonBoxes4D.selection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedPatchComparisonOnTheActualHalfAndFullWilsonBoxes4D.within' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedPatchComparisonOnTheActualHalfAndFullWilsonBoxes4D.unseen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedPatchComparisonOnTheActualHalfAndFullWilsonBoxes4D.retained' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedPatchComparisonOnTheActualHalfAndFullWilsonBoxes4D.rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedPatchComparisonOnTheActualHalfAndFullWilsonBoxes4D.nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedPatchComparisonOnTheActualHalfAndFullWilsonBoxes4D.comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedPatchComparisonOnTheActualHalfAndFullWilsonBoxes4D.uniform_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedPatchComparisonOnTheActualHalfAndFullWilsonBoxes4D.rate_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedPatchComparisonOnTheActualHalfAndFullWilsonBoxes4D.criterion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedPatchComparisonOnTheActualHalfAndFullWilsonBoxes4D.low_of_criterion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedPatchComparisonOnTheActualHalfAndFullWilsonBoxes4D.all_choices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedPatchComparisonOnTheActualHalfAndFullWilsonBoxes4D.exact_criterion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedPatchComparisonOnTheActualHalfAndFullWilsonBoxes4D.simultaneous_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedPatchComparisonOnTheActualHalfAndFullWilsonBoxes4D.wall1_of_criterion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

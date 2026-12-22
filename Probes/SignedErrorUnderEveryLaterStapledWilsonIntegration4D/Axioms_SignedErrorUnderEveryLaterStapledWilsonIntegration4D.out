@@ -1,0 +1,13 @@
+'Aperanton.SignedErrorUnderEveryLaterStapledWilsonIntegration4D.difference_envelope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedErrorUnderEveryLaterStapledWilsonIntegration4D.difference_l1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedErrorUnderEveryLaterStapledWilsonIntegration4D.ladder_l1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedErrorUnderEveryLaterStapledWilsonIntegration4D.ladder_exception' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

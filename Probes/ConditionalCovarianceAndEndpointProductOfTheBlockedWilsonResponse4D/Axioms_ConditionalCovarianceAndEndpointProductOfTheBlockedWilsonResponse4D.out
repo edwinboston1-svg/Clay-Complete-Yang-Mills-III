@@ -1,0 +1,10 @@
+'Aperanton.ConditionalCovarianceAndEndpointProductOfTheBlockedWilsonResponse4D.centred_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalCovarianceAndEndpointProductOfTheBlockedWilsonResponse4D.score_split_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalCovarianceAndEndpointProductOfTheBlockedWilsonResponse4D.response_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

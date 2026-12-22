@@ -1,0 +1,8 @@
+import Aperanton.TheExteriorTestCostOfReplacingAWilsonSliceByItsReference4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.TheExteriorTestCostOfReplacingAWilsonSliceByItsReference4D.weighted_error
+#print axioms Aperanton.TheExteriorTestCostOfReplacingAWilsonSliceByItsReference4D.slice_error
+#print axioms Aperanton.TheExteriorTestCostOfReplacingAWilsonSliceByItsReference4D.inserted_eq
+#print axioms Aperanton.TheExteriorTestCostOfReplacingAWilsonSliceByItsReference4D.inserted_error

@@ -1,0 +1,25 @@
+'Aperanton.HardRestrictionsThroughTheWilsonBlockKernels4D.first_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HardRestrictionsThroughTheWilsonBlockKernels4D.first_cut_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HardRestrictionsThroughTheWilsonBlockKernels4D.first_cut_transpose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HardRestrictionsThroughTheWilsonBlockKernels4D.cut_chain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HardRestrictionsThroughTheWilsonBlockKernels4D.cut_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HardRestrictionsThroughTheWilsonBlockKernels4D.cut_mass_indicator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HardRestrictionsThroughTheWilsonBlockKernels4D.cut_ladder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HardRestrictionsThroughTheWilsonBlockKernels4D.cut_ladder_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

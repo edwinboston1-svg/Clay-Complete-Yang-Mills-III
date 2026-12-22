@@ -1,0 +1,47 @@
+'Aperanton.ExteriorApproximationForTheWilsonResidualPower4D.lift_dist' depends on axioms: [propext, Quot.sound]
+'Aperanton.ExteriorApproximationForTheWilsonResidualPower4D.chart_outside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorApproximationForTheWilsonResidualPower4D.aligned_links' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorApproximationForTheWilsonResidualPower4D.links_hol' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorApproximationForTheWilsonResidualPower4D.links_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorApproximationForTheWilsonResidualPower4D.links_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorApproximationForTheWilsonResidualPower4D.costField_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorApproximationForTheWilsonResidualPower4D.costField_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorApproximationForTheWilsonResidualPower4D.links_deficit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorApproximationForTheWilsonResidualPower4D.links_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorApproximationForTheWilsonResidualPower4D.exists_weights' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorApproximationForTheWilsonResidualPower4D.short_links' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorApproximationForTheWilsonResidualPower4D.model_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorApproximationForTheWilsonResidualPower4D.model_square_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorApproximationForTheWilsonResidualPower4D.weighted_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorApproximationForTheWilsonResidualPower4D.cost_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

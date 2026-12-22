@@ -1,0 +1,55 @@
+'Aperanton.ReconstructingTheWilsonSpinFromItsRadialSourceAtTwoLoopCouplings4D.period_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReconstructingTheWilsonSpinFromItsRadialSourceAtTwoLoopCouplings4D.observation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReconstructingTheWilsonSpinFromItsRadialSourceAtTwoLoopCouplings4D.observation_decay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReconstructingTheWilsonSpinFromItsRadialSourceAtTwoLoopCouplings4D.mass_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReconstructingTheWilsonSpinFromItsRadialSourceAtTwoLoopCouplings4D.heat_green' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReconstructingTheWilsonSpinFromItsRadialSourceAtTwoLoopCouplings4D.exchange' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReconstructingTheWilsonSpinFromItsRadialSourceAtTwoLoopCouplings4D.long_from_short' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReconstructingTheWilsonSpinFromItsRadialSourceAtTwoLoopCouplings4D.in_good_exterior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReconstructingTheWilsonSpinFromItsRadialSourceAtTwoLoopCouplings4D.crude' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReconstructingTheWilsonSpinFromItsRadialSourceAtTwoLoopCouplings4D.all_exteriors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReconstructingTheWilsonSpinFromItsRadialSourceAtTwoLoopCouplings4D.mean_exterior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReconstructingTheWilsonSpinFromItsRadialSourceAtTwoLoopCouplings4D.cost_of_bad_exteriors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReconstructingTheWilsonSpinFromItsRadialSourceAtTwoLoopCouplings4D.uniform_spread' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReconstructingTheWilsonSpinFromItsRadialSourceAtTwoLoopCouplings4D.discrepancy_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReconstructingTheWilsonSpinFromItsRadialSourceAtTwoLoopCouplings4D.discrepancy_point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReconstructingTheWilsonSpinFromItsRadialSourceAtTwoLoopCouplings4D.discrepancy_estimate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReconstructingTheWilsonSpinFromItsRadialSourceAtTwoLoopCouplings4D.radial_reconstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReconstructingTheWilsonSpinFromItsRadialSourceAtTwoLoopCouplings4D.radial_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

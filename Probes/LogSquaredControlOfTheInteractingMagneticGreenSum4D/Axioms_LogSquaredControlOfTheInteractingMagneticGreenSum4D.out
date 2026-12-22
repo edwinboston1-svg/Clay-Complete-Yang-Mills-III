@@ -1,0 +1,76 @@
+'Aperanton.LogSquaredControlOfTheInteractingMagneticGreenSum4D.young_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogSquaredControlOfTheInteractingMagneticGreenSum4D.moment_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogSquaredControlOfTheInteractingMagneticGreenSum4D.young' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogSquaredControlOfTheInteractingMagneticGreenSum4D.smooth_fall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogSquaredControlOfTheInteractingMagneticGreenSum4D.move_front' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogSquaredControlOfTheInteractingMagneticGreenSum4D.bracket_mid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogSquaredControlOfTheInteractingMagneticGreenSum4D.moment_rear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogSquaredControlOfTheInteractingMagneticGreenSum4D.front_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogSquaredControlOfTheInteractingMagneticGreenSum4D.rear_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogSquaredControlOfTheInteractingMagneticGreenSum4D.forward_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogSquaredControlOfTheInteractingMagneticGreenSum4D.backward_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogSquaredControlOfTheInteractingMagneticGreenSum4D.extension_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogSquaredControlOfTheInteractingMagneticGreenSum4D.centre_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogSquaredControlOfTheInteractingMagneticGreenSum4D.one_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogSquaredControlOfTheInteractingMagneticGreenSum4D.dyadic_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogSquaredControlOfTheInteractingMagneticGreenSum4D.compare_tile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogSquaredControlOfTheInteractingMagneticGreenSum4D.last_tile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogSquaredControlOfTheInteractingMagneticGreenSum4D.cover_estimate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogSquaredControlOfTheInteractingMagneticGreenSum4D.response_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogSquaredControlOfTheInteractingMagneticGreenSum4D.response_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogSquaredControlOfTheInteractingMagneticGreenSum4D.response_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogSquaredControlOfTheInteractingMagneticGreenSum4D.log_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogSquaredControlOfTheInteractingMagneticGreenSum4D.log_square_wilson' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogSquaredControlOfTheInteractingMagneticGreenSum4D.heat_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LogSquaredControlOfTheInteractingMagneticGreenSum4D.six_planes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

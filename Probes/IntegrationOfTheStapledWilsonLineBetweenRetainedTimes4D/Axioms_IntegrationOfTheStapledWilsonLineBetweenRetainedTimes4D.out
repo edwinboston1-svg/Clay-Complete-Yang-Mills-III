@@ -1,0 +1,70 @@
+'Aperanton.IntegrationOfTheStapledWilsonLineBetweenRetainedTimes4D.integrate_selected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegrationOfTheStapledWilsonLineBetweenRetainedTimes4D.spin_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegrationOfTheStapledWilsonLineBetweenRetainedTimes4D.one_spin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegrationOfTheStapledWilsonLineBetweenRetainedTimes4D.trio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegrationOfTheStapledWilsonLineBetweenRetainedTimes4D.three_spins' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegrationOfTheStapledWilsonLineBetweenRetainedTimes4D.piece' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegrationOfTheStapledWilsonLineBetweenRetainedTimes4D.chain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegrationOfTheStapledWilsonLineBetweenRetainedTimes4D.density' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegrationOfTheStapledWilsonLineBetweenRetainedTimes4D.gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegrationOfTheStapledWilsonLineBetweenRetainedTimes4D.density_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegrationOfTheStapledWilsonLineBetweenRetainedTimes4D.energy_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegrationOfTheStapledWilsonLineBetweenRetainedTimes4D.four_formula' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegrationOfTheStapledWilsonLineBetweenRetainedTimes4D.four_patch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegrationOfTheStapledWilsonLineBetweenRetainedTimes4D.gap_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegrationOfTheStapledWilsonLineBetweenRetainedTimes4D.density_append' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegrationOfTheStapledWilsonLineBetweenRetainedTimes4D.density_equal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegrationOfTheStapledWilsonLineBetweenRetainedTimes4D.density_patch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegrationOfTheStapledWilsonLineBetweenRetainedTimes4D.gap_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegrationOfTheStapledWilsonLineBetweenRetainedTimes4D.close_middle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegrationOfTheStapledWilsonLineBetweenRetainedTimes4D.split_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegrationOfTheStapledWilsonLineBetweenRetainedTimes4D.Evaluates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegrationOfTheStapledWilsonLineBetweenRetainedTimes4D.merge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegrationOfTheStapledWilsonLineBetweenRetainedTimes4D.gap_line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

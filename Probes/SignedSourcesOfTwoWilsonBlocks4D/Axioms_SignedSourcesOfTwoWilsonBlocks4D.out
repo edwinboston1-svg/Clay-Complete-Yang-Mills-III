@@ -1,0 +1,16 @@
+'Aperanton.SignedSourcesOfTwoWilsonBlocks4D.integral_pushTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SignedSourcesOfTwoWilsonBlocks4D.second_mul_posterior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedSourcesOfTwoWilsonBlocks4D.log_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SignedSourcesOfTwoWilsonBlocks4D.twiceMean_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SignedSourcesOfTwoWilsonBlocks4D.logMass_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SignedSourcesOfTwoWilsonBlocks4D.mass_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SignedSourcesOfTwoWilsonBlocks4D.score_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SignedSourcesOfTwoWilsonBlocks4D.logMass_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SignedSourcesOfTwoWilsonBlocks4D.signed_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SignedSourcesOfTwoWilsonBlocks4D.signed_plaquette' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SignedSourcesOfTwoWilsonBlocks4D.signed_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SignedSourcesOfTwoWilsonBlocks4D.signed_curvature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SignedSourcesOfTwoWilsonBlocks4D.signed_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

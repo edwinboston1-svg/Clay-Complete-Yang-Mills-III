@@ -1,0 +1,9 @@
+import Aperanton.UniformOperatorBoundsOnAllWilsonAliasSums4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.UniformOperatorBoundsOnAllWilsonAliasSums4D.length_of_bound
+#print axioms Aperanton.UniformOperatorBoundsOnAllWilsonAliasSums4D.alias_sum
+#print axioms Aperanton.UniformOperatorBoundsOnAllWilsonAliasSums4D.norm_alias_sum
+#print axioms Aperanton.UniformOperatorBoundsOnAllWilsonAliasSums4D.alias_coefficient_bound
+#print axioms Aperanton.UniformOperatorBoundsOnAllWilsonAliasSums4D.alias_pair_contraction

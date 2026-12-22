@@ -1,0 +1,94 @@
+'Aperanton.TheSignedBianchiEstimateForConditionalWilsonCurvature4D.Estimate.add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedBianchiEstimateForConditionalWilsonCurvature4D.Estimate.neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedBianchiEstimateForConditionalWilsonCurvature4D.Estimate.of_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedBianchiEstimateForConditionalWilsonCurvature4D.Estimate.pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedBianchiEstimateForConditionalWilsonCurvature4D.Estimate.conditional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedBianchiEstimateForConditionalWilsonCurvature4D.coord_char' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedBianchiEstimateForConditionalWilsonCurvature4D.coord_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedBianchiEstimateForConditionalWilsonCurvature4D.coord_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedBianchiEstimateForConditionalWilsonCurvature4D.coord_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedBianchiEstimateForConditionalWilsonCurvature4D.product_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedBianchiEstimateForConditionalWilsonCurvature4D.WordBound.inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedBianchiEstimateForConditionalWilsonCurvature4D.WordBound.append' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedBianchiEstimateForConditionalWilsonCurvature4D.loop_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedBianchiEstimateForConditionalWilsonCurvature4D.frame_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedBianchiEstimateForConditionalWilsonCurvature4D.component_skew' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedBianchiEstimateForConditionalWilsonCurvature4D.component_diag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedBianchiEstimateForConditionalWilsonCurvature4D.component_face' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedBianchiEstimateForConditionalWilsonCurvature4D.loop_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedBianchiEstimateForConditionalWilsonCurvature4D.inFrame_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedBianchiEstimateForConditionalWilsonCurvature4D.component_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedBianchiEstimateForConditionalWilsonCurvature4D.loop_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedBianchiEstimateForConditionalWilsonCurvature4D.actual_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedBianchiEstimateForConditionalWilsonCurvature4D.component_distance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedBianchiEstimateForConditionalWilsonCurvature4D.word_frame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedBianchiEstimateForConditionalWilsonCurvature4D.near_word' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedBianchiEstimateForConditionalWilsonCurvature4D.far_word' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedBianchiEstimateForConditionalWilsonCurvature4D.bianchiCost_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedBianchiEstimateForConditionalWilsonCurvature4D.inverted_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedBianchiEstimateForConditionalWilsonCurvature4D.signed_estimate_distinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedBianchiEstimateForConditionalWilsonCurvature4D.signed_estimate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSignedBianchiEstimateForConditionalWilsonCurvature4D.conditional_bianchi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

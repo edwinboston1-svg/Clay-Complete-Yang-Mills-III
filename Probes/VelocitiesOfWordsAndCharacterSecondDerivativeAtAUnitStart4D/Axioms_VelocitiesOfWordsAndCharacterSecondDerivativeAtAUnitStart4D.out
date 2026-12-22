@@ -1,0 +1,64 @@
+'Aperanton.VelocitiesOfWordsAndCharacterSecondDerivativeAtAUnitStart4D.re_trace_second_deriv_of_unitary_curve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VelocitiesOfWordsAndCharacterSecondDerivativeAtAUnitStart4D.hasVel_const_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VelocitiesOfWordsAndCharacterSecondDerivativeAtAUnitStart4D.hasVel_oneParam' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VelocitiesOfWordsAndCharacterSecondDerivativeAtAUnitStart4D.HasVel.mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VelocitiesOfWordsAndCharacterSecondDerivativeAtAUnitStart4D.HasVel.inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VelocitiesOfWordsAndCharacterSecondDerivativeAtAUnitStart4D.HasJet2At.deriv_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VelocitiesOfWordsAndCharacterSecondDerivativeAtAUnitStart4D.HasJet2At.deriv_deriv_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VelocitiesOfWordsAndCharacterSecondDerivativeAtAUnitStart4D.hasJet2At_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VelocitiesOfWordsAndCharacterSecondDerivativeAtAUnitStart4D.HasJet2At.add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VelocitiesOfWordsAndCharacterSecondDerivativeAtAUnitStart4D.HasJet2At.const_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VelocitiesOfWordsAndCharacterSecondDerivativeAtAUnitStart4D.HasJet2At.neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VelocitiesOfWordsAndCharacterSecondDerivativeAtAUnitStart4D.HasJet2At.sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VelocitiesOfWordsAndCharacterSecondDerivativeAtAUnitStart4D.hasJet2At_charPlaq_of_pJet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VelocitiesOfWordsAndCharacterSecondDerivativeAtAUnitStart4D.hasVel_link_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VelocitiesOfWordsAndCharacterSecondDerivativeAtAUnitStart4D.hasVel_condStepHol_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VelocitiesOfWordsAndCharacterSecondDerivativeAtAUnitStart4D.hasVel_fwdTransPath_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VelocitiesOfWordsAndCharacterSecondDerivativeAtAUnitStart4D.hasVel_stapledPathHolonomy_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VelocitiesOfWordsAndCharacterSecondDerivativeAtAUnitStart4D.hasVel_plaquetteHolonomy4D_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VelocitiesOfWordsAndCharacterSecondDerivativeAtAUnitStart4D.hasVel_stapledWord_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VelocitiesOfWordsAndCharacterSecondDerivativeAtAUnitStart4D.hasJet2At_wilsonAction4D_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VelocitiesOfWordsAndCharacterSecondDerivativeAtAUnitStart4D.hasJet2At_stapledLinkAct_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

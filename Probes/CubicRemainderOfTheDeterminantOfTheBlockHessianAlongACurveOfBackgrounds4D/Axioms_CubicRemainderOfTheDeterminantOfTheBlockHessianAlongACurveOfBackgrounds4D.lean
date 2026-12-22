@@ -1,0 +1,7 @@
+import Aperanton.CubicRemainderOfTheDeterminantOfTheBlockHessianAlongACurveOfBackgrounds4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.DeterminantSplitCurve.sum_range_two_mercator
+#print axioms Aperanton.DeterminantSplitCurve.curvedQuadHessMat_curve_logDet_sub_two_traces_abs_le
+#print axioms Aperanton.DeterminantSplitCurve.curvedQuadHessMat_curve_logDet_sub_two_traces_isLittleO

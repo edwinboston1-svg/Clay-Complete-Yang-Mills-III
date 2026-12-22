@@ -1,0 +1,16 @@
+import Aperanton.MixedWilsonSourcesAtEveryDepth4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.MixedWilsonSourcesAtEveryDepth4D.shift_cont
+#print axioms Aperanton.MixedWilsonSourcesAtEveryDepth4D.shift_zero
+#print axioms Aperanton.MixedWilsonSourcesAtEveryDepth4D.sourceAction_cont
+#print axioms Aperanton.MixedWilsonSourcesAtEveryDepth4D.sourceAction_add
+#print axioms Aperanton.MixedWilsonSourcesAtEveryDepth4D.shift_exchange
+#print axioms Aperanton.MixedWilsonSourcesAtEveryDepth4D.logRead_shift
+#print axioms Aperanton.MixedWilsonSourcesAtEveryDepth4D.first_source
+#print axioms Aperanton.MixedWilsonSourcesAtEveryDepth4D.first_eq
+#print axioms Aperanton.MixedWilsonSourcesAtEveryDepth4D.second_source
+#print axioms Aperanton.MixedWilsonSourcesAtEveryDepth4D.third_source
+#print axioms Aperanton.MixedWilsonSourcesAtEveryDepth4D.fourth_source
+#print axioms Aperanton.MixedWilsonSourcesAtEveryDepth4D.uniform_source

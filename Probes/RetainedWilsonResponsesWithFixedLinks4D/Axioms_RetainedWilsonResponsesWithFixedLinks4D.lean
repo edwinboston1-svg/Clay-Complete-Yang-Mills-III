@@ -1,0 +1,16 @@
+import Aperanton.RetainedWilsonResponsesWithFixedLinks4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.RetainedWilsonResponsesWithFixedLinks4D.retain_id
+#print axioms Aperanton.RetainedWilsonResponsesWithFixedLinks4D.firstWith_cont
+#print axioms Aperanton.RetainedWilsonResponsesWithFixedLinks4D.transpose_with
+#print axioms Aperanton.RetainedWilsonResponsesWithFixedLinks4D.retain_mass
+#print axioms Aperanton.RetainedWilsonResponsesWithFixedLinks4D.retain_chain
+#print axioms Aperanton.RetainedWilsonResponsesWithFixedLinks4D.chain_pos
+#print axioms Aperanton.RetainedWilsonResponsesWithFixedLinks4D.base_cont
+#print axioms Aperanton.RetainedWilsonResponsesWithFixedLinks4D.retain_partition
+#print axioms Aperanton.RetainedWilsonResponsesWithFixedLinks4D.readout_eq
+#print axioms Aperanton.RetainedWilsonResponsesWithFixedLinks4D.retain_log_derivative
+#print axioms Aperanton.RetainedWilsonResponsesWithFixedLinks4D.readout_derivative
+#print axioms Aperanton.RetainedWilsonResponsesWithFixedLinks4D.readout_slope

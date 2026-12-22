@@ -1,0 +1,34 @@
+'Aperanton.TheCommonInteriorTermsOfTwoWilsonShellEnergies4D.remove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCommonInteriorTermsOfTwoWilsonShellEnergies4D.rem_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCommonInteriorTermsOfTwoWilsonShellEnergies4D.signed_reduced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCommonInteriorTermsOfTwoWilsonShellEnergies4D.rem_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCommonInteriorTermsOfTwoWilsonShellEnergies4D.one_remainder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCommonInteriorTermsOfTwoWilsonShellEnergies4D.weighted_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCommonInteriorTermsOfTwoWilsonShellEnergies4D.rem_reduced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCommonInteriorTermsOfTwoWilsonShellEnergies4D.shift_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCommonInteriorTermsOfTwoWilsonShellEnergies4D.common_cross' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCommonInteriorTermsOfTwoWilsonShellEnergies4D.common_sumCross' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCommonInteriorTermsOfTwoWilsonShellEnergies4D.two_radii' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

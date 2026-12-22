@@ -1,0 +1,58 @@
+'Aperanton.RelativeCovarianceTestsAndInformationOfSeparatedWilsonPins4D.sees' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeCovarianceTestsAndInformationOfSeparatedWilsonPins4D.tests' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeCovarianceTestsAndInformationOfSeparatedWilsonPins4D.knows_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeCovarianceTestsAndInformationOfSeparatedWilsonPins4D.sees_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeCovarianceTestsAndInformationOfSeparatedWilsonPins4D.bump' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeCovarianceTestsAndInformationOfSeparatedWilsonPins4D.detect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeCovarianceTestsAndInformationOfSeparatedWilsonPins4D.project_known' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeCovarianceTestsAndInformationOfSeparatedWilsonPins4D.factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeCovarianceTestsAndInformationOfSeparatedWilsonPins4D.productLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeCovarianceTestsAndInformationOfSeparatedWilsonPins4D.scaled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeCovarianceTestsAndInformationOfSeparatedWilsonPins4D.scaled_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeCovarianceTestsAndInformationOfSeparatedWilsonPins4D.product_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeCovarianceTestsAndInformationOfSeparatedWilsonPins4D.at_pins' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeCovarianceTestsAndInformationOfSeparatedWilsonPins4D.tests.restrict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeCovarianceTestsAndInformationOfSeparatedWilsonPins4D.ratio_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeCovarianceTestsAndInformationOfSeparatedWilsonPins4D.learned' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeCovarianceTestsAndInformationOfSeparatedWilsonPins4D.learn_more' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeCovarianceTestsAndInformationOfSeparatedWilsonPins4D.separated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeCovarianceTestsAndInformationOfSeparatedWilsonPins4D.learn_list' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

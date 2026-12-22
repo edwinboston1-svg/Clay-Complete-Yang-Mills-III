@@ -1,0 +1,101 @@
+'Aperanton.TemporalConvolutionAndTheSignedCostOfMovingWilsonBonds4D.haar_gain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TemporalConvolutionAndTheSignedCostOfMovingWilsonBonds4D.moved' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TemporalConvolutionAndTheSignedCostOfMovingWilsonBonds4D.moved_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TemporalConvolutionAndTheSignedCostOfMovingWilsonBonds4D.moved_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TemporalConvolutionAndTheSignedCostOfMovingWilsonBonds4D.moved_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TemporalConvolutionAndTheSignedCostOfMovingWilsonBonds4D.temporal_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TemporalConvolutionAndTheSignedCostOfMovingWilsonBonds4D.midpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TemporalConvolutionAndTheSignedCostOfMovingWilsonBonds4D.temporal_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TemporalConvolutionAndTheSignedCostOfMovingWilsonBonds4D.temporal_decay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TemporalConvolutionAndTheSignedCostOfMovingWilsonBonds4D.tol' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TemporalConvolutionAndTheSignedCostOfMovingWilsonBonds4D.temporal_flat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TemporalConvolutionAndTheSignedCostOfMovingWilsonBonds4D.total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TemporalConvolutionAndTheSignedCostOfMovingWilsonBonds4D.total_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TemporalConvolutionAndTheSignedCostOfMovingWilsonBonds4D.start' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TemporalConvolutionAndTheSignedCostOfMovingWilsonBonds4D.total_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TemporalConvolutionAndTheSignedCostOfMovingWilsonBonds4D.toll' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TemporalConvolutionAndTheSignedCostOfMovingWilsonBonds4D.toll_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TemporalConvolutionAndTheSignedCostOfMovingWilsonBonds4D.costs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TemporalConvolutionAndTheSignedCostOfMovingWilsonBonds4D.costs_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TemporalConvolutionAndTheSignedCostOfMovingWilsonBonds4D.telescope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TemporalConvolutionAndTheSignedCostOfMovingWilsonBonds4D.signedCost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TemporalConvolutionAndTheSignedCostOfMovingWilsonBonds4D.endComparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TemporalConvolutionAndTheSignedCostOfMovingWilsonBonds4D.signed_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TemporalConvolutionAndTheSignedCostOfMovingWilsonBonds4D.end_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TemporalConvolutionAndTheSignedCostOfMovingWilsonBonds4D.wilson_cost_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TemporalConvolutionAndTheSignedCostOfMovingWilsonBonds4D.budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TemporalConvolutionAndTheSignedCostOfMovingWilsonBonds4D.budget_summable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TemporalConvolutionAndTheSignedCostOfMovingWilsonBonds4D.retained_cost_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TemporalConvolutionAndTheSignedCostOfMovingWilsonBonds4D.late_moves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TemporalConvolutionAndTheSignedCostOfMovingWilsonBonds4D.depth' depends on axioms: [propext]
+'Aperanton.TemporalConvolutionAndTheSignedCostOfMovingWilsonBonds4D.depth_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TemporalConvolutionAndTheSignedCostOfMovingWilsonBonds4D.earlyCost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TemporalConvolutionAndTheSignedCostOfMovingWilsonBonds4D.retained_early' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TemporalConvolutionAndTheSignedCostOfMovingWilsonBonds4D.late_moves_at_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

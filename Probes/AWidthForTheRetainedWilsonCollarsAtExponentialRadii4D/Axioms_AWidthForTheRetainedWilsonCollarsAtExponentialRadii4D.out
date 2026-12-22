@@ -1,0 +1,28 @@
+'Aperanton.AWidthForTheRetainedWilsonCollarsAtExponentialRadii4D.rounds_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AWidthForTheRetainedWilsonCollarsAtExponentialRadii4D.total_groups' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AWidthForTheRetainedWilsonCollarsAtExponentialRadii4D.width_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AWidthForTheRetainedWilsonCollarsAtExponentialRadii4D.width_linear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AWidthForTheRetainedWilsonCollarsAtExponentialRadii4D.width_sqrt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AWidthForTheRetainedWilsonCollarsAtExponentialRadii4D.past_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AWidthForTheRetainedWilsonCollarsAtExponentialRadii4D.rounds_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AWidthForTheRetainedWilsonCollarsAtExponentialRadii4D.product_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AWidthForTheRetainedWilsonCollarsAtExponentialRadii4D.fit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

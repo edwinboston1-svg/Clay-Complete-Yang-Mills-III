@@ -1,10 +1,10 @@
 # ClayMasterAssembly4D: the verification folder
 
 Main file: `Aperanton/ClayMasterAssembly4D.lean` (Lean 4.35.0, Mathlib at the revision pinned in
-`lake-manifest.json`). Library commit: `51ab8ce06afbcd334fdefdeab86895e4da7df71e`, 2026-12-19.
+`lake-manifest.json`). Library commit: `d25baaef4decad8aec02d290e0700bdbd621f6a0`, 2026-12-21.
 The main file is the library's file as of commit `8fe940b75e1997b5697f10452d5dea5f543e1365`.
 
-The [index](INDEX.md) links all 1,452 Lean modules. Its first table lists the 452 files
+The [index](INDEX.md) links all 1,865 Lean modules. Its first table lists the 865 files
 beyond the first 1,000 shown on GitHub.
 
 The [sparse Wilson comparison](Aperanton/SparseWilson4D.lean) accompanies Sections 6.2
@@ -18,18 +18,22 @@ below).
 
 ## 1. What is in the folder
 
-* `Aperanton/`: 1,452 library modules. 914 are the main module and every library module it
-  imports, down to Mathlib. 538 more are the modules cited beside the main file that it does not
-  import, with their imports; among them are the roots entered after the main file (section 4).
+* `Aperanton/`: 1,865 library modules. 914 are the main module and every library module it
+  imports, down to Mathlib. 951 more are the modules cited beside the main file that it does not
+  import, with their imports; among them are the roots entered after the main file (section 4)
+  and every module of the library that the preprint names.
   `MODULES.tab.txt` lists every module with its root line in the library and its place.
 * `Aperanton.lean`: the root file. It imports the main module, then the cited modules.
 * `lakefile.toml`, `lean-toolchain`, `lake-manifest.json`: the package files of the library.
 * `Probes/`: for each module that has one, the axiom probe `Axioms_<Module>.lean` and its
-  record `Axioms_<Module>.out` (1,690 files).
+  record `Axioms_<Module>.out` (2,490 files).
 * `records/`: the records of the five entries of the main module (the root builds, the probe
   runs, the compiles of the text alone before the entries).
+* `timeline/`: the dated records of the two folders of the library at the commit above. For each
+  root, the commit that entered it and the time of that commit; for each file, the commit that
+  created it, the time of that commit, and the SHA-256 of its content (`timeline/README.md`).
 * `The mass gap of four-dimensional Yang-Mills theory from the Wilson lattice - Edwin Boston III - 2026-12-12.md`:
-  the preprint, as its text stood on 2026-12-19. Each statement it marks **Proven** names the
+  the preprint, as its text stood on 2026-12-21. Each statement it marks **Proven** names the
   Lean declarations that state it.
 * `MANIFEST.sha256.txt`: every file with its SHA-256, its size and, for a library file, its git
   blob at the library commit above. `SHA256SUMS`: the same digests in the form `sha256sum -c`
@@ -44,7 +48,7 @@ files of the library at the commit above. The module list follows both `import` 
 1. Install `elan` (the Lean toolchain manager). The file `lean-toolchain` selects Lean 4.35.0.
 2. In this folder: `lake exe cache get` (the compiled files of Mathlib at the pinned revision).
 3. `lake build Aperanton.ClayMasterAssembly4D` compiles the main module and the 913 library
-   modules it imports. `lake build` compiles all 1,452.
+   modules it imports. `lake build` compiles all 1,865.
 4. The axioms: `lake env lean Probes/ClayMasterAssembly4D/Axioms_ClayMasterAssembly4D.lean`.
    Compare the output with `Probes/ClayMasterAssembly4D/Axioms_ClayMasterAssembly4D.out`:
    58 statements; 57 depend on `propext`, `Classical.choice`, `Quot.sound` and one
@@ -83,16 +87,18 @@ includes the exit code on the last line.
   one `#print axioms` line for each statement in the later ones (`LEAN_RC=0`).
 
 A build of this folder from an empty `.lake` directory was not run before the folder was
-written. The files are the library's, every import of a file of the folder is a file of the
-folder or of a pinned dependency (Mathlib, Batteries), and the library's root build at the commit
-above is the build of record.
+written. The files are the library's, and every import of a file of the folder is a file of the
+folder or of a pinned dependency (Mathlib, Batteries). The library's own records are the build of
+record. At the commit above the record of the last entry (`timeline/build_set1221dw.verdict.txt`)
+reads: the module of root 1968 built with no error line, and the root file of the commit, 1,968
+lines, elaborated as a file of imports with no error line.
 
 ## 4. The roots entered after the main file
 
-The library's root file has 1,588 lines at the commit above; the main file is root 1264. The
-324 modules of the roots 1265 to 1588 are in this folder with their imports and their probes.
+The library's root file has 1,968 lines at the commit above; the main file is root 1264. The
+704 modules of the roots 1265 to 1968 are in this folder with their imports and their probes.
 Each probe record `Probes/<Module>/Axioms_<Module>.out` lists the axioms of every statement of
-its module; for the roots 1338 to 1588 (4,792 statements in 251 modules) every statement
+its module; for the roots 1338 to 1968 (15,091 statements in 631 modules) every statement
 depends on `propext`, `Classical.choice` and `Quot.sound` only.
 
 The roots entered on 2026-12-15:
@@ -377,6 +383,77 @@ changed.
   restricted to the sparse event, at the strength `c R⁴`, by at most `(2 + 4 c R⁴) (2M)⁴ e^(−R⁴)`,
   which is at most `(2 + 8 c) (2M)⁴ e^(−R⁴/2)` (`normalized_sparse_excision`, `radius_envelope`,
   root 1588).
+
+The roots entered after those, to 2026-12-21 (1589 to 1968). Each module's header states its
+statements with every hypothesis they take, and the table below lists the modules. For each root,
+`timeline/ROOTS.tsv` gives the commit of the library that entered it and the time of that commit.
+The bullets below cite statements of some of these roots. In them `F₂` is the two-dimensional
+carrier of SU(2). The shell signal at a radius `r` is `r⁴` times the conditional mean, given the
+links outside the ball of radius `r`, of the centred cube field, under the law restricted to an
+event. The row of a schedule `b` at the index `j` (`running`) is, at the rung `k`, `b (j − k)²`
+times the restricted mean square of the shell signal at the radius `2^k`, at the coupling `b j`.
+
+* 1607, the annulus clause of SU(2) from finitely many orders. `largeOrders` asks, at a radius `R`
+  with `2 β < c_R⁻¹ R⁴`, the bound `dyadicBound` of the dyadic orders `p ≤ R⁴` with one constant
+  `B`, for the sparse event, the spanning event and the cube field. From `largeOrders` at every
+  radius `R ≥ 1` with `R · a ≤ δ_uv / 16`, `a` the spacing, eventually along a faithful two-loop
+  schedule, there are `C, A ≥ 1` such that, eventually, at every such radius the Wilson mean of
+  the indicator of the spanning event times `exp ((c_R C)⁻¹ R⁴ |X|)` is at most `A`, with `X` the
+  centred conditional mean of the cube field on the annulus (`su2_spanning_estimate`).
+* 1690, the exponential control of the deficits of SU(2) under stapled integration. A weight `W`
+  is `Controlled` at the rate `b` when it is continuous and positive and, for every finite set `P`
+  of squares, the integral of `W · exp (b · charge P)` is at most `price ^ card P` times the
+  integral of `W`; `charge P` is the sum over `P` of the deficits `2 − χ`. Wilson's weight at
+  `t ≥ 0`, on a box whose sides are divisible by four and at least `t`, is controlled at every
+  `b ≤ t / 48` (`bare_control`). One stapled integration at the sharpness `a` carries the control
+  at a rate `r` of the fine weight to the rate `b ≥ 0` of the blocked weight where `172800 b ≤ a`
+  and `132825600 b ≤ r` (`Controlled.step`), and `k` integrations do so with these conditions at
+  each (`iterate_control`).
+* 1693, 1700, 1702, 1706, the row of the shell signal. `loss u k` is the positive part of
+  `(u (k + 1) − u k) / u k`. For a schedule of positive couplings, eventually in `j`: where the
+  slope times `j` is at most `b j`, at every radius `R` with `2 b j < c_R⁻¹ R⁴` and every `n` with
+  `2 ^ n ≤ R`, the row of the sparse event at the rung `n` is at most
+  `2 exp (Σ) (32 / e² + (2 M)⁴) + 32 (2 M)⁴ b (j − n)² e^(−4 b j)`, with `Σ` the sum over `k < n`
+  of the losses of the row of the unrestricted law (`su2_run_full`). `BoundedSum` names one bound
+  of the sum of the losses of the row of the sparse event at every late index, every radius `R` of
+  a positive window with `2 b j < c_R⁻¹ R⁴` and every `n` with `2 ^ n ≤ R`. For a schedule with
+  `slope · (i + 1) ≤ b i ≤ A (i + 1)`, where the physical correlation of one separated pair stays
+  away from zero at the late indices (`PairFloor`), `BoundedSum` does not hold both for the
+  schedule and for the schedule with its odd couplings lifted (`incompatible`).
+* 1708, 1820, 1857, the field retained by one stapled integration of SU(2). `coarse M a β I` is
+  the supremum of the score of the centred cube field over the continuous tests of the retained
+  field that depend only on the links at a distance above `I + 2` from the origin; at every
+  sharpness it is at most the full energy at every fine radius `r ≤ 2 I + 1` (`coarse_le_full`).
+  For `0 < a ≤ 1 / (10¹⁷ d²)`, `d` the dimension of the carrier, and every `ρ`, there is `κ > 0`
+  such that, eventually in `β`, for every even `M` with `β ≤ 2 M` and at most `e^(ρ β)` sites in
+  the box of side `M`, at every radius `r` with `log β ≤ κ √r`: the full energy at `2 r` is at
+  most `coarse` at the cut radius plus `390 / r²` times the full energy at `r` plus
+  `1624 e^(−514 β)` (`exterior_prediction`). For the same `a` and `ρ` there is `κ > 0` such that,
+  eventually in `u`, with `u² = s`, `s⁸⁰ ≤ β` and `log β ≤ κ u`, for the same boxes, at every
+  radius `r ≥ s` with `16 r ≤ 2 M`: the full energy at `r` and `firstPosterior`, the pair mean
+  under the retained weight of the shells at the radii `1` and `r`, differ by at most
+  `16 e^(−2 u)` times the larger of that energy and `e^(−512 β)` (`uniform_first_prediction`).
+* 1860, 1879, the sum of the losses on a window. For a faithful two-loop schedule `b` whose
+  correction tends to zero there are `C` and `D` such that, at every index `j`, every radius `R`
+  and every `n`, `l` with `(2 ^ n)³⁰⁰ ≤ b j`, the sum over `k < n + l` of the losses of the row is
+  at most `C + D l` (root 1860). There is `K` such that, where `(2 ^ n)²⁴ ≤ b j`, the sum over
+  `k < n` is at most `K` (`uniform_sum`, root 1879), the product of the factors `1 + loss` over
+  these rungs is at most one number, and the row at the rung `k + 1` is at most `1 + loss` times
+  the row at the rung `k` (`uniform_product`).
+* 1958, the stapled step of the comparison. For a continuous reading, every sharpness, `β, b ≥ 0`
+  and every side `L`: `A(β; 2 L) = A(b; L) + tiltSlope 0 + ∫ (1 − τ) tiltCurvature τ dτ`, the
+  integral over `[0, 1]` (`swapDefect4D_eq_tiltSlope_zero_add_integral_tiltCurvature`).
+* 1961, 1963, 1965, the orders of the shell signal. For a compact group, a continuous reading, a
+  measurable event, a measurable `f` with `|f| ≤ 1`, radii `q ≤ r` with `r ≥ 1` and units with
+  `0 ≤ w r ≤ w q`: at the orders `p = 1` and `p = 2`, `(w r)^p` times the restricted mean of the
+  `p`-th power of the modulus of the projection at `r` of the shell signal at `q` is at most
+  `(w q · √(signalEnergy q))^p` (`weighted_transport_at_order_one`,
+  `weighted_transport_at_order_two`). `ordersInUnit` asks, at the dyadic orders `p` with
+  `c p ≤ r⁴`, that `u^p` times the restricted mean of the `p`-th power of the modulus of the shell
+  signal at `r` be at most `(A p)^p`. For the carrier `F₂`, a schedule bounded below by a positive
+  number, `c ≥ 1` and `A ≥ 0`, `ordersInUnit` at the inner radius `2^n` in the unit `b (j − n)`
+  gives `largeOrders` at every `R` with `2^n ≤ R < 2 · 2^n` (`su2_largeOrders_of_ordersInUnit`,
+  root 1965).
 
 | root | module |
 |---|---|
@@ -704,3 +781,383 @@ changed.
 | 1586 | `WilsonAngularVariance4D` |
 | 1587 | `NormalizedSparseWilsonAnnulus4D` |
 | 1588 | `AllRadiiUnderTheRestrictedWilsonLaw4D` |
+| 1589 | `SourceThroughTwoWilsonBlocks4D` |
+| 1590 | `MicroscopicSourceOfTheSecondWilsonStiffness4D` |
+| 1591 | `SignedSourcesOfTwoWilsonBlocks4D` |
+| 1592 | `RetainedWilsonResponsesWithFixedLinks4D` |
+| 1593 | `AnnulusCubeSourceThroughTwoWilsonBlocks4D` |
+| 1594 | `CompleteTheoryFromTheSpanningCutSetStatementWithItsGreatestGap4D` |
+| 1595 | `FiniteSourceBoundsThroughTwoWilsonBlocks4D` |
+| 1596 | `ThreeResponsesOfOneWilsonCubeSource4D` |
+| 1597 | `TwoCentredStepsWithTheVariablePenaltyAndTheResponseToASource4D` |
+| 1598 | `AdjointTransportOfWilsonInsertionsAtEveryDepth4D` |
+| 1599 | `MixedWilsonSourcesAtEveryDepth4D` |
+| 1600 | `MicroscopicStiffnessAtArbitraryWilsonDepth4D` |
+| 1601 | `DyadicMomentsToExponentialTailsAndIntegrals4D` |
+| 1602 | `OneFixedSparseEventForAllAnnulusStrengths4D` |
+| 1603 | `NestedBallTowerForBoundedMeasurableWilsonInsertions4D` |
+| 1604 | `RestrictedAnnulusMomentFromFiniteWilsonOrders4D` |
+| 1605 | `RestrictedWilsonTowerAtEveryExterior4D` |
+| 1606 | `StatementOfTheTargetFromOneTorusSequencePerGroupWithItsGreatestGap4D` |
+| 1607 | `SpanningAnnulusEstimateFromFiniteRestrictedOrders4D` |
+| 1608 | `DyadicTransportAndDualityForRestrictedWilsonSources4D` |
+| 1609 | `FiniteMeasureResponseAndSharpWilsonSourceWindow4D` |
+| 1610 | `HardRestrictionsThroughTheWilsonBlockKernels4D` |
+| 1611 | `UniformJetBoundsOnTheWilsonBackgroundSteps4D` |
+| 1612 | `EveryRetainedConfigurationHasPositiveWilsonBallMass4D` |
+| 1613 | `TwoBlockedLogarithmsOfTheRestrictedWilsonAnnulus4D` |
+| 1614 | `SchurBoundAndWeightForBothOrdersOfTheCentredReading4D` |
+| 1615 | `RestrictedBallJensenForEveryWilsonMoment4D` |
+| 1616 | `RowAndColumnBoundsForTheCentredWilsonWalks4D` |
+| 1617 | `ProjectedMarkOnInnerWilsonBallMoments4D` |
+| 1618 | `AmplitudeSubstitutionAtEveryGaussianWilsonLevel4D` |
+| 1619 | `UniformBoundsForTheStapledAndCentredJetAverages4D` |
+| 1620 | `ResponsesAtEachSecondFieldOfTheHardRestrictedWilsonLaw4D` |
+| 1621 | `AllAnnulusRadiiFromOneInnerRestrictedWilsonProjection4D` |
+| 1622 | `QuantitativeAntiperiodicFloorAndTheFourthOrderDispersionDefect4D` |
+| 1623 | `OperatorBoundsFromTheUnnormalisedWilsonPlaneWaves4D` |
+| 1624 | `UniformOperatorBoundsOnAllWilsonAliasSums4D` |
+| 1625 | `AbsoluteJetBoundsForTheWilsonPathAndCentreWeights4D` |
+| 1626 | `SmoothingAndConservationOfIntegrableWilsonSources4D` |
+| 1627 | `FiniteDyadicTestsForAllIntermediateWilsonRadii4D` |
+| 1628 | `AllLevelsOfTheCentredWilsonFourierReading4D` |
+| 1629 | `FreeWilsonPropagatorsForEveryOddTripleAndEverySpin4D` |
+| 1630 | `RelabellingTheWilsonAliasIndicesPreservesTheWeightedNorm4D` |
+| 1631 | `FourierSymbolOfTheCentredWilsonCellFromItsExactRows4D` |
+| 1632 | `AllSignedMomentsOfTheWilsonAnnulusAsOneMicroscopicPairing4D` |
+| 1633 | `UniformRowAndColumnSumsOfTheCentredMapAndItsAdjoint4D` |
+| 1634 | `JointAnnulusMomentFromTheOriginMomentAtTheExteriorsOfTheGoodEvent4D` |
+| 1635 | `OneAndTwoDifferencesOnTheFreeVectorPropagator4D` |
+| 1636 | `QuadraticDoublingRemainderForWilsonPhaseProducts4D` |
+| 1637 | `AliasEnergyAndFirstDifferenceOfTheCentredCornerAverage4D` |
+| 1638 | `ResponseOfTheFiniteWilsonLawAgainstAnIntegrableDualTest4D` |
+| 1639 | `TheWilsonStencilBetweenTwoIndependentPhasesOverAnyCoefficientRing4D` |
+| 1640 | `AProjectedTestUnderTwoSourceDependentWilsonBlockings4D` |
+| 1641 | `IntegrableInsertionsAtEverySecondWilsonField4D` |
+| 1642 | `ActionOfTheCentredWilsonMatrixOnEverySingleAliasWave4D` |
+| 1643 | `AConjugationStableRingOfWilsonPhaseFunctionsWithQuadraticError4D` |
+| 1644 | `ALinearDeficitBudgetForBothWilsonCollarRegimes4D` |
+| 1645 | `TheProjectedAnnulusTestIsExteriorToEveryInteriorWilsonSlice4D` |
+| 1646 | `SignedErrorUnderEveryLaterStapledWilsonIntegration4D` |
+| 1647 | `TheCentredFourierMultiplierGainsTheParentDifference4D` |
+| 1648 | `UniformWeightedContractionOfTheActualCentredWilsonReadings4D` |
+| 1649 | `EveryLinkOverACoarseWilsonBallFitsItsDoubledFineBall4D` |
+| 1650 | `SecondFourthAndGrowingAnnulusMomentsAfterTwoWilsonIntegrations4D` |
+| 1651 | `ConditionalCovarianceAndEndpointProductOfTheBlockedWilsonResponse4D` |
+| 1652 | `SixteenSignedChildrenOfEachAntiperiodicWilsonFrequency4D` |
+| 1653 | `FirstAndSecondWilsonVerticesAsPhaseFunctionsOfSixVariables4D` |
+| 1654 | `FreeLinkComparisonForTheExactStapledWilsonNormalizer4D` |
+| 1655 | `AllSecondHarmonicsOfTheAntiperiodicWilsonInstrument4D` |
+| 1656 | `TheExteriorTestCostOfReplacingAWilsonSliceByItsReference4D` |
+| 1657 | `MatrixProductsOnTheGraphOfAWilsonMomentumShift4D` |
+| 1658 | `MomentumTranslationsCommuteWithTheWilsonAliasProjection4D` |
+| 1659 | `AFreeExponentialBudgetForEveryWilsonCellAndItsFourLinks4D` |
+| 1660 | `LinearBoundForTheWilsonIntertwiningSymbolBetweenTwoFreeInverses4D` |
+| 1661 | `OneWeightForTheCentredWilsonTowerAtAllDepths4D` |
+| 1662 | `BlockDiagonalActionOfTheCentredWilsonReadingInFrequencySpace4D` |
+| 1663 | `UniformExponentialMomentForTheActualStapledWilsonLink4D` |
+| 1664 | `ScalingAndDirectSumsOfTheActualWilsonPropagatorDefects4D` |
+| 1665 | `UniformFirstAndSecondDispersionEstimatesForTheWilsonVertices4D` |
+| 1666 | `TowerWithTheMatrixPenaltyIsTheScalarTowerOfTheConjugatedMaps4D` |
+| 1667 | `BadProbabilityOfTheSparseEventAtTheOriginForTheJointAnnulusMoment4D` |
+| 1668 | `DefectBoundsBetweenTheRadiiFromThoseOfTheScalarTower4D` |
+| 1669 | `ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D` |
+| 1670 | `JointAnnulusMomentFromFiniteConditionalOrdersOnTheSparseEvent4D` |
+| 1671 | `PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D` |
+| 1672 | `JointAnnulusMomentFromConditionalOrdersUpToAnExplicitCutoff4D` |
+| 1673 | `AnnulusOrdersFromTheOrdersOfTheConditionalMeanAtEachRadius4D` |
+| 1674 | `NormalizedReplicaIdentityForTheWilsonMeasure4D` |
+| 1675 | `OneLoopCurvatureMatchingOfTheCentredWilsonStep4D` |
+| 1676 | `ReplicaSecondMomentAtDoublingAndTheTwoLoopWilsonIncrement4D` |
+| 1677 | `LocalAngularCancellationForWilsonInsertions4D` |
+| 1678 | `SignedWilsonLogMomentAndTheAngleOfReflectedLayers4D` |
+| 1679 | `AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D` |
+| 1680 | `LowerBoundForTheAdaptiveCouplingFromWilsonBoxesOnExplicitIntervals4D` |
+| 1681 | `VanishingPlaquetteThresholdOnTheFixedWilsonIntervals4D` |
+| 1682 | `InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D` |
+| 1683 | `AxialHaarCancellationInTheSignedWilsonComparison4D` |
+| 1684 | `TemporalConvolutionAndTheSignedCostOfMovingWilsonBonds4D` |
+| 1685 | `LinearDegreeControlOfTheSignedWilsonComparisonOnTheTwoLoopIntervals4D` |
+| 1686 | `SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D` |
+| 1687 | `PositiveVacuumAndSimpleTopOfTheWilsonGramSlice4D` |
+| 1688 | `LocalRigidityOfSurvivingWilsonTransferModes4D` |
+| 1689 | `OnePinnedSliceAndTheWilsonVacuumFraction4D` |
+| 1690 | `LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D` |
+| 1691 | `FreeAndPeriodicCylinderBoundsForTheRetainedWilsonTrace4D` |
+| 1692 | `UniformGaugeProjectionOfTheFullWilsonSlab4D` |
+| 1693 | `RestrictedWilsonShellEnergyAndTheRunningCoupling4D` |
+| 1694 | `ColdPinProbabilityAndTheMeanWilsonBoundaryWave4D` |
+| 1695 | `ConditionalHaarEstimateForStraightWilsonTransports4D` |
+| 1696 | `SeparatedWilsonInsertionsAcrossSelectedAnnuli4D` |
+| 1697 | `PrescribingStraightHolonomiesInTheWilsonComparison4D` |
+| 1698 | `FirstRetainedContributionToTheWilsonShellGains4D` |
+| 1699 | `StraightWilsonConstraintsAsAMixedPlaquetteSpinIntegral4D` |
+| 1700 | `WilsonShellEnergyFromOneSeparatedPair4D` |
+| 1701 | `ExcludingTheNearFlatTailOfTheWilsonComparison4D` |
+| 1702 | `OscillatingCorrectionsAndTheWilsonShellSum4D` |
+| 1703 | `ACommonEnergyWindowForTheTwoWilsonBoxes4D` |
+| 1704 | `RelativeMixingUnderInteriorChangesOfTheWilsonBlock4D` |
+| 1705 | `AntiConcentrationOfTheWilsonActionByDirectedLinkRotations4D` |
+| 1706 | `ShellRowOfTheSparseEventFromTheLossOfTheFullWilsonLaw4D` |
+| 1707 | `UnweightedEnergyCountsForTheTwoLoopWilsonComparison4D` |
+| 1708 | `ExteriorPredictionThroughTheRetainedWilsonField4D` |
+| 1709 | `TotalVariationUnderTranslationOfTheWilsonAction4D` |
+| 1710 | `ReflectionEstimateForMovingWilsonDirections4D` |
+| 1711 | `ConsecutiveHaarVolumeDiscrepanciesInTheWilsonComparison4D` |
+| 1712 | `ManyPrescribedRectangleHolonomiesAtEverySiteOfTheWilsonLaw4D` |
+| 1713 | `ExponentialMomentsOfTransportedWilsonCurrents4D` |
+| 1714 | `CovariantGradientGapOnTypicalSU2WilsonFields4D` |
+| 1715 | `PauliCurrentsAndTheConditionalWilsonCubeEnergy4D` |
+| 1716 | `ThermalModesOfTheWilsonComparisonFromTheNextSmallerBox4D` |
+| 1717 | `ConditionalExponentialSquareOfWilsonLinkForces4D` |
+| 1718 | `TheQuadraticForceTestForDissipationInAWilsonShell4D` |
+| 1719 | `SimultaneousRightTranslationsOfTheWilsonTransferLaw4D` |
+| 1720 | `ConditionalWilsonIdentitiesInTransportedPauliFrames4D` |
+| 1721 | `FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D` |
+| 1722 | `TheConditionalDivergenceOfWilsonCurvatureInOneAxialFrame4D` |
+| 1723 | `TheSignedBianchiEstimateForConditionalWilsonCurvature4D` |
+| 1724 | `StraightTransportsBetweenTwoPrescribedWilsonSlices4D` |
+| 1725 | `TheLaplacianOfTheCenteredConditionalWilsonTwoPointFunction4D` |
+| 1726 | `DiscreteHarmonicAveragingOnFourDimensionalShells` |
+| 1727 | `ThermalWeightDetectedByAllStraightWilsonTransports4D` |
+| 1728 | `TwoSpatialAveragesForTheWilsonShellEnergy4D` |
+| 1729 | `ThermalTraceOfWilsonTransportsWithArbitraryExteriorData4D` |
+| 1730 | `ACommonWilsonModeForAllExteriorTransportTests4D` |
+| 1731 | `ExactContactOfTwoDiscreteHarmonicAverages4D` |
+| 1732 | `SimultaneousLocalRotationResponsesOfTheWilsonTransition4D` |
+| 1733 | `CubicResponseOfAnAxialPlaquetteAverageInTheWilsonLaw4D` |
+| 1734 | `UniformFourthMomentOfTransportedPauliCurrentsOnACut4D` |
+| 1735 | `HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D` |
+| 1736 | `TheFourthMomentOfASignedWilsonAverageFromAnOuterShell4D` |
+| 1737 | `GeometricLinkRotationsAndTheWilsonTransferEnergy4D` |
+| 1738 | `StraightLinesOfSignedWilsonPlaquettesInEveryPlane4D` |
+| 1739 | `CancellationOfTheContactInASignedWilsonPairWithAnEnergyInsertion4D` |
+| 1740 | `TheExteriorOfAFourDimensionalLinkBox` |
+| 1741 | `AnEntropyObstructionOnOneWilsonColumnInEveryHotBox4D` |
+| 1742 | `TheFourthMomentOfAWilsonShellAverageByLines4D` |
+| 1743 | `BoundedBoundarySignalsOnTheWilsonTransferStrip4D` |
+| 1744 | `UniformWilsonShellEnergyOnAPowerWindow4D` |
+| 1745 | `WickEstimateForTwoWilsonPlaquettesInAnAxialChart4D` |
+| 1746 | `InteriorGradientOfADiscreteHarmonicFunctionInFourDimensions` |
+| 1747 | `HarmonicProjectionOfFourDimensionalLatticeCurls` |
+| 1748 | `LocalConditionalProjectionsOfABoundedWilsonSignal4D` |
+| 1749 | `ACompactPrimitiveForALatticeCurlWithExplicitNormBound` |
+| 1750 | `AveragedBoundarySignalsInAllFourWilsonDirections4D` |
+| 1751 | `FiniteCurlTestsOnTheIntegerLattice4D` |
+| 1752 | `ExponentialWilsonStripsWithASlowBoundarySignal4D` |
+| 1753 | `TheSignedWilsonPairAndTheLatticeProjection4D` |
+| 1754 | `FullPlaquetteExponentAndSpanningAnnulusEstimateForEveryFaithfulCarrier4D` |
+| 1755 | `TwoWilsonConfigurationsWithACommonExterior4D` |
+| 1756 | `ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D` |
+| 1757 | `TheIntegerMarginInTheSparseWilsonAnnulusCap4D` |
+| 1758 | `RemovingInteriorCurlsFromTheConditionalWilsonPair4D` |
+| 1759 | `InteriorEvaluationOfALatticeHarmonicTwoForm4D` |
+| 1760 | `ShrinkingAnInteriorLatticeCurlWithoutLosingTheCentre4D` |
+| 1761 | `PersistenceUnderConditionalWilsonResamplingSchedules4D` |
+| 1762 | `FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D` |
+| 1763 | `LossOfBoundaryDependenceAlongAStapledSU2WilsonLine4D` |
+| 1764 | `MovingTheBoundaryOfTheLatticeHarmonicProjection4D` |
+| 1765 | `ConditionalWilsonResamplingAcrossTwoSeparatedSetsOfTimes4D` |
+| 1766 | `PlaquetteMomentsAndTheShellEnergyRunForEveryFaithfulCarrier4D` |
+| 1767 | `StraightSpatialBondAsAStapledWilsonLine4D` |
+| 1768 | `MarkedWilsonSecondMomentsBeyondTheFourthRootScale4D` |
+| 1769 | `IntegrationOfTheStapledWilsonLineBetweenRetainedTimes4D` |
+| 1770 | `AlternatingRetainedTimesOnAFullWilsonLine4D` |
+| 1771 | `AnOuterCoefficientOfTheLatticeProjection4D` |
+| 1772 | `ExteriorApproximationForTheWilsonResidualPower4D` |
+| 1773 | `DistantTestsOfAConditionallyResampledWilsonLine4D` |
+| 1774 | `ConditionalResamplingOfSeparatedColumnsOfTheWilsonStrip4D` |
+| 1775 | `ConstantPrefactorPlaquetteBoundForEveryCarrierAndItsConsumers4D` |
+| 1776 | `ExteriorPowerAndTheSecondMomentOfTheConditionalWilsonCube4D` |
+| 1777 | `LayerEnergyOfSpacedWilsonObservations4D` |
+| 1778 | `SquareSumPriceForRemovingInteriorCurlsAndTheHarmonicDiagonal4D` |
+| 1779 | `GaugeInvariantScoresAtSeparatedTimesOfTheWilsonStrip4D` |
+| 1780 | `AxialPropagationOfACubeCovarianceByWilsonReflection4D` |
+| 1781 | `AveragedSpatialSignalForFullWilsonColumnLayers4D` |
+| 1782 | `ConditionalWilsonResamplingOfArbitrarySpacetimeBonds4D` |
+| 1783 | `ComparingSquaredGramSumsOfLatticeForms` |
+| 1784 | `ConditionalIndependenceAcrossStaggeredWilsonSlices4D` |
+| 1785 | `OneInteriorWilsonAverageAtEveryResamplingScale4D` |
+| 1786 | `DyadicAveragesPreservingClosedAndCoclosedLatticeForms4D` |
+| 1787 | `MixedWilsonSweepsOnTheTwoLoopIntervals4D` |
+| 1788 | `CubeCovarianceAndTheGlobalLatticeProjection4D` |
+| 1789 | `TheLatticeHarmonicKernelInTheWilsonShellEnergy4D` |
+| 1790 | `AlternatingWilsonShellsAndTheEnergyLostInOneDoubling4D` |
+| 1791 | `TheWilsonShellEnergyAtTheSquareSumPrice4D` |
+| 1792 | `AClippedProductOfMarginalsForTwoWilsonUpdates4D` |
+| 1793 | `PropagationOfLocalReflectionsInWilsonAnnuli4D` |
+| 1794 | `DeficitOfTheWilsonLawOnInterlacedSlices4D` |
+| 1795 | `UniformApproximationOfTheWilsonShellEnergyByTheHarmonicKernel4D` |
+| 1796 | `FromDiffusiveWilsonRelaxationToTheEighthPowerWithoutLogLoss4D` |
+| 1797 | `ThePeriodicWilsonMassOfRowsWithLargeColumnEnergy4D` |
+| 1798 | `AWidthForTheRetainedWilsonCollarsAtExponentialRadii4D` |
+| 1799 | `OscillationOfTheTwoDyadicLatticeAverages4D` |
+| 1800 | `LowerBoundForASeparatedWilsonCubePairInEveryPowerAnnulus4D` |
+| 1801 | `TransferGapFromAnIntegratedDeficitOfTheCutDensity4D` |
+| 1802 | `OneIntegratedWilsonCutComparisonControlsTheRetainedTrace4D` |
+| 1803 | `TheCommonInteriorTermsOfTwoWilsonShellEnergies4D` |
+| 1804 | `RelativeWilsonMixingWithAnExceptionalPriceInTheRadius4D` |
+| 1805 | `ResolvingTheWilsonCutLawOneLinkOnEachSideAtATime4D` |
+| 1806 | `DoubleSmoothingOfTheSignedWilsonPair4D` |
+| 1807 | `ExteriorCurlControlAtTheSquareRootOfTheFaceCount4D` |
+| 1808 | `ConditionalWilsonInformationByAReplicaLogContrast4D` |
+| 1809 | `TheSourceWeightedInteriorRefreshOfTheWilsonResidual4D` |
+| 1810 | `TheConditionalTwoLinkWilsonContrastAsALocalCovariance4D` |
+| 1811 | `ShrinkingWilsonCollarsOnAStretchedExponentialInterval4D` |
+| 1812 | `TheCommonTermEstimateOnTheFortiethPowerWilsonWindow4D` |
+| 1813 | `TheProbabilityOfSeparatedLocalWilsonResponsesOnTwoLoopBands4D` |
+| 1814 | `AveragingPinnedWilsonTiltsAgainstTheOriginalInteriorLaw4D` |
+| 1815 | `TwoOverlappingWilsonBallsAndTheDisplacedCubeSource4D` |
+| 1816 | `ComparingEvaluationOfHarmonicTwoFormsAtDoubledRadii4D` |
+| 1817 | `TwoPinnedWilsonCutsInTheOriginalFourDimensionalHaarIntegral4D` |
+| 1818 | `RetainingWilsonCutInformationAfterDiscardingAnExceptionalSet4D` |
+| 1819 | `TheRegularRetainedWilsonLawOnEveryLateCutSlab4D` |
+| 1820 | `OneLocalPredictionOnTheRetainedWilsonLawAtEveryRadius4D` |
+| 1821 | `PropagationOfTheWilsonShellEnergyFromEveryPowerScale4D` |
+| 1822 | `SeparatingConditionalWilsonInformationFromRetainedFieldCovariance4D` |
+| 1823 | `LocalRelativeMixingForRawWilsonLinksAtFixedRetainedField4D` |
+| 1824 | `RelativeCovarianceTestsAndInformationOfSeparatedWilsonPins4D` |
+| 1825 | `TransportedWilsonPlaquettesOnAnEntireSlice4D` |
+| 1826 | `TheDistributionLawOfTheNearestSurvivingZerosAtAFirstFailure4D` |
+| 1827 | `InformationOfSeparatedPatchesAgainstTheOppositeWilsonCut4D` |
+| 1828 | `ReplicaDecouplingOfSeparatedPatchesUnderTheUnrestrictedWilsonLaw4D` |
+| 1829 | `TheTotalSizeOfACompactPrimitiveForALatticeCurl` |
+| 1830 | `TheDisplacedProjectionBoundFromTwoWilsonBalls4D` |
+| 1831 | `AbsoluteDifferenceOfOppositeWilsonCutsAndTheExactColdCriterion4D` |
+| 1832 | `CancellationOfTheSignedWilsonDensityUnderPartialObservation4D` |
+| 1833 | `LinearPrimitiveAndLogarithmicMassOfACentralCurlProjection4D` |
+| 1834 | `TheAxialFrameOnATransportedWilsonSlice4D` |
+| 1835 | `SeparatedPatchComparisonOnTheActualHalfAndFullWilsonBoxes4D` |
+| 1836 | `TheCubicWilsonEquationWithTheFourthMomentOfTheAverage4D` |
+| 1837 | `StabilityUnderSimultaneousInteriorAndExteriorWilsonReplacements4D` |
+| 1838 | `HigherMarkedWilsonOrdersBeyondTheFourthRootOfTheCoupling4D` |
+| 1839 | `CumulativeWilsonShellEnergyFromTwoRadialHeatDifferences4D` |
+| 1840 | `NormalizedPinLawsUnderGraftingOfIndependentWilsonFields4D` |
+| 1841 | `ThePositiveTimeCriterionAtTheActualWilsonComparison4D` |
+| 1842 | `DisplacedWilsonPairAtThePriceOfTwoPowers4D` |
+| 1843 | `BoundsOfTheCoefficientsOfTheSlopeAtEverySideAtSmallCouplingAndAtTheHotEnds4D` |
+| 1844 | `RadialProjectionOfLatticeFacesFromADualSite4D` |
+| 1845 | `AdditivityOfTheWilsonEffectiveActionAcrossSeparatedRegions4D` |
+| 1846 | `SummableDyadicErrorForCentralHarmonicEvaluations4D` |
+| 1847 | `SlicingTheHarmonicWilsonAverageInAllThreeSpatialDirections4D` |
+| 1848 | `TransportOnAnIntegerBoxWithControlledPlaquetteErrors4D` |
+| 1849 | `AbsorptionOfTheCubicWilsonErrorOnTheHarmonicAverage4D` |
+| 1850 | `RelativeExcisionOfTheSparseWilsonAnnulusAtAllInnerScales4D` |
+| 1851 | `LocalizingWilsonPatchDependenceToTheRetainedCollars4D` |
+| 1852 | `AWeightedCentralProjectionInTheConditionalWilsonCube4D` |
+| 1853 | `TheIntegratedWilsonHeatFromOneInitialCubeControlsAllDyadicRadii4D` |
+| 1854 | `SummedExcisionErrorForTheWilsonShellLosses4D` |
+| 1855 | `AUniformStrideForTheWilsonCovarianceAtTheFortiethRoot4D` |
+| 1856 | `TheSquaredHarmonicKernelAtSuccessiveWilsonRadii4D` |
+| 1857 | `OnePosteriorComparisonAcrossTheWholeWilsonRow4D` |
+| 1858 | `UniformBoundForTheSumOfWilsonShellLossesOnAPowerWindow4D` |
+| 1859 | `OppositeMotionsOnEverySpatialSliceOfTheWilsonCircle4D` |
+| 1860 | `TheUniformSumAlongTheSparseTwoLoopWilsonSchedule4D` |
+| 1861 | `TheLimitingHarmonicSeriesOfWilsonShellLosses4D` |
+| 1862 | `SimultaneousElectricCurrentBoundsOnThePeriodicWilsonLattice4D` |
+| 1863 | `AnnulusMomentsOfThePairedWilsonElectricFieldAtEveryRadius4D` |
+| 1864 | `TheHarmonicDiagonalInTheMeanWilsonResidualPower4D` |
+| 1865 | `AWeightedExteriorComparisonForTheCentralWilsonResidual4D` |
+| 1866 | `QuantitativeTuranMarginsForTheActualWilsonCharactersOfSU24D` |
+| 1867 | `FirstAndSecondCharacterResponseOfConditionalWilsonTransports4D` |
+| 1868 | `TheRightHalfPlaneForEveryDecimatedWilsonWeightOfSU24D` |
+| 1869 | `ComplexWilsonBoxesDominatedAfterOneCommonBulkDivision4D` |
+| 1870 | `CovariantGradientOfTheCoarseCurvatureFromThePlaquetteDeficitsAndTheBlockIntegralBounds4D` |
+| 1871 | `FirstWilsonCrossingsAndTheSignedTwoLoopTimeOfTheCollarBound4D` |
+| 1872 | `TheRelativePhaseBetweenTwoRetainedWilsonFieldsAtComplexCoupling4D` |
+| 1873 | `TheSignedWilsonResponseAndTheDerivativeOfItsRadialCorrection4D` |
+| 1874 | `ShiftingAllSixStapleLengthsOffZeroInTheSignedWilsonSlope4D` |
+| 1875 | `WilsonShellEnergyThroughTheSixteenthRootOfTheCoupling4D` |
+| 1876 | `MarkedWilsonMomentsFromTheThreeDimensionalSliceEstimate4D` |
+| 1877 | `OneStapleThresholdAcrossAllTheSignedWilsonCrossings4D` |
+| 1878 | `SimultaneousHarmonicControlOfWilsonShellsThroughTheTwentyFourthRoot4D` |
+| 1879 | `UniformWilsonLossesUpToTheTwentyFourthRoot4D` |
+| 1880 | `SplitOfTheDeterminantOfTheBlockHessianIntoTracesASumOverSetsOfSitesAndARemainder4D` |
+| 1881 | `AnOctahedralEnergyBoundForTheSixWilsonStaples4D` |
+| 1882 | `DriftFieldOfTheStepWitnessAtTheMatchedOneLoopCouplingOfSU2AlongTheDoublingSchedule4D` |
+| 1883 | `TheEarlyWilsonRiseAndTheCostOfBoundingTheShiftedSum4D` |
+| 1884 | `TheLocalPlaquetteCostOfACollapsingWilsonStar4D` |
+| 1885 | `TheDistinctPlaquettesAroundTheSixWilsonStaples4D` |
+| 1886 | `TheWilsonActionAroundALinkWithSmallStapleRadius4D` |
+| 1887 | `TheFullWilsonDeficitInABoxByFourChessboardEstimates4D` |
+| 1888 | `DecayOfTheKernelOfTheDeterminantSplitForABandedCoercivePair4D` |
+| 1889 | `SignedCovarianceOnShortIntervalsAtTheCorrectedWilsonCrossings4D` |
+| 1890 | `TheProbabilityOfSmallStaplesAndTheirSignedWilsonCost4D` |
+| 1891 | `TheExponentialCostOfTheOppositeWilsonPoleAtEveryRadius4D` |
+| 1892 | `PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D` |
+| 1893 | `HighPowersOfTheStapleSpreadInTheSignedWilsonComparison4D` |
+| 1894 | `RangeAndUpperBoundOfTheBlockHessianAtEveryBackgroundAndItsDeterminantSplit4D` |
+| 1895 | `TheFullPeriodicWilsonRatioWithAPolynomialChangeOfInteraction4D` |
+| 1896 | `CubicRemainderOfTheDeterminantOfTheBlockHessianAlongACurveOfBackgrounds4D` |
+| 1897 | `UniformAngularSeparationOfWilsonPlaquettesWithFreeLinks4D` |
+| 1898 | `SquareArraysOfSeparatedWilsonHolonomiesForEveryNonzeroOffset4D` |
+| 1899 | `AClassDistanceLowerBoundForTheWilsonCovariantDirichletForm4D` |
+| 1900 | `UniformCubicDegreeForTheSignedResponseAtAllWilsonCrossings4D` |
+| 1901 | `FactorizationOfTheDeterminantOfTheBlockHessianIntoTheFineAndTheRetainedDeterminants4D` |
+| 1902 | `TheConditionalWilsonLawInOneDirectionOnATransverseQuadraticForm4D` |
+| 1903 | `FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D` |
+| 1904 | `TheTransverseWilsonCurrentAndItsVanishingAwayFromContact4D` |
+| 1905 | `CancellationOfTheTransverseCurrentInTheUnnormalizedWilsonSlope4D` |
+| 1906 | `FirstEntryOfTheBlockTowerIntoTheExitWindowFromADriftKnownToAnEighthOfTheSlope4D` |
+| 1907 | `HeatKernelDecayAndTransienceOfTheTransverseWilsonWalk4D` |
+| 1908 | `CancellationOfTheDiagonalAndDampingOfTheSignedWilsonMoments4D` |
+| 1909 | `DisjunctiveColdWeldWithTheDriftOfTheStepAskedToAnEighthOfTheSlope4D` |
+| 1910 | `TheLeadingContactOfTheWilsonCurrentWithAUniformPowerSaving4D` |
+| 1911 | `WilsonCurrentTestedAgainstTheSpinThroughExteriorLinearMaps4D` |
+| 1912 | `SecondGreenSumAndSpreadOfTheCenteredWilsonCurrent4D` |
+| 1913 | `ReconstructingTheWilsonSpinFromItsRadialSourceAtTwoLoopCouplings4D` |
+| 1914 | `SecondOrderCoefficientOfTheDeterminantOfTheBlockHessianAlongACurveOfBackgrounds4D` |
+| 1915 | `TheCovariantCurlEquationForTheActualWilsonPlaquette4D` |
+| 1916 | `ExactTangentContactInTheFourDimensionalWilsonCurvatureEquation4D` |
+| 1917 | `AnUnnormalizedSumOverCovariantHeatTimesForTheWilsonSlope4D` |
+| 1918 | `FirstEntryOfTheBlockTowerIntoTheExitWindowFromTheFallOfTheCouplingInOneStep4D` |
+| 1919 | `TheExactWilsonResponseAtEveryCovariantHeatTime4D` |
+| 1920 | `AnAllTimeBoundForTheTangentTraceOfTheWilsonCurvature4D` |
+| 1921 | `SignedAreaOnTheExceptionalIntervalsOfTheWilsonCrossings4D` |
+| 1922 | `TheFirstTransportCorrectionDampsTheUnnormalizedWilsonSlope4D` |
+| 1923 | `TwoNoncommutingPlaquettesUnderTheWilsonLawOfSU24D` |
+| 1924 | `TheAdjointDirichletFormOnTheFourDimensionalWilsonTorus4D` |
+| 1925 | `CancellationOfThePrincipalWilsonContactAtAllAdjointHeatTimes4D` |
+| 1926 | `TheAdjointCurlEquationOfTheWilsonLawWithAQuadraticSource4D` |
+| 1927 | `TheWilsonResponseOfTheAdjointMagneticFieldThroughEveryHeatStep4D` |
+| 1928 | `TheUnnormalizedWilsonSlopeAfterCancellationOfTheFullPrincipalTrace4D` |
+| 1929 | `NonpositiveMagneticCorrelationsAlongEveryWilsonLine4D` |
+| 1930 | `DecayOfTheMagneticGreenEnergyByReflectionAlongWilsonLines4D` |
+| 1931 | `TheSpeedForcedByTheCappedAreaOfTheWilsonCrossings4D` |
+| 1932 | `AreaDecayOfMagneticAveragesOnDyadicWilsonSquares4D` |
+| 1933 | `LogSquaredControlOfTheInteractingMagneticGreenSum4D` |
+| 1934 | `SecondMomentsAndTheDivergenceTermInTheWilsonMagneticSource4D` |
+| 1935 | `PointBoundsForTheAdjointWilsonGreenSumWithOneDerivative4D` |
+| 1936 | `EquipartitionOfTheWilsonActionByVariationOfTheAdjointGreenSum4D` |
+| 1937 | `OrthogonalityOfTransportedWilsonForcesAndTheReflectedMagneticSlice4D` |
+| 1938 | `VolumeDecayOfTheMagneticFieldAveragedOnFourDimensionalWilsonBoxes4D` |
+| 1939 | `AUniformBoundForTheMagneticGreenSumOfTheInteractingWilsonField4D` |
+| 1940 | `TheMagneticResponseAtOnePlaquetteWithAnExteriorWilsonTest4D` |
+| 1941 | `SignedHeatIntegralsAndTheDriftOfTheFirstWilsonCrossings4D` |
+| 1942 | `CancellationOfThePrincipalWilsonTermAtOneSiteAgainstItsExterior4D` |
+| 1943 | `TheFourLocalInteractionTermsOfTheWilsonCubeAgainstItsExterior4D` |
+| 1944 | `TheConditionalWilsonCubeAndTheNonlinearResponseOnEveryOuterAnnulus4D` |
+| 1945 | `AdjointHeatDecayWithEveryExteriorWeightOnTheWilsonTorus4D` |
+| 1946 | `PointwiseControlOfTheTerminalWilsonTermAtEveryExteriorConfiguration4D` |
+| 1947 | `TransportOfTheMidpointMagneticRemainderThroughTheWilsonSwap4D` |
+| 1948 | `TheAdjointSpinTraceAndTheWilsonForceAtEveryHeatTime4D` |
+| 1949 | `UniformWilsonBoundsForOneGreenVariationAndTheEntireSpinTrace4D` |
+| 1950 | `SecondOrderCoefficientOfTheLogDeterminantOfASymmetricFamilyAndTheSignsOfItsThreeTraces4D` |
+| 1951 | `OptimalTrialDurationsAndTheSignedSeamSumOnWilsonCrossings4D` |
+| 1952 | `CancellationBetweenTheTwoWilsonTransportDerivativesAtEveryHeatStep4D` |
+| 1953 | `TheFullWilsonTransportResponseAtLogarithmicCostInTheHeatTime4D` |
+| 1954 | `ResistancesOfTheFinePlaquettesInTheStapledBlockStepAndTheTraceOfItsSchurForm4D` |
+| 1955 | `TheActualDampingSurplusInTheSignedWilsonCrossingCharges4D` |
+| 1956 | `CosineOfThePlaquetteAnglesInTheDeterminantOfTheStapledBlockStep4D` |
+| 1957 | `FirstEntryOfTheBlockTowerIntoTheExitWindowWithTheFirstStepsFallingByMoreThanTheSlope4D` |
+| 1958 | `WeightedIntegralOfTheCurvatureOfTheStapledTiltAndTheStepFromTheSlopeAtTiltZero4D` |
+| 1959 | `FallOfTheReadingUnderADoublingAtOneCouplingGivesColdBoxesAtUnboundedCouplings4D` |
+| 1960 | `AnchorOfTheTargetFromAFallOfTheReadingAtOneCouplingAndTheConverseOfTheFall4D` |
+| 1961 | `OrdersOfTheShellSignalFromItsSecondOrdersAndATransportOfTheOrderBetweenTwoRadii4D` |
+| 1962 | `FallOfTheTiltAtEqualCouplingsOnColdBoxesAndTheMatchingAlongTheTwoLoopOrbit4D` |
+| 1963 | `OrdersOfTheShellSignalFromTheRowAndATransportInTheUnitsOfTheRow4D` |
+| 1964 | `FirstRungsOfTheColdOrbitAreColdCouplingsAndTheFirstRungOfSU2OnTheSideTwo4D` |
+| 1965 | `TransportInTheUnitsOfTheRowFromTheOrdersAtOneRadiusAndAFloor4D` |
+| 1966 | `FirstRungOfSU2FromTheNormalisedTraceOfTheSliceAtTheTimeTwo4D` |
+| 1967 | `TrialVectorBoundOfTheExcitedTraceOfTheGramSliceAtTheTimeTwo4D` |
+| 1968 | `TopLevelTimesTraceBoundOfTheDeflatedGramSliceAtTheTimeTwo4D` |

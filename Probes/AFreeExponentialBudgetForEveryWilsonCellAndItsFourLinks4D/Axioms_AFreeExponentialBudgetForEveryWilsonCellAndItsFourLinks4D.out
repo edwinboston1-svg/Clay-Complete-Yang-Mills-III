@@ -1,0 +1,13 @@
+'Aperanton.AFreeExponentialBudgetForEveryWilsonCellAndItsFourLinks4D.cell_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFreeExponentialBudgetForEveryWilsonCellAndItsFourLinks4D.face_le_cell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFreeExponentialBudgetForEveryWilsonCellAndItsFourLinks4D.read_charge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AFreeExponentialBudgetForEveryWilsonCellAndItsFourLinks4D.local_face_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

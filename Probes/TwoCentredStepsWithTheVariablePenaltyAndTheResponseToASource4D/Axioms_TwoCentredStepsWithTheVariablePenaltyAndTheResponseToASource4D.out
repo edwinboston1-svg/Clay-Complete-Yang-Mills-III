@@ -1,0 +1,46 @@
+'Aperanton.TwoCentredStepsWithTheVariablePenaltyAndTheResponseToASource4D.inv_coarse_variable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoCentredStepsWithTheVariablePenaltyAndTheResponseToASource4D.rung_conj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoCentredStepsWithTheVariablePenaltyAndTheResponseToASource4D.coarse_conj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoCentredStepsWithTheVariablePenaltyAndTheResponseToASource4D.inv_blockDiagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoCentredStepsWithTheVariablePenaltyAndTheResponseToASource4D.rootJet_mul_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoCentredStepsWithTheVariablePenaltyAndTheResponseToASource4D.rootRadii_mul_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoCentredStepsWithTheVariablePenaltyAndTheResponseToASource4D.rootRadii_c0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoCentredStepsWithTheVariablePenaltyAndTheResponseToASource4D.penalty_eq_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoCentredStepsWithTheVariablePenaltyAndTheResponseToASource4D.centred_rung_eq_scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoCentredStepsWithTheVariablePenaltyAndTheResponseToASource4D.centred_coarse_eq_scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoCentredStepsWithTheVariablePenaltyAndTheResponseToASource4D.normQ_c0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoCentredStepsWithTheVariablePenaltyAndTheResponseToASource4D.normQd_c0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoCentredStepsWithTheVariablePenaltyAndTheResponseToASource4D.opNorm_normQ_c0_mul_normQd_c0_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoCentredStepsWithTheVariablePenaltyAndTheResponseToASource4D.centred_step_of_posRe' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoCentredStepsWithTheVariablePenaltyAndTheResponseToASource4D.centred_two_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

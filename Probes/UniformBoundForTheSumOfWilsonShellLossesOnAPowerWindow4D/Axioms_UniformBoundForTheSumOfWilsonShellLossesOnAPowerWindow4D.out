@@ -1,0 +1,49 @@
+'Aperanton.UniformBoundForTheSumOfWilsonShellLossesOnAPowerWindow4D.elementary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformBoundForTheSumOfWilsonShellLossesOnAPowerWindow4D.paid_charge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformBoundForTheSumOfWilsonShellLossesOnAPowerWindow4D.stability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformBoundForTheSumOfWilsonShellLossesOnAPowerWindow4D.base_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformBoundForTheSumOfWilsonShellLossesOnAPowerWindow4D.remaining_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformBoundForTheSumOfWilsonShellLossesOnAPowerWindow4D.remaining_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformBoundForTheSumOfWilsonShellLossesOnAPowerWindow4D.sum_weights' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformBoundForTheSumOfWilsonShellLossesOnAPowerWindow4D.price_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformBoundForTheSumOfWilsonShellLossesOnAPowerWindow4D.coefficient_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformBoundForTheSumOfWilsonShellLossesOnAPowerWindow4D.uniformBound_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformBoundForTheSumOfWilsonShellLossesOnAPowerWindow4D.simultaneous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformBoundForTheSumOfWilsonShellLossesOnAPowerWindow4D.scaled_simultaneous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformBoundForTheSumOfWilsonShellLossesOnAPowerWindow4D.comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformBoundForTheSumOfWilsonShellLossesOnAPowerWindow4D.scaled_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformBoundForTheSumOfWilsonShellLossesOnAPowerWindow4D.shell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformBoundForTheSumOfWilsonShellLossesOnAPowerWindow4D.sum_charge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

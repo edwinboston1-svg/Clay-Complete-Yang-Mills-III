@@ -1,0 +1,11 @@
+import Aperanton.ProjectedMarkOnInnerWilsonBallMoments4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.ProjectedMarkOnInnerWilsonBallMoments4D.measurable_mark
+#print axioms Aperanton.ProjectedMarkOnInnerWilsonBallMoments4D.projected_mark_range
+#print axioms Aperanton.ProjectedMarkOnInnerWilsonBallMoments4D.projected_mark_mass
+#print axioms Aperanton.ProjectedMarkOnInnerWilsonBallMoments4D.marked_product_integrable
+#print axioms Aperanton.ProjectedMarkOnInnerWilsonBallMoments4D.marked_mono
+#print axioms Aperanton.ProjectedMarkOnInnerWilsonBallMoments4D.project_mark
+#print axioms Aperanton.ProjectedMarkOnInnerWilsonBallMoments4D.marked_power_inner

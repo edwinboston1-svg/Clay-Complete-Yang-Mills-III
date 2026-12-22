@@ -1,0 +1,98 @@
+'Aperanton.ConditionalWilsonResamplingOfArbitrarySpacetimeBonds4D.Mask' depends on axioms: [propext, Quot.sound]
+'Aperanton.ConditionalWilsonResamplingOfArbitrarySpacetimeBonds4D.Within' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingOfArbitrarySpacetimeBonds4D.within_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingOfArbitrarySpacetimeBonds4D.splice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingOfArbitrarySpacetimeBonds4D.swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingOfArbitrarySpacetimeBonds4D.Fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingOfArbitrarySpacetimeBonds4D.splice_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingOfArbitrarySpacetimeBonds4D.swap_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingOfArbitrarySpacetimeBonds4D.splice_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingOfArbitrarySpacetimeBonds4D.splice_twice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingOfArbitrarySpacetimeBonds4D.swap_involutive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingOfArbitrarySpacetimeBonds4D.splice_over' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingOfArbitrarySpacetimeBonds4D.integral_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingOfArbitrarySpacetimeBonds4D.marginal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingOfArbitrarySpacetimeBonds4D.density' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingOfArbitrarySpacetimeBonds4D.marginal_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingOfArbitrarySpacetimeBonds4D.marginal_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingOfArbitrarySpacetimeBonds4D.marginal_fix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingOfArbitrarySpacetimeBonds4D.pair_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingOfArbitrarySpacetimeBonds4D.pair_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingOfArbitrarySpacetimeBonds4D.pair_first' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingOfArbitrarySpacetimeBonds4D.resample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingOfArbitrarySpacetimeBonds4D.resample_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingOfArbitrarySpacetimeBonds4D.cross_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingOfArbitrarySpacetimeBonds4D.Factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingOfArbitrarySpacetimeBonds4D.factor_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingOfArbitrarySpacetimeBonds4D.density_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingOfArbitrarySpacetimeBonds4D.cross_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingOfArbitrarySpacetimeBonds4D.projection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingOfArbitrarySpacetimeBonds4D.resample_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingOfArbitrarySpacetimeBonds4D.best' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingOfArbitrarySpacetimeBonds4D.resample_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingOfArbitrarySpacetimeBonds4D.cut_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

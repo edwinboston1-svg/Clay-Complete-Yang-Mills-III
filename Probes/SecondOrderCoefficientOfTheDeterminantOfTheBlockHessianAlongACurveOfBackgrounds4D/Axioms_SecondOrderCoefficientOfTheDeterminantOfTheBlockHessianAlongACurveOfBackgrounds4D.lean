@@ -1,0 +1,7 @@
+import Aperanton.SecondOrderCoefficientOfTheDeterminantOfTheBlockHessianAlongACurveOfBackgrounds4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.DeterminantSecondOrder.mul_sub_sq_mul_isLittleO
+#print axioms Aperanton.DeterminantSecondOrder.two_traces_second_order
+#print axioms Aperanton.DeterminantSecondOrder.curvedQuadHessMat_curve_logDet_second_order

@@ -1,0 +1,55 @@
+'Aperanton.StabilityUnderSimultaneousInteriorAndExteriorWilsonReplacements4D.one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StabilityUnderSimultaneousInteriorAndExteriorWilsonReplacements4D.nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StabilityUnderSimultaneousInteriorAndExteriorWilsonReplacements4D.positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StabilityUnderSimultaneousInteriorAndExteriorWilsonReplacements4D.weighted_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StabilityUnderSimultaneousInteriorAndExteriorWilsonReplacements4D.inside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StabilityUnderSimultaneousInteriorAndExteriorWilsonReplacements4D.outside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StabilityUnderSimultaneousInteriorAndExteriorWilsonReplacements4D.support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StabilityUnderSimultaneousInteriorAndExteriorWilsonReplacements4D.inside_likelihood' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StabilityUnderSimultaneousInteriorAndExteriorWilsonReplacements4D.outside_likelihood' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StabilityUnderSimultaneousInteriorAndExteriorWilsonReplacements4D.local_relative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StabilityUnderSimultaneousInteriorAndExteriorWilsonReplacements4D.after_exterior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StabilityUnderSimultaneousInteriorAndExteriorWilsonReplacements4D.local_predictor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StabilityUnderSimultaneousInteriorAndExteriorWilsonReplacements4D.after_both' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StabilityUnderSimultaneousInteriorAndExteriorWilsonReplacements4D.replaceOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StabilityUnderSimultaneousInteriorAndExteriorWilsonReplacements4D.replace_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StabilityUnderSimultaneousInteriorAndExteriorWilsonReplacements4D.unchanged' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StabilityUnderSimultaneousInteriorAndExteriorWilsonReplacements4D.only_inside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StabilityUnderSimultaneousInteriorAndExteriorWilsonReplacements4D.many_replacements' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

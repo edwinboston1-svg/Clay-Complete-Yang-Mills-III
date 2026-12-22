@@ -1,0 +1,85 @@
+'Aperanton.TheProbabilityOfSeparatedLocalWilsonResponsesOnTwoLoopBands4D.first_point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheProbabilityOfSeparatedLocalWilsonResponsesOnTwoLoopBands4D.interior_point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheProbabilityOfSeparatedLocalWilsonResponsesOnTwoLoopBands4D.mean_abs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheProbabilityOfSeparatedLocalWilsonResponsesOnTwoLoopBands4D.average_abs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheProbabilityOfSeparatedLocalWilsonResponsesOnTwoLoopBands4D.joint_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheProbabilityOfSeparatedLocalWilsonResponsesOnTwoLoopBands4D.change_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheProbabilityOfSeparatedLocalWilsonResponsesOnTwoLoopBands4D.response_abs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheProbabilityOfSeparatedLocalWilsonResponsesOnTwoLoopBands4D.event' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheProbabilityOfSeparatedLocalWilsonResponsesOnTwoLoopBands4D.event_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheProbabilityOfSeparatedLocalWilsonResponsesOnTwoLoopBands4D.witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheProbabilityOfSeparatedLocalWilsonResponsesOnTwoLoopBands4D.exceptional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheProbabilityOfSeparatedLocalWilsonResponsesOnTwoLoopBands4D.exceptional_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheProbabilityOfSeparatedLocalWilsonResponsesOnTwoLoopBands4D.exceptional_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheProbabilityOfSeparatedLocalWilsonResponsesOnTwoLoopBands4D.price_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheProbabilityOfSeparatedLocalWilsonResponsesOnTwoLoopBands4D.paired_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheProbabilityOfSeparatedLocalWilsonResponsesOnTwoLoopBands4D.paired_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheProbabilityOfSeparatedLocalWilsonResponsesOnTwoLoopBands4D.paired_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheProbabilityOfSeparatedLocalWilsonResponsesOnTwoLoopBands4D.chance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheProbabilityOfSeparatedLocalWilsonResponsesOnTwoLoopBands4D.size_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheProbabilityOfSeparatedLocalWilsonResponsesOnTwoLoopBands4D.box_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheProbabilityOfSeparatedLocalWilsonResponsesOnTwoLoopBands4D.chance_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheProbabilityOfSeparatedLocalWilsonResponsesOnTwoLoopBands4D.square_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheProbabilityOfSeparatedLocalWilsonResponsesOnTwoLoopBands4D.level' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheProbabilityOfSeparatedLocalWilsonResponsesOnTwoLoopBands4D.threshold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheProbabilityOfSeparatedLocalWilsonResponsesOnTwoLoopBands4D.meanSquare_of_chance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheProbabilityOfSeparatedLocalWilsonResponsesOnTwoLoopBands4D.low_of_chance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheProbabilityOfSeparatedLocalWilsonResponsesOnTwoLoopBands4D.wall1_of_chance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheProbabilityOfSeparatedLocalWilsonResponsesOnTwoLoopBands4D.persistent_covariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

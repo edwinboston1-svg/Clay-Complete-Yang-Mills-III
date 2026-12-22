@@ -1,0 +1,151 @@
+'Aperanton.CancellationOfThePrincipalWilsonContactAtAllAdjointHeatTimes4D.rotate_val' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonContactAtAllAdjointHeatTimes4D.rotate_re' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonContactAtAllAdjointHeatTimes4D.rotate_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonContactAtAllAdjointHeatTimes4D.rotate_dual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonContactAtAllAdjointHeatTimes4D.rotate_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonContactAtAllAdjointHeatTimes4D.basis_pure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonContactAtAllAdjointHeatTimes4D.expand_pure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonContactAtAllAdjointHeatTimes4D.expand_rotated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonContactAtAllAdjointHeatTimes4D.advance_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonContactAtAllAdjointHeatTimes4D.retreat_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonContactAtAllAdjointHeatTimes4D.advance_retreat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonContactAtAllAdjointHeatTimes4D.retreat_advance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonContactAtAllAdjointHeatTimes4D.rise_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonContactAtAllAdjointHeatTimes4D.fall_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonContactAtAllAdjointHeatTimes4D.rise_fall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonContactAtAllAdjointHeatTimes4D.adjoint_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonContactAtAllAdjointHeatTimes4D.pure_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonContactAtAllAdjointHeatTimes4D.pure_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonContactAtAllAdjointHeatTimes4D.pure_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonContactAtAllAdjointHeatTimes4D.pure_rise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonContactAtAllAdjointHeatTimes4D.pure_fall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonContactAtAllAdjointHeatTimes4D.pure_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonContactAtAllAdjointHeatTimes4D.pure_evolve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonContactAtAllAdjointHeatTimes4D.resolver_val' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonContactAtAllAdjointHeatTimes4D.pure_resolver' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonContactAtAllAdjointHeatTimes4D.step_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonContactAtAllAdjointHeatTimes4D.resolver_lap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonContactAtAllAdjointHeatTimes4D.vector_pure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonContactAtAllAdjointHeatTimes4D.vector_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonContactAtAllAdjointHeatTimes4D.rise_dual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonContactAtAllAdjointHeatTimes4D.complete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonContactAtAllAdjointHeatTimes4D.pairing_expand' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonContactAtAllAdjointHeatTimes4D.reconstruct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonContactAtAllAdjointHeatTimes4D.cycle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonContactAtAllAdjointHeatTimes4D.plane_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonContactAtAllAdjointHeatTimes4D.principal_lap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonContactAtAllAdjointHeatTimes4D.unit_diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonContactAtAllAdjointHeatTimes4D.principal_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonContactAtAllAdjointHeatTimes4D.adjoint_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonContactAtAllAdjointHeatTimes4D.adjoint_decay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonContactAtAllAdjointHeatTimes4D.deep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonContactAtAllAdjointHeatTimes4D.adjoint_all' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonContactAtAllAdjointHeatTimes4D.heatTrace_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonContactAtAllAdjointHeatTimes4D.principal_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonContactAtAllAdjointHeatTimes4D.heatTrace_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonContactAtAllAdjointHeatTimes4D.terminal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonContactAtAllAdjointHeatTimes4D.trace_saving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonContactAtAllAdjointHeatTimes4D.principal_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonContactAtAllAdjointHeatTimes4D.signed_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonContactAtAllAdjointHeatTimes4D.summable_traceError' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,10 @@
+'Aperanton.AProjectedTestUnderTwoSourceDependentWilsonBlockings4D.blocked_test_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AProjectedTestUnderTwoSourceDependentWilsonBlockings4D.blocked_test_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AProjectedTestUnderTwoSourceDependentWilsonBlockings4D.blocked_test_centre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

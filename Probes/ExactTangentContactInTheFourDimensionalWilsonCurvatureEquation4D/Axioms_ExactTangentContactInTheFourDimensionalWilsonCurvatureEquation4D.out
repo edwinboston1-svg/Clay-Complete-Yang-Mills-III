@@ -1,0 +1,91 @@
+'Aperanton.ExactTangentContactInTheFourDimensionalWilsonCurvatureEquation4D.left_transport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactTangentContactInTheFourDimensionalWilsonCurvatureEquation4D.right_transport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactTangentContactInTheFourDimensionalWilsonCurvatureEquation4D.dual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactTangentContactInTheFourDimensionalWilsonCurvatureEquation4D.square_form' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactTangentContactInTheFourDimensionalWilsonCurvatureEquation4D.lap4_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactTangentContactInTheFourDimensionalWilsonCurvatureEquation4D.axis_part' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactTangentContactInTheFourDimensionalWilsonCurvatureEquation4D.axis_exterior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactTangentContactInTheFourDimensionalWilsonCurvatureEquation4D.axis_diag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactTangentContactInTheFourDimensionalWilsonCurvatureEquation4D.axis_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactTangentContactInTheFourDimensionalWilsonCurvatureEquation4D.axis_response' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactTangentContactInTheFourDimensionalWilsonCurvatureEquation4D.axis_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactTangentContactInTheFourDimensionalWilsonCurvatureEquation4D.contact_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactTangentContactInTheFourDimensionalWilsonCurvatureEquation4D.contact_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactTangentContactInTheFourDimensionalWilsonCurvatureEquation4D.exact_contact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactTangentContactInTheFourDimensionalWilsonCurvatureEquation4D.recoil_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactTangentContactInTheFourDimensionalWilsonCurvatureEquation4D.energy_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactTangentContactInTheFourDimensionalWilsonCurvatureEquation4D.energy_response' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactTangentContactInTheFourDimensionalWilsonCurvatureEquation4D.signed_response' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactTangentContactInTheFourDimensionalWilsonCurvatureEquation4D.face_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactTangentContactInTheFourDimensionalWilsonCurvatureEquation4D.faces_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactTangentContactInTheFourDimensionalWilsonCurvatureEquation4D.recoil_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactTangentContactInTheFourDimensionalWilsonCurvatureEquation4D.recoil_estimate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactTangentContactInTheFourDimensionalWilsonCurvatureEquation4D.curvature_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactTangentContactInTheFourDimensionalWilsonCurvatureEquation4D.left_over' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactTangentContactInTheFourDimensionalWilsonCurvatureEquation4D.keep_contact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactTangentContactInTheFourDimensionalWilsonCurvatureEquation4D.face_mass_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactTangentContactInTheFourDimensionalWilsonCurvatureEquation4D.keep_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactTangentContactInTheFourDimensionalWilsonCurvatureEquation4D.sum_faces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactTangentContactInTheFourDimensionalWilsonCurvatureEquation4D.action_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactTangentContactInTheFourDimensionalWilsonCurvatureEquation4D.slope_after_heat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,11 @@
+import Aperanton.MatrixProductsOnTheGraphOfAWilsonMomentumShift4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.MatrixProductsOnTheGraphOfAWilsonMomentumShift4D.band_mul
+#print axioms Aperanton.MatrixProductsOnTheGraphOfAWilsonMomentumShift4D.band_sub
+#print axioms Aperanton.MatrixProductsOnTheGraphOfAWilsonMomentumShift4D.band_smul
+#print axioms Aperanton.MatrixProductsOnTheGraphOfAWilsonMomentumShift4D.band_eq
+#print axioms Aperanton.MatrixProductsOnTheGraphOfAWilsonMomentumShift4D.band_norm
+#print axioms Aperanton.MatrixProductsOnTheGraphOfAWilsonMomentumShift4D.diagonal_band
+#print axioms Aperanton.MatrixProductsOnTheGraphOfAWilsonMomentumShift4D.symbol_action

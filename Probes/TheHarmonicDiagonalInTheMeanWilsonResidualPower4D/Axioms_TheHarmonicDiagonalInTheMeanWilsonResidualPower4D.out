@@ -1,0 +1,22 @@
+'Aperanton.TheHarmonicDiagonalInTheMeanWilsonResidualPower4D.fourth_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheHarmonicDiagonalInTheMeanWilsonResidualPower4D.twice_planes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheHarmonicDiagonalInTheMeanWilsonResidualPower4D.sliced_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheHarmonicDiagonalInTheMeanWilsonResidualPower4D.mass_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheHarmonicDiagonalInTheMeanWilsonResidualPower4D.diagonal_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheHarmonicDiagonalInTheMeanWilsonResidualPower4D.sharp_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheHarmonicDiagonalInTheMeanWilsonResidualPower4D.mean_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

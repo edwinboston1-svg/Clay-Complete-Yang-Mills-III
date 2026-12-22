@@ -1,0 +1,283 @@
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.Path' does not depend on any axioms
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.tick' depends on axioms: [propext, Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.coord' depends on axioms: [propext, Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.tick_inj' depends on axioms: [propext, Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.Early' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.densityTo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.densityTo_early' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.update_early' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.coord_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.Chain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.densityTo_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.evalAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.peel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.cut_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.at_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.Field' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.gauge_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.law_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.score_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.link_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.shift_link' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.align' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.transport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.jump' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.startMass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.trans_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.jump_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.align_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.transport_first' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.chain_rule' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.transport_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.transport_predict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.Carries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.advance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.terminal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.carry_to_end' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.on_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.readout' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.readout_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.align_last' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.align_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.block' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.block_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.block_early' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.block_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.block_avg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.block_terminal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.terminalScore' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.terminal_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.terminal_variance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.block_cross' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.block_centered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.Bond' does not depend on any axioms
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.replaceField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.alter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.Hidden' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.unchanged' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.changed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.outside_star' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.patch_keep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.left_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.middle_temporal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.middle_spatial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.right_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.slot' does not depend on any axioms
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.hits' does not depend on any axioms
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.localTest' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.test_hidden' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.base' does not depend on any axioms
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.slot_base' does not depend on any axioms
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.fiber_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.slot_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.times_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.three_terms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.pathWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.path_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.path_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.path_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.avg_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.avg_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.avg_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.avg_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.observe' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.observe_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.tests' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.observe_hidden' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.stepLoss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.step_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.one_bond' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.one_time' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.Plan' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.get_plan' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.plan_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.plan_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.plan_centered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.plan_cross' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.plan_bounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.strip_signal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedBoundarySignalsInAllFourWilsonDirections4D.hot_signal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

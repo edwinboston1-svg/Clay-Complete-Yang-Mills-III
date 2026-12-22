@@ -1,0 +1,15 @@
+'Aperanton.MixedWilsonSourcesAtEveryDepth4D.shift_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.MixedWilsonSourcesAtEveryDepth4D.shift_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.MixedWilsonSourcesAtEveryDepth4D.sourceAction_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedWilsonSourcesAtEveryDepth4D.sourceAction_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.MixedWilsonSourcesAtEveryDepth4D.shift_exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.MixedWilsonSourcesAtEveryDepth4D.logRead_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.MixedWilsonSourcesAtEveryDepth4D.first_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.MixedWilsonSourcesAtEveryDepth4D.first_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.MixedWilsonSourcesAtEveryDepth4D.second_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.MixedWilsonSourcesAtEveryDepth4D.third_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.MixedWilsonSourcesAtEveryDepth4D.fourth_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.MixedWilsonSourcesAtEveryDepth4D.uniform_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

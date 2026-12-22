@@ -1,0 +1,16 @@
+'Aperanton.OnePosteriorComparisonAcrossTheWholeWilsonRow4D.steps_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OnePosteriorComparisonAcrossTheWholeWilsonRow4D.floor_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OnePosteriorComparisonAcrossTheWholeWilsonRow4D.near_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OnePosteriorComparisonAcrossTheWholeWilsonRow4D.precision_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OnePosteriorComparisonAcrossTheWholeWilsonRow4D.uniform_first_prediction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

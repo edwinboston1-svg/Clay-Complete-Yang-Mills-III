@@ -1,0 +1,10 @@
+'Aperanton.UniformWeightedContractionOfTheActualCentredWilsonReadings4D.matrix_cost_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformWeightedContractionOfTheActualCentredWilsonReadings4D.coefficient_pair_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformWeightedContractionOfTheActualCentredWilsonReadings4D.uniform_background_contraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

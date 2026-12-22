@@ -1,0 +1,64 @@
+'Aperanton.CancellationOfThePrincipalWilsonTermAtOneSiteAgainstItsExterior4D.pin_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonTermAtOneSiteAgainstItsExterior4D.kernel_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonTermAtOneSiteAgainstItsExterior4D.transpose_axis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonTermAtOneSiteAgainstItsExterior4D.diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonTermAtOneSiteAgainstItsExterior4D.principal_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonTermAtOneSiteAgainstItsExterior4D.returns_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonTermAtOneSiteAgainstItsExterior4D.returns_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonTermAtOneSiteAgainstItsExterior4D.even_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonTermAtOneSiteAgainstItsExterior4D.overlap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonTermAtOneSiteAgainstItsExterior4D.pin_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonTermAtOneSiteAgainstItsExterior4D.boundary_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonTermAtOneSiteAgainstItsExterior4D.site_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonTermAtOneSiteAgainstItsExterior4D.sumLoss_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonTermAtOneSiteAgainstItsExterior4D.sumRead_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonTermAtOneSiteAgainstItsExterior4D.remnant_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonTermAtOneSiteAgainstItsExterior4D.interaction_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonTermAtOneSiteAgainstItsExterior4D.remnant_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonTermAtOneSiteAgainstItsExterior4D.remnant_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonTermAtOneSiteAgainstItsExterior4D.against_exterior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonTermAtOneSiteAgainstItsExterior4D.cancel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfThePrincipalWilsonTermAtOneSiteAgainstItsExterior4D.uniform_exterior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

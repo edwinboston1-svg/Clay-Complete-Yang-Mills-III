@@ -1,0 +1,8 @@
+import Aperanton.AllSecondHarmonicsOfTheAntiperiodicWilsonInstrument4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.AllSecondHarmonicsOfTheAntiperiodicWilsonInstrument4D.quadratic_channels
+#print axioms Aperanton.AllSecondHarmonicsOfTheAntiperiodicWilsonInstrument4D.shifts
+#print axioms Aperanton.AllSecondHarmonicsOfTheAntiperiodicWilsonInstrument4D.local_second
+#print axioms Aperanton.AllSecondHarmonicsOfTheAntiperiodicWilsonInstrument4D.pair_second

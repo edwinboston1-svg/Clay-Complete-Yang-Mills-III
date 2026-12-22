@@ -108,7 +108,9 @@
 153	imported by the main module	HeckeSatakeRankOne	
 154	imported by the main module	OffDiagMomentumControl4D	
 155	cited, not imported by the main module	LanglandsCentreDuality	
+156	cited, not imported by the main module	LanglandsCentreDualityRootDatum	name
 158	imported by the main module	HeckeEulerProduct	
+159	cited, not imported by the main module	AffineNodeWeightedEdgeForm	name
 160	imported by the main module	HeckeSigmaEigen	
 161	imported by the main module	OffDiagEuclideanForm4D	
 162	imported by the main module	StripExpMoment	
@@ -191,6 +193,9 @@
 245	imported by the main module	EndomorphismRankTwo	
 246	imported by the main module	CMModularIntegrality	
 247	cited, not imported by the main module	BirchKampyleMoments	
+248	cited, not imported by the main module	JacquetLanglandsEight	
+249	cited, not imported by the main module	SatakeGLn	name
+250	cited, not imported by the main module	BruhatTitsTreeHecke	name
 254	imported by the main module	KatagogeTwoIsogenyDescent	
 255	imported by the main module	KatagogeLindReichardtTunnell	
 256	imported by the main module	TrytaneManinSymbolsBSD	
@@ -207,6 +212,7 @@
 268	imported by the main module	BufferedDirichletCollar13	
 269	imported by the main module	MaassSelbergHankelCollar	
 270	imported by the main module	ConnectedSU2AdjointCollarWeld	
+271	cited, not imported by the main module	CentreFluxEaterFoils4D	
 272	imported by the main module	ReductionSqueeze	
 273	imported by the main module	CMPointReduction	
 274	imported by the main module	RatFuncDerivative	
@@ -214,6 +220,7 @@
 276	imported by the main module	CliffordOverlapIndex4D	
 277	imported by the main module	ThetaVacuumAndPredictiveGlueballs	
 278	imported by the main module	SchwingerCauchyAndComputedMask4D	
+279	cited, not imported by the main module	CentreFluxEaterRate4D	name
 280	cited, not imported by the main module	CrossoverContractReading4D	
 281	imported by the main module	ComplexValuationPlace	
 282	imported by the main module	FrobeniusDescentAndDeuringLaw	
@@ -265,7 +272,13 @@
 331	imported by the main module	ConjugateForm	
 332	imported by the main module	PeriodSpace	
 333	imported by the main module	TraceFormulaLevelOne	
+334	cited, not imported by the main module	DiskSeries	
+335	cited, not imported by the main module	ThetaMoments	
+336	cited, not imported by the main module	ThetaLattice	
+338	cited, not imported by the main module	EtaProductEight	
+339	cited, not imported by the main module	HurwitzOrder	
 340	imported by the main module	GroundedScheduleBundleEmpty4D	
+341	cited, not imported by the main module	HurwitzTransfer	name
 342	imported by the main module	WordVarianceCluster4D	
 343	imported by the main module	OffDiagBoostCurves4D	
 344	imported by the main module	MollifiedStrip	
@@ -495,6 +508,7 @@
 603	imported by the main module	FourierFreeBalabanFibreGapAndCert4D	
 606	cited, not imported by the main module	BanachTubeTwoLoopScheduleFormB4D	
 607	cited, not imported by the main module	MultiChannelEuclideanWardOPEAndCP104D	
+609	cited, not imported by the main module	L3KLineWickSunsetSplitAndPolymerBanachClosure4D	
 610	imported by the main module	WeibullJointMGFAndCrossoverLipschitz4D	
 611	cited, not imported by the main module	DyadicL2CurvedRGInvariantAndHafnian4D	
 613	imported by the main module	MultiChannelTraceAnomalyAndScaleExclusion4D	
@@ -564,6 +578,7 @@
 691	cited, not imported by the main module	ComplexCouplingStripTwoConstants4D	
 692	imported by the main module	SpanningCutSetLayer2ARotAFUrsellReduction4D	declaration FaithfulUVBoxCumulant4Hyp; declaration TestFreeOffDiagMidpointHyp
 693	imported by the main module	IdentityCoverSpecSO4AndReflDischarge4D	
+694	cited, not imported by the main module	ReverseMartingaleShellMGF4D	
 696	cited, not imported by the main module	ColdSublevelSuperExpSlopeAndFeynmanHellmann4D	
 697	imported by the main module	MidpointLocalShiftUnwrapping4D	
 698	imported by the main module	KovacsTomboulisCosetTwistIdentity4D	
@@ -575,6 +590,8 @@
 707	imported by the main module	IdentityCoverWardOPEAndCenteringDischarge4D	
 708	cited, not imported by the main module	ThickTubeSpreadJensenAndSectorContraction4D	root 708
 709	cited, not imported by the main module	ExactAxis0DefectFeynmanHellmannAndTwoLoopRung4D	
+710	cited, not imported by the main module	ColdWindowMacroscopicTailElimination4D	
+711	cited, not imported by the main module	SingleShellGoodEventSubGammaRiccati4D	
 712	imported by the main module	IdentityCoverBallCondOPETaylorAndWardAnomaly4D	
 713	imported by the main module	MovingOctaveAsymptoticFreedomAndTreeCumulant4D	
 714	imported by the main module	All20FamiliesLayer3ATransferMasterWeld4D	
@@ -587,6 +604,7 @@
 721	imported by the main module	FreeSeamStoppingDuhamelAndTiledLoopBoltzmannMGF4D	
 722	imported by the main module	Spin4kAndQuotientBridgeIIDuhamelCollar4D	
 723	cited, not imported by the main module	GramSliceFactorizationAndDonskerVaradhanRayleigh4D	
+724	cited, not imported by the main module	SpatialSliceDobrushinSubGaussianAndBarOneFortyFifth4D	
 725	imported by the main module	IdentityCoverCollarVacuumAndBallTaylorDischarge4D	
 726	imported by the main module	AxisSwapSymmetryGapAndKlineGradedKPDischarge4D	declaration unboundedCold_of_linear_slopes_above_coldPair_and_su2_logConcave
 727	imported by the main module	SmallFieldLaplaceCoulombAndIROctaveStability4D	
@@ -596,6 +614,7 @@
 733	cited, not imported by the main module	CovariantKatoDiamagneticAndGaugeInvFriedrichs4D	
 734	imported by the main module	HalfTorusExactClosureAndFullKScheduleMGF4D	
 736	imported by the main module	AdditiveSlackTraceRungAndChiSqMutual4D	
+737	cited, not imported by the main module	ColdCubeAllAxisCellCovAndTail4D	
 739	cited, not imported by the main module	SubLogTwoShortTimeAmplifierAndUnboundedColdIff4D	
 742	imported by the main module	RenyiHalfTimeFeynmanHellmannAndTruncationFreeSlope4D	
 744	imported by the main module	BallInteriorGaugeAndAnisotropicCubeSubGamma4D	
@@ -642,16 +661,19 @@
 803	imported by the main module	LevelsHalveAboveAColdCouplingAndOneSideWindow4D	
 804	imported by the main module	ColdTiltTransferBetweenTwoWeightPairs4D	
 805	imported by the main module	TiltRungLadderCrossoverAndWeakStep4D	
+806	cited, not imported by the main module	LevelsHalveFromZeroCouplingRefutedAndSecondLevel4D	
 808	imported by the main module	KleinSandwichAndSpectralSumDerivative4D	
 809	imported by the main module	MovingTimeDefectOneSidedRatesRung4D	
 810	imported by the main module	RungFromOneSidedRatesNoBudget4D	
 811	imported by the main module	OneSidedRatesWindowNoBudgetUnboundedCold4D	declaration unboundedCold_of_oneSidedRatesWindow_above_strong_window; root 811
 812	imported by the main module	OneSidedRatesLadderLogOfSideUnboundedCold4D	
+813	cited, not imported by the main module	AmosBoundsAllOrdersAndOneLinkRate4D	
 814	imported by the main module	OneSidedRatesAtColdPointsUnboundedCold4D	
 816	imported by the main module	ColdPointRatesFromColdAnchorUnboundedCold4D	
 817	imported by the main module	TiltSlopeFromFirstWeightAndHalfVariance4D	
 818	cited, not imported by the main module	ZeroFreeStripFourthPowerAndNonColdZeroAccumulation4D	root 818
 819	imported by the main module	TiltRungIsItsColdEndsBySoftLastBlocking4D	
+820	cited, not imported by the main module	ElectricLatticeChainFormEverySliceRates4D	
 822	imported by the main module	PeriodicBoxVortexSpreadAndCoPlaneStackStep4D	
 823	cited, not imported by the main module	SU2PinnedCharacterPositivityAndCasimirStiffness4D	root 823
 824	cited, not imported by the main module	WittenSteinCramerRaoAndBondMoveWobbleBridge4D	
@@ -665,6 +687,7 @@
 836	imported by the main module	SingleLinkLawIsHaarAndHerbstConstantFloor4D	
 837	imported by the main module	PeriodicExcessActionDoublingAndDegenerateHypChecks4D	
 838	imported by the main module	SU2FreeVarianceProxyAndTentL2BrascampLiebDipole4D	
+839	cited, not imported by the main module	AntipodalBasedPolyakovCombAndTwistedSheetAnnihilation4D	
 840	imported by the main module	FullMeasureAlgebraicCollarContinuumSO4RepairAndDegenerateCheck4D	
 841	imported by the main module	SingleBlockFibreCurvedMidpointAndUnconditionalTentDipoleMGF4D	
 842	imported by the main module	SingleBlockStepChartConditionalLawAndZeroSharpnessBed4D	
@@ -783,6 +806,7 @@
 960	imported by the main module	UVScoreboardSeamFastCoolAndTwoLoopRung4D	declaration fastCoolSchedule_tendsto_S5_holds_and_refutes_S4_and_S6
 961	imported by the main module	FinishLineFourStructuresFromStatementsAlongReadSchedules4D	root 961
 962	cited, not imported by the main module	TiltCurvatureCovarianceCancellationAndZeroTiltSlope4D	
+963	cited, not imported by the main module	All20SubtractedTowerWeibullAndLastColdMultiplierDischarge4D	name
 965	imported by the main module	TouchSplitBufferedChartEquipartitionAndBottleneckBumpMGF4D	
 966	imported by the main module	DyadicRadixFourStructuresPyramidWeldAndFixedEtaPocket4D	
 967	imported by the main module	FinishLineFromRungTermsOfThePyramid4D	
@@ -835,6 +859,7 @@
 1024	cited, not imported by the main module	CompactCeilingPinnedMismatchEquivUnboundedColdS24D	declaration CompactCeilingSoftTailPinnedMismatchHyp
 1025	cited, not imported by the main module	CoMovingFirstDifferenceTorqueVarianceAndCramerRao4D	name
 1026	cited, not imported by the main module	LadderTrajectoryFirstDifferenceVarianceAndPatchFluctuation4D	
+1027	cited, not imported by the main module	LadderCompositeTransportedMoveAndRungSumOfFirstDifferences4D	
 1030	cited, not imported by the main module	ColdReadSchedulePadRadiusAndPlaqPickupShield4D	
 1031	cited, not imported by the main module	CoarseTimeSlabLocalityAndBandGapHarmonicS24D	declaration HarmonicLadderLogRatesHyp
 1036	cited, not imported by the main module	SecondDifferenceCeilingAtAMinimumBoundsTheRise4D	
@@ -860,11 +885,13 @@
 1058	cited, not imported by the main module	SplitWeightConditionalAndDiscrepancyFromFibreMeanMatch4D	
 1059	cited, not imported by the main module	HessianOfTheIntegratedSliceUnderAnyGaugeInvariantFineWeight4D	
 1060	cited, not imported by the main module	ProfileFormOfTheIntegratedSliceAtEveryRungOfTheLadder4D	
+1061	cited, not imported by the main module	DialDerivativeOfTheHessianFormIsAThirdCumulantAtEveryRung4D	
 1062	cited, not imported by the main module	MassCoefficientOfTheHessianFormIsAtMostTheFarLayerSum4D	root 1062
 1063	cited, not imported by the main module	HessianKernelStrideGroupDecayInClosedForm4D	
 1064	cited, not imported by the main module	MeanSquareSweepCovarianceAndComparisonAlongAFamilyOfWeights4D	root 1064
 1065	cited, not imported by the main module	SymbolOfTheHessianFormOnPlaneWavesAndFourthMomentRemainder4D	declaration stiffTensor; root 1065
 1066	cited, not imported by the main module	LadderFibreHypothesesInMeanSquareAndHalfBoxAgainstFullBox4D	root 1066
+1067	cited, not imported by the main module	DialResponseOfTheHessianFormAtEveryDialAndOfTheStiffnessTensor4D	
 1068	cited, not imported by the main module	FourByFourSymbolOfTheHessianFormOnPlaneWaveLinkFieldsAndItsTransversality4D	
 1069	cited, not imported by the main module	SixteenMassesOfTheHessianFormAreAtMostTheirFarLayerSums4D	
 1070	cited, not imported by the main module	StapledKernelIsCovariantUnderTheAxisPermutations4D	root 1070
@@ -908,6 +935,8 @@
 1129	imported by the main module	OneStepCouplingFromTwoReadingsThatAreRegularChanges4D	root 1129
 1130	cited, not imported by the main module	SlopeFromOneAnchorAndTheOneLinkSensitivities4D	
 1131	cited, not imported by the main module	TwistedSliceGramAndTheTraceOfACentralShift4D	root 1131
+1133	cited, not imported by the main module	PositivityOfTheSectorMatrixFromTheGramRelationAndTheTranspose4D	
+1135	cited, not imported by the main module	FluxUnderTheDefectForEveryGroupOfCentralTwists4D	
 1139	imported by the main module	CorrelatorFormOfTheMatchingFinishLine4D	
 1141	imported by the main module	ExponentialMomentsOfNestedMeansFromIncrementBounds4D	root 1141
 1143	imported by the main module	LadderConditionalMeansAreNestedAndRungTermsHaveExponentialMoments4D	root 1143
@@ -975,6 +1004,7 @@
 1210	cited, not imported by the main module	HessianKernelEntriesOfTheOrderOfTheSharpnessAtEveryCleanCoarseField4D	root 1210
 1211	cited, not imported by the main module	ParametricJetsOfUnitaryWordsUnderOneParameterRightMoves4D	root 1211
 1213	cited, not imported by the main module	ColdReadSchedulesTendToInfinityUnderTheFirstTwoStatements4D	root 1213
+1215	cited, not imported by the main module	VelocitiesOfWordsAndCharacterSecondDerivativeAtAUnitStart4D	
 1216	imported by the main module	AnchorRefutesTheUnreachedThresholdOfTheSandwich4D	root 1216
 1219	imported by the main module	ThreeFormsOfTheAnchorAreRuledOut4D	root 1219
 1221	imported by the main module	FirstStatementExactForm4D	declaration uvColdTiltSandwich_iff_wholeTilt_and_upperEndpoint; name
@@ -989,6 +1019,7 @@
 1235	imported by the main module	FinishLineOnOneColdSequenceWithSummableTwoLoopSteps4D	declaration ColdSequenceWithSummableTwoLoopSteps; root 1235
 1238	imported by the main module	ColdScheduleFormsHoldTriviallyAtTheBaseSideZero4D	
 1239	imported by the main module	FourPointFloorFailsAlongTheFastCoolingSchedule4D	
+1241	cited, not imported by the main module	TwoLoopMatchOfTheTwoPointFunctionFromAProfile4D	
 1242	cited, not imported by the main module	WardIdentityOfTheLinkMeasureAlongAOneParameterSubgroup4D	root 1242
 1243	imported by the main module	FloorClauseOfTheStepLawFromPositivity4D	
 1245	cited, not imported by the main module	MeanMatrixOfTheLinkMeasureIsAMultipleOfTheUnit4D	root 1245
@@ -997,6 +1028,8 @@
 1248	imported by the main module	WilsonMeasureOfAProductOfTwoGaugeGroupsFactorises4D	root 1248
 1249	cited, not imported by the main module	MeetingOfTheGaugeCouplingsWithGravityOnTheLadder	root 1249
 1257	cited, not imported by the main module	CumulantLadderOfDialsAndTheFourPointCumulant4D	
+1258	cited, not imported by the main module	FourPointCumulantThroughALadderOfRungs4D	name
+1259	cited, not imported by the main module	Su2ToronEaterAdjointRigidityAndAntiperiodicGap4D	
 1260	imported by the main module	FinishLineOnEveryReducedFormAtOnceWithTheEntryBoxFromDecimation4D	declaration clayComplete4D_of_one_cold_twoLoop_schedule_and_reduced_forms; declaration clayStatements4D_of_one_cold_schedule_per_group; declaration groundedGap_of_one_cold_twoLoop_schedule_and_reduced_forms; declaration simple_entry_box_of_oneLink
 1261	cited, not imported by the main module	AnalyticHalfOfTheLawOfTheLogarithmOfTheOneLoopChargedPart4D	root 1261
 1262	cited, not imported by the main module	GaussianTelescopeOfTheBlockStepForTheOneLoopReading4D	root 1262
@@ -1326,6 +1359,386 @@
 1586	cited, not imported by the main module	WilsonAngularVariance4D	root 1586
 1587	cited, not imported by the main module	NormalizedSparseWilsonAnnulus4D	root 1587
 1588	cited, not imported by the main module	AllRadiiUnderTheRestrictedWilsonLaw4D	root 1588
+1589	cited, not imported by the main module	SourceThroughTwoWilsonBlocks4D	root 1589
+1590	cited, not imported by the main module	MicroscopicSourceOfTheSecondWilsonStiffness4D	root 1590
+1591	cited, not imported by the main module	SignedSourcesOfTwoWilsonBlocks4D	root 1591
+1592	cited, not imported by the main module	RetainedWilsonResponsesWithFixedLinks4D	root 1592
+1593	cited, not imported by the main module	AnnulusCubeSourceThroughTwoWilsonBlocks4D	root 1593
+1594	cited, not imported by the main module	CompleteTheoryFromTheSpanningCutSetStatementWithItsGreatestGap4D	root 1594
+1595	cited, not imported by the main module	FiniteSourceBoundsThroughTwoWilsonBlocks4D	root 1595
+1596	cited, not imported by the main module	ThreeResponsesOfOneWilsonCubeSource4D	root 1596
+1597	cited, not imported by the main module	TwoCentredStepsWithTheVariablePenaltyAndTheResponseToASource4D	root 1597
+1598	cited, not imported by the main module	AdjointTransportOfWilsonInsertionsAtEveryDepth4D	root 1598
+1599	cited, not imported by the main module	MixedWilsonSourcesAtEveryDepth4D	root 1599
+1600	cited, not imported by the main module	MicroscopicStiffnessAtArbitraryWilsonDepth4D	root 1600
+1601	cited, not imported by the main module	DyadicMomentsToExponentialTailsAndIntegrals4D	root 1601
+1602	cited, not imported by the main module	OneFixedSparseEventForAllAnnulusStrengths4D	root 1602
+1603	cited, not imported by the main module	NestedBallTowerForBoundedMeasurableWilsonInsertions4D	root 1603
+1604	cited, not imported by the main module	RestrictedAnnulusMomentFromFiniteWilsonOrders4D	root 1604
+1605	cited, not imported by the main module	RestrictedWilsonTowerAtEveryExterior4D	root 1605
+1606	cited, not imported by the main module	StatementOfTheTargetFromOneTorusSequencePerGroupWithItsGreatestGap4D	root 1606
+1607	cited, not imported by the main module	SpanningAnnulusEstimateFromFiniteRestrictedOrders4D	root 1607
+1608	cited, not imported by the main module	DyadicTransportAndDualityForRestrictedWilsonSources4D	root 1608
+1609	cited, not imported by the main module	FiniteMeasureResponseAndSharpWilsonSourceWindow4D	root 1609
+1610	cited, not imported by the main module	HardRestrictionsThroughTheWilsonBlockKernels4D	root 1610
+1611	cited, not imported by the main module	UniformJetBoundsOnTheWilsonBackgroundSteps4D	root 1611
+1612	cited, not imported by the main module	EveryRetainedConfigurationHasPositiveWilsonBallMass4D	root 1612
+1613	cited, not imported by the main module	TwoBlockedLogarithmsOfTheRestrictedWilsonAnnulus4D	root 1613
+1614	cited, not imported by the main module	SchurBoundAndWeightForBothOrdersOfTheCentredReading4D	root 1614
+1615	cited, not imported by the main module	RestrictedBallJensenForEveryWilsonMoment4D	root 1615
+1616	cited, not imported by the main module	RowAndColumnBoundsForTheCentredWilsonWalks4D	root 1616
+1617	cited, not imported by the main module	ProjectedMarkOnInnerWilsonBallMoments4D	root 1617
+1618	cited, not imported by the main module	AmplitudeSubstitutionAtEveryGaussianWilsonLevel4D	root 1618
+1619	cited, not imported by the main module	UniformBoundsForTheStapledAndCentredJetAverages4D	root 1619
+1620	cited, not imported by the main module	ResponsesAtEachSecondFieldOfTheHardRestrictedWilsonLaw4D	root 1620
+1621	cited, not imported by the main module	AllAnnulusRadiiFromOneInnerRestrictedWilsonProjection4D	root 1621
+1622	cited, not imported by the main module	QuantitativeAntiperiodicFloorAndTheFourthOrderDispersionDefect4D	root 1622
+1623	cited, not imported by the main module	OperatorBoundsFromTheUnnormalisedWilsonPlaneWaves4D	root 1623
+1624	cited, not imported by the main module	UniformOperatorBoundsOnAllWilsonAliasSums4D	root 1624
+1625	cited, not imported by the main module	AbsoluteJetBoundsForTheWilsonPathAndCentreWeights4D	root 1625
+1626	cited, not imported by the main module	SmoothingAndConservationOfIntegrableWilsonSources4D	root 1626
+1627	cited, not imported by the main module	FiniteDyadicTestsForAllIntermediateWilsonRadii4D	root 1627
+1628	cited, not imported by the main module	AllLevelsOfTheCentredWilsonFourierReading4D	root 1628
+1629	cited, not imported by the main module	FreeWilsonPropagatorsForEveryOddTripleAndEverySpin4D	root 1629
+1630	cited, not imported by the main module	RelabellingTheWilsonAliasIndicesPreservesTheWeightedNorm4D	root 1630
+1631	cited, not imported by the main module	FourierSymbolOfTheCentredWilsonCellFromItsExactRows4D	root 1631
+1632	cited, not imported by the main module	AllSignedMomentsOfTheWilsonAnnulusAsOneMicroscopicPairing4D	root 1632
+1633	cited, not imported by the main module	UniformRowAndColumnSumsOfTheCentredMapAndItsAdjoint4D	root 1633
+1634	cited, not imported by the main module	JointAnnulusMomentFromTheOriginMomentAtTheExteriorsOfTheGoodEvent4D	root 1634
+1635	cited, not imported by the main module	OneAndTwoDifferencesOnTheFreeVectorPropagator4D	root 1635
+1636	cited, not imported by the main module	QuadraticDoublingRemainderForWilsonPhaseProducts4D	root 1636
+1637	cited, not imported by the main module	AliasEnergyAndFirstDifferenceOfTheCentredCornerAverage4D	root 1637
+1638	cited, not imported by the main module	ResponseOfTheFiniteWilsonLawAgainstAnIntegrableDualTest4D	root 1638
+1639	cited, not imported by the main module	TheWilsonStencilBetweenTwoIndependentPhasesOverAnyCoefficientRing4D	root 1639
+1640	cited, not imported by the main module	AProjectedTestUnderTwoSourceDependentWilsonBlockings4D	root 1640
+1641	cited, not imported by the main module	IntegrableInsertionsAtEverySecondWilsonField4D	root 1641
+1642	cited, not imported by the main module	ActionOfTheCentredWilsonMatrixOnEverySingleAliasWave4D	root 1642
+1643	cited, not imported by the main module	AConjugationStableRingOfWilsonPhaseFunctionsWithQuadraticError4D	root 1643
+1644	cited, not imported by the main module	ALinearDeficitBudgetForBothWilsonCollarRegimes4D	root 1644
+1645	cited, not imported by the main module	TheProjectedAnnulusTestIsExteriorToEveryInteriorWilsonSlice4D	root 1645
+1646	cited, not imported by the main module	SignedErrorUnderEveryLaterStapledWilsonIntegration4D	root 1646
+1647	cited, not imported by the main module	TheCentredFourierMultiplierGainsTheParentDifference4D	root 1647
+1648	cited, not imported by the main module	UniformWeightedContractionOfTheActualCentredWilsonReadings4D	root 1648
+1649	cited, not imported by the main module	EveryLinkOverACoarseWilsonBallFitsItsDoubledFineBall4D	root 1649
+1650	cited, not imported by the main module	SecondFourthAndGrowingAnnulusMomentsAfterTwoWilsonIntegrations4D	root 1650
+1651	cited, not imported by the main module	ConditionalCovarianceAndEndpointProductOfTheBlockedWilsonResponse4D	root 1651
+1652	cited, not imported by the main module	SixteenSignedChildrenOfEachAntiperiodicWilsonFrequency4D	root 1652
+1653	cited, not imported by the main module	FirstAndSecondWilsonVerticesAsPhaseFunctionsOfSixVariables4D	root 1653
+1654	cited, not imported by the main module	FreeLinkComparisonForTheExactStapledWilsonNormalizer4D	root 1654
+1655	cited, not imported by the main module	AllSecondHarmonicsOfTheAntiperiodicWilsonInstrument4D	root 1655
+1656	cited, not imported by the main module	TheExteriorTestCostOfReplacingAWilsonSliceByItsReference4D	root 1656
+1657	cited, not imported by the main module	MatrixProductsOnTheGraphOfAWilsonMomentumShift4D	root 1657
+1658	cited, not imported by the main module	MomentumTranslationsCommuteWithTheWilsonAliasProjection4D	root 1658
+1659	cited, not imported by the main module	AFreeExponentialBudgetForEveryWilsonCellAndItsFourLinks4D	root 1659
+1660	cited, not imported by the main module	LinearBoundForTheWilsonIntertwiningSymbolBetweenTwoFreeInverses4D	root 1660
+1661	cited, not imported by the main module	OneWeightForTheCentredWilsonTowerAtAllDepths4D	root 1661
+1662	cited, not imported by the main module	BlockDiagonalActionOfTheCentredWilsonReadingInFrequencySpace4D	root 1662
+1663	cited, not imported by the main module	UniformExponentialMomentForTheActualStapledWilsonLink4D	root 1663
+1664	cited, not imported by the main module	ScalingAndDirectSumsOfTheActualWilsonPropagatorDefects4D	root 1664
+1665	cited, not imported by the main module	UniformFirstAndSecondDispersionEstimatesForTheWilsonVertices4D	root 1665
+1666	cited, not imported by the main module	TowerWithTheMatrixPenaltyIsTheScalarTowerOfTheConjugatedMaps4D	root 1666
+1667	cited, not imported by the main module	BadProbabilityOfTheSparseEventAtTheOriginForTheJointAnnulusMoment4D	root 1667
+1668	cited, not imported by the main module	DefectBoundsBetweenTheRadiiFromThoseOfTheScalarTower4D	root 1668
+1669	cited, not imported by the main module	ConvergenceOfTheCentredWilsonTowerAtSecondOrder4D	root 1669
+1670	cited, not imported by the main module	JointAnnulusMomentFromFiniteConditionalOrdersOnTheSparseEvent4D	root 1670
+1671	cited, not imported by the main module	PeriodicComparisonOfTheCentredWilsonFluctuationAtSecondOrder4D	root 1671
+1672	cited, not imported by the main module	JointAnnulusMomentFromConditionalOrdersUpToAnExplicitCutoff4D	root 1672
+1673	cited, not imported by the main module	AnnulusOrdersFromTheOrdersOfTheConditionalMeanAtEachRadius4D	root 1673
+1674	cited, not imported by the main module	NormalizedReplicaIdentityForTheWilsonMeasure4D	root 1674
+1675	cited, not imported by the main module	OneLoopCurvatureMatchingOfTheCentredWilsonStep4D	root 1675
+1676	cited, not imported by the main module	ReplicaSecondMomentAtDoublingAndTheTwoLoopWilsonIncrement4D	root 1676
+1677	cited, not imported by the main module	LocalAngularCancellationForWilsonInsertions4D	root 1677
+1678	cited, not imported by the main module	SignedWilsonLogMomentAndTheAngleOfReflectedLayers4D	root 1678
+1679	cited, not imported by the main module	AdaptiveColdTrajectoryAndTheWilsonResponseTelescope4D	root 1679
+1680	cited, not imported by the main module	LowerBoundForTheAdaptiveCouplingFromWilsonBoxesOnExplicitIntervals4D	root 1680
+1681	cited, not imported by the main module	VanishingPlaquetteThresholdOnTheFixedWilsonIntervals4D	root 1681
+1682	cited, not imported by the main module	InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D	root 1682
+1683	cited, not imported by the main module	AxialHaarCancellationInTheSignedWilsonComparison4D	root 1683
+1684	cited, not imported by the main module	TemporalConvolutionAndTheSignedCostOfMovingWilsonBonds4D	root 1684
+1685	cited, not imported by the main module	LinearDegreeControlOfTheSignedWilsonComparisonOnTheTwoLoopIntervals4D	root 1685
+1686	cited, not imported by the main module	SecondBlockingAndUniformRemaindersOfTheWilsonCurvature4D	root 1686
+1687	cited, not imported by the main module	PositiveVacuumAndSimpleTopOfTheWilsonGramSlice4D	root 1687
+1688	cited, not imported by the main module	LocalRigidityOfSurvivingWilsonTransferModes4D	root 1688
+1689	cited, not imported by the main module	OnePinnedSliceAndTheWilsonVacuumFraction4D	root 1689
+1690	cited, not imported by the main module	LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D	root 1690
+1691	cited, not imported by the main module	FreeAndPeriodicCylinderBoundsForTheRetainedWilsonTrace4D	root 1691
+1692	cited, not imported by the main module	UniformGaugeProjectionOfTheFullWilsonSlab4D	root 1692
+1693	cited, not imported by the main module	RestrictedWilsonShellEnergyAndTheRunningCoupling4D	root 1693
+1694	cited, not imported by the main module	ColdPinProbabilityAndTheMeanWilsonBoundaryWave4D	root 1694
+1695	cited, not imported by the main module	ConditionalHaarEstimateForStraightWilsonTransports4D	root 1695
+1696	cited, not imported by the main module	SeparatedWilsonInsertionsAcrossSelectedAnnuli4D	root 1696
+1697	cited, not imported by the main module	PrescribingStraightHolonomiesInTheWilsonComparison4D	root 1697
+1698	cited, not imported by the main module	FirstRetainedContributionToTheWilsonShellGains4D	root 1698
+1699	cited, not imported by the main module	StraightWilsonConstraintsAsAMixedPlaquetteSpinIntegral4D	root 1699
+1700	cited, not imported by the main module	WilsonShellEnergyFromOneSeparatedPair4D	root 1700
+1701	cited, not imported by the main module	ExcludingTheNearFlatTailOfTheWilsonComparison4D	root 1701
+1702	cited, not imported by the main module	OscillatingCorrectionsAndTheWilsonShellSum4D	root 1702
+1703	cited, not imported by the main module	ACommonEnergyWindowForTheTwoWilsonBoxes4D	root 1703
+1704	cited, not imported by the main module	RelativeMixingUnderInteriorChangesOfTheWilsonBlock4D	root 1704
+1705	cited, not imported by the main module	AntiConcentrationOfTheWilsonActionByDirectedLinkRotations4D	root 1705
+1706	cited, not imported by the main module	ShellRowOfTheSparseEventFromTheLossOfTheFullWilsonLaw4D	root 1706
+1707	cited, not imported by the main module	UnweightedEnergyCountsForTheTwoLoopWilsonComparison4D	root 1707
+1708	cited, not imported by the main module	ExteriorPredictionThroughTheRetainedWilsonField4D	root 1708
+1709	cited, not imported by the main module	TotalVariationUnderTranslationOfTheWilsonAction4D	root 1709
+1710	cited, not imported by the main module	ReflectionEstimateForMovingWilsonDirections4D	root 1710
+1711	cited, not imported by the main module	ConsecutiveHaarVolumeDiscrepanciesInTheWilsonComparison4D	root 1711
+1712	cited, not imported by the main module	ManyPrescribedRectangleHolonomiesAtEverySiteOfTheWilsonLaw4D	root 1712
+1713	cited, not imported by the main module	ExponentialMomentsOfTransportedWilsonCurrents4D	root 1713
+1714	cited, not imported by the main module	CovariantGradientGapOnTypicalSU2WilsonFields4D	root 1714
+1715	cited, not imported by the main module	PauliCurrentsAndTheConditionalWilsonCubeEnergy4D	root 1715
+1716	cited, not imported by the main module	ThermalModesOfTheWilsonComparisonFromTheNextSmallerBox4D	root 1716
+1717	cited, not imported by the main module	ConditionalExponentialSquareOfWilsonLinkForces4D	root 1717
+1718	cited, not imported by the main module	TheQuadraticForceTestForDissipationInAWilsonShell4D	root 1718
+1719	cited, not imported by the main module	SimultaneousRightTranslationsOfTheWilsonTransferLaw4D	root 1719
+1720	cited, not imported by the main module	ConditionalWilsonIdentitiesInTransportedPauliFrames4D	root 1720
+1721	cited, not imported by the main module	FourthPowerCostOfIndependentRotationsInTheWilsonLaw4D	root 1721
+1722	cited, not imported by the main module	TheConditionalDivergenceOfWilsonCurvatureInOneAxialFrame4D	root 1722
+1723	cited, not imported by the main module	TheSignedBianchiEstimateForConditionalWilsonCurvature4D	root 1723
+1724	cited, not imported by the main module	StraightTransportsBetweenTwoPrescribedWilsonSlices4D	root 1724
+1725	cited, not imported by the main module	TheLaplacianOfTheCenteredConditionalWilsonTwoPointFunction4D	root 1725
+1726	cited, not imported by the main module	DiscreteHarmonicAveragingOnFourDimensionalShells	root 1726
+1727	cited, not imported by the main module	ThermalWeightDetectedByAllStraightWilsonTransports4D	root 1727
+1728	cited, not imported by the main module	TwoSpatialAveragesForTheWilsonShellEnergy4D	root 1728
+1729	cited, not imported by the main module	ThermalTraceOfWilsonTransportsWithArbitraryExteriorData4D	root 1729
+1730	cited, not imported by the main module	ACommonWilsonModeForAllExteriorTransportTests4D	root 1730
+1731	cited, not imported by the main module	ExactContactOfTwoDiscreteHarmonicAverages4D	root 1731
+1732	cited, not imported by the main module	SimultaneousLocalRotationResponsesOfTheWilsonTransition4D	root 1732
+1733	cited, not imported by the main module	CubicResponseOfAnAxialPlaquetteAverageInTheWilsonLaw4D	root 1733
+1734	cited, not imported by the main module	UniformFourthMomentOfTransportedPauliCurrentsOnACut4D	root 1734
+1735	cited, not imported by the main module	HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D	root 1735
+1736	cited, not imported by the main module	TheFourthMomentOfASignedWilsonAverageFromAnOuterShell4D	root 1736
+1737	cited, not imported by the main module	GeometricLinkRotationsAndTheWilsonTransferEnergy4D	root 1737
+1738	cited, not imported by the main module	StraightLinesOfSignedWilsonPlaquettesInEveryPlane4D	root 1738
+1739	cited, not imported by the main module	CancellationOfTheContactInASignedWilsonPairWithAnEnergyInsertion4D	root 1739
+1740	cited, not imported by the main module	TheExteriorOfAFourDimensionalLinkBox	root 1740
+1741	cited, not imported by the main module	AnEntropyObstructionOnOneWilsonColumnInEveryHotBox4D	root 1741
+1742	cited, not imported by the main module	TheFourthMomentOfAWilsonShellAverageByLines4D	root 1742
+1743	cited, not imported by the main module	BoundedBoundarySignalsOnTheWilsonTransferStrip4D	root 1743
+1744	cited, not imported by the main module	UniformWilsonShellEnergyOnAPowerWindow4D	root 1744
+1745	cited, not imported by the main module	WickEstimateForTwoWilsonPlaquettesInAnAxialChart4D	root 1745
+1746	cited, not imported by the main module	InteriorGradientOfADiscreteHarmonicFunctionInFourDimensions	root 1746
+1747	cited, not imported by the main module	HarmonicProjectionOfFourDimensionalLatticeCurls	root 1747
+1748	cited, not imported by the main module	LocalConditionalProjectionsOfABoundedWilsonSignal4D	root 1748
+1749	cited, not imported by the main module	ACompactPrimitiveForALatticeCurlWithExplicitNormBound	root 1749
+1750	cited, not imported by the main module	AveragedBoundarySignalsInAllFourWilsonDirections4D	root 1750
+1751	cited, not imported by the main module	FiniteCurlTestsOnTheIntegerLattice4D	root 1751
+1752	cited, not imported by the main module	ExponentialWilsonStripsWithASlowBoundarySignal4D	root 1752
+1753	cited, not imported by the main module	TheSignedWilsonPairAndTheLatticeProjection4D	root 1753
+1754	cited, not imported by the main module	FullPlaquetteExponentAndSpanningAnnulusEstimateForEveryFaithfulCarrier4D	root 1754
+1755	cited, not imported by the main module	TwoWilsonConfigurationsWithACommonExterior4D	root 1755
+1756	cited, not imported by the main module	ReplicaExchangeAlongAnInteriorSequenceOfWilsonBonds4D	root 1756
+1757	cited, not imported by the main module	TheIntegerMarginInTheSparseWilsonAnnulusCap4D	root 1757
+1758	cited, not imported by the main module	RemovingInteriorCurlsFromTheConditionalWilsonPair4D	root 1758
+1759	cited, not imported by the main module	InteriorEvaluationOfALatticeHarmonicTwoForm4D	root 1759
+1760	cited, not imported by the main module	ShrinkingAnInteriorLatticeCurlWithoutLosingTheCentre4D	root 1760
+1761	cited, not imported by the main module	PersistenceUnderConditionalWilsonResamplingSchedules4D	root 1761
+1762	cited, not imported by the main module	FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D	root 1762
+1763	cited, not imported by the main module	LossOfBoundaryDependenceAlongAStapledSU2WilsonLine4D	root 1763
+1764	cited, not imported by the main module	MovingTheBoundaryOfTheLatticeHarmonicProjection4D	root 1764
+1765	cited, not imported by the main module	ConditionalWilsonResamplingAcrossTwoSeparatedSetsOfTimes4D	root 1765
+1766	cited, not imported by the main module	PlaquetteMomentsAndTheShellEnergyRunForEveryFaithfulCarrier4D	root 1766
+1767	cited, not imported by the main module	StraightSpatialBondAsAStapledWilsonLine4D	root 1767
+1768	cited, not imported by the main module	MarkedWilsonSecondMomentsBeyondTheFourthRootScale4D	root 1768
+1769	cited, not imported by the main module	IntegrationOfTheStapledWilsonLineBetweenRetainedTimes4D	root 1769
+1770	cited, not imported by the main module	AlternatingRetainedTimesOnAFullWilsonLine4D	root 1770
+1771	cited, not imported by the main module	AnOuterCoefficientOfTheLatticeProjection4D	root 1771
+1772	cited, not imported by the main module	ExteriorApproximationForTheWilsonResidualPower4D	root 1772
+1773	cited, not imported by the main module	DistantTestsOfAConditionallyResampledWilsonLine4D	root 1773
+1774	cited, not imported by the main module	ConditionalResamplingOfSeparatedColumnsOfTheWilsonStrip4D	root 1774
+1775	cited, not imported by the main module	ConstantPrefactorPlaquetteBoundForEveryCarrierAndItsConsumers4D	root 1775
+1776	cited, not imported by the main module	ExteriorPowerAndTheSecondMomentOfTheConditionalWilsonCube4D	root 1776
+1777	cited, not imported by the main module	LayerEnergyOfSpacedWilsonObservations4D	root 1777
+1778	cited, not imported by the main module	SquareSumPriceForRemovingInteriorCurlsAndTheHarmonicDiagonal4D	root 1778
+1779	cited, not imported by the main module	GaugeInvariantScoresAtSeparatedTimesOfTheWilsonStrip4D	root 1779
+1780	cited, not imported by the main module	AxialPropagationOfACubeCovarianceByWilsonReflection4D	root 1780
+1781	cited, not imported by the main module	AveragedSpatialSignalForFullWilsonColumnLayers4D	root 1781
+1782	cited, not imported by the main module	ConditionalWilsonResamplingOfArbitrarySpacetimeBonds4D	root 1782
+1783	cited, not imported by the main module	ComparingSquaredGramSumsOfLatticeForms	root 1783
+1784	cited, not imported by the main module	ConditionalIndependenceAcrossStaggeredWilsonSlices4D	root 1784
+1785	cited, not imported by the main module	OneInteriorWilsonAverageAtEveryResamplingScale4D	root 1785
+1786	cited, not imported by the main module	DyadicAveragesPreservingClosedAndCoclosedLatticeForms4D	root 1786
+1787	cited, not imported by the main module	MixedWilsonSweepsOnTheTwoLoopIntervals4D	root 1787
+1788	cited, not imported by the main module	CubeCovarianceAndTheGlobalLatticeProjection4D	root 1788
+1789	cited, not imported by the main module	TheLatticeHarmonicKernelInTheWilsonShellEnergy4D	root 1789
+1790	cited, not imported by the main module	AlternatingWilsonShellsAndTheEnergyLostInOneDoubling4D	root 1790
+1791	cited, not imported by the main module	TheWilsonShellEnergyAtTheSquareSumPrice4D	root 1791
+1792	cited, not imported by the main module	AClippedProductOfMarginalsForTwoWilsonUpdates4D	root 1792
+1793	cited, not imported by the main module	PropagationOfLocalReflectionsInWilsonAnnuli4D	root 1793
+1794	cited, not imported by the main module	DeficitOfTheWilsonLawOnInterlacedSlices4D	root 1794
+1795	cited, not imported by the main module	UniformApproximationOfTheWilsonShellEnergyByTheHarmonicKernel4D	root 1795
+1796	cited, not imported by the main module	FromDiffusiveWilsonRelaxationToTheEighthPowerWithoutLogLoss4D	root 1796
+1797	cited, not imported by the main module	ThePeriodicWilsonMassOfRowsWithLargeColumnEnergy4D	root 1797
+1798	cited, not imported by the main module	AWidthForTheRetainedWilsonCollarsAtExponentialRadii4D	root 1798
+1799	cited, not imported by the main module	OscillationOfTheTwoDyadicLatticeAverages4D	root 1799
+1800	cited, not imported by the main module	LowerBoundForASeparatedWilsonCubePairInEveryPowerAnnulus4D	root 1800
+1801	cited, not imported by the main module	TransferGapFromAnIntegratedDeficitOfTheCutDensity4D	root 1801
+1802	cited, not imported by the main module	OneIntegratedWilsonCutComparisonControlsTheRetainedTrace4D	root 1802
+1803	cited, not imported by the main module	TheCommonInteriorTermsOfTwoWilsonShellEnergies4D	root 1803
+1804	cited, not imported by the main module	RelativeWilsonMixingWithAnExceptionalPriceInTheRadius4D	root 1804
+1805	cited, not imported by the main module	ResolvingTheWilsonCutLawOneLinkOnEachSideAtATime4D	root 1805
+1806	cited, not imported by the main module	DoubleSmoothingOfTheSignedWilsonPair4D	root 1806
+1807	cited, not imported by the main module	ExteriorCurlControlAtTheSquareRootOfTheFaceCount4D	root 1807
+1808	cited, not imported by the main module	ConditionalWilsonInformationByAReplicaLogContrast4D	root 1808
+1809	cited, not imported by the main module	TheSourceWeightedInteriorRefreshOfTheWilsonResidual4D	root 1809
+1810	cited, not imported by the main module	TheConditionalTwoLinkWilsonContrastAsALocalCovariance4D	root 1810
+1811	cited, not imported by the main module	ShrinkingWilsonCollarsOnAStretchedExponentialInterval4D	root 1811
+1812	cited, not imported by the main module	TheCommonTermEstimateOnTheFortiethPowerWilsonWindow4D	root 1812
+1813	cited, not imported by the main module	TheProbabilityOfSeparatedLocalWilsonResponsesOnTwoLoopBands4D	root 1813
+1814	cited, not imported by the main module	AveragingPinnedWilsonTiltsAgainstTheOriginalInteriorLaw4D	root 1814
+1815	cited, not imported by the main module	TwoOverlappingWilsonBallsAndTheDisplacedCubeSource4D	root 1815
+1816	cited, not imported by the main module	ComparingEvaluationOfHarmonicTwoFormsAtDoubledRadii4D	root 1816
+1817	cited, not imported by the main module	TwoPinnedWilsonCutsInTheOriginalFourDimensionalHaarIntegral4D	root 1817
+1818	cited, not imported by the main module	RetainingWilsonCutInformationAfterDiscardingAnExceptionalSet4D	root 1818
+1819	cited, not imported by the main module	TheRegularRetainedWilsonLawOnEveryLateCutSlab4D	root 1819
+1820	cited, not imported by the main module	OneLocalPredictionOnTheRetainedWilsonLawAtEveryRadius4D	root 1820
+1821	cited, not imported by the main module	PropagationOfTheWilsonShellEnergyFromEveryPowerScale4D	root 1821
+1822	cited, not imported by the main module	SeparatingConditionalWilsonInformationFromRetainedFieldCovariance4D	root 1822
+1823	cited, not imported by the main module	LocalRelativeMixingForRawWilsonLinksAtFixedRetainedField4D	root 1823
+1824	cited, not imported by the main module	RelativeCovarianceTestsAndInformationOfSeparatedWilsonPins4D	root 1824
+1825	cited, not imported by the main module	TransportedWilsonPlaquettesOnAnEntireSlice4D	root 1825
+1826	cited, not imported by the main module	TheDistributionLawOfTheNearestSurvivingZerosAtAFirstFailure4D	root 1826
+1827	cited, not imported by the main module	InformationOfSeparatedPatchesAgainstTheOppositeWilsonCut4D	root 1827
+1828	cited, not imported by the main module	ReplicaDecouplingOfSeparatedPatchesUnderTheUnrestrictedWilsonLaw4D	root 1828
+1829	cited, not imported by the main module	TheTotalSizeOfACompactPrimitiveForALatticeCurl	root 1829
+1830	cited, not imported by the main module	TheDisplacedProjectionBoundFromTwoWilsonBalls4D	root 1830
+1831	cited, not imported by the main module	AbsoluteDifferenceOfOppositeWilsonCutsAndTheExactColdCriterion4D	root 1831
+1832	cited, not imported by the main module	CancellationOfTheSignedWilsonDensityUnderPartialObservation4D	root 1832
+1833	cited, not imported by the main module	LinearPrimitiveAndLogarithmicMassOfACentralCurlProjection4D	root 1833
+1834	cited, not imported by the main module	TheAxialFrameOnATransportedWilsonSlice4D	root 1834
+1835	cited, not imported by the main module	SeparatedPatchComparisonOnTheActualHalfAndFullWilsonBoxes4D	root 1835
+1836	cited, not imported by the main module	TheCubicWilsonEquationWithTheFourthMomentOfTheAverage4D	root 1836
+1837	cited, not imported by the main module	StabilityUnderSimultaneousInteriorAndExteriorWilsonReplacements4D	root 1837
+1838	cited, not imported by the main module	HigherMarkedWilsonOrdersBeyondTheFourthRootOfTheCoupling4D	root 1838
+1839	cited, not imported by the main module	CumulativeWilsonShellEnergyFromTwoRadialHeatDifferences4D	root 1839
+1840	cited, not imported by the main module	NormalizedPinLawsUnderGraftingOfIndependentWilsonFields4D	root 1840
+1841	cited, not imported by the main module	ThePositiveTimeCriterionAtTheActualWilsonComparison4D	root 1841
+1842	cited, not imported by the main module	DisplacedWilsonPairAtThePriceOfTwoPowers4D	root 1842
+1843	cited, not imported by the main module	BoundsOfTheCoefficientsOfTheSlopeAtEverySideAtSmallCouplingAndAtTheHotEnds4D	root 1843
+1844	cited, not imported by the main module	RadialProjectionOfLatticeFacesFromADualSite4D	root 1844
+1845	cited, not imported by the main module	AdditivityOfTheWilsonEffectiveActionAcrossSeparatedRegions4D	root 1845
+1846	cited, not imported by the main module	SummableDyadicErrorForCentralHarmonicEvaluations4D	root 1846
+1847	cited, not imported by the main module	SlicingTheHarmonicWilsonAverageInAllThreeSpatialDirections4D	root 1847
+1848	cited, not imported by the main module	TransportOnAnIntegerBoxWithControlledPlaquetteErrors4D	root 1848
+1849	cited, not imported by the main module	AbsorptionOfTheCubicWilsonErrorOnTheHarmonicAverage4D	root 1849
+1850	cited, not imported by the main module	RelativeExcisionOfTheSparseWilsonAnnulusAtAllInnerScales4D	root 1850
+1851	cited, not imported by the main module	LocalizingWilsonPatchDependenceToTheRetainedCollars4D	root 1851
+1852	cited, not imported by the main module	AWeightedCentralProjectionInTheConditionalWilsonCube4D	root 1852
+1853	cited, not imported by the main module	TheIntegratedWilsonHeatFromOneInitialCubeControlsAllDyadicRadii4D	root 1853
+1854	cited, not imported by the main module	SummedExcisionErrorForTheWilsonShellLosses4D	root 1854
+1855	cited, not imported by the main module	AUniformStrideForTheWilsonCovarianceAtTheFortiethRoot4D	root 1855
+1856	cited, not imported by the main module	TheSquaredHarmonicKernelAtSuccessiveWilsonRadii4D	root 1856
+1857	cited, not imported by the main module	OnePosteriorComparisonAcrossTheWholeWilsonRow4D	root 1857
+1858	cited, not imported by the main module	UniformBoundForTheSumOfWilsonShellLossesOnAPowerWindow4D	root 1858
+1859	cited, not imported by the main module	OppositeMotionsOnEverySpatialSliceOfTheWilsonCircle4D	root 1859
+1860	cited, not imported by the main module	TheUniformSumAlongTheSparseTwoLoopWilsonSchedule4D	root 1860
+1861	cited, not imported by the main module	TheLimitingHarmonicSeriesOfWilsonShellLosses4D	root 1861
+1862	cited, not imported by the main module	SimultaneousElectricCurrentBoundsOnThePeriodicWilsonLattice4D	root 1862
+1863	cited, not imported by the main module	AnnulusMomentsOfThePairedWilsonElectricFieldAtEveryRadius4D	root 1863
+1864	cited, not imported by the main module	TheHarmonicDiagonalInTheMeanWilsonResidualPower4D	root 1864
+1865	cited, not imported by the main module	AWeightedExteriorComparisonForTheCentralWilsonResidual4D	root 1865
+1866	cited, not imported by the main module	QuantitativeTuranMarginsForTheActualWilsonCharactersOfSU24D	root 1866
+1867	cited, not imported by the main module	FirstAndSecondCharacterResponseOfConditionalWilsonTransports4D	root 1867
+1868	cited, not imported by the main module	TheRightHalfPlaneForEveryDecimatedWilsonWeightOfSU24D	root 1868
+1869	cited, not imported by the main module	ComplexWilsonBoxesDominatedAfterOneCommonBulkDivision4D	root 1869
+1870	cited, not imported by the main module	CovariantGradientOfTheCoarseCurvatureFromThePlaquetteDeficitsAndTheBlockIntegralBounds4D	root 1870
+1871	cited, not imported by the main module	FirstWilsonCrossingsAndTheSignedTwoLoopTimeOfTheCollarBound4D	root 1871
+1872	cited, not imported by the main module	TheRelativePhaseBetweenTwoRetainedWilsonFieldsAtComplexCoupling4D	root 1872
+1873	cited, not imported by the main module	TheSignedWilsonResponseAndTheDerivativeOfItsRadialCorrection4D	root 1873
+1874	cited, not imported by the main module	ShiftingAllSixStapleLengthsOffZeroInTheSignedWilsonSlope4D	root 1874
+1875	cited, not imported by the main module	WilsonShellEnergyThroughTheSixteenthRootOfTheCoupling4D	root 1875
+1876	cited, not imported by the main module	MarkedWilsonMomentsFromTheThreeDimensionalSliceEstimate4D	root 1876
+1877	cited, not imported by the main module	OneStapleThresholdAcrossAllTheSignedWilsonCrossings4D	root 1877
+1878	cited, not imported by the main module	SimultaneousHarmonicControlOfWilsonShellsThroughTheTwentyFourthRoot4D	root 1878
+1879	cited, not imported by the main module	UniformWilsonLossesUpToTheTwentyFourthRoot4D	root 1879
+1880	cited, not imported by the main module	SplitOfTheDeterminantOfTheBlockHessianIntoTracesASumOverSetsOfSitesAndARemainder4D	root 1880
+1881	cited, not imported by the main module	AnOctahedralEnergyBoundForTheSixWilsonStaples4D	root 1881
+1882	cited, not imported by the main module	DriftFieldOfTheStepWitnessAtTheMatchedOneLoopCouplingOfSU2AlongTheDoublingSchedule4D	root 1882
+1883	cited, not imported by the main module	TheEarlyWilsonRiseAndTheCostOfBoundingTheShiftedSum4D	root 1883
+1884	cited, not imported by the main module	TheLocalPlaquetteCostOfACollapsingWilsonStar4D	root 1884
+1885	cited, not imported by the main module	TheDistinctPlaquettesAroundTheSixWilsonStaples4D	root 1885
+1886	cited, not imported by the main module	TheWilsonActionAroundALinkWithSmallStapleRadius4D	root 1886
+1887	cited, not imported by the main module	TheFullWilsonDeficitInABoxByFourChessboardEstimates4D	root 1887
+1888	cited, not imported by the main module	DecayOfTheKernelOfTheDeterminantSplitForABandedCoercivePair4D	root 1888
+1889	cited, not imported by the main module	SignedCovarianceOnShortIntervalsAtTheCorrectedWilsonCrossings4D	root 1889
+1890	cited, not imported by the main module	TheProbabilityOfSmallStaplesAndTheirSignedWilsonCost4D	root 1890
+1891	cited, not imported by the main module	TheExponentialCostOfTheOppositeWilsonPoleAtEveryRadius4D	root 1891
+1892	cited, not imported by the main module	PositivePowersOfTheSquaredSpreadInTheEffectiveWilsonInteraction4D	root 1892
+1893	cited, not imported by the main module	HighPowersOfTheStapleSpreadInTheSignedWilsonComparison4D	root 1893
+1894	cited, not imported by the main module	RangeAndUpperBoundOfTheBlockHessianAtEveryBackgroundAndItsDeterminantSplit4D	root 1894
+1895	cited, not imported by the main module	TheFullPeriodicWilsonRatioWithAPolynomialChangeOfInteraction4D	root 1895
+1896	cited, not imported by the main module	CubicRemainderOfTheDeterminantOfTheBlockHessianAlongACurveOfBackgrounds4D	root 1896
+1897	cited, not imported by the main module	UniformAngularSeparationOfWilsonPlaquettesWithFreeLinks4D	root 1897
+1898	cited, not imported by the main module	SquareArraysOfSeparatedWilsonHolonomiesForEveryNonzeroOffset4D	root 1898
+1899	cited, not imported by the main module	AClassDistanceLowerBoundForTheWilsonCovariantDirichletForm4D	root 1899
+1900	cited, not imported by the main module	UniformCubicDegreeForTheSignedResponseAtAllWilsonCrossings4D	root 1900
+1901	cited, not imported by the main module	FactorizationOfTheDeterminantOfTheBlockHessianIntoTheFineAndTheRetainedDeterminants4D	root 1901
+1902	cited, not imported by the main module	TheConditionalWilsonLawInOneDirectionOnATransverseQuadraticForm4D	root 1902
+1903	cited, not imported by the main module	FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D	root 1903
+1904	cited, not imported by the main module	TheTransverseWilsonCurrentAndItsVanishingAwayFromContact4D	root 1904
+1905	cited, not imported by the main module	CancellationOfTheTransverseCurrentInTheUnnormalizedWilsonSlope4D	root 1905
+1906	cited, not imported by the main module	FirstEntryOfTheBlockTowerIntoTheExitWindowFromADriftKnownToAnEighthOfTheSlope4D	root 1906
+1907	cited, not imported by the main module	HeatKernelDecayAndTransienceOfTheTransverseWilsonWalk4D	root 1907
+1908	cited, not imported by the main module	CancellationOfTheDiagonalAndDampingOfTheSignedWilsonMoments4D	root 1908
+1909	cited, not imported by the main module	DisjunctiveColdWeldWithTheDriftOfTheStepAskedToAnEighthOfTheSlope4D	root 1909
+1910	cited, not imported by the main module	TheLeadingContactOfTheWilsonCurrentWithAUniformPowerSaving4D	root 1910
+1911	cited, not imported by the main module	WilsonCurrentTestedAgainstTheSpinThroughExteriorLinearMaps4D	root 1911
+1912	cited, not imported by the main module	SecondGreenSumAndSpreadOfTheCenteredWilsonCurrent4D	root 1912
+1913	cited, not imported by the main module	ReconstructingTheWilsonSpinFromItsRadialSourceAtTwoLoopCouplings4D	root 1913
+1914	cited, not imported by the main module	SecondOrderCoefficientOfTheDeterminantOfTheBlockHessianAlongACurveOfBackgrounds4D	root 1914
+1915	cited, not imported by the main module	TheCovariantCurlEquationForTheActualWilsonPlaquette4D	root 1915
+1916	cited, not imported by the main module	ExactTangentContactInTheFourDimensionalWilsonCurvatureEquation4D	root 1916
+1917	cited, not imported by the main module	AnUnnormalizedSumOverCovariantHeatTimesForTheWilsonSlope4D	root 1917
+1918	cited, not imported by the main module	FirstEntryOfTheBlockTowerIntoTheExitWindowFromTheFallOfTheCouplingInOneStep4D	root 1918
+1919	cited, not imported by the main module	TheExactWilsonResponseAtEveryCovariantHeatTime4D	root 1919
+1920	cited, not imported by the main module	AnAllTimeBoundForTheTangentTraceOfTheWilsonCurvature4D	root 1920
+1921	cited, not imported by the main module	SignedAreaOnTheExceptionalIntervalsOfTheWilsonCrossings4D	root 1921
+1922	cited, not imported by the main module	TheFirstTransportCorrectionDampsTheUnnormalizedWilsonSlope4D	root 1922
+1923	cited, not imported by the main module	TwoNoncommutingPlaquettesUnderTheWilsonLawOfSU24D	root 1923
+1924	cited, not imported by the main module	TheAdjointDirichletFormOnTheFourDimensionalWilsonTorus4D	root 1924
+1925	cited, not imported by the main module	CancellationOfThePrincipalWilsonContactAtAllAdjointHeatTimes4D	root 1925
+1926	cited, not imported by the main module	TheAdjointCurlEquationOfTheWilsonLawWithAQuadraticSource4D	root 1926
+1927	cited, not imported by the main module	TheWilsonResponseOfTheAdjointMagneticFieldThroughEveryHeatStep4D	root 1927
+1928	cited, not imported by the main module	TheUnnormalizedWilsonSlopeAfterCancellationOfTheFullPrincipalTrace4D	root 1928
+1929	cited, not imported by the main module	NonpositiveMagneticCorrelationsAlongEveryWilsonLine4D	root 1929
+1930	cited, not imported by the main module	DecayOfTheMagneticGreenEnergyByReflectionAlongWilsonLines4D	root 1930
+1931	cited, not imported by the main module	TheSpeedForcedByTheCappedAreaOfTheWilsonCrossings4D	root 1931
+1932	cited, not imported by the main module	AreaDecayOfMagneticAveragesOnDyadicWilsonSquares4D	root 1932
+1933	cited, not imported by the main module	LogSquaredControlOfTheInteractingMagneticGreenSum4D	root 1933
+1934	cited, not imported by the main module	SecondMomentsAndTheDivergenceTermInTheWilsonMagneticSource4D	root 1934
+1935	cited, not imported by the main module	PointBoundsForTheAdjointWilsonGreenSumWithOneDerivative4D	root 1935
+1936	cited, not imported by the main module	EquipartitionOfTheWilsonActionByVariationOfTheAdjointGreenSum4D	root 1936
+1937	cited, not imported by the main module	OrthogonalityOfTransportedWilsonForcesAndTheReflectedMagneticSlice4D	root 1937
+1938	cited, not imported by the main module	VolumeDecayOfTheMagneticFieldAveragedOnFourDimensionalWilsonBoxes4D	root 1938
+1939	cited, not imported by the main module	AUniformBoundForTheMagneticGreenSumOfTheInteractingWilsonField4D	root 1939
+1940	cited, not imported by the main module	TheMagneticResponseAtOnePlaquetteWithAnExteriorWilsonTest4D	root 1940
+1941	cited, not imported by the main module	SignedHeatIntegralsAndTheDriftOfTheFirstWilsonCrossings4D	root 1941
+1942	cited, not imported by the main module	CancellationOfThePrincipalWilsonTermAtOneSiteAgainstItsExterior4D	root 1942
+1943	cited, not imported by the main module	TheFourLocalInteractionTermsOfTheWilsonCubeAgainstItsExterior4D	root 1943
+1944	cited, not imported by the main module	TheConditionalWilsonCubeAndTheNonlinearResponseOnEveryOuterAnnulus4D	root 1944
+1945	cited, not imported by the main module	AdjointHeatDecayWithEveryExteriorWeightOnTheWilsonTorus4D	root 1945
+1946	cited, not imported by the main module	PointwiseControlOfTheTerminalWilsonTermAtEveryExteriorConfiguration4D	root 1946
+1947	cited, not imported by the main module	TransportOfTheMidpointMagneticRemainderThroughTheWilsonSwap4D	root 1947
+1948	cited, not imported by the main module	TheAdjointSpinTraceAndTheWilsonForceAtEveryHeatTime4D	root 1948
+1949	cited, not imported by the main module	UniformWilsonBoundsForOneGreenVariationAndTheEntireSpinTrace4D	root 1949
+1950	cited, not imported by the main module	SecondOrderCoefficientOfTheLogDeterminantOfASymmetricFamilyAndTheSignsOfItsThreeTraces4D	root 1950
+1951	cited, not imported by the main module	OptimalTrialDurationsAndTheSignedSeamSumOnWilsonCrossings4D	root 1951
+1952	cited, not imported by the main module	CancellationBetweenTheTwoWilsonTransportDerivativesAtEveryHeatStep4D	root 1952
+1953	cited, not imported by the main module	TheFullWilsonTransportResponseAtLogarithmicCostInTheHeatTime4D	root 1953
+1954	cited, not imported by the main module	ResistancesOfTheFinePlaquettesInTheStapledBlockStepAndTheTraceOfItsSchurForm4D	root 1954
+1955	cited, not imported by the main module	TheActualDampingSurplusInTheSignedWilsonCrossingCharges4D	root 1955
+1956	cited, not imported by the main module	CosineOfThePlaquetteAnglesInTheDeterminantOfTheStapledBlockStep4D	root 1956
+1957	cited, not imported by the main module	FirstEntryOfTheBlockTowerIntoTheExitWindowWithTheFirstStepsFallingByMoreThanTheSlope4D	root 1957
+1958	cited, not imported by the main module	WeightedIntegralOfTheCurvatureOfTheStapledTiltAndTheStepFromTheSlopeAtTiltZero4D	root 1958
+1959	cited, not imported by the main module	FallOfTheReadingUnderADoublingAtOneCouplingGivesColdBoxesAtUnboundedCouplings4D	root 1959
+1960	cited, not imported by the main module	AnchorOfTheTargetFromAFallOfTheReadingAtOneCouplingAndTheConverseOfTheFall4D	root 1960
+1961	cited, not imported by the main module	OrdersOfTheShellSignalFromItsSecondOrdersAndATransportOfTheOrderBetweenTwoRadii4D	root 1961
+1962	cited, not imported by the main module	FallOfTheTiltAtEqualCouplingsOnColdBoxesAndTheMatchingAlongTheTwoLoopOrbit4D	root 1962
+1963	cited, not imported by the main module	OrdersOfTheShellSignalFromTheRowAndATransportInTheUnitsOfTheRow4D	root 1963
+1964	cited, not imported by the main module	FirstRungsOfTheColdOrbitAreColdCouplingsAndTheFirstRungOfSU2OnTheSideTwo4D	root 1964
+1965	cited, not imported by the main module	TransportInTheUnitsOfTheRowFromTheOrdersAtOneRadiusAndAFloor4D	root 1965
+1966	cited, not imported by the main module	FirstRungOfSU2FromTheNormalisedTraceOfTheSliceAtTheTimeTwo4D	root 1966
+1967	cited, not imported by the main module	TrialVectorBoundOfTheExcitedTraceOfTheGramSliceAtTheTimeTwo4D	root 1967
+1968	cited, not imported by the main module	TopLevelTimesTraceBoundOfTheDeflatedGramSliceAtTheTimeTwo4D	root 1968
 -	cited, not imported by the main module	AffineNodeDeterminant	
 -	cited, not imported by the main module	AffineNodeEdgeForm	
 -	imported by the main module	BlockedWitnessTransport	

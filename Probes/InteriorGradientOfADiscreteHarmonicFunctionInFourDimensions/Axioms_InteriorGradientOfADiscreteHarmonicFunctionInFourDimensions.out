@@ -1,0 +1,34 @@
+'Aperanton.InteriorGradientOfADiscreteHarmonicFunctionInFourDimensions.cutoff_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteriorGradientOfADiscreteHarmonicFunctionInFourDimensions.coord_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteriorGradientOfADiscreteHarmonicFunctionInFourDimensions.cutoff_inner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteriorGradientOfADiscreteHarmonicFunctionInFourDimensions.positive_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteriorGradientOfADiscreteHarmonicFunctionInFourDimensions.cutoff_lap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteriorGradientOfADiscreteHarmonicFunctionInFourDimensions.lap_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteriorGradientOfADiscreteHarmonicFunctionInFourDimensions.lap_diff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteriorGradientOfADiscreteHarmonicFunctionInFourDimensions.local_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteriorGradientOfADiscreteHarmonicFunctionInFourDimensions.value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteriorGradientOfADiscreteHarmonicFunctionInFourDimensions.gradient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteriorGradientOfADiscreteHarmonicFunctionInFourDimensions.pointwise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,78 @@
+'Aperanton.SpatialSliceDobrushinSubGaussianAndBarOneFortyFifth4D.hoeffding_cumulant_le_sq_div_eight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpatialSliceDobrushinSubGaussianAndBarOneFortyFifth4D.hoeffding_interval_density_mgf_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpatialSliceDobrushinSubGaussianAndBarOneFortyFifth4D.sliceHaar3D_additive_link_subgaussian_mgf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpatialSliceDobrushinSubGaussianAndBarOneFortyFifth4D.schur_dobrushin_influence_l2_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpatialSliceDobrushinSubGaussianAndBarOneFortyFifth4D.martingale_dobrushin_slice_subgaussian_mgf_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpatialSliceDobrushinSubGaussianAndBarOneFortyFifth4D.herbst_dobrushin_slice_subgaussian_mgf_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpatialSliceDobrushinSubGaussianAndBarOneFortyFifth4D.backShiftSite3D' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.SpatialSliceDobrushinSubGaussianAndBarOneFortyFifth4D.linkIncidentPlaquettes3D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpatialSliceDobrushinSubGaussianAndBarOneFortyFifth4D.linkIncidentPlaquettes3D_card_and_holonomy_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpatialSliceDobrushinSubGaussianAndBarOneFortyFifth4D.spatSlice3D_card_fourPlaq_oscillation_and_young_kl_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpatialSliceDobrushinSubGaussianAndBarOneFortyFifth4D.bar45_budget_131_div_6300_and_widening_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpatialSliceDobrushinSubGaussianAndBarOneFortyFifth4D.direct_bar45_to_sixteen_cold80_of_base700_and_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpatialSliceDobrushinSubGaussianAndBarOneFortyFifth4D.SingleStepRatioBar45Contract' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpatialSliceDobrushinSubGaussianAndBarOneFortyFifth4D.iterRatioCoupling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpatialSliceDobrushinSubGaussianAndBarOneFortyFifth4D.iterRatioCoupling_prefix_defect_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpatialSliceDobrushinSubGaussianAndBarOneFortyFifth4D.iterRatioCoupling_halts_in_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpatialSliceDobrushinSubGaussianAndBarOneFortyFifth4D.ratio_bar45_descent_to_sixteen_cold80' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpatialSliceDobrushinSubGaussianAndBarOneFortyFifth4D.unboundedCold_of_exp_ratio_bar45_contract' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpatialSliceDobrushinSubGaussianAndBarOneFortyFifth4D.unboundedCold_of_invSq_ratio_bar45_contract' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpatialSliceDobrushinSubGaussianAndBarOneFortyFifth4D.SingleStep13AryBar45Contract' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpatialSliceDobrushinSubGaussianAndBarOneFortyFifth4D.SingleStep13AryBar45Contract.toRatioContract' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpatialSliceDobrushinSubGaussianAndBarOneFortyFifth4D.unboundedCold_of_13ary_bar45_and_stage2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpatialSliceDobrushinSubGaussianAndBarOneFortyFifth4D.groundedYangMills4D_of_ratio_bar45_and_layer2A' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpatialSliceDobrushinSubGaussianAndBarOneFortyFifth4D.su2_su3_slice_subgaussian_and_bar45_descent_checks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpatialSliceDobrushinSubGaussianAndBarOneFortyFifth4D.bar45FoilDefect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpatialSliceDobrushinSubGaussianAndBarOneFortyFifth4D.bar45_margin_sharpness_and_dobrushin_divergence_countermodel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

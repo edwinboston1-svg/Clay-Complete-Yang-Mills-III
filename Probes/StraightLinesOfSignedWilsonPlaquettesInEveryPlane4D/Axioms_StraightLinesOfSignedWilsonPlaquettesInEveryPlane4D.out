@@ -1,0 +1,60 @@
+'Aperanton.StraightLinesOfSignedWilsonPlaquettesInEveryPlane4D.walk_add' depends on axioms: [propext, Quot.sound]
+'Aperanton.StraightLinesOfSignedWilsonPlaquettesInEveryPlane4D.transport_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightLinesOfSignedWilsonPlaquettesInEveryPlane4D.section_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightLinesOfSignedWilsonPlaquettesInEveryPlane4D.walk_perm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightLinesOfSignedWilsonPlaquettesInEveryPlane4D.transport_perm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightLinesOfSignedWilsonPlaquettesInEveryPlane4D.plane_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightLinesOfSignedWilsonPlaquettesInEveryPlane4D.reading_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightLinesOfSignedWilsonPlaquettesInEveryPlane4D.section_perm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightLinesOfSignedWilsonPlaquettesInEveryPlane4D.transport_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightLinesOfSignedWilsonPlaquettesInEveryPlane4D.section_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightLinesOfSignedWilsonPlaquettesInEveryPlane4D.spatial_axis' depends on axioms: [propext, Quot.sound]
+'Aperanton.StraightLinesOfSignedWilsonPlaquettesInEveryPlane4D.positions_inj' depends on axioms: [propext, Quot.sound]
+'Aperanton.StraightLinesOfSignedWilsonPlaquettesInEveryPlane4D.spatial_length' depends on axioms: [propext, Quot.sound]
+'Aperanton.StraightLinesOfSignedWilsonPlaquettesInEveryPlane4D.site_cut' depends on axioms: [propext, Quot.sound]
+'Aperanton.StraightLinesOfSignedWilsonPlaquettesInEveryPlane4D.transport_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightLinesOfSignedWilsonPlaquettesInEveryPlane4D.sum_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightLinesOfSignedWilsonPlaquettesInEveryPlane4D.cut_estimate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightLinesOfSignedWilsonPlaquettesInEveryPlane4D.cube_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightLinesOfSignedWilsonPlaquettesInEveryPlane4D.section_fourth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightLinesOfSignedWilsonPlaquettesInEveryPlane4D.axial_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightLinesOfSignedWilsonPlaquettesInEveryPlane4D.along_line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightLinesOfSignedWilsonPlaquettesInEveryPlane4D.axial_pointwise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightLinesOfSignedWilsonPlaquettesInEveryPlane4D.axial_fourth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

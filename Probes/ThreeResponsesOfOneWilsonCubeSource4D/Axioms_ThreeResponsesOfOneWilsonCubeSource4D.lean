@@ -1,0 +1,7 @@
+import Aperanton.ThreeResponsesOfOneWilsonCubeSource4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.ThreeResponsesOfOneWilsonCubeSource4D.full_cube_log
+#print axioms Aperanton.ThreeResponsesOfOneWilsonCubeSource4D.signed_cube_log
+#print axioms Aperanton.ThreeResponsesOfOneWilsonCubeSource4D.three_responses

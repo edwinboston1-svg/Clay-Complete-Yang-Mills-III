@@ -1,0 +1,7 @@
+import Aperanton.TheProjectedAnnulusTestIsExteriorToEveryInteriorWilsonSlice4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.TheProjectedAnnulusTestIsExteriorToEveryInteriorWilsonSlice4D.test_patch
+#print axioms Aperanton.TheProjectedAnnulusTestIsExteriorToEveryInteriorWilsonSlice4D.test_pull
+#print axioms Aperanton.TheProjectedAnnulusTestIsExteriorToEveryInteriorWilsonSlice4D.projected_test_tower

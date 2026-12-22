@@ -1,0 +1,91 @@
+'Aperanton.TheMagneticResponseAtOnePlaquetteWithAnExteriorWilsonTest4D.pin_val' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheMagneticResponseAtOnePlaquetteWithAnExteriorWilsonTest4D.pin_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheMagneticResponseAtOnePlaquetteWithAnExteriorWilsonTest4D.pin_pure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheMagneticResponseAtOnePlaquetteWithAnExteriorWilsonTest4D.pin_field' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheMagneticResponseAtOnePlaquetteWithAnExteriorWilsonTest4D.seed_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheMagneticResponseAtOnePlaquetteWithAnExteriorWilsonTest4D.seed_pure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheMagneticResponseAtOnePlaquetteWithAnExteriorWilsonTest4D.vary_evolve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheMagneticResponseAtOnePlaquetteWithAnExteriorWilsonTest4D.field_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheMagneticResponseAtOnePlaquetteWithAnExteriorWilsonTest4D.field_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheMagneticResponseAtOnePlaquetteWithAnExteriorWilsonTest4D.field_varies' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheMagneticResponseAtOnePlaquetteWithAnExteriorWilsonTest4D.cotest_pure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheMagneticResponseAtOnePlaquetteWithAnExteriorWilsonTest4D.cotest_varies' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheMagneticResponseAtOnePlaquetteWithAnExteriorWilsonTest4D.test_probe' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheMagneticResponseAtOnePlaquetteWithAnExteriorWilsonTest4D.test_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheMagneticResponseAtOnePlaquetteWithAnExteriorWilsonTest4D.split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheMagneticResponseAtOnePlaquetteWithAnExteriorWilsonTest4D.direction_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheMagneticResponseAtOnePlaquetteWithAnExteriorWilsonTest4D.trace_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheMagneticResponseAtOnePlaquetteWithAnExteriorWilsonTest4D.step_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheMagneticResponseAtOnePlaquetteWithAnExteriorWilsonTest4D.light_cone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheMagneticResponseAtOnePlaquetteWithAnExteriorWilsonTest4D.field_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheMagneticResponseAtOnePlaquetteWithAnExteriorWilsonTest4D.probe_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheMagneticResponseAtOnePlaquetteWithAnExteriorWilsonTest4D.multiply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheMagneticResponseAtOnePlaquetteWithAnExteriorWilsonTest4D.single_ward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheMagneticResponseAtOnePlaquetteWithAnExteriorWilsonTest4D.exterior_ward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheMagneticResponseAtOnePlaquetteWithAnExteriorWilsonTest4D.reverse_field' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheMagneticResponseAtOnePlaquetteWithAnExteriorWilsonTest4D.invert' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheMagneticResponseAtOnePlaquetteWithAnExteriorWilsonTest4D.point_equation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheMagneticResponseAtOnePlaquetteWithAnExteriorWilsonTest4D.reading_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheMagneticResponseAtOnePlaquetteWithAnExteriorWilsonTest4D.reading_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheMagneticResponseAtOnePlaquetteWithAnExteriorWilsonTest4D.exterior_loss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

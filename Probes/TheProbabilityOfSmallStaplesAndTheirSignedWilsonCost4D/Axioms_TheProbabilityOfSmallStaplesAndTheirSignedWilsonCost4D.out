@@ -1,0 +1,85 @@
+'Aperanton.TheProbabilityOfSmallStaplesAndTheirSignedWilsonCost4D.lengthAt_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheProbabilityOfSmallStaplesAndTheirSignedWilsonCost4D.lengthAt_merge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheProbabilityOfSmallStaplesAndTheirSignedWilsonCost4D.reconstruct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheProbabilityOfSmallStaplesAndTheirSignedWilsonCost4D.core_inside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheProbabilityOfSmallStaplesAndTheirSignedWilsonCost4D.pays' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheProbabilityOfSmallStaplesAndTheirSignedWilsonCost4D.small_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheProbabilityOfSmallStaplesAndTheirSignedWilsonCost4D.major_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheProbabilityOfSmallStaplesAndTheirSignedWilsonCost4D.major_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheProbabilityOfSmallStaplesAndTheirSignedWilsonCost4D.one_below' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheProbabilityOfSmallStaplesAndTheirSignedWilsonCost4D.prob_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheProbabilityOfSmallStaplesAndTheirSignedWilsonCost4D.box_as_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheProbabilityOfSmallStaplesAndTheirSignedWilsonCost4D.localized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheProbabilityOfSmallStaplesAndTheirSignedWilsonCost4D.uniform_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheProbabilityOfSmallStaplesAndTheirSignedWilsonCost4D.dip_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheProbabilityOfSmallStaplesAndTheirSignedWilsonCost4D.profile_delta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheProbabilityOfSmallStaplesAndTheirSignedWilsonCost4D.dip_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheProbabilityOfSmallStaplesAndTheirSignedWilsonCost4D.signed_delta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheProbabilityOfSmallStaplesAndTheirSignedWilsonCost4D.speed_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheProbabilityOfSmallStaplesAndTheirSignedWilsonCost4D.margin_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheProbabilityOfSmallStaplesAndTheirSignedWilsonCost4D.sum_allowance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheProbabilityOfSmallStaplesAndTheirSignedWilsonCost4D.volume_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheProbabilityOfSmallStaplesAndTheirSignedWilsonCost4D.budget_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheProbabilityOfSmallStaplesAndTheirSignedWilsonCost4D.sizes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheProbabilityOfSmallStaplesAndTheirSignedWilsonCost4D.two_costs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheProbabilityOfSmallStaplesAndTheirSignedWilsonCost4D.probabilities' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheProbabilityOfSmallStaplesAndTheirSignedWilsonCost4D.shift_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheProbabilityOfSmallStaplesAndTheirSignedWilsonCost4D.slope_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheProbabilityOfSmallStaplesAndTheirSignedWilsonCost4D.uniform_two_loop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,8 @@
+'Aperanton.DeterminantSplitCurve.sum_range_two_mercator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DeterminantSplitCurve.curvedQuadHessMat_curve_logDet_sub_two_traces_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DeterminantSplitCurve.curvedQuadHessMat_curve_logDet_sub_two_traces_isLittleO' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

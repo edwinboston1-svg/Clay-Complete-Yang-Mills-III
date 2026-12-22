@@ -1,0 +1,8 @@
+import Aperanton.FourPointCumulantThroughALadderOfRungs4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.FourPointCumulantThroughALadderOfRungs4D.ladderMean_sub
+#print axioms Aperanton.FourPointCumulantThroughALadderOfRungs4D.ymExpect4D_eq_ladderMean_pinnedBlock
+#print axioms Aperanton.FourPointCumulantThroughALadderOfRungs4D.cum4Of_fine_sub_cum4Of_pinnedBlock
+#print axioms Aperanton.FourPointCumulantThroughALadderOfRungs4D.connSiteCumulant4_eq_cum4Of

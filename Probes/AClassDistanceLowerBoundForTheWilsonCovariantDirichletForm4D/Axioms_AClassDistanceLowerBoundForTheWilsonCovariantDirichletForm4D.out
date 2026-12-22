@@ -1,0 +1,129 @@
+'Aperanton.AClassDistanceLowerBoundForTheWilsonCovariantDirichletForm4D.char_quat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AClassDistanceLowerBoundForTheWilsonCovariantDirichletForm4D.entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AClassDistanceLowerBoundForTheWilsonCovariantDirichletForm4D.quat_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AClassDistanceLowerBoundForTheWilsonCovariantDirichletForm4D.quat_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AClassDistanceLowerBoundForTheWilsonCovariantDirichletForm4D.quat_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AClassDistanceLowerBoundForTheWilsonCovariantDirichletForm4D.quat_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AClassDistanceLowerBoundForTheWilsonCovariantDirichletForm4D.quat_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AClassDistanceLowerBoundForTheWilsonCovariantDirichletForm4D.re_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AClassDistanceLowerBoundForTheWilsonCovariantDirichletForm4D.norm_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AClassDistanceLowerBoundForTheWilsonCovariantDirichletForm4D.projected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AClassDistanceLowerBoundForTheWilsonCovariantDirichletForm4D.width_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AClassDistanceLowerBoundForTheWilsonCovariantDirichletForm4D.class_distance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AClassDistanceLowerBoundForTheWilsonCovariantDirichletForm4D.intertwining' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AClassDistanceLowerBoundForTheWilsonCovariantDirichletForm4D.length_u' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AClassDistanceLowerBoundForTheWilsonCovariantDirichletForm4D.length_grad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AClassDistanceLowerBoundForTheWilsonCovariantDirichletForm4D.path_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AClassDistanceLowerBoundForTheWilsonCovariantDirichletForm4D.hol_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AClassDistanceLowerBoundForTheWilsonCovariantDirichletForm4D.hol_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AClassDistanceLowerBoundForTheWilsonCovariantDirichletForm4D.hol_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AClassDistanceLowerBoundForTheWilsonCovariantDirichletForm4D.loop_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AClassDistanceLowerBoundForTheWilsonCovariantDirichletForm4D.four_squares' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AClassDistanceLowerBoundForTheWilsonCovariantDirichletForm4D.pointwise_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AClassDistanceLowerBoundForTheWilsonCovariantDirichletForm4D.mass_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AClassDistanceLowerBoundForTheWilsonCovariantDirichletForm4D.energy_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AClassDistanceLowerBoundForTheWilsonCovariantDirichletForm4D.transverse_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AClassDistanceLowerBoundForTheWilsonCovariantDirichletForm4D.transverse_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AClassDistanceLowerBoundForTheWilsonCovariantDirichletForm4D.along_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AClassDistanceLowerBoundForTheWilsonCovariantDirichletForm4D.local_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AClassDistanceLowerBoundForTheWilsonCovariantDirichletForm4D.weighted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AClassDistanceLowerBoundForTheWilsonCovariantDirichletForm4D.inc_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AClassDistanceLowerBoundForTheWilsonCovariantDirichletForm4D.two_moves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AClassDistanceLowerBoundForTheWilsonCovariantDirichletForm4D.move_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AClassDistanceLowerBoundForTheWilsonCovariantDirichletForm4D.one_cell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AClassDistanceLowerBoundForTheWilsonCovariantDirichletForm4D.cost_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AClassDistanceLowerBoundForTheWilsonCovariantDirichletForm4D.coercive_transverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AClassDistanceLowerBoundForTheWilsonCovariantDirichletForm4D.coercive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AClassDistanceLowerBoundForTheWilsonCovariantDirichletForm4D.lower_speed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AClassDistanceLowerBoundForTheWilsonCovariantDirichletForm4D.cost_band' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AClassDistanceLowerBoundForTheWilsonCovariantDirichletForm4D.simultaneous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AClassDistanceLowerBoundForTheWilsonCovariantDirichletForm4D.unit_not_zero' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.AClassDistanceLowerBoundForTheWilsonCovariantDirichletForm4D.unit_axis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AClassDistanceLowerBoundForTheWilsonCovariantDirichletForm4D.off_transverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AClassDistanceLowerBoundForTheWilsonCovariantDirichletForm4D.all_replacements' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

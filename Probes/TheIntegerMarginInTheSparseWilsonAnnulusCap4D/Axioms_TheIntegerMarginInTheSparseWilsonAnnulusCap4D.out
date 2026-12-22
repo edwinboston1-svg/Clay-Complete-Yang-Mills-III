@@ -1,0 +1,22 @@
+'Aperanton.TheIntegerMarginInTheSparseWilsonAnnulusCap4D.entropy_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheIntegerMarginInTheSparseWilsonAnnulusCap4D.strict_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheIntegerMarginInTheSparseWilsonAnnulusCap4D.margin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheIntegerMarginInTheSparseWilsonAnnulusCap4D.logarithmic_room' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheIntegerMarginInTheSparseWilsonAnnulusCap4D.volume_room' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheIntegerMarginInTheSparseWilsonAnnulusCap4D.exponential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheIntegerMarginInTheSparseWilsonAnnulusCap4D.all_radii' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

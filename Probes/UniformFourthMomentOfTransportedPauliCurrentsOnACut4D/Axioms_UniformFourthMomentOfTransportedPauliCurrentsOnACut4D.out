@@ -1,0 +1,40 @@
+'Aperanton.UniformFourthMomentOfTransportedPauliCurrentsOnACut4D.pauli_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformFourthMomentOfTransportedPauliCurrentsOnACut4D.common_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformFourthMomentOfTransportedPauliCurrentsOnACut4D.sum_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformFourthMomentOfTransportedPauliCurrentsOnACut4D.common_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformFourthMomentOfTransportedPauliCurrentsOnACut4D.common_fourth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformFourthMomentOfTransportedPauliCurrentsOnACut4D.spread_off' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformFourthMomentOfTransportedPauliCurrentsOnACut4D.sum_spread' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformFourthMomentOfTransportedPauliCurrentsOnACut4D.cut_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformFourthMomentOfTransportedPauliCurrentsOnACut4D.spread_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformFourthMomentOfTransportedPauliCurrentsOnACut4D.spread_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformFourthMomentOfTransportedPauliCurrentsOnACut4D.cutConstant_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformFourthMomentOfTransportedPauliCurrentsOnACut4D.unit_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformFourthMomentOfTransportedPauliCurrentsOnACut4D.cut_fourth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,48 @@
+'Aperanton.MixedWilsonSweepsOnTheTwoLoopIntervals4D.round_width' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedWilsonSweepsOnTheTwoLoopIntervals4D.spacing_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedWilsonSweepsOnTheTwoLoopIntervals4D.length_identity' depends on axioms: [propext]
+'Aperanton.MixedWilsonSweepsOnTheTwoLoopIntervals4D.side_summable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedWilsonSweepsOnTheTwoLoopIntervals4D.remainder_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedWilsonSweepsOnTheTwoLoopIntervals4D.layer_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedWilsonSweepsOnTheTwoLoopIntervals4D.Move' depends on axioms: [propext, Quot.sound]
+'Aperanton.MixedWilsonSweepsOnTheTwoLoopIntervals4D.Legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.MixedWilsonSweepsOnTheTwoLoopIntervals4D.width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.MixedWilsonSweepsOnTheTwoLoopIntervals4D.update' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.MixedWilsonSweepsOnTheTwoLoopIntervals4D.run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.MixedWilsonSweepsOnTheTwoLoopIntervals4D.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.MixedWilsonSweepsOnTheTwoLoopIntervals4D.Affordable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedWilsonSweepsOnTheTwoLoopIntervals4D.sequence_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedWilsonSweepsOnTheTwoLoopIntervals4D.run_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedWilsonSweepsOnTheTwoLoopIntervals4D.licensed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.MixedWilsonSweepsOnTheTwoLoopIntervals4D.Persistent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedWilsonSweepsOnTheTwoLoopIntervals4D.Obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedWilsonSweepsOnTheTwoLoopIntervals4D.hot_sweeps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedWilsonSweepsOnTheTwoLoopIntervals4D.wall1_of_sweep_exclusion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MixedWilsonSweepsOnTheTwoLoopIntervals4D.obstruction_if_failure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

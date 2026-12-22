@@ -1,0 +1,28 @@
+'Aperanton.OscillationOfTheTwoDyadicLatticeAverages4D.steps_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OscillationOfTheTwoDyadicLatticeAverages4D.one_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OscillationOfTheTwoDyadicLatticeAverages4D.variation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OscillationOfTheTwoDyadicLatticeAverages4D.displaced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OscillationOfTheTwoDyadicLatticeAverages4D.primal_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OscillationOfTheTwoDyadicLatticeAverages4D.dual_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OscillationOfTheTwoDyadicLatticeAverages4D.subface_distance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OscillationOfTheTwoDyadicLatticeAverages4D.subface_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OscillationOfTheTwoDyadicLatticeAverages4D.local_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

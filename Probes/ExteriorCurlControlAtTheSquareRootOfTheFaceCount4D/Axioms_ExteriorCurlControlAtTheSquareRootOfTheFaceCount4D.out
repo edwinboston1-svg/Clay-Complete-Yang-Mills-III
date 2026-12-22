@@ -1,0 +1,37 @@
+'Aperanton.ExteriorCurlControlAtTheSquareRootOfTheFaceCount4D.erase_outside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorCurlControlAtTheSquareRootOfTheFaceCount4D.new_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorCurlControlAtTheSquareRootOfTheFaceCount4D.power_diff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorCurlControlAtTheSquareRootOfTheFaceCount4D.retain_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorCurlControlAtTheSquareRootOfTheFaceCount4D.model_nonpos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorCurlControlAtTheSquareRootOfTheFaceCount4D.retain_model' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorCurlControlAtTheSquareRootOfTheFaceCount4D.fourth_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorCurlControlAtTheSquareRootOfTheFaceCount4D.average_fourth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorCurlControlAtTheSquareRootOfTheFaceCount4D.cost_fourth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorCurlControlAtTheSquareRootOfTheFaceCount4D.edge_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorCurlControlAtTheSquareRootOfTheFaceCount4D.absorb_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorCurlControlAtTheSquareRootOfTheFaceCount4D.weighted_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

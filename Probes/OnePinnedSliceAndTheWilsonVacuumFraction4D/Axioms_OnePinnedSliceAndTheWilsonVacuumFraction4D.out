@@ -1,0 +1,157 @@
+'Aperanton.OnePinnedSliceAndTheWilsonVacuumFraction4D.energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OnePinnedSliceAndTheWilsonVacuumFraction4D.evolve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OnePinnedSliceAndTheWilsonVacuumFraction4D.capture' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OnePinnedSliceAndTheWilsonVacuumFraction4D.pinned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OnePinnedSliceAndTheWilsonVacuumFraction4D.energy_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OnePinnedSliceAndTheWilsonVacuumFraction4D.energy_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OnePinnedSliceAndTheWilsonVacuumFraction4D.evolve_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OnePinnedSliceAndTheWilsonVacuumFraction4D.join_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OnePinnedSliceAndTheWilsonVacuumFraction4D.rows_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OnePinnedSliceAndTheWilsonVacuumFraction4D.rows_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OnePinnedSliceAndTheWilsonVacuumFraction4D.symmetry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OnePinnedSliceAndTheWilsonVacuumFraction4D.evolve_twice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OnePinnedSliceAndTheWilsonVacuumFraction4D.energy_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OnePinnedSliceAndTheWilsonVacuumFraction4D.energy_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OnePinnedSliceAndTheWilsonVacuumFraction4D.capture_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OnePinnedSliceAndTheWilsonVacuumFraction4D.pinned_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OnePinnedSliceAndTheWilsonVacuumFraction4D.pinned_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OnePinnedSliceAndTheWilsonVacuumFraction4D.evolve_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OnePinnedSliceAndTheWilsonVacuumFraction4D.capture_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OnePinnedSliceAndTheWilsonVacuumFraction4D.orbit_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OnePinnedSliceAndTheWilsonVacuumFraction4D.capture_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OnePinnedSliceAndTheWilsonVacuumFraction4D.power_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OnePinnedSliceAndTheWilsonVacuumFraction4D.power_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OnePinnedSliceAndTheWilsonVacuumFraction4D.capture_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OnePinnedSliceAndTheWilsonVacuumFraction4D.wilsonPin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OnePinnedSliceAndTheWilsonVacuumFraction4D.wilson_purity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OnePinnedSliceAndTheWilsonVacuumFraction4D.wilson_capture' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OnePinnedSliceAndTheWilsonVacuumFraction4D.wilson_pin_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OnePinnedSliceAndTheWilsonVacuumFraction4D.wilson_pin_exists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OnePinnedSliceAndTheWilsonVacuumFraction4D.defect_of_capture' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OnePinnedSliceAndTheWilsonVacuumFraction4D.defect_of_pin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OnePinnedSliceAndTheWilsonVacuumFraction4D.boundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OnePinnedSliceAndTheWilsonVacuumFraction4D.interfaceCost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OnePinnedSliceAndTheWilsonVacuumFraction4D.boundary_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OnePinnedSliceAndTheWilsonVacuumFraction4D.boundary_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OnePinnedSliceAndTheWilsonVacuumFraction4D.layer_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OnePinnedSliceAndTheWilsonVacuumFraction4D.slab_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OnePinnedSliceAndTheWilsonVacuumFraction4D.freeScore' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OnePinnedSliceAndTheWilsonVacuumFraction4D.freeScore_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OnePinnedSliceAndTheWilsonVacuumFraction4D.pin_to_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OnePinnedSliceAndTheWilsonVacuumFraction4D.free_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OnePinnedSliceAndTheWilsonVacuumFraction4D.freeDepth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OnePinnedSliceAndTheWilsonVacuumFraction4D.fixed_depth_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OnePinnedSliceAndTheWilsonVacuumFraction4D.wilson_pin_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OnePinnedSliceAndTheWilsonVacuumFraction4D.fixed_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OnePinnedSliceAndTheWilsonVacuumFraction4D.low_of_purity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OnePinnedSliceAndTheWilsonVacuumFraction4D.low_of_pin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OnePinnedSliceAndTheWilsonVacuumFraction4D.eventual_low_of_pins' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OnePinnedSliceAndTheWilsonVacuumFraction4D.fixed_of_pins' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OnePinnedSliceAndTheWilsonVacuumFraction4D.amplified_interval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OnePinnedSliceAndTheWilsonVacuumFraction4D.low_iff_pins' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OnePinnedSliceAndTheWilsonVacuumFraction4D.wall1_of_pins' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OnePinnedSliceAndTheWilsonVacuumFraction4D.low_iff_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OnePinnedSliceAndTheWilsonVacuumFraction4D.wall1_of_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

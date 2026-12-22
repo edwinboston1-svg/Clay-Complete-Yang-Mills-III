@@ -1,0 +1,100 @@
+'Aperanton.CumulativeWilsonShellEnergyFromTwoRadialHeatDifferences4D.diff_cts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CumulativeWilsonShellEnergyFromTwoRadialHeatDifferences4D.drive_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CumulativeWilsonShellEnergyFromTwoRadialHeatDifferences4D.twice_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CumulativeWilsonShellEnergyFromTwoRadialHeatDifferences4D.sum_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CumulativeWilsonShellEnergyFromTwoRadialHeatDifferences4D.mean_cts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CumulativeWilsonShellEnergyFromTwoRadialHeatDifferences4D.pair_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CumulativeWilsonShellEnergyFromTwoRadialHeatDifferences4D.test_cts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CumulativeWilsonShellEnergyFromTwoRadialHeatDifferences4D.test_next' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CumulativeWilsonShellEnergyFromTwoRadialHeatDifferences4D.test_at_source' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CumulativeWilsonShellEnergyFromTwoRadialHeatDifferences4D.test_equation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CumulativeWilsonShellEnergyFromTwoRadialHeatDifferences4D.test_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CumulativeWilsonShellEnergyFromTwoRadialHeatDifferences4D.differences' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CumulativeWilsonShellEnergyFromTwoRadialHeatDifferences4D.young_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CumulativeWilsonShellEnergyFromTwoRadialHeatDifferences4D.mixed_outer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CumulativeWilsonShellEnergyFromTwoRadialHeatDifferences4D.near_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CumulativeWilsonShellEnergyFromTwoRadialHeatDifferences4D.near_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CumulativeWilsonShellEnergyFromTwoRadialHeatDifferences4D.near_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CumulativeWilsonShellEnergyFromTwoRadialHeatDifferences4D.collect_cts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CumulativeWilsonShellEnergyFromTwoRadialHeatDifferences4D.gram_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CumulativeWilsonShellEnergyFromTwoRadialHeatDifferences4D.bill_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CumulativeWilsonShellEnergyFromTwoRadialHeatDifferences4D.view_cts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CumulativeWilsonShellEnergyFromTwoRadialHeatDifferences4D.view_at_source' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CumulativeWilsonShellEnergyFromTwoRadialHeatDifferences4D.view_outer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CumulativeWilsonShellEnergyFromTwoRadialHeatDifferences4D.cross_view' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CumulativeWilsonShellEnergyFromTwoRadialHeatDifferences4D.active_cts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CumulativeWilsonShellEnergyFromTwoRadialHeatDifferences4D.passive_cts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CumulativeWilsonShellEnergyFromTwoRadialHeatDifferences4D.active_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CumulativeWilsonShellEnergyFromTwoRadialHeatDifferences4D.passive_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CumulativeWilsonShellEnergyFromTwoRadialHeatDifferences4D.residue_cts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CumulativeWilsonShellEnergyFromTwoRadialHeatDifferences4D.exact_bill' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CumulativeWilsonShellEnergyFromTwoRadialHeatDifferences4D.exact_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CumulativeWilsonShellEnergyFromTwoRadialHeatDifferences4D.cumulative_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CumulativeWilsonShellEnergyFromTwoRadialHeatDifferences4D.cumulative_dyadic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

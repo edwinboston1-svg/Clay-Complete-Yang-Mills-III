@@ -1,0 +1,43 @@
+'Aperanton.AUniformBoundForTheMagneticGreenSumOfTheInteractingWilsonField4D.half_field' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AUniformBoundForTheMagneticGreenSumOfTheInteractingWilsonField4D.half_decrease' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AUniformBoundForTheMagneticGreenSumOfTheInteractingWilsonField4D.half_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AUniformBoundForTheMagneticGreenSumOfTheInteractingWilsonField4D.sample_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AUniformBoundForTheMagneticGreenSumOfTheInteractingWilsonField4D.geometric_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AUniformBoundForTheMagneticGreenSumOfTheInteractingWilsonField4D.sample_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AUniformBoundForTheMagneticGreenSumOfTheInteractingWilsonField4D.all_shifts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AUniformBoundForTheMagneticGreenSumOfTheInteractingWilsonField4D.last_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AUniformBoundForTheMagneticGreenSumOfTheInteractingWilsonField4D.magnetic_duality' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AUniformBoundForTheMagneticGreenSumOfTheInteractingWilsonField4D.uniform_green' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AUniformBoundForTheMagneticGreenSumOfTheInteractingWilsonField4D.uniform_heat_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AUniformBoundForTheMagneticGreenSumOfTheInteractingWilsonField4D.uniform_six_planes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AUniformBoundForTheMagneticGreenSumOfTheInteractingWilsonField4D.time_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AUniformBoundForTheMagneticGreenSumOfTheInteractingWilsonField4D.integrated_residual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

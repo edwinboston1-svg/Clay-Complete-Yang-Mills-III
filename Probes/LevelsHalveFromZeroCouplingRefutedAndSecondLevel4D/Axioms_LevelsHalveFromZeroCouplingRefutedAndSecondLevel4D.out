@@ -1,0 +1,84 @@
+'Aperanton.LevelsHalveFromZeroCouplingRefutedAndSecondLevel4D.rankOne_of_eigenvalues_eq_zero_off' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LevelsHalveFromZeroCouplingRefutedAndSecondLevel4D.polyPartition4D_zero_coupling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LevelsHalveFromZeroCouplingRefutedAndSecondLevel4D.gramEig_zero_coupling_eq_zero_off' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LevelsHalveFromZeroCouplingRefutedAndSecondLevel4D.oneLevel_of_levelsHalve_from_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LevelsHalveFromZeroCouplingRefutedAndSecondLevel4D.oneMode' does not depend on any axioms
+'Aperanton.LevelsHalveFromZeroCouplingRefutedAndSecondLevel4D.polyModeFn_default' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LevelsHalveFromZeroCouplingRefutedAndSecondLevel4D.polyModeFn_oneMode' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LevelsHalveFromZeroCouplingRefutedAndSecondLevel4D.entryMode' does not depend on any axioms
+'Aperanton.LevelsHalveFromZeroCouplingRefutedAndSecondLevel4D.pt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LevelsHalveFromZeroCouplingRefutedAndSecondLevel4D.cI' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LevelsHalveFromZeroCouplingRefutedAndSecondLevel4D.baseModeFn_entryMode' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LevelsHalveFromZeroCouplingRefutedAndSecondLevel4D.re_mul_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LevelsHalveFromZeroCouplingRefutedAndSecondLevel4D.Loop4' depends on axioms: [propext, Quot.sound]
+'Aperanton.LevelsHalveFromZeroCouplingRefutedAndSecondLevel4D.Loop4.link' depends on axioms: [propext, Quot.sound]
+'Aperanton.LevelsHalveFromZeroCouplingRefutedAndSecondLevel4D.Loop4.link_injective' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.LevelsHalveFromZeroCouplingRefutedAndSecondLevel4D.loopChar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LevelsHalveFromZeroCouplingRefutedAndSecondLevel4D.loopChar_gauge3D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LevelsHalveFromZeroCouplingRefutedAndSecondLevel4D.loopMode' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LevelsHalveFromZeroCouplingRefutedAndSecondLevel4D.prod_polyModeFn_loopMode' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LevelsHalveFromZeroCouplingRefutedAndSecondLevel4D.LoopIdx' does not depend on any axioms
+'Aperanton.LevelsHalveFromZeroCouplingRefutedAndSecondLevel4D.loopCoef' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LevelsHalveFromZeroCouplingRefutedAndSecondLevel4D.loopModes' depends on axioms: [propext]
+'Aperanton.LevelsHalveFromZeroCouplingRefutedAndSecondLevel4D.loopChar_eq_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LevelsHalveFromZeroCouplingRefutedAndSecondLevel4D.vacMode' does not depend on any axioms
+'Aperanton.LevelsHalveFromZeroCouplingRefutedAndSecondLevel4D.rawSliceFeat_vacMode' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LevelsHalveFromZeroCouplingRefutedAndSecondLevel4D.rawSliceFeat_loopMode' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LevelsHalveFromZeroCouplingRefutedAndSecondLevel4D.eq_zero_of_integral_mul_self_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LevelsHalveFromZeroCouplingRefutedAndSecondLevel4D.not_oneLevel_of_loop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LevelsHalveFromZeroCouplingRefutedAndSecondLevel4D.side4Site' depends on axioms: [propext, Quot.sound]
+'Aperanton.LevelsHalveFromZeroCouplingRefutedAndSecondLevel4D.side4Site_injective' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.LevelsHalveFromZeroCouplingRefutedAndSecondLevel4D.side4Site_shift' depends on axioms: [propext, Quot.sound]
+'Aperanton.LevelsHalveFromZeroCouplingRefutedAndSecondLevel4D.side4Loop' depends on axioms: [propext, Quot.sound]
+'Aperanton.LevelsHalveFromZeroCouplingRefutedAndSecondLevel4D.carrier_char_nonconstant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LevelsHalveFromZeroCouplingRefutedAndSecondLevel4D.not_levelsHalve_from_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LevelsHalveFromZeroCouplingRefutedAndSecondLevel4D.levelsHalve_walk_hypothesis_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

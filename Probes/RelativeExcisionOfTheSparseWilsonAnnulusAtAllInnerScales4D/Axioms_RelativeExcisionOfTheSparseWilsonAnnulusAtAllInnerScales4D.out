@@ -1,0 +1,22 @@
+'Aperanton.RelativeExcisionOfTheSparseWilsonAnnulusAtAllInnerScales4D.spare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeExcisionOfTheSparseWilsonAnnulusAtAllInnerScales4D.payment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeExcisionOfTheSparseWilsonAnnulusAtAllInnerScales4D.combine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeExcisionOfTheSparseWilsonAnnulusAtAllInnerScales4D.room' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeExcisionOfTheSparseWilsonAnnulusAtAllInnerScales4D.radius_escape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeExcisionOfTheSparseWilsonAnnulusAtAllInnerScales4D.relative_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeExcisionOfTheSparseWilsonAnnulusAtAllInnerScales4D.relative_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,67 @@
+'Aperanton.SingleShellGoodEventSubGammaRiccati4D.ballCondGibbsMeasure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SingleShellGoodEventSubGammaRiccati4D.isProbabilityMeasure_ballCondGibbsMeasure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SingleShellGoodEventSubGammaRiccati4D.integral_ballCondGibbsMeasure_eq_ballCondExpect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SingleShellGoodEventSubGammaRiccati4D.ballCondExpect_herbst_lsi_mgf_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SingleShellGoodEventSubGammaRiccati4D.ballCondExpect_mul_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SingleShellGoodEventSubGammaRiccati4D.coleHopfRiccatiStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SingleShellGoodEventSubGammaRiccati4D.continuous_coleHopfRiccatiStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SingleShellGoodEventSubGammaRiccati4D.ballCondExpect_coleHopfRiccati_step_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SingleShellGoodEventSubGammaRiccati4D.ballCondExpect_subgaussian_of_exp_abs_increment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SingleShellGoodEventSubGammaRiccati4D.ballCondExpect_exp_abs_increment_le_of_ball_ref' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SingleShellGoodEventSubGammaRiccati4D.herbst_hubbard_stratonovich_multi_sq_mgf_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SingleShellGoodEventSubGammaRiccati4D.ballCondExpect_multi_sq_mgf_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SingleShellGoodEventSubGammaRiccati4D.ballCondExpect_increment_subgaussian_of_quadratic_modes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SingleShellGoodEventSubGammaRiccati4D.evenCollarBandGoodEvent4D_v0_iff_forall_exterior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SingleShellGoodEventSubGammaRiccati4D.thinOuterCollarLinkPred' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SingleShellGoodEventSubGammaRiccati4D.thinOuterCollarSublevelEvent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SingleShellGoodEventSubGammaRiccati4D.thinOuterCollarSublevelEvent_open_exterior_and_active' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SingleShellGoodEventSubGammaRiccati4D.spanningCutSet_hmgf_and_hoffB_of_thinCollarQuadraticModes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SingleShellGoodEventSubGammaRiccati4D.ymExpect4D_mul_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SingleShellGoodEventSubGammaRiccati4D.coleHopfRiccatiDyadicChain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SingleShellGoodEventSubGammaRiccati4D.continuous_coleHopfRiccatiDyadicChain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SingleShellGoodEventSubGammaRiccati4D.spanningCutSet_hmgf_and_hoffB_of_coleHopfRiccatiCollarCost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

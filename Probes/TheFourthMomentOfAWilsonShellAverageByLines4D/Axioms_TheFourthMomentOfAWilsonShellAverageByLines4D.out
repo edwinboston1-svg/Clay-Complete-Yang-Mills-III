@@ -1,0 +1,54 @@
+'Aperanton.TheFourthMomentOfAWilsonShellAverageByLines4D.fourth_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFourthMomentOfAWilsonShellAverageByLines4D.fourth_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFourthMomentOfAWilsonShellAverageByLines4D.point_zero' depends on axioms: [propext]
+'Aperanton.TheFourthMomentOfAWilsonShellAverageByLines4D.point_succ' depends on axioms: [propext]
+'Aperanton.TheFourthMomentOfAWilsonShellAverageByLines4D.point_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFourthMomentOfAWilsonShellAverageByLines4D.point_step' depends on axioms: [propext, Quot.sound]
+'Aperanton.TheFourthMomentOfAWilsonShellAverageByLines4D.point_inj' depends on axioms: [propext, Quot.sound]
+'Aperanton.TheFourthMomentOfAWilsonShellAverageByLines4D.point_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFourthMomentOfAWilsonShellAverageByLines4D.by_lines' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFourthMomentOfAWilsonShellAverageByLines4D.along' depends on axioms: [propext, Quot.sound]
+'Aperanton.TheFourthMomentOfAWilsonShellAverageByLines4D.in_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFourthMomentOfAWilsonShellAverageByLines4D.size_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFourthMomentOfAWilsonShellAverageByLines4D.size_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFourthMomentOfAWilsonShellAverageByLines4D.single_line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFourthMomentOfAWilsonShellAverageByLines4D.displaced_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFourthMomentOfAWilsonShellAverageByLines4D.lineConstant_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFourthMomentOfAWilsonShellAverageByLines4D.line_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFourthMomentOfAWilsonShellAverageByLines4D.displaced_fourth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFourthMomentOfAWilsonShellAverageByLines4D.outer_fourth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFourthMomentOfAWilsonShellAverageByLines4D.fourth_from_lines' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFourthMomentOfAWilsonShellAverageByLines4D.raw_by_lines' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

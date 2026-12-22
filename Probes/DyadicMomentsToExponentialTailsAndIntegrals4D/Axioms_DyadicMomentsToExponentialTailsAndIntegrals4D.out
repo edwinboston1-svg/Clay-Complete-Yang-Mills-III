@@ -1,0 +1,22 @@
+'Aperanton.DyadicMomentsToExponentialTailsAndIntegrals4D.rate_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicMomentsToExponentialTailsAndIntegrals4D.choose_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicMomentsToExponentialTailsAndIntegrals4D.power_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicMomentsToExponentialTailsAndIntegrals4D.dyadic_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicMomentsToExponentialTailsAndIntegrals4D.exp_derivative_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicMomentsToExponentialTailsAndIntegrals4D.dyadic_exponential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicMomentsToExponentialTailsAndIntegrals4D.dyadic_exponential_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,73 @@
+'Aperanton.SquareArraysOfSeparatedWilsonHolonomiesForEveryNonzeroOffset4D.axes_of' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquareArraysOfSeparatedWilsonHolonomiesForEveryNonzeroOffset4D.axes_exist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquareArraysOfSeparatedWilsonHolonomiesForEveryNonzeroOffset4D.detects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquareArraysOfSeparatedWilsonHolonomiesForEveryNonzeroOffset4D.grid_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquareArraysOfSeparatedWilsonHolonomiesForEveryNonzeroOffset4D.at_a' depends on axioms: [propext, Quot.sound]
+'Aperanton.SquareArraysOfSeparatedWilsonHolonomiesForEveryNonzeroOffset4D.at_c' depends on axioms: [propext, Quot.sound]
+'Aperanton.SquareArraysOfSeparatedWilsonHolonomiesForEveryNonzeroOffset4D.at_r' depends on axioms: [propext, Quot.sound]
+'Aperanton.SquareArraysOfSeparatedWilsonHolonomiesForEveryNonzeroOffset4D.incident' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquareArraysOfSeparatedWilsonHolonomiesForEveryNonzeroOffset4D.nat_eq' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.SquareArraysOfSeparatedWilsonHolonomiesForEveryNonzeroOffset4D.exclusive_grid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquareArraysOfSeparatedWilsonHolonomiesForEveryNonzeroOffset4D.compare_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquareArraysOfSeparatedWilsonHolonomiesForEveryNonzeroOffset4D.compare_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquareArraysOfSeparatedWilsonHolonomiesForEveryNonzeroOffset4D.one_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquareArraysOfSeparatedWilsonHolonomiesForEveryNonzeroOffset4D.bill_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquareArraysOfSeparatedWilsonHolonomiesForEveryNonzeroOffset4D.bill_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquareArraysOfSeparatedWilsonHolonomiesForEveryNonzeroOffset4D.one_le_bill' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquareArraysOfSeparatedWilsonHolonomiesForEveryNonzeroOffset4D.bill_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquareArraysOfSeparatedWilsonHolonomiesForEveryNonzeroOffset4D.bad_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquareArraysOfSeparatedWilsonHolonomiesForEveryNonzeroOffset4D.bad_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquareArraysOfSeparatedWilsonHolonomiesForEveryNonzeroOffset4D.all_squares' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquareArraysOfSeparatedWilsonHolonomiesForEveryNonzeroOffset4D.side_pos' does not depend on any axioms
+'Aperanton.SquareArraysOfSeparatedWilsonHolonomiesForEveryNonzeroOffset4D.side_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquareArraysOfSeparatedWilsonHolonomiesForEveryNonzeroOffset4D.side_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquareArraysOfSeparatedWilsonHolonomiesForEveryNonzeroOffset4D.volume_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquareArraysOfSeparatedWilsonHolonomiesForEveryNonzeroOffset4D.summable_charge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquareArraysOfSeparatedWilsonHolonomiesForEveryNonzeroOffset4D.uniform_bill' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquareArraysOfSeparatedWilsonHolonomiesForEveryNonzeroOffset4D.uniform_bad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,13 @@
+'Aperanton.SecondFourthAndGrowingAnnulusMomentsAfterTwoWilsonIntegrations4D.dual_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondFourthAndGrowingAnnulusMomentsAfterTwoWilsonIntegrations4D.moment_response' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondFourthAndGrowingAnnulusMomentsAfterTwoWilsonIntegrations4D.even_response' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondFourthAndGrowingAnnulusMomentsAfterTwoWilsonIntegrations4D.second_fourth_response' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

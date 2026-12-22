@@ -1,0 +1,131 @@
+'Aperanton.AdditivityOfTheWilsonEffectiveActionAcrossSeparatedRegions4D.log_loss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdditivityOfTheWilsonEffectiveActionAcrossSeparatedRegions4D.action' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdditivityOfTheWilsonEffectiveActionAcrossSeparatedRegions4D.fill' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdditivityOfTheWilsonEffectiveActionAcrossSeparatedRegions4D.likelihood_same' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdditivityOfTheWilsonEffectiveActionAcrossSeparatedRegions4D.individual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdditivityOfTheWilsonEffectiveActionAcrossSeparatedRegions4D.next_fill' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdditivityOfTheWilsonEffectiveActionAcrossSeparatedRegions4D.additivity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdditivityOfTheWilsonEffectiveActionAcrossSeparatedRegions4D.left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdditivityOfTheWilsonEffectiveActionAcrossSeparatedRegions4D.right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdditivityOfTheWilsonEffectiveActionAcrossSeparatedRegions4D.mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdditivityOfTheWilsonEffectiveActionAcrossSeparatedRegions4D.left_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdditivityOfTheWilsonEffectiveActionAcrossSeparatedRegions4D.mass_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdditivityOfTheWilsonEffectiveActionAcrossSeparatedRegions4D.marginal_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdditivityOfTheWilsonEffectiveActionAcrossSeparatedRegions4D.normalized_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdditivityOfTheWilsonEffectiveActionAcrossSeparatedRegions4D.inner' depends on axioms: [propext]
+'Aperanton.AdditivityOfTheWilsonEffectiveActionAcrossSeparatedRegions4D.fieldCost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdditivityOfTheWilsonEffectiveActionAcrossSeparatedRegions4D.sumCost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdditivityOfTheWilsonEffectiveActionAcrossSeparatedRegions4D.agreesThrough' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdditivityOfTheWilsonEffectiveActionAcrossSeparatedRegions4D.sameCollars' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdditivityOfTheWilsonEffectiveActionAcrossSeparatedRegions4D.anchored' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdditivityOfTheWilsonEffectiveActionAcrossSeparatedRegions4D.reset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdditivityOfTheWilsonEffectiveActionAcrossSeparatedRegions4D.graft_twice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdditivityOfTheWilsonEffectiveActionAcrossSeparatedRegions4D.graft_back' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdditivityOfTheWilsonEffectiveActionAcrossSeparatedRegions4D.cost_at_collar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdditivityOfTheWilsonEffectiveActionAcrossSeparatedRegions4D.exchange' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdditivityOfTheWilsonEffectiveActionAcrossSeparatedRegions4D.exchange_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdditivityOfTheWilsonEffectiveActionAcrossSeparatedRegions4D.cross_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdditivityOfTheWilsonEffectiveActionAcrossSeparatedRegions4D.assemble' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdditivityOfTheWilsonEffectiveActionAcrossSeparatedRegions4D.assemble_collars' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdditivityOfTheWilsonEffectiveActionAcrossSeparatedRegions4D.exchange_assembled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdditivityOfTheWilsonEffectiveActionAcrossSeparatedRegions4D.pinned' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdditivityOfTheWilsonEffectiveActionAcrossSeparatedRegions4D.assemble_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdditivityOfTheWilsonEffectiveActionAcrossSeparatedRegions4D.diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdditivityOfTheWilsonEffectiveActionAcrossSeparatedRegions4D.haar_reassembly' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdditivityOfTheWilsonEffectiveActionAcrossSeparatedRegions4D.integrate_on_collars' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdditivityOfTheWilsonEffectiveActionAcrossSeparatedRegions4D.integrate_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdditivityOfTheWilsonEffectiveActionAcrossSeparatedRegions4D.pinned_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdditivityOfTheWilsonEffectiveActionAcrossSeparatedRegions4D.pinned_mass_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdditivityOfTheWilsonEffectiveActionAcrossSeparatedRegions4D.relative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdditivityOfTheWilsonEffectiveActionAcrossSeparatedRegions4D.conditioning' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdditivityOfTheWilsonEffectiveActionAcrossSeparatedRegions4D.uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdditivityOfTheWilsonEffectiveActionAcrossSeparatedRegions4D.estimate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdditivityOfTheWilsonEffectiveActionAcrossSeparatedRegions4D.holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AdditivityOfTheWilsonEffectiveActionAcrossSeparatedRegions4D.every_interval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

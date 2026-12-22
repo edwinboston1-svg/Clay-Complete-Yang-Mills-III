@@ -1,0 +1,88 @@
+'Aperanton.TheLocalPlaquetteCostOfACollapsingWilsonStar4D.positiveU' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLocalPlaquetteCostOfACollapsingWilsonStar4D.flipU' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLocalPlaquetteCostOfACollapsingWilsonStar4D.invU' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLocalPlaquetteCostOfACollapsingWilsonStar4D.same' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLocalPlaquetteCostOfACollapsingWilsonStar4D.sides' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLocalPlaquetteCostOfACollapsingWilsonStar4D.short' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLocalPlaquetteCostOfACollapsingWilsonStar4D.round_short' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLocalPlaquetteCostOfACollapsingWilsonStar4D.four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLocalPlaquetteCostOfACollapsingWilsonStar4D.six' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLocalPlaquetteCostOfACollapsingWilsonStar4D.via_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLocalPlaquetteCostOfACollapsingWilsonStar4D.twice_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLocalPlaquetteCostOfACollapsingWilsonStar4D.across_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLocalPlaquetteCostOfACollapsingWilsonStar4D.across_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLocalPlaquetteCostOfACollapsingWilsonStar4D.outer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLocalPlaquetteCostOfACollapsingWilsonStar4D.swivel_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLocalPlaquetteCostOfACollapsingWilsonStar4D.through' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLocalPlaquetteCostOfACollapsingWilsonStar4D.outer_face' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLocalPlaquetteCostOfACollapsingWilsonStar4D.outer_edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLocalPlaquetteCostOfACollapsingWilsonStar4D.replace_edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLocalPlaquetteCostOfACollapsingWilsonStar4D.long_way' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLocalPlaquetteCostOfACollapsingWilsonStar4D.edge_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLocalPlaquetteCostOfACollapsingWilsonStar4D.edges_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLocalPlaquetteCostOfACollapsingWilsonStar4D.corner_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLocalPlaquetteCostOfACollapsingWilsonStar4D.corners_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLocalPlaquetteCostOfACollapsingWilsonStar4D.three_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLocalPlaquetteCostOfACollapsingWilsonStar4D.triples_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLocalPlaquetteCostOfACollapsingWilsonStar4D.row_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLocalPlaquetteCostOfACollapsingWilsonStar4D.face_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLocalPlaquetteCostOfACollapsingWilsonStar4D.local_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

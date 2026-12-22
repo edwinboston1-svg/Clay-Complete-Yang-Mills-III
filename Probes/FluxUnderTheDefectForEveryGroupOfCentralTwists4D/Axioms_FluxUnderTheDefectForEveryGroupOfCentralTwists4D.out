@@ -1,0 +1,70 @@
+'Aperanton.FluxUnderTheDefectForEveryGroupOfCentralTwists4D.sheetElt_mul' depends on axioms: [propext, Quot.sound]
+'Aperanton.FluxUnderTheDefectForEveryGroupOfCentralTwists4D.sliceShift_mul' depends on axioms: [propext, Quot.sound]
+'Aperanton.FluxUnderTheDefectForEveryGroupOfCentralTwists4D.sliceShift_congr' depends on axioms: [propext, Quot.sound]
+'Aperanton.FluxUnderTheDefectForEveryGroupOfCentralTwists4D.sliceShift_of_one' depends on axioms: [propext, Quot.sound]
+'Aperanton.FluxUnderTheDefectForEveryGroupOfCentralTwists4D.continuous_sliceShift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxUnderTheDefectForEveryGroupOfCentralTwists4D.sum_rawSliceFeat_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxUnderTheDefectForEveryGroupOfCentralTwists4D.sum_rawSliceFeat_mul_sliceShift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxUnderTheDefectForEveryGroupOfCentralTwists4D.sum_avg_mul_raw_eq_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxUnderTheDefectForEveryGroupOfCentralTwists4D.sum_avg_mul_raw_sliceShift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxUnderTheDefectForEveryGroupOfCentralTwists4D.sum_integral_mul_integral_slice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxUnderTheDefectForEveryGroupOfCentralTwists4D.twGram_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxUnderTheDefectForEveryGroupOfCentralTwists4D.twGram_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxUnderTheDefectForEveryGroupOfCentralTwists4D.twGram_eq_integral_avg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxUnderTheDefectForEveryGroupOfCentralTwists4D.twGram_transpose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxUnderTheDefectForEveryGroupOfCentralTwists4D.twist_zero_of_add' depends on axioms: [propext]
+'Aperanton.FluxUnderTheDefectForEveryGroupOfCentralTwists4D.twist_neg_of_add' depends on axioms: [propext]
+'Aperanton.FluxUnderTheDefectForEveryGroupOfCentralTwists4D.twGram_family_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxUnderTheDefectForEveryGroupOfCentralTwists4D.twGram_family_transpose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxUnderTheDefectForEveryGroupOfCentralTwists4D.polySector_eq_sectorTrace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxUnderTheDefectForEveryGroupOfCentralTwists4D.polySector_nonneg_of_centralTwists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxUnderTheDefectForEveryGroupOfCentralTwists4D.polySector_double_le_sq_of_centralTwists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxUnderTheDefectForEveryGroupOfCentralTwists4D.sector_nonneg_of_centralTwists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxUnderTheDefectForEveryGroupOfCentralTwists4D.sector_double_le_sq_of_centralTwists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxUnderTheDefectForEveryGroupOfCentralTwists4D.sector_boxHalf_nonneg_of_centralTwists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxUnderTheDefectForEveryGroupOfCentralTwists4D.sector_boxFull_le_sq_of_centralTwists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxUnderTheDefectForEveryGroupOfCentralTwists4D.log_one_add_fluxSum_le_swapDefect4D_of_centralTwists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FluxUnderTheDefectForEveryGroupOfCentralTwists4D.fluxSum_le_of_cold_of_centralTwists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

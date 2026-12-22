@@ -1,0 +1,22 @@
+'Aperanton.AbsorptionOfTheCubicWilsonErrorOnTheHarmonicAverage4D.peak' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AbsorptionOfTheCubicWilsonErrorOnTheHarmonicAverage4D.exact_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AbsorptionOfTheCubicWilsonErrorOnTheHarmonicAverage4D.mean_equation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AbsorptionOfTheCubicWilsonErrorOnTheHarmonicAverage4D.split_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AbsorptionOfTheCubicWilsonErrorOnTheHarmonicAverage4D.remove_fourth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AbsorptionOfTheCubicWilsonErrorOnTheHarmonicAverage4D.powered_fourth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AbsorptionOfTheCubicWilsonErrorOnTheHarmonicAverage4D.scaled_fourth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

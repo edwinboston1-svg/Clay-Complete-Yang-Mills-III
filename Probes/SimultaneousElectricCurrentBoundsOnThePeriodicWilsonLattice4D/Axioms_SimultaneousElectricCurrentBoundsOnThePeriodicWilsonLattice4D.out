@@ -1,0 +1,100 @@
+'Aperanton.SimultaneousElectricCurrentBoundsOnThePeriodicWilsonLattice4D.spin_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousElectricCurrentBoundsOnThePeriodicWilsonLattice4D.spin_conj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousElectricCurrentBoundsOnThePeriodicWilsonLattice4D.spin_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousElectricCurrentBoundsOnThePeriodicWilsonLattice4D.trace_spin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousElectricCurrentBoundsOnThePeriodicWilsonLattice4D.spin_turn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousElectricCurrentBoundsOnThePeriodicWilsonLattice4D.signed_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousElectricCurrentBoundsOnThePeriodicWilsonLattice4D.sine_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousElectricCurrentBoundsOnThePeriodicWilsonLattice4D.linear_spin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousElectricCurrentBoundsOnThePeriodicWilsonLattice4D.change_spin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousElectricCurrentBoundsOnThePeriodicWilsonLattice4D.electric' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousElectricCurrentBoundsOnThePeriodicWilsonLattice4D.rotated_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousElectricCurrentBoundsOnThePeriodicWilsonLattice4D.spatial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousElectricCurrentBoundsOnThePeriodicWilsonLattice4D.temporal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousElectricCurrentBoundsOnThePeriodicWilsonLattice4D.rotate_time' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousElectricCurrentBoundsOnThePeriodicWilsonLattice4D.action_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousElectricCurrentBoundsOnThePeriodicWilsonLattice4D.product_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousElectricCurrentBoundsOnThePeriodicWilsonLattice4D.cost_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousElectricCurrentBoundsOnThePeriodicWilsonLattice4D.action_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousElectricCurrentBoundsOnThePeriodicWilsonLattice4D.power_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousElectricCurrentBoundsOnThePeriodicWilsonLattice4D.current_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousElectricCurrentBoundsOnThePeriodicWilsonLattice4D.tilt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousElectricCurrentBoundsOnThePeriodicWilsonLattice4D.readout_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousElectricCurrentBoundsOnThePeriodicWilsonLattice4D.contField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousElectricCurrentBoundsOnThePeriodicWilsonLattice4D.contReadout' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousElectricCurrentBoundsOnThePeriodicWilsonLattice4D.contMotion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousElectricCurrentBoundsOnThePeriodicWilsonLattice4D.frozen_laplace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousElectricCurrentBoundsOnThePeriodicWilsonLattice4D.laplace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousElectricCurrentBoundsOnThePeriodicWilsonLattice4D.preserves_of_earlier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousElectricCurrentBoundsOnThePeriodicWilsonLattice4D.ordered_laplace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousElectricCurrentBoundsOnThePeriodicWilsonLattice4D.count_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousElectricCurrentBoundsOnThePeriodicWilsonLattice4D.choose_scales' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousElectricCurrentBoundsOnThePeriodicWilsonLattice4D.price_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SimultaneousElectricCurrentBoundsOnThePeriodicWilsonLattice4D.box_laplace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

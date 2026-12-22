@@ -1,0 +1,8 @@
+import Aperanton.SchurBoundAndWeightForBothOrdersOfTheCentredReading4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.SchurBoundAndWeightForBothOrdersOfTheCentredReading4D.opNorm_of_rows_columns
+#print axioms Aperanton.SchurBoundAndWeightForBothOrdersOfTheCentredReading4D.weight_range
+#print axioms Aperanton.SchurBoundAndWeightForBothOrdersOfTheCentredReading4D.coefficient_bound
+#print axioms Aperanton.SchurBoundAndWeightForBothOrdersOfTheCentredReading4D.centred_weight_product

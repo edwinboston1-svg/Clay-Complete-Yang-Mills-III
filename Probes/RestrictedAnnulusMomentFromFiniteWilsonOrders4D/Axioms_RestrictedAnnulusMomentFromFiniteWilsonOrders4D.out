@@ -1,0 +1,10 @@
+'Aperanton.RestrictedAnnulusMomentFromFiniteWilsonOrders4D.marked_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedAnnulusMomentFromFiniteWilsonOrders4D.marked_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedAnnulusMomentFromFiniteWilsonOrders4D.restricted_mgf_of_dyadic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,22 @@
+'Aperanton.ConstantPrefactorPlaquetteBoundForEveryCarrierAndItsConsumers4D.carrier_const_exp_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConstantPrefactorPlaquetteBoundForEveryCarrierAndItsConsumers4D.carrier_plaqDeficit_moments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConstantPrefactorPlaquetteBoundForEveryCarrierAndItsConsumers4D.carrier_cube_moments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConstantPrefactorPlaquetteBoundForEveryCarrierAndItsConsumers4D.carrier_stress_moment_dichotomy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConstantPrefactorPlaquetteBoundForEveryCarrierAndItsConsumers4D.carrier_subtractedPlaqCombo_subWeibull_mgf_evenBox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConstantPrefactorPlaquetteBoundForEveryCarrierAndItsConsumers4D.carrier_hexp_even' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConstantPrefactorPlaquetteBoundForEveryCarrierAndItsConsumers4D.carrier_coldPair_mgf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

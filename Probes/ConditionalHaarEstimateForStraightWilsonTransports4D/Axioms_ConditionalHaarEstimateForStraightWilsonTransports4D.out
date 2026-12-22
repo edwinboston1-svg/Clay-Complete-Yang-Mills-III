@@ -1,0 +1,120 @@
+'Aperanton.ConditionalHaarEstimateForStraightWilsonTransports4D.rot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalHaarEstimateForStraightWilsonTransports4D.Density' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalHaarEstimateForStraightWilsonTransports4D.mass_conv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalHaarEstimateForStraightWilsonTransports4D.Curvature' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalHaarEstimateForStraightWilsonTransports4D.curvature_conv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalHaarEstimateForStraightWilsonTransports4D.curvature_flat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalHaarEstimateForStraightWilsonTransports4D.conv_gain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalHaarEstimateForStraightWilsonTransports4D.bond' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalHaarEstimateForStraightWilsonTransports4D.bond_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalHaarEstimateForStraightWilsonTransports4D.bond_density' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalHaarEstimateForStraightWilsonTransports4D.bond_curvature' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalHaarEstimateForStraightWilsonTransports4D.lineDensity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalHaarEstimateForStraightWilsonTransports4D.line_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalHaarEstimateForStraightWilsonTransports4D.line_density' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalHaarEstimateForStraightWilsonTransports4D.line_curvature' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalHaarEstimateForStraightWilsonTransports4D.line_decay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalHaarEstimateForStraightWilsonTransports4D.line_flat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalHaarEstimateForStraightWilsonTransports4D.wire' depends on axioms: [propext, Quot.sound]
+'Aperanton.ConditionalHaarEstimateForStraightWilsonTransports4D.shift_add' depends on axioms: [propext, Quot.sound]
+'Aperanton.ConditionalHaarEstimateForStraightWilsonTransports4D.wire_add' depends on axioms: [propext, Quot.sound]
+'Aperanton.ConditionalHaarEstimateForStraightWilsonTransports4D.path_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalHaarEstimateForStraightWilsonTransports4D.path_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalHaarEstimateForStraightWilsonTransports4D.wire_separate' depends on axioms: [propext, Quot.sound]
+'Aperanton.ConditionalHaarEstimateForStraightWilsonTransports4D.bond_unchanged' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalHaarEstimateForStraightWilsonTransports4D.line_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalHaarEstimateForStraightWilsonTransports4D.path_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalHaarEstimateForStraightWilsonTransports4D.conv_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalHaarEstimateForStraightWilsonTransports4D.Outside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalHaarEstimateForStraightWilsonTransports4D.line_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalHaarEstimateForStraightWilsonTransports4D.line_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalHaarEstimateForStraightWilsonTransports4D.line_estimate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalHaarEstimateForStraightWilsonTransports4D.path_estimate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalHaarEstimateForStraightWilsonTransports4D.Bundle' depends on axioms: [propext, Quot.sound]
+'Aperanton.ConditionalHaarEstimateForStraightWilsonTransports4D.read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalHaarEstimateForStraightWilsonTransports4D.read_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalHaarEstimateForStraightWilsonTransports4D.read_update' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalHaarEstimateForStraightWilsonTransports4D.averageAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalHaarEstimateForStraightWilsonTransports4D.averageAt_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalHaarEstimateForStraightWilsonTransports4D.Exterior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalHaarEstimateForStraightWilsonTransports4D.single_replacement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalHaarEstimateForStraightWilsonTransports4D.loss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalHaarEstimateForStraightWilsonTransports4D.loss_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalHaarEstimateForStraightWilsonTransports4D.joint_estimate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

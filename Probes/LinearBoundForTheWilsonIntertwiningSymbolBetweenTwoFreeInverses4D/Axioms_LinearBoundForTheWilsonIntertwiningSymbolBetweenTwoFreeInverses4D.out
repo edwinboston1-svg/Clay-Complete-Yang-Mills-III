@@ -1,0 +1,13 @@
+'Aperanton.LinearBoundForTheWilsonIntertwiningSymbolBetweenTwoFreeInverses4D.defect_constant_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinearBoundForTheWilsonIntertwiningSymbolBetweenTwoFreeInverses4D.single_pole' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinearBoundForTheWilsonIntertwiningSymbolBetweenTwoFreeInverses4D.single_linear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinearBoundForTheWilsonIntertwiningSymbolBetweenTwoFreeInverses4D.symbol_linear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

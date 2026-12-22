@@ -1,0 +1,10 @@
+'Aperanton.FirstEntryIntoTheExitWindow.iterated_threeZone_firstEntry_from_bareWilson' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstEntryIntoTheExitWindow.eighthSlope_constant_of_fixed_constant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstEntryIntoTheExitWindow.faithful_threeZone_unboundedCold_of_eighthSlopeDrift_weld' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

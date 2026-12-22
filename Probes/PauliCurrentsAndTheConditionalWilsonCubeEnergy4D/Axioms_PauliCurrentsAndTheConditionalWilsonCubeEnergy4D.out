@@ -1,0 +1,139 @@
+'Aperanton.PauliCurrentsAndTheConditionalWilsonCubeEnergy4D.coordinate_matrix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PauliCurrentsAndTheConditionalWilsonCubeEnergy4D.coordinate_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PauliCurrentsAndTheConditionalWilsonCubeEnergy4D.pauli_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PauliCurrentsAndTheConditionalWilsonCubeEnergy4D.reading_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PauliCurrentsAndTheConditionalWilsonCubeEnergy4D.power_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PauliCurrentsAndTheConditionalWilsonCubeEnergy4D.power_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PauliCurrentsAndTheConditionalWilsonCubeEnergy4D.split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PauliCurrentsAndTheConditionalWilsonCubeEnergy4D.turn_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PauliCurrentsAndTheConditionalWilsonCubeEnergy4D.continuous_turn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PauliCurrentsAndTheConditionalWilsonCubeEnergy4D.cost_formula' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PauliCurrentsAndTheConditionalWilsonCubeEnergy4D.cost_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PauliCurrentsAndTheConditionalWilsonCubeEnergy4D.finite_ward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PauliCurrentsAndTheConditionalWilsonCubeEnergy4D.interior_ward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PauliCurrentsAndTheConditionalWilsonCubeEnergy4D.continuous_pulse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PauliCurrentsAndTheConditionalWilsonCubeEnergy4D.sum_pulse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PauliCurrentsAndTheConditionalWilsonCubeEnergy4D.pulse_rot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PauliCurrentsAndTheConditionalWilsonCubeEnergy4D.pulse_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PauliCurrentsAndTheConditionalWilsonCubeEnergy4D.continuous_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PauliCurrentsAndTheConditionalWilsonCubeEnergy4D.conditional_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PauliCurrentsAndTheConditionalWilsonCubeEnergy4D.first_incident' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PauliCurrentsAndTheConditionalWilsonCubeEnergy4D.first_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PauliCurrentsAndTheConditionalWilsonCubeEnergy4D.first_pulse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PauliCurrentsAndTheConditionalWilsonCubeEnergy4D.pulse_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PauliCurrentsAndTheConditionalWilsonCubeEnergy4D.fourth_incident' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PauliCurrentsAndTheConditionalWilsonCubeEnergy4D.fourth_pulse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PauliCurrentsAndTheConditionalWilsonCubeEnergy4D.distinct_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PauliCurrentsAndTheConditionalWilsonCubeEnergy4D.common_face' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PauliCurrentsAndTheConditionalWilsonCubeEnergy4D.turn_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PauliCurrentsAndTheConditionalWilsonCubeEnergy4D.pulse_off' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PauliCurrentsAndTheConditionalWilsonCubeEnergy4D.force_turn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PauliCurrentsAndTheConditionalWilsonCubeEnergy4D.continuous_corner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PauliCurrentsAndTheConditionalWilsonCubeEnergy4D.corner_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PauliCurrentsAndTheConditionalWilsonCubeEnergy4D.conditional_corner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PauliCurrentsAndTheConditionalWilsonCubeEnergy4D.force_centred' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PauliCurrentsAndTheConditionalWilsonCubeEnergy4D.force_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PauliCurrentsAndTheConditionalWilsonCubeEnergy4D.force_disjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PauliCurrentsAndTheConditionalWilsonCubeEnergy4D.conditional_diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PauliCurrentsAndTheConditionalWilsonCubeEnergy4D.tile_inside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PauliCurrentsAndTheConditionalWilsonCubeEnergy4D.continuous_source' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PauliCurrentsAndTheConditionalWilsonCubeEnergy4D.conditional_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PauliCurrentsAndTheConditionalWilsonCubeEnergy4D.mean_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PauliCurrentsAndTheConditionalWilsonCubeEnergy4D.shell_response' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PauliCurrentsAndTheConditionalWilsonCubeEnergy4D.response_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PauliCurrentsAndTheConditionalWilsonCubeEnergy4D.sparse_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PauliCurrentsAndTheConditionalWilsonCubeEnergy4D.full_force' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PauliCurrentsAndTheConditionalWilsonCubeEnergy4D.loss_sum_force' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

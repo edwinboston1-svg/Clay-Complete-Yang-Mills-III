@@ -1,0 +1,25 @@
+'Aperanton.MarkedWilsonMomentsFromTheThreeDimensionalSliceEstimate4D.second_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarkedWilsonMomentsFromTheThreeDimensionalSliceEstimate4D.threshold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarkedWilsonMomentsFromTheThreeDimensionalSliceEstimate4D.direct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarkedWilsonMomentsFromTheThreeDimensionalSliceEstimate4D.choose_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarkedWilsonMomentsFromTheThreeDimensionalSliceEstimate4D.C_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarkedWilsonMomentsFromTheThreeDimensionalSliceEstimate4D.dominated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarkedWilsonMomentsFromTheThreeDimensionalSliceEstimate4D.from_inner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarkedWilsonMomentsFromTheThreeDimensionalSliceEstimate4D.marked' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

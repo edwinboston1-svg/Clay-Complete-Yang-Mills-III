@@ -1,0 +1,167 @@
+'Aperanton.OneStapleThresholdAcrossAllTheSignedWilsonCrossings4D.profile_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStapleThresholdAcrossAllTheSignedWilsonCrossings4D.shift_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStapleThresholdAcrossAllTheSignedWilsonCrossings4D.weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStapleThresholdAcrossAllTheSignedWilsonCrossings4D.weight_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStapleThresholdAcrossAllTheSignedWilsonCrossings4D.weight_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStapleThresholdAcrossAllTheSignedWilsonCrossings4D.rescale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStapleThresholdAcrossAllTheSignedWilsonCrossings4D.mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStapleThresholdAcrossAllTheSignedWilsonCrossings4D.first_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStapleThresholdAcrossAllTheSignedWilsonCrossings4D.weight_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStapleThresholdAcrossAllTheSignedWilsonCrossings4D.scaled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStapleThresholdAcrossAllTheSignedWilsonCrossings4D.scaled_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStapleThresholdAcrossAllTheSignedWilsonCrossings4D.scaled_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStapleThresholdAcrossAllTheSignedWilsonCrossings4D.exact_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStapleThresholdAcrossAllTheSignedWilsonCrossings4D.extended' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStapleThresholdAcrossAllTheSignedWilsonCrossings4D.nonzero_side' depends on axioms: [propext]
+'Aperanton.OneStapleThresholdAcrossAllTheSignedWilsonCrossings4D.total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStapleThresholdAcrossAllTheSignedWilsonCrossings4D.centered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStapleThresholdAcrossAllTheSignedWilsonCrossings4D.total_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStapleThresholdAcrossAllTheSignedWilsonCrossings4D.centered_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStapleThresholdAcrossAllTheSignedWilsonCrossings4D.fits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStapleThresholdAcrossAllTheSignedWilsonCrossings4D.total_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStapleThresholdAcrossAllTheSignedWilsonCrossings4D.exact_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStapleThresholdAcrossAllTheSignedWilsonCrossings4D.exact_centered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStapleThresholdAcrossAllTheSignedWilsonCrossings4D.error_sign' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStapleThresholdAcrossAllTheSignedWilsonCrossings4D.cutoff_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStapleThresholdAcrossAllTheSignedWilsonCrossings4D.price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStapleThresholdAcrossAllTheSignedWilsonCrossings4D.price_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStapleThresholdAcrossAllTheSignedWilsonCrossings4D.price_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStapleThresholdAcrossAllTheSignedWilsonCrossings4D.witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStapleThresholdAcrossAllTheSignedWilsonCrossings4D.pivot_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStapleThresholdAcrossAllTheSignedWilsonCrossings4D.affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStapleThresholdAcrossAllTheSignedWilsonCrossings4D.positive_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStapleThresholdAcrossAllTheSignedWilsonCrossings4D.positive_samples' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStapleThresholdAcrossAllTheSignedWilsonCrossings4D.last_fits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStapleThresholdAcrossAllTheSignedWilsonCrossings4D.uniform_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStapleThresholdAcrossAllTheSignedWilsonCrossings4D.wall1_of_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStapleThresholdAcrossAllTheSignedWilsonCrossings4D.large' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStapleThresholdAcrossAllTheSignedWilsonCrossings4D.large_of_unbounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStapleThresholdAcrossAllTheSignedWilsonCrossings4D.obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStapleThresholdAcrossAllTheSignedWilsonCrossings4D.chords' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStapleThresholdAcrossAllTheSignedWilsonCrossings4D.line_of_chords' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStapleThresholdAcrossAllTheSignedWilsonCrossings4D.pivot_chords' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStapleThresholdAcrossAllTheSignedWilsonCrossings4D.sample_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStapleThresholdAcrossAllTheSignedWilsonCrossings4D.wall1_of_chords' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStapleThresholdAcrossAllTheSignedWilsonCrossings4D.lifted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStapleThresholdAcrossAllTheSignedWilsonCrossings4D.shiftedSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStapleThresholdAcrossAllTheSignedWilsonCrossings4D.increment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStapleThresholdAcrossAllTheSignedWilsonCrossings4D.step_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStapleThresholdAcrossAllTheSignedWilsonCrossings4D.geometric_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStapleThresholdAcrossAllTheSignedWilsonCrossings4D.cumulative_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStapleThresholdAcrossAllTheSignedWilsonCrossings4D.uniform_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStapleThresholdAcrossAllTheSignedWilsonCrossings4D.uniform_on_crossings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStapleThresholdAcrossAllTheSignedWilsonCrossings4D.bounded_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStapleThresholdAcrossAllTheSignedWilsonCrossings4D.summable_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStapleThresholdAcrossAllTheSignedWilsonCrossings4D.wall1_of_lengths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneStapleThresholdAcrossAllTheSignedWilsonCrossings4D.simultaneous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,79 @@
+'Aperanton.TheFourLocalInteractionTermsOfTheWilsonCubeAgainstItsExterior4D.turn_undo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFourLocalInteractionTermsOfTheWilsonCubeAgainstItsExterior4D.undo_turn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFourLocalInteractionTermsOfTheWilsonCubeAgainstItsExterior4D.turn_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFourLocalInteractionTermsOfTheWilsonCubeAgainstItsExterior4D.undo_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFourLocalInteractionTermsOfTheWilsonCubeAgainstItsExterior4D.mean_turn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFourLocalInteractionTermsOfTheWilsonCubeAgainstItsExterior4D.mean_undo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFourLocalInteractionTermsOfTheWilsonCubeAgainstItsExterior4D.zero_corner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFourLocalInteractionTermsOfTheWilsonCubeAgainstItsExterior4D.corner_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFourLocalInteractionTermsOfTheWilsonCubeAgainstItsExterior4D.loss_corner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFourLocalInteractionTermsOfTheWilsonCubeAgainstItsExterior4D.plane_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFourLocalInteractionTermsOfTheWilsonCubeAgainstItsExterior4D.corner_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFourLocalInteractionTermsOfTheWilsonCubeAgainstItsExterior4D.cube_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFourLocalInteractionTermsOfTheWilsonCubeAgainstItsExterior4D.radial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFourLocalInteractionTermsOfTheWilsonCubeAgainstItsExterior4D.start_close' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFourLocalInteractionTermsOfTheWilsonCubeAgainstItsExterior4D.reflected_distance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFourLocalInteractionTermsOfTheWilsonCubeAgainstItsExterior4D.pull_dist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFourLocalInteractionTermsOfTheWilsonCubeAgainstItsExterior4D.exterior_corner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFourLocalInteractionTermsOfTheWilsonCubeAgainstItsExterior4D.pull_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFourLocalInteractionTermsOfTheWilsonCubeAgainstItsExterior4D.one_corner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFourLocalInteractionTermsOfTheWilsonCubeAgainstItsExterior4D.cubeHigh_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFourLocalInteractionTermsOfTheWilsonCubeAgainstItsExterior4D.cubeTail_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFourLocalInteractionTermsOfTheWilsonCubeAgainstItsExterior4D.cubeReading_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFourLocalInteractionTermsOfTheWilsonCubeAgainstItsExterior4D.reading_form' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFourLocalInteractionTermsOfTheWilsonCubeAgainstItsExterior4D.expectation_over_corners' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFourLocalInteractionTermsOfTheWilsonCubeAgainstItsExterior4D.exterior_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFourLocalInteractionTermsOfTheWilsonCubeAgainstItsExterior4D.tail_estimate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

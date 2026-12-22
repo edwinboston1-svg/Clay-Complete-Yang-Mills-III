@@ -1,0 +1,4 @@
+'Aperanton.DisjunctiveColdWeldEighthSlope.disjunctive_unboundedCold_weld_of_eighthSlopeDrift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

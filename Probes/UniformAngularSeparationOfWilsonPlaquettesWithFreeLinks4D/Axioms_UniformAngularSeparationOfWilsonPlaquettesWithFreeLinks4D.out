@@ -1,0 +1,130 @@
+'Aperanton.UniformAngularSeparationOfWilsonPlaquettesWithFreeLinks4D.width_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformAngularSeparationOfWilsonPlaquettesWithFreeLinks4D.width_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformAngularSeparationOfWilsonPlaquettesWithFreeLinks4D.width_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformAngularSeparationOfWilsonPlaquettesWithFreeLinks4D.pick_axis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformAngularSeparationOfWilsonPlaquettesWithFreeLinks4D.apart_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformAngularSeparationOfWilsonPlaquettesWithFreeLinks4D.apart_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformAngularSeparationOfWilsonPlaquettesWithFreeLinks4D.triangle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformAngularSeparationOfWilsonPlaquettesWithFreeLinks4D.projection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformAngularSeparationOfWilsonPlaquettesWithFreeLinks4D.projections' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformAngularSeparationOfWilsonPlaquettesWithFreeLinks4D.move_twice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformAngularSeparationOfWilsonPlaquettesWithFreeLinks4D.three_classes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformAngularSeparationOfWilsonPlaquettesWithFreeLinks4D.step_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformAngularSeparationOfWilsonPlaquettesWithFreeLinks4D.step_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformAngularSeparationOfWilsonPlaquettesWithFreeLinks4D.angle_cos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformAngularSeparationOfWilsonPlaquettesWithFreeLinks4D.angle_facts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformAngularSeparationOfWilsonPlaquettesWithFreeLinks4D.strength_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformAngularSeparationOfWilsonPlaquettesWithFreeLinks4D.strength_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformAngularSeparationOfWilsonPlaquettesWithFreeLinks4D.strength_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformAngularSeparationOfWilsonPlaquettesWithFreeLinks4D.strength_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformAngularSeparationOfWilsonPlaquettesWithFreeLinks4D.test_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformAngularSeparationOfWilsonPlaquettesWithFreeLinks4D.test_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformAngularSeparationOfWilsonPlaquettesWithFreeLinks4D.test_far' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformAngularSeparationOfWilsonPlaquettesWithFreeLinks4D.one_face' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformAngularSeparationOfWilsonPlaquettesWithFreeLinks4D.rotation_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformAngularSeparationOfWilsonPlaquettesWithFreeLinks4D.choose_sign' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformAngularSeparationOfWilsonPlaquettesWithFreeLinks4D.pivot_move' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformAngularSeparationOfWilsonPlaquettesWithFreeLinks4D.zero_move' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformAngularSeparationOfWilsonPlaquettesWithFreeLinks4D.zero_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformAngularSeparationOfWilsonPlaquettesWithFreeLinks4D.mark_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformAngularSeparationOfWilsonPlaquettesWithFreeLinks4D.exposed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformAngularSeparationOfWilsonPlaquettesWithFreeLinks4D.translated_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformAngularSeparationOfWilsonPlaquettesWithFreeLinks4D.translated_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformAngularSeparationOfWilsonPlaquettesWithFreeLinks4D.pointwise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformAngularSeparationOfWilsonPlaquettesWithFreeLinks4D.one_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformAngularSeparationOfWilsonPlaquettesWithFreeLinks4D.free_hol' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformAngularSeparationOfWilsonPlaquettesWithFreeLinks4D.separation_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformAngularSeparationOfWilsonPlaquettesWithFreeLinks4D.family' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformAngularSeparationOfWilsonPlaquettesWithFreeLinks4D.weighted_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformAngularSeparationOfWilsonPlaquettesWithFreeLinks4D.payment_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformAngularSeparationOfWilsonPlaquettesWithFreeLinks4D.payment_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformAngularSeparationOfWilsonPlaquettesWithFreeLinks4D.payment_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformAngularSeparationOfWilsonPlaquettesWithFreeLinks4D.payment_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformAngularSeparationOfWilsonPlaquettesWithFreeLinks4D.lower_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

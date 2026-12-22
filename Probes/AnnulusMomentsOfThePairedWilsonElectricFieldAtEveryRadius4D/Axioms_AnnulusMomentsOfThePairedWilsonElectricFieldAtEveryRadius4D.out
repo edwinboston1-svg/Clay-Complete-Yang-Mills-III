@@ -1,0 +1,43 @@
+'Aperanton.AnnulusMomentsOfThePairedWilsonElectricFieldAtEveryRadius4D.scale_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnulusMomentsOfThePairedWilsonElectricFieldAtEveryRadius4D.power_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnulusMomentsOfThePairedWilsonElectricFieldAtEveryRadius4D.cosh_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnulusMomentsOfThePairedWilsonElectricFieldAtEveryRadius4D.factorial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnulusMomentsOfThePairedWilsonElectricFieldAtEveryRadius4D.exponential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnulusMomentsOfThePairedWilsonElectricFieldAtEveryRadius4D.cosh_all' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnulusMomentsOfThePairedWilsonElectricFieldAtEveryRadius4D.exp_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnulusMomentsOfThePairedWilsonElectricFieldAtEveryRadius4D.exp_abs_center' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnulusMomentsOfThePairedWilsonElectricFieldAtEveryRadius4D.cast_field' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnulusMomentsOfThePairedWilsonElectricFieldAtEveryRadius4D.box_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnulusMomentsOfThePairedWilsonElectricFieldAtEveryRadius4D.paired_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnulusMomentsOfThePairedWilsonElectricFieldAtEveryRadius4D.strength_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnulusMomentsOfThePairedWilsonElectricFieldAtEveryRadius4D.cube_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnulusMomentsOfThePairedWilsonElectricFieldAtEveryRadius4D.annulus_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

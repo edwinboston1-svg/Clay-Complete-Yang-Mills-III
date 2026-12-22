@@ -1,0 +1,103 @@
+'Aperanton.ConditionalWilsonResamplingAcrossTwoSeparatedSetsOfTimes4D.nest' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingAcrossTwoSeparatedSetsOfTimes4D.patch_disjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingAcrossTwoSeparatedSetsOfTimes4D.patch_take' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingAcrossTwoSeparatedSetsOfTimes4D.ignore_less' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingAcrossTwoSeparatedSetsOfTimes4D.ignore_part' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingAcrossTwoSeparatedSetsOfTimes4D.patch_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingAcrossTwoSeparatedSetsOfTimes4D.integrate_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingAcrossTwoSeparatedSetsOfTimes4D.norm_twice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingAcrossTwoSeparatedSetsOfTimes4D.norm_pull' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingAcrossTwoSeparatedSetsOfTimes4D.pair_integrated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingAcrossTwoSeparatedSetsOfTimes4D.without_middle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingAcrossTwoSeparatedSetsOfTimes4D.tower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingAcrossTwoSeparatedSetsOfTimes4D.factor_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingAcrossTwoSeparatedSetsOfTimes4D.Split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingAcrossTwoSeparatedSetsOfTimes4D.factor_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingAcrossTwoSeparatedSetsOfTimes4D.complementary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingAcrossTwoSeparatedSetsOfTimes4D.bill_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingAcrossTwoSeparatedSetsOfTimes4D.joint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingAcrossTwoSeparatedSetsOfTimes4D.joint_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingAcrossTwoSeparatedSetsOfTimes4D.joint_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingAcrossTwoSeparatedSetsOfTimes4D.pairing_unchanged' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingAcrossTwoSeparatedSetsOfTimes4D.integrate_unmarked' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingAcrossTwoSeparatedSetsOfTimes4D.cost_unchanged' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingAcrossTwoSeparatedSetsOfTimes4D.joint_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingAcrossTwoSeparatedSetsOfTimes4D.joint_triangle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingAcrossTwoSeparatedSetsOfTimes4D.between' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingAcrossTwoSeparatedSetsOfTimes4D.two_sets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingAcrossTwoSeparatedSetsOfTimes4D.ShortRuns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingAcrossTwoSeparatedSetsOfTimes4D.split_or_short' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingAcrossTwoSeparatedSetsOfTimes4D.edge_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingAcrossTwoSeparatedSetsOfTimes4D.body_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingAcrossTwoSeparatedSetsOfTimes4D.real_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingAcrossTwoSeparatedSetsOfTimes4D.fragmented' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonResamplingAcrossTwoSeparatedSetsOfTimes4D.retained_sets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

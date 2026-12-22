@@ -1,0 +1,80 @@
+'Aperanton.RadialProjectionOfLatticeFacesFromADualSite4D.ht_attained' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialProjectionOfLatticeFacesFromADualSite4D.coord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialProjectionOfLatticeFacesFromADualSite4D.size_coord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialProjectionOfLatticeFacesFromADualSite4D.size_attained' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialProjectionOfLatticeFacesFromADualSite4D.size_compare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialProjectionOfLatticeFacesFromADualSite4D.size_compare_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialProjectionOfLatticeFacesFromADualSite4D.ht_diff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialProjectionOfLatticeFacesFromADualSite4D.point_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialProjectionOfLatticeFacesFromADualSite4D.axis_interval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialProjectionOfLatticeFacesFromADualSite4D.point_coord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialProjectionOfLatticeFacesFromADualSite4D.point_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialProjectionOfLatticeFacesFromADualSite4D.point_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialProjectionOfLatticeFacesFromADualSite4D.point_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialProjectionOfLatticeFacesFromADualSite4D.factor_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialProjectionOfLatticeFacesFromADualSite4D.factor_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialProjectionOfLatticeFacesFromADualSite4D.rounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialProjectionOfLatticeFacesFromADualSite4D.image_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialProjectionOfLatticeFacesFromADualSite4D.factor_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialProjectionOfLatticeFacesFromADualSite4D.expanded_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialProjectionOfLatticeFacesFromADualSite4D.close_round' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialProjectionOfLatticeFacesFromADualSite4D.close_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialProjectionOfLatticeFacesFromADualSite4D.inside_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialProjectionOfLatticeFacesFromADualSite4D.bottom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialProjectionOfLatticeFacesFromADualSite4D.left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialProjectionOfLatticeFacesFromADualSite4D.top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RadialProjectionOfLatticeFacesFromADualSite4D.right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadialProjectionOfLatticeFacesFromADualSite4D.exterior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

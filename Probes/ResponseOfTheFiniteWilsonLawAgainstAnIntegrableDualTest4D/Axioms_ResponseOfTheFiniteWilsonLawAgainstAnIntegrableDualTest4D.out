@@ -1,0 +1,13 @@
+'Aperanton.ResponseOfTheFiniteWilsonLawAgainstAnIntegrableDualTest4D.integrable_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResponseOfTheFiniteWilsonLawAgainstAnIntegrableDualTest4D.tilt_test_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResponseOfTheFiniteWilsonLawAgainstAnIntegrableDualTest4D.mean_test_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResponseOfTheFiniteWilsonLawAgainstAnIntegrableDualTest4D.covariance_centre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,12 @@
+import Aperanton.SplitOfTheDeterminantOfTheBlockHessianIntoTracesASumOverSetsOfSitesAndARemainder4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.DeterminantSplit.posDef_logDet_sub_mercator_abs_le
+#print axioms Aperanton.DeterminantSplit.posDef_inv_sqrt_det_mercator_split
+#print axioms Aperanton.DeterminantSplit.posDef_logDet_second_order
+#print axioms Aperanton.DeterminantSplit.trace_first_two_orders_as_sums_over_sets
+#print axioms Aperanton.DeterminantSplit.posDef_logDet_polymer_split
+#print axioms Aperanton.DeterminantSplit.curvedQuadHessMat_twoBg_logDet_mercator
+#print axioms Aperanton.DeterminantSplit.curvedQuadHessMat_smallLink_logDet_mercator
+#print axioms Aperanton.DeterminantSplit.curvedQuadHessMat_smoothBackground_logDet_mercator

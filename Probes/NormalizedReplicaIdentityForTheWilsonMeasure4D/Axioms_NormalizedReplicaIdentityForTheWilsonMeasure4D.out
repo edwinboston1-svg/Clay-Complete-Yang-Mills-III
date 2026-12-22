@@ -1,0 +1,101 @@
+'Aperanton.NormalizedReplicaIdentityForTheWilsonMeasure4D.joinSlabs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedReplicaIdentityForTheWilsonMeasure4D.slab' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedReplicaIdentityForTheWilsonMeasure4D.continuous_slab' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedReplicaIdentityForTheWilsonMeasure4D.slab_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedReplicaIdentityForTheWilsonMeasure4D.join_slab' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedReplicaIdentityForTheWilsonMeasure4D.slab_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedReplicaIdentityForTheWilsonMeasure4D.mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedReplicaIdentityForTheWilsonMeasure4D.mass_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedReplicaIdentityForTheWilsonMeasure4D.endpointLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedReplicaIdentityForTheWilsonMeasure4D.endpointLaw_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedReplicaIdentityForTheWilsonMeasure4D.wilsonLayer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedReplicaIdentityForTheWilsonMeasure4D.wilsonLayer_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedReplicaIdentityForTheWilsonMeasure4D.wilsonLayer_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedReplicaIdentityForTheWilsonMeasure4D.wilsonLayer_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedReplicaIdentityForTheWilsonMeasure4D.wilsonSlab' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedReplicaIdentityForTheWilsonMeasure4D.oppositeCuts' depends on axioms: [propext, Quot.sound]
+'Aperanton.NormalizedReplicaIdentityForTheWilsonMeasure4D.ymExpect4D_oppositeCuts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedReplicaIdentityForTheWilsonMeasure4D.wilson_partition_eq_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedReplicaIdentityForTheWilsonMeasure4D.wilson_doubled_partition_eq_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedReplicaIdentityForTheWilsonMeasure4D.Cuts' does not depend on any axioms
+'Aperanton.NormalizedReplicaIdentityForTheWilsonMeasure4D.direct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedReplicaIdentityForTheWilsonMeasure4D.crossed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedReplicaIdentityForTheWilsonMeasure4D.eta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedReplicaIdentityForTheWilsonMeasure4D.replica_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedReplicaIdentityForTheWilsonMeasure4D.eta_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedReplicaIdentityForTheWilsonMeasure4D.eta_abs_lt_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedReplicaIdentityForTheWilsonMeasure4D.replica_le_twice_second_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedReplicaIdentityForTheWilsonMeasure4D.spatial' does not depend on any axioms
+'Aperanton.NormalizedReplicaIdentityForTheWilsonMeasure4D.WilsonSlice' does not depend on any axioms
+'Aperanton.NormalizedReplicaIdentityForTheWilsonMeasure4D.wilsonEndpointLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedReplicaIdentityForTheWilsonMeasure4D.wilsonReplicaLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedReplicaIdentityForTheWilsonMeasure4D.wilsonEndpointLaw_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedReplicaIdentityForTheWilsonMeasure4D.wilsonReplicaLaw_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedReplicaIdentityForTheWilsonMeasure4D.wilsonEta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedReplicaIdentityForTheWilsonMeasure4D.normalized_replica_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedReplicaIdentityForTheWilsonMeasure4D.cold_of_replica_second_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

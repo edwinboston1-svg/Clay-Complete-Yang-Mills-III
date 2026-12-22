@@ -1,0 +1,139 @@
+'Aperanton.ConditionalWilsonIdentitiesInTransportedPauliFrames4D.link_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonIdentitiesInTransportedPauliFrames4D.weight_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonIdentitiesInTransportedPauliFrames4D.weight_move' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonIdentitiesInTransportedPauliFrames4D.fixed_move' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonIdentitiesInTransportedPauliFrames4D.average_move' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonIdentitiesInTransportedPauliFrames4D.skew_move' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonIdentitiesInTransportedPauliFrames4D.skew_ward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonIdentitiesInTransportedPauliFrames4D.pauli_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonIdentitiesInTransportedPauliFrames4D.rotation_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonIdentitiesInTransportedPauliFrames4D.rotation_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonIdentitiesInTransportedPauliFrames4D.rotation_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonIdentitiesInTransportedPauliFrames4D.char_pauli' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonIdentitiesInTransportedPauliFrames4D.char_rotation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonIdentitiesInTransportedPauliFrames4D.char_between' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonIdentitiesInTransportedPauliFrames4D.move_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonIdentitiesInTransportedPauliFrames4D.move_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonIdentitiesInTransportedPauliFrames4D.move_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonIdentitiesInTransportedPauliFrames4D.face_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonIdentitiesInTransportedPauliFrames4D.kick_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonIdentitiesInTransportedPauliFrames4D.incident_move' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonIdentitiesInTransportedPauliFrames4D.kick_move' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonIdentitiesInTransportedPauliFrames4D.force_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonIdentitiesInTransportedPauliFrames4D.kick_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonIdentitiesInTransportedPauliFrames4D.face_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonIdentitiesInTransportedPauliFrames4D.cost_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonIdentitiesInTransportedPauliFrames4D.changeCost_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonIdentitiesInTransportedPauliFrames4D.moving_ward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonIdentitiesInTransportedPauliFrames4D.baseFrame_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonIdentitiesInTransportedPauliFrames4D.reading_char' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonIdentitiesInTransportedPauliFrames4D.field_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonIdentitiesInTransportedPauliFrames4D.sides_distinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonIdentitiesInTransportedPauliFrames4D.sideB_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonIdentitiesInTransportedPauliFrames4D.sideC_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonIdentitiesInTransportedPauliFrames4D.incidence_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonIdentitiesInTransportedPauliFrames4D.rotation_conj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonIdentitiesInTransportedPauliFrames4D.kick_field' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonIdentitiesInTransportedPauliFrames4D.force_divergence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonIdentitiesInTransportedPauliFrames4D.field_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonIdentitiesInTransportedPauliFrames4D.linear_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonIdentitiesInTransportedPauliFrames4D.contact_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonIdentitiesInTransportedPauliFrames4D.linear_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonIdentitiesInTransportedPauliFrames4D.moments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonIdentitiesInTransportedPauliFrames4D.row_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonIdentitiesInTransportedPauliFrames4D.contact_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonIdentitiesInTransportedPauliFrames4D.discrepancy_abs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalWilsonIdentitiesInTransportedPauliFrames4D.discrepancy_exponential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

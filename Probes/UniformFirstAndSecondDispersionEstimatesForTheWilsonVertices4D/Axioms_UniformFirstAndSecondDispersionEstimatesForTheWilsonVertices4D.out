@@ -1,0 +1,19 @@
+'Aperanton.UniformFirstAndSecondDispersionEstimatesForTheWilsonVertices4D.at_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformFirstAndSecondDispersionEstimatesForTheWilsonVertices4D.first_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformFirstAndSecondDispersionEstimatesForTheWilsonVertices4D.enlarge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformFirstAndSecondDispersionEstimatesForTheWilsonVertices4D.finite_controls' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformFirstAndSecondDispersionEstimatesForTheWilsonVertices4D.first_estimates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformFirstAndSecondDispersionEstimatesForTheWilsonVertices4D.second_estimates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

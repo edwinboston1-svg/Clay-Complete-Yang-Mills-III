@@ -1,0 +1,79 @@
+'Aperanton.AveragingPinnedWilsonTiltsAgainstTheOriginalInteriorLaw4D.mean_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragingPinnedWilsonTiltsAgainstTheOriginalInteriorLaw4D.compared_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragingPinnedWilsonTiltsAgainstTheOriginalInteriorLaw4D.interpolate_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragingPinnedWilsonTiltsAgainstTheOriginalInteriorLaw4D.interpolate_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragingPinnedWilsonTiltsAgainstTheOriginalInteriorLaw4D.raw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragingPinnedWilsonTiltsAgainstTheOriginalInteriorLaw4D.tested' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragingPinnedWilsonTiltsAgainstTheOriginalInteriorLaw4D.total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragingPinnedWilsonTiltsAgainstTheOriginalInteriorLaw4D.path_joint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragingPinnedWilsonTiltsAgainstTheOriginalInteriorLaw4D.raw_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragingPinnedWilsonTiltsAgainstTheOriginalInteriorLaw4D.raw_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragingPinnedWilsonTiltsAgainstTheOriginalInteriorLaw4D.total_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragingPinnedWilsonTiltsAgainstTheOriginalInteriorLaw4D.tested_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragingPinnedWilsonTiltsAgainstTheOriginalInteriorLaw4D.atPin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragingPinnedWilsonTiltsAgainstTheOriginalInteriorLaw4D.atPin_formula' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragingPinnedWilsonTiltsAgainstTheOriginalInteriorLaw4D.atPin_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragingPinnedWilsonTiltsAgainstTheOriginalInteriorLaw4D.atPin_known' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragingPinnedWilsonTiltsAgainstTheOriginalInteriorLaw4D.atPin_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragingPinnedWilsonTiltsAgainstTheOriginalInteriorLaw4D.directCorners' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragingPinnedWilsonTiltsAgainstTheOriginalInteriorLaw4D.inside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragingPinnedWilsonTiltsAgainstTheOriginalInteriorLaw4D.majorant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragingPinnedWilsonTiltsAgainstTheOriginalInteriorLaw4D.atPin_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragingPinnedWilsonTiltsAgainstTheOriginalInteriorLaw4D.majorant_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragingPinnedWilsonTiltsAgainstTheOriginalInteriorLaw4D.majorant_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragingPinnedWilsonTiltsAgainstTheOriginalInteriorLaw4D.majorant_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragingPinnedWilsonTiltsAgainstTheOriginalInteriorLaw4D.all_tilts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragingPinnedWilsonTiltsAgainstTheOriginalInteriorLaw4D.pin_exception' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

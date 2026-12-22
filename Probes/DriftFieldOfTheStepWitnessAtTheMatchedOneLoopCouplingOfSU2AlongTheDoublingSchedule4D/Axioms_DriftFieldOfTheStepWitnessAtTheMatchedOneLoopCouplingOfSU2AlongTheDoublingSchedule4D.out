@@ -1,0 +1,11 @@
+'Aperanton.MatchedDrift.faithfulOneLoopSlope_su2F' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.MatchedDrift.faithfulOneLoopShift2_su2F' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.MatchedDrift.coarseCoupling_sub_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.MatchedDrift.drift_field_at_matched_coupling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.MatchedDrift.coarseCoupling_dyadic_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.MatchedDrift.sq_mul_three_quarters_pow_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.MatchedDrift.drift_field_along_doubling_schedule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.MatchedDrift.drift_field_along_doubling_schedule_with_two_loop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

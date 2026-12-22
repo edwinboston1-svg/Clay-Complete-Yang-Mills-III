@@ -1,0 +1,22 @@
+'Aperanton.DialResponseOfTheHessianFormAtEveryDialAndOfTheStiffnessTensor4D.hasDerivAt_hessFormW_dial_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DialResponseOfTheHessianFormAtEveryDialAndOfTheStiffnessTensor4D.exists_hessFormW_dial_sub_eq_dialCumulantForm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DialResponseOfTheHessianFormAtEveryDialAndOfTheStiffnessTensor4D.hasDerivAt_hessKernelW_dial_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DialResponseOfTheHessianFormAtEveryDialAndOfTheStiffnessTensor4D.hasDerivAt_stiffTensor_dial_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DialResponseOfTheHessianFormAtEveryDialAndOfTheStiffnessTensor4D.exists_stiffTensor_dial_sub_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DialResponseOfTheHessianFormAtEveryDialAndOfTheStiffnessTensor4D.exists_hessFormW_dial_sub_eq_dialCumulantForm_ladder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DialResponseOfTheHessianFormAtEveryDialAndOfTheStiffnessTensor4D.hasDerivAt_stiffTensor_dial_at_ladder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

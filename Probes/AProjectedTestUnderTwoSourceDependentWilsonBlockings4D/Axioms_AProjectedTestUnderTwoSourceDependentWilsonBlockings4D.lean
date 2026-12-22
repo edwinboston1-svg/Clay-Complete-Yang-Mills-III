@@ -1,0 +1,7 @@
+import Aperanton.AProjectedTestUnderTwoSourceDependentWilsonBlockings4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.AProjectedTestUnderTwoSourceDependentWilsonBlockings4D.blocked_test_eq
+#print axioms Aperanton.AProjectedTestUnderTwoSourceDependentWilsonBlockings4D.blocked_test_deriv
+#print axioms Aperanton.AProjectedTestUnderTwoSourceDependentWilsonBlockings4D.blocked_test_centre

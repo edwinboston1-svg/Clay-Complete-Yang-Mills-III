@@ -1,0 +1,44 @@
+'Aperanton.WilsonShellEnergyFromOneSeparatedPair4D.pair_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonShellEnergyFromOneSeparatedPair4D.pair_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonShellEnergyFromOneSeparatedPair4D.raw_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonShellEnergyFromOneSeparatedPair4D.axis_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonShellEnergyFromOneSeparatedPair4D.axis_shell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonShellEnergyFromOneSeparatedPair4D.axis_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WilsonShellEnergyFromOneSeparatedPair4D.axis_separated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonShellEnergyFromOneSeparatedPair4D.model_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonShellEnergyFromOneSeparatedPair4D.match_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonShellEnergyFromOneSeparatedPair4D.spacing_eighth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonShellEnergyFromOneSeparatedPair4D.enough_room' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonShellEnergyFromOneSeparatedPair4D.energy_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonShellEnergyFromOneSeparatedPair4D.match_uniform_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonShellEnergyFromOneSeparatedPair4D.unit_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonShellEnergyFromOneSeparatedPair4D.shifted_large' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonShellEnergyFromOneSeparatedPair4D.raw_le_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonShellEnergyFromOneSeparatedPair4D.physical_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

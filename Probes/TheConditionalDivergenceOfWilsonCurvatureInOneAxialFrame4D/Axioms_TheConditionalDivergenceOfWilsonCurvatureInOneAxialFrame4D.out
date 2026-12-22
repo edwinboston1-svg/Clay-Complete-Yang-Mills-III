@@ -1,0 +1,178 @@
+'Aperanton.TheConditionalDivergenceOfWilsonCurvatureInOneAxialFrame4D.defect_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalDivergenceOfWilsonCurvatureInOneAxialFrame4D.defect_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalDivergenceOfWilsonCurvatureInOneAxialFrame4D.defect_dist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalDivergenceOfWilsonCurvatureInOneAxialFrame4D.AreaBound.refl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalDivergenceOfWilsonCurvatureInOneAxialFrame4D.AreaBound.of_face' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalDivergenceOfWilsonCurvatureInOneAxialFrame4D.AreaBound.mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalDivergenceOfWilsonCurvatureInOneAxialFrame4D.AreaBound.change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalDivergenceOfWilsonCurvatureInOneAxialFrame4D.AreaBound.symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalDivergenceOfWilsonCurvatureInOneAxialFrame4D.AreaBound.trans' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalDivergenceOfWilsonCurvatureInOneAxialFrame4D.AreaBound.mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalDivergenceOfWilsonCurvatureInOneAxialFrame4D.axial_tree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalDivergenceOfWilsonCurvatureInOneAxialFrame4D.preceding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalDivergenceOfWilsonCurvatureInOneAxialFrame4D.first_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalDivergenceOfWilsonCurvatureInOneAxialFrame4D.axial_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalDivergenceOfWilsonCurvatureInOneAxialFrame4D.axial_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalDivergenceOfWilsonCurvatureInOneAxialFrame4D.shift_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalDivergenceOfWilsonCurvatureInOneAxialFrame4D.AreaBound.shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalDivergenceOfWilsonCurvatureInOneAxialFrame4D.leg_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalDivergenceOfWilsonCurvatureInOneAxialFrame4D.axial_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalDivergenceOfWilsonCurvatureInOneAxialFrame4D.site_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalDivergenceOfWilsonCurvatureInOneAxialFrame4D.frame_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalDivergenceOfWilsonCurvatureInOneAxialFrame4D.adjacent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalDivergenceOfWilsonCurvatureInOneAxialFrame4D.legs_close' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalDivergenceOfWilsonCurvatureInOneAxialFrame4D.frames_close' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalDivergenceOfWilsonCurvatureInOneAxialFrame4D.bypass_exists' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheConditionalDivergenceOfWilsonCurvatureInOneAxialFrame4D.erase_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalDivergenceOfWilsonCurvatureInOneAxialFrame4D.erase_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalDivergenceOfWilsonCurvatureInOneAxialFrame4D.erase_close' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalDivergenceOfWilsonCurvatureInOneAxialFrame4D.fixedSite_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalDivergenceOfWilsonCurvatureInOneAxialFrame4D.fixedFrames_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalDivergenceOfWilsonCurvatureInOneAxialFrame4D.adapted_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalDivergenceOfWilsonCurvatureInOneAxialFrame4D.site_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalDivergenceOfWilsonCurvatureInOneAxialFrame4D.frames_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalDivergenceOfWilsonCurvatureInOneAxialFrame4D.height_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalDivergenceOfWilsonCurvatureInOneAxialFrame4D.step_inside' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheConditionalDivergenceOfWilsonCurvatureInOneAxialFrame4D.inside_base' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheConditionalDivergenceOfWilsonCurvatureInOneAxialFrame4D.face_base' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalDivergenceOfWilsonCurvatureInOneAxialFrame4D.length_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalDivergenceOfWilsonCurvatureInOneAxialFrame4D.frame_close' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalDivergenceOfWilsonCurvatureInOneAxialFrame4D.field_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalDivergenceOfWilsonCurvatureInOneAxialFrame4D.field_distance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalDivergenceOfWilsonCurvatureInOneAxialFrame4D.changePair_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalDivergenceOfWilsonCurvatureInOneAxialFrame4D.changePair_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalDivergenceOfWilsonCurvatureInOneAxialFrame4D.thirdBound_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalDivergenceOfWilsonCurvatureInOneAxialFrame4D.third_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalDivergenceOfWilsonCurvatureInOneAxialFrame4D.mixed_third' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalDivergenceOfWilsonCurvatureInOneAxialFrame4D.cost_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalDivergenceOfWilsonCurvatureInOneAxialFrame4D.cost_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalDivergenceOfWilsonCurvatureInOneAxialFrame4D.changePair_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalDivergenceOfWilsonCurvatureInOneAxialFrame4D.flux_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalDivergenceOfWilsonCurvatureInOneAxialFrame4D.flux_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalDivergenceOfWilsonCurvatureInOneAxialFrame4D.flux_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalDivergenceOfWilsonCurvatureInOneAxialFrame4D.flux_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalDivergenceOfWilsonCurvatureInOneAxialFrame4D.avg_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalDivergenceOfWilsonCurvatureInOneAxialFrame4D.avg_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalDivergenceOfWilsonCurvatureInOneAxialFrame4D.remainder_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalDivergenceOfWilsonCurvatureInOneAxialFrame4D.axial_divergence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalDivergenceOfWilsonCurvatureInOneAxialFrame4D.flatError_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalDivergenceOfWilsonCurvatureInOneAxialFrame4D.face_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalDivergenceOfWilsonCurvatureInOneAxialFrame4D.flat_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

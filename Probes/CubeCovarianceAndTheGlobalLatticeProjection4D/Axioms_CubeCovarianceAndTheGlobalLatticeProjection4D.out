@@ -1,0 +1,21 @@
+'Aperanton.CubeCovarianceAndTheGlobalLatticeProjection4D.covariance_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubeCovarianceAndTheGlobalLatticeProjection4D.tile_at' depends on axioms: [propext, Quot.sound]
+'Aperanton.CubeCovarianceAndTheGlobalLatticeProjection4D.origin_face' depends on axioms: [propext, Quot.sound]
+'Aperanton.CubeCovarianceAndTheGlobalLatticeProjection4D.entry_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubeCovarianceAndTheGlobalLatticeProjection4D.pair_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubeCovarianceAndTheGlobalLatticeProjection4D.cube_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubeCovarianceAndTheGlobalLatticeProjection4D.pairKernel_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubeCovarianceAndTheGlobalLatticeProjection4D.plane_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

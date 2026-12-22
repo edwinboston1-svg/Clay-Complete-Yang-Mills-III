@@ -1,0 +1,360 @@
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.siteCost_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.half_loss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.deficit_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.deficit_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.charge_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.charge_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.exponential_tilt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.full_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.plane_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.joint_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.starts_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.inside_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.inside_charge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.wire_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.wire_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.outgoing_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.charged_faces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.excess_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.family_charge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.linkCost_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.price_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.wire_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.wires_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.back_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.conditional_charge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.bare_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.integrate_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.Controlled.mass_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.Controlled.decrease' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.Controlled.step_high_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.Controlled.step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.iterate_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.price_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.iterated_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.wilson_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.retained_joint_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.faces_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.charge_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.mem_rough' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.clean_site' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.dirty_charge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.dirty_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.price_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.toll_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.Controlled.mass_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.bounded_source' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.Source.integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.Controlled.discard_dirty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.discard_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.discard_union' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.pockets_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.tail_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.pocketRate_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.Controlled.discard_pockets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.Controlled.discard_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.crossing_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.separating_shell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.Controlled.discard_crossings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.join_preserves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.join_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.localIntegral_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.split_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.local_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.local_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.exterior_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.outerCost_univ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.exterior_loss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.exterior_crossings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.threshold_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.depth_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.depth_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.depth_rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.rate_vanishes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.box_identity' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.box_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.interval_inputs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.interval_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.exceptional_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.all_shells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.change_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.law_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.global_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.removed_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.keep_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.keep_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.under_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.under_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.under_keep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.signed_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.signed_keep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.error_summable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.interval_removed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.interval_sources' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.simultaneous_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.interval_all_cuts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.interval_totals' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.all_cut_sources' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.comparison_error_summable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.both_volumes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.back_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.survival_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.transpose_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.transpose_all_cuts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.cut_moment_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.charge_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.cut_moment_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.cut_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.total_cut_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.cut_mean_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.cut_log_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.cut_mean_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.comparison_derivatives' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.response_error_summable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.interval_responses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.signed_error_summable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.signed_responses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.Source.weighted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.Controlled.source_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.all_cuts_weighted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalExponentialControlOfWilsonPlaquettesAndRetainedCells4D.weighted_interval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

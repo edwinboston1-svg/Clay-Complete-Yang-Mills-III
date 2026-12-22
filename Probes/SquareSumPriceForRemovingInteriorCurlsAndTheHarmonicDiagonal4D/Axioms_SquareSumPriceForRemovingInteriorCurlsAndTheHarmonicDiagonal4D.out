@@ -1,0 +1,28 @@
+'Aperanton.SquareSumPriceForRemovingInteriorCurlsAndTheHarmonicDiagonal4D.weighted_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquareSumPriceForRemovingInteriorCurlsAndTheHarmonicDiagonal4D.twoPrice_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquareSumPriceForRemovingInteriorCurlsAndTheHarmonicDiagonal4D.mix_interior_w' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquareSumPriceForRemovingInteriorCurlsAndTheHarmonicDiagonal4D.projected_pair_w' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquareSumPriceForRemovingInteriorCurlsAndTheHarmonicDiagonal4D.projected_face_w' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquareSumPriceForRemovingInteriorCurlsAndTheHarmonicDiagonal4D.projected_shell_w' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquareSumPriceForRemovingInteriorCurlsAndTheHarmonicDiagonal4D.harmonic_norm_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquareSumPriceForRemovingInteriorCurlsAndTheHarmonicDiagonal4D.harmonic_diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquareSumPriceForRemovingInteriorCurlsAndTheHarmonicDiagonal4D.harmonic_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

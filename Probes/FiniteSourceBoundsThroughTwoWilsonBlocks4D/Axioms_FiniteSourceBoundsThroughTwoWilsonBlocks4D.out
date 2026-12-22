@@ -1,0 +1,25 @@
+'Aperanton.FiniteSourceBoundsThroughTwoWilsonBlocks4D.log_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteSourceBoundsThroughTwoWilsonBlocks4D.retained_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteSourceBoundsThroughTwoWilsonBlocks4D.mass_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteSourceBoundsThroughTwoWilsonBlocks4D.signed_mass_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteSourceBoundsThroughTwoWilsonBlocks4D.ball_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteSourceBoundsThroughTwoWilsonBlocks4D.annulus_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteSourceBoundsThroughTwoWilsonBlocks4D.annulus_scaled_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteSourceBoundsThroughTwoWilsonBlocks4D.annulus_exponential_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

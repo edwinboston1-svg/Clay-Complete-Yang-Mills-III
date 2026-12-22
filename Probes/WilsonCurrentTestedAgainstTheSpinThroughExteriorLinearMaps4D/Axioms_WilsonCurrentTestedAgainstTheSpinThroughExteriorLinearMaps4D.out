@@ -1,0 +1,91 @@
+'Aperanton.WilsonCurrentTestedAgainstTheSpinThroughExteriorLinearMaps4D.Test.one_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonCurrentTestedAgainstTheSpinThroughExteriorLinearMaps4D.Test.div_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonCurrentTestedAgainstTheSpinThroughExteriorLinearMaps4D.Test.test_derivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonCurrentTestedAgainstTheSpinThroughExteriorLinearMaps4D.Test.axis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonCurrentTestedAgainstTheSpinThroughExteriorLinearMaps4D.Test.ward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonCurrentTestedAgainstTheSpinThroughExteriorLinearMaps4D.Exterior.sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonCurrentTestedAgainstTheSpinThroughExteriorLinearMaps4D.Exterior.comp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonCurrentTestedAgainstTheSpinThroughExteriorLinearMaps4D.exterior_green' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonCurrentTestedAgainstTheSpinThroughExteriorLinearMaps4D.exterior_flow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonCurrentTestedAgainstTheSpinThroughExteriorLinearMaps4D.source_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonCurrentTestedAgainstTheSpinThroughExteriorLinearMaps4D.derive_field' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonCurrentTestedAgainstTheSpinThroughExteriorLinearMaps4D.Exterior.test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonCurrentTestedAgainstTheSpinThroughExteriorLinearMaps4D.Exterior.trace_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonCurrentTestedAgainstTheSpinThroughExteriorLinearMaps4D.Exterior.response_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonCurrentTestedAgainstTheSpinThroughExteriorLinearMaps4D.Exterior.ward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonCurrentTestedAgainstTheSpinThroughExteriorLinearMaps4D.basis_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonCurrentTestedAgainstTheSpinThroughExteriorLinearMaps4D.tangent_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonCurrentTestedAgainstTheSpinThroughExteriorLinearMaps4D.unit_source' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonCurrentTestedAgainstTheSpinThroughExteriorLinearMaps4D.trace_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonCurrentTestedAgainstTheSpinThroughExteriorLinearMaps4D.Exterior.estimate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonCurrentTestedAgainstTheSpinThroughExteriorLinearMaps4D.heat_response' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonCurrentTestedAgainstTheSpinThroughExteriorLinearMaps4D.difference_exterior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonCurrentTestedAgainstTheSpinThroughExteriorLinearMaps4D.difference_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonCurrentTestedAgainstTheSpinThroughExteriorLinearMaps4D.difference_response' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonCurrentTestedAgainstTheSpinThroughExteriorLinearMaps4D.twice_exterior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonCurrentTestedAgainstTheSpinThroughExteriorLinearMaps4D.interaction_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonCurrentTestedAgainstTheSpinThroughExteriorLinearMaps4D.spread_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonCurrentTestedAgainstTheSpinThroughExteriorLinearMaps4D.spread_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonCurrentTestedAgainstTheSpinThroughExteriorLinearMaps4D.mean_spread' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WilsonCurrentTestedAgainstTheSpinThroughExteriorLinearMaps4D.spread_response' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

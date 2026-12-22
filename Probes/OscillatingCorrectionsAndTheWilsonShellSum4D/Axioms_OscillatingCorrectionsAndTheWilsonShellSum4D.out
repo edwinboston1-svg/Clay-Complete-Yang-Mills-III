@@ -1,0 +1,103 @@
+'Aperanton.OscillatingCorrectionsAndTheWilsonShellSum4D.level_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OscillatingCorrectionsAndTheWilsonShellSum4D.level_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OscillatingCorrectionsAndTheWilsonShellSum4D.level_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OscillatingCorrectionsAndTheWilsonShellSum4D.level_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OscillatingCorrectionsAndTheWilsonShellSum4D.scale_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OscillatingCorrectionsAndTheWilsonShellSum4D.scale_even' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OscillatingCorrectionsAndTheWilsonShellSum4D.lifted_even' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OscillatingCorrectionsAndTheWilsonShellSum4D.lift_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OscillatingCorrectionsAndTheWilsonShellSum4D.lift_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OscillatingCorrectionsAndTheWilsonShellSum4D.lift_vanishes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OscillatingCorrectionsAndTheWilsonShellSum4D.adjust_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OscillatingCorrectionsAndTheWilsonShellSum4D.scale_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OscillatingCorrectionsAndTheWilsonShellSum4D.one_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OscillatingCorrectionsAndTheWilsonShellSum4D.combined_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OscillatingCorrectionsAndTheWilsonShellSum4D.weighted_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OscillatingCorrectionsAndTheWilsonShellSum4D.telescoping' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OscillatingCorrectionsAndTheWilsonShellSum4D.joint_estimate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OscillatingCorrectionsAndTheWilsonShellSum4D.twice_top' depends on axioms: [propext, Quot.sound]
+'Aperanton.OscillatingCorrectionsAndTheWilsonShellSum4D.offset_top' depends on axioms: [propext, Quot.sound]
+'Aperanton.OscillatingCorrectionsAndTheWilsonShellSum4D.seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OscillatingCorrectionsAndTheWilsonShellSum4D.divergence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OscillatingCorrectionsAndTheWilsonShellSum4D.incompatible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OscillatingCorrectionsAndTheWilsonShellSum4D.no_unrestricted_corrections' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OscillatingCorrectionsAndTheWilsonShellSum4D.rate_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OscillatingCorrectionsAndTheWilsonShellSum4D.rate_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OscillatingCorrectionsAndTheWilsonShellSum4D.rate_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OscillatingCorrectionsAndTheWilsonShellSum4D.reverse_variation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OscillatingCorrectionsAndTheWilsonShellSum4D.row_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OscillatingCorrectionsAndTheWilsonShellSum4D.linear_growth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OscillatingCorrectionsAndTheWilsonShellSum4D.positive_part' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OscillatingCorrectionsAndTheWilsonShellSum4D.scalar_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OscillatingCorrectionsAndTheWilsonShellSum4D.uniform_rate_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OscillatingCorrectionsAndTheWilsonShellSum4D.canonical_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OscillatingCorrectionsAndTheWilsonShellSum4D.budget_of_forward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OscillatingCorrectionsAndTheWilsonShellSum4D.cold_with_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OscillatingCorrectionsAndTheWilsonShellSum4D.linear_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

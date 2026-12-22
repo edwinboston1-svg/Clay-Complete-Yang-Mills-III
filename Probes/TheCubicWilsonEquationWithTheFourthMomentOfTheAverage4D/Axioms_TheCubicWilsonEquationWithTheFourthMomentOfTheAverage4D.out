@@ -1,0 +1,52 @@
+'Aperanton.TheCubicWilsonEquationWithTheFourthMomentOfTheAverage4D.row_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCubicWilsonEquationWithTheFourthMomentOfTheAverage4D.row_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCubicWilsonEquationWithTheFourthMomentOfTheAverage4D.coefficient_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCubicWilsonEquationWithTheFourthMomentOfTheAverage4D.energy_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCubicWilsonEquationWithTheFourthMomentOfTheAverage4D.one_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCubicWilsonEquationWithTheFourthMomentOfTheAverage4D.moved_force' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCubicWilsonEquationWithTheFourthMomentOfTheAverage4D.local_contact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCubicWilsonEquationWithTheFourthMomentOfTheAverage4D.mixed_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCubicWilsonEquationWithTheFourthMomentOfTheAverage4D.mixed_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCubicWilsonEquationWithTheFourthMomentOfTheAverage4D.split_frame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCubicWilsonEquationWithTheFourthMomentOfTheAverage4D.add_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCubicWilsonEquationWithTheFourthMomentOfTheAverage4D.sharpened_contact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCubicWilsonEquationWithTheFourthMomentOfTheAverage4D.refined_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCubicWilsonEquationWithTheFourthMomentOfTheAverage4D.refined_cycle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCubicWilsonEquationWithTheFourthMomentOfTheAverage4D.remainder_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCubicWilsonEquationWithTheFourthMomentOfTheAverage4D.lap_with_fourth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheCubicWilsonEquationWithTheFourthMomentOfTheAverage4D.coefficient_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,177 @@
+'Aperanton.FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D.lap_val' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D.lap_off' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D.fw_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D.bw_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D.u_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D.fw_diff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D.bw_diff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D.dot_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D.part_dot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D.part_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D.shift_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D.part_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D.lap_pairing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D.part_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D.lap_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D.walk_val' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D.flow_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D.flow_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D.green_val' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D.green_off' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D.dissipation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D.flow_monotone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D.flow_lap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D.green_lap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D.lap_green' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D.rate_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D.step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D.decay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D.band_rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D.length_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D.length_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D.short_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D.stays' depends on axioms: [propext, Quot.sound]
+'Aperanton.FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D.reach_le' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D.same_layer' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D.flow_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D.green_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D.inv_cont_u' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D.lap_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D.flow_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D.green_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D.mass_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D.residual_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D.global_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D.wilson_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D.unit_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D.error_summable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D.wilson_reconstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D.pairing_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D.pairing_sub_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D.pairing_add_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D.pairing_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D.pairing_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D.backward_forward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D.forward_inner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D.fw_dual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D.lap_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D.walk_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D.flow_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteRangeInversionOfTheTransverseWilsonFormInOneDirection4D.green_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

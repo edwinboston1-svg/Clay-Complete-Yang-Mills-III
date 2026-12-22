@@ -1,0 +1,116 @@
+'Aperanton.ExponentialMomentsOfTransportedWilsonCurrents4D.double_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialMomentsOfTransportedWilsonCurrents4D.split_cosh' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialMomentsOfTransportedWilsonCurrents4D.cosh_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialMomentsOfTransportedWilsonCurrents4D.exponential_form' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialMomentsOfTransportedWilsonCurrents4D.signed_character' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialMomentsOfTransportedWilsonCurrents4D.wilson_cosh' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialMomentsOfTransportedWilsonCurrents4D.budget_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialMomentsOfTransportedWilsonCurrents4D.cost_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialMomentsOfTransportedWilsonCurrents4D.weighted_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialMomentsOfTransportedWilsonCurrents4D.tangent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialMomentsOfTransportedWilsonCurrents4D.weighted_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialMomentsOfTransportedWilsonCurrents4D.perLink_abs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialMomentsOfTransportedWilsonCurrents4D.mismatch_abs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialMomentsOfTransportedWilsonCurrents4D.cosh_abs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialMomentsOfTransportedWilsonCurrents4D.mismatch_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialMomentsOfTransportedWilsonCurrents4D.continuous_word' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialMomentsOfTransportedWilsonCurrents4D.continuous_weighted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialMomentsOfTransportedWilsonCurrents4D.continuous_mismatch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialMomentsOfTransportedWilsonCurrents4D.continuous_measured' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialMomentsOfTransportedWilsonCurrents4D.word_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialMomentsOfTransportedWilsonCurrents4D.weighted_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialMomentsOfTransportedWilsonCurrents4D.transport_cosh' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialMomentsOfTransportedWilsonCurrents4D.transported_cosh' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialMomentsOfTransportedWilsonCurrents4D.su2_area_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialMomentsOfTransportedWilsonCurrents4D.su2_cosh' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialMomentsOfTransportedWilsonCurrents4D.abs_cosh' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialMomentsOfTransportedWilsonCurrents4D.budget_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialMomentsOfTransportedWilsonCurrents4D.su2_scaled_cosh' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialMomentsOfTransportedWilsonCurrents4D.scaled_factorial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialMomentsOfTransportedWilsonCurrents4D.cosh_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialMomentsOfTransportedWilsonCurrents4D.su2_moderate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialMomentsOfTransportedWilsonCurrents4D.face_inj' depends on axioms: [propext, Quot.sound]
+'Aperanton.ExponentialMomentsOfTransportedWilsonCurrents4D.su2_current_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialMomentsOfTransportedWilsonCurrents4D.su2_charge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialMomentsOfTransportedWilsonCurrents4D.su2_large' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialMomentsOfTransportedWilsonCurrents4D.momentScale_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialMomentsOfTransportedWilsonCurrents4D.su2_all_orders' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialMomentsOfTransportedWilsonCurrents4D.su2_exponential_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentialMomentsOfTransportedWilsonCurrents4D.localized_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

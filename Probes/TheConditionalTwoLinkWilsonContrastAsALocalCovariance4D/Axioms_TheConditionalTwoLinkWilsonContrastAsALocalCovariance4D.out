@@ -1,0 +1,154 @@
+'Aperanton.TheConditionalTwoLinkWilsonContrastAsALocalCovariance4D.tilt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalTwoLinkWilsonContrastAsALocalCovariance4D.normZ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalTwoLinkWilsonContrastAsALocalCovariance4D.mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalTwoLinkWilsonContrastAsALocalCovariance4D.cov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalTwoLinkWilsonContrastAsALocalCovariance4D.tilt_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalTwoLinkWilsonContrastAsALocalCovariance4D.normZ_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalTwoLinkWilsonContrastAsALocalCovariance4D.numerator_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalTwoLinkWilsonContrastAsALocalCovariance4D.normZ_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalTwoLinkWilsonContrastAsALocalCovariance4D.free_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalTwoLinkWilsonContrastAsALocalCovariance4D.mean_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalTwoLinkWilsonContrastAsALocalCovariance4D.mean_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalTwoLinkWilsonContrastAsALocalCovariance4D.cov_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalTwoLinkWilsonContrastAsALocalCovariance4D.free_rise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalTwoLinkWilsonContrastAsALocalCovariance4D.mean_rise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalTwoLinkWilsonContrastAsALocalCovariance4D.average' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalTwoLinkWilsonContrastAsALocalCovariance4D.mixed_log_rect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalTwoLinkWilsonContrastAsALocalCovariance4D.expose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalTwoLinkWilsonContrastAsALocalCovariance4D.path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalTwoLinkWilsonContrastAsALocalCovariance4D.path_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalTwoLinkWilsonContrastAsALocalCovariance4D.path_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalTwoLinkWilsonContrastAsALocalCovariance4D.leftPart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalTwoLinkWilsonContrastAsALocalCovariance4D.rightPart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalTwoLinkWilsonContrastAsALocalCovariance4D.core' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalTwoLinkWilsonContrastAsALocalCovariance4D.field' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalTwoLinkWilsonContrastAsALocalCovariance4D.left_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalTwoLinkWilsonContrastAsALocalCovariance4D.right_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalTwoLinkWilsonContrastAsALocalCovariance4D.field_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalTwoLinkWilsonContrastAsALocalCovariance4D.field_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalTwoLinkWilsonContrastAsALocalCovariance4D.field_normalization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalTwoLinkWilsonContrastAsALocalCovariance4D.leftChange' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalTwoLinkWilsonContrastAsALocalCovariance4D.rightChange' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalTwoLinkWilsonContrastAsALocalCovariance4D.response' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalTwoLinkWilsonContrastAsALocalCovariance4D.integrated_response' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalTwoLinkWilsonContrastAsALocalCovariance4D.response_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalTwoLinkWilsonContrastAsALocalCovariance4D.move' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalTwoLinkWilsonContrastAsALocalCovariance4D.face_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalTwoLinkWilsonContrastAsALocalCovariance4D.bare_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalTwoLinkWilsonContrastAsALocalCovariance4D.move_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalTwoLinkWilsonContrastAsALocalCovariance4D.move_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalTwoLinkWilsonContrastAsALocalCovariance4D.other' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalTwoLinkWilsonContrastAsALocalCovariance4D.left_move' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalTwoLinkWilsonContrastAsALocalCovariance4D.right_move' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalTwoLinkWilsonContrastAsALocalCovariance4D.left_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalTwoLinkWilsonContrastAsALocalCovariance4D.right_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalTwoLinkWilsonContrastAsALocalCovariance4D.price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalTwoLinkWilsonContrastAsALocalCovariance4D.price_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalTwoLinkWilsonContrastAsALocalCovariance4D.card_space' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalTwoLinkWilsonContrastAsALocalCovariance4D.meanSquare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalTwoLinkWilsonContrastAsALocalCovariance4D.total_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalTwoLinkWilsonContrastAsALocalCovariance4D.low_of_covariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheConditionalTwoLinkWilsonContrastAsALocalCovariance4D.wall1_of_covariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

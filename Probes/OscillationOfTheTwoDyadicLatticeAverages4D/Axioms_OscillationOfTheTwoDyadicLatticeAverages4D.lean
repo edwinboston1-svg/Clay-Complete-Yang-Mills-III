@@ -1,0 +1,13 @@
+import Aperanton.OscillationOfTheTwoDyadicLatticeAverages4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.OscillationOfTheTwoDyadicLatticeAverages4D.steps_le
+#print axioms Aperanton.OscillationOfTheTwoDyadicLatticeAverages4D.one_step
+#print axioms Aperanton.OscillationOfTheTwoDyadicLatticeAverages4D.variation
+#print axioms Aperanton.OscillationOfTheTwoDyadicLatticeAverages4D.displaced
+#print axioms Aperanton.OscillationOfTheTwoDyadicLatticeAverages4D.primal_error
+#print axioms Aperanton.OscillationOfTheTwoDyadicLatticeAverages4D.dual_error
+#print axioms Aperanton.OscillationOfTheTwoDyadicLatticeAverages4D.subface_distance
+#print axioms Aperanton.OscillationOfTheTwoDyadicLatticeAverages4D.subface_size
+#print axioms Aperanton.OscillationOfTheTwoDyadicLatticeAverages4D.local_comparison

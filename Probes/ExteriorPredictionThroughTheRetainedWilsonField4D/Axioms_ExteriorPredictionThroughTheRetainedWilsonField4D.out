@@ -1,0 +1,100 @@
+'Aperanton.ExteriorPredictionThroughTheRetainedWilsonField4D.continuous_forward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorPredictionThroughTheRetainedWilsonField4D.forward_outside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorPredictionThroughTheRetainedWilsonField4D.pickup_adjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorPredictionThroughTheRetainedWilsonField4D.average_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorPredictionThroughTheRetainedWilsonField4D.average_minus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorPredictionThroughTheRetainedWilsonField4D.pickup_contraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorPredictionThroughTheRetainedWilsonField4D.score_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorPredictionThroughTheRetainedWilsonField4D.score_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorPredictionThroughTheRetainedWilsonField4D.test_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorPredictionThroughTheRetainedWilsonField4D.score_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorPredictionThroughTheRetainedWilsonField4D.continuous_source' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorPredictionThroughTheRetainedWilsonField4D.fine_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorPredictionThroughTheRetainedWilsonField4D.score_external' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorPredictionThroughTheRetainedWilsonField4D.score_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorPredictionThroughTheRetainedWilsonField4D.zero_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorPredictionThroughTheRetainedWilsonField4D.scores_bdd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorPredictionThroughTheRetainedWilsonField4D.coarse_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorPredictionThroughTheRetainedWilsonField4D.score_le_coarse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorPredictionThroughTheRetainedWilsonField4D.coarse_anti' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorPredictionThroughTheRetainedWilsonField4D.coarse_le_full' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorPredictionThroughTheRetainedWilsonField4D.continuous_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorPredictionThroughTheRetainedWilsonField4D.exterior_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorPredictionThroughTheRetainedWilsonField4D.span_properties' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorPredictionThroughTheRetainedWilsonField4D.response_inner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorPredictionThroughTheRetainedWilsonField4D.response_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorPredictionThroughTheRetainedWilsonField4D.small_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorPredictionThroughTheRetainedWilsonField4D.erase_charge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorPredictionThroughTheRetainedWilsonField4D.compare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorPredictionThroughTheRetainedWilsonField4D.exterior_prediction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorPredictionThroughTheRetainedWilsonField4D.charge_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorPredictionThroughTheRetainedWilsonField4D.extra_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorPredictionThroughTheRetainedWilsonField4D.exterior_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorPredictionThroughTheRetainedWilsonField4D.uniform_exterior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

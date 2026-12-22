@@ -1,0 +1,70 @@
+'Aperanton.TheFirstTransportCorrectionDampsTheUnnormalizedWilsonSlope4D.two_of_three' does not depend on any axioms
+'Aperanton.TheFirstTransportCorrectionDampsTheUnnormalizedWilsonSlope4D.separate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFirstTransportCorrectionDampsTheUnnormalizedWilsonSlope4D.steps_distinct' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TheFirstTransportCorrectionDampsTheUnnormalizedWilsonSlope4D.endpoints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFirstTransportCorrectionDampsTheUnnormalizedWilsonSlope4D.forward_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFirstTransportCorrectionDampsTheUnnormalizedWilsonSlope4D.forward_at_base' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFirstTransportCorrectionDampsTheUnnormalizedWilsonSlope4D.forward_at_other' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFirstTransportCorrectionDampsTheUnnormalizedWilsonSlope4D.direct_axis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFirstTransportCorrectionDampsTheUnnormalizedWilsonSlope4D.direct_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFirstTransportCorrectionDampsTheUnnormalizedWilsonSlope4D.fixed_first' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFirstTransportCorrectionDampsTheUnnormalizedWilsonSlope4D.insertion_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFirstTransportCorrectionDampsTheUnnormalizedWilsonSlope4D.first_travel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFirstTransportCorrectionDampsTheUnnormalizedWilsonSlope4D.through_at_base' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFirstTransportCorrectionDampsTheUnnormalizedWilsonSlope4D.through_at_other' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFirstTransportCorrectionDampsTheUnnormalizedWilsonSlope4D.first_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFirstTransportCorrectionDampsTheUnnormalizedWilsonSlope4D.second_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFirstTransportCorrectionDampsTheUnnormalizedWilsonSlope4D.base_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFirstTransportCorrectionDampsTheUnnormalizedWilsonSlope4D.other_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFirstTransportCorrectionDampsTheUnnormalizedWilsonSlope4D.travel_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFirstTransportCorrectionDampsTheUnnormalizedWilsonSlope4D.travel_first' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFirstTransportCorrectionDampsTheUnnormalizedWilsonSlope4D.item_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFirstTransportCorrectionDampsTheUnnormalizedWilsonSlope4D.second_face' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFirstTransportCorrectionDampsTheUnnormalizedWilsonSlope4D.second_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFirstTransportCorrectionDampsTheUnnormalizedWilsonSlope4D.damped_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,224 @@
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.Rules' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.countAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.sweep_aux' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.countAt_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.sweep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.Triple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.Obs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.haar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.loss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.Outer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.Keeps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.release' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.release_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.slice_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.loss_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.loss_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.loss_triangle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.project' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.project_fits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.project_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.project_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.project_keeps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.project_reduce' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.project_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.project_contract' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.Slot' does not depend on any axioms
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.offset' depends on axioms: [propext, Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.outside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.changeAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.Free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.project_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.release_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.Separate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.project_distant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.Middle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.middle_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.local_projection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.touch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.near_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.touch_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.near_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.self_touch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.touch_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.stars' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.shift_offset' depends on axioms: [propext, Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.address' depends on axioms: [propext, Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.shared' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.no_face' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.Mixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.Mixed.add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.Mixed.sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.Mixed.left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.Mixed.right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.mixed_face' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.fromSide' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.mixed_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.law_separate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.law_projection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.density' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.current' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.nextScore' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.density_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.ends' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.ends_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.density_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.marginal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.on_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.middle_loss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.density_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.current_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.current_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.next_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.loss_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.projected_signal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalConditionalProjectionsOfABoundedWilsonSignal4D.hot_triple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

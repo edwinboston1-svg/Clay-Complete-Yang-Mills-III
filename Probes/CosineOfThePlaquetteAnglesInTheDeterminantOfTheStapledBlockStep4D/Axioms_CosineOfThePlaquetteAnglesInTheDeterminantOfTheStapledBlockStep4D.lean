@@ -1,0 +1,8 @@
+import Aperanton.CosineOfThePlaquetteAnglesInTheDeterminantOfTheStapledBlockStep4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.PlaquetteCosines.reweighted_logDet_second_order_of_fintype
+#print axioms Aperanton.PlaquetteCosines.plaquetteWeights_logDet_second_order
+#print axioms Aperanton.PlaquetteCosines.cos_mul_sub_one_isLittleO
+#print axioms Aperanton.PlaquetteCosines.plaquetteCosines_logDet_second_order

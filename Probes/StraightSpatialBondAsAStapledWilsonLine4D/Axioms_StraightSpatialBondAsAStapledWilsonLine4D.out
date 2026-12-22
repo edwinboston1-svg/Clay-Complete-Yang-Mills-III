@@ -1,0 +1,69 @@
+'Aperanton.StraightSpatialBondAsAStapledWilsonLine4D.shift_back' depends on axioms: [propext, Quot.sound]
+'Aperanton.StraightSpatialBondAsAStapledWilsonLine4D.four_faces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightSpatialBondAsAStapledWilsonLine4D.four_incident' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightSpatialBondAsAStapledWilsonLine4D.cyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StraightSpatialBondAsAStapledWilsonLine4D.Off' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StraightSpatialBondAsAStapledWilsonLine4D.field_of_incident' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightSpatialBondAsAStapledWilsonLine4D.Neighbours' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightSpatialBondAsAStapledWilsonLine4D.site' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StraightSpatialBondAsAStapledWilsonLine4D.link' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StraightSpatialBondAsAStapledWilsonLine4D.site_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightSpatialBondAsAStapledWilsonLine4D.wilson_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightSpatialBondAsAStapledWilsonLine4D.staples_for_slice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightSpatialBondAsAStapledWilsonLine4D.link_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightSpatialBondAsAStapledWilsonLine4D.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StraightSpatialBondAsAStapledWilsonLine4D.gauge_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightSpatialBondAsAStapledWilsonLine4D.move_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightSpatialBondAsAStapledWilsonLine4D.move_all' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightSpatialBondAsAStapledWilsonLine4D.straight' does not depend on any axioms
+'Aperanton.StraightSpatialBondAsAStapledWilsonLine4D.spin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StraightSpatialBondAsAStapledWilsonLine4D.Same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StraightSpatialBondAsAStapledWilsonLine4D.Same.refl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightSpatialBondAsAStapledWilsonLine4D.Same.patch_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightSpatialBondAsAStapledWilsonLine4D.spin_patch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightSpatialBondAsAStapledWilsonLine4D.Environment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightSpatialBondAsAStapledWilsonLine4D.atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StraightSpatialBondAsAStapledWilsonLine4D.stretch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StraightSpatialBondAsAStapledWilsonLine4D.stretch_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightSpatialBondAsAStapledWilsonLine4D.full_representation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightSpatialBondAsAStapledWilsonLine4D.body_representation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightSpatialBondAsAStapledWilsonLine4D.cylinder_representation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

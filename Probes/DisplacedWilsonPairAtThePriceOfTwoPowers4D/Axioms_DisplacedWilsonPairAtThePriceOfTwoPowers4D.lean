@@ -1,0 +1,11 @@
+import Aperanton.DisplacedWilsonPairAtThePriceOfTwoPowers4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.DisplacedWilsonPairAtThePriceOfTwoPowers4D.marked_pair_difference
+#print axioms Aperanton.DisplacedWilsonPairAtThePriceOfTwoPowers4D.far_entry
+#print axioms Aperanton.DisplacedWilsonPairAtThePriceOfTwoPowers4D.weight_bound
+#print axioms Aperanton.DisplacedWilsonPairAtThePriceOfTwoPowers4D.one_component
+#print axioms Aperanton.DisplacedWilsonPairAtThePriceOfTwoPowers4D.small_pair
+#print axioms Aperanton.DisplacedWilsonPairAtThePriceOfTwoPowers4D.one_face
+#print axioms Aperanton.DisplacedWilsonPairAtThePriceOfTwoPowers4D.all_pairs

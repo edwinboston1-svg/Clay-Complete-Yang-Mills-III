@@ -1,0 +1,16 @@
+'Aperanton.AliasEnergyAndFirstDifferenceOfTheCentredCornerAverage4D.corner_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AliasEnergyAndFirstDifferenceOfTheCentredCornerAverage4D.corner_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AliasEnergyAndFirstDifferenceOfTheCentredCornerAverage4D.corner_isometry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AliasEnergyAndFirstDifferenceOfTheCentredCornerAverage4D.corner_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AliasEnergyAndFirstDifferenceOfTheCentredCornerAverage4D.corner_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,392 @@
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.Normal.weight_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.Normal.weight_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.Normal.one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.Normal.const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.compact_int' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.Normal.mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.avg_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.Normal.sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.Normal.abs_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.Normal.sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.weight_update' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.Normal.reduce' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.update_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.Normal.reduce_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.Normal.project' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.Normal.independent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.Normal.single' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.Normal.localize' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.Normal.oscillation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.Normal.connected_abs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.replace_coordinate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.replace_coordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.connected_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.chi_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.normal_law' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.angle_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.average_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.average_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.average_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.response_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.compensation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.compensation_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.connected_response' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.local_response' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.radial_subtraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.no_response' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.bond_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.response_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.sharpness_derivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.finite_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.unchanged' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.support_average' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.support_response' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.oscillation_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.local_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.local_expansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.traceP_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.traceP_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.traceP_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.sum_support_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.plaquette_response' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.shape_double' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.cut_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.endpoints_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.endpoints_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.endpoints_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.label_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.label_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.observable_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.observable_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.observable_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.observable_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.weighted_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.weighted_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.boltzmann_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.boltzmann_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.wilson_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.endpoints_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.replica_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.risk_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.risk_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.defect_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.defect_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.cold_of_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.kernel_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.kernel_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.trial_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.trial_fine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.input_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.output_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.joint_fine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.risk_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.diagonal_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.errorSquare_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.signedTest_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.error_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.signed_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.error_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.before_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.after_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.residualTest_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.transportedTest_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.residual_range_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.transported_range_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.loss_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.signed_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.finite_cancellation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.cancel_bond' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.bond_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.first_cancellation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.second_cancellation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.Normal.add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.Normal.mean_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.Normal.schwarz' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.Normal.cov_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.sqrt_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.angular_variance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.sqrt_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.sqrt_shift_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.mean_sqrt_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.sqrt_mixture_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.sqrt_mixture' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.conditional_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.trial_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.joint_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.joint_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.loss_shift_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.loss_shift_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.loss_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.increment_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.side_double' depends on axioms: [propext, Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.increment_gain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.gain_le_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.gain_below_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.loss_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.loss_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.transport_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.gain_of_cut_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.doubled_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.cold_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalAngularCancellationForWilsonInsertions4D.cold_iteration' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

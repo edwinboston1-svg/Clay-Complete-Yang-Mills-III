@@ -1,0 +1,145 @@
+'Aperanton.TotalVariationUnderTranslationOfTheWilsonAction4D.turn_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TotalVariationUnderTranslationOfTheWilsonAction4D.orbit_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TotalVariationUnderTranslationOfTheWilsonAction4D.d_staple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TotalVariationUnderTranslationOfTheWilsonAction4D.d_force' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TotalVariationUnderTranslationOfTheWilsonAction4D.d_score' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TotalVariationUnderTranslationOfTheWilsonAction4D.residual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TotalVariationUnderTranslationOfTheWilsonAction4D.residual_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TotalVariationUnderTranslationOfTheWilsonAction4D.multiplier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TotalVariationUnderTranslationOfTheWilsonAction4D.reaction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TotalVariationUnderTranslationOfTheWilsonAction4D.reaction_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TotalVariationUnderTranslationOfTheWilsonAction4D.d_residual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TotalVariationUnderTranslationOfTheWilsonAction4D.residual_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TotalVariationUnderTranslationOfTheWilsonAction4D.residual_far' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TotalVariationUnderTranslationOfTheWilsonAction4D.residual_orthogonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TotalVariationUnderTranslationOfTheWilsonAction4D.total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TotalVariationUnderTranslationOfTheWilsonAction4D.total_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TotalVariationUnderTranslationOfTheWilsonAction4D.total_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TotalVariationUnderTranslationOfTheWilsonAction4D.read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TotalVariationUnderTranslationOfTheWilsonAction4D.read_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TotalVariationUnderTranslationOfTheWilsonAction4D.test_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TotalVariationUnderTranslationOfTheWilsonAction4D.test_action' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TotalVariationUnderTranslationOfTheWilsonAction4D.abs_av' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TotalVariationUnderTranslationOfTheWilsonAction4D.total_first' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TotalVariationUnderTranslationOfTheWilsonAction4D.bounded_primitive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TotalVariationUnderTranslationOfTheWilsonAction4D.delta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TotalVariationUnderTranslationOfTheWilsonAction4D.delta_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TotalVariationUnderTranslationOfTheWilsonAction4D.shift_primitive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TotalVariationUnderTranslationOfTheWilsonAction4D.weighted_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TotalVariationUnderTranslationOfTheWilsonAction4D.attenuate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TotalVariationUnderTranslationOfTheWilsonAction4D.attenuate_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TotalVariationUnderTranslationOfTheWilsonAction4D.attenuation_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TotalVariationUnderTranslationOfTheWilsonAction4D.attenuation_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TotalVariationUnderTranslationOfTheWilsonAction4D.clip_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TotalVariationUnderTranslationOfTheWilsonAction4D.shift_estimate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TotalVariationUnderTranslationOfTheWilsonAction4D.translations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TotalVariationUnderTranslationOfTheWilsonAction4D.ensemble' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TotalVariationUnderTranslationOfTheWilsonAction4D.integrate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TotalVariationUnderTranslationOfTheWilsonAction4D.probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TotalVariationUnderTranslationOfTheWilsonAction4D.law' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TotalVariationUnderTranslationOfTheWilsonAction4D.law_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TotalVariationUnderTranslationOfTheWilsonAction4D.integral_law' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TotalVariationUnderTranslationOfTheWilsonAction4D.probability_law' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TotalVariationUnderTranslationOfTheWilsonAction4D.regular_compare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TotalVariationUnderTranslationOfTheWilsonAction4D.event_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TotalVariationUnderTranslationOfTheWilsonAction4D.shifted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TotalVariationUnderTranslationOfTheWilsonAction4D.shifted_law' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TotalVariationUnderTranslationOfTheWilsonAction4D.integrate_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TotalVariationUnderTranslationOfTheWilsonAction4D.pair_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

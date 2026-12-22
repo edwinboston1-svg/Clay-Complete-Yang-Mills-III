@@ -1,0 +1,37 @@
+'Aperanton.HigherMarkedWilsonOrdersBeyondTheFourthRootOfTheCoupling4D.exp_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HigherMarkedWilsonOrdersBeyondTheFourthRootOfTheCoupling4D.weighted_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HigherMarkedWilsonOrdersBeyondTheFourthRootOfTheCoupling4D.choose_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HigherMarkedWilsonOrdersBeyondTheFourthRootOfTheCoupling4D.gain_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HigherMarkedWilsonOrdersBeyondTheFourthRootOfTheCoupling4D.scaling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HigherMarkedWilsonOrdersBeyondTheFourthRootOfTheCoupling4D.exponential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HigherMarkedWilsonOrdersBeyondTheFourthRootOfTheCoupling4D.quadratic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HigherMarkedWilsonOrdersBeyondTheFourthRootOfTheCoupling4D.constant_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HigherMarkedWilsonOrdersBeyondTheFourthRootOfTheCoupling4D.domination' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HigherMarkedWilsonOrdersBeyondTheFourthRootOfTheCoupling4D.integrate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HigherMarkedWilsonOrdersBeyondTheFourthRootOfTheCoupling4D.on_torus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HigherMarkedWilsonOrdersBeyondTheFourthRootOfTheCoupling4D.higher_marked' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

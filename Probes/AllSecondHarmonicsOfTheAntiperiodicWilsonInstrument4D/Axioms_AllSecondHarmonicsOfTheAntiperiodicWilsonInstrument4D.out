@@ -1,0 +1,8 @@
+'Aperanton.AllSecondHarmonicsOfTheAntiperiodicWilsonInstrument4D.quadratic_channels' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.AllSecondHarmonicsOfTheAntiperiodicWilsonInstrument4D.shifts' depends on axioms: [propext, Quot.sound]
+'Aperanton.AllSecondHarmonicsOfTheAntiperiodicWilsonInstrument4D.local_second' depends on axioms: [propext, Quot.sound]
+'Aperanton.AllSecondHarmonicsOfTheAntiperiodicWilsonInstrument4D.pair_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,85 @@
+'Aperanton.TheWilsonResponseOfTheAdjointMagneticFieldThroughEveryHeatStep4D.vector_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonResponseOfTheAdjointMagneticFieldThroughEveryHeatStep4D.vector_dot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonResponseOfTheAdjointMagneticFieldThroughEveryHeatStep4D.vector_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonResponseOfTheAdjointMagneticFieldThroughEveryHeatStep4D.link_dot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonResponseOfTheAdjointMagneticFieldThroughEveryHeatStep4D.back_dot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonResponseOfTheAdjointMagneticFieldThroughEveryHeatStep4D.inverse_derivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonResponseOfTheAdjointMagneticFieldThroughEveryHeatStep4D.square_varies' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonResponseOfTheAdjointMagneticFieldThroughEveryHeatStep4D.magnetic_change_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonResponseOfTheAdjointMagneticFieldThroughEveryHeatStep4D.magnetic_varies' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonResponseOfTheAdjointMagneticFieldThroughEveryHeatStep4D.bend_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonResponseOfTheAdjointMagneticFieldThroughEveryHeatStep4D.vary_evolve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonResponseOfTheAdjointMagneticFieldThroughEveryHeatStep4D.potential_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonResponseOfTheAdjointMagneticFieldThroughEveryHeatStep4D.potential_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonResponseOfTheAdjointMagneticFieldThroughEveryHeatStep4D.potential_varies' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonResponseOfTheAdjointMagneticFieldThroughEveryHeatStep4D.cotest_pure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonResponseOfTheAdjointMagneticFieldThroughEveryHeatStep4D.cotest_varies' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonResponseOfTheAdjointMagneticFieldThroughEveryHeatStep4D.test_probe' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonResponseOfTheAdjointMagneticFieldThroughEveryHeatStep4D.pure_orthogonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonResponseOfTheAdjointMagneticFieldThroughEveryHeatStep4D.test_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonResponseOfTheAdjointMagneticFieldThroughEveryHeatStep4D.split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonResponseOfTheAdjointMagneticFieldThroughEveryHeatStep4D.directional_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonResponseOfTheAdjointMagneticFieldThroughEveryHeatStep4D.whole_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonResponseOfTheAdjointMagneticFieldThroughEveryHeatStep4D.adjoint_ward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonResponseOfTheAdjointMagneticFieldThroughEveryHeatStep4D.total_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonResponseOfTheAdjointMagneticFieldThroughEveryHeatStep4D.totalTrace_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonResponseOfTheAdjointMagneticFieldThroughEveryHeatStep4D.correction_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonResponseOfTheAdjointMagneticFieldThroughEveryHeatStep4D.directions_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonResponseOfTheAdjointMagneticFieldThroughEveryHeatStep4D.response' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

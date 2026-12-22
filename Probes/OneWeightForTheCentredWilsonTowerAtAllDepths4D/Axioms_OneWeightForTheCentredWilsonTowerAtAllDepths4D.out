@@ -1,0 +1,10 @@
+'Aperanton.OneWeightForTheCentredWilsonTowerAtAllDepths4D.tower_weight_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneWeightForTheCentredWilsonTowerAtAllDepths4D.paired_level_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneWeightForTheCentredWilsonTowerAtAllDepths4D.tower_contraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

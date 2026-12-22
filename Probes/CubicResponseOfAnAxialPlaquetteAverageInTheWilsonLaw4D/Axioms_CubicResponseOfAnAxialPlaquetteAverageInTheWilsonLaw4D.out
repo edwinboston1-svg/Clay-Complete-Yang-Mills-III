@@ -1,0 +1,88 @@
+'Aperanton.CubicResponseOfAnAxialPlaquetteAverageInTheWilsonLaw4D.LocalWeights.average' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubicResponseOfAnAxialPlaquetteAverageInTheWilsonLaw4D.dot_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubicResponseOfAnAxialPlaquetteAverageInTheWilsonLaw4D.dot_sub_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubicResponseOfAnAxialPlaquetteAverageInTheWilsonLaw4D.dot_sub_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubicResponseOfAnAxialPlaquetteAverageInTheWilsonLaw4D.basic_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubicResponseOfAnAxialPlaquetteAverageInTheWilsonLaw4D.pair_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubicResponseOfAnAxialPlaquetteAverageInTheWilsonLaw4D.energy_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubicResponseOfAnAxialPlaquetteAverageInTheWilsonLaw4D.pairedRow_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubicResponseOfAnAxialPlaquetteAverageInTheWilsonLaw4D.energy_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubicResponseOfAnAxialPlaquetteAverageInTheWilsonLaw4D.pairedRow_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubicResponseOfAnAxialPlaquetteAverageInTheWilsonLaw4D.scaled_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubicResponseOfAnAxialPlaquetteAverageInTheWilsonLaw4D.energy_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubicResponseOfAnAxialPlaquetteAverageInTheWilsonLaw4D.row_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubicResponseOfAnAxialPlaquetteAverageInTheWilsonLaw4D.incidence_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubicResponseOfAnAxialPlaquetteAverageInTheWilsonLaw4D.contact_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubicResponseOfAnAxialPlaquetteAverageInTheWilsonLaw4D.contact_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubicResponseOfAnAxialPlaquetteAverageInTheWilsonLaw4D.adapted_vanish' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubicResponseOfAnAxialPlaquetteAverageInTheWilsonLaw4D.residual_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubicResponseOfAnAxialPlaquetteAverageInTheWilsonLaw4D.true_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubicResponseOfAnAxialPlaquetteAverageInTheWilsonLaw4D.cubic_contact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubicResponseOfAnAxialPlaquetteAverageInTheWilsonLaw4D.tested_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubicResponseOfAnAxialPlaquetteAverageInTheWilsonLaw4D.tested_cycle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubicResponseOfAnAxialPlaquetteAverageInTheWilsonLaw4D.test_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubicResponseOfAnAxialPlaquetteAverageInTheWilsonLaw4D.tested_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubicResponseOfAnAxialPlaquetteAverageInTheWilsonLaw4D.tested_skew' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubicResponseOfAnAxialPlaquetteAverageInTheWilsonLaw4D.tested_div' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubicResponseOfAnAxialPlaquetteAverageInTheWilsonLaw4D.tested_bianchi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubicResponseOfAnAxialPlaquetteAverageInTheWilsonLaw4D.diff_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CubicResponseOfAnAxialPlaquetteAverageInTheWilsonLaw4D.lap_cubic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

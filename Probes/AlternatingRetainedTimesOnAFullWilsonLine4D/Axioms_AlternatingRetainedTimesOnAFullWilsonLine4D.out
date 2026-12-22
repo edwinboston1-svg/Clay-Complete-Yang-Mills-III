@@ -1,0 +1,105 @@
+'Aperanton.AlternatingRetainedTimesOnAFullWilsonLine4D.kept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.AlternatingRetainedTimesOnAFullWilsonLine4D.hidden' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingRetainedTimesOnAFullWilsonLine4D.kept_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingRetainedTimesOnAFullWilsonLine4D.separate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingRetainedTimesOnAFullWilsonLine4D.hidden_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingRetainedTimesOnAFullWilsonLine4D.hidden_kept' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingRetainedTimesOnAFullWilsonLine4D.gap_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingRetainedTimesOnAFullWilsonLine4D.hidden_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingRetainedTimesOnAFullWilsonLine4D.two_marks' depends on axioms: [propext, Quot.sound]
+'Aperanton.AlternatingRetainedTimesOnAFullWilsonLine4D.short_runs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingRetainedTimesOnAFullWilsonLine4D.product_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingRetainedTimesOnAFullWilsonLine4D.multiply_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingRetainedTimesOnAFullWilsonLine4D.split_spin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingRetainedTimesOnAFullWilsonLine4D.kernel_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingRetainedTimesOnAFullWilsonLine4D.prefixLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingRetainedTimesOnAFullWilsonLine4D.prefix_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingRetainedTimesOnAFullWilsonLine4D.prefix_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingRetainedTimesOnAFullWilsonLine4D.prefix_next' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingRetainedTimesOnAFullWilsonLine4D.Uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingRetainedTimesOnAFullWilsonLine4D.gap_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingRetainedTimesOnAFullWilsonLine4D.prefix_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingRetainedTimesOnAFullWilsonLine4D.tailLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingRetainedTimesOnAFullWilsonLine4D.tail_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingRetainedTimesOnAFullWilsonLine4D.tail_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingRetainedTimesOnAFullWilsonLine4D.tail_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingRetainedTimesOnAFullWilsonLine4D.density_law' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingRetainedTimesOnAFullWilsonLine4D.density_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingRetainedTimesOnAFullWilsonLine4D.hidden_interior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingRetainedTimesOnAFullWilsonLine4D.actual_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingRetainedTimesOnAFullWilsonLine4D.actual_bill' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingRetainedTimesOnAFullWilsonLine4D.disjoint_lines' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingRetainedTimesOnAFullWilsonLine4D.all_lines' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingRetainedTimesOnAFullWilsonLine4D.LineStable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingRetainedTimesOnAFullWilsonLine4D.stable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingRetainedTimesOnAFullWilsonLine4D.survives' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AlternatingRetainedTimesOnAFullWilsonLine4D.hot_lines' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

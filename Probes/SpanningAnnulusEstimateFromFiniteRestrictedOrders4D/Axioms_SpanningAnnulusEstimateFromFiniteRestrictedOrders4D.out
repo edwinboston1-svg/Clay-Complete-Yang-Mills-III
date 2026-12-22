@@ -1,0 +1,10 @@
+'Aperanton.SpanningAnnulusEstimateFromFiniteRestrictedOrders4D.select_strength' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpanningAnnulusEstimateFromFiniteRestrictedOrders4D.su2_orders_all_radii' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpanningAnnulusEstimateFromFiniteRestrictedOrders4D.su2_spanning_estimate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

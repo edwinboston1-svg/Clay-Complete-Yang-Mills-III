@@ -1,0 +1,26 @@
+'Aperanton.RestrictedWilsonTowerAtEveryExterior4D.measurable_projection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedWilsonTowerAtEveryExterior4D.projection_patch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedWilsonTowerAtEveryExterior4D.patch_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedWilsonTowerAtEveryExterior4D.ball_with_indicator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedWilsonTowerAtEveryExterior4D.projection_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedWilsonTowerAtEveryExterior4D.ball_pull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RestrictedWilsonTowerAtEveryExterior4D.restrict_idempotent_numerator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedWilsonTowerAtEveryExterior4D.restricted_tower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedWilsonTowerAtEveryExterior4D.restricted_full_tower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

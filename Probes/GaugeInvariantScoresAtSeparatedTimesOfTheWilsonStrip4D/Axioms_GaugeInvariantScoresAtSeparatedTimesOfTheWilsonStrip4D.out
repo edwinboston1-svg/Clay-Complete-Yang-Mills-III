@@ -1,0 +1,58 @@
+'Aperanton.GaugeInvariantScoresAtSeparatedTimesOfTheWilsonStrip4D.read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeInvariantScoresAtSeparatedTimesOfTheWilsonStrip4D.read_bounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeInvariantScoresAtSeparatedTimesOfTheWilsonStrip4D.read_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeInvariantScoresAtSeparatedTimesOfTheWilsonStrip4D.read_early' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeInvariantScoresAtSeparatedTimesOfTheWilsonStrip4D.read_carries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeInvariantScoresAtSeparatedTimesOfTheWilsonStrip4D.read_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeInvariantScoresAtSeparatedTimesOfTheWilsonStrip4D.read_center' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeInvariantScoresAtSeparatedTimesOfTheWilsonStrip4D.read_loss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeInvariantScoresAtSeparatedTimesOfTheWilsonStrip4D.read_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeInvariantScoresAtSeparatedTimesOfTheWilsonStrip4D.sampled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeInvariantScoresAtSeparatedTimesOfTheWilsonStrip4D.Spatial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeInvariantScoresAtSeparatedTimesOfTheWilsonStrip4D.sampled_spatial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeInvariantScoresAtSeparatedTimesOfTheWilsonStrip4D.sampled_interior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeInvariantScoresAtSeparatedTimesOfTheWilsonStrip4D.sampled_center' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeInvariantScoresAtSeparatedTimesOfTheWilsonStrip4D.sampled_variance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeInvariantScoresAtSeparatedTimesOfTheWilsonStrip4D.mass_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeInvariantScoresAtSeparatedTimesOfTheWilsonStrip4D.sampled_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeInvariantScoresAtSeparatedTimesOfTheWilsonStrip4D.read_total_wilson' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaugeInvariantScoresAtSeparatedTimesOfTheWilsonStrip4D.sampled_layer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

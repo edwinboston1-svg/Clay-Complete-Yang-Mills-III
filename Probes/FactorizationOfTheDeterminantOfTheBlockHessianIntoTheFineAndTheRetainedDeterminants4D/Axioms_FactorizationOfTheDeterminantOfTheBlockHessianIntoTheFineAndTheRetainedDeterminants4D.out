@@ -1,0 +1,31 @@
+'Aperanton.BlockDeterminantFactorization.curvedQuadHessMat_apply_unitFluct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockDeterminantFactorization.stapledMeanMat_transpose_mul_self_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockDeterminantFactorization.curvedQuadHessMat_eq_fine_add_gram' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockDeterminantFactorization.det_add_smul_transpose_mul_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockDeterminantFactorization.det_sub_smul_transpose_mul_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockDeterminantFactorization.curvedQuadHessMat_det_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockDeterminantFactorization.curvedQuadHessMat_det_eq_fine_mul_retained' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockDeterminantFactorization.curvedQuadHessMat_fine_det_eq_mul_schur' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockDeterminantFactorization.curvedQuadHessMat_logDet_eq_fine_add_retained' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockDeterminantFactorization.curvedQuadHessMat_twoBg_logDet_sub_eq_fine_add_retained' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,145 @@
+'Aperanton.ThermalWeightDetectedByAllStraightWilsonTransports4D.via_reference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalWeightDetectedByAllStraightWilsonTransports4D.weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalWeightDetectedByAllStraightWilsonTransports4D.mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalWeightDetectedByAllStraightWilsonTransports4D.weight_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalWeightDetectedByAllStraightWilsonTransports4D.mass_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalWeightDetectedByAllStraightWilsonTransports4D.mass_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalWeightDetectedByAllStraightWilsonTransports4D.mass_linear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalWeightDetectedByAllStraightWilsonTransports4D.mean_linear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalWeightDetectedByAllStraightWilsonTransports4D.abs_mass_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalWeightDetectedByAllStraightWilsonTransports4D.amplitude' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalWeightDetectedByAllStraightWilsonTransports4D.signed_amplitude' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalWeightDetectedByAllStraightWilsonTransports4D.amplitude_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalWeightDetectedByAllStraightWilsonTransports4D.amplitude_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalWeightDetectedByAllStraightWilsonTransports4D.Reads' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalWeightDetectedByAllStraightWilsonTransports4D.Reads.cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalWeightDetectedByAllStraightWilsonTransports4D.Reads.comp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalWeightDetectedByAllStraightWilsonTransports4D.Reads.linear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalWeightDetectedByAllStraightWilsonTransports4D.positive_prediction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalWeightDetectedByAllStraightWilsonTransports4D.centered_readout' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalWeightDetectedByAllStraightWilsonTransports4D.Tested' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalWeightDetectedByAllStraightWilsonTransports4D.Tested.cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalWeightDetectedByAllStraightWilsonTransports4D.powers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalWeightDetectedByAllStraightWilsonTransports4D.total_prediction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalWeightDetectedByAllStraightWilsonTransports4D.pairing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalWeightDetectedByAllStraightWilsonTransports4D.pairing_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalWeightDetectedByAllStraightWilsonTransports4D.pairing_linear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalWeightDetectedByAllStraightWilsonTransports4D.schwarz' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalWeightDetectedByAllStraightWilsonTransports4D.relative_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalWeightDetectedByAllStraightWilsonTransports4D.pairing_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalWeightDetectedByAllStraightWilsonTransports4D.component' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalWeightDetectedByAllStraightWilsonTransports4D.component_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalWeightDetectedByAllStraightWilsonTransports4D.spectral_bessel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalWeightDetectedByAllStraightWilsonTransports4D.spectral_time' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalWeightDetectedByAllStraightWilsonTransports4D.visibility' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalWeightDetectedByAllStraightWilsonTransports4D.visibility_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalWeightDetectedByAllStraightWilsonTransports4D.visibility_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalWeightDetectedByAllStraightWilsonTransports4D.detected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalWeightDetectedByAllStraightWilsonTransports4D.detected_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalWeightDetectedByAllStraightWilsonTransports4D.excited' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalWeightDetectedByAllStraightWilsonTransports4D.remaining' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalWeightDetectedByAllStraightWilsonTransports4D.seen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalWeightDetectedByAllStraightWilsonTransports4D.exact_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalWeightDetectedByAllStraightWilsonTransports4D.remaining_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalWeightDetectedByAllStraightWilsonTransports4D.allowance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalWeightDetectedByAllStraightWilsonTransports4D.allowance_summable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalWeightDetectedByAllStraightWilsonTransports4D.seen_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalWeightDetectedByAllStraightWilsonTransports4D.whole_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalWeightDetectedByAllStraightWilsonTransports4D.late_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

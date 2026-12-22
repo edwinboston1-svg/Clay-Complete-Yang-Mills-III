@@ -1,0 +1,22 @@
+'Aperanton.BadProbabilityOfTheSparseEventAtTheOriginForTheJointAnnulusMoment4D.sparse_subset_sparseAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BadProbabilityOfTheSparseEventAtTheOriginForTheJointAnnulusMoment4D.continuous_holonomy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BadProbabilityOfTheSparseEventAtTheOriginForTheJointAnnulusMoment4D.measurableSet_sparseAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BadProbabilityOfTheSparseEventAtTheOriginForTheJointAnnulusMoment4D.escape_at_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BadProbabilityOfTheSparseEventAtTheOriginForTheJointAnnulusMoment4D.sparseAt_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BadProbabilityOfTheSparseEventAtTheOriginForTheJointAnnulusMoment4D.sparseGood_bad_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BadProbabilityOfTheSparseEventAtTheOriginForTheJointAnnulusMoment4D.joint_moment_on_the_sparse_event_at_the_origin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

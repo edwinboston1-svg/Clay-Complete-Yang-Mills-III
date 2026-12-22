@@ -1,0 +1,21 @@
+'Aperanton.DeterminantSplit.posDef_logDet_sub_mercator_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DeterminantSplit.posDef_inv_sqrt_det_mercator_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DeterminantSplit.posDef_logDet_second_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DeterminantSplit.trace_first_two_orders_as_sums_over_sets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DeterminantSplit.posDef_logDet_polymer_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.DeterminantSplit.curvedQuadHessMat_twoBg_logDet_mercator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DeterminantSplit.curvedQuadHessMat_smallLink_logDet_mercator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DeterminantSplit.curvedQuadHessMat_smoothBackground_logDet_mercator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

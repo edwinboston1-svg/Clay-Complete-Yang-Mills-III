@@ -1,0 +1,8 @@
+import Aperanton.AllLevelsOfTheCentredWilsonFourierReading4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.AllLevelsOfTheCentredWilsonFourierReading4D.level_side_eq
+#print axioms Aperanton.AllLevelsOfTheCentredWilsonFourierReading4D.level_side_ge
+#print axioms Aperanton.AllLevelsOfTheCentredWilsonFourierReading4D.all_adjoint
+#print axioms Aperanton.AllLevelsOfTheCentredWilsonFourierReading4D.all_positive

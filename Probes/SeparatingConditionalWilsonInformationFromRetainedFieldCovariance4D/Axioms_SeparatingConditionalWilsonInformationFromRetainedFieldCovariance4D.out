@@ -1,0 +1,124 @@
+'Aperanton.SeparatingConditionalWilsonInformationFromRetainedFieldCovariance4D.tangent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatingConditionalWilsonInformationFromRetainedFieldCovariance4D.split_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatingConditionalWilsonInformationFromRetainedFieldCovariance4D.log_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatingConditionalWilsonInformationFromRetainedFieldCovariance4D.independent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatingConditionalWilsonInformationFromRetainedFieldCovariance4D.gain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatingConditionalWilsonInformationFromRetainedFieldCovariance4D.independent_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatingConditionalWilsonInformationFromRetainedFieldCovariance4D.independent_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatingConditionalWilsonInformationFromRetainedFieldCovariance4D.divided' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatingConditionalWilsonInformationFromRetainedFieldCovariance4D.independent_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatingConditionalWilsonInformationFromRetainedFieldCovariance4D.gain_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatingConditionalWilsonInformationFromRetainedFieldCovariance4D.mix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatingConditionalWilsonInformationFromRetainedFieldCovariance4D.washed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatingConditionalWilsonInformationFromRetainedFieldCovariance4D.retained' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatingConditionalWilsonInformationFromRetainedFieldCovariance4D.meanScore' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatingConditionalWilsonInformationFromRetainedFieldCovariance4D.joint_view' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatingConditionalWilsonInformationFromRetainedFieldCovariance4D.mix_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatingConditionalWilsonInformationFromRetainedFieldCovariance4D.mix_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatingConditionalWilsonInformationFromRetainedFieldCovariance4D.mix_view' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatingConditionalWilsonInformationFromRetainedFieldCovariance4D.mix_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatingConditionalWilsonInformationFromRetainedFieldCovariance4D.fixing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatingConditionalWilsonInformationFromRetainedFieldCovariance4D.joint_independent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatingConditionalWilsonInformationFromRetainedFieldCovariance4D.joint_gain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatingConditionalWilsonInformationFromRetainedFieldCovariance4D.score_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatingConditionalWilsonInformationFromRetainedFieldCovariance4D.mean_increase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatingConditionalWilsonInformationFromRetainedFieldCovariance4D.washed_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatingConditionalWilsonInformationFromRetainedFieldCovariance4D.mixed_gain_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatingConditionalWilsonInformationFromRetainedFieldCovariance4D.pointwise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatingConditionalWilsonInformationFromRetainedFieldCovariance4D.split_increment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatingConditionalWilsonInformationFromRetainedFieldCovariance4D.split_information' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatingConditionalWilsonInformationFromRetainedFieldCovariance4D.posterior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatingConditionalWilsonInformationFromRetainedFieldCovariance4D.reveal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatingConditionalWilsonInformationFromRetainedFieldCovariance4D.posterior_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatingConditionalWilsonInformationFromRetainedFieldCovariance4D.posterior_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatingConditionalWilsonInformationFromRetainedFieldCovariance4D.covariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatingConditionalWilsonInformationFromRetainedFieldCovariance4D.fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatingConditionalWilsonInformationFromRetainedFieldCovariance4D.fixed_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatingConditionalWilsonInformationFromRetainedFieldCovariance4D.fixed_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatingConditionalWilsonInformationFromRetainedFieldCovariance4D.fixed_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatingConditionalWilsonInformationFromRetainedFieldCovariance4D.recover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatingConditionalWilsonInformationFromRetainedFieldCovariance4D.portion_info' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatingConditionalWilsonInformationFromRetainedFieldCovariance4D.two_contributions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

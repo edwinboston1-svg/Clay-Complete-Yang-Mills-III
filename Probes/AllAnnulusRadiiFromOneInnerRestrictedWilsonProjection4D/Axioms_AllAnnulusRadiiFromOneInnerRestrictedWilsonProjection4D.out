@@ -1,0 +1,10 @@
+'Aperanton.AllAnnulusRadiiFromOneInnerRestrictedWilsonProjection4D.marked_annulus_average' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AllAnnulusRadiiFromOneInnerRestrictedWilsonProjection4D.power_of_average' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AllAnnulusRadiiFromOneInnerRestrictedWilsonProjection4D.annulus_inner_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

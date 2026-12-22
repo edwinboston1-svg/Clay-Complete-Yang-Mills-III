@@ -1,0 +1,8 @@
+'Aperanton.BlockHessianRange.curvedQuadHessMat_form_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BlockHessianRange.curvedQuadHessMat_apply_eq_zero_of_far' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BlockHessianRange.curvedQuadHessMat_twoBg_polymer_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

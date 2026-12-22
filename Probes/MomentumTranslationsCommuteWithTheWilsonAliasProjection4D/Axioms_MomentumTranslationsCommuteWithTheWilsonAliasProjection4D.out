@@ -1,0 +1,21 @@
+'Aperanton.MomentumTranslationsCommuteWithTheWilsonAliasProjection4D.forward_val' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.MomentumTranslationsCommuteWithTheWilsonAliasProjection4D.match_pos' depends on axioms: [propext, Quot.sound]
+'Aperanton.MomentumTranslationsCommuteWithTheWilsonAliasProjection4D.match_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentumTranslationsCommuteWithTheWilsonAliasProjection4D.move_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentumTranslationsCommuteWithTheWilsonAliasProjection4D.forward_parent' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.MomentumTranslationsCommuteWithTheWilsonAliasProjection4D.move_parent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentumTranslationsCommuteWithTheWilsonAliasProjection4D.forward_phase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentumTranslationsCommuteWithTheWilsonAliasProjection4D.move_phase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

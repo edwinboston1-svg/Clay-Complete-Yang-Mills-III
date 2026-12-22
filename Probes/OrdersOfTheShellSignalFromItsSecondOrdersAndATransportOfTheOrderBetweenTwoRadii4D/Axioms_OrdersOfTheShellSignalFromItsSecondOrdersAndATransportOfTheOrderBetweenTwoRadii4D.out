@@ -1,0 +1,22 @@
+'Aperanton.OrdersOfTheShellSignalFromSecondOrdersAndATransport4D.transport_at_order_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrdersOfTheShellSignalFromSecondOrdersAndATransport4D.restricted_power_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrdersOfTheShellSignalFromSecondOrdersAndATransport4D.signal_orders_of_transport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrdersOfTheShellSignalFromSecondOrdersAndATransport4D.innerOrders_of_transport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrdersOfTheShellSignalFromSecondOrdersAndATransport4D.dyadicBound_of_transport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrdersOfTheShellSignalFromSecondOrdersAndATransport4D.su2_largeOrders_of_transport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrdersOfTheShellSignalFromSecondOrdersAndATransport4D.su2_spanning_estimate_of_transport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

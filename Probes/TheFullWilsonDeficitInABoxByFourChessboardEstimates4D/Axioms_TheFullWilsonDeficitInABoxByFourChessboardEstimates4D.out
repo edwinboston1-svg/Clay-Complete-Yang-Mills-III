@@ -1,0 +1,103 @@
+'Aperanton.TheFullWilsonDeficitInABoxByFourChessboardEstimates4D.band_add' depends on axioms: [propext, Quot.sound]
+'Aperanton.TheFullWilsonDeficitInABoxByFourChessboardEstimates4D.band_neg' depends on axioms: [propext, Quot.sound]
+'Aperanton.TheFullWilsonDeficitInABoxByFourChessboardEstimates4D.mark_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonDeficitInABoxByFourChessboardEstimates4D.mark_add' depends on axioms: [propext, Quot.sound]
+'Aperanton.TheFullWilsonDeficitInABoxByFourChessboardEstimates4D.band_val' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonDeficitInABoxByFourChessboardEstimates4D.unique_band' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonDeficitInABoxByFourChessboardEstimates4D.box_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonDeficitInABoxByFourChessboardEstimates4D.weight_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonDeficitInABoxByFourChessboardEstimates4D.transport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonDeficitInABoxByFourChessboardEstimates4D.fits_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonDeficitInABoxByFourChessboardEstimates4D.weight_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonDeficitInABoxByFourChessboardEstimates4D.weight_move' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonDeficitInABoxByFourChessboardEstimates4D.fits_reflect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonDeficitInABoxByFourChessboardEstimates4D.weight_reflect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonDeficitInABoxByFourChessboardEstimates4D.weight_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonDeficitInABoxByFourChessboardEstimates4D.copies_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonDeficitInABoxByFourChessboardEstimates4D.copies_reflect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonDeficitInABoxByFourChessboardEstimates4D.copies_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonDeficitInABoxByFourChessboardEstimates4D.copies_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonDeficitInABoxByFourChessboardEstimates4D.copies_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonDeficitInABoxByFourChessboardEstimates4D.copies_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonDeficitInABoxByFourChessboardEstimates4D.copies_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonDeficitInABoxByFourChessboardEstimates4D.one_ring' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonDeficitInABoxByFourChessboardEstimates4D.pre_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonDeficitInABoxByFourChessboardEstimates4D.pre_erase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonDeficitInABoxByFourChessboardEstimates4D.pushed_touch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonDeficitInABoxByFourChessboardEstimates4D.pushed_site' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonDeficitInABoxByFourChessboardEstimates4D.pushed_fits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonDeficitInABoxByFourChessboardEstimates4D.pushed_loss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonDeficitInABoxByFourChessboardEstimates4D.permute' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonDeficitInABoxByFourChessboardEstimates4D.axis_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonDeficitInABoxByFourChessboardEstimates4D.four_axes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonDeficitInABoxByFourChessboardEstimates4D.empty_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonDeficitInABoxByFourChessboardEstimates4D.empty_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonDeficitInABoxByFourChessboardEstimates4D.empty_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonDeficitInABoxByFourChessboardEstimates4D.full_box_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

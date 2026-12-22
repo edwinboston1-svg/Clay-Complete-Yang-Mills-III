@@ -1,0 +1,34 @@
+'Aperanton.UniformBoundsForTheStapledAndCentredJetAverages4D.averaged_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformBoundsForTheStapledAndCentredJetAverages4D.sum_size_avg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformBoundsForTheStapledAndCentredJetAverages4D.sum_size_avgC' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformBoundsForTheStapledAndCentredJetAverages4D.size_avg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformBoundsForTheStapledAndCentredJetAverages4D.size_avgC' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformBoundsForTheStapledAndCentredJetAverages4D.half_walk_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformBoundsForTheStapledAndCentredJetAverages4D.half_path_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformBoundsForTheStapledAndCentredJetAverages4D.path_mean_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformBoundsForTheStapledAndCentredJetAverages4D.corner_mean_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformBoundsForTheStapledAndCentredJetAverages4D.phase_variance_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformBoundsForTheStapledAndCentredJetAverages4D.root_size_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

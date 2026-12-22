@@ -1,0 +1,11 @@
+import Aperanton.TheAxialFrameOnATransportedWilsonSlice4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.TheAxialFrameOnATransportedWilsonSlice4D.lastSite_coord
+#print axioms Aperanton.TheAxialFrameOnATransportedWilsonSlice4D.lastSite_bound
+#print axioms Aperanton.TheAxialFrameOnATransportedWilsonSlice4D.route_area
+#print axioms Aperanton.TheAxialFrameOnATransportedWilsonSlice4D.axis_error
+#print axioms Aperanton.TheAxialFrameOnATransportedWilsonSlice4D.fourth_plus
+#print axioms Aperanton.TheAxialFrameOnATransportedWilsonSlice4D.carried_fourth
+#print axioms Aperanton.TheAxialFrameOnATransportedWilsonSlice4D.axial_slice

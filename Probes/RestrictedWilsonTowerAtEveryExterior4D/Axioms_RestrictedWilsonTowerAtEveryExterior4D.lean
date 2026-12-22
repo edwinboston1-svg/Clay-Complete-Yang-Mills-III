@@ -1,0 +1,13 @@
+import Aperanton.RestrictedWilsonTowerAtEveryExterior4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.RestrictedWilsonTowerAtEveryExterior4D.measurable_projection
+#print axioms Aperanton.RestrictedWilsonTowerAtEveryExterior4D.projection_patch
+#print axioms Aperanton.RestrictedWilsonTowerAtEveryExterior4D.patch_continuous
+#print axioms Aperanton.RestrictedWilsonTowerAtEveryExterior4D.ball_with_indicator
+#print axioms Aperanton.RestrictedWilsonTowerAtEveryExterior4D.projection_mass
+#print axioms Aperanton.RestrictedWilsonTowerAtEveryExterior4D.ball_pull
+#print axioms Aperanton.RestrictedWilsonTowerAtEveryExterior4D.restrict_idempotent_numerator
+#print axioms Aperanton.RestrictedWilsonTowerAtEveryExterior4D.restricted_tower
+#print axioms Aperanton.RestrictedWilsonTowerAtEveryExterior4D.restricted_full_tower

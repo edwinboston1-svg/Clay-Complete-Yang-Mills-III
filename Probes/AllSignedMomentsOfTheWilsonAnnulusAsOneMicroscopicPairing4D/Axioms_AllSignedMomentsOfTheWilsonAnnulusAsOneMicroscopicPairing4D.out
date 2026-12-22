@@ -1,0 +1,13 @@
+'Aperanton.AllSignedMomentsOfTheWilsonAnnulusAsOneMicroscopicPairing4D.projected_test_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AllSignedMomentsOfTheWilsonAnnulusAsOneMicroscopicPairing4D.annulus_pairing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AllSignedMomentsOfTheWilsonAnnulusAsOneMicroscopicPairing4D.dual_power_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AllSignedMomentsOfTheWilsonAnnulusAsOneMicroscopicPairing4D.annulus_moment_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

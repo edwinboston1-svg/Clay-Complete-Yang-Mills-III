@@ -1,0 +1,14 @@
+'Aperanton.SourceThroughTwoWilsonBlocks4D.fine_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SourceThroughTwoWilsonBlocks4D.middle_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SourceThroughTwoWilsonBlocks4D.middle_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SourceThroughTwoWilsonBlocks4D.score_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SourceThroughTwoWilsonBlocks4D.second_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SourceThroughTwoWilsonBlocks4D.middle_mul_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SourceThroughTwoWilsonBlocks4D.transpose_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SourceThroughTwoWilsonBlocks4D.test_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SourceThroughTwoWilsonBlocks4D.second_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SourceThroughTwoWilsonBlocks4D.log_second_derivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SourceThroughTwoWilsonBlocks4D.fibre_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

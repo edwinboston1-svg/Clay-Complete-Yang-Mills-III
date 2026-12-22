@@ -1,0 +1,28 @@
+'Aperanton.WickEstimateForTwoWilsonPlaquettesInAnAxialChart4D.mixCost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForTwoWilsonPlaquettesInAnAxialChart4D.test_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForTwoWilsonPlaquettesInAnAxialChart4D.scalar_smear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForTwoWilsonPlaquettesInAnAxialChart4D.local_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForTwoWilsonPlaquettesInAnAxialChart4D.contact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForTwoWilsonPlaquettesInAnAxialChart4D.small_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForTwoWilsonPlaquettesInAnAxialChart4D.corr_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForTwoWilsonPlaquettesInAnAxialChart4D.covariance_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForTwoWilsonPlaquettesInAnAxialChart4D.wick_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

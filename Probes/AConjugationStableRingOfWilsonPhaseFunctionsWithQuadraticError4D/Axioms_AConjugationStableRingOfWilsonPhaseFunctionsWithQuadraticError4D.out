@@ -1,0 +1,16 @@
+'Aperanton.AConjugationStableRingOfWilsonPhaseFunctionsWithQuadraticError4D.constant_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AConjugationStableRingOfWilsonPhaseFunctionsWithQuadraticError4D.coordinate_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AConjugationStableRingOfWilsonPhaseFunctionsWithQuadraticError4D.conjugate_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AConjugationStableRingOfWilsonPhaseFunctionsWithQuadraticError4D.eval_compat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AConjugationStableRingOfWilsonPhaseFunctionsWithQuadraticError4D.evaluation_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

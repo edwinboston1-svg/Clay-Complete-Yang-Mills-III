@@ -1,0 +1,313 @@
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.act' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.act_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.halve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.solve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.undo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.solve_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.undo_solve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.solve_undo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.solve_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.act_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.act_undo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.solve_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.move' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.turn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.move_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.turn_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.smooth_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.smooth_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.sweep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.sweep_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.sweep_insert' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.sweep_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.quad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.residual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.jump' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.turn_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.jump_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.residual_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.price_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.variance_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.Update' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.Update.decompose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.Update.le_new' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.Update.le_jump' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.Update.both' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.Update.estimate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.reverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.reverse_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.dual_act' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.dual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.bond' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.LocalStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.adjusted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.bond_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.adjusted_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.bond_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.adjusted_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.left_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.left_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.row_joint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.row_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.factor_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.row_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.isolate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.row_update' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.row_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.column' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.column_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.row_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.column_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.column_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.column_adjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.profile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.weightAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.signal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.weightAt_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.signal_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.signal_times' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.update' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.propagate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.conditional_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.conditional_action' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.retained' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.conditional_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.retained_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.exact_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.bill' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.average' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.bill_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.main_estimate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.mean_preserved' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.total_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.size_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.size_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.bond_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.local_of_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.orbit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.local_orbit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.next_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.symmetry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.diminishing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.iterate_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.late_drop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.propagated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.late_bill' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GeometricLinkRotationsAndTheWilsonTransferEnergy4D.interval_rotations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

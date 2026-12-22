@@ -1,0 +1,103 @@
+import Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D
+
+/-! Public axiom dependencies for total single-link errors across Wilson slices. -/
+
+set_option autoImplicit false
+
+namespace Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D
+
+#print axioms bit
+#print axioms ballot
+#print axioms flip
+#print axioms flip_twice
+#print axioms ballot_sum
+#print axioms partialWeight
+#print axioms delta
+#print axioms edgeTotal
+#print axioms poll
+#print axioms reindex
+#print axioms poll_deriv
+#print axioms endpoints
+#print axioms choose_cut
+#print axioms weight
+#print axioms ballot_cont
+#print axioms weight_nn
+#print axioms poll_integral
+#print axioms weight_sum
+#print axioms weighted_edges
+#print axioms patch
+#print axioms patch_cont
+#print axioms patch_right
+#print axioms resample
+#print axioms Reads
+#print axioms Reads.mono
+#print axioms Reads.mul
+#print axioms Reads.sub
+#print axioms center
+#print axioms center_reads
+#print axioms denom_pos
+#print axioms center_joint
+#print axioms center_cont
+#print axioms Fits
+#print axioms center_fits
+#print axioms Fits.scale
+#print axioms mass
+#print axioms err
+#print axioms err_nn
+#print axioms Fits.pythagoras
+#print axioms Fits.split
+#print axioms Fits.tower
+#print axioms Fits.gain
+#print axioms err_le
+#print axioms compare
+#print axioms strip
+#print axioms back
+#print axioms front
+#print axioms pair
+#print axioms strip_pos
+#print axioms strip_cont
+#print axioms back_joint
+#print axioms back_cont
+#print axioms back_pos
+#print axioms front_cont
+#print axioms front_pos
+#print axioms front_reads
+#print axioms pair_joint
+#print axioms pair_cont
+#print axioms pair_pos
+#print axioms factor
+#print axioms forecast
+#print axioms without
+#print axioms forecast_fits
+#print axioms forecast_joint
+#print axioms without_joint
+#print axioms forecast_patch
+#print axioms without_patch
+#print axioms insertion
+#print axioms adjacent
+#print axioms one_link
+#print axioms Invariant
+#print axioms raw_on_invariant
+#print axioms pair_action
+#print axioms pair_marginal
+#print axioms forecast_empty
+#print axioms forecast_full
+#print axioms square
+#print axioms gain
+#print axioms damage
+#print axioms energy
+#print axioms mass_cont
+#print axioms gain_mono
+#print axioms gain_edges
+#print axioms damage_bound
+#print axioms simultaneous
+#print axioms shared
+#print axioms risk
+#print axioms risk_nn
+#print axioms risk_bound
+#print axioms packet_risk
+#print axioms smoothing
+#print axioms interval_risk
+#print axioms wilson_erasure
+
+end Aperanton.HybridWilsonSlicesWithSmallTotalSingleLinkVariance4D

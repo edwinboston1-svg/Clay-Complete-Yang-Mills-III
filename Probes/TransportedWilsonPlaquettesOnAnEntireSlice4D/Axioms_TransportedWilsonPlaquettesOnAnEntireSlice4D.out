@@ -1,0 +1,42 @@
+'Aperanton.TransportedWilsonPlaquettesOnAnEntireSlice4D.lastSite_add' depends on axioms: [propext, Quot.sound]
+'Aperanton.TransportedWilsonPlaquettesOnAnEntireSlice4D.carried_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransportedWilsonPlaquettesOnAnEntireSlice4D.slice_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransportedWilsonPlaquettesOnAnEntireSlice4D.lastSite_perm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransportedWilsonPlaquettesOnAnEntireSlice4D.carried_perm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransportedWilsonPlaquettesOnAnEntireSlice4D.slice_perm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransportedWilsonPlaquettesOnAnEntireSlice4D.carried_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransportedWilsonPlaquettesOnAnEntireSlice4D.slice_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransportedWilsonPlaquettesOnAnEntireSlice4D.word3_length' depends on axioms: [propext, Quot.sound]
+'Aperanton.TransportedWilsonPlaquettesOnAnEntireSlice4D.lastSite_start' depends on axioms: [propext, Quot.sound]
+'Aperanton.TransportedWilsonPlaquettesOnAnEntireSlice4D.carried_start' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransportedWilsonPlaquettesOnAnEntireSlice4D.slice_start' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransportedWilsonPlaquettesOnAnEntireSlice4D.position_inj' depends on axioms: [propext, Quot.sound]
+'Aperanton.TransportedWilsonPlaquettesOnAnEntireSlice4D.at_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransportedWilsonPlaquettesOnAnEntireSlice4D.at_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransportedWilsonPlaquettesOnAnEntireSlice4D.route_change' depends on axioms: [propext, Quot.sound]
+'Aperanton.TransportedWilsonPlaquettesOnAnEntireSlice4D.slice_fourth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

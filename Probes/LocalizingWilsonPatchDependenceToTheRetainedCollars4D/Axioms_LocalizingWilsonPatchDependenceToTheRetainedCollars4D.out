@@ -1,0 +1,241 @@
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.avg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.avg_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.avg_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.avg_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.avg_dist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.avg_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.envelope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.field' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.partition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.cond' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.field_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.field_reset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.partition_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.partition_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.partition_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.weight_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.weight_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.weight_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.weight_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.cond_reset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.cond_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.cond_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.cond_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.cond_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.cond_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.mean_cond' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.cond_pair_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.avg_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.pairWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.twice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.pairWeight_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.pw_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.pw_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.twice_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.twice_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.twice_mean_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.swapOuter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.swap_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.swap_preserves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.toll' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.swap_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.graft_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.twice_graft' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.observed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.separated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.exchanged' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.errorAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.observed_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.obs_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.obs_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.obs_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.separated_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.error_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.price_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.two_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.swapped_pins_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.exch_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.exch_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.error_exchanged' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.subtract_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.trivial_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.regular_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.discrepancy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.compare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.allowance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.every_interval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.observed_reset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.mean_observed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.residual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.observedDiff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.observed_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.residual_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.allowance_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.criterion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.low_of_criterion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LocalizingWilsonPatchDependenceToTheRetainedCollars4D.exact_criterion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

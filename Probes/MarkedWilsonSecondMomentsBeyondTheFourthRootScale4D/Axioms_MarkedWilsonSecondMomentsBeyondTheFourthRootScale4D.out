@@ -1,0 +1,22 @@
+'Aperanton.MarkedWilsonSecondMomentsBeyondTheFourthRootScale4D.bound_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarkedWilsonSecondMomentsBeyondTheFourthRootScale4D.choose_radius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarkedWilsonSecondMomentsBeyondTheFourthRootScale4D.scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarkedWilsonSecondMomentsBeyondTheFourthRootScale4D.event_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarkedWilsonSecondMomentsBeyondTheFourthRootScale4D.outer_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarkedWilsonSecondMomentsBeyondTheFourthRootScale4D.restricted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MarkedWilsonSecondMomentsBeyondTheFourthRootScale4D.marked' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

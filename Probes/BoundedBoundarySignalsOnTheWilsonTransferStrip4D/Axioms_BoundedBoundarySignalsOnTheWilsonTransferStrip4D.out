@@ -1,0 +1,142 @@
+'Aperanton.BoundedBoundarySignalsOnTheWilsonTransferStrip4D.overlap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundedBoundarySignalsOnTheWilsonTransferStrip4D.top_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundedBoundarySignalsOnTheWilsonTransferStrip4D.overlap_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundedBoundarySignalsOnTheWilsonTransferStrip4D.overlap_large' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundedBoundarySignalsOnTheWilsonTransferStrip4D.backward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundedBoundarySignalsOnTheWilsonTransferStrip4D.forward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundedBoundarySignalsOnTheWilsonTransferStrip4D.signal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundedBoundarySignalsOnTheWilsonTransferStrip4D.backward_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundedBoundarySignalsOnTheWilsonTransferStrip4D.forward_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundedBoundarySignalsOnTheWilsonTransferStrip4D.signal_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundedBoundarySignalsOnTheWilsonTransferStrip4D.backward_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundedBoundarySignalsOnTheWilsonTransferStrip4D.backward_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundedBoundarySignalsOnTheWilsonTransferStrip4D.forward_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundedBoundarySignalsOnTheWilsonTransferStrip4D.signal_abs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundedBoundarySignalsOnTheWilsonTransferStrip4D.weighted_signal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundedBoundarySignalsOnTheWilsonTransferStrip4D.forward_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundedBoundarySignalsOnTheWilsonTransferStrip4D.backward_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundedBoundarySignalsOnTheWilsonTransferStrip4D.pair_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundedBoundarySignalsOnTheWilsonTransferStrip4D.step_pin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundedBoundarySignalsOnTheWilsonTransferStrip4D.step_forward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundedBoundarySignalsOnTheWilsonTransferStrip4D.step_backward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundedBoundarySignalsOnTheWilsonTransferStrip4D.step_signal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundedBoundarySignalsOnTheWilsonTransferStrip4D.law' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundedBoundarySignalsOnTheWilsonTransferStrip4D.link' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundedBoundarySignalsOnTheWilsonTransferStrip4D.law_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundedBoundarySignalsOnTheWilsonTransferStrip4D.link_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundedBoundarySignalsOnTheWilsonTransferStrip4D.law_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundedBoundarySignalsOnTheWilsonTransferStrip4D.link_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundedBoundarySignalsOnTheWilsonTransferStrip4D.first' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundedBoundarySignalsOnTheWilsonTransferStrip4D.second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundedBoundarySignalsOnTheWilsonTransferStrip4D.predict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundedBoundarySignalsOnTheWilsonTransferStrip4D.free_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundedBoundarySignalsOnTheWilsonTransferStrip4D.mass_end' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundedBoundarySignalsOnTheWilsonTransferStrip4D.law_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundedBoundarySignalsOnTheWilsonTransferStrip4D.law_centered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundedBoundarySignalsOnTheWilsonTransferStrip4D.variance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundedBoundarySignalsOnTheWilsonTransferStrip4D.variance_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundedBoundarySignalsOnTheWilsonTransferStrip4D.variance_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundedBoundarySignalsOnTheWilsonTransferStrip4D.link_first' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundedBoundarySignalsOnTheWilsonTransferStrip4D.link_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundedBoundarySignalsOnTheWilsonTransferStrip4D.link_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundedBoundarySignalsOnTheWilsonTransferStrip4D.dissipation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundedBoundarySignalsOnTheWilsonTransferStrip4D.dissipation_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundedBoundarySignalsOnTheWilsonTransferStrip4D.dissipation_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundedBoundarySignalsOnTheWilsonTransferStrip4D.low_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundedBoundarySignalsOnTheWilsonTransferStrip4D.strip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BoundedBoundarySignalsOnTheWilsonTransferStrip4D.hot_strip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,18 @@
+'Aperanton.TheExteriorOfAFourDimensionalLinkBox.coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TheExteriorOfAFourDimensionalLinkBox.by_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TheExteriorOfAFourDimensionalLinkBox.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TheExteriorOfAFourDimensionalLinkBox.outside_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TheExteriorOfAFourDimensionalLinkBox.exposed_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TheExteriorOfAFourDimensionalLinkBox.exposed_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExteriorOfAFourDimensionalLinkBox.exposed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TheExteriorOfAFourDimensionalLinkBox.lower_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TheExteriorOfAFourDimensionalLinkBox.back_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TheExteriorOfAFourDimensionalLinkBox.lower_back' depends on axioms: [propext, Quot.sound]
+'Aperanton.TheExteriorOfAFourDimensionalLinkBox.down_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TheExteriorOfAFourDimensionalLinkBox.down' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TheExteriorOfAFourDimensionalLinkBox.down_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TheExteriorOfAFourDimensionalLinkBox.exterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TheExteriorOfAFourDimensionalLinkBox.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

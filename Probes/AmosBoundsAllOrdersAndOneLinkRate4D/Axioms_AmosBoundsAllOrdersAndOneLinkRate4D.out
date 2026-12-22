@@ -1,0 +1,17 @@
+'Aperanton.AmosBoundsAllOrdersAndOneLinkRate4D.hasDerivAt_hbK' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AmosBoundsAllOrdersAndOneLinkRate4D.hasDerivAt_amosFn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AmosBoundsAllOrdersAndOneLinkRate4D.amos_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.AmosBoundsAllOrdersAndOneLinkRate4D.amos_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.AmosBoundsAllOrdersAndOneLinkRate4D.hasDerivAt_linkEnergy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AmosBoundsAllOrdersAndOneLinkRate4D.oneLink_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.AmosBoundsAllOrdersAndOneLinkRate4D.ratio_succ_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.AmosBoundsAllOrdersAndOneLinkRate4D.linkEnergy_superadditive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

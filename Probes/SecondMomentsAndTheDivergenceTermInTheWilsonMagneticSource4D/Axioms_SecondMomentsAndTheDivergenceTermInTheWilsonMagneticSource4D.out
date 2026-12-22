@@ -1,0 +1,79 @@
+'Aperanton.SecondMomentsAndTheDivergenceTermInTheWilsonMagneticSource4D.Control.add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMomentsAndTheDivergenceTermInTheWilsonMagneticSource4D.Control.dom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMomentsAndTheDivergenceTermInTheWilsonMagneticSource4D.face_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMomentsAndTheDivergenceTermInTheWilsonMagneticSource4D.cube_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMomentsAndTheDivergenceTermInTheWilsonMagneticSource4D.cube_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMomentsAndTheDivergenceTermInTheWilsonMagneticSource4D.majorant_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMomentsAndTheDivergenceTermInTheWilsonMagneticSource4D.source_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMomentsAndTheDivergenceTermInTheWilsonMagneticSource4D.control_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMomentsAndTheDivergenceTermInTheWilsonMagneticSource4D.cube_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMomentsAndTheDivergenceTermInTheWilsonMagneticSource4D.quadratic_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMomentsAndTheDivergenceTermInTheWilsonMagneticSource4D.fourth_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMomentsAndTheDivergenceTermInTheWilsonMagneticSource4D.bracket_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMomentsAndTheDivergenceTermInTheWilsonMagneticSource4D.bracket_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMomentsAndTheDivergenceTermInTheWilsonMagneticSource4D.rise_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMomentsAndTheDivergenceTermInTheWilsonMagneticSource4D.response_rise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMomentsAndTheDivergenceTermInTheWilsonMagneticSource4D.transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMomentsAndTheDivergenceTermInTheWilsonMagneticSource4D.cube_pair_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMomentsAndTheDivergenceTermInTheWilsonMagneticSource4D.cubic_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMomentsAndTheDivergenceTermInTheWilsonMagneticSource4D.fourth_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMomentsAndTheDivergenceTermInTheWilsonMagneticSource4D.cubic_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMomentsAndTheDivergenceTermInTheWilsonMagneticSource4D.fourth_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMomentsAndTheDivergenceTermInTheWilsonMagneticSource4D.powers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMomentsAndTheDivergenceTermInTheWilsonMagneticSource4D.plane_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMomentsAndTheDivergenceTermInTheWilsonMagneticSource4D.six_nonlinear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMomentsAndTheDivergenceTermInTheWilsonMagneticSource4D.residue_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMomentsAndTheDivergenceTermInTheWilsonMagneticSource4D.action_estimate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

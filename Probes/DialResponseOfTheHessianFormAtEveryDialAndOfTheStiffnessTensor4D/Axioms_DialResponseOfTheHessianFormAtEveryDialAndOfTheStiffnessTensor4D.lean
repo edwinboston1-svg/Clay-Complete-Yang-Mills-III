@@ -1,0 +1,13 @@
+import Aperanton.DialResponseOfTheHessianFormAtEveryDialAndOfTheStiffnessTensor4D
+
+set_option autoImplicit false
+
+open Aperanton.DialResponseOfTheHessianFormAtEveryDialAndOfTheStiffnessTensor4D
+
+#print axioms hasDerivAt_hessFormW_dial_at
+#print axioms exists_hessFormW_dial_sub_eq_dialCumulantForm
+#print axioms hasDerivAt_hessKernelW_dial_at
+#print axioms hasDerivAt_stiffTensor_dial_at
+#print axioms exists_stiffTensor_dial_sub_eq
+#print axioms exists_hessFormW_dial_sub_eq_dialCumulantForm_ladder
+#print axioms hasDerivAt_stiffTensor_dial_at_ladder

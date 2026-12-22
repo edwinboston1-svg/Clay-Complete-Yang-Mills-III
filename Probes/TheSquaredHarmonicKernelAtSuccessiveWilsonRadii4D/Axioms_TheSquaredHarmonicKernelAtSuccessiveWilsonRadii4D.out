@@ -1,0 +1,40 @@
+'Aperanton.TheSquaredHarmonicKernelAtSuccessiveWilsonRadii4D.central' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSquaredHarmonicKernelAtSuccessiveWilsonRadii4D.inside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSquaredHarmonicKernelAtSuccessiveWilsonRadii4D.approx' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSquaredHarmonicKernelAtSuccessiveWilsonRadii4D.coarse_dot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSquaredHarmonicKernelAtSuccessiveWilsonRadii4D.mixed_coarse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSquaredHarmonicKernelAtSuccessiveWilsonRadii4D.mixed_fine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSquaredHarmonicKernelAtSuccessiveWilsonRadii4D.coeff_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSquaredHarmonicKernelAtSuccessiveWilsonRadii4D.kernel_increment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSquaredHarmonicKernelAtSuccessiveWilsonRadii4D.floorValue_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSquaredHarmonicKernelAtSuccessiveWilsonRadii4D.growth_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSquaredHarmonicKernelAtSuccessiveWilsonRadii4D.scaled_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSquaredHarmonicKernelAtSuccessiveWilsonRadii4D.scaled_increment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheSquaredHarmonicKernelAtSuccessiveWilsonRadii4D.dyadic_increment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

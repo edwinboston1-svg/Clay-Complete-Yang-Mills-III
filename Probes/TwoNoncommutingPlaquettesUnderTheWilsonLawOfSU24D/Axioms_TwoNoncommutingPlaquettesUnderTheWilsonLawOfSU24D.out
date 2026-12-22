@@ -1,0 +1,103 @@
+'Aperanton.TwoNoncommutingPlaquettesUnderTheWilsonLawOfSU24D.two_axes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoNoncommutingPlaquettesUnderTheWilsonLawOfSU24D.turn_axis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoNoncommutingPlaquettesUnderTheWilsonLawOfSU24D.size_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoNoncommutingPlaquettesUnderTheWilsonLawOfSU24D.gap_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoNoncommutingPlaquettesUnderTheWilsonLawOfSU24D.size_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoNoncommutingPlaquettesUnderTheWilsonLawOfSU24D.size_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoNoncommutingPlaquettesUnderTheWilsonLawOfSU24D.size_rot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoNoncommutingPlaquettesUnderTheWilsonLawOfSU24D.hits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoNoncommutingPlaquettesUnderTheWilsonLawOfSU24D.turns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoNoncommutingPlaquettesUnderTheWilsonLawOfSU24D.scale_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoNoncommutingPlaquettesUnderTheWilsonLawOfSU24D.scale_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoNoncommutingPlaquettesUnderTheWilsonLawOfSU24D.total_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoNoncommutingPlaquettesUnderTheWilsonLawOfSU24D.score_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoNoncommutingPlaquettesUnderTheWilsonLawOfSU24D.score_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoNoncommutingPlaquettesUnderTheWilsonLawOfSU24D.score_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoNoncommutingPlaquettesUnderTheWilsonLawOfSU24D.score_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoNoncommutingPlaquettesUnderTheWilsonLawOfSU24D.score_full' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoNoncommutingPlaquettesUnderTheWilsonLawOfSU24D.score_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoNoncommutingPlaquettesUnderTheWilsonLawOfSU24D.raise_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoNoncommutingPlaquettesUnderTheWilsonLawOfSU24D.stay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoNoncommutingPlaquettesUnderTheWilsonLawOfSU24D.unmoved' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoNoncommutingPlaquettesUnderTheWilsonLawOfSU24D.move_axis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoNoncommutingPlaquettesUnderTheWilsonLawOfSU24D.move_center' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoNoncommutingPlaquettesUnderTheWilsonLawOfSU24D.move_transverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoNoncommutingPlaquettesUnderTheWilsonLawOfSU24D.attain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoNoncommutingPlaquettesUnderTheWilsonLawOfSU24D.pair_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoNoncommutingPlaquettesUnderTheWilsonLawOfSU24D.average_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoNoncommutingPlaquettesUnderTheWilsonLawOfSU24D.average_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoNoncommutingPlaquettesUnderTheWilsonLawOfSU24D.paid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoNoncommutingPlaquettesUnderTheWilsonLawOfSU24D.rebate_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoNoncommutingPlaquettesUnderTheWilsonLawOfSU24D.pair_point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoNoncommutingPlaquettesUnderTheWilsonLawOfSU24D.pair_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoNoncommutingPlaquettesUnderTheWilsonLawOfSU24D.pair_family' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoNoncommutingPlaquettesUnderTheWilsonLawOfSU24D.pair_exponential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

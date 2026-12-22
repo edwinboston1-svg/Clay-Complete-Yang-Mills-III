@@ -1,0 +1,43 @@
+'Aperanton.LinearPrimitiveAndLogarithmicMassOfACentralCurlProjection4D.change_inside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinearPrimitiveAndLogarithmicMassOfACentralCurlProjection4D.change_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinearPrimitiveAndLogarithmicMassOfACentralCurlProjection4D.initial_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinearPrimitiveAndLogarithmicMassOfACentralCurlProjection4D.field_extend' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinearPrimitiveAndLogarithmicMassOfACentralCurlProjection4D.link_extend' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinearPrimitiveAndLogarithmicMassOfACentralCurlProjection4D.field_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinearPrimitiveAndLogarithmicMassOfACentralCurlProjection4D.link_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinearPrimitiveAndLogarithmicMassOfACentralCurlProjection4D.add_forms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinearPrimitiveAndLogarithmicMassOfACentralCurlProjection4D.face_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinearPrimitiveAndLogarithmicMassOfACentralCurlProjection4D.link_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinearPrimitiveAndLogarithmicMassOfACentralCurlProjection4D.projected_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinearPrimitiveAndLogarithmicMassOfACentralCurlProjection4D.residual_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinearPrimitiveAndLogarithmicMassOfACentralCurlProjection4D.central' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinearPrimitiveAndLogarithmicMassOfACentralCurlProjection4D.central_combination' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

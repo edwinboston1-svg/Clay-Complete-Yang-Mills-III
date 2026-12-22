@@ -1,0 +1,9 @@
+import Aperanton.MicroscopicSourceOfTheSecondWilsonStiffness4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.MicroscopicSourceOfTheSecondWilsonStiffness4D.effective_curvature
+#print axioms Aperanton.MicroscopicSourceOfTheSecondWilsonStiffness4D.hessian_derivative
+#print axioms Aperanton.MicroscopicSourceOfTheSecondWilsonStiffness4D.coeff_derivative
+#print axioms Aperanton.MicroscopicSourceOfTheSecondWilsonStiffness4D.coeff_change
+#print axioms Aperanton.MicroscopicSourceOfTheSecondWilsonStiffness4D.wilson_coupling_derivative

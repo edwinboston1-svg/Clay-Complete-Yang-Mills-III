@@ -1,0 +1,139 @@
+'Aperanton.TheEarlyWilsonRiseAndTheCostOfBoundingTheShiftedSum4D.margin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEarlyWilsonRiseAndTheCostOfBoundingTheShiftedSum4D.margin_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEarlyWilsonRiseAndTheCostOfBoundingTheShiftedSum4D.strict_cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEarlyWilsonRiseAndTheCostOfBoundingTheShiftedSum4D.start_below' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEarlyWilsonRiseAndTheCostOfBoundingTheShiftedSum4D.before_cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEarlyWilsonRiseAndTheCostOfBoundingTheShiftedSum4D.credit_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEarlyWilsonRiseAndTheCostOfBoundingTheShiftedSum4D.credit_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEarlyWilsonRiseAndTheCostOfBoundingTheShiftedSum4D.slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEarlyWilsonRiseAndTheCostOfBoundingTheShiftedSum4D.early' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEarlyWilsonRiseAndTheCostOfBoundingTheShiftedSum4D.locate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEarlyWilsonRiseAndTheCostOfBoundingTheShiftedSum4D.paired' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEarlyWilsonRiseAndTheCostOfBoundingTheShiftedSum4D.can_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEarlyWilsonRiseAndTheCostOfBoundingTheShiftedSum4D.interlace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEarlyWilsonRiseAndTheCostOfBoundingTheShiftedSum4D.pairs_on_the_actual_boxes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEarlyWilsonRiseAndTheCostOfBoundingTheShiftedSum4D.factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEarlyWilsonRiseAndTheCostOfBoundingTheShiftedSum4D.factor_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEarlyWilsonRiseAndTheCostOfBoundingTheShiftedSum4D.measured' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEarlyWilsonRiseAndTheCostOfBoundingTheShiftedSum4D.minimumTime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEarlyWilsonRiseAndTheCostOfBoundingTheShiftedSum4D.earlyTime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEarlyWilsonRiseAndTheCostOfBoundingTheShiftedSum4D.measured_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEarlyWilsonRiseAndTheCostOfBoundingTheShiftedSum4D.minimum_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEarlyWilsonRiseAndTheCostOfBoundingTheShiftedSum4D.minimum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEarlyWilsonRiseAndTheCostOfBoundingTheShiftedSum4D.quadratic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEarlyWilsonRiseAndTheCostOfBoundingTheShiftedSum4D.endpointSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEarlyWilsonRiseAndTheCostOfBoundingTheShiftedSum4D.exact_endpoints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEarlyWilsonRiseAndTheCostOfBoundingTheShiftedSum4D.endpoints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEarlyWilsonRiseAndTheCostOfBoundingTheShiftedSum4D.all_choices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEarlyWilsonRiseAndTheCostOfBoundingTheShiftedSum4D.comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEarlyWilsonRiseAndTheCostOfBoundingTheShiftedSum4D.lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEarlyWilsonRiseAndTheCostOfBoundingTheShiftedSum4D.wall1_with_early_time' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEarlyWilsonRiseAndTheCostOfBoundingTheShiftedSum4D.lead' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEarlyWilsonRiseAndTheCostOfBoundingTheShiftedSum4D.cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEarlyWilsonRiseAndTheCostOfBoundingTheShiftedSum4D.cost_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEarlyWilsonRiseAndTheCostOfBoundingTheShiftedSum4D.cost_dichotomy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEarlyWilsonRiseAndTheCostOfBoundingTheShiftedSum4D.early_summable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEarlyWilsonRiseAndTheCostOfBoundingTheShiftedSum4D.slope_escape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEarlyWilsonRiseAndTheCostOfBoundingTheShiftedSum4D.linear_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEarlyWilsonRiseAndTheCostOfBoundingTheShiftedSum4D.divergence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEarlyWilsonRiseAndTheCostOfBoundingTheShiftedSum4D.late_duration' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEarlyWilsonRiseAndTheCostOfBoundingTheShiftedSum4D.curvature' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEarlyWilsonRiseAndTheCostOfBoundingTheShiftedSum4D.spikes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEarlyWilsonRiseAndTheCostOfBoundingTheShiftedSum4D.spikes_of_room' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEarlyWilsonRiseAndTheCostOfBoundingTheShiftedSum4D.inverse_slopes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEarlyWilsonRiseAndTheCostOfBoundingTheShiftedSum4D.eventual_spikes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEarlyWilsonRiseAndTheCostOfBoundingTheShiftedSum4D.consequences' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheEarlyWilsonRiseAndTheCostOfBoundingTheShiftedSum4D.failure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

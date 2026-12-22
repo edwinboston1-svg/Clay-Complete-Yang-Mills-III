@@ -1,0 +1,121 @@
+'Aperanton.PropagationOfLocalReflectionsInWilsonAnnuli4D.update_cts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagationOfLocalReflectionsInWilsonAnnuli4D.reflect_cts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagationOfLocalReflectionsInWilsonAnnuli4D.fixed_update' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagationOfLocalReflectionsInWilsonAnnuli4D.projection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagationOfLocalReflectionsInWilsonAnnuli4D.update_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagationOfLocalReflectionsInWilsonAnnuli4D.reflect_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagationOfLocalReflectionsInWilsonAnnuli4D.reflect_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagationOfLocalReflectionsInWilsonAnnuli4D.reflect_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagationOfLocalReflectionsInWilsonAnnuli4D.reflect_isometry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagationOfLocalReflectionsInWilsonAnnuli4D.reflect_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagationOfLocalReflectionsInWilsonAnnuli4D.neighbour' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagationOfLocalReflectionsInWilsonAnnuli4D.enlarged' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagationOfLocalReflectionsInWilsonAnnuli4D.localized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagationOfLocalReflectionsInWilsonAnnuli4D.reflect_inside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagationOfLocalReflectionsInWilsonAnnuli4D.clip_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagationOfLocalReflectionsInWilsonAnnuli4D.clip_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagationOfLocalReflectionsInWilsonAnnuli4D.mask_period' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagationOfLocalReflectionsInWilsonAnnuli4D.separates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagationOfLocalReflectionsInWilsonAnnuli4D.wave_cts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagationOfLocalReflectionsInWilsonAnnuli4D.wave_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagationOfLocalReflectionsInWilsonAnnuli4D.wave_inside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagationOfLocalReflectionsInWilsonAnnuli4D.wave_outer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagationOfLocalReflectionsInWilsonAnnuli4D.wave_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagationOfLocalReflectionsInWilsonAnnuli4D.wave_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagationOfLocalReflectionsInWilsonAnnuli4D.wave_start' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagationOfLocalReflectionsInWilsonAnnuli4D.step_cts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagationOfLocalReflectionsInWilsonAnnuli4D.step_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagationOfLocalReflectionsInWilsonAnnuli4D.step_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagationOfLocalReflectionsInWilsonAnnuli4D.mask_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagationOfLocalReflectionsInWilsonAnnuli4D.neighbours_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagationOfLocalReflectionsInWilsonAnnuli4D.step_wave' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagationOfLocalReflectionsInWilsonAnnuli4D.bathe_cts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagationOfLocalReflectionsInWilsonAnnuli4D.step_bathe' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagationOfLocalReflectionsInWilsonAnnuli4D.bathe_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagationOfLocalReflectionsInWilsonAnnuli4D.barrier_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagationOfLocalReflectionsInWilsonAnnuli4D.barrier_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagationOfLocalReflectionsInWilsonAnnuli4D.walk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagationOfLocalReflectionsInWilsonAnnuli4D.walk_at_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagationOfLocalReflectionsInWilsonAnnuli4D.shell_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagationOfLocalReflectionsInWilsonAnnuli4D.doubled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

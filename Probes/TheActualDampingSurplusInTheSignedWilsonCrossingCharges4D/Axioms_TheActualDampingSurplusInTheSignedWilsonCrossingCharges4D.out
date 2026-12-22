@@ -1,0 +1,118 @@
+'Aperanton.TheActualDampingSurplusInTheSignedWilsonCrossingCharges4D.density_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActualDampingSurplusInTheSignedWilsonCrossingCharges4D.damping_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActualDampingSurplusInTheSignedWilsonCrossingCharges4D.rise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActualDampingSurplusInTheSignedWilsonCrossingCharges4D.surplus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActualDampingSurplusInTheSignedWilsonCrossingCharges4D.rise_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActualDampingSurplusInTheSignedWilsonCrossingCharges4D.low' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActualDampingSurplusInTheSignedWilsonCrossingCharges4D.model_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActualDampingSurplusInTheSignedWilsonCrossingCharges4D.surplus_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActualDampingSurplusInTheSignedWilsonCrossingCharges4D.floorWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActualDampingSurplusInTheSignedWilsonCrossingCharges4D.floorWeight_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActualDampingSurplusInTheSignedWilsonCrossingCharges4D.surplus_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActualDampingSurplusInTheSignedWilsonCrossingCharges4D.demand_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActualDampingSurplusInTheSignedWilsonCrossingCharges4D.weightedRise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActualDampingSurplusInTheSignedWilsonCrossingCharges4D.clipping' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActualDampingSurplusInTheSignedWilsonCrossingCharges4D.charge_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActualDampingSurplusInTheSignedWilsonCrossingCharges4D.penalty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActualDampingSurplusInTheSignedWilsonCrossingCharges4D.lowerFactor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActualDampingSurplusInTheSignedWilsonCrossingCharges4D.upperFactor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActualDampingSurplusInTheSignedWilsonCrossingCharges4D.lowerFactor_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActualDampingSurplusInTheSignedWilsonCrossingCharges4D.upperFactor_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActualDampingSurplusInTheSignedWilsonCrossingCharges4D.rise_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActualDampingSurplusInTheSignedWilsonCrossingCharges4D.penalty_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActualDampingSurplusInTheSignedWilsonCrossingCharges4D.cumulative_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActualDampingSurplusInTheSignedWilsonCrossingCharges4D.cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActualDampingSurplusInTheSignedWilsonCrossingCharges4D.cutoff_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActualDampingSurplusInTheSignedWilsonCrossingCharges4D.cumulative_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActualDampingSurplusInTheSignedWilsonCrossingCharges4D.criterion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActualDampingSurplusInTheSignedWilsonCrossingCharges4D.peak' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActualDampingSurplusInTheSignedWilsonCrossingCharges4D.peak_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActualDampingSurplusInTheSignedWilsonCrossingCharges4D.curvature_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActualDampingSurplusInTheSignedWilsonCrossingCharges4D.square_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActualDampingSurplusInTheSignedWilsonCrossingCharges4D.obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActualDampingSurplusInTheSignedWilsonCrossingCharges4D.obstruction_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActualDampingSurplusInTheSignedWilsonCrossingCharges4D.penalty_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActualDampingSurplusInTheSignedWilsonCrossingCharges4D.late_of_charges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActualDampingSurplusInTheSignedWilsonCrossingCharges4D.drift_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActualDampingSurplusInTheSignedWilsonCrossingCharges4D.clock_or_peaks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActualDampingSurplusInTheSignedWilsonCrossingCharges4D.curvature_spikes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheActualDampingSurplusInTheSignedWilsonCrossingCharges4D.necessary_curvature' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,19 @@
+'Aperanton.OperatorBoundsFromTheUnnormalisedWilsonPlaneWaves4D.wave_reverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OperatorBoundsFromTheUnnormalisedWilsonPlaneWaves4D.wave_action' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OperatorBoundsFromTheUnnormalisedWilsonPlaneWaves4D.multiplier_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OperatorBoundsFromTheUnnormalisedWilsonPlaneWaves4D.multiplier_adjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OperatorBoundsFromTheUnnormalisedWilsonPlaneWaves4D.multiplier_inverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OperatorBoundsFromTheUnnormalisedWilsonPlaneWaves4D.multiplier_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,91 @@
+'Aperanton.TwoSpatialAveragesForTheWilsonShellEnergy4D.weighted_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoSpatialAveragesForTheWilsonShellEnergy4D.weighted_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoSpatialAveragesForTheWilsonShellEnergy4D.smear_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoSpatialAveragesForTheWilsonShellEnergy4D.smoothing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoSpatialAveragesForTheWilsonShellEnergy4D.moved_zero' depends on axioms: [propext, Quot.sound]
+'Aperanton.TwoSpatialAveragesForTheWilsonShellEnergy4D.moved_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoSpatialAveragesForTheWilsonShellEnergy4D.lap_translate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoSpatialAveragesForTheWilsonShellEnergy4D.paired_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoSpatialAveragesForTheWilsonShellEnergy4D.paired_formula' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoSpatialAveragesForTheWilsonShellEnergy4D.smooth_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoSpatialAveragesForTheWilsonShellEnergy4D.averaged_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoSpatialAveragesForTheWilsonShellEnergy4D.averaged_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoSpatialAveragesForTheWilsonShellEnergy4D.double_smoothing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoSpatialAveragesForTheWilsonShellEnergy4D.original_formula' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoSpatialAveragesForTheWilsonShellEnergy4D.cube_formula' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoSpatialAveragesForTheWilsonShellEnergy4D.contrast_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoSpatialAveragesForTheWilsonShellEnergy4D.shell_formula' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoSpatialAveragesForTheWilsonShellEnergy4D.contrast_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoSpatialAveragesForTheWilsonShellEnergy4D.fourth_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoSpatialAveragesForTheWilsonShellEnergy4D.face_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoSpatialAveragesForTheWilsonShellEnergy4D.shell_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoSpatialAveragesForTheWilsonShellEnergy4D.signal_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoSpatialAveragesForTheWilsonShellEnergy4D.raw_spatial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoSpatialAveragesForTheWilsonShellEnergy4D.flux_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoSpatialAveragesForTheWilsonShellEnergy4D.bianchi_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoSpatialAveragesForTheWilsonShellEnergy4D.lap_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoSpatialAveragesForTheWilsonShellEnergy4D.spatialConstant_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoSpatialAveragesForTheWilsonShellEnergy4D.scaled_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoSpatialAveragesForTheWilsonShellEnergy4D.geom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoSpatialAveragesForTheWilsonShellEnergy4D.radius_mono' depends on axioms: [propext]
+'Aperanton.TwoSpatialAveragesForTheWilsonShellEnergy4D.replacement_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoSpatialAveragesForTheWilsonShellEnergy4D.uniform_replacement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

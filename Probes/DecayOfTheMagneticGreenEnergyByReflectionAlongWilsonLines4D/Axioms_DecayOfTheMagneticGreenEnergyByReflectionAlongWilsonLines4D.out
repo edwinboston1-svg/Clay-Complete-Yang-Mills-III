@@ -1,0 +1,106 @@
+'Aperanton.DecayOfTheMagneticGreenEnergyByReflectionAlongWilsonLines4D.same_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheMagneticGreenEnergyByReflectionAlongWilsonLines4D.uncarry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheMagneticGreenEnergyByReflectionAlongWilsonLines4D.diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheMagneticGreenEnergyByReflectionAlongWilsonLines4D.off_diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheMagneticGreenEnergyByReflectionAlongWilsonLines4D.off_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheMagneticGreenEnergyByReflectionAlongWilsonLines4D.weighted_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheMagneticGreenEnergyByReflectionAlongWilsonLines4D.entry_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheMagneticGreenEnergyByReflectionAlongWilsonLines4D.mass_expand' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheMagneticGreenEnergyByReflectionAlongWilsonLines4D.weighted_variance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheMagneticGreenEnergyByReflectionAlongWilsonLines4D.field_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheMagneticGreenEnergyByReflectionAlongWilsonLines4D.block_val' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheMagneticGreenEnergyByReflectionAlongWilsonLines4D.block_next' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheMagneticGreenEnergyByReflectionAlongWilsonLines4D.triangle_next' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheMagneticGreenEnergyByReflectionAlongWilsonLines4D.block_rise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheMagneticGreenEnergyByReflectionAlongWilsonLines4D.decompose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheMagneticGreenEnergyByReflectionAlongWilsonLines4D.weighted_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheMagneticGreenEnergyByReflectionAlongWilsonLines4D.block_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheMagneticGreenEnergyByReflectionAlongWilsonLines4D.triangle_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheMagneticGreenEnergyByReflectionAlongWilsonLines4D.decreasing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheMagneticGreenEnergyByReflectionAlongWilsonLines4D.green_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheMagneticGreenEnergyByReflectionAlongWilsonLines4D.shift_green' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheMagneticGreenEnergyByReflectionAlongWilsonLines4D.mass_green' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheMagneticGreenEnergyByReflectionAlongWilsonLines4D.fall_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheMagneticGreenEnergyByReflectionAlongWilsonLines4D.fall_green' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheMagneticGreenEnergyByReflectionAlongWilsonLines4D.after_green' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheMagneticGreenEnergyByReflectionAlongWilsonLines4D.time_cast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheMagneticGreenEnergyByReflectionAlongWilsonLines4D.scalar_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheMagneticGreenEnergyByReflectionAlongWilsonLines4D.green_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheMagneticGreenEnergyByReflectionAlongWilsonLines4D.green_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheMagneticGreenEnergyByReflectionAlongWilsonLines4D.mean_green' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheMagneticGreenEnergyByReflectionAlongWilsonLines4D.square_root_green' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheMagneticGreenEnergyByReflectionAlongWilsonLines4D.green_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheMagneticGreenEnergyByReflectionAlongWilsonLines4D.terminal_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheMagneticGreenEnergyByReflectionAlongWilsonLines4D.terminal_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DecayOfTheMagneticGreenEnergyByReflectionAlongWilsonLines4D.residue_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,13 @@
+import Aperanton.ComparingSquaredGramSumsOfLatticeForms
+
+set_option autoImplicit false
+
+#print axioms Aperanton.ComparingSquaredGramSumsOfLatticeForms.mixed_comm
+#print axioms Aperanton.ComparingSquaredGramSumsOfLatticeForms.coordinates
+#print axioms Aperanton.ComparingSquaredGramSumsOfLatticeForms.total_sum
+#print axioms Aperanton.ComparingSquaredGramSumsOfLatticeForms.mixed_sum
+#print axioms Aperanton.ComparingSquaredGramSumsOfLatticeForms.trace_order
+#print axioms Aperanton.ComparingSquaredGramSumsOfLatticeForms.linear_norm
+#print axioms Aperanton.ComparingSquaredGramSumsOfLatticeForms.total_bound
+#print axioms Aperanton.ComparingSquaredGramSumsOfLatticeForms.quadratic
+#print axioms Aperanton.ComparingSquaredGramSumsOfLatticeForms.square_bound

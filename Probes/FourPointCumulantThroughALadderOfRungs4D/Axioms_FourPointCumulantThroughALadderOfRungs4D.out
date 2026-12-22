@@ -1,0 +1,13 @@
+'Aperanton.FourPointCumulantThroughALadderOfRungs4D.ladderMean_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointCumulantThroughALadderOfRungs4D.ymExpect4D_eq_ladderMean_pinnedBlock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointCumulantThroughALadderOfRungs4D.cum4Of_fine_sub_cum4Of_pinnedBlock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointCumulantThroughALadderOfRungs4D.connSiteCumulant4_eq_cum4Of' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

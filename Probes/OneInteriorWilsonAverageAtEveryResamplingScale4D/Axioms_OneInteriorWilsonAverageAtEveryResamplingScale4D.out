@@ -1,0 +1,53 @@
+'Aperanton.OneInteriorWilsonAverageAtEveryResamplingScale4D.sum_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneInteriorWilsonAverageAtEveryResamplingScale4D.split_average' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneInteriorWilsonAverageAtEveryResamplingScale4D.average_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneInteriorWilsonAverageAtEveryResamplingScale4D.average_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneInteriorWilsonAverageAtEveryResamplingScale4D.average_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneInteriorWilsonAverageAtEveryResamplingScale4D.mask_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneInteriorWilsonAverageAtEveryResamplingScale4D.layer_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneInteriorWilsonAverageAtEveryResamplingScale4D.consecutive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneInteriorWilsonAverageAtEveryResamplingScale4D.times' does not depend on any axioms
+'Aperanton.OneInteriorWilsonAverageAtEveryResamplingScale4D.phase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneInteriorWilsonAverageAtEveryResamplingScale4D.combine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneInteriorWilsonAverageAtEveryResamplingScale4D.stride' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneInteriorWilsonAverageAtEveryResamplingScale4D.spread' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneInteriorWilsonAverageAtEveryResamplingScale4D.phase_times' depends on axioms: [propext, Quot.sound]
+'Aperanton.OneInteriorWilsonAverageAtEveryResamplingScale4D.Mesh' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneInteriorWilsonAverageAtEveryResamplingScale4D.phase_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneInteriorWilsonAverageAtEveryResamplingScale4D.consecutive_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneInteriorWilsonAverageAtEveryResamplingScale4D.phase_layer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneInteriorWilsonAverageAtEveryResamplingScale4D.consecutive_layer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneInteriorWilsonAverageAtEveryResamplingScale4D.consecutive_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

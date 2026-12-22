@@ -1,0 +1,667 @@
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.dispersion_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.mode_link' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.mode_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.background_plaquette' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.fundamental_angle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.excess_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.site_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.slope_sq_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.slope_sq_sites' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.classical_coefficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.cube_normalization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.box_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.aliases_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.box_aliases' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.charged_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.ghost_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.neutral_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.determinant_aliases' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.unitCurvature_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.unitCurvature_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.matched_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.matched_descent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.matched_gain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.vector_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.ghost_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.anti_point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.retained_plus_fluctuation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.blocked_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.blocked_sharpness_independent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.coarse_matches' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.downward_one_loop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.upward_one_loop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.time_normalization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.weight_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.fluctuationChange_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.fluctuationChange_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.Tracks.fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.Tracks.add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.Tracks.neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.Tracks.mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.Tracks.star' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.tracks_curve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.series_scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.series_reflect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.at_scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.at_reflect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.tracks_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.at_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.series_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.QuadraticAt.derivatives' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.QuadraticAt.add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.QuadraticAt.scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.QuadraticAt.sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.re_derivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.Tracks.relative_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.logRatio_expansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.at_transport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.at_cosine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.at_spin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.series_transport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.series_cosine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.series_spin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.series_rowSign' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.readEntry_cons' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.readEntry_nil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.series_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.series_form' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.vector_projection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.ghost_projection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.vector_series' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.ghost_series' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.vector_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.ghost_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.channel_expansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.exactLogs_expansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.cosine_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.excess_expansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.oneLoopEnergy_expansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.curvature_after_blocking' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.algebra_skew' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.algebra_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.algebra_coordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.algebra_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.algebra_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.diagonal_entries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.transport_algebra' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.diagonal_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.diagonal_commutator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.trace_of_square_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.algebra_plaquette' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.plaquette_second_derivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.twist_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.twist_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.unit_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.unit_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.to_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.left_skew' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.diagonal_flux' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.transported_coordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.diagonal_hessian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.angle_background' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.field_flux' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.placement_here' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.placement_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.planes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.angle_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.active_links' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.other_curls' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.site_charged' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.cartan_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.site_neutral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.cost_append' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.evaluate_append' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.square_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.cosine_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.magnetic_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.magnetic_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.at_forward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.at_backward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.twist_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.cost_cons' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.cost_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.energy_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.ghost_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.read_cell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.eval_piece' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.eval_list' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.eval_form' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.charged_action' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.neutral_action' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.vector_data' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.vector_quadratic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.ghost_gram' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.real_determinant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.gaugeJacobian_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.real_log_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.charged_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.orbit_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.gauge_variation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.gauge_adjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.reverse_sign' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.gauge_cost_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.charged_quadratic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.neutral_quadratic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.motion_velocity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.conjugate_velocity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.relative_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.orbit_is_gauge_velocity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.gauge_volume' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.chartConstant_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.haar_borel_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.translated_density' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.link_density' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.realDet_eventually' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.regular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.regular_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.gauge_nondegenerate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.vectorDet_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.vectorProduct_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.gaugeProduct_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.log_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.channel_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.effective_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.vacuum_subtraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.Balanced.append' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.Balanced.empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.Balanced.self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.Balanced.square_cons' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.Balanced.pairs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.balanced_vector' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.hermitian_form' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.hermitian_vector' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.continuous_curve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.form_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.open_positivity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.at_reference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.positive_vector' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.realMatrix_det' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.realMatrix_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.coords_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.realMatrix_action' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.realMatrix_form' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.realMatrix_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.gaussian_formula' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.gaussian_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.wave_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.waveWeight_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.gaugeFixedWeight_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.gaugeFixedWeight_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.frequency_reflect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.sign_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.Mirror.empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.Mirror.cons' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.Paired.empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.Paired.cons' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.Paired.square_cons' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.at_zero_angle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.paired_neutral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.neutral_reflect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.neutral_reflect_det' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.neutral_reflect_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.neutral_pair_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.gaugeFixedWeight_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.density_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.chartEnergy_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.chart_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.gaussianWeight_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.gaussianWeight_vacuum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.quadraticWeight_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.curvatureEnergy_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.measured_curvature' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.reading_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.match_fine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.match_coarse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.one_loop_inverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.curvature_matching' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.measured_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.fluctuationChange_summable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.fine_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.inverse_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.dyadic_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLoopCurvatureMatchingOfTheCentredWilsonStep4D.matching_errors_summable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

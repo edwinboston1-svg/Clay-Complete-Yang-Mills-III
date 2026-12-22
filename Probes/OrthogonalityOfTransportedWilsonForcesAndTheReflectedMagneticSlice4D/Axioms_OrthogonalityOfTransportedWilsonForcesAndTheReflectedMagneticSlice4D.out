@@ -1,0 +1,142 @@
+'Aperanton.OrthogonalityOfTransportedWilsonForcesAndTheReflectedMagneticSlice4D.stress_pure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrthogonalityOfTransportedWilsonForcesAndTheReflectedMagneticSlice4D.off_part' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrthogonalityOfTransportedWilsonForcesAndTheReflectedMagneticSlice4D.load_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrthogonalityOfTransportedWilsonForcesAndTheReflectedMagneticSlice4D.force_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrthogonalityOfTransportedWilsonForcesAndTheReflectedMagneticSlice4D.contact_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrthogonalityOfTransportedWilsonForcesAndTheReflectedMagneticSlice4D.contact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrthogonalityOfTransportedWilsonForcesAndTheReflectedMagneticSlice4D.force_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrthogonalityOfTransportedWilsonForcesAndTheReflectedMagneticSlice4D.vanishing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrthogonalityOfTransportedWilsonForcesAndTheReflectedMagneticSlice4D.stress_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrthogonalityOfTransportedWilsonForcesAndTheReflectedMagneticSlice4D.endpoint_nil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrthogonalityOfTransportedWilsonForcesAndTheReflectedMagneticSlice4D.endpoint_cons' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrthogonalityOfTransportedWilsonForcesAndTheReflectedMagneticSlice4D.rotor_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrthogonalityOfTransportedWilsonForcesAndTheReflectedMagneticSlice4D.rotor_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrthogonalityOfTransportedWilsonForcesAndTheReflectedMagneticSlice4D.rotor_inv_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrthogonalityOfTransportedWilsonForcesAndTheReflectedMagneticSlice4D.rotor_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrthogonalityOfTransportedWilsonForcesAndTheReflectedMagneticSlice4D.relay_val' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrthogonalityOfTransportedWilsonForcesAndTheReflectedMagneticSlice4D.relay_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrthogonalityOfTransportedWilsonForcesAndTheReflectedMagneticSlice4D.relay_regular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrthogonalityOfTransportedWilsonForcesAndTheReflectedMagneticSlice4D.relay_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrthogonalityOfTransportedWilsonForcesAndTheReflectedMagneticSlice4D.before' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrthogonalityOfTransportedWilsonForcesAndTheReflectedMagneticSlice4D.orthogonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrthogonalityOfTransportedWilsonForcesAndTheReflectedMagneticSlice4D.collect_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrthogonalityOfTransportedWilsonForcesAndTheReflectedMagneticSlice4D.collect_regular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrthogonalityOfTransportedWilsonForcesAndTheReflectedMagneticSlice4D.norm_collect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrthogonalityOfTransportedWilsonForcesAndTheReflectedMagneticSlice4D.force_variance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrthogonalityOfTransportedWilsonForcesAndTheReflectedMagneticSlice4D.force_weighted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrthogonalityOfTransportedWilsonForcesAndTheReflectedMagneticSlice4D.transverse_raw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrthogonalityOfTransportedWilsonForcesAndTheReflectedMagneticSlice4D.transverse_fits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrthogonalityOfTransportedWilsonForcesAndTheReflectedMagneticSlice4D.stress_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrthogonalityOfTransportedWilsonForcesAndTheReflectedMagneticSlice4D.piece_mirror' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrthogonalityOfTransportedWilsonForcesAndTheReflectedMagneticSlice4D.stress_mirror' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrthogonalityOfTransportedWilsonForcesAndTheReflectedMagneticSlice4D.signal_mirror' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrthogonalityOfTransportedWilsonForcesAndTheReflectedMagneticSlice4D.signal_form' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrthogonalityOfTransportedWilsonForcesAndTheReflectedMagneticSlice4D.signal_fits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrthogonalityOfTransportedWilsonForcesAndTheReflectedMagneticSlice4D.stress_regular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrthogonalityOfTransportedWilsonForcesAndTheReflectedMagneticSlice4D.signal_regular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrthogonalityOfTransportedWilsonForcesAndTheReflectedMagneticSlice4D.relay_fits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrthogonalityOfTransportedWilsonForcesAndTheReflectedMagneticSlice4D.collect_fits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrthogonalityOfTransportedWilsonForcesAndTheReflectedMagneticSlice4D.relay_mirror' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrthogonalityOfTransportedWilsonForcesAndTheReflectedMagneticSlice4D.collect_mirror' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrthogonalityOfTransportedWilsonForcesAndTheReflectedMagneticSlice4D.collect_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrthogonalityOfTransportedWilsonForcesAndTheReflectedMagneticSlice4D.collect_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrthogonalityOfTransportedWilsonForcesAndTheReflectedMagneticSlice4D.split_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrthogonalityOfTransportedWilsonForcesAndTheReflectedMagneticSlice4D.reflected_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrthogonalityOfTransportedWilsonForcesAndTheReflectedMagneticSlice4D.comparison_at_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrthogonalityOfTransportedWilsonForcesAndTheReflectedMagneticSlice4D.magnetic_slice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OrthogonalityOfTransportedWilsonForcesAndTheReflectedMagneticSlice4D.magnetic_slice_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

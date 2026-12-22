@@ -1,0 +1,31 @@
+'Aperanton.WeightedIntegralOfTheCurvatureOfTheStapledTiltAndTheStepFromTheSlopeAtTiltZero4D.integral_one_sub_mul_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightedIntegralOfTheCurvatureOfTheStapledTiltAndTheStepFromTheSlopeAtTiltZero4D.integral_one_sub_mul_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightedIntegralOfTheCurvatureOfTheStapledTiltAndTheStepFromTheSlopeAtTiltZero4D.continuous_tiltCurvature' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightedIntegralOfTheCurvatureOfTheStapledTiltAndTheStepFromTheSlopeAtTiltZero4D.swapDefect4D_eq_tiltSlope_zero_add_integral_tiltCurvature' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightedIntegralOfTheCurvatureOfTheStapledTiltAndTheStepFromTheSlopeAtTiltZero4D.swapDefect4D_le_of_tiltSlope_zero_and_ceiling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightedIntegralOfTheCurvatureOfTheStapledTiltAndTheStepFromTheSlopeAtTiltZero4D.swapDefect4D_le_of_tiltSlope_zero_and_affine_ceiling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightedIntegralOfTheCurvatureOfTheStapledTiltAndTheStepFromTheSlopeAtTiltZero4D.swapDefect4D_le_of_tiltSlope_zero_and_pieces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightedIntegralOfTheCurvatureOfTheStapledTiltAndTheStepFromTheSlopeAtTiltZero4D.swapDefect4D_le_of_effShift_and_ceiling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightedIntegralOfTheCurvatureOfTheStapledTiltAndTheStepFromTheSlopeAtTiltZero4D.simple_gap_along_lastCold_and_tendsto_of_stapled_slope_and_ceiling_below' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WeightedIntegralOfTheCurvatureOfTheStapledTiltAndTheStepFromTheSlopeAtTiltZero4D.simple_gap_along_lastCold_and_tendsto_of_effShift_and_ceiling_where_cold_at_a_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

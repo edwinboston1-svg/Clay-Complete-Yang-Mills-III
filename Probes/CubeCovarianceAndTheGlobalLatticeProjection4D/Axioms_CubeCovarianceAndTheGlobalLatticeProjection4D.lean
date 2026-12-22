@@ -1,0 +1,12 @@
+import Aperanton.CubeCovarianceAndTheGlobalLatticeProjection4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.CubeCovarianceAndTheGlobalLatticeProjection4D.covariance_sum
+#print axioms Aperanton.CubeCovarianceAndTheGlobalLatticeProjection4D.tile_at
+#print axioms Aperanton.CubeCovarianceAndTheGlobalLatticeProjection4D.origin_face
+#print axioms Aperanton.CubeCovarianceAndTheGlobalLatticeProjection4D.entry_bound
+#print axioms Aperanton.CubeCovarianceAndTheGlobalLatticeProjection4D.pair_entry
+#print axioms Aperanton.CubeCovarianceAndTheGlobalLatticeProjection4D.cube_pair
+#print axioms Aperanton.CubeCovarianceAndTheGlobalLatticeProjection4D.pairKernel_entry
+#print axioms Aperanton.CubeCovarianceAndTheGlobalLatticeProjection4D.plane_entry

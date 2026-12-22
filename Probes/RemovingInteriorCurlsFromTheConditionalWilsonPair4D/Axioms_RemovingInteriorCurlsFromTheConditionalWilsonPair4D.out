@@ -1,0 +1,40 @@
+'Aperanton.RemovingInteriorCurlsFromTheConditionalWilsonPair4D.combo_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RemovingInteriorCurlsFromTheConditionalWilsonPair4D.combo_basis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RemovingInteriorCurlsFromTheConditionalWilsonPair4D.matrix_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RemovingInteriorCurlsFromTheConditionalWilsonPair4D.matrix_div' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RemovingInteriorCurlsFromTheConditionalWilsonPair4D.matrix_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RemovingInteriorCurlsFromTheConditionalWilsonPair4D.one_interior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RemovingInteriorCurlsFromTheConditionalWilsonPair4D.mix_interior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RemovingInteriorCurlsFromTheConditionalWilsonPair4D.combo_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RemovingInteriorCurlsFromTheConditionalWilsonPair4D.projected_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RemovingInteriorCurlsFromTheConditionalWilsonPair4D.index_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RemovingInteriorCurlsFromTheConditionalWilsonPair4D.mode_index' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RemovingInteriorCurlsFromTheConditionalWilsonPair4D.projected_face' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RemovingInteriorCurlsFromTheConditionalWilsonPair4D.projected_shell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

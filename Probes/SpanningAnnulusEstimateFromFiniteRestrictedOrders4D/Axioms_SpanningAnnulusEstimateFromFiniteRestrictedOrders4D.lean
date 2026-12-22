@@ -1,0 +1,7 @@
+import Aperanton.SpanningAnnulusEstimateFromFiniteRestrictedOrders4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.SpanningAnnulusEstimateFromFiniteRestrictedOrders4D.select_strength
+#print axioms Aperanton.SpanningAnnulusEstimateFromFiniteRestrictedOrders4D.su2_orders_all_radii
+#print axioms Aperanton.SpanningAnnulusEstimateFromFiniteRestrictedOrders4D.su2_spanning_estimate

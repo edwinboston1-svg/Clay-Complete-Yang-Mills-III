@@ -1,0 +1,46 @@
+'Aperanton.ReplicaDecouplingOfSeparatedPatchesUnderTheUnrestrictedWilsonLaw4D.chain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaDecouplingOfSeparatedPatchesUnderTheUnrestrictedWilsonLaw4D.one_sided' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaDecouplingOfSeparatedPatchesUnderTheUnrestrictedWilsonLaw4D.difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaDecouplingOfSeparatedPatchesUnderTheUnrestrictedWilsonLaw4D.deficit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaDecouplingOfSeparatedPatchesUnderTheUnrestrictedWilsonLaw4D.complete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaDecouplingOfSeparatedPatchesUnderTheUnrestrictedWilsonLaw4D.error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaDecouplingOfSeparatedPatchesUnderTheUnrestrictedWilsonLaw4D.average' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaDecouplingOfSeparatedPatchesUnderTheUnrestrictedWilsonLaw4D.full_average' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaDecouplingOfSeparatedPatchesUnderTheUnrestrictedWilsonLaw4D.original' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaDecouplingOfSeparatedPatchesUnderTheUnrestrictedWilsonLaw4D.lost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaDecouplingOfSeparatedPatchesUnderTheUnrestrictedWilsonLaw4D.twoDraws' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaDecouplingOfSeparatedPatchesUnderTheUnrestrictedWilsonLaw4D.originalDifference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaDecouplingOfSeparatedPatchesUnderTheUnrestrictedWilsonLaw4D.on_regular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaDecouplingOfSeparatedPatchesUnderTheUnrestrictedWilsonLaw4D.on_band' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReplicaDecouplingOfSeparatedPatchesUnderTheUnrestrictedWilsonLaw4D.unrestricted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

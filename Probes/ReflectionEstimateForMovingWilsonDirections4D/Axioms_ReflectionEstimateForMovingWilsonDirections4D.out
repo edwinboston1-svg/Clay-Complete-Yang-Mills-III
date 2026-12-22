@@ -1,0 +1,162 @@
+'Aperanton.ReflectionEstimateForMovingWilsonDirections4D.both_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionEstimateForMovingWilsonDirections4D.both_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionEstimateForMovingWilsonDirections4D.continuous_sign' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionEstimateForMovingWilsonDirections4D.continuous_cross' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionEstimateForMovingWilsonDirections4D.continuous_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionEstimateForMovingWilsonDirections4D.shift_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionEstimateForMovingWilsonDirections4D.continuous_base' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionEstimateForMovingWilsonDirections4D.continuous_even' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionEstimateForMovingWilsonDirections4D.continuous_odd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionEstimateForMovingWilsonDirections4D.entries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionEstimateForMovingWilsonDirections4D.moving_form' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionEstimateForMovingWilsonDirections4D.cosh_quadratic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionEstimateForMovingWilsonDirections4D.small_move' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionEstimateForMovingWilsonDirections4D.limit_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionEstimateForMovingWilsonDirections4D.quadratic_form' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionEstimateForMovingWilsonDirections4D.antisymmetric_estimate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionEstimateForMovingWilsonDirections4D.gauge_inv' depends on axioms: [propext, Quot.sound]
+'Aperanton.ReflectionEstimateForMovingWilsonDirections4D.continuous_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionEstimateForMovingWilsonDirections4D.aligned_form' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionEstimateForMovingWilsonDirections4D.aligned_features' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionEstimateForMovingWilsonDirections4D.wilson_quadratic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionEstimateForMovingWilsonDirections4D.wilson_odd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionEstimateForMovingWilsonDirections4D.continuous_direction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionEstimateForMovingWilsonDirections4D.cross_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionEstimateForMovingWilsonDirections4D.contact_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionEstimateForMovingWilsonDirections4D.single_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionEstimateForMovingWilsonDirections4D.face_eq' depends on axioms: [propext, Quot.sound]
+'Aperanton.ReflectionEstimateForMovingWilsonDirections4D.aligned_endpoints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionEstimateForMovingWilsonDirections4D.cycle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionEstimateForMovingWilsonDirections4D.reverse_current' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionEstimateForMovingWilsonDirections4D.character_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionEstimateForMovingWilsonDirections4D.feature_distance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionEstimateForMovingWilsonDirections4D.four_characters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionEstimateForMovingWilsonDirections4D.current_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionEstimateForMovingWilsonDirections4D.conjugate_distance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionEstimateForMovingWilsonDirections4D.path_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionEstimateForMovingWilsonDirections4D.path_distance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionEstimateForMovingWilsonDirections4D.path_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionEstimateForMovingWilsonDirections4D.continuous_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionEstimateForMovingWilsonDirections4D.continuous_rotate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionEstimateForMovingWilsonDirections4D.area_deficit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionEstimateForMovingWilsonDirections4D.area_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionEstimateForMovingWilsonDirections4D.perLink_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionEstimateForMovingWilsonDirections4D.continuous_area' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionEstimateForMovingWilsonDirections4D.continuous_lo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionEstimateForMovingWilsonDirections4D.continuous_hi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionEstimateForMovingWilsonDirections4D.continuous_perLink' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionEstimateForMovingWilsonDirections4D.continuous_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionEstimateForMovingWilsonDirections4D.cost_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionEstimateForMovingWilsonDirections4D.perLink_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionEstimateForMovingWilsonDirections4D.mismatch_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionEstimateForMovingWilsonDirections4D.transported' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionEstimateForMovingWilsonDirections4D.area_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionEstimateForMovingWilsonDirections4D.su2_transport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionEstimateForMovingWilsonDirections4D.su2_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

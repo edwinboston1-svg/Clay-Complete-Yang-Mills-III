@@ -1,0 +1,78 @@
+'Aperanton.TransportOnAnIntegerBoxWithControlledPlaquetteErrors4D.mul_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransportOnAnIntegerBoxWithControlledPlaquetteErrors4D.inv_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransportOnAnIntegerBoxWithControlledPlaquetteErrors4D.square_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransportOnAnIntegerBoxWithControlledPlaquetteErrors4D.square_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransportOnAnIntegerBoxWithControlledPlaquetteErrors4D.depth_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransportOnAnIntegerBoxWithControlledPlaquetteErrors4D.depth_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransportOnAnIntegerBoxWithControlledPlaquetteErrors4D.depth_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransportOnAnIntegerBoxWithControlledPlaquetteErrors4D.bounds_back' depends on axioms: [propext, Quot.sound]
+'Aperanton.TransportOnAnIntegerBoxWithControlledPlaquetteErrors4D.depth_back' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransportOnAnIntegerBoxWithControlledPlaquetteErrors4D.inward' depends on axioms: [propext, Quot.sound]
+'Aperanton.TransportOnAnIntegerBoxWithControlledPlaquetteErrors4D.last_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransportOnAnIntegerBoxWithControlledPlaquetteErrors4D.start' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransportOnAnIntegerBoxWithControlledPlaquetteErrors4D.rise_last' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransportOnAnIntegerBoxWithControlledPlaquetteErrors4D.forward' depends on axioms: [propext, Quot.sound]
+'Aperanton.TransportOnAnIntegerBoxWithControlledPlaquetteErrors4D.forward_ne' depends on axioms: [propext, Quot.sound]
+'Aperanton.TransportOnAnIntegerBoxWithControlledPlaquetteErrors4D.shrink' depends on axioms: [propext, Quot.sound]
+'Aperanton.TransportOnAnIntegerBoxWithControlledPlaquetteErrors4D.commute_link' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransportOnAnIntegerBoxWithControlledPlaquetteErrors4D.link_induction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransportOnAnIntegerBoxWithControlledPlaquetteErrors4D.flat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransportOnAnIntegerBoxWithControlledPlaquetteErrors4D.path_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransportOnAnIntegerBoxWithControlledPlaquetteErrors4D.rise_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransportOnAnIntegerBoxWithControlledPlaquetteErrors4D.path_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransportOnAnIntegerBoxWithControlledPlaquetteErrors4D.arc_same' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransportOnAnIntegerBoxWithControlledPlaquetteErrors4D.arc_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransportOnAnIntegerBoxWithControlledPlaquetteErrors4D.arc_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransportOnAnIntegerBoxWithControlledPlaquetteErrors4D.arc_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransportOnAnIntegerBoxWithControlledPlaquetteErrors4D.loop_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransportOnAnIntegerBoxWithControlledPlaquetteErrors4D.mul_one_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TransportOnAnIntegerBoxWithControlledPlaquetteErrors4D.loop_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

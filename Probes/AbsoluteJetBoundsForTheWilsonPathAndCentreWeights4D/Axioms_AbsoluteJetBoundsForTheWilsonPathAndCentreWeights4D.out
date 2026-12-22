@@ -1,0 +1,25 @@
+'Aperanton.AbsoluteJetBoundsForTheWilsonPathAndCentreWeights4D.half_average_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AbsoluteJetBoundsForTheWilsonPathAndCentreWeights4D.path_weight_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AbsoluteJetBoundsForTheWilsonPathAndCentreWeights4D.centre_denom_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AbsoluteJetBoundsForTheWilsonPathAndCentreWeights4D.centre_turn_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AbsoluteJetBoundsForTheWilsonPathAndCentreWeights4D.centre_weight_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AbsoluteJetBoundsForTheWilsonPathAndCentreWeights4D.plane_end_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AbsoluteJetBoundsForTheWilsonPathAndCentreWeights4D.coarse_step_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AbsoluteJetBoundsForTheWilsonPathAndCentreWeights4D.centred_step_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

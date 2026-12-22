@@ -1,0 +1,139 @@
+'Aperanton.StraightWilsonConstraintsAsAMixedPlaquetteSpinIntegral4D.nextFrame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightWilsonConstraintsAsAMixedPlaquetteSpinIntegral4D.flow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightWilsonConstraintsAsAMixedPlaquetteSpinIntegral4D.gradient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightWilsonConstraintsAsAMixedPlaquetteSpinIntegral4D.nextFrame_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightWilsonConstraintsAsAMixedPlaquetteSpinIntegral4D.gradient_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightWilsonConstraintsAsAMixedPlaquetteSpinIntegral4D.flow_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightWilsonConstraintsAsAMixedPlaquetteSpinIntegral4D.flow_gradient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightWilsonConstraintsAsAMixedPlaquetteSpinIntegral4D.axis_flow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightWilsonConstraintsAsAMixedPlaquetteSpinIntegral4D.full_shift' depends on axioms: [propext, Quot.sound]
+'Aperanton.StraightWilsonConstraintsAsAMixedPlaquetteSpinIntegral4D.read_flow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightWilsonConstraintsAsAMixedPlaquetteSpinIntegral4D.close_flow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightWilsonConstraintsAsAMixedPlaquetteSpinIntegral4D.origin' depends on axioms: [propext, Quot.sound]
+'Aperanton.StraightWilsonConstraintsAsAMixedPlaquetteSpinIntegral4D.primitive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightWilsonConstraintsAsAMixedPlaquetteSpinIntegral4D.reach' depends on axioms: [propext, Quot.sound]
+'Aperanton.StraightWilsonConstraintsAsAMixedPlaquetteSpinIntegral4D.primitive_next' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightWilsonConstraintsAsAMixedPlaquetteSpinIntegral4D.gradient_primitive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightWilsonConstraintsAsAMixedPlaquetteSpinIntegral4D.gradient_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightWilsonConstraintsAsAMixedPlaquetteSpinIntegral4D.haar_frames' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightWilsonConstraintsAsAMixedPlaquetteSpinIntegral4D.temporal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightWilsonConstraintsAsAMixedPlaquetteSpinIntegral4D.static' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightWilsonConstraintsAsAMixedPlaquetteSpinIntegral4D.align' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightWilsonConstraintsAsAMixedPlaquetteSpinIntegral4D.static_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightWilsonConstraintsAsAMixedPlaquetteSpinIntegral4D.align_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightWilsonConstraintsAsAMixedPlaquetteSpinIntegral4D.shear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightWilsonConstraintsAsAMixedPlaquetteSpinIntegral4D.static_aligned' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightWilsonConstraintsAsAMixedPlaquetteSpinIntegral4D.static_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightWilsonConstraintsAsAMixedPlaquetteSpinIntegral4D.three_frames' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightWilsonConstraintsAsAMixedPlaquetteSpinIntegral4D.relative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightWilsonConstraintsAsAMixedPlaquetteSpinIntegral4D.square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightWilsonConstraintsAsAMixedPlaquetteSpinIntegral4D.spinPlaquette' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightWilsonConstraintsAsAMixedPlaquetteSpinIntegral4D.square_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightWilsonConstraintsAsAMixedPlaquetteSpinIntegral4D.character_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightWilsonConstraintsAsAMixedPlaquetteSpinIntegral4D.spinWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightWilsonConstraintsAsAMixedPlaquetteSpinIntegral4D.spinWeight_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightWilsonConstraintsAsAMixedPlaquetteSpinIntegral4D.spinZ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightWilsonConstraintsAsAMixedPlaquetteSpinIntegral4D.pinnedZ_eq_spinZ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightWilsonConstraintsAsAMixedPlaquetteSpinIntegral4D.spinZ_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightWilsonConstraintsAsAMixedPlaquetteSpinIntegral4D.spinZ_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightWilsonConstraintsAsAMixedPlaquetteSpinIntegral4D.flat_pure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightWilsonConstraintsAsAMixedPlaquetteSpinIntegral4D.cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightWilsonConstraintsAsAMixedPlaquetteSpinIntegral4D.cost_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightWilsonConstraintsAsAMixedPlaquetteSpinIntegral4D.cost_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightWilsonConstraintsAsAMixedPlaquetteSpinIntegral4D.spinWeight_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightWilsonConstraintsAsAMixedPlaquetteSpinIntegral4D.spinWeight_max_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightWilsonConstraintsAsAMixedPlaquetteSpinIntegral4D.spinComparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightWilsonConstraintsAsAMixedPlaquetteSpinIntegral4D.spinComparison_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightWilsonConstraintsAsAMixedPlaquetteSpinIntegral4D.spin_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StraightWilsonConstraintsAsAMixedPlaquetteSpinIntegral4D.low_of_spin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

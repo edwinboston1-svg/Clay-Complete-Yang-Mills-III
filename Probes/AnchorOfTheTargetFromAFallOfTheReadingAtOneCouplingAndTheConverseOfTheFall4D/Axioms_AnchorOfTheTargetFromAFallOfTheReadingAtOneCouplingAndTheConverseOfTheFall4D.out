@@ -1,0 +1,22 @@
+'Aperanton.AnchorOfTheTargetFromAFallOfTheReadingAtOneCouplingAndTheConverseOfTheFall4D.swapDefect4D_dyadic_le_one_fortyfifth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnchorOfTheTargetFromAFallOfTheReadingAtOneCouplingAndTheConverseOfTheFall4D.fall_above_one_fortyfifth_of_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnchorOfTheTargetFromAFallOfTheReadingAtOneCouplingAndTheConverseOfTheFall4D.exists_fall_base_iff_coldCoupling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnchorOfTheTargetFromAFallOfTheReadingAtOneCouplingAndTheConverseOfTheFall4D.unboundedCold_iff_fall_at_unbounded_couplings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnchorOfTheTargetFromAFallOfTheReadingAtOneCouplingAndTheConverseOfTheFall4D.swapDefect4D_cold_of_equalCoupling_stapled_fall_at_one_coupling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnchorOfTheTargetFromAFallOfTheReadingAtOneCouplingAndTheConverseOfTheFall4D.coldSequence_of_fall_at_one_coupling_and_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnchorOfTheTargetFromAFallOfTheReadingAtOneCouplingAndTheConverseOfTheFall4D.coldSequence_of_equalCoupling_stapled_fall_at_one_coupling_and_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

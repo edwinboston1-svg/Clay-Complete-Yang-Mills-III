@@ -1,0 +1,7 @@
+import Aperanton.OneAndTwoDifferencesOnTheFreeVectorPropagator4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.OneAndTwoDifferencesOnTheFreeVectorPropagator4D.direction_le
+#print axioms Aperanton.OneAndTwoDifferencesOnTheFreeVectorPropagator4D.two_differences
+#print axioms Aperanton.OneAndTwoDifferencesOnTheFreeVectorPropagator4D.vector_differences

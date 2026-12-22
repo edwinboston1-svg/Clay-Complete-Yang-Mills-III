@@ -1,0 +1,19 @@
+'Aperanton.SixteenSignedChildrenOfEachAntiperiodicWilsonFrequency4D.phase_double' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SixteenSignedChildrenOfEachAntiperiodicWilsonFrequency4D.phase_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SixteenSignedChildrenOfEachAntiperiodicWilsonFrequency4D.sign_bit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SixteenSignedChildrenOfEachAntiperiodicWilsonFrequency4D.fibre_signs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SixteenSignedChildrenOfEachAntiperiodicWilsonFrequency4D.fibre_parent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SixteenSignedChildrenOfEachAntiperiodicWilsonFrequency4D.fibre_average_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

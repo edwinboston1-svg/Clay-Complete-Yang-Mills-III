@@ -1,0 +1,21 @@
+import Aperanton.WilsonShellEnergyFromOneSeparatedPair4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.WilsonShellEnergyFromOneSeparatedPair4D.pair_scale
+#print axioms Aperanton.WilsonShellEnergyFromOneSeparatedPair4D.pair_raw
+#print axioms Aperanton.WilsonShellEnergyFromOneSeparatedPair4D.raw_floor
+#print axioms Aperanton.WilsonShellEnergyFromOneSeparatedPair4D.axis_norm
+#print axioms Aperanton.WilsonShellEnergyFromOneSeparatedPair4D.axis_shell
+#print axioms Aperanton.WilsonShellEnergyFromOneSeparatedPair4D.axis_ball
+#print axioms Aperanton.WilsonShellEnergyFromOneSeparatedPair4D.axis_separated
+#print axioms Aperanton.WilsonShellEnergyFromOneSeparatedPair4D.model_lower
+#print axioms Aperanton.WilsonShellEnergyFromOneSeparatedPair4D.match_pair
+#print axioms Aperanton.WilsonShellEnergyFromOneSeparatedPair4D.spacing_eighth
+#print axioms Aperanton.WilsonShellEnergyFromOneSeparatedPair4D.enough_room
+#print axioms Aperanton.WilsonShellEnergyFromOneSeparatedPair4D.energy_floor
+#print axioms Aperanton.WilsonShellEnergyFromOneSeparatedPair4D.match_uniform_change
+#print axioms Aperanton.WilsonShellEnergyFromOneSeparatedPair4D.unit_shift
+#print axioms Aperanton.WilsonShellEnergyFromOneSeparatedPair4D.shifted_large
+#print axioms Aperanton.WilsonShellEnergyFromOneSeparatedPair4D.raw_le_row
+#print axioms Aperanton.WilsonShellEnergyFromOneSeparatedPair4D.physical_floor

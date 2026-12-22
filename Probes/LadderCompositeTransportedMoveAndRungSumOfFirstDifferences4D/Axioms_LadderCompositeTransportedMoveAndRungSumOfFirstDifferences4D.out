@@ -1,0 +1,44 @@
+'Aperanton.LadderCompositeTransportedMoveAndRungSumOfFirstDifferences4D.measurePreserving_skewRightMul_pi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderCompositeTransportedMoveAndRungSumOfFirstDifferences4D.continuous_transField_joint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderCompositeTransportedMoveAndRungSumOfFirstDifferences4D.ladderTurn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderCompositeTransportedMoveAndRungSumOfFirstDifferences4D.ladderMove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderCompositeTransportedMoveAndRungSumOfFirstDifferences4D.trajLevelConfig_ladderMove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderCompositeTransportedMoveAndRungSumOfFirstDifferences4D.trajLevelConfig_mul_ladderTurn_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderCompositeTransportedMoveAndRungSumOfFirstDifferences4D.ladderTurn_intra' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderCompositeTransportedMoveAndRungSumOfFirstDifferences4D.ladderTurn_congr_intra' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderCompositeTransportedMoveAndRungSumOfFirstDifferences4D.continuous_ladderTurn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderCompositeTransportedMoveAndRungSumOfFirstDifferences4D.measurePreserving_ladderMove_trajHaar4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderCompositeTransportedMoveAndRungSumOfFirstDifferences4D.trajFirstDiff_ladderMove_eq_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderCompositeTransportedMoveAndRungSumOfFirstDifferences4D.neg_log_iterStapledBoltzmann4D_secondDifference_le_mean_sub_var_of_ladderMove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LadderCompositeTransportedMoveAndRungSumOfFirstDifferences4D.neg_log_iterStapledBoltzmann4D_secondDifference_le_patch_fluctuation_of_ladderMove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'probe_ladderTurn_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'probe_level_zero_after_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'probe_depth_zero_firstDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'probe_su2_ladderMove_measurePreserving' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

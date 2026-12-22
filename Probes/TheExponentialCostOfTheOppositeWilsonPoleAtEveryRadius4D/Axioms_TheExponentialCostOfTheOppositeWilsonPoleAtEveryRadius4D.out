@@ -1,0 +1,67 @@
+'Aperanton.TheExponentialCostOfTheOppositeWilsonPoleAtEveryRadius4D.neighbour_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExponentialCostOfTheOppositeWilsonPoleAtEveryRadius4D.neighbour_inner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExponentialCostOfTheOppositeWilsonPoleAtEveryRadius4D.strengthened' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExponentialCostOfTheOppositeWilsonPoleAtEveryRadius4D.central_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExponentialCostOfTheOppositeWilsonPoleAtEveryRadius4D.strong_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExponentialCostOfTheOppositeWilsonPoleAtEveryRadius4D.spread' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExponentialCostOfTheOppositeWilsonPoleAtEveryRadius4D.direct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExponentialCostOfTheOppositeWilsonPoleAtEveryRadius4D.four_faces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExponentialCostOfTheOppositeWilsonPoleAtEveryRadius4D.linear_faces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExponentialCostOfTheOppositeWilsonPoleAtEveryRadius4D.linear_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExponentialCostOfTheOppositeWilsonPoleAtEveryRadius4D.shell_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExponentialCostOfTheOppositeWilsonPoleAtEveryRadius4D.patch_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExponentialCostOfTheOppositeWilsonPoleAtEveryRadius4D.alignment_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExponentialCostOfTheOppositeWilsonPoleAtEveryRadius4D.link_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExponentialCostOfTheOppositeWilsonPoleAtEveryRadius4D.link_radius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExponentialCostOfTheOppositeWilsonPoleAtEveryRadius4D.local_action' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExponentialCostOfTheOppositeWilsonPoleAtEveryRadius4D.alignment_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExponentialCostOfTheOppositeWilsonPoleAtEveryRadius4D.cap_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExponentialCostOfTheOppositeWilsonPoleAtEveryRadius4D.cap_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExponentialCostOfTheOppositeWilsonPoleAtEveryRadius4D.remainder_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExponentialCostOfTheOppositeWilsonPoleAtEveryRadius4D.remainder_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheExponentialCostOfTheOppositeWilsonPoleAtEveryRadius4D.both_boxes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

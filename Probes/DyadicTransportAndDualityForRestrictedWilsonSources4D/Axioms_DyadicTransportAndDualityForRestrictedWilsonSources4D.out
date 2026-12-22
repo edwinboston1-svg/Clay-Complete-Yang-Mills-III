@@ -1,0 +1,25 @@
+'Aperanton.DyadicTransportAndDualityForRestrictedWilsonSources4D.projection_pull' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicTransportAndDualityForRestrictedWilsonSources4D.projection_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicTransportAndDualityForRestrictedWilsonSources4D.restricted_pairing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicTransportAndDualityForRestrictedWilsonSources4D.centred_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicTransportAndDualityForRestrictedWilsonSources4D.centred_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicTransportAndDualityForRestrictedWilsonSources4D.nested_signal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicTransportAndDualityForRestrictedWilsonSources4D.dyadic_signal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicTransportAndDualityForRestrictedWilsonSources4D.marked_pairing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

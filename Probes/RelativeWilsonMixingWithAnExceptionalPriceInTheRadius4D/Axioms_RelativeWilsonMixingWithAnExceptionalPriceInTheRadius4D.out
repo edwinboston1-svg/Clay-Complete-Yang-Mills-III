@@ -1,0 +1,16 @@
+'Aperanton.RelativeWilsonMixingWithAnExceptionalPriceInTheRadius4D.signed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeWilsonMixingWithAnExceptionalPriceInTheRadius4D.skip_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeWilsonMixingWithAnExceptionalPriceInTheRadius4D.width_at_radius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeWilsonMixingWithAnExceptionalPriceInTheRadius4D.selected_discard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelativeWilsonMixingWithAnExceptionalPriceInTheRadius4D.radius_mixing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

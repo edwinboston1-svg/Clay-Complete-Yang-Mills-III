@@ -1,0 +1,7 @@
+import Aperanton.ShellRowOfTheSparseEventFromTheLossOfTheFullWilsonLaw4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.ShellRowOfTheSparseEventFromTheLossOfTheFullWilsonLaw4D.endpoint_transfer
+#print axioms Aperanton.ShellRowOfTheSparseEventFromTheLossOfTheFullWilsonLaw4D.su2_run_full
+#print axioms Aperanton.ShellRowOfTheSparseEventFromTheLossOfTheFullWilsonLaw4D.su2_marked_estimate_full

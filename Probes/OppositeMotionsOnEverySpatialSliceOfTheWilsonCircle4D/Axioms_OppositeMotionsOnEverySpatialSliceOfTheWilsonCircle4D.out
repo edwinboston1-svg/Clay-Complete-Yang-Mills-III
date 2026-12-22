@@ -1,0 +1,101 @@
+'Aperanton.OppositeMotionsOnEverySpatialSliceOfTheWilsonCircle4D.shifted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeMotionsOnEverySpatialSliceOfTheWilsonCircle4D.cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeMotionsOnEverySpatialSliceOfTheWilsonCircle4D.constant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeMotionsOnEverySpatialSliceOfTheWilsonCircle4D.colored' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeMotionsOnEverySpatialSliceOfTheWilsonCircle4D.circular_motion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeMotionsOnEverySpatialSliceOfTheWilsonCircle4D.bond_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeMotionsOnEverySpatialSliceOfTheWilsonCircle4D.bond_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeMotionsOnEverySpatialSliceOfTheWilsonCircle4D.flat_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeMotionsOnEverySpatialSliceOfTheWilsonCircle4D.bond_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeMotionsOnEverySpatialSliceOfTheWilsonCircle4D.density_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeMotionsOnEverySpatialSliceOfTheWilsonCircle4D.weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeMotionsOnEverySpatialSliceOfTheWilsonCircle4D.total_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeMotionsOnEverySpatialSliceOfTheWilsonCircle4D.total_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeMotionsOnEverySpatialSliceOfTheWilsonCircle4D.split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeMotionsOnEverySpatialSliceOfTheWilsonCircle4D.partition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeMotionsOnEverySpatialSliceOfTheWilsonCircle4D.opposite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeMotionsOnEverySpatialSliceOfTheWilsonCircle4D.frozen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeMotionsOnEverySpatialSliceOfTheWilsonCircle4D.on_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeMotionsOnEverySpatialSliceOfTheWilsonCircle4D.column_site' depends on axioms: [propext, Quot.sound]
+'Aperanton.OppositeMotionsOnEverySpatialSliceOfTheWilsonCircle4D.one_winding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeMotionsOnEverySpatialSliceOfTheWilsonCircle4D.subset_windings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeMotionsOnEverySpatialSliceOfTheWilsonCircle4D.windings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeMotionsOnEverySpatialSliceOfTheWilsonCircle4D.along_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeMotionsOnEverySpatialSliceOfTheWilsonCircle4D.read_columns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeMotionsOnEverySpatialSliceOfTheWilsonCircle4D.transport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeMotionsOnEverySpatialSliceOfTheWilsonCircle4D.gauge_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeMotionsOnEverySpatialSliceOfTheWilsonCircle4D.preserve_sweep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeMotionsOnEverySpatialSliceOfTheWilsonCircle4D.density_seam' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeMotionsOnEverySpatialSliceOfTheWilsonCircle4D.total_seam' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeMotionsOnEverySpatialSliceOfTheWilsonCircle4D.seam_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeMotionsOnEverySpatialSliceOfTheWilsonCircle4D.column_haar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeMotionsOnEverySpatialSliceOfTheWilsonCircle4D.winding_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeMotionsOnEverySpatialSliceOfTheWilsonCircle4D.seam_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OppositeMotionsOnEverySpatialSliceOfTheWilsonCircle4D.motion_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

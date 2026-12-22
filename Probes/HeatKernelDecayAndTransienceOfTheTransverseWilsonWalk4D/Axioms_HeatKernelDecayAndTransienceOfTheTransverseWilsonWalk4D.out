@@ -1,0 +1,128 @@
+'Aperanton.HeatKernelDecayAndTransienceOfTheTransverseWilsonWalk4D.block_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelDecayAndTransienceOfTheTransverseWilsonWalk4D.shift_a' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelDecayAndTransienceOfTheTransverseWilsonWalk4D.shift_c' depends on axioms: [propext, Quot.sound]
+'Aperanton.HeatKernelDecayAndTransienceOfTheTransverseWilsonWalk4D.shift_b' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelDecayAndTransienceOfTheTransverseWilsonWalk4D.block_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelDecayAndTransienceOfTheTransverseWilsonWalk4D.block_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelDecayAndTransienceOfTheTransverseWilsonWalk4D.shift_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelDecayAndTransienceOfTheTransverseWilsonWalk4D.overlap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelDecayAndTransienceOfTheTransverseWilsonWalk4D.total_overlap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelDecayAndTransienceOfTheTransverseWilsonWalk4D.nash' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelDecayAndTransienceOfTheTransverseWilsonWalk4D.step_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelDecayAndTransienceOfTheTransverseWilsonWalk4D.step_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelDecayAndTransienceOfTheTransverseWilsonWalk4D.size_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelDecayAndTransienceOfTheTransverseWilsonWalk4D.flow_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelDecayAndTransienceOfTheTransverseWilsonWalk4D.compose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelDecayAndTransienceOfTheTransverseWilsonWalk4D.later' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelDecayAndTransienceOfTheTransverseWilsonWalk4D.smoothed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelDecayAndTransienceOfTheTransverseWilsonWalk4D.double_time' depends on axioms: [propext]
+'Aperanton.HeatKernelDecayAndTransienceOfTheTransverseWilsonWalk4D.improve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelDecayAndTransienceOfTheTransverseWilsonWalk4D.mass_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelDecayAndTransienceOfTheTransverseWilsonWalk4D.heat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelDecayAndTransienceOfTheTransverseWilsonWalk4D.spike_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelDecayAndTransienceOfTheTransverseWilsonWalk4D.cauchy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelDecayAndTransienceOfTheTransverseWilsonWalk4D.kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelDecayAndTransienceOfTheTransverseWilsonWalk4D.travel_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelDecayAndTransienceOfTheTransverseWilsonWalk4D.travel_start' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelDecayAndTransienceOfTheTransverseWilsonWalk4D.cutoff_succ' depends on axioms: [propext]
+'Aperanton.HeatKernelDecayAndTransienceOfTheTransverseWilsonWalk4D.travel_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelDecayAndTransienceOfTheTransverseWilsonWalk4D.travel_scales' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelDecayAndTransienceOfTheTransverseWilsonWalk4D.green_increment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelDecayAndTransienceOfTheTransverseWilsonWalk4D.green_first' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelDecayAndTransienceOfTheTransverseWilsonWalk4D.green_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelDecayAndTransienceOfTheTransverseWilsonWalk4D.transient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelDecayAndTransienceOfTheTransverseWilsonWalk4D.bound_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelDecayAndTransienceOfTheTransverseWilsonWalk4D.every_time' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelDecayAndTransienceOfTheTransverseWilsonWalk4D.neighbors_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelDecayAndTransienceOfTheTransverseWilsonWalk4D.neighbors_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelDecayAndTransienceOfTheTransverseWilsonWalk4D.reach_rev' depends on axioms: [propext, Quot.sound]
+'Aperanton.HeatKernelDecayAndTransienceOfTheTransverseWilsonWalk4D.near_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelDecayAndTransienceOfTheTransverseWilsonWalk4D.neighbor_exchange' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelDecayAndTransienceOfTheTransverseWilsonWalk4D.neighbor_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelDecayAndTransienceOfTheTransverseWilsonWalk4D.weighted_contacts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelDecayAndTransienceOfTheTransverseWilsonWalk4D.mixed_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelDecayAndTransienceOfTheTransverseWilsonWalk4D.mixed_green' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelDecayAndTransienceOfTheTransverseWilsonWalk4D.contact_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

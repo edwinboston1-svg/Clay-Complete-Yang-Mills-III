@@ -1,0 +1,7 @@
+import Aperanton.RangeAndUpperBoundOfTheBlockHessianAtEveryBackgroundAndItsDeterminantSplit4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.BlockHessianRange.curvedQuadHessMat_form_le
+#print axioms Aperanton.BlockHessianRange.curvedQuadHessMat_apply_eq_zero_of_far
+#print axioms Aperanton.BlockHessianRange.curvedQuadHessMat_twoBg_polymer_split

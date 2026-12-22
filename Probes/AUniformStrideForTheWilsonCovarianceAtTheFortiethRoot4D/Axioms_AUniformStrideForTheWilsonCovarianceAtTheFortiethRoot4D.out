@@ -1,0 +1,16 @@
+'Aperanton.AUniformStrideForTheWilsonCovarianceAtTheFortiethRoot4D.enlargement_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AUniformStrideForTheWilsonCovarianceAtTheFortiethRoot4D.enlargement_pays' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AUniformStrideForTheWilsonCovarianceAtTheFortiethRoot4D.separated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AUniformStrideForTheWilsonCovarianceAtTheFortiethRoot4D.stride_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AUniformStrideForTheWilsonCovarianceAtTheFortiethRoot4D.power_stride_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

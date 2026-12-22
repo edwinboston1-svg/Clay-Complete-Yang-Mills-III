@@ -1,0 +1,67 @@
+'Aperanton.AClippedProductOfMarginalsForTwoWilsonUpdates4D.Cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AClippedProductOfMarginalsForTwoWilsonUpdates4D.splice_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AClippedProductOfMarginalsForTwoWilsonUpdates4D.shrink' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AClippedProductOfMarginalsForTwoWilsonUpdates4D.forget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AClippedProductOfMarginalsForTwoWilsonUpdates4D.positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AClippedProductOfMarginalsForTwoWilsonUpdates4D.preserve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AClippedProductOfMarginalsForTwoWilsonUpdates4D.marginal_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AClippedProductOfMarginalsForTwoWilsonUpdates4D.fresh' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AClippedProductOfMarginalsForTwoWilsonUpdates4D.independent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AClippedProductOfMarginalsForTwoWilsonUpdates4D.independent_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AClippedProductOfMarginalsForTwoWilsonUpdates4D.product_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AClippedProductOfMarginalsForTwoWilsonUpdates4D.mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AClippedProductOfMarginalsForTwoWilsonUpdates4D.mean_center' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AClippedProductOfMarginalsForTwoWilsonUpdates4D.independent_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AClippedProductOfMarginalsForTwoWilsonUpdates4D.shortfall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AClippedProductOfMarginalsForTwoWilsonUpdates4D.shortfall_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AClippedProductOfMarginalsForTwoWilsonUpdates4D.clipped' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AClippedProductOfMarginalsForTwoWilsonUpdates4D.resample_bounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AClippedProductOfMarginalsForTwoWilsonUpdates4D.triangle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AClippedProductOfMarginalsForTwoWilsonUpdates4D.variance_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AClippedProductOfMarginalsForTwoWilsonUpdates4D.finite_overlap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AClippedProductOfMarginalsForTwoWilsonUpdates4D.finite_variance_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

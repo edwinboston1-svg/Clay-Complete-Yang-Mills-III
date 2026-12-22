@@ -1,0 +1,163 @@
+'Aperanton.CovariantGradientGapOnTypicalSU2WilsonFields4D.mismatch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantGradientGapOnTypicalSU2WilsonFields4D.patch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantGradientGapOnTypicalSU2WilsonFields4D.patch_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantGradientGapOnTypicalSU2WilsonFields4D.patch_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantGradientGapOnTypicalSU2WilsonFields4D.patch_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantGradientGapOnTypicalSU2WilsonFields4D.patch_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantGradientGapOnTypicalSU2WilsonFields4D.patch_rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantGradientGapOnTypicalSU2WilsonFields4D.sub_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantGradientGapOnTypicalSU2WilsonFields4D.add_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantGradientGapOnTypicalSU2WilsonFields4D.target_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantGradientGapOnTypicalSU2WilsonFields4D.ad_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantGradientGapOnTypicalSU2WilsonFields4D.ad_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantGradientGapOnTypicalSU2WilsonFields4D.ad_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantGradientGapOnTypicalSU2WilsonFields4D.transport_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantGradientGapOnTypicalSU2WilsonFields4D.patch_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantGradientGapOnTypicalSU2WilsonFields4D.leg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantGradientGapOnTypicalSU2WilsonFields4D.directional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantGradientGapOnTypicalSU2WilsonFields4D.energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantGradientGapOnTypicalSU2WilsonFields4D.directional_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantGradientGapOnTypicalSU2WilsonFields4D.energy_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantGradientGapOnTypicalSU2WilsonFields4D.leg_shape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantGradientGapOnTypicalSU2WilsonFields4D.grad_shape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantGradientGapOnTypicalSU2WilsonFields4D.leg_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantGradientGapOnTypicalSU2WilsonFields4D.leg_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantGradientGapOnTypicalSU2WilsonFields4D.sum_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantGradientGapOnTypicalSU2WilsonFields4D.leg_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantGradientGapOnTypicalSU2WilsonFields4D.broken_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantGradientGapOnTypicalSU2WilsonFields4D.closing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantGradientGapOnTypicalSU2WilsonFields4D.loop_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantGradientGapOnTypicalSU2WilsonFields4D.loop_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantGradientGapOnTypicalSU2WilsonFields4D.density' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantGradientGapOnTypicalSU2WilsonFields4D.density_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantGradientGapOnTypicalSU2WilsonFields4D.exceptional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantGradientGapOnTypicalSU2WilsonFields4D.exceptional_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantGradientGapOnTypicalSU2WilsonFields4D.patch_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantGradientGapOnTypicalSU2WilsonFields4D.local_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantGradientGapOnTypicalSU2WilsonFields4D.coercive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantGradientGapOnTypicalSU2WilsonFields4D.stiff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantGradientGapOnTypicalSU2WilsonFields4D.energy_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantGradientGapOnTypicalSU2WilsonFields4D.stiff_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantGradientGapOnTypicalSU2WilsonFields4D.coefficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantGradientGapOnTypicalSU2WilsonFields4D.coefficient_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantGradientGapOnTypicalSU2WilsonFields4D.stiff_of_loops' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantGradientGapOnTypicalSU2WilsonFields4D.typical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantGradientGapOnTypicalSU2WilsonFields4D.ad_scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantGradientGapOnTypicalSU2WilsonFields4D.gauge_decomposition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantGradientGapOnTypicalSU2WilsonFields4D.stiff_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantGradientGapOnTypicalSU2WilsonFields4D.frob_qn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantGradientGapOnTypicalSU2WilsonFields4D.orbit_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantGradientGapOnTypicalSU2WilsonFields4D.ensemble_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantGradientGapOnTypicalSU2WilsonFields4D.stiffZ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantGradientGapOnTypicalSU2WilsonFields4D.stiff_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantGradientGapOnTypicalSU2WilsonFields4D.signedStiff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovariantGradientGapOnTypicalSU2WilsonFields4D.comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

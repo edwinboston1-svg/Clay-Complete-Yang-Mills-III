@@ -1,0 +1,85 @@
+'Aperanton.TheTotalSizeOfACompactPrimitiveForALatticeCurl.line_nonnegative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTotalSizeOfACompactPrimitiveForALatticeCurl.updated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTotalSizeOfACompactPrimitiveForALatticeCurl.line_same' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTotalSizeOfACompactPrimitiveForALatticeCurl.section_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTotalSizeOfACompactPrimitiveForALatticeCurl.line_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTotalSizeOfACompactPrimitiveForALatticeCurl.line_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTotalSizeOfACompactPrimitiveForALatticeCurl.integrate_line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTotalSizeOfACompactPrimitiveForALatticeCurl.sizeAt_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTotalSizeOfACompactPrimitiveForALatticeCurl.first_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTotalSizeOfACompactPrimitiveForALatticeCurl.val_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTotalSizeOfACompactPrimitiveForALatticeCurl.fixed_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTotalSizeOfACompactPrimitiveForALatticeCurl.zero_outside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTotalSizeOfACompactPrimitiveForALatticeCurl.top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTotalSizeOfACompactPrimitiveForALatticeCurl.side_site' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTotalSizeOfACompactPrimitiveForALatticeCurl.side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTotalSizeOfACompactPrimitiveForALatticeCurl.trace_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTotalSizeOfACompactPrimitiveForALatticeCurl.end_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTotalSizeOfACompactPrimitiveForALatticeCurl.side_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTotalSizeOfACompactPrimitiveForALatticeCurl.trace_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTotalSizeOfACompactPrimitiveForALatticeCurl.moved_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTotalSizeOfACompactPrimitiveForALatticeCurl.same_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTotalSizeOfACompactPrimitiveForALatticeCurl.local_point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTotalSizeOfACompactPrimitiveForALatticeCurl.axis_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTotalSizeOfACompactPrimitiveForALatticeCurl.compact_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTotalSizeOfACompactPrimitiveForALatticeCurl.total_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTotalSizeOfACompactPrimitiveForALatticeCurl.massBound_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTotalSizeOfACompactPrimitiveForALatticeCurl.summable_primitive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTotalSizeOfACompactPrimitiveForALatticeCurl.sum_combination' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

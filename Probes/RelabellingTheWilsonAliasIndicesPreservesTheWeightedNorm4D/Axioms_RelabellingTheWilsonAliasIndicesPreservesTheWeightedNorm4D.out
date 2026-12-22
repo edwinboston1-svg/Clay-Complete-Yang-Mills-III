@@ -1,0 +1,10 @@
+'Aperanton.RelabellingTheWilsonAliasIndicesPreservesTheWeightedNorm4D.op_relabel_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelabellingTheWilsonAliasIndicesPreservesTheWeightedNorm4D.op_relabel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RelabellingTheWilsonAliasIndicesPreservesTheWeightedNorm4D.weighted_relabel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

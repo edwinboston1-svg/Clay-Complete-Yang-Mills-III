@@ -1,0 +1,83 @@
+'Aperanton.ExactContactOfTwoDiscreteHarmonicAverages4D.perm_symm' depends on axioms: [propext, Quot.sound]
+'Aperanton.ExactContactOfTwoDiscreteHarmonicAverages4D.perm_zero' depends on axioms: [propext, Quot.sound]
+'Aperanton.ExactContactOfTwoDiscreteHarmonicAverages4D.perm_eq_zero' depends on axioms: [propext, Quot.sound]
+'Aperanton.ExactContactOfTwoDiscreteHarmonicAverages4D.perm_add' depends on axioms: [Quot.sound]
+'Aperanton.ExactContactOfTwoDiscreteHarmonicAverages4D.perm_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactContactOfTwoDiscreteHarmonicAverages4D.perm_unshift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactContactOfTwoDiscreteHarmonicAverages4D.rho_perm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactContactOfTwoDiscreteHarmonicAverages4D.box_perm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactContactOfTwoDiscreteHarmonicAverages4D.sum_perm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactContactOfTwoDiscreteHarmonicAverages4D.lap_perm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactContactOfTwoDiscreteHarmonicAverages4D.green_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactContactOfTwoDiscreteHarmonicAverages4D.green_perm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactContactOfTwoDiscreteHarmonicAverages4D.weights_perm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactContactOfTwoDiscreteHarmonicAverages4D.kernel_perm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactContactOfTwoDiscreteHarmonicAverages4D.axis_covariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactContactOfTwoDiscreteHarmonicAverages4D.axis_equal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactContactOfTwoDiscreteHarmonicAverages4D.charge_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactContactOfTwoDiscreteHarmonicAverages4D.charge_formula' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactContactOfTwoDiscreteHarmonicAverages4D.plane_formula' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactContactOfTwoDiscreteHarmonicAverages4D.overlap_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactContactOfTwoDiscreteHarmonicAverages4D.rho_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactContactOfTwoDiscreteHarmonicAverages4D.separated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactContactOfTwoDiscreteHarmonicAverages4D.plane_separated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactContactOfTwoDiscreteHarmonicAverages4D.box_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactContactOfTwoDiscreteHarmonicAverages4D.normSq_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactContactOfTwoDiscreteHarmonicAverages4D.source_formula' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactContactOfTwoDiscreteHarmonicAverages4D.kernel_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactContactOfTwoDiscreteHarmonicAverages4D.inner_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactContactOfTwoDiscreteHarmonicAverages4D.kernel_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactContactOfTwoDiscreteHarmonicAverages4D.mean_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

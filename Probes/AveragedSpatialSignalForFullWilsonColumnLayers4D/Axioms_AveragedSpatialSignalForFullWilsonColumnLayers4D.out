@@ -1,0 +1,52 @@
+'Aperanton.AveragedSpatialSignalForFullWilsonColumnLayers4D.count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedSpatialSignalForFullWilsonColumnLayers4D.rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedSpatialSignalForFullWilsonColumnLayers4D.times' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedSpatialSignalForFullWilsonColumnLayers4D.count_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedSpatialSignalForFullWilsonColumnLayers4D.rate_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedSpatialSignalForFullWilsonColumnLayers4D.count_rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedSpatialSignalForFullWilsonColumnLayers4D.total_summable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedSpatialSignalForFullWilsonColumnLayers4D.ceil_twice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedSpatialSignalForFullWilsonColumnLayers4D.fits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedSpatialSignalForFullWilsonColumnLayers4D.fits_times' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedSpatialSignalForFullWilsonColumnLayers4D.times_apart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedSpatialSignalForFullWilsonColumnLayers4D.small_remainder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedSpatialSignalForFullWilsonColumnLayers4D.list_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedSpatialSignalForFullWilsonColumnLayers4D.LayerStable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedSpatialSignalForFullWilsonColumnLayers4D.stable_signal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedSpatialSignalForFullWilsonColumnLayers4D.Witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AveragedSpatialSignalForFullWilsonColumnLayers4D.hot_layer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

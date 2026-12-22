@@ -1,0 +1,22 @@
+'Aperanton.MatrixProductsOnTheGraphOfAWilsonMomentumShift4D.band_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MatrixProductsOnTheGraphOfAWilsonMomentumShift4D.band_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MatrixProductsOnTheGraphOfAWilsonMomentumShift4D.band_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MatrixProductsOnTheGraphOfAWilsonMomentumShift4D.band_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MatrixProductsOnTheGraphOfAWilsonMomentumShift4D.band_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MatrixProductsOnTheGraphOfAWilsonMomentumShift4D.diagonal_band' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MatrixProductsOnTheGraphOfAWilsonMomentumShift4D.symbol_action' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

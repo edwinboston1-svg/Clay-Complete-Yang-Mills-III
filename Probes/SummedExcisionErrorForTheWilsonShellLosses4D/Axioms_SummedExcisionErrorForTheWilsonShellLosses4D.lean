@@ -1,0 +1,9 @@
+import Aperanton.SummedExcisionErrorForTheWilsonShellLosses4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.SummedExcisionErrorForTheWilsonShellLosses4D.charge_rescale
+#print axioms Aperanton.SummedExcisionErrorForTheWilsonShellLosses4D.charge_error
+#print axioms Aperanton.SummedExcisionErrorForTheWilsonShellLosses4D.full_loss
+#print axioms Aperanton.SummedExcisionErrorForTheWilsonShellLosses4D.total_error
+#print axioms Aperanton.SummedExcisionErrorForTheWilsonShellLosses4D.summed_excision

@@ -1,0 +1,121 @@
+'Aperanton.DiscreteHarmonicAveragingOnFourDimensionalShells.maximum_principle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiscreteHarmonicAveragingOnFourDimensionalShells.lap_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiscreteHarmonicAveragingOnFourDimensionalShells.lap_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiscreteHarmonicAveragingOnFourDimensionalShells.dirichlet_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiscreteHarmonicAveragingOnFourDimensionalShells.green_exists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiscreteHarmonicAveragingOnFourDimensionalShells.IsGreen.nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiscreteHarmonicAveragingOnFourDimensionalShells.rho_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiscreteHarmonicAveragingOnFourDimensionalShells.coord_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiscreteHarmonicAveragingOnFourDimensionalShells.rho_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiscreteHarmonicAveragingOnFourDimensionalShells.rho_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiscreteHarmonicAveragingOnFourDimensionalShells.lap_rho' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiscreteHarmonicAveragingOnFourDimensionalShells.rational_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiscreteHarmonicAveragingOnFourDimensionalShells.majorant_super' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiscreteHarmonicAveragingOnFourDimensionalShells.rho_sup_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiscreteHarmonicAveragingOnFourDimensionalShells.mem_disc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiscreteHarmonicAveragingOnFourDimensionalShells.step_on_disc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiscreteHarmonicAveragingOnFourDimensionalShells.cap_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiscreteHarmonicAveragingOnFourDimensionalShells.IsGreen.bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiscreteHarmonicAveragingOnFourDimensionalShells.last_layer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiscreteHarmonicAveragingOnFourDimensionalShells.cap_layer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiscreteHarmonicAveragingOnFourDimensionalShells.IsGreen.edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiscreteHarmonicAveragingOnFourDimensionalShells.IsGreen.interior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiscreteHarmonicAveragingOnFourDimensionalShells.IsGreen.outside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiscreteHarmonicAveragingOnFourDimensionalShells.IsGreen.exit_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiscreteHarmonicAveragingOnFourDimensionalShells.IsGreen.layer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiscreteHarmonicAveragingOnFourDimensionalShells.IsGreen.represent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiscreteHarmonicAveragingOnFourDimensionalShells.layers_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiscreteHarmonicAveragingOnFourDimensionalShells.green_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiscreteHarmonicAveragingOnFourDimensionalShells.layer_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiscreteHarmonicAveragingOnFourDimensionalShells.weights_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiscreteHarmonicAveragingOnFourDimensionalShells.kernel_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiscreteHarmonicAveragingOnFourDimensionalShells.layer_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiscreteHarmonicAveragingOnFourDimensionalShells.weights_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiscreteHarmonicAveragingOnFourDimensionalShells.weights_layer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiscreteHarmonicAveragingOnFourDimensionalShells.kernel_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiscreteHarmonicAveragingOnFourDimensionalShells.sum_blend' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiscreteHarmonicAveragingOnFourDimensionalShells.representation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiscreteHarmonicAveragingOnFourDimensionalShells.weights_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiscreteHarmonicAveragingOnFourDimensionalShells.kernel_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DiscreteHarmonicAveragingOnFourDimensionalShells.weights_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

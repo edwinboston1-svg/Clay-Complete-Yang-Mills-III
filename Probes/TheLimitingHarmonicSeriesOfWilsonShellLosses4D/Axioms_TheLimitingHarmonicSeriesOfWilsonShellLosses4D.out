@@ -1,0 +1,61 @@
+'Aperanton.TheLimitingHarmonicSeriesOfWilsonShellLosses4D.profile_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLimitingHarmonicSeriesOfWilsonShellLosses4D.profile_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLimitingHarmonicSeriesOfWilsonShellLosses4D.rise_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLimitingHarmonicSeriesOfWilsonShellLosses4D.rise_summable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLimitingHarmonicSeriesOfWilsonShellLosses4D.series_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLimitingHarmonicSeriesOfWilsonShellLosses4D.series_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLimitingHarmonicSeriesOfWilsonShellLosses4D.series_summable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLimitingHarmonicSeriesOfWilsonShellLosses4D.value_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLimitingHarmonicSeriesOfWilsonShellLosses4D.profile_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLimitingHarmonicSeriesOfWilsonShellLosses4D.multiplier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLimitingHarmonicSeriesOfWilsonShellLosses4D.exact_charge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLimitingHarmonicSeriesOfWilsonShellLosses4D.comparison_loss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLimitingHarmonicSeriesOfWilsonShellLosses4D.rate_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLimitingHarmonicSeriesOfWilsonShellLosses4D.term_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLimitingHarmonicSeriesOfWilsonShellLosses4D.total_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLimitingHarmonicSeriesOfWilsonShellLosses4D.cost_of_multiplier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLimitingHarmonicSeriesOfWilsonShellLosses4D.multiplier_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLimitingHarmonicSeriesOfWilsonShellLosses4D.vector_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLimitingHarmonicSeriesOfWilsonShellLosses4D.schedule_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheLimitingHarmonicSeriesOfWilsonShellLosses4D.uniform_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

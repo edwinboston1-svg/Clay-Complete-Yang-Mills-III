@@ -1,0 +1,16 @@
+'Aperanton.OneLocalPredictionOnTheRetainedWilsonLawAtEveryRadius4D.depth_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLocalPredictionOnTheRetainedWilsonLawAtEveryRadius4D.width_at_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLocalPredictionOnTheRetainedWilsonLawAtEveryRadius4D.depth_fits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLocalPredictionOnTheRetainedWilsonLawAtEveryRadius4D.budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLocalPredictionOnTheRetainedWilsonLawAtEveryRadius4D.unit_cross_estimate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

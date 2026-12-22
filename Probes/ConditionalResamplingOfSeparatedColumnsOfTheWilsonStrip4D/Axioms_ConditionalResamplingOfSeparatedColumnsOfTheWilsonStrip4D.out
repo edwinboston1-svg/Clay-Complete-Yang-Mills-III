@@ -1,0 +1,97 @@
+'Aperanton.ConditionalResamplingOfSeparatedColumnsOfTheWilsonStrip4D.Separate' depends on axioms: [propext, Quot.sound]
+'Aperanton.ConditionalResamplingOfSeparatedColumnsOfTheWilsonStrip4D.Separate.symm' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ConditionalResamplingOfSeparatedColumnsOfTheWilsonStrip4D.separate_colour' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalResamplingOfSeparatedColumnsOfTheWilsonStrip4D.swap_lines' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalResamplingOfSeparatedColumnsOfTheWilsonStrip4D.other_face' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalResamplingOfSeparatedColumnsOfTheWilsonStrip4D.temporal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalResamplingOfSeparatedColumnsOfTheWilsonStrip4D.other_link' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalResamplingOfSeparatedColumnsOfTheWilsonStrip4D.faceWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalResamplingOfSeparatedColumnsOfTheWilsonStrip4D.face_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalResamplingOfSeparatedColumnsOfTheWilsonStrip4D.temporal_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalResamplingOfSeparatedColumnsOfTheWilsonStrip4D.slice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalResamplingOfSeparatedColumnsOfTheWilsonStrip4D.slice_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalResamplingOfSeparatedColumnsOfTheWilsonStrip4D.bulk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalResamplingOfSeparatedColumnsOfTheWilsonStrip4D.bulk_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalResamplingOfSeparatedColumnsOfTheWilsonStrip4D.common_ends' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalResamplingOfSeparatedColumnsOfTheWilsonStrip4D.cylinder_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalResamplingOfSeparatedColumnsOfTheWilsonStrip4D.updateLine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalResamplingOfSeparatedColumnsOfTheWilsonStrip4D.marginal_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalResamplingOfSeparatedColumnsOfTheWilsonStrip4D.ignores_update' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalResamplingOfSeparatedColumnsOfTheWilsonStrip4D.reads_update' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalResamplingOfSeparatedColumnsOfTheWilsonStrip4D.layer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalResamplingOfSeparatedColumnsOfTheWilsonStrip4D.Omits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalResamplingOfSeparatedColumnsOfTheWilsonStrip4D.LocalAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalResamplingOfSeparatedColumnsOfTheWilsonStrip4D.layer_nil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalResamplingOfSeparatedColumnsOfTheWilsonStrip4D.layer_cons' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalResamplingOfSeparatedColumnsOfTheWilsonStrip4D.layer_bounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalResamplingOfSeparatedColumnsOfTheWilsonStrip4D.layer_omits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalResamplingOfSeparatedColumnsOfTheWilsonStrip4D.layer_reads' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalResamplingOfSeparatedColumnsOfTheWilsonStrip4D.layer_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalResamplingOfSeparatedColumnsOfTheWilsonStrip4D.layer_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalResamplingOfSeparatedColumnsOfTheWilsonStrip4D.layer_best' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalResamplingOfSeparatedColumnsOfTheWilsonStrip4D.layer_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConditionalResamplingOfSeparatedColumnsOfTheWilsonStrip4D.layer_cross' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

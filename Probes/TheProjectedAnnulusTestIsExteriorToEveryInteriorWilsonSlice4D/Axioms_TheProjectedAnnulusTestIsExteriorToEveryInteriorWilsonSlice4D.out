@@ -1,0 +1,10 @@
+'Aperanton.TheProjectedAnnulusTestIsExteriorToEveryInteriorWilsonSlice4D.test_patch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheProjectedAnnulusTestIsExteriorToEveryInteriorWilsonSlice4D.test_pull' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheProjectedAnnulusTestIsExteriorToEveryInteriorWilsonSlice4D.projected_test_tower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

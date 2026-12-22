@@ -1,0 +1,34 @@
+'Aperanton.HighPowersOfTheStapleSpreadInTheSignedWilsonComparison4D.pointwise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HighPowersOfTheStapleSpreadInTheSignedWilsonComparison4D.power_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HighPowersOfTheStapleSpreadInTheSignedWilsonComparison4D.power_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HighPowersOfTheStapleSpreadInTheSignedWilsonComparison4D.box_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HighPowersOfTheStapleSpreadInTheSignedWilsonComparison4D.box_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HighPowersOfTheStapleSpreadInTheSignedWilsonComparison4D.box_low' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HighPowersOfTheStapleSpreadInTheSignedWilsonComparison4D.box_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HighPowersOfTheStapleSpreadInTheSignedWilsonComparison4D.response_sum_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HighPowersOfTheStapleSpreadInTheSignedWilsonComparison4D.signed_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HighPowersOfTheStapleSpreadInTheSignedWilsonComparison4D.degree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HighPowersOfTheStapleSpreadInTheSignedWilsonComparison4D.two_loop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

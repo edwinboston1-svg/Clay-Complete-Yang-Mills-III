@@ -1,0 +1,8 @@
+import Aperanton.TheWilsonShellEnergyAtTheSquareSumPrice4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.TheWilsonShellEnergyAtTheSquareSumPrice4D.prediction_gap
+#print axioms Aperanton.TheWilsonShellEnergyAtTheSquareSumPrice4D.predict_w
+#print axioms Aperanton.TheWilsonShellEnergyAtTheSquareSumPrice4D.energy_pair_w
+#print axioms Aperanton.TheWilsonShellEnergyAtTheSquareSumPrice4D.wilson_shell_energy_w

@@ -1,0 +1,1405 @@
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.factor_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.word_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.next_word' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.word_iterated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.word_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.vertex_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.word_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.wordDeriv_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.vertex_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.vertex_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.vertex_add_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.smooth_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.smooth_placements' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.smooth_vertex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.deficit_as_word' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.plaqVertex_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.plaqVertex_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.plaqVertex_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.plaqVertex_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.plaqVertex_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.actionVertex_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.smooth_matrix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.smooth_algebra' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.smooth_diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.smooth_twist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.smooth_flux' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.smooth_charged' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.smooth_neutral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.diagonalVertex_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.smooth_diagonalVertex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.mirror_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.vertex_mirror' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.algebra_mirror' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.diagonal_mirror' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.twist_mirror' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.flux_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.charged_mirror' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.neutral_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.diagonalVertex_mirror' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.rate_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.rate_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.smooth_slice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.box_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.box_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.mean_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.mean_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.response_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.mean_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.odd_derivative_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.fourth_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.even_expansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.box_flip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.mean_even' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.connected_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.connected_even' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.curvature_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.curvature_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.odd_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.family_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.parity_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.fundamental_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.log_density_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.tangent_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.haar_term' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.coord_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.coord_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.coord_flip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.charge_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.cartan_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.charge_flip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.cartan_flip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.coord_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.charge_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.cartan_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.angle_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.angle_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.full_background' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.wilson_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.wilson_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.wilson_reflects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.wilson_parity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.jac_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.jac_reflects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.jac_even' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.quartic_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.quartic_reflects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.quadratic_even' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.cubic_odd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.quartic_even' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.cubic_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.wilson_curvature_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.wilson_truncated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.relocate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.perturbed_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.deficit_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.action_boltzmann' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.word_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.deficit_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.action_expansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.action_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.action_coeff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.smooth_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.partition_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.partition_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.partition_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.SmoothGroup.mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.SmoothGroup.inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.SmoothGroup.chi_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.smooth_fwd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.smooth_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.source_act' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.source_partition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.source_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.kernel_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.block_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.motion_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.sample_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.sample_action_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.motion_reverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.field_reverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.kernelEnergy_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.kernelEnergy_reverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.Weyl_algebra' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.Weyl_diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.Weyl_motion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.field_mirror' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.kernelEnergy_mirror' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.partialD_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.coefficient_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.coefficient_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.induced_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.induced_parity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.induced_reflects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.odd_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.even_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.odd_reflects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.even_reflects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.odd_reverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.even_reverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.odd_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.block_curvature_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.block_curvature_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.block_truncated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.mean_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.connected_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.curvature_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.block_curvature_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.kernelEnergy_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.induced_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.block_curvature_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.tangent_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.motion_origin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.motion_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.field_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.axial_dimension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.axial_extend' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.axial_center' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.axial_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.axial_density' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.profile_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.taylor_profile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.centeredAction_expansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.centeredKernel_expansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.density_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.density_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.generator_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.density_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.coord_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.length_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.generator_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.chart_radius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.chart_density_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.density_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.density_expansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.sinh_ratio_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.log_cosh_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.odd_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.pair_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.pair_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.Within.add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.Within.trans' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.Within.of_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.Within.pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.Within.logs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.Within.freeEnergy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.pair_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.pair_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.pair_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.neg_in_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.exactWeight_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.exactWeight_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.third_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.third_reverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.base_even' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.perturbation_odd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.energy_expansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.approxWeight_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.approxWeight_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.weight_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.size_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.size_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.size_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.approx_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.approx_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.freeEnergy_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.freeEnergy_response' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.freeEnergy_exact_coefficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.firstPartial_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.firstPartial_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.compact_integral_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.compact_integral_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.unit_interval_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.slope_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.slope_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.slope_formula' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.double_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.smooth_real_det' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.smooth_adIntegral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.smooth_density_lie' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.full_density_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.extendedAction_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.action_tangent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.extendedAction_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.extendedWeight_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.extendedWeight_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.profile_integral_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.relativeWeight_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.relativeWeight_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.relativeWeight_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.compensated_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.compensated_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.compensated_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.smoothLog_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.smoothLog_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.stepSize_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.smooth_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.compensated_estimate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.freeEnergy_smooth_remainder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.remainder_derivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.freeEnergy_derivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.curvature_response' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.damped_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.damped_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.liftSource_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.liftSource_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.liftTerm_back' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.Damped.lift_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.Damped.lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.pull_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.pull_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.pull_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.pull_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.Damped.deriv_away' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.Damped.deriv_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.Damped.pull_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.Damped.pull_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.character_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.radial_damped' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.radialPull_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.radialLead_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.radialLead_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.radialPull_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.radialPull_at_infinity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.safe_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.safe_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.safe_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.segment_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.radialTerm_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.radialCorrection_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.radialCorrection_even' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.radialTerm_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.radialTerm_scaled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.segment_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.radialCorrection_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.peak_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.peak_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.angular_deficit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.radius_at_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.smoothRadius_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.smoothRadius_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.linkAct_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.link_kernel_at_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.act_conj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.smoothRadius_conj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.act_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.dispersion_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.radius_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.uniform_profile_neighborhood' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.sample_flat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.regular_domain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.kernelEnergy_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.kernelEnergy_separated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.target_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.angular_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.radial_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.radialRemainder_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.angular_reverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.radial_reverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.angular_mirror' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.radial_mirror' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.scaledWilson_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.radialChange_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.radialChange_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.radialChange_reverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.coefficient_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.coefficient_slope_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.coefficient_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.coefficient_times_parameter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.coefficient_translate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.coefficient_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.vacuum_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.centeredProfile_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.centeredProfile_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.centeredProfile_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.centeredProfile_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.exponential_rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.logIntegral_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.logIntegral_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.profile_slice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.integrated_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.slice_coefficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.slice_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.integrated_even' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.integrated_coefficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.fourth_order_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.integrated_remainder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.volume_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.density_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.density_even' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.density_reverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.volume_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.volume_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.density_domain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.volume_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.leading_reverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.centered_reverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.sharp_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.scaledWilson_reverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.sharp_reverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.scaledWilson_coeff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.sharp_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.sharp_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.sharp_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.sharpHessian_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.sharpCubic_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.sharpQuartic_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.angular_reflects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.radial_reflects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.sharpHessian_reflects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.sharpCubic_reflects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.sharpQuartic_reflects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.sharp_curvature_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.sharp_curvature_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.sharp_integral_formula' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.sharp_curvature_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.blockWeight_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.blockWeight_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.source_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.centeredRatio_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.centeredRatio_domain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.sharpFreeEnergy_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.sharp_remainder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.sharp_derivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.sharp_response' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.sharp_freeEnergy_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.chi_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.chi_one_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.action_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.action_at_flat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.unit_action' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.angular_flat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.angular_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.angular_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.source_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.frozen_sample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.angularTilt_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.angularTilt_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.angularTilt_reverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.angularTilt_min' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.kernelEnergy_tilt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.blockWeight_tilt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.sharpVacuum_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.biased_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.biased_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.chartWeight_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.chartAction_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.tiltJet_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.tiltJet_reverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.current_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.current_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.stiffness_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.mean_reverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.stiffness_even' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.biased_rates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.exact_stiffness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.flat_current' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.chartAction_response' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.mean_contraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.stiffness_contraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.stiffness_expansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.stiffness_at_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.unforced_two_loop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.diagonal_parts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.parallel_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.transverse_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.inPhase_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.quadrature_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.inPhase_flat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.quadrature_flat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.angularTilt_components' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.angularTilt_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.currentAt_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.paramagnetic_insertion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.diamagnetic_insertion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.diamagnetic_flat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.StrictVariance.even_decreasing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.StrictVariance.hermite_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.StrictVariance.gaussian_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.StrictVariance.gaussian_second_int' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.StrictVariance.gaussian_first' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.StrictVariance.hermite_int' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.StrictVariance.hermite_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.StrictVariance.hermite_gaussian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.StrictVariance.hermite_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.StrictVariance.extended_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.StrictVariance.marginal_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.StrictVariance.marginal_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.StrictVariance.marginal_even' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.StrictVariance.marginal_midpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.StrictVariance.marginal_drop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.StrictVariance.weighted_marginal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.StrictVariance.square_lt_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.StrictVariance.square_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.hess_symmetric' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.radial_line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.hess_line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.hess_diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.minimum_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.hess_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.mid_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.mixed_mid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.reduced_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.reduced_midpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.joint_square_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.generator_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.scale_sample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.joint_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.joint_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.joint_tilt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.joint_minimum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.joint_fine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.joint_mixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.joint_coarse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.first_loop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.stiffness_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.wilson_classical_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.stepSize_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.reading_increasing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.controlled_offset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.matching_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.match_readings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.wilson_reading' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.wilson_reading_increasing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.wilson_matching' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.cosine_target' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.cosine_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.wave_matching' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.InteractingCurvatureOfTheWilsonBlockAtTwoLoops4D.wave_match_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

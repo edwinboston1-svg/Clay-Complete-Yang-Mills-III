@@ -1,0 +1,26 @@
+'Aperanton.SymmetricFamilyDeterminant.symmetricFamily_logDet_sub_two_traces_isLittleO' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SymmetricFamilyDeterminant.symmetricFamily_logDet_second_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SymmetricFamilyDeterminant.coercive_det_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SymmetricFamilyDeterminant.inv_form_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SymmetricFamilyDeterminant.trace_inv_mul_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SymmetricFamilyDeterminant.trace_inv_mul_sq_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SymmetricFamilyDeterminant.secondOrderCoefficient_three_traces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SymmetricFamilyDeterminant.reweighted_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SymmetricFamilyDeterminant.reweighted_isSymm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SymmetricFamilyDeterminant.trace_mul_vecMulVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SymmetricFamilyDeterminant.reweighted_logDet_second_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SymmetricFamilyDeterminant.resistance_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SymmetricFamilyDeterminant.form_sum_vecMulVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SymmetricFamilyDeterminant.sum_resistance_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SymmetricFamilyDeterminant.sum_resistance_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,124 @@
+'Aperanton.ExcludingTheNearFlatTailOfTheWilsonComparison4D.rates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcludingTheNearFlatTailOfTheWilsonComparison4D.band_limits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcludingTheNearFlatTailOfTheWilsonComparison4D.shifted_band' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcludingTheNearFlatTailOfTheWilsonComparison4D.ceiling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcludingTheNearFlatTailOfTheWilsonComparison4D.mean_ceiling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcludingTheNearFlatTailOfTheWilsonComparison4D.tilted_pressure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcludingTheNearFlatTailOfTheWilsonComparison4D.winding_precision' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcludingTheNearFlatTailOfTheWilsonComparison4D.partition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcludingTheNearFlatTailOfTheWilsonComparison4D.part' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcludingTheNearFlatTailOfTheWilsonComparison4D.exp_int' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcludingTheNearFlatTailOfTheWilsonComparison4D.tilted_set' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcludingTheNearFlatTailOfTheWilsonComparison4D.log_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcludingTheNearFlatTailOfTheWilsonComparison4D.score' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcludingTheNearFlatTailOfTheWilsonComparison4D.frameScore' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcludingTheNearFlatTailOfTheWilsonComparison4D.score_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcludingTheNearFlatTailOfTheWilsonComparison4D.frame_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcludingTheNearFlatTailOfTheWilsonComparison4D.score_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcludingTheNearFlatTailOfTheWilsonComparison4D.spin_partition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcludingTheNearFlatTailOfTheWilsonComparison4D.nearFlat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcludingTheNearFlatTailOfTheWilsonComparison4D.nearFlat_frame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcludingTheNearFlatTailOfTheWilsonComparison4D.nearFlat_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcludingTheNearFlatTailOfTheWilsonComparison4D.tailBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcludingTheNearFlatTailOfTheWilsonComparison4D.tail_of_tilt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcludingTheNearFlatTailOfTheWilsonComparison4D.both_tails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcludingTheNearFlatTailOfTheWilsonComparison4D.smaller_band' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcludingTheNearFlatTailOfTheWilsonComparison4D.fractional_pressure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcludingTheNearFlatTailOfTheWilsonComparison4D.highCost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcludingTheNearFlatTailOfTheWilsonComparison4D.highCost_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcludingTheNearFlatTailOfTheWilsonComparison4D.high_of_tilt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcludingTheNearFlatTailOfTheWilsonComparison4D.both_high' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcludingTheNearFlatTailOfTheWilsonComparison4D.bulkSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcludingTheNearFlatTailOfTheWilsonComparison4D.bulk_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcludingTheNearFlatTailOfTheWilsonComparison4D.bulk_frame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcludingTheNearFlatTailOfTheWilsonComparison4D.bulk_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcludingTheNearFlatTailOfTheWilsonComparison4D.trimmed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcludingTheNearFlatTailOfTheWilsonComparison4D.trimmedComparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcludingTheNearFlatTailOfTheWilsonComparison4D.long_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcludingTheNearFlatTailOfTheWilsonComparison4D.tail_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcludingTheNearFlatTailOfTheWilsonComparison4D.trimming' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcludingTheNearFlatTailOfTheWilsonComparison4D.signed_trim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcludingTheNearFlatTailOfTheWilsonComparison4D.low_of_trimmed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

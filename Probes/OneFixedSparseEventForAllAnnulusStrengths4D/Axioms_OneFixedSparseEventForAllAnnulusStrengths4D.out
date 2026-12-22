@@ -1,0 +1,10 @@
+'Aperanton.OneFixedSparseEventForAllAnnulusStrengths4D.sparse_mass_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFixedSparseEventForAllAnnulusStrengths4D.reference_cap_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneFixedSparseEventForAllAnnulusStrengths4D.fixed_sparse_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

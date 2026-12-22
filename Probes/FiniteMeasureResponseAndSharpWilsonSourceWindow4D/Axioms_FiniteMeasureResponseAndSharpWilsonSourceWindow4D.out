@@ -1,0 +1,22 @@
+'Aperanton.FiniteMeasureResponseAndSharpWilsonSourceWindow4D.finite_tilt_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteMeasureResponseAndSharpWilsonSourceWindow4D.finite_mass_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteMeasureResponseAndSharpWilsonSourceWindow4D.finite_mass_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteMeasureResponseAndSharpWilsonSourceWindow4D.finite_log_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteMeasureResponseAndSharpWilsonSourceWindow4D.finite_mean_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteMeasureResponseAndSharpWilsonSourceWindow4D.finite_var_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteMeasureResponseAndSharpWilsonSourceWindow4D.finite_log_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

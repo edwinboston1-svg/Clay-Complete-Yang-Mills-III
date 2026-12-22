@@ -1,0 +1,16 @@
+'Aperanton.SummedExcisionErrorForTheWilsonShellLosses4D.charge_rescale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SummedExcisionErrorForTheWilsonShellLosses4D.charge_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SummedExcisionErrorForTheWilsonShellLosses4D.full_loss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SummedExcisionErrorForTheWilsonShellLosses4D.total_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SummedExcisionErrorForTheWilsonShellLosses4D.summed_excision' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

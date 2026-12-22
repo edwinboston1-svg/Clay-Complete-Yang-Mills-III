@@ -1,0 +1,169 @@
+'Aperanton.RestrictedWilsonShellEnergyAndTheRunningCoupling4D.integral_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedWilsonShellEnergyAndTheRunningCoupling4D.energy_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedWilsonShellEnergyAndTheRunningCoupling4D.energy_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedWilsonShellEnergyAndTheRunningCoupling4D.energy_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedWilsonShellEnergyAndTheRunningCoupling4D.projected_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedWilsonShellEnergyAndTheRunningCoupling4D.projection_loss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedWilsonShellEnergyAndTheRunningCoupling4D.energy_decreasing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedWilsonShellEnergyAndTheRunningCoupling4D.energy_nested' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedWilsonShellEnergyAndTheRunningCoupling4D.signal_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedWilsonShellEnergyAndTheRunningCoupling4D.signal_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedWilsonShellEnergyAndTheRunningCoupling4D.signal_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedWilsonShellEnergyAndTheRunningCoupling4D.shell_balance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedWilsonShellEnergyAndTheRunningCoupling4D.inner_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedWilsonShellEnergyAndTheRunningCoupling4D.scaled_inner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedWilsonShellEnergyAndTheRunningCoupling4D.marked_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedWilsonShellEnergyAndTheRunningCoupling4D.radial_interpolation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedWilsonShellEnergyAndTheRunningCoupling4D.marked_first' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedWilsonShellEnergyAndTheRunningCoupling4D.cube_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedWilsonShellEnergyAndTheRunningCoupling4D.prob_compl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedWilsonShellEnergyAndTheRunningCoupling4D.energy_translate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedWilsonShellEnergyAndTheRunningCoupling4D.centred_minimum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedWilsonShellEnergyAndTheRunningCoupling4D.energy_excision' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedWilsonShellEnergyAndTheRunningCoupling4D.initial_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedWilsonShellEnergyAndTheRunningCoupling4D.target_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedWilsonShellEnergyAndTheRunningCoupling4D.uniform_start' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedWilsonShellEnergyAndTheRunningCoupling4D.running_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedWilsonShellEnergyAndTheRunningCoupling4D.running_balance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedWilsonShellEnergyAndTheRunningCoupling4D.shell_requirement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedWilsonShellEnergyAndTheRunningCoupling4D.transport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedWilsonShellEnergyAndTheRunningCoupling4D.allowance_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedWilsonShellEnergyAndTheRunningCoupling4D.backwards_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedWilsonShellEnergyAndTheRunningCoupling4D.allowance_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedWilsonShellEnergyAndTheRunningCoupling4D.schedule_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedWilsonShellEnergyAndTheRunningCoupling4D.dyadic_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedWilsonShellEnergyAndTheRunningCoupling4D.schedule_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedWilsonShellEnergyAndTheRunningCoupling4D.running_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedWilsonShellEnergyAndTheRunningCoupling4D.least_loss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedWilsonShellEnergyAndTheRunningCoupling4D.sum_loss_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedWilsonShellEnergyAndTheRunningCoupling4D.product_loss_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedWilsonShellEnergyAndTheRunningCoupling4D.paid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedWilsonShellEnergyAndTheRunningCoupling4D.cube_bounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedWilsonShellEnergyAndTheRunningCoupling4D.cube_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedWilsonShellEnergyAndTheRunningCoupling4D.target_open' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedWilsonShellEnergyAndTheRunningCoupling4D.cumulative_criterion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedWilsonShellEnergyAndTheRunningCoupling4D.run_estimate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedWilsonShellEnergyAndTheRunningCoupling4D.su2_marked_estimate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedWilsonShellEnergyAndTheRunningCoupling4D.exterior_risk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedWilsonShellEnergyAndTheRunningCoupling4D.exterior_minimum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedWilsonShellEnergyAndTheRunningCoupling4D.signal_as_improvement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedWilsonShellEnergyAndTheRunningCoupling4D.prob_univ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedWilsonShellEnergyAndTheRunningCoupling4D.omitted_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedWilsonShellEnergyAndTheRunningCoupling4D.risk_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedWilsonShellEnergyAndTheRunningCoupling4D.signal_excision' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedWilsonShellEnergyAndTheRunningCoupling4D.geometric_volume' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedWilsonShellEnergyAndTheRunningCoupling4D.radius_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RestrictedWilsonShellEnergyAndTheRunningCoupling4D.su2_excision_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

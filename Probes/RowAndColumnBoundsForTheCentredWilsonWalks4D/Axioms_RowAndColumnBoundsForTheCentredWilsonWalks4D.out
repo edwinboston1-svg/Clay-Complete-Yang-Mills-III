@@ -1,0 +1,22 @@
+'Aperanton.RowAndColumnBoundsForTheCentredWilsonWalks4D.step_separation' does not depend on any axioms
+'Aperanton.RowAndColumnBoundsForTheCentredWilsonWalks4D.advance_separation' does not depend on any axioms
+'Aperanton.RowAndColumnBoundsForTheCentredWilsonWalks4D.inx_injective' depends on axioms: [propext, Quot.sound]
+'Aperanton.RowAndColumnBoundsForTheCentredWilsonWalks4D.ipv_injective' depends on axioms: [propext, Quot.sound]
+'Aperanton.RowAndColumnBoundsForTheCentredWilsonWalks4D.doubled_injective' depends on axioms: [propext, Quot.sound]
+'Aperanton.RowAndColumnBoundsForTheCentredWilsonWalks4D.final_injective' depends on axioms: [propext, Quot.sound]
+'Aperanton.RowAndColumnBoundsForTheCentredWilsonWalks4D.single_walk_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowAndColumnBoundsForTheCentredWilsonWalks4D.read_sum_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowAndColumnBoundsForTheCentredWilsonWalks4D.out_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowAndColumnBoundsForTheCentredWilsonWalks4D.stapled_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RowAndColumnBoundsForTheCentredWilsonWalks4D.transport_sum_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,154 @@
+'Aperanton.AntiConcentrationOfTheWilsonActionByDirectedLinkRotations4D.clip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AntiConcentrationOfTheWilsonActionByDirectedLinkRotations4D.clip_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AntiConcentrationOfTheWilsonActionByDirectedLinkRotations4D.clip_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AntiConcentrationOfTheWilsonActionByDirectedLinkRotations4D.clip_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AntiConcentrationOfTheWilsonActionByDirectedLinkRotations4D.clip_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AntiConcentrationOfTheWilsonActionByDirectedLinkRotations4D.clip_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AntiConcentrationOfTheWilsonActionByDirectedLinkRotations4D.clip_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AntiConcentrationOfTheWilsonActionByDirectedLinkRotations4D.drop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AntiConcentrationOfTheWilsonActionByDirectedLinkRotations4D.rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AntiConcentrationOfTheWilsonActionByDirectedLinkRotations4D.current' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AntiConcentrationOfTheWilsonActionByDirectedLinkRotations4D.net' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AntiConcentrationOfTheWilsonActionByDirectedLinkRotations4D.rate_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AntiConcentrationOfTheWilsonActionByDirectedLinkRotations4D.current_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AntiConcentrationOfTheWilsonActionByDirectedLinkRotations4D.net_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AntiConcentrationOfTheWilsonActionByDirectedLinkRotations4D.rate_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AntiConcentrationOfTheWilsonActionByDirectedLinkRotations4D.current_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AntiConcentrationOfTheWilsonActionByDirectedLinkRotations4D.rate_far' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AntiConcentrationOfTheWilsonActionByDirectedLinkRotations4D.current_far' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AntiConcentrationOfTheWilsonActionByDirectedLinkRotations4D.current_orthogonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AntiConcentrationOfTheWilsonActionByDirectedLinkRotations4D.current_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AntiConcentrationOfTheWilsonActionByDirectedLinkRotations4D.mixed_current' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AntiConcentrationOfTheWilsonActionByDirectedLinkRotations4D.net_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AntiConcentrationOfTheWilsonActionByDirectedLinkRotations4D.rate_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AntiConcentrationOfTheWilsonActionByDirectedLinkRotations4D.rates_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AntiConcentrationOfTheWilsonActionByDirectedLinkRotations4D.gate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AntiConcentrationOfTheWilsonActionByDirectedLinkRotations4D.gate_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AntiConcentrationOfTheWilsonActionByDirectedLinkRotations4D.probe' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AntiConcentrationOfTheWilsonActionByDirectedLinkRotations4D.probe_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AntiConcentrationOfTheWilsonActionByDirectedLinkRotations4D.probe_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AntiConcentrationOfTheWilsonActionByDirectedLinkRotations4D.flux' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AntiConcentrationOfTheWilsonActionByDirectedLinkRotations4D.crossings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AntiConcentrationOfTheWilsonActionByDirectedLinkRotations4D.flux_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AntiConcentrationOfTheWilsonActionByDirectedLinkRotations4D.crossings_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AntiConcentrationOfTheWilsonActionByDirectedLinkRotations4D.flux_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AntiConcentrationOfTheWilsonActionByDirectedLinkRotations4D.flux_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AntiConcentrationOfTheWilsonActionByDirectedLinkRotations4D.crossings_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AntiConcentrationOfTheWilsonActionByDirectedLinkRotations4D.crossings_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AntiConcentrationOfTheWilsonActionByDirectedLinkRotations4D.crossings_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AntiConcentrationOfTheWilsonActionByDirectedLinkRotations4D.crossings_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AntiConcentrationOfTheWilsonActionByDirectedLinkRotations4D.slice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AntiConcentrationOfTheWilsonActionByDirectedLinkRotations4D.slice_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AntiConcentrationOfTheWilsonActionByDirectedLinkRotations4D.chance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AntiConcentrationOfTheWilsonActionByDirectedLinkRotations4D.compare_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AntiConcentrationOfTheWilsonActionByDirectedLinkRotations4D.upper_slice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AntiConcentrationOfTheWilsonActionByDirectedLinkRotations4D.chance_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AntiConcentrationOfTheWilsonActionByDirectedLinkRotations4D.high_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AntiConcentrationOfTheWilsonActionByDirectedLinkRotations4D.slice_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AntiConcentrationOfTheWilsonActionByDirectedLinkRotations4D.chance_wilson' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AntiConcentrationOfTheWilsonActionByDirectedLinkRotations4D.chance_union' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AntiConcentrationOfTheWilsonActionByDirectedLinkRotations4D.many_slices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AntiConcentrationOfTheWilsonActionByDirectedLinkRotations4D.volume_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

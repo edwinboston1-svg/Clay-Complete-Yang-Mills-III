@@ -1,0 +1,65 @@
+'Aperanton.TheRegularRetainedWilsonLawOnEveryLateCutSlab4D.pick' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheRegularRetainedWilsonLawOnEveryLateCutSlab4D.portion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheRegularRetainedWilsonLawOnEveryLateCutSlab4D.pick_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheRegularRetainedWilsonLawOnEveryLateCutSlab4D.portion_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheRegularRetainedWilsonLawOnEveryLateCutSlab4D.integral_portion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheRegularRetainedWilsonLawOnEveryLateCutSlab4D.pick_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheRegularRetainedWilsonLawOnEveryLateCutSlab4D.portion_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheRegularRetainedWilsonLawOnEveryLateCutSlab4D.mass_retained' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheRegularRetainedWilsonLawOnEveryLateCutSlab4D.exact_discard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheRegularRetainedWilsonLawOnEveryLateCutSlab4D.portion_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheRegularRetainedWilsonLawOnEveryLateCutSlab4D.pull_back' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheRegularRetainedWilsonLawOnEveryLateCutSlab4D.side' depends on axioms: [propext]
+'Aperanton.TheRegularRetainedWilsonLawOnEveryLateCutSlab4D.fine' depends on axioms: [propext]
+'Aperanton.TheRegularRetainedWilsonLawOnEveryLateCutSlab4D.doubled' depends on axioms: [propext, Quot.sound]
+'Aperanton.TheRegularRetainedWilsonLawOnEveryLateCutSlab4D.even_side' depends on axioms: [propext, Quot.sound]
+'Aperanton.TheRegularRetainedWilsonLawOnEveryLateCutSlab4D.side_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheRegularRetainedWilsonLawOnEveryLateCutSlab4D.volume' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheRegularRetainedWilsonLawOnEveryLateCutSlab4D.fourth_root_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheRegularRetainedWilsonLawOnEveryLateCutSlab4D.radius_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheRegularRetainedWilsonLawOnEveryLateCutSlab4D.strength' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheRegularRetainedWilsonLawOnEveryLateCutSlab4D.strength_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheRegularRetainedWilsonLawOnEveryLateCutSlab4D.regular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheRegularRetainedWilsonLawOnEveryLateCutSlab4D.admissible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheRegularRetainedWilsonLawOnEveryLateCutSlab4D.every_late_band' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

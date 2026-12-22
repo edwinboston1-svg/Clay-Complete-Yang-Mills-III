@@ -1,0 +1,8 @@
+import Aperanton.SignedErrorUnderEveryLaterStapledWilsonIntegration4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.SignedErrorUnderEveryLaterStapledWilsonIntegration4D.difference_envelope
+#print axioms Aperanton.SignedErrorUnderEveryLaterStapledWilsonIntegration4D.difference_l1
+#print axioms Aperanton.SignedErrorUnderEveryLaterStapledWilsonIntegration4D.ladder_l1
+#print axioms Aperanton.SignedErrorUnderEveryLaterStapledWilsonIntegration4D.ladder_exception

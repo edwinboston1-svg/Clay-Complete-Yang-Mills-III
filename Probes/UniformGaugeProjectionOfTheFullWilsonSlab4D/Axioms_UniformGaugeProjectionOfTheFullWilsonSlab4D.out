@@ -1,0 +1,189 @@
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.gauge_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.gauge_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.boundary_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.bareLayer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.bare_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.bare_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.bare_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.bare_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.layer_average' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.bareSlab' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.bareSlab_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.bareSlab_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.bareSlab_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.bareSlab_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.bare_move' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.projected_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.projected_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.slab_average' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.atVertex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.vertex_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.vertex_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.vertex_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.vertex_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.incidence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.six_edges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.layer_midpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.dyad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.dyad_double' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.dyad_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.dyad_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.dyad_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.dyad_midpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.Flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.dyad_start' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.dyad_diff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.dyad_second_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.dyad_gain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.dyad_decay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.dyad_flat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.extend_flat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.slab_flat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.flat_orbit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.projected_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.projected_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.projection_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.slab_log_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.invariant_wave' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.projection_orthogonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.projection_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.orbit_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.mass_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.vacuum_orbit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.bareShare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.bareShare_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.bare_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.bare_free_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.bare_trial_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.bare_is_lub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.slab_mass_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.gaugeError' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.gaugeError_summable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.share_log_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.bare_retained' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.UniformGaugeProjectionOfTheFullWilsonSlab4D.low_of_bare_trial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

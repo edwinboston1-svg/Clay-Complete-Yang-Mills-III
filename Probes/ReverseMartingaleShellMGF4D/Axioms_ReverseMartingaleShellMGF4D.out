@@ -1,0 +1,35 @@
+'Aperanton.ReverseMartingaleShellMGF4D.avg_exp_neg_le_exp_sq_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReverseMartingaleShellMGF4D.exp_mul_le_affine_cosh' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReverseMartingaleShellMGF4D.ballCondExpect_exp_increment_le_of_osc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReverseMartingaleShellMGF4D.ymExpect4D_exp_mul_shell_increments_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReverseMartingaleShellMGF4D.ymExpect4D_exp_sum_shell_increments_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReverseMartingaleShellMGF4D.annShellWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ReverseMartingaleShellMGF4D.annulusCondCentred_eq_all_shells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReverseMartingaleShellMGF4D.ymExpect4D_exp_abs_annulusCondCentred_le_of_shell_mgf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReverseMartingaleShellMGF4D.coldPair_mgf_of_shell_subgaussian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReverseMartingaleShellMGF4D.ymExpect4D_exp_cutoff_shell_increments_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReverseMartingaleShellMGF4D.ymExpect4D_exp_abs_annulusCondCentred_le_of_cutoff_shells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReverseMartingaleShellMGF4D.ymExpect4D_exp_riccati_cutoff_shells_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

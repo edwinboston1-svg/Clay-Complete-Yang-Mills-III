@@ -1,0 +1,114 @@
+'Aperanton.PersistenceUnderConditionalWilsonResamplingSchedules4D.renew' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PersistenceUnderConditionalWilsonResamplingSchedules4D.Ignores' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PersistenceUnderConditionalWilsonResamplingSchedules4D.renewed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PersistenceUnderConditionalWilsonResamplingSchedules4D.pairing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PersistenceUnderConditionalWilsonResamplingSchedules4D.pairing_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PersistenceUnderConditionalWilsonResamplingSchedules4D.cross_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PersistenceUnderConditionalWilsonResamplingSchedules4D.exchange_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PersistenceUnderConditionalWilsonResamplingSchedules4D.detailed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PersistenceUnderConditionalWilsonResamplingSchedules4D.renew_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PersistenceUnderConditionalWilsonResamplingSchedules4D.pair_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PersistenceUnderConditionalWilsonResamplingSchedules4D.square_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PersistenceUnderConditionalWilsonResamplingSchedules4D.bill_pairing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PersistenceUnderConditionalWilsonResamplingSchedules4D.half_bill' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PersistenceUnderConditionalWilsonResamplingSchedules4D.advance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PersistenceUnderConditionalWilsonResamplingSchedules4D.Draw' depends on axioms: [propext, Quot.sound]
+'Aperanton.PersistenceUnderConditionalWilsonResamplingSchedules4D.choices' depends on axioms: [propext, Quot.sound]
+'Aperanton.PersistenceUnderConditionalWilsonResamplingSchedules4D.Valid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PersistenceUnderConditionalWilsonResamplingSchedules4D.update' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PersistenceUnderConditionalWilsonResamplingSchedules4D.evolution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PersistenceUnderConditionalWilsonResamplingSchedules4D.bond_patch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PersistenceUnderConditionalWilsonResamplingSchedules4D.ignores_bond' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PersistenceUnderConditionalWilsonResamplingSchedules4D.single_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PersistenceUnderConditionalWilsonResamplingSchedules4D.joint_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PersistenceUnderConditionalWilsonResamplingSchedules4D.price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PersistenceUnderConditionalWilsonResamplingSchedules4D.charge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PersistenceUnderConditionalWilsonResamplingSchedules4D.price_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PersistenceUnderConditionalWilsonResamplingSchedules4D.one_update' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PersistenceUnderConditionalWilsonResamplingSchedules4D.all_updates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PersistenceUnderConditionalWilsonResamplingSchedules4D.paid_updates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PersistenceUnderConditionalWilsonResamplingSchedules4D.test_triangle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PersistenceUnderConditionalWilsonResamplingSchedules4D.Persistent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PersistenceUnderConditionalWilsonResamplingSchedules4D.persistence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PersistenceUnderConditionalWilsonResamplingSchedules4D.enduring' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PersistenceUnderConditionalWilsonResamplingSchedules4D.hot_persistence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PersistenceUnderConditionalWilsonResamplingSchedules4D.relaxes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PersistenceUnderConditionalWilsonResamplingSchedules4D.relaxation_excludes_persistence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PersistenceUnderConditionalWilsonResamplingSchedules4D.rapid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PersistenceUnderConditionalWilsonResamplingSchedules4D.low_of_rapid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PersistenceUnderConditionalWilsonResamplingSchedules4D.wall1_of_rapid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

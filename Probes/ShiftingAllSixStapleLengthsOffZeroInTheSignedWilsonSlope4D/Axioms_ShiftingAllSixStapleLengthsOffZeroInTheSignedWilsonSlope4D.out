@@ -1,0 +1,97 @@
+'Aperanton.ShiftingAllSixStapleLengthsOffZeroInTheSignedWilsonSlope4D.length_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftingAllSixStapleLengthsOffZeroInTheSignedWilsonSlope4D.length_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftingAllSixStapleLengthsOffZeroInTheSignedWilsonSlope4D.energy_pole' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftingAllSixStapleLengthsOffZeroInTheSignedWilsonSlope4D.mass_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftingAllSixStapleLengthsOffZeroInTheSignedWilsonSlope4D.mass_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftingAllSixStapleLengthsOffZeroInTheSignedWilsonSlope4D.mass_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftingAllSixStapleLengthsOffZeroInTheSignedWilsonSlope4D.mass_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftingAllSixStapleLengthsOffZeroInTheSignedWilsonSlope4D.energy_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftingAllSixStapleLengthsOffZeroInTheSignedWilsonSlope4D.product_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftingAllSixStapleLengthsOffZeroInTheSignedWilsonSlope4D.density_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftingAllSixStapleLengthsOffZeroInTheSignedWilsonSlope4D.integrate_linear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftingAllSixStapleLengthsOffZeroInTheSignedWilsonSlope4D.product_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftingAllSixStapleLengthsOffZeroInTheSignedWilsonSlope4D.transfer_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftingAllSixStapleLengthsOffZeroInTheSignedWilsonSlope4D.transfer_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftingAllSixStapleLengthsOffZeroInTheSignedWilsonSlope4D.transfer_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftingAllSixStapleLengthsOffZeroInTheSignedWilsonSlope4D.length_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftingAllSixStapleLengthsOffZeroInTheSignedWilsonSlope4D.transfer_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftingAllSixStapleLengthsOffZeroInTheSignedWilsonSlope4D.one_star' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftingAllSixStapleLengthsOffZeroInTheSignedWilsonSlope4D.stars_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftingAllSixStapleLengthsOffZeroInTheSignedWilsonSlope4D.box_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftingAllSixStapleLengthsOffZeroInTheSignedWilsonSlope4D.box_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftingAllSixStapleLengthsOffZeroInTheSignedWilsonSlope4D.box_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftingAllSixStapleLengthsOffZeroInTheSignedWilsonSlope4D.box_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftingAllSixStapleLengthsOffZeroInTheSignedWilsonSlope4D.box_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftingAllSixStapleLengthsOffZeroInTheSignedWilsonSlope4D.box_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftingAllSixStapleLengthsOffZeroInTheSignedWilsonSlope4D.box_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftingAllSixStapleLengthsOffZeroInTheSignedWilsonSlope4D.signed_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftingAllSixStapleLengthsOffZeroInTheSignedWilsonSlope4D.cancel_source' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftingAllSixStapleLengthsOffZeroInTheSignedWilsonSlope4D.signed_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftingAllSixStapleLengthsOffZeroInTheSignedWilsonSlope4D.strength_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftingAllSixStapleLengthsOffZeroInTheSignedWilsonSlope4D.uniform_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShiftingAllSixStapleLengthsOffZeroInTheSignedWilsonSlope4D.tangent_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,7 @@
+'Aperanton.StatementOfTheTargetFromOneTorusSequencePerGroupWithItsGreatestGap4D.statement_of_one_torus_sequence_per_group' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StatementOfTheTargetFromOneTorusSequencePerGroupWithItsGreatestGap4D.least_positive_energy_of_statement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

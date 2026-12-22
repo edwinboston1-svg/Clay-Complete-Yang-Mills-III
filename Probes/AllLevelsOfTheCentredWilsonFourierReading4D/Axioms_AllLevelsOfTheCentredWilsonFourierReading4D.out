@@ -1,0 +1,11 @@
+'Aperanton.AllLevelsOfTheCentredWilsonFourierReading4D.level_side_eq' depends on axioms: [propext]
+'Aperanton.AllLevelsOfTheCentredWilsonFourierReading4D.level_side_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AllLevelsOfTheCentredWilsonFourierReading4D.all_adjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AllLevelsOfTheCentredWilsonFourierReading4D.all_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

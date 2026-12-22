@@ -1,0 +1,35 @@
+'Aperanton.PropagationOfTheWilsonShellEnergyFromEveryPowerScale4D.two_cubes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagationOfTheWilsonShellEnergyFromEveryPowerScale4D.tick_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagationOfTheWilsonShellEnergyFromEveryPowerScale4D.height_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagationOfTheWilsonShellEnergyFromEveryPowerScale4D.initial_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagationOfTheWilsonShellEnergyFromEveryPowerScale4D.ratio_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagationOfTheWilsonShellEnergyFromEveryPowerScale4D.available' depends on axioms: [propext, Quot.sound]
+'Aperanton.PropagationOfTheWilsonShellEnergyFromEveryPowerScale4D.first_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagationOfTheWilsonShellEnergyFromEveryPowerScale4D.first_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagationOfTheWilsonShellEnergyFromEveryPowerScale4D.last_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagationOfTheWilsonShellEnergyFromEveryPowerScale4D.energy_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagationOfTheWilsonShellEnergyFromEveryPowerScale4D.energy_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PropagationOfTheWilsonShellEnergyFromEveryPowerScale4D.exponential_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

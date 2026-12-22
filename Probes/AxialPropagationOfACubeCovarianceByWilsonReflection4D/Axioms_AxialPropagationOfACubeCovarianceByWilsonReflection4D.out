@@ -1,0 +1,41 @@
+'Aperanton.AxialPropagationOfACubeCovarianceByWilsonReflection4D.translation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AxialPropagationOfACubeCovarianceByWilsonReflection4D.displacement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AxialPropagationOfACubeCovarianceByWilsonReflection4D.reflected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AxialPropagationOfACubeCovarianceByWilsonReflection4D.diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AxialPropagationOfACubeCovarianceByWilsonReflection4D.tick_zero' depends on axioms: [propext, Quot.sound]
+'Aperanton.AxialPropagationOfACubeCovarianceByWilsonReflection4D.on_axis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AxialPropagationOfACubeCovarianceByWilsonReflection4D.height_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AxialPropagationOfACubeCovarianceByWilsonReflection4D.reflection_cs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AxialPropagationOfACubeCovarianceByWilsonReflection4D.mid_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AxialPropagationOfACubeCovarianceByWilsonReflection4D.axial_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AxialPropagationOfACubeCovarianceByWilsonReflection4D.axis_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AxialPropagationOfACubeCovarianceByWilsonReflection4D.from_displacement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AxialPropagationOfACubeCovarianceByWilsonReflection4D.axial_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AxialPropagationOfACubeCovarianceByWilsonReflection4D.propagate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

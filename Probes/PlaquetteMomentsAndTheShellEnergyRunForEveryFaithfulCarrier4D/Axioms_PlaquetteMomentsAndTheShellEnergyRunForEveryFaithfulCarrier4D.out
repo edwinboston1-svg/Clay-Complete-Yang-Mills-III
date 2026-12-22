@@ -1,0 +1,49 @@
+'Aperanton.PlaquetteMomentsAndTheShellEnergyRunForEveryFaithfulCarrier4D.carrier_plaquette_mgf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteMomentsAndTheShellEnergyRunForEveryFaithfulCarrier4D.carrier_plaquette_deficit_mean_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteMomentsAndTheShellEnergyRunForEveryFaithfulCarrier4D.carrier_plaquette_moment_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteMomentsAndTheShellEnergyRunForEveryFaithfulCarrier4D.carrier_cube_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteMomentsAndTheShellEnergyRunForEveryFaithfulCarrier4D.carrier_initial_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteMomentsAndTheShellEnergyRunForEveryFaithfulCarrier4D.carrier_target_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteMomentsAndTheShellEnergyRunForEveryFaithfulCarrier4D.carrier_uniform_start' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteMomentsAndTheShellEnergyRunForEveryFaithfulCarrier4D.carrier_schedule_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteMomentsAndTheShellEnergyRunForEveryFaithfulCarrier4D.carrier_schedule_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteMomentsAndTheShellEnergyRunForEveryFaithfulCarrier4D.carrier_cube_bounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteMomentsAndTheShellEnergyRunForEveryFaithfulCarrier4D.carrier_cube_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteMomentsAndTheShellEnergyRunForEveryFaithfulCarrier4D.carrier_target_open' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteMomentsAndTheShellEnergyRunForEveryFaithfulCarrier4D.carrier_cumulative_criterion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteMomentsAndTheShellEnergyRunForEveryFaithfulCarrier4D.carrier_run_estimate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteMomentsAndTheShellEnergyRunForEveryFaithfulCarrier4D.carrier_marked_estimate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteMomentsAndTheShellEnergyRunForEveryFaithfulCarrier4D.carrier_excision_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

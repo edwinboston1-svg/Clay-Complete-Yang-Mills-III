@@ -1,0 +1,16 @@
+'Aperanton.MicroscopicSourceOfTheSecondWilsonStiffness4D.effective_curvature' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MicroscopicSourceOfTheSecondWilsonStiffness4D.hessian_derivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MicroscopicSourceOfTheSecondWilsonStiffness4D.coeff_derivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MicroscopicSourceOfTheSecondWilsonStiffness4D.coeff_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MicroscopicSourceOfTheSecondWilsonStiffness4D.wilson_coupling_derivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

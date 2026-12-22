@@ -1,0 +1,7 @@
+import Aperanton.OneWeightForTheCentredWilsonTowerAtAllDepths4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.OneWeightForTheCentredWilsonTowerAtAllDepths4D.tower_weight_positive
+#print axioms Aperanton.OneWeightForTheCentredWilsonTowerAtAllDepths4D.paired_level_bounds
+#print axioms Aperanton.OneWeightForTheCentredWilsonTowerAtAllDepths4D.tower_contraction

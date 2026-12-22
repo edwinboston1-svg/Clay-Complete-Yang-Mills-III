@@ -1,0 +1,11 @@
+import Aperanton.AnnulusCubeSourceThroughTwoWilsonBlocks4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.AnnulusCubeSourceThroughTwoWilsonBlocks4D.freeze_cont
+#print axioms Aperanton.AnnulusCubeSourceThroughTwoWilsonBlocks4D.freeze_integral
+#print axioms Aperanton.AnnulusCubeSourceThroughTwoWilsonBlocks4D.ball_response
+#print axioms Aperanton.AnnulusCubeSourceThroughTwoWilsonBlocks4D.ball_from_readout
+#print axioms Aperanton.AnnulusCubeSourceThroughTwoWilsonBlocks4D.annulus_response
+#print axioms Aperanton.AnnulusCubeSourceThroughTwoWilsonBlocks4D.cube_readout_slope
+#print axioms Aperanton.AnnulusCubeSourceThroughTwoWilsonBlocks4D.annulus_mgf

@@ -1,0 +1,22 @@
+'Aperanton.TheAxialFrameOnATransportedWilsonSlice4D.lastSite_coord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAxialFrameOnATransportedWilsonSlice4D.lastSite_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAxialFrameOnATransportedWilsonSlice4D.route_area' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAxialFrameOnATransportedWilsonSlice4D.axis_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAxialFrameOnATransportedWilsonSlice4D.fourth_plus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAxialFrameOnATransportedWilsonSlice4D.carried_fourth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheAxialFrameOnATransportedWilsonSlice4D.axial_slice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

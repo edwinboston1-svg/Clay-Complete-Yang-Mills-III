@@ -1,0 +1,157 @@
+'Aperanton.FreeAndPeriodicCylinderBoundsForTheRetainedWilsonTrace4D.evolve_iterate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeAndPeriodicCylinderBoundsForTheRetainedWilsonTrace4D.slab_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeAndPeriodicCylinderBoundsForTheRetainedWilsonTrace4D.energy_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeAndPeriodicCylinderBoundsForTheRetainedWilsonTrace4D.row_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeAndPeriodicCylinderBoundsForTheRetainedWilsonTrace4D.energy_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeAndPeriodicCylinderBoundsForTheRetainedWilsonTrace4D.circle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeAndPeriodicCylinderBoundsForTheRetainedWilsonTrace4D.circle_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeAndPeriodicCylinderBoundsForTheRetainedWilsonTrace4D.openEnergy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeAndPeriodicCylinderBoundsForTheRetainedWilsonTrace4D.openEnergy_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeAndPeriodicCylinderBoundsForTheRetainedWilsonTrace4D.freeScore_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeAndPeriodicCylinderBoundsForTheRetainedWilsonTrace4D.freeScore_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeAndPeriodicCylinderBoundsForTheRetainedWilsonTrace4D.cylinder_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeAndPeriodicCylinderBoundsForTheRetainedWilsonTrace4D.cylinder_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeAndPeriodicCylinderBoundsForTheRetainedWilsonTrace4D.closed_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeAndPeriodicCylinderBoundsForTheRetainedWilsonTrace4D.open_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeAndPeriodicCylinderBoundsForTheRetainedWilsonTrace4D.trace_antitone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeAndPeriodicCylinderBoundsForTheRetainedWilsonTrace4D.log_trace_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeAndPeriodicCylinderBoundsForTheRetainedWilsonTrace4D.trace_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeAndPeriodicCylinderBoundsForTheRetainedWilsonTrace4D.log_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeAndPeriodicCylinderBoundsForTheRetainedWilsonTrace4D.cylinder_taylor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeAndPeriodicCylinderBoundsForTheRetainedWilsonTrace4D.periodCost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeAndPeriodicCylinderBoundsForTheRetainedWilsonTrace4D.pressure_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeAndPeriodicCylinderBoundsForTheRetainedWilsonTrace4D.log_score_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeAndPeriodicCylinderBoundsForTheRetainedWilsonTrace4D.total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeAndPeriodicCylinderBoundsForTheRetainedWilsonTrace4D.retained_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeAndPeriodicCylinderBoundsForTheRetainedWilsonTrace4D.periodCost_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeAndPeriodicCylinderBoundsForTheRetainedWilsonTrace4D.depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeAndPeriodicCylinderBoundsForTheRetainedWilsonTrace4D.depth_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeAndPeriodicCylinderBoundsForTheRetainedWilsonTrace4D.sheet_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeAndPeriodicCylinderBoundsForTheRetainedWilsonTrace4D.tolerance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeAndPeriodicCylinderBoundsForTheRetainedWilsonTrace4D.tolerance_summable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeAndPeriodicCylinderBoundsForTheRetainedWilsonTrace4D.compare_retained' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeAndPeriodicCylinderBoundsForTheRetainedWilsonTrace4D.calibrated_free_score' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeAndPeriodicCylinderBoundsForTheRetainedWilsonTrace4D.vacuumShare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeAndPeriodicCylinderBoundsForTheRetainedWilsonTrace4D.trial_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeAndPeriodicCylinderBoundsForTheRetainedWilsonTrace4D.trial_le_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeAndPeriodicCylinderBoundsForTheRetainedWilsonTrace4D.free_bounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeAndPeriodicCylinderBoundsForTheRetainedWilsonTrace4D.free_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeAndPeriodicCylinderBoundsForTheRetainedWilsonTrace4D.free_le_share' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeAndPeriodicCylinderBoundsForTheRetainedWilsonTrace4D.share_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeAndPeriodicCylinderBoundsForTheRetainedWilsonTrace4D.trial_le_share' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeAndPeriodicCylinderBoundsForTheRetainedWilsonTrace4D.share_le_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeAndPeriodicCylinderBoundsForTheRetainedWilsonTrace4D.share_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeAndPeriodicCylinderBoundsForTheRetainedWilsonTrace4D.circle_power_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeAndPeriodicCylinderBoundsForTheRetainedWilsonTrace4D.log_trace_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeAndPeriodicCylinderBoundsForTheRetainedWilsonTrace4D.share_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeAndPeriodicCylinderBoundsForTheRetainedWilsonTrace4D.share_is_lub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeAndPeriodicCylinderBoundsForTheRetainedWilsonTrace4D.fixed_side_share_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeAndPeriodicCylinderBoundsForTheRetainedWilsonTrace4D.fixed_side_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeAndPeriodicCylinderBoundsForTheRetainedWilsonTrace4D.share_retained' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeAndPeriodicCylinderBoundsForTheRetainedWilsonTrace4D.share_threshold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeAndPeriodicCylinderBoundsForTheRetainedWilsonTrace4D.low_iff_share' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

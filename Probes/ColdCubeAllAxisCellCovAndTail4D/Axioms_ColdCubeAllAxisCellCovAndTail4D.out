@@ -1,0 +1,37 @@
+'Aperanton.ColdCubeAllAxisCellCovAndTail4D.cubeCubeCov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ColdCubeAllAxisCellCovAndTail4D.cubeCubeCov_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ColdCubeAllAxisCellCovAndTail4D.cubeCubeCov_shift0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdCubeAllAxisCellCovAndTail4D.cubeCubeCov_ofPerm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdCubeAllAxisCellCovAndTail4D.cold_cube_cube_cov_sq_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdCubeAllAxisCellCovAndTail4D.cube_cube_time_up_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdCubeAllAxisCellCovAndTail4D.cube_cube_axis_up_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdCubeAllAxisCellCovAndTail4D.cube_cube_axis_down_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdCubeAllAxisCellCovAndTail4D.circ_eq_torusCoordDist' depends on axioms: [propext, Quot.sound]
+'Aperanton.ColdCubeAllAxisCellCovAndTail4D.cold_cube_cube_torusInfDist_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdCubeAllAxisCellCovAndTail4D.cold_cube_far_susceptibility_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdCubeAllAxisCellCovAndTail4D.exists_cold_cube_far_susceptibility_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdCubeAllAxisCellCovAndTail4D.faithfulRescaledCubeField_twoPoint_eq_mul_cubeCubeCov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdCubeAllAxisCellCovAndTail4D.unconditional_dyadic_allAxis_cubeCubeCov_decay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

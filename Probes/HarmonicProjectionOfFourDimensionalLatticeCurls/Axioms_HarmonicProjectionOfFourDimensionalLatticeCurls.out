@@ -1,0 +1,118 @@
+'Aperanton.HarmonicProjectionOfFourDimensionalLatticeCurls.basis_dot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HarmonicProjectionOfFourDimensionalLatticeCurls.dot_basis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HarmonicProjectionOfFourDimensionalLatticeCurls.basis_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HarmonicProjectionOfFourDimensionalLatticeCurls.basis_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HarmonicProjectionOfFourDimensionalLatticeCurls.basis_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HarmonicProjectionOfFourDimensionalLatticeCurls.val_forward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HarmonicProjectionOfFourDimensionalLatticeCurls.val_plane' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HarmonicProjectionOfFourDimensionalLatticeCurls.blade_skew' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HarmonicProjectionOfFourDimensionalLatticeCurls.val_skew' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HarmonicProjectionOfFourDimensionalLatticeCurls.blade_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HarmonicProjectionOfFourDimensionalLatticeCurls.val_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HarmonicProjectionOfFourDimensionalLatticeCurls.column_dot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HarmonicProjectionOfFourDimensionalLatticeCurls.blade_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HarmonicProjectionOfFourDimensionalLatticeCurls.impulse_back' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HarmonicProjectionOfFourDimensionalLatticeCurls.column_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HarmonicProjectionOfFourDimensionalLatticeCurls.val_column' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HarmonicProjectionOfFourDimensionalLatticeCurls.orthogonal_span' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HarmonicProjectionOfFourDimensionalLatticeCurls.cell_dot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HarmonicProjectionOfFourDimensionalLatticeCurls.closed_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HarmonicProjectionOfFourDimensionalLatticeCurls.column_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HarmonicProjectionOfFourDimensionalLatticeCurls.column_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HarmonicProjectionOfFourDimensionalLatticeCurls.inside_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HarmonicProjectionOfFourDimensionalLatticeCurls.inside_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HarmonicProjectionOfFourDimensionalLatticeCurls.inside_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HarmonicProjectionOfFourDimensionalLatticeCurls.interior_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HarmonicProjectionOfFourDimensionalLatticeCurls.global_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HarmonicProjectionOfFourDimensionalLatticeCurls.global_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HarmonicProjectionOfFourDimensionalLatticeCurls.global_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HarmonicProjectionOfFourDimensionalLatticeCurls.global_div' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HarmonicProjectionOfFourDimensionalLatticeCurls.box_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HarmonicProjectionOfFourDimensionalLatticeCurls.box_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HarmonicProjectionOfFourDimensionalLatticeCurls.box_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HarmonicProjectionOfFourDimensionalLatticeCurls.residual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HarmonicProjectionOfFourDimensionalLatticeCurls.harmonic_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HarmonicProjectionOfFourDimensionalLatticeCurls.harmonic_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HarmonicProjectionOfFourDimensionalLatticeCurls.harmonic_norm_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HarmonicProjectionOfFourDimensionalLatticeCurls.harmonic_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HarmonicProjectionOfFourDimensionalLatticeCurls.harmonic_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HarmonicProjectionOfFourDimensionalLatticeCurls.harmonic_lap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

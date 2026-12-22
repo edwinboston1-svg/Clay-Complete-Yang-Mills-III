@@ -1,0 +1,10 @@
+'Aperanton.ThreeResponsesOfOneWilsonCubeSource4D.full_cube_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeResponsesOfOneWilsonCubeSource4D.signed_cube_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeResponsesOfOneWilsonCubeSource4D.three_responses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

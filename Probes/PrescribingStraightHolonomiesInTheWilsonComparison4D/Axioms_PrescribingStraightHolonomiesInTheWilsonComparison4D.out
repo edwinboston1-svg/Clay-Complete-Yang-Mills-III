@@ -1,0 +1,111 @@
+'Aperanton.PrescribingStraightHolonomiesInTheWilsonComparison4D.first' depends on axioms: [propext, Quot.sound]
+'Aperanton.PrescribingStraightHolonomiesInTheWilsonComparison4D.first_inj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PrescribingStraightHolonomiesInTheWilsonComparison4D.insertAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PrescribingStraightHolonomiesInTheWilsonComparison4D.insertAt_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PrescribingStraightHolonomiesInTheWilsonComparison4D.insertAt_first' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PrescribingStraightHolonomiesInTheWilsonComparison4D.insertAt_rest' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PrescribingStraightHolonomiesInTheWilsonComparison4D.read_insertAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PrescribingStraightHolonomiesInTheWilsonComparison4D.insertAt_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PrescribingStraightHolonomiesInTheWilsonComparison4D.insertAt_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PrescribingStraightHolonomiesInTheWilsonComparison4D.prescribe' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PrescribingStraightHolonomiesInTheWilsonComparison4D.prescribe_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PrescribingStraightHolonomiesInTheWilsonComparison4D.prescribed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PrescribingStraightHolonomiesInTheWilsonComparison4D.prescribe_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PrescribingStraightHolonomiesInTheWilsonComparison4D.prescribe_forgets_first' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PrescribingStraightHolonomiesInTheWilsonComparison4D.prescribe_twice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PrescribingStraightHolonomiesInTheWilsonComparison4D.AgreeOff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PrescribingStraightHolonomiesInTheWilsonComparison4D.External' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PrescribingStraightHolonomiesInTheWilsonComparison4D.external_update' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PrescribingStraightHolonomiesInTheWilsonComparison4D.external_insertAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PrescribingStraightHolonomiesInTheWilsonComparison4D.fibre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PrescribingStraightHolonomiesInTheWilsonComparison4D.fibre_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PrescribingStraightHolonomiesInTheWilsonComparison4D.fibre_disintegration' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PrescribingStraightHolonomiesInTheWilsonComparison4D.fibre_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PrescribingStraightHolonomiesInTheWilsonComparison4D.pinnedZ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PrescribingStraightHolonomiesInTheWilsonComparison4D.pinnedZ_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PrescribingStraightHolonomiesInTheWilsonComparison4D.pinnedZ_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PrescribingStraightHolonomiesInTheWilsonComparison4D.Origins' depends on axioms: [propext, Quot.sound]
+'Aperanton.PrescribingStraightHolonomiesInTheWilsonComparison4D.winding' depends on axioms: [propext, Quot.sound]
+'Aperanton.PrescribingStraightHolonomiesInTheWilsonComparison4D.all_windings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PrescribingStraightHolonomiesInTheWilsonComparison4D.all_windings_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PrescribingStraightHolonomiesInTheWilsonComparison4D.Starts' does not depend on any axioms
+'Aperanton.PrescribingStraightHolonomiesInTheWilsonComparison4D.tiled' depends on axioms: [propext, Quot.sound]
+'Aperanton.PrescribingStraightHolonomiesInTheWilsonComparison4D.tiled_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PrescribingStraightHolonomiesInTheWilsonComparison4D.comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PrescribingStraightHolonomiesInTheWilsonComparison4D.price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PrescribingStraightHolonomiesInTheWilsonComparison4D.price_summable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PrescribingStraightHolonomiesInTheWilsonComparison4D.signed_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PrescribingStraightHolonomiesInTheWilsonComparison4D.signed_tiles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PrescribingStraightHolonomiesInTheWilsonComparison4D.zero_winding_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PrescribingStraightHolonomiesInTheWilsonComparison4D.low_of_fibre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

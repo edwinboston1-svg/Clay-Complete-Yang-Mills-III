@@ -1,0 +1,19 @@
+'Aperanton.EveryRetainedConfigurationHasPositiveWilsonBallMass4D.sparse_open' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryRetainedConfigurationHasPositiveWilsonBallMass4D.fibre_mass_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryRetainedConfigurationHasPositiveWilsonBallMass4D.sparse_fibre_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryRetainedConfigurationHasPositiveWilsonBallMass4D.projection_sub_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryRetainedConfigurationHasPositiveWilsonBallMass4D.retained_projections' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EveryRetainedConfigurationHasPositiveWilsonBallMass4D.retained_signals' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

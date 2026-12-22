@@ -1,0 +1,106 @@
+'Aperanton.TheFullWilsonTransportResponseAtLogarithmicCostInTheHeatTime4D.unit_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonTransportResponseAtLogarithmicCostInTheHeatTime4D.magnetic_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonTransportResponseAtLogarithmicCostInTheHeatTime4D.charged_sites' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonTransportResponseAtLogarithmicCostInTheHeatTime4D.shortfall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonTransportResponseAtLogarithmicCostInTheHeatTime4D.price_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonTransportResponseAtLogarithmicCostInTheHeatTime4D.excess_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonTransportResponseAtLogarithmicCostInTheHeatTime4D.path_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonTransportResponseAtLogarithmicCostInTheHeatTime4D.path_excess' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonTransportResponseAtLogarithmicCostInTheHeatTime4D.field_path_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonTransportResponseAtLogarithmicCostInTheHeatTime4D.harmonic_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonTransportResponseAtLogarithmicCostInTheHeatTime4D.harmonic_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonTransportResponseAtLogarithmicCostInTheHeatTime4D.harmonic_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonTransportResponseAtLogarithmicCostInTheHeatTime4D.weighted_dissipation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonTransportResponseAtLogarithmicCostInTheHeatTime4D.gradient_path_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonTransportResponseAtLogarithmicCostInTheHeatTime4D.total_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonTransportResponseAtLogarithmicCostInTheHeatTime4D.total_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonTransportResponseAtLogarithmicCostInTheHeatTime4D.total_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonTransportResponseAtLogarithmicCostInTheHeatTime4D.total_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonTransportResponseAtLogarithmicCostInTheHeatTime4D.plane_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonTransportResponseAtLogarithmicCostInTheHeatTime4D.plane_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonTransportResponseAtLogarithmicCostInTheHeatTime4D.exceptional_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonTransportResponseAtLogarithmicCostInTheHeatTime4D.price_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonTransportResponseAtLogarithmicCostInTheHeatTime4D.factor_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonTransportResponseAtLogarithmicCostInTheHeatTime4D.cost_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonTransportResponseAtLogarithmicCostInTheHeatTime4D.cost_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonTransportResponseAtLogarithmicCostInTheHeatTime4D.cost_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonTransportResponseAtLogarithmicCostInTheHeatTime4D.split_correction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonTransportResponseAtLogarithmicCostInTheHeatTime4D.initial_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonTransportResponseAtLogarithmicCostInTheHeatTime4D.transport_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonTransportResponseAtLogarithmicCostInTheHeatTime4D.transport_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonTransportResponseAtLogarithmicCostInTheHeatTime4D.correction_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonTransportResponseAtLogarithmicCostInTheHeatTime4D.covering_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonTransportResponseAtLogarithmicCostInTheHeatTime4D.covering_periods' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonTransportResponseAtLogarithmicCostInTheHeatTime4D.covering_time' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullWilsonTransportResponseAtLogarithmicCostInTheHeatTime4D.at_adjoint_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

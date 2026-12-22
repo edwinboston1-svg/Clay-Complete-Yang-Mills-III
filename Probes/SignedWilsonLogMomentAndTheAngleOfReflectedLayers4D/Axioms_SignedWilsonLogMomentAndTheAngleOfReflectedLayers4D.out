@@ -1,0 +1,74 @@
+'Aperanton.SignedWilsonLogMomentAndTheAngleOfReflectedLayers4D.wilsonAngle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedWilsonLogMomentAndTheAngleOfReflectedLayers4D.sin_wilsonAngle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedWilsonLogMomentAndTheAngleOfReflectedLayers4D.angle_sub_le_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedWilsonLogMomentAndTheAngleOfReflectedLayers4D.reflectedLayerCov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedWilsonLogMomentAndTheAngleOfReflectedLayers4D.reflectedLayerCov_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedWilsonLogMomentAndTheAngleOfReflectedLayers4D.reflectedLayerCov_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedWilsonLogMomentAndTheAngleOfReflectedLayers4D.reflectedLength' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedWilsonLogMomentAndTheAngleOfReflectedLayers4D.wilsonAngle_sub_le_of_splits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedWilsonLogMomentAndTheAngleOfReflectedLayers4D.wilsonAngle_sub_le_reflectedLength' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedWilsonLogMomentAndTheAngleOfReflectedLayers4D.signed_le_of_angle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedWilsonLogMomentAndTheAngleOfReflectedLayers4D.signed_gain_of_reflectedLength' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedWilsonLogMomentAndTheAngleOfReflectedLayers4D.all_lengths_large_of_excess' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedWilsonLogMomentAndTheAngleOfReflectedLayers4D.simultaneous_response_of_excess' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedWilsonLogMomentAndTheAngleOfReflectedLayers4D.LayerIndex' does not depend on any axioms
+'Aperanton.SignedWilsonLogMomentAndTheAngleOfReflectedLayers4D.layerMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedWilsonLogMomentAndTheAngleOfReflectedLayers4D.layerPair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedWilsonLogMomentAndTheAngleOfReflectedLayers4D.normalizedDiagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedWilsonLogMomentAndTheAngleOfReflectedLayers4D.layerIndex_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedWilsonLogMomentAndTheAngleOfReflectedLayers4D.reflectedLayerCov_le_diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedWilsonLogMomentAndTheAngleOfReflectedLayers4D.single_insertion_of_excess' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedWilsonLogMomentAndTheAngleOfReflectedLayers4D.su2_window_of_strict_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedWilsonLogMomentAndTheAngleOfReflectedLayers4D.su2_window_1870267' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedWilsonLogMomentAndTheAngleOfReflectedLayers4D.su2_signed_gain_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedWilsonLogMomentAndTheAngleOfReflectedLayers4D.su2_exact_orbit_response' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedWilsonLogMomentAndTheAngleOfReflectedLayers4D.su2_orbit_of_one_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

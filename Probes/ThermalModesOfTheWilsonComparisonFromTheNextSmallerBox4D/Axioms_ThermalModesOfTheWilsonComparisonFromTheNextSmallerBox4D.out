@@ -1,0 +1,132 @@
+'Aperanton.ThermalModesOfTheWilsonComparisonFromTheNextSmallerBox4D.transverse_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalModesOfTheWilsonComparisonFromTheNextSmallerBox4D.three_directions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalModesOfTheWilsonComparisonFromTheNextSmallerBox4D.time_antitone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalModesOfTheWilsonComparisonFromTheNextSmallerBox4D.half_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalModesOfTheWilsonComparisonFromTheNextSmallerBox4D.mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalModesOfTheWilsonComparisonFromTheNextSmallerBox4D.amplitude' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalModesOfTheWilsonComparisonFromTheNextSmallerBox4D.unit_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalModesOfTheWilsonComparisonFromTheNextSmallerBox4D.amplitude_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalModesOfTheWilsonComparisonFromTheNextSmallerBox4D.cut_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalModesOfTheWilsonComparisonFromTheNextSmallerBox4D.cut_entropy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalModesOfTheWilsonComparisonFromTheNextSmallerBox4D.limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalModesOfTheWilsonComparisonFromTheNextSmallerBox4D.selected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalModesOfTheWilsonComparisonFromTheNextSmallerBox4D.budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalModesOfTheWilsonComparisonFromTheNextSmallerBox4D.discarded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalModesOfTheWilsonComparisonFromTheNextSmallerBox4D.count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalModesOfTheWilsonComparisonFromTheNextSmallerBox4D.weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalModesOfTheWilsonComparisonFromTheNextSmallerBox4D.hot_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalModesOfTheWilsonComparisonFromTheNextSmallerBox4D.space' does not depend on any axioms
+'Aperanton.ThermalModesOfTheWilsonComparisonFromTheNextSmallerBox4D.label' does not depend on any axioms
+'Aperanton.ThermalModesOfTheWilsonComparisonFromTheNextSmallerBox4D.ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalModesOfTheWilsonComparisonFromTheNextSmallerBox4D.wave' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalModesOfTheWilsonComparisonFromTheNextSmallerBox4D.bandModes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalModesOfTheWilsonComparisonFromTheNextSmallerBox4D.thermal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalModesOfTheWilsonComparisonFromTheNextSmallerBox4D.ratio_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalModesOfTheWilsonComparisonFromTheNextSmallerBox4D.wave_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalModesOfTheWilsonComparisonFromTheNextSmallerBox4D.in_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalModesOfTheWilsonComparisonFromTheNextSmallerBox4D.top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalModesOfTheWilsonComparisonFromTheNextSmallerBox4D.wave_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalModesOfTheWilsonComparisonFromTheNextSmallerBox4D.total_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalModesOfTheWilsonComparisonFromTheNextSmallerBox4D.total_amplitude' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalModesOfTheWilsonComparisonFromTheNextSmallerBox4D.thermal_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalModesOfTheWilsonComparisonFromTheNextSmallerBox4D.half_renyi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalModesOfTheWilsonComparisonFromTheNextSmallerBox4D.cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalModesOfTheWilsonComparisonFromTheNextSmallerBox4D.entropy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalModesOfTheWilsonComparisonFromTheNextSmallerBox4D.cluster' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalModesOfTheWilsonComparisonFromTheNextSmallerBox4D.cluster_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalModesOfTheWilsonComparisonFromTheNextSmallerBox4D.cluster_mode' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalModesOfTheWilsonComparisonFromTheNextSmallerBox4D.cluster_hot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalModesOfTheWilsonComparisonFromTheNextSmallerBox4D.cold_of_cluster' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalModesOfTheWilsonComparisonFromTheNextSmallerBox4D.scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalModesOfTheWilsonComparisonFromTheNextSmallerBox4D.motion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalModesOfTheWilsonComparisonFromTheNextSmallerBox4D.local_variation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalModesOfTheWilsonComparisonFromTheNextSmallerBox4D.witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalModesOfTheWilsonComparisonFromTheNextSmallerBox4D.physical_cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThermalModesOfTheWilsonComparisonFromTheNextSmallerBox4D.low_of_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

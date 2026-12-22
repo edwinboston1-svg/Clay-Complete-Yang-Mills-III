@@ -1,0 +1,79 @@
+'Aperanton.DyadicAveragesPreservingClosedAndCoclosedLatticeForms4D.bits_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicAveragesPreservingClosedAndCoclosedLatticeForms4D.pick_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicAveragesPreservingClosedAndCoclosedLatticeForms4D.pick_absent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicAveragesPreservingClosedAndCoclosedLatticeForms4D.pick_insert' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicAveragesPreservingClosedAndCoclosedLatticeForms4D.flip_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicAveragesPreservingClosedAndCoclosedLatticeForms4D.plus_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicAveragesPreservingClosedAndCoclosedLatticeForms4D.minus_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicAveragesPreservingClosedAndCoclosedLatticeForms4D.val_diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicAveragesPreservingClosedAndCoclosedLatticeForms4D.primal_skew' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicAveragesPreservingClosedAndCoclosedLatticeForms4D.primal_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicAveragesPreservingClosedAndCoclosedLatticeForms4D.primal_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicAveragesPreservingClosedAndCoclosedLatticeForms4D.base_inj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicAveragesPreservingClosedAndCoclosedLatticeForms4D.fine_inj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicAveragesPreservingClosedAndCoclosedLatticeForms4D.primal_formula' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicAveragesPreservingClosedAndCoclosedLatticeForms4D.primal_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicAveragesPreservingClosedAndCoclosedLatticeForms4D.primal_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicAveragesPreservingClosedAndCoclosedLatticeForms4D.primal_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicAveragesPreservingClosedAndCoclosedLatticeForms4D.restrict_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicAveragesPreservingClosedAndCoclosedLatticeForms4D.restrict_val' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicAveragesPreservingClosedAndCoclosedLatticeForms4D.restrict_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicAveragesPreservingClosedAndCoclosedLatticeForms4D.dual_skew' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicAveragesPreservingClosedAndCoclosedLatticeForms4D.dual_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicAveragesPreservingClosedAndCoclosedLatticeForms4D.dual_div' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicAveragesPreservingClosedAndCoclosedLatticeForms4D.cropped_val' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicAveragesPreservingClosedAndCoclosedLatticeForms4D.twice_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DyadicAveragesPreservingClosedAndCoclosedLatticeForms4D.cropped_orthogonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

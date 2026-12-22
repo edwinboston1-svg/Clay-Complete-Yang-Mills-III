@@ -1,0 +1,148 @@
+'Aperanton.NormalizedPinLawsUnderGraftingOfIndependentWilsonFields4D.law' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedPinLawsUnderGraftingOfIndependentWilsonFields4D.law_sees' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedPinLawsUnderGraftingOfIndependentWilsonFields4D.law_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedPinLawsUnderGraftingOfIndependentWilsonFields4D.law_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedPinLawsUnderGraftingOfIndependentWilsonFields4D.same_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedPinLawsUnderGraftingOfIndependentWilsonFields4D.separate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedPinLawsUnderGraftingOfIndependentWilsonFields4D.test_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedPinLawsUnderGraftingOfIndependentWilsonFields4D.pins' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedPinLawsUnderGraftingOfIndependentWilsonFields4D.pins_sees' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedPinLawsUnderGraftingOfIndependentWilsonFields4D.pins_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedPinLawsUnderGraftingOfIndependentWilsonFields4D.pins_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedPinLawsUnderGraftingOfIndependentWilsonFields4D.pins_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedPinLawsUnderGraftingOfIndependentWilsonFields4D.cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedPinLawsUnderGraftingOfIndependentWilsonFields4D.cost_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedPinLawsUnderGraftingOfIndependentWilsonFields4D.cost_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedPinLawsUnderGraftingOfIndependentWilsonFields4D.pin_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedPinLawsUnderGraftingOfIndependentWilsonFields4D.pin_reverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedPinLawsUnderGraftingOfIndependentWilsonFields4D.one_patch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedPinLawsUnderGraftingOfIndependentWilsonFields4D.patches_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedPinLawsUnderGraftingOfIndependentWilsonFields4D.patches_insert' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedPinLawsUnderGraftingOfIndependentWilsonFields4D.other_patches' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedPinLawsUnderGraftingOfIndependentWilsonFields4D.agrees' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedPinLawsUnderGraftingOfIndependentWilsonFields4D.nearby' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedPinLawsUnderGraftingOfIndependentWilsonFields4D.graft' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedPinLawsUnderGraftingOfIndependentWilsonFields4D.graft_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedPinLawsUnderGraftingOfIndependentWilsonFields4D.outside_only' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedPinLawsUnderGraftingOfIndependentWilsonFields4D.joint_under_graft' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedPinLawsUnderGraftingOfIndependentWilsonFields4D.normalized_deficit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedPinLawsUnderGraftingOfIndependentWilsonFields4D.distance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedPinLawsUnderGraftingOfIndependentWilsonFields4D.distance_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedPinLawsUnderGraftingOfIndependentWilsonFields4D.distance_trivial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedPinLawsUnderGraftingOfIndependentWilsonFields4D.graft_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedPinLawsUnderGraftingOfIndependentWilsonFields4D.pins_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedPinLawsUnderGraftingOfIndependentWilsonFields4D.distance_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedPinLawsUnderGraftingOfIndependentWilsonFields4D.prior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedPinLawsUnderGraftingOfIndependentWilsonFields4D.prior_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedPinLawsUnderGraftingOfIndependentWilsonFields4D.Z_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedPinLawsUnderGraftingOfIndependentWilsonFields4D.prior_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedPinLawsUnderGraftingOfIndependentWilsonFields4D.prior_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedPinLawsUnderGraftingOfIndependentWilsonFields4D.prior_discard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedPinLawsUnderGraftingOfIndependentWilsonFields4D.mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedPinLawsUnderGraftingOfIndependentWilsonFields4D.mean_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedPinLawsUnderGraftingOfIndependentWilsonFields4D.mean_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedPinLawsUnderGraftingOfIndependentWilsonFields4D.mean_estimate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedPinLawsUnderGraftingOfIndependentWilsonFields4D.average₂' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedPinLawsUnderGraftingOfIndependentWilsonFields4D.double_estimate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedPinLawsUnderGraftingOfIndependentWilsonFields4D.expected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedPinLawsUnderGraftingOfIndependentWilsonFields4D.expected_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormalizedPinLawsUnderGraftingOfIndependentWilsonFields4D.every_interval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

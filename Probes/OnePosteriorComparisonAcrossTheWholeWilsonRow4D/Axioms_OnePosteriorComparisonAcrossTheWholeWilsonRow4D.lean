@@ -1,0 +1,9 @@
+import Aperanton.OnePosteriorComparisonAcrossTheWholeWilsonRow4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.OnePosteriorComparisonAcrossTheWholeWilsonRow4D.steps_cost
+#print axioms Aperanton.OnePosteriorComparisonAcrossTheWholeWilsonRow4D.floor_cost
+#print axioms Aperanton.OnePosteriorComparisonAcrossTheWholeWilsonRow4D.near_lower
+#print axioms Aperanton.OnePosteriorComparisonAcrossTheWholeWilsonRow4D.precision_pos
+#print axioms Aperanton.OnePosteriorComparisonAcrossTheWholeWilsonRow4D.uniform_first_prediction

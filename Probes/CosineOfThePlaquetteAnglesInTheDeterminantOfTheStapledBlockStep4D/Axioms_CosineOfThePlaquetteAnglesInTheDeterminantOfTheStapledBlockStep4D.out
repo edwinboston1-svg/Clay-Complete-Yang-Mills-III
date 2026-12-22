@@ -1,0 +1,11 @@
+'Aperanton.PlaquetteCosines.reweighted_logDet_second_order_of_fintype' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteCosines.plaquetteWeights_logDet_second_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PlaquetteCosines.cos_mul_sub_one_isLittleO' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PlaquetteCosines.plaquetteCosines_logDet_second_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

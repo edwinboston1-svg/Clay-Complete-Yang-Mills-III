@@ -1,0 +1,25 @@
+'Aperanton.ResponsesAtEachSecondFieldOfTheHardRestrictedWilsonLaw4D.cut_endpoint_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResponsesAtEachSecondFieldOfTheHardRestrictedWilsonLaw4D.cut_score_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResponsesAtEachSecondFieldOfTheHardRestrictedWilsonLaw4D.endpoint_derivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResponsesAtEachSecondFieldOfTheHardRestrictedWilsonLaw4D.score_derivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResponsesAtEachSecondFieldOfTheHardRestrictedWilsonLaw4D.score_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResponsesAtEachSecondFieldOfTheHardRestrictedWilsonLaw4D.endpoint_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResponsesAtEachSecondFieldOfTheHardRestrictedWilsonLaw4D.score_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ResponsesAtEachSecondFieldOfTheHardRestrictedWilsonLaw4D.endpoint_reconstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,22 @@
+'Aperanton.FreeWilsonPropagatorsForEveryOddTripleAndEverySpin4D.wave_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeWilsonPropagatorsForEveryOddTripleAndEverySpin4D.wave_inverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeWilsonPropagatorsForEveryOddTripleAndEverySpin4D.vector_inverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeWilsonPropagatorsForEveryOddTripleAndEverySpin4D.ghost_inverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeWilsonPropagatorsForEveryOddTripleAndEverySpin4D.propagator_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeWilsonPropagatorsForEveryOddTripleAndEverySpin4D.vector_propagator_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeWilsonPropagatorsForEveryOddTripleAndEverySpin4D.ghost_propagator_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

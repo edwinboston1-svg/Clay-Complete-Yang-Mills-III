@@ -1,0 +1,125 @@
+'Aperanton.SignedCovarianceOnShortIntervalsAtTheCorrectedWilsonCrossings4D.step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedCovarianceOnShortIntervalsAtTheCorrectedWilsonCrossings4D.due' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedCovarianceOnShortIntervalsAtTheCorrectedWilsonCrossings4D.threshold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedCovarianceOnShortIntervalsAtTheCorrectedWilsonCrossings4D.step_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedCovarianceOnShortIntervalsAtTheCorrectedWilsonCrossings4D.threshold_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedCovarianceOnShortIntervalsAtTheCorrectedWilsonCrossings4D.start' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedCovarianceOnShortIntervalsAtTheCorrectedWilsonCrossings4D.locate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedCovarianceOnShortIntervalsAtTheCorrectedWilsonCrossings4D.short' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedCovarianceOnShortIntervalsAtTheCorrectedWilsonCrossings4D.weightedShift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedCovarianceOnShortIntervalsAtTheCorrectedWilsonCrossings4D.signed_variance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedCovarianceOnShortIntervalsAtTheCorrectedWilsonCrossings4D.derivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedCovarianceOnShortIntervalsAtTheCorrectedWilsonCrossings4D.continuous_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedCovarianceOnShortIntervalsAtTheCorrectedWilsonCrossings4D.integrated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedCovarianceOnShortIntervalsAtTheCorrectedWilsonCrossings4D.charge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedCovarianceOnShortIntervalsAtTheCorrectedWilsonCrossings4D.saving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedCovarianceOnShortIntervalsAtTheCorrectedWilsonCrossings4D.charge_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedCovarianceOnShortIntervalsAtTheCorrectedWilsonCrossings4D.reach' does not depend on any axioms
+'Aperanton.SignedCovarianceOnShortIntervalsAtTheCorrectedWilsonCrossings4D.remote_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedCovarianceOnShortIntervalsAtTheCorrectedWilsonCrossings4D.remote_variance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedCovarianceOnShortIntervalsAtTheCorrectedWilsonCrossings4D.before_start' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedCovarianceOnShortIntervalsAtTheCorrectedWilsonCrossings4D.remote_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedCovarianceOnShortIntervalsAtTheCorrectedWilsonCrossings4D.left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedCovarianceOnShortIntervalsAtTheCorrectedWilsonCrossings4D.support_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedCovarianceOnShortIntervalsAtTheCorrectedWilsonCrossings4D.penetration' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedCovarianceOnShortIntervalsAtTheCorrectedWilsonCrossings4D.aggregate_penetration' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedCovarianceOnShortIntervalsAtTheCorrectedWilsonCrossings4D.positivePart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedCovarianceOnShortIntervalsAtTheCorrectedWilsonCrossings4D.negativePart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedCovarianceOnShortIntervalsAtTheCorrectedWilsonCrossings4D.net' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedCovarianceOnShortIntervalsAtTheCorrectedWilsonCrossings4D.exact_net' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedCovarianceOnShortIntervalsAtTheCorrectedWilsonCrossings4D.comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedCovarianceOnShortIntervalsAtTheCorrectedWilsonCrossings4D.corrected_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedCovarianceOnShortIntervalsAtTheCorrectedWilsonCrossings4D.wall1_of_integrated_covariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedCovarianceOnShortIntervalsAtTheCorrectedWilsonCrossings4D.through' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedCovarianceOnShortIntervalsAtTheCorrectedWilsonCrossings4D.decay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedCovarianceOnShortIntervalsAtTheCorrectedWilsonCrossings4D.decay_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedCovarianceOnShortIntervalsAtTheCorrectedWilsonCrossings4D.cold_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedCovarianceOnShortIntervalsAtTheCorrectedWilsonCrossings4D.through_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedCovarianceOnShortIntervalsAtTheCorrectedWilsonCrossings4D.uniform_through_first' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedCovarianceOnShortIntervalsAtTheCorrectedWilsonCrossings4D.beyond' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedCovarianceOnShortIntervalsAtTheCorrectedWilsonCrossings4D.remove_first' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedCovarianceOnShortIntervalsAtTheCorrectedWilsonCrossings4D.beyond_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SignedCovarianceOnShortIntervalsAtTheCorrectedWilsonCrossings4D.actual_crossings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

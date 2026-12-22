@@ -1,0 +1,55 @@
+'Aperanton.TheFullPeriodicWilsonRatioWithAPolynomialChangeOfInteraction4D.total_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullPeriodicWilsonRatioWithAPolynomialChangeOfInteraction4D.tangent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullPeriodicWilsonRatioWithAPolynomialChangeOfInteraction4D.signed_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullPeriodicWilsonRatioWithAPolynomialChangeOfInteraction4D.charges_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullPeriodicWilsonRatioWithAPolynomialChangeOfInteraction4D.true_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullPeriodicWilsonRatioWithAPolynomialChangeOfInteraction4D.changed_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullPeriodicWilsonRatioWithAPolynomialChangeOfInteraction4D.changed_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullPeriodicWilsonRatioWithAPolynomialChangeOfInteraction4D.total_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullPeriodicWilsonRatioWithAPolynomialChangeOfInteraction4D.toll_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullPeriodicWilsonRatioWithAPolynomialChangeOfInteraction4D.comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullPeriodicWilsonRatioWithAPolynomialChangeOfInteraction4D.true_vs_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullPeriodicWilsonRatioWithAPolynomialChangeOfInteraction4D.full_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullPeriodicWilsonRatioWithAPolynomialChangeOfInteraction4D.bulk_cancel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullPeriodicWilsonRatioWithAPolynomialChangeOfInteraction4D.ratio_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullPeriodicWilsonRatioWithAPolynomialChangeOfInteraction4D.sum_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullPeriodicWilsonRatioWithAPolynomialChangeOfInteraction4D.full_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullPeriodicWilsonRatioWithAPolynomialChangeOfInteraction4D.total_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheFullPeriodicWilsonRatioWithAPolynomialChangeOfInteraction4D.polynomial_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

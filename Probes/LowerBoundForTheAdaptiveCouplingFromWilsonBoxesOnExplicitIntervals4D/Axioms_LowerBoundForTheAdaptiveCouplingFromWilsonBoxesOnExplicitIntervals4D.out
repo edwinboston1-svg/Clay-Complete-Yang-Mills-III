@@ -1,0 +1,79 @@
+'Aperanton.LowerBoundForTheAdaptiveCouplingFromWilsonBoxesOnExplicitIntervals4D.reference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerBoundForTheAdaptiveCouplingFromWilsonBoxesOnExplicitIntervals4D.reference_linear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerBoundForTheAdaptiveCouplingFromWilsonBoxesOnExplicitIntervals4D.reference_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerBoundForTheAdaptiveCouplingFromWilsonBoxesOnExplicitIntervals4D.reference_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerBoundForTheAdaptiveCouplingFromWilsonBoxesOnExplicitIntervals4D.target_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerBoundForTheAdaptiveCouplingFromWilsonBoxesOnExplicitIntervals4D.interval_width' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerBoundForTheAdaptiveCouplingFromWilsonBoxesOnExplicitIntervals4D.interval_strict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerBoundForTheAdaptiveCouplingFromWilsonBoxesOnExplicitIntervals4D.reference_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerBoundForTheAdaptiveCouplingFromWilsonBoxesOnExplicitIntervals4D.reference_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerBoundForTheAdaptiveCouplingFromWilsonBoxesOnExplicitIntervals4D.witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerBoundForTheAdaptiveCouplingFromWilsonBoxesOnExplicitIntervals4D.small_box_gain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerBoundForTheAdaptiveCouplingFromWilsonBoxesOnExplicitIntervals4D.advance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerBoundForTheAdaptiveCouplingFromWilsonBoxesOnExplicitIntervals4D.rejection_all_sides' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerBoundForTheAdaptiveCouplingFromWilsonBoxesOnExplicitIntervals4D.finite_limit_all_sides' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerBoundForTheAdaptiveCouplingFromWilsonBoxesOnExplicitIntervals4D.reach' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerBoundForTheAdaptiveCouplingFromWilsonBoxesOnExplicitIntervals4D.extra' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerBoundForTheAdaptiveCouplingFromWilsonBoxesOnExplicitIntervals4D.extra_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerBoundForTheAdaptiveCouplingFromWilsonBoxesOnExplicitIntervals4D.reference_reached' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerBoundForTheAdaptiveCouplingFromWilsonBoxesOnExplicitIntervals4D.adaptive_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerBoundForTheAdaptiveCouplingFromWilsonBoxesOnExplicitIntervals4D.intervalTest' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerBoundForTheAdaptiveCouplingFromWilsonBoxesOnExplicitIntervals4D.extra_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerBoundForTheAdaptiveCouplingFromWilsonBoxesOnExplicitIntervals4D.extra_bounded_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerBoundForTheAdaptiveCouplingFromWilsonBoxesOnExplicitIntervals4D.lower_of_interval_tests' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerBoundForTheAdaptiveCouplingFromWilsonBoxesOnExplicitIntervals4D.error_summable_on_intervals' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerBoundForTheAdaptiveCouplingFromWilsonBoxesOnExplicitIntervals4D.wall1_of_eventual_interval_tests' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerBoundForTheAdaptiveCouplingFromWilsonBoxesOnExplicitIntervals4D.late_hot_intervals_of_failure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

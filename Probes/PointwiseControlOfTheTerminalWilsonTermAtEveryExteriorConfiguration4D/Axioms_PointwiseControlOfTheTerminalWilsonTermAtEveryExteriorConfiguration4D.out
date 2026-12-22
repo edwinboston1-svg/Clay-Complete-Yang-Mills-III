@@ -1,0 +1,43 @@
+'Aperanton.PointwiseControlOfTheTerminalWilsonTermAtEveryExteriorConfiguration4D.weighted_to_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PointwiseControlOfTheTerminalWilsonTermAtEveryExteriorConfiguration4D.weight_corner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PointwiseControlOfTheTerminalWilsonTermAtEveryExteriorConfiguration4D.weighted_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PointwiseControlOfTheTerminalWilsonTermAtEveryExteriorConfiguration4D.fixed_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PointwiseControlOfTheTerminalWilsonTermAtEveryExteriorConfiguration4D.fixed_centered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PointwiseControlOfTheTerminalWilsonTermAtEveryExteriorConfiguration4D.fits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PointwiseControlOfTheTerminalWilsonTermAtEveryExteriorConfiguration4D.fixed_shell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PointwiseControlOfTheTerminalWilsonTermAtEveryExteriorConfiguration4D.fixed_annulus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PointwiseControlOfTheTerminalWilsonTermAtEveryExteriorConfiguration4D.local_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PointwiseControlOfTheTerminalWilsonTermAtEveryExteriorConfiguration4D.radius_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PointwiseControlOfTheTerminalWilsonTermAtEveryExteriorConfiguration4D.scaled_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PointwiseControlOfTheTerminalWilsonTermAtEveryExteriorConfiguration4D.scaled_annulus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PointwiseControlOfTheTerminalWilsonTermAtEveryExteriorConfiguration4D.exp_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PointwiseControlOfTheTerminalWilsonTermAtEveryExteriorConfiguration4D.exponential_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

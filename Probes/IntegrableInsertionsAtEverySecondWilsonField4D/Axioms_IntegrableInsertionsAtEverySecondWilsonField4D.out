@@ -1,0 +1,16 @@
+'Aperanton.IntegrableInsertionsAtEverySecondWilsonField4D.test_transpose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegrableInsertionsAtEverySecondWilsonField4D.test_chain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegrableInsertionsAtEverySecondWilsonField4D.test_score_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegrableInsertionsAtEverySecondWilsonField4D.test_score_derivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.IntegrableInsertionsAtEverySecondWilsonField4D.test_score_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,106 @@
+'Aperanton.TheRightHalfPlaneForEveryDecimatedWilsonWeightOfSU24D.moment_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheRightHalfPlaneForEveryDecimatedWilsonWeightOfSU24D.moment_analytic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheRightHalfPlaneForEveryDecimatedWilsonWeightOfSU24D.moment_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheRightHalfPlaneForEveryDecimatedWilsonWeightOfSU24D.moment_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheRightHalfPlaneForEveryDecimatedWilsonWeightOfSU24D.radial_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheRightHalfPlaneForEveryDecimatedWilsonWeightOfSU24D.radial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheRightHalfPlaneForEveryDecimatedWilsonWeightOfSU24D.ray_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheRightHalfPlaneForEveryDecimatedWilsonWeightOfSU24D.ray_re' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheRightHalfPlaneForEveryDecimatedWilsonWeightOfSU24D.ray_im' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheRightHalfPlaneForEveryDecimatedWilsonWeightOfSU24D.density_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheRightHalfPlaneForEveryDecimatedWilsonWeightOfSU24D.flux_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheRightHalfPlaneForEveryDecimatedWilsonWeightOfSU24D.flux_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheRightHalfPlaneForEveryDecimatedWilsonWeightOfSU24D.moment_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheRightHalfPlaneForEveryDecimatedWilsonWeightOfSU24D.log_deriv_re_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheRightHalfPlaneForEveryDecimatedWilsonWeightOfSU24D.star_radius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheRightHalfPlaneForEveryDecimatedWilsonWeightOfSU24D.star_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheRightHalfPlaneForEveryDecimatedWilsonWeightOfSU24D.star_diff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheRightHalfPlaneForEveryDecimatedWilsonWeightOfSU24D.sum_stars' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheRightHalfPlaneForEveryDecimatedWilsonWeightOfSU24D.decimated_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheRightHalfPlaneForEveryDecimatedWilsonWeightOfSU24D.decimated_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheRightHalfPlaneForEveryDecimatedWilsonWeightOfSU24D.decimated_diff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheRightHalfPlaneForEveryDecimatedWilsonWeightOfSU24D.decimated_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheRightHalfPlaneForEveryDecimatedWilsonWeightOfSU24D.partition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheRightHalfPlaneForEveryDecimatedWilsonWeightOfSU24D.rate_diff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheRightHalfPlaneForEveryDecimatedWilsonWeightOfSU24D.rate_re_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheRightHalfPlaneForEveryDecimatedWilsonWeightOfSU24D.rate_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheRightHalfPlaneForEveryDecimatedWilsonWeightOfSU24D.half_plane' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheRightHalfPlaneForEveryDecimatedWilsonWeightOfSU24D.rate_sphere' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheRightHalfPlaneForEveryDecimatedWilsonWeightOfSU24D.star_log_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheRightHalfPlaneForEveryDecimatedWilsonWeightOfSU24D.star_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheRightHalfPlaneForEveryDecimatedWilsonWeightOfSU24D.decimated_rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheRightHalfPlaneForEveryDecimatedWilsonWeightOfSU24D.decimated_rate_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheRightHalfPlaneForEveryDecimatedWilsonWeightOfSU24D.decimated_rate_diff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheRightHalfPlaneForEveryDecimatedWilsonWeightOfSU24D.right_of_ball' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheRightHalfPlaneForEveryDecimatedWilsonWeightOfSU24D.decimated_coefficients' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

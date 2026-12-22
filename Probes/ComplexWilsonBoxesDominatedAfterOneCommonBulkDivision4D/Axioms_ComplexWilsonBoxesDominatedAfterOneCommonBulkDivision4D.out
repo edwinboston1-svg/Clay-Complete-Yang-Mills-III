@@ -1,0 +1,70 @@
+'Aperanton.ComplexWilsonBoxesDominatedAfterOneCommonBulkDivision4D.field_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComplexWilsonBoxesDominatedAfterOneCommonBulkDivision4D.velocity_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComplexWilsonBoxesDominatedAfterOneCommonBulkDivision4D.equation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComplexWilsonBoxesDominatedAfterOneCommonBulkDivision4D.field_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComplexWilsonBoxesDominatedAfterOneCommonBulkDivision4D.field_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComplexWilsonBoxesDominatedAfterOneCommonBulkDivision4D.field_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComplexWilsonBoxesDominatedAfterOneCommonBulkDivision4D.wr_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComplexWilsonBoxesDominatedAfterOneCommonBulkDivision4D.quotient_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComplexWilsonBoxesDominatedAfterOneCommonBulkDivision4D.wr_speed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComplexWilsonBoxesDominatedAfterOneCommonBulkDivision4D.current_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComplexWilsonBoxesDominatedAfterOneCommonBulkDivision4D.current_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComplexWilsonBoxesDominatedAfterOneCommonBulkDivision4D.size_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComplexWilsonBoxesDominatedAfterOneCommonBulkDivision4D.size_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComplexWilsonBoxesDominatedAfterOneCommonBulkDivision4D.magnitude' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComplexWilsonBoxesDominatedAfterOneCommonBulkDivision4D.star_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComplexWilsonBoxesDominatedAfterOneCommonBulkDivision4D.cover_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComplexWilsonBoxesDominatedAfterOneCommonBulkDivision4D.cover_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComplexWilsonBoxesDominatedAfterOneCommonBulkDivision4D.wilson_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComplexWilsonBoxesDominatedAfterOneCommonBulkDivision4D.base_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComplexWilsonBoxesDominatedAfterOneCommonBulkDivision4D.normalized_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComplexWilsonBoxesDominatedAfterOneCommonBulkDivision4D.bulk_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComplexWilsonBoxesDominatedAfterOneCommonBulkDivision4D.ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComplexWilsonBoxesDominatedAfterOneCommonBulkDivision4D.swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

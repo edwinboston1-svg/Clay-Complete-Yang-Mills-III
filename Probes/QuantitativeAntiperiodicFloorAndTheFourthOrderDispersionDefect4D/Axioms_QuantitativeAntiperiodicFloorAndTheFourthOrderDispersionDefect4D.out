@@ -1,0 +1,28 @@
+'Aperanton.QuantitativeAntiperiodicFloorAndTheFourthOrderDispersionDefect4D.chord_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuantitativeAntiperiodicFloorAndTheFourthOrderDispersionDefect4D.odd_chord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuantitativeAntiperiodicFloorAndTheFourthOrderDispersionDefect4D.odd_chord_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuantitativeAntiperiodicFloorAndTheFourthOrderDispersionDefect4D.dispersion_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuantitativeAntiperiodicFloorAndTheFourthOrderDispersionDefect4D.reciprocal_dispersion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuantitativeAntiperiodicFloorAndTheFourthOrderDispersionDefect4D.gradient_reciprocal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuantitativeAntiperiodicFloorAndTheFourthOrderDispersionDefect4D.chord_double' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuantitativeAntiperiodicFloorAndTheFourthOrderDispersionDefect4D.odd_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuantitativeAntiperiodicFloorAndTheFourthOrderDispersionDefect4D.dispersion_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

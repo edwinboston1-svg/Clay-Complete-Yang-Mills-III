@@ -1,0 +1,32 @@
+'Aperanton.FiniteCurlTestsOnTheIntegerLattice4D.faces_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteCurlTestsOnTheIntegerLattice4D.edges_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteCurlTestsOnTheIntegerLattice4D.face_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteCurlTestsOnTheIntegerLattice4D.edge_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteCurlTestsOnTheIntegerLattice4D.InBox.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteCurlTestsOnTheIntegerLattice4D.InBox.sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteCurlTestsOnTheIntegerLattice4D.basis_in' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteCurlTestsOnTheIntegerLattice4D.inside_in' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteCurlTestsOnTheIntegerLattice4D.remnant_in' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteCurlTestsOnTheIntegerLattice4D.remnant_orthogonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteCurlTestsOnTheIntegerLattice4D.remnant_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteCurlTestsOnTheIntegerLattice4D.remnant_global' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteCurlTestsOnTheIntegerLattice4D.sample_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteCurlTestsOnTheIntegerLattice4D.sample_in' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteCurlTestsOnTheIntegerLattice4D.sample_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteCurlTestsOnTheIntegerLattice4D.sample_dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteCurlTestsOnTheIntegerLattice4D.dot_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteCurlTestsOnTheIntegerLattice4D.sample_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteCurlTestsOnTheIntegerLattice4D.sq_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteCurlTestsOnTheIntegerLattice4D.sample_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteCurlTestsOnTheIntegerLattice4D.clip_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteCurlTestsOnTheIntegerLattice4D.curl_clip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteCurlTestsOnTheIntegerLattice4D.test_curl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteCurlTestsOnTheIntegerLattice4D.column_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FiniteCurlTestsOnTheIntegerLattice4D.exterior_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

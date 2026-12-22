@@ -1,0 +1,142 @@
+'Aperanton.TheTransverseWilsonCurrentAndItsVanishingAwayFromContact4D.basis_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTransverseWilsonCurrentAndItsVanishingAwayFromContact4D.quat_rot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTransverseWilsonCurrentAndItsVanishingAwayFromContact4D.tangent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTransverseWilsonCurrentAndItsVanishingAwayFromContact4D.resolution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTransverseWilsonCurrentAndItsVanishingAwayFromContact4D.rotation_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTransverseWilsonCurrentAndItsVanishingAwayFromContact4D.rotation_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTransverseWilsonCurrentAndItsVanishingAwayFromContact4D.move_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTransverseWilsonCurrentAndItsVanishingAwayFromContact4D.move_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTransverseWilsonCurrentAndItsVanishingAwayFromContact4D.off_move' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTransverseWilsonCurrentAndItsVanishingAwayFromContact4D.move_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTransverseWilsonCurrentAndItsVanishingAwayFromContact4D.unchanged' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTransverseWilsonCurrentAndItsVanishingAwayFromContact4D.move_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTransverseWilsonCurrentAndItsVanishingAwayFromContact4D.spike_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTransverseWilsonCurrentAndItsVanishingAwayFromContact4D.spin_move' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTransverseWilsonCurrentAndItsVanishingAwayFromContact4D.spike_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTransverseWilsonCurrentAndItsVanishingAwayFromContact4D.lap_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTransverseWilsonCurrentAndItsVanishingAwayFromContact4D.radial_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTransverseWilsonCurrentAndItsVanishingAwayFromContact4D.move_action' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTransverseWilsonCurrentAndItsVanishingAwayFromContact4D.current_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTransverseWilsonCurrentAndItsVanishingAwayFromContact4D.derivative_wilson' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTransverseWilsonCurrentAndItsVanishingAwayFromContact4D.rate_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTransverseWilsonCurrentAndItsVanishingAwayFromContact4D.tangent_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTransverseWilsonCurrentAndItsVanishingAwayFromContact4D.dotWeight_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTransverseWilsonCurrentAndItsVanishingAwayFromContact4D.test_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTransverseWilsonCurrentAndItsVanishingAwayFromContact4D.fragment_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTransverseWilsonCurrentAndItsVanishingAwayFromContact4D.one_axis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTransverseWilsonCurrentAndItsVanishingAwayFromContact4D.load_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTransverseWilsonCurrentAndItsVanishingAwayFromContact4D.drift_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTransverseWilsonCurrentAndItsVanishingAwayFromContact4D.noise_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTransverseWilsonCurrentAndItsVanishingAwayFromContact4D.expand' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTransverseWilsonCurrentAndItsVanishingAwayFromContact4D.zero_against_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTransverseWilsonCurrentAndItsVanishingAwayFromContact4D.noise_on_spin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTransverseWilsonCurrentAndItsVanishingAwayFromContact4D.noise_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTransverseWilsonCurrentAndItsVanishingAwayFromContact4D.current_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTransverseWilsonCurrentAndItsVanishingAwayFromContact4D.noise_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTransverseWilsonCurrentAndItsVanishingAwayFromContact4D.near_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTransverseWilsonCurrentAndItsVanishingAwayFromContact4D.near_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTransverseWilsonCurrentAndItsVanishingAwayFromContact4D.remote_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTransverseWilsonCurrentAndItsVanishingAwayFromContact4D.remote_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTransverseWilsonCurrentAndItsVanishingAwayFromContact4D.centered_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTransverseWilsonCurrentAndItsVanishingAwayFromContact4D.centered_green' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTransverseWilsonCurrentAndItsVanishingAwayFromContact4D.paired' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTransverseWilsonCurrentAndItsVanishingAwayFromContact4D.split_pointwise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTransverseWilsonCurrentAndItsVanishingAwayFromContact4D.pairing_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTransverseWilsonCurrentAndItsVanishingAwayFromContact4D.retained_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTransverseWilsonCurrentAndItsVanishingAwayFromContact4D.tail_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheTransverseWilsonCurrentAndItsVanishingAwayFromContact4D.split_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

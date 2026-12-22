@@ -1,0 +1,130 @@
+'Aperanton.AnOctahedralEnergyBoundForTheSixWilsonStaples4D.edge_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnOctahedralEnergyBoundForTheSixWilsonStaples4D.edge_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnOctahedralEnergyBoundForTheSixWilsonStaples4D.motion_inner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnOctahedralEnergyBoundForTheSixWilsonStaples4D.motion_expand' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnOctahedralEnergyBoundForTheSixWilsonStaples4D.motion_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnOctahedralEnergyBoundForTheSixWilsonStaples4D.mixed_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnOctahedralEnergyBoundForTheSixWilsonStaples4D.mixed_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnOctahedralEnergyBoundForTheSixWilsonStaples4D.row_motion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnOctahedralEnergyBoundForTheSixWilsonStaples4D.square_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnOctahedralEnergyBoundForTheSixWilsonStaples4D.mean_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnOctahedralEnergyBoundForTheSixWilsonStaples4D.row_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnOctahedralEnergyBoundForTheSixWilsonStaples4D.near_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnOctahedralEnergyBoundForTheSixWilsonStaples4D.near_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnOctahedralEnergyBoundForTheSixWilsonStaples4D.arm_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnOctahedralEnergyBoundForTheSixWilsonStaples4D.opposite_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnOctahedralEnergyBoundForTheSixWilsonStaples4D.reverse_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnOctahedralEnergyBoundForTheSixWilsonStaples4D.rim_decomp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnOctahedralEnergyBoundForTheSixWilsonStaples4D.rim_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnOctahedralEnergyBoundForTheSixWilsonStaples4D.rim_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnOctahedralEnergyBoundForTheSixWilsonStaples4D.floor_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnOctahedralEnergyBoundForTheSixWilsonStaples4D.edges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnOctahedralEnergyBoundForTheSixWilsonStaples4D.rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnOctahedralEnergyBoundForTheSixWilsonStaples4D.shell_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnOctahedralEnergyBoundForTheSixWilsonStaples4D.collapse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnOctahedralEnergyBoundForTheSixWilsonStaples4D.polar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnOctahedralEnergyBoundForTheSixWilsonStaples4D.spin_ext' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnOctahedralEnergyBoundForTheSixWilsonStaples4D.move_inner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnOctahedralEnergyBoundForTheSixWilsonStaples4D.frame_linear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnOctahedralEnergyBoundForTheSixWilsonStaples4D.deficit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnOctahedralEnergyBoundForTheSixWilsonStaples4D.dist_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnOctahedralEnergyBoundForTheSixWilsonStaples4D.dist_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnOctahedralEnergyBoundForTheSixWilsonStaples4D.dist_tri' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnOctahedralEnergyBoundForTheSixWilsonStaples4D.frame_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnOctahedralEnergyBoundForTheSixWilsonStaples4D.across_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnOctahedralEnergyBoundForTheSixWilsonStaples4D.around_reverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnOctahedralEnergyBoundForTheSixWilsonStaples4D.around_flip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnOctahedralEnergyBoundForTheSixWilsonStaples4D.split_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnOctahedralEnergyBoundForTheSixWilsonStaples4D.square_graph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnOctahedralEnergyBoundForTheSixWilsonStaples4D.square_outward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnOctahedralEnergyBoundForTheSixWilsonStaples4D.row_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnOctahedralEnergyBoundForTheSixWilsonStaples4D.chord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnOctahedralEnergyBoundForTheSixWilsonStaples4D.row_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnOctahedralEnergyBoundForTheSixWilsonStaples4D.su2_star' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

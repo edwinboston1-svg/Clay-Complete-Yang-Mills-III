@@ -1,0 +1,8 @@
+import Aperanton.TheDisplacedProjectionBoundFromTwoWilsonBalls4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.TheDisplacedProjectionBoundFromTwoWilsonBalls4D.comparison
+#print axioms Aperanton.TheDisplacedProjectionBoundFromTwoWilsonBalls4D.pairKernel_le_kernelEnergy
+#print axioms Aperanton.TheDisplacedProjectionBoundFromTwoWilsonBalls4D.pairKernel_upper
+#print axioms Aperanton.TheDisplacedProjectionBoundFromTwoWilsonBalls4D.global_projection_entry_decay

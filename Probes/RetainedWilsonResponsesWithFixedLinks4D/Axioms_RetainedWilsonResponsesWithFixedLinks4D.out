@@ -1,0 +1,31 @@
+'Aperanton.RetainedWilsonResponsesWithFixedLinks4D.retain_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RetainedWilsonResponsesWithFixedLinks4D.firstWith_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RetainedWilsonResponsesWithFixedLinks4D.transpose_with' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RetainedWilsonResponsesWithFixedLinks4D.retain_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RetainedWilsonResponsesWithFixedLinks4D.retain_chain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RetainedWilsonResponsesWithFixedLinks4D.chain_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RetainedWilsonResponsesWithFixedLinks4D.base_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RetainedWilsonResponsesWithFixedLinks4D.retain_partition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RetainedWilsonResponsesWithFixedLinks4D.readout_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RetainedWilsonResponsesWithFixedLinks4D.retain_log_derivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RetainedWilsonResponsesWithFixedLinks4D.readout_derivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RetainedWilsonResponsesWithFixedLinks4D.readout_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,28 @@
+'Aperanton.All20SubtractedTowerWeibullAndLastColdMultiplierDischarge4D.faithfulCarrier_shifted_plaqDeficit_mgf_and_moments_evenBox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.All20SubtractedTowerWeibullAndLastColdMultiplierDischarge4D.all20_faithfulCarrier_subtractedPlaqCombo_subWeibull_mgf_evenBox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.All20SubtractedTowerWeibullAndLastColdMultiplierDischarge4D.all20_faithfulCarrier_dual_and_stress_moment_dichotomy_evenBox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.All20SubtractedTowerWeibullAndLastColdMultiplierDischarge4D.one_add_log_div_antitone_on_Ici_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.All20SubtractedTowerWeibullAndLastColdMultiplierDischarge4D.abs_connSiteCumulant4_le_four_fourth_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.All20SubtractedTowerWeibullAndLastColdMultiplierDischarge4D.schedule_quintic_invSpacing_ceiling_of_condPlanarSquare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.All20SubtractedTowerWeibullAndLastColdMultiplierDischarge4D.dyadicLastColdSchedule_quintic_bound_and_meanSubtractedTower_laws' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.All20SubtractedTowerWeibullAndLastColdMultiplierDischarge4D.zero_beta_pseudoscalar_disjoint_twoPoint_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.All20SubtractedTowerWeibullAndLastColdMultiplierDischarge4D.zero_beta_pseudoscalar_reflPair_eventually_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

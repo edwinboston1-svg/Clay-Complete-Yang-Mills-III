@@ -1,0 +1,28 @@
+'Aperanton.TwoOverlappingWilsonBallsAndTheDisplacedCubeSource4D.atShell_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoOverlappingWilsonBallsAndTheDisplacedCubeSource4D.atShell_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoOverlappingWilsonBallsAndTheDisplacedCubeSource4D.shifted_shell_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoOverlappingWilsonBallsAndTheDisplacedCubeSource4D.atCube_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoOverlappingWilsonBallsAndTheDisplacedCubeSource4D.atCube_fourth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoOverlappingWilsonBallsAndTheDisplacedCubeSource4D.displaced_shell_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoOverlappingWilsonBallsAndTheDisplacedCubeSource4D.inside_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoOverlappingWilsonBallsAndTheDisplacedCubeSource4D.displaced_model' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoOverlappingWilsonBallsAndTheDisplacedCubeSource4D.interior_residual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

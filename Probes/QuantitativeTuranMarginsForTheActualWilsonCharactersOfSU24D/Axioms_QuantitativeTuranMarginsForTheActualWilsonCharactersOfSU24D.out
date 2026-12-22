@@ -1,0 +1,79 @@
+'Aperanton.QuantitativeTuranMarginsForTheActualWilsonCharactersOfSU24D.step_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuantitativeTuranMarginsForTheActualWilsonCharactersOfSU24D.step_relation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuantitativeTuranMarginsForTheActualWilsonCharactersOfSU24D.level_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuantitativeTuranMarginsForTheActualWilsonCharactersOfSU24D.level_recurrence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuantitativeTuranMarginsForTheActualWilsonCharactersOfSU24D.weyl_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuantitativeTuranMarginsForTheActualWilsonCharactersOfSU24D.weyl_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuantitativeTuranMarginsForTheActualWilsonCharactersOfSU24D.spinCharRatio_eq_linkLevel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuantitativeTuranMarginsForTheActualWilsonCharactersOfSU24D.character_level' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuantitativeTuranMarginsForTheActualWilsonCharactersOfSU24D.scale_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuantitativeTuranMarginsForTheActualWilsonCharactersOfSU24D.next_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuantitativeTuranMarginsForTheActualWilsonCharactersOfSU24D.reserve_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuantitativeTuranMarginsForTheActualWilsonCharactersOfSU24D.reserve_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuantitativeTuranMarginsForTheActualWilsonCharactersOfSU24D.normalized_step_margin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuantitativeTuranMarginsForTheActualWilsonCharactersOfSU24D.gain_gt_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuantitativeTuranMarginsForTheActualWilsonCharactersOfSU24D.normalized_turan_margin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuantitativeTuranMarginsForTheActualWilsonCharactersOfSU24D.spin_integral_margin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuantitativeTuranMarginsForTheActualWilsonCharactersOfSU24D.spin_character_margin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuantitativeTuranMarginsForTheActualWilsonCharactersOfSU24D.four_thirds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuantitativeTuranMarginsForTheActualWilsonCharactersOfSU24D.gain_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuantitativeTuranMarginsForTheActualWilsonCharactersOfSU24D.spin_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuantitativeTuranMarginsForTheActualWilsonCharactersOfSU24D.spin_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuantitativeTuranMarginsForTheActualWilsonCharactersOfSU24D.spin_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuantitativeTuranMarginsForTheActualWilsonCharactersOfSU24D.bounded_spin_margin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuantitativeTuranMarginsForTheActualWilsonCharactersOfSU24D.product_margin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuantitativeTuranMarginsForTheActualWilsonCharactersOfSU24D.product_four_thirds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuantitativeTuranMarginsForTheActualWilsonCharactersOfSU24D.single_normalized_below_four_thirds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

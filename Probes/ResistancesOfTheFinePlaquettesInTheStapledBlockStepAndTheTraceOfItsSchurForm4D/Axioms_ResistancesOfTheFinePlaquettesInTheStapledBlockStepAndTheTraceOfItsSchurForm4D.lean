@@ -1,0 +1,12 @@
+import Aperanton.ResistancesOfTheFinePlaquettesInTheStapledBlockStepAndTheTraceOfItsSchurForm4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.PlaquetteResistances.nonTreeHessMat_entry
+#print axioms Aperanton.PlaquetteResistances.nonTreeHessMat_form_rows
+#print axioms Aperanton.PlaquetteResistances.plaqResistance_nonneg_and_le_one
+#print axioms Aperanton.PlaquetteResistances.stapledResistance_nonneg_and_le_one
+#print axioms Aperanton.PlaquetteResistances.sum_plaqResistance_add_stapled
+#print axioms Aperanton.PlaquetteResistances.schurCoarseMat_trace_eq
+#print axioms Aperanton.PlaquetteResistances.sum_plaqResistance_eq
+#print axioms Aperanton.PlaquetteResistances.sum_plaqResistance_bounds

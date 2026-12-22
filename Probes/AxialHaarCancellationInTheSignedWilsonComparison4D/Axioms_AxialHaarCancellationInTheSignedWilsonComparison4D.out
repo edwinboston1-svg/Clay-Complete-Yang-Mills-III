@@ -1,0 +1,31 @@
+'Aperanton.AxialHaarCancellationInTheSignedWilsonComparison4D.linkWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AxialHaarCancellationInTheSignedWilsonComparison4D.link_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AxialHaarCancellationInTheSignedWilsonComparison4D.linesOpen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AxialHaarCancellationInTheSignedWilsonComparison4D.gauge_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AxialHaarCancellationInTheSignedWilsonComparison4D.lower_loss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AxialHaarCancellationInTheSignedWilsonComparison4D.upper_loss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AxialHaarCancellationInTheSignedWilsonComparison4D.open_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AxialHaarCancellationInTheSignedWilsonComparison4D.axial_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AxialHaarCancellationInTheSignedWilsonComparison4D.wilson_surface' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AxialHaarCancellationInTheSignedWilsonComparison4D.retained_surface' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,160 @@
+'Aperanton.CancellationOfTheDiagonalAndDampingOfTheSignedWilsonMoments4D.conditional_second_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheDiagonalAndDampingOfTheSignedWilsonMoments4D.retainedPairs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheDiagonalAndDampingOfTheSignedWilsonMoments4D.distinct_stars' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheDiagonalAndDampingOfTheSignedWilsonMoments4D.localMoment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheDiagonalAndDampingOfTheSignedWilsonMoments4D.localMoment_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheDiagonalAndDampingOfTheSignedWilsonMoments4D.second_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheDiagonalAndDampingOfTheSignedWilsonMoments4D.pairMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheDiagonalAndDampingOfTheSignedWilsonMoments4D.second_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheDiagonalAndDampingOfTheSignedWilsonMoments4D.size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheDiagonalAndDampingOfTheSignedWilsonMoments4D.size_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheDiagonalAndDampingOfTheSignedWilsonMoments4D.energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheDiagonalAndDampingOfTheSignedWilsonMoments4D.density' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheDiagonalAndDampingOfTheSignedWilsonMoments4D.connectedPairs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheDiagonalAndDampingOfTheSignedWilsonMoments4D.variance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheDiagonalAndDampingOfTheSignedWilsonMoments4D.damping' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheDiagonalAndDampingOfTheSignedWilsonMoments4D.forcing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheDiagonalAndDampingOfTheSignedWilsonMoments4D.size_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheDiagonalAndDampingOfTheSignedWilsonMoments4D.mixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheDiagonalAndDampingOfTheSignedWilsonMoments4D.signed_equation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheDiagonalAndDampingOfTheSignedWilsonMoments4D.damping_min' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheDiagonalAndDampingOfTheSignedWilsonMoments4D.damping_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheDiagonalAndDampingOfTheSignedWilsonMoments4D.excess_point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheDiagonalAndDampingOfTheSignedWilsonMoments4D.late' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheDiagonalAndDampingOfTheSignedWilsonMoments4D.burst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheDiagonalAndDampingOfTheSignedWilsonMoments4D.quiet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheDiagonalAndDampingOfTheSignedWilsonMoments4D.duration' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheDiagonalAndDampingOfTheSignedWilsonMoments4D.duration_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheDiagonalAndDampingOfTheSignedWilsonMoments4D.clock_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheDiagonalAndDampingOfTheSignedWilsonMoments4D.clipped' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheDiagonalAndDampingOfTheSignedWilsonMoments4D.clipped_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheDiagonalAndDampingOfTheSignedWilsonMoments4D.clipped_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheDiagonalAndDampingOfTheSignedWilsonMoments4D.clipped_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheDiagonalAndDampingOfTheSignedWilsonMoments4D.increment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheDiagonalAndDampingOfTheSignedWilsonMoments4D.errorAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheDiagonalAndDampingOfTheSignedWilsonMoments4D.payment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheDiagonalAndDampingOfTheSignedWilsonMoments4D.payment_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheDiagonalAndDampingOfTheSignedWilsonMoments4D.uniform_subcritical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheDiagonalAndDampingOfTheSignedWilsonMoments4D.large' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheDiagonalAndDampingOfTheSignedWilsonMoments4D.slow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheDiagonalAndDampingOfTheSignedWilsonMoments4D.late_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheDiagonalAndDampingOfTheSignedWilsonMoments4D.elapsed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheDiagonalAndDampingOfTheSignedWilsonMoments4D.elapsed_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheDiagonalAndDampingOfTheSignedWilsonMoments4D.advance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheDiagonalAndDampingOfTheSignedWilsonMoments4D.exceptional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheDiagonalAndDampingOfTheSignedWilsonMoments4D.one_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheDiagonalAndDampingOfTheSignedWilsonMoments4D.polynomial_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheDiagonalAndDampingOfTheSignedWilsonMoments4D.elapsed_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheDiagonalAndDampingOfTheSignedWilsonMoments4D.count_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheDiagonalAndDampingOfTheSignedWilsonMoments4D.wall_of_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheDiagonalAndDampingOfTheSignedWilsonMoments4D.exceptionalSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheDiagonalAndDampingOfTheSignedWilsonMoments4D.loss_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheDiagonalAndDampingOfTheSignedWilsonMoments4D.wall_of_either' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CancellationOfTheDiagonalAndDampingOfTheSignedWilsonMoments4D.obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

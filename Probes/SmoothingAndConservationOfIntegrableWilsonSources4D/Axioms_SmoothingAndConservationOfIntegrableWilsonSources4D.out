@@ -1,0 +1,13 @@
+'Aperanton.SmoothingAndConservationOfIntegrableWilsonSources4D.smooth_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SmoothingAndConservationOfIntegrableWilsonSources4D.step_mass_of_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SmoothingAndConservationOfIntegrableWilsonSources4D.two_mass_of_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SmoothingAndConservationOfIntegrableWilsonSources4D.ladder_mass_of_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

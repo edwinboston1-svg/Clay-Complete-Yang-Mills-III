@@ -1,0 +1,13 @@
+'Aperanton.TheWilsonStencilBetweenTwoIndependentPhasesOverAnyCoefficientRing4D.shift_map' depends on axioms: [propext]
+'Aperanton.TheWilsonStencilBetweenTwoIndependentPhasesOverAnyCoefficientRing4D.stencil_map' depends on axioms: [propext]
+'Aperanton.TheWilsonStencilBetweenTwoIndependentPhasesOverAnyCoefficientRing4D.symbol_map' depends on axioms: [propext]
+'Aperanton.TheWilsonStencilBetweenTwoIndependentPhasesOverAnyCoefficientRing4D.vector_map' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonStencilBetweenTwoIndependentPhasesOverAnyCoefficientRing4D.ghost_map' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TheWilsonStencilBetweenTwoIndependentPhasesOverAnyCoefficientRing4D.physical_symbol' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

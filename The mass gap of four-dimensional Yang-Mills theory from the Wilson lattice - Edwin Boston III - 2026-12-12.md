@@ -2583,6 +2583,94 @@ The count is a rank. It is read from integrals of the slope around a circle, and
 to be found. The nulls that survive outside the circle add to the slope a part that is
 differentiable on the closed disc, and such a part has all its moments zero.
 
+*How the nearest surviving nulls are read on the dial.* The moments on a circle read every null
+that survives inside it. The derivatives of the comparison at one setting of the dial read the
+nulls that survive nearest to that setting. For a carrier, a side `L` and a setting `c` of the
+dial write
+
+    T_n(c; L) = (1/n!) · ∂ⁿ⁺¹A(c; L) / ∂βⁿ⁺¹        (`slopeCoeff`)
+
+for the coefficient of order `n` of the Taylor series at `c` of the slope of the comparison. At
+a setting `c > 0` it is a difference of the responses of 4.2 (`slopeCoeff_eq_response`):
+
+    T_n(c; L) = ( 2 · κₙ₊₁(c; box of half the length) − κₙ₊₁(c; box of the full length) ) / n!.
+
+Write `m_a` for twice the order of `Z_h` at `a` less the order of `Z_f` (`surplus`); a null
+survives at `a` exactly when `m_a` is not zero (`survives_iff`).
+
+**Proven** (`slope_coefficients`). Let `C` be a carrier, `L ≥ 1` a side and `0 < r ≤ c`, and let
+`s` be the finite set of the nulls that survive in the open disc of radius `r` about `c`. Then
+there are complex numbers `E_n`, with `|E_n| · r′ⁿ` bounded in `n` for every `r′` with
+`0 < r′ < r`, such that at every order `n`
+
+    T_n(c; L) = E_n − Σ_{a in s} m_a / (a − c)ⁿ⁺¹,
+
+and at every real `t` with `|t| < r` and `|t|` below the distance from `c` to every null of `s`
+the slope of the comparison at `c + t` is the sum of the series `Σ_n T_n(c; L) · tⁿ`.
+
+The steps. At the settings of the dial in the disc the slope is `g + Σ_a m_a / (z − a)`
+(`wilson_poles`, `wilson_logDeriv`). The part `g` is the sum of its Taylor series at `c`; its
+coefficients `E_n` have `|E_n| · r′ⁿ` bounded because the series converges at the distance `r′`.
+Each pole is one geometric series, `m_a / (c + w − a) = − Σ_n m_a · wⁿ / (a − c)ⁿ⁺¹` for
+`|w| < |a − c|` (`hasSum_of_poles`). A power series has one set of coefficients
+(`coeff_eq_of_hasSum`), and a series whose sum is real at every real `t` near zero has real
+coefficients: they are the Taylor coefficients of the slope along the dial
+(`real_coeff_of_hasSum`).
+
+The coefficients of high order are held by the nulls nearest to `c`. Let `ρ` be the least
+distance from `c` to a surviving null, let `S` be the set of the surviving nulls at that
+distance, and write
+
+    y_n = ρⁿ⁺¹ · T_n(c; L)    (`reading`),        λ_a = ρ / (a − c)    (`direction`).
+
+Each `λ_a` with `a` in `S` has modulus one.
+
+**Proven** (`nearest_law`, with the statement `NearestLaw`). Let `C` be a carrier, `L ≥ 1` a
+side and `0 < r ≤ c`, and let a null survive in the open disc of radius `r` about `c`. Then
+`0 < ρ < r`, the set `S` is finite and not empty, and:
+
+1. *The readings follow the nearest nulls.* `y_n + Σ_{a in S} m_a · Re(λ_aⁿ⁺¹)` tends to zero
+   as `n` grows.
+2. *The mean square.* The means over `n < N` of `y_n²` tend to `Σ_{a in S} m_a²`.
+3. *The correlations.* For every `h ≥ 0` the means over `n < N` of `y_(n+h) · y_n` tend to
+   `Σ_{a in S} m_a² · Re(λ_a^h)`, and the sum `Σ_{a in S} m_a² · λ_a^h` is real
+   (`transform_real`).
+4. *The sharing.* No null of `S` is on the dial, the conjugate of a null of `S` is a null of
+   `S`, and `m` has the same value at a null and at its conjugate. So `Σ_{a in S} m_a² ≥ 2`.
+5. On `(c − ρ, c + ρ)` the slope of the comparison is the sum of its Taylor series at `c`.
+
+Under these statements `ρ ≥ π/(192 · d · L⁴)` (`radius_ge`).
+
+The steps. In the formula of `slope_coefficients`, `ρⁿ⁺¹ · E_n` tends to zero, because
+`|E_n| · qⁿ` is bounded at one `q` between `ρ` and `r`; and a null `a` of `s` farther from `c`
+than `ρ` contributes `m_a · (ρ/(a − c))ⁿ⁺¹`, which tends to zero. What is left is the sum over
+`S` (`tendsto_nearest_poles`): this is (1). For (2) and (3): for a number `μ` of modulus one the
+means over `n < N` of `μⁿ` tend to zero if `μ ≠ 1` and to one if `μ = 1`
+(`tendsto_cesaro_pow_ne`, `tendsto_cesaro_pow_one`, `tendsto_cesaro_sum_pow`). In the product of
+two of the power sums of (1) the pair `(a, a′)` carries the powers of `λ_a` times the conjugate
+of `λ_a′`, and that number is one only for `a = a′`, the directions of distinct nulls of `S`
+being distinct. A part that tends to zero changes no mean (`tendsto_cesaro_correlation`,
+`tendsto_cesaro_correlation_real`). For (4): the total of a box at the conjugate of a setting
+is the conjugate of the total (`part_conj`), and a function with that property that is
+differentiable at every complex number vanishes to the same order at a point and at its
+conjugate (`analyticOrderAt_conj`, `analyticOrderNatAt_conj`); so `m` and the property of
+surviving are the same at `a` and at its conjugate (`surplus_conj`, `survives_conj`). A
+surviving null is a null of one of the two boxes (`zero_of_survives`), and no box has a null on
+the dial (3.2), so it is not real (`im_ne_of_survives`). A null of `S` and its conjugate are two
+points of `S`, each with `m² ≥ 1`. For the bound of `ρ`: the two boxes of the side `L` have no
+null within the distance `π/(192 · d · L⁴)` of a setting of the dial (3.2).
+
+**Proven** (`nearest_law_at_first_failure`). Let `C` be a carrier and `β_c > 0` the first
+setting with no cold box. For every `ε > 0`, at every side `L` from some side on, the
+statements (1) to (5) hold at `c = β_c` with a radius `ρ < ε`.
+
+The steps. By `survivors_at_first_failure`, at every large side a null survives within the
+distance `min(ε, β_c)` of `β_c`.
+
+So at the first setting with no cold box the readings keep a mean square of at least two while
+the radius at which they are read falls below every bound as the side grows, with
+`π/(192 · d · L⁴) ≤ ρ < ε`.
+
 ### 4.6 Where the surviving nulls stay few, every setting has a cold box
 
 The counts of 4.5 read the other way. In each statement below the radius and the sides may be
@@ -2616,6 +2704,34 @@ The statement with a disc about another centre, along the doublings of a base si
 two boxes of the side `2^k · M` has a null in the open disc of radius `R` about `β₀`, then every
 setting of the dial has a cold box.
 
+The discs with no surviving null can be read on the dial as well, from the coefficients
+`T_n(x; L)` of 4.5 alone.
+
+**Proven** (`no_survivor_of_bounded_coefficients`, `bounded_coefficients_of_no_survivor`). Let
+`C` be a carrier, `L ≥ 1` a side and `0 < r ≤ c`. If the numbers `|T_n(c; L)| · rⁿ` are bounded
+from some order on, no null survives in the open disc of radius `r` about `c`. If no null
+survives in that disc, then for every `r′` with `0 < r′ < r` the numbers `|T_n(c; L)| · r′ⁿ`
+are bounded.
+
+The steps. If a null survived in the disc, the statements (1) to (5) of 4.5 would hold with a
+radius `ρ < r`; the readings `y_n = ρⁿ⁺¹ · T_n(c; L)` would be at most a constant times
+`(ρ/r)ⁿ` and would tend to zero, and so would the means of their squares; but those means tend
+to a number that is at least two. With no surviving null the sum over `s` in
+`slope_coefficients` is empty, and `T_n(c; L) = E_n`.
+
+These two statements stand beside `part_ne_zero_on_ball_iff_hasCumulantRadius` of 4.2, with the
+differences of the responses of the two boxes in the place of the responses of one box, and
+with the nulls that survive in the place of all the nulls: nulls that cancel may stand in the
+disc.
+
+**Proven** (`every_coupling_of_bounded_coefficients`). Let `C` be a carrier. Suppose that every
+setting `x > 0` has a radius `ε` with `0 < ε ≤ x` such that, at infinitely many sides `L`, the
+numbers `|T_n(x; L)| · εⁿ` are bounded in `n`. Then every setting of the dial has a cold box.
+
+The steps. At such a side no null survives within the distance `ε` of `x`; the count of 4.5 is
+zero there, and `every_coupling_of_sparse_survivors` applies. The bound may be a different
+number at every side and at every setting.
+
 For the reach of the cold boxes beyond every bound, less is asked: a count below every multiple
 of the side itself.
 
@@ -2642,6 +2758,71 @@ infinitely many sides `L` at which at most `κ · L` nulls survive within the di
 
 A setting with a cold box at it or above it is asked nothing, and on a dial with no hot end the
 hypothesis is empty.
+
+The bound of the coefficients `T_n(x; L)` asked in `every_coupling_of_bounded_coefficients` is
+settled in three places of the dial: near zero with a radius that holds no side, at every
+setting with a radius that falls with the side, and at the hot ends, where it is the reach of
+the cold boxes itself.
+
+**Proven** (`wilsonPartition4DComplex_ne_zero_of_small`). Let `s` be a continuous weight of the
+plaquettes with `|s| ≤ B`. At every complex setting `z` with `|z| · B ≤ 1/400` the total of
+every box is not zero. No side stands in this radius.
+
+The steps. Write the weight of the plaquette `p` as `1 + f(p)`, with `f(p) = exp(z · s) − 1`
+(`plaqFn`, `wilsonPartition4DComplex_eq_integral_prod`); then `|f(p)| ≤ 2 · |z| · B ≤ 1/200`.
+Each `f(p)` is a bounded function of the four links of `p` (`LocalFns`, `localFns_plaq`). The
+integral of a product of two functions of disjoint sets of links is the product of the two
+integrals (`integral_mul_of_disjoint_complex`), so the integral `mayerC` of the product of the
+`f(p)` over a set of plaquettes is a product over two sets whose links are disjoint
+(`mayerC_union`, with `measurable_prod_fns`, `prod_fns_dep`, `integrable_prod_fns`). The sums
+`totalC` of these integrals over the sets of plaquettes inside a set of links obey the
+recursion `totalC_rec`, which is `total_rec` with complex values and the activities
+`activityC`; so the integral of the product of all the `1 + f(p)` is a gas of clusters of
+links that exclude one another (`integral_prod_one_add`, `totalC_empty`, `eq_polymerZ_of_rec`,
+`integral_eq_polymerZ`), with activities bounded by those of the bounds of the functions
+(`norm_mayerC_le`, `norm_activityC_le`). A gas of clusters whose activities, each times
+`exp(2κ)` raised to the number of its links, sum to at most `κ ≤ 1/2` over the clusters through
+every link is not zero (`polymerZ_clusters_ne_zero`, from
+`dobrushin_cluster_expansion_zero_free` with `1 − p ≥ exp(−2p)` on `[0, 1/2]`). Hence the
+integral is not zero when the bounds of the `f(p)`, each times `exp(3κ)` raised to the number
+of links of `p`, sum to at most `κ` over the plaquettes through every link
+(`integral_prod_one_add_ne_zero`). On the lattice six plaquettes pass through a link and a
+plaquette has four links; with `κ = 1/12` the sum is at most `6 · (1/200) · e ≤ 1/12`.
+
+**Proven** (`bounded_coefficients_at_small_coupling`,
+`eventually_bounded_coefficients_at_small_coupling`, `hasCumulantRadius_at_small_coupling`).
+Let `C` be a carrier of dimension `d` and `0 < r ≤ c` with `(c + r) · d ≤ 1/400`. At every side
+`L ≥ 1` and for every `r′` with `0 < r′ < r` the numbers `|T_n(c; L)| · r′ⁿ` are bounded. So
+every setting `x > 0` with `2 · x · d ≤ 1/400` meets the condition of
+`every_coupling_of_bounded_coefficients` with the radius `x/2` at every side. And for
+`(|β₀| + R) · d ≤ 1/400` the responses at `β₀` of every box are within the radius `R`.
+
+**Proven** (`bounded_coefficients_of_no_zero`, `bounded_coefficients_at_every_side`,
+`bounded_coefficients_of_variance`). Let `C` be a carrier, `L ≥ 1` a side and `0 < r ≤ c`. If
+neither box of the side `L` has a null in the open disc of radius `r` about `c`, the numbers
+`|T_n(c; L)| · r′ⁿ` are bounded for every `r′` with `0 < r′ < r`. This holds when
+`r · 96 · d · L⁴ < π/2`, and when `r² · V < 2` for a bound `V` of the second responses of the
+two boxes at the real settings within `r` of `c`. These two radii fall with the side.
+
+**Proven** (`unboundedCold_iff_bounded_coefficients_at_hot_ends`). Let `C` be a carrier. Cold
+boxes exist at settings beyond every bound of the dial if and only if every hot end `x` has a
+radius `ε` with `0 < ε ≤ x` such that, at infinitely many sides `L`, the numbers
+`|T_n(x; L)| · εⁿ` are bounded in `n`.
+
+The steps. With bounded numbers at the radius `ε` no null survives within `ε` of `x`
+(`survivorCount_eq_zero_of_bounded_coefficients`), and
+`unboundedCold_of_terminal_sparse_survivors` applies. The other way, a dial with cold boxes
+beyond every bound has no hot end.
+
+**Proven** (`unbounded_coefficients_at_first_failure`,
+`unbounded_coefficients_at_sup_of_bounded_cold`). Let `x` be a first setting with no cold box,
+or the least upper bound of the settings with a cold box when these are bounded above. For
+every radius `ε` with `0 < ε ≤ x` and at every side `L` from some side on, the numbers
+`|T_n(x; L)| · εⁿ` are bounded by no number from any order on.
+
+The steps. At such a setting more than a fixed multiple of the side of nulls survive within
+`ε` of `x` at every large side (`survivors_at_first_failure`,
+`linearly_many_survivors_of_bounded_cold`); bounded numbers would leave none.
 
 The discs with no null can be read on the dial alone. By 4.2 a box has no null in a disc about
 a real setting exactly when its responses at that setting are within the radius of the disc.
@@ -2935,6 +3116,21 @@ For every pair of log-weights on the two boxes and a direction on each, the curv
 `2 Var_τ(R_half) − Var_τ(R_full)` is the derivative of the slope `2 ⟨R_half⟩_τ − ⟨R_full⟩_τ`, and
 a bound `κ` of it on `[0, 1]` bounds the whole tilt by the slope at zero plus `κ/2`.
 
+The numbers at the order of the setting. A numerical record of 2026-12-21 (not a statement of
+the library) reads the two quantities in the quadratic model of the stapled step at the sharpness
+`a = 8β`, for one Lie component and equal settings on the two sides, the constant fields apart.
+On the full boxes of 8, 12 and 16 sites an axis the slope at tilt zero is `−1.707`, `−0.469`,
+`−0.201`, and the curvature is positive on `[0, 1]`, at most `1.019`, `0.227`, `0.055`; the slope
+plus half of that bound is `−1.197`, `−0.356`, `−0.173`. Both fall with the side, the slope as
+its third inverse power. The fluctuation integral of the cells adds `−0.083`, `−0.0020`,
+`−0.00004` to the slope, a part of the values above. At a fine setting `x` times the coarse one
+the slope gains `(3/2)(x − 1)` a component as the side grows. For SU(2) at the sides
+`32 · 13728` and beyond the left side of the second inequality is then `(9/2)(x − 1)` to the
+first order in `x − 1`, below `131/6300` when `x − 1 ≤ 0.0046`. That term is the count of the
+constant fields, which this model sets apart: with a mass on both quadratic forms and the
+constant fields kept, the same record reads `0.00004` for it at 16 sites an axis, where the
+model without a mass reads `0.026`, and what is left falls with the side at the rate of the mass.
+
 **Proven** (`simple_gap_along_lastCold_and_tendsto_of_slice_terms`,
 `simple_unboundedCold_of_doubled_step_below`, `comparison_step_le_of_slice_terms`,
 `comparison_step_le_of_energy_bounds`, `boxFull4D_two_mul_eq_cons4`,
@@ -3170,6 +3366,384 @@ colder box stands in front of the step from slice terms and of the bound at tilt
 the loss `1/45 − δ(J(N) + 1)`: each asks its inequalities only at the pairs of a setting and a
 side where the colder box reads at most `δ(J(N) + 1)`, and the walk form itself gives the
 three conclusions.
+
+**Proven** (`swapDefect4D_eq_tiltSlope_zero_add_integral_tiltCurvature`,
+`swapDefect4D_le_of_tiltSlope_zero_and_ceiling`,
+`swapDefect4D_le_of_tiltSlope_zero_and_affine_ceiling`,
+`swapDefect4D_le_of_tiltSlope_zero_and_pieces`, `swapDefect4D_le_of_effShift_and_ceiling`,
+`simple_gap_along_lastCold_and_tendsto_of_stapled_slope_and_ceiling_below`,
+`simple_gap_along_lastCold_and_tendsto_of_effShift_and_ceiling_where_cold_at_a_depth`,
+`continuous_tiltCurvature`, `integral_one_sub_mul_const`, `integral_one_sub_mul_affine`).
+*The curvature of the tilt enters the step with the weight `1 − τ`: half of its greatest value
+is replaced by its weighted integral.* For one stapled block step from the side `2L` at `β_f`
+to the side `L` at `β_c`, every continuous reading of a square, every sharpness of the kernel
+and all settings `β_f, β_c ≥ 0`,
+
+    A(β_f; 2L)  =  A(β_c; L) + ( 2 ⟨R_half⟩ − ⟨R_full⟩ )
+                   + ∫₀¹ (1 − τ) ( 2 Var_τ(R_half) − Var_τ(R_full) ) dτ,
+
+an equality: the curvature is a continuous function of the tilt. With a function `κ(τ)` above
+the curvature on `[0, 1]`,
+
+    A(β_f; 2L)  ≤  A(β_c; L) + ( 2 ⟨R_half⟩ − ⟨R_full⟩ ) + ∫₀¹ (1 − τ) κ(τ) dτ.
+
+For a constant `κ` the integral is `κ/2`, the bound of the statements before. For
+`κ(τ) = c₀ + c₁ τ` it is `c₀/2 + c₁/6`. For `[0, 1]` cut in `m` equal pieces, with a bound `c_j`
+of the curvature on the piece from `j/m` to `(j+1)/m`, it is at most
+
+    Σ_{j<m}  c_j · ( 2 (m − j) − 1 ) / ( 2 m² ),
+
+weights that add up to `1/2` and fall from `(2m − 1)/(2m²)` on the first piece to `1/(2m²)` on
+the last. The three conclusions follow with the integral in the place of `κ/2`: from
+
+    2 ⟨R_half⟩ − ⟨R_full⟩ + ∫₀¹ (1 − τ) κ(τ) dτ  ≤  131/6300
+
+at one colder setting `β_c ≤ β_f − Δ`, at every setting `β_f ≥ c` and every side
+`N ≥ 32 · 13728`; and on the walk at a depth, asked only where the box of the side `2K` at
+`β_c` reads at most `δ(J(N) + 1)`, from
+
+    2 ⟨log P_half⟩ − ⟨log P_full⟩ + ∫₀¹ (1 − τ) κ(τ) dτ + ( 8 β_c K (2d+1) n₁ + 1 ) · δ(J(N)+1)  ≤  1/45.
+
+The numbers at the first order below the setting. A numerical record of 2026-12-21 (not a
+statement of the library) reads the slope and the curvature of the tilt for SU(2) to the order
+`1/β`, from the one-loop determinants at a long plane wave on boxes of one shape, 8 to 48 coarse
+sites, carried to the limit of the size. Let `s(τ)` be the shift of the setting that the action
+`(1 − τ)` plaquette `+ τ` blocked has against the plaquette action on long waves, and `f` the
+fall of the coefficient of the action in the step. At a fine setting `Δ` above the coarse one
+the slope at tilt zero is `A′ · (Δ + s′(0) − f)` to this order and the curvature at the tilt `τ`
+is `A′ · s″(τ)`, `A′` the slope of 4.1 of the comparison in the setting. This is a derivation at
+the desk; the record checks it at the end of the tilt, where it says that the blocked theory at
+`β` is the plaquette theory one one-loop step lower: at the sharpness `a = 8β` the record reads
+`s(1) + 11 log 2/(6π²) = 0.464776` against `f = 0.464770`, from two calculations that share no
+part, and the two agree within `0.00006` at the four other sharpnesses of the table.
+
+    a/β     f        s′(0)    s′(0) − f    s″(0)     s″(1)     ∫(1−τ)s″    half of the greatest s″
+     8     0.4648   0.2553   −0.2095      0.0996    0.5039     0.0807      0.2520
+    12     0.4441   0.2802   −0.1639      0.0414    0.1877     0.0352      0.0938
+    16     0.4320   0.2968   −0.1352     −0.0072    0.0713     0.0065      0.0356
+    24     0.4188   0.3198   −0.0991     −0.0849   −0.0177    −0.0296     −0.0088
+    32     0.4117   0.3346   −0.0772     −0.1417   −0.0517    −0.0515     −0.0259
+
+In every row the fourth and the seventh columns add up to `−0.1288` within `0.0001`, the one-loop
+step: with the weighted integral the slope and the curvature add up to `A′ · (Δ − 0.1288)` at
+every sharpness. With half of the greatest curvature they add up to `A′ · (Δ + 0.0425)` at
+`a = 8β`, to `A′ · (Δ − 0.0996)` at `a = 16β` and to `A′ · (Δ − 0.1079)` at `a = 24β`. The
+curvature rises along the tilt at every sharpness; it is positive on the whole tilt up to
+`a = 12β` and negative on the whole tilt from `a = 24β` on. The tilt is straight to this order
+near `a = 17β`, and there `s′(0) − f` is the one-loop step itself. Where the comparison counts
+the constant fields as the quadratic model does, `A′ = (9/2)/β`, and the coefficient of `1/β`
+in the slope at equal settings is `−0.943`, `−0.608`, `−0.446` at `a = 8β`, `16β`, `24β`.
+
+**Proven** (`exists_le_of_fall_while_above`, `unboundedCold_of_fall_under_doubling`,
+`swapDefect4D_cold_of_fall_above_one_fortyfifth`,
+`unboundedCold_of_fall_above_one_fortyfifth`,
+`swapDefect4D_double_sub_eq_equalCoupling_tilt`,
+`swapDefect4D_double_le_of_equalCoupling_tilt_ceiling`,
+`unboundedCold_of_equalCoupling_stapled_fall`,
+`simple_gap_along_lastCold_and_tendsto_of_fall_under_doubling`,
+`simple_gap_along_lastCold_and_tendsto_of_equalCoupling_stapled_fall`).
+*At one setting: a comparison that falls under each doubling of the side while it is above
+`1/45` ends in a cold box, and the doubling at one setting is the stapled step at equal
+settings.* Let `β` be one setting, `N₀ ≥ 1` a base side and `δ > 0`, and suppose that
+
+    A(β; 2^{k+1} N₀)  ≤  A(β; 2^k N₀) − δ        whenever   A(β; 2^k N₀) > 1/45.
+
+Then there is a `k` with `k δ ≤ max(A(β; N₀) − 1/45, 0) + δ` such that the box of the side
+`16 · 2^k N₀` is cold at `β`. A sequence that falls by `δ` while it is above a bar is under the
+bar at some index, and from `1/45` four doublings at the same setting reach `1/80`, by 4.1. The
+two boxes of the hypothesis are at the one setting `β`. If the hypothesis holds at every
+setting from some `β₀` on, with a base side and a fall that may depend on the setting, every
+such setting has a cold box, cold boxes exist beyond every bound, and the three conclusions
+follow. For a function of a setting and a side that is not the comparison of a group, the same
+holds with the bar `1/80` in both places. The doubling at one setting is itself a step of the
+stapled kernel. For every continuous reading of a square, every sharpness of the kernel and
+every setting `β ≥ 0`,
+
+    A(β; 2L) − A(β; L)  =  ( 2 ⟨R_half⟩ − ⟨R_full⟩ )
+                           + ∫₀¹ (1 − τ) ( 2 Var_τ(R_half) − Var_τ(R_full) ) dτ,
+
+the identity of the statement before at `β_f = β_c = β`: `R_half` and `R_full` are the
+logarithms of the factor of 6.2 of the stapled step from the side `2L` at `β` to the side `L`
+at the same `β`. So the fall may be asked of that step: with a function `κ(τ)` above its
+curvature on `[0, 1]`,
+
+    2 ⟨R_half⟩ − ⟨R_full⟩ + ∫₀¹ (1 − τ) κ(τ) dτ  ≤  −δ
+
+on the sides `2^k N₀` that read above `1/45`.
+
+**Proven** (`swapDefect4D_dyadic_le_one_fortyfifth`, `fall_above_one_fortyfifth_of_le`,
+`exists_fall_base_iff_coldCoupling`, `unboundedCold_iff_fall_at_unbounded_couplings`,
+`swapDefect4D_cold_of_equalCoupling_stapled_fall_at_one_coupling`,
+`coldSequence_of_fall_at_one_coupling_and_sandwich`,
+`coldSequence_of_equalCoupling_stapled_fall_at_one_coupling_and_sandwich`).
+*With the base side free, the fall at a setting is a cold box at that setting; on a base side
+given in advance, the fall at one setting above the ultraviolet threshold is the anchor.* A
+side that reads at most `1/45` at `β` keeps every doubled side at most `1/45` at `β`, since
+`(171/4) · (1/45)² = 19/900 ≤ 1/45` in the doubling law of 4.1. Along the doublings of such a
+side no reading is above the bar, so the hypothesis of the statement before holds there with
+every `δ`. Hence, at each setting `β`, a base side and a fall as in that hypothesis exist if
+and only if some box is cold at `β` (`ColdCoupling`), and cold boxes exist beyond every bound
+if and only if such a base side and fall exist at settings beyond every bound.
+
+On a base side `N₀` given in advance the hypothesis is a statement of its own: the reading of
+`N₀` and of each of its doublings falls by `δ` until it is at most `1/45`, after at most
+`max(A(β; N₀) − 1/45, 0)/δ + 1` doublings. It may be asked of the stapled step at equal
+settings. At one setting `β ≥ 0`, if on every side `2^k N₀` that reads above `1/45` some
+sharpness and some `κ(τ)` above the curvature of that step have
+
+    2 ⟨R_half⟩ − ⟨R_full⟩ + ∫₀¹ (1 − τ) κ(τ) dτ  ≤  −δ,
+
+then the box of the side `16 · 2^k N₀` is cold at `β` for a `k` within that count.
+
+That cold box is the box the statement on the anchor above asks. Let `(G, L)` be a compact
+connected simple Lie group and `β ≥ β_uv`, `β ≥ 0`, one setting. If the reading at `β` falls by
+`δ` under each doubling of the base side `N₀` while it is above `1/45`, or if the stapled step
+at equal settings has the fall of the display on those sides, then, with the two size
+conditions and the ultraviolet cold-tilt sandwich above `β_uv`, there is a cold sequence with
+summable two-loop steps on the base side `16 · 2^k N₀`
+(`coldSequence_of_one_cold_box_and_sandwich` at that side).
+
+**Proven** (`equalCoupling_tilt_fall_iff`, `equalCoupling_tilt_le_of_le_one_fortyfifth`,
+`fall_on_base_iff_coldCoupling_and_strict`, `equalCoupling_tilt_le_of_step_and_rise`,
+`swapDefect4D_add_le_of_defectSlope_ge`, `equalCoupling_tilt_le_of_step_and_slope`,
+`EqualCouplingTiltPaysTheRise`, `equalCouplingTiltPaysTheRise_iff_oneSided_matching`,
+`coldSequence_of_entry_and_equalCoupling_tilt_paying_the_rise`,
+`su2_coldSequence_of_equalCoupling_tilt_paying_the_rise`).
+*The stapled step at equal settings falls on every box that reads at most `1/45`; along the
+two-loop orbit, its fall paying the rise of the comparison is the one-sided matching.* Write
+
+    T(β; L)  =  ( 2 ⟨R_half⟩ − ⟨R_full⟩ ) + ∫₀¹ (1 − τ) ( 2 Var_τ(R_half) − Var_τ(R_full) ) dτ
+
+for the stapled step from the side `2L` at `β` to the side `L` at the same `β`. By the identity
+of the doubling, `T(β; L) = A(β; 2L) − A(β; L)` at every sharpness. At one side the fall asked
+of the step under a function above its curvature and the fall of the comparison are one
+statement: some sharpness and some `κ(τ)` above the curvature on `[0, 1]` have
+`2 ⟨R_half⟩ − ⟨R_full⟩ + ∫₀¹ (1 − τ) κ(τ) dτ ≤ −δ` if and only if `A(β; 2L) ≤ A(β; L) − δ`.
+
+(i) *Where the box reads at most `1/45`.* For every sharpness, every setting `β ≥ 0` and every
+side `L` with `A(β; L) ≤ 1/45`,
+
+    T(β; L)  ≤  − A(β; L) / 20,
+
+with no hypothesis beyond the reading of the box: the doubling law of 4.1 gives
+`A(β; 2L) ≤ (171/4) · A(β; L)² ≤ (19/20) · A(β; L)`.
+
+(ii) *On a base side given in advance.* At a setting `β` and a base side `N₀ ≥ 1`, a `δ > 0`
+with `A(β; 2^{k+1} N₀) ≤ A(β; 2^k N₀) − δ` wherever `A(β; 2^k N₀) > 1/45` exists if and only if
+some box is cold at `β` and the comparison falls strictly at each side `2^k N₀` that reads
+above `1/45`. For a cold side `N` those sides are fewer than `32 N`, since every side from
+`32 N` on reads at most `1/700` (`carrier_far`), and `δ` is the least of their falls.
+
+(iii) *From a step between two settings and the rise of the comparison.* If
+`A(β; 2L) ≤ A(b; L) + ℓ` for a setting `0 ≤ b ≤ β`, the slope of 4.1 at the side `L` is at
+least `σ` on `[b, β]`, and `ℓ + δ ≤ σ (β − b)`, then `T(β; L) ≤ −δ`. The step pays up to the
+loss `ℓ`, and the rise of the comparison over `[b, β]`, at least `σ (β − b)`, pays the rest.
+
+(iv) *Along the two-loop orbit.* Let `x_k` be the orbit of a setting `x₀ > 0` under the
+two-loop step `T₂(y) = y + c₁ log 2 + (51/121) c₁² log 2 / y` (`carrierTwoLoopStep`, with `c₁`
+the one-loop slope of the carrier), and `N_k = 2^k M` for a base side `M ≥ 1`. At every `k`
+
+    T(x_{k+1}; N_k) + ( A(x_{k+1}; N_k) − A(x_k; N_k) )  ≤  δ_k,
+
+with a function above the curvature in the place of the curvature, if and only if at every `k`
+
+    A(x_{k+1}; N_{k+1})  ≤  A(x_k; N_k) + δ_k,
+
+the one-sided matching. So from one box under the bar by `Δ` at `x₀`, and losses `δ_k` whose
+partial sums are at most `Δ`, the first display gives a cold sequence with summable two-loop
+steps on the base `M`. For SU(2) that box is in hand: for every `Δ < 1/80` there is a base side
+`M` such that, from every setting `0 < x₀ ≤ 241/2000`, the first display alone gives the
+sequence.
+
+**Proven** (`swapDefect4D_far_of_cold_side`, `swapDefect4D_far_of_side_under_one_fortyfifth`,
+`cold_orbit_rungs_iff_coldCouplings`, `su2_first_rung_iff_coldCoupling`,
+`su2_first_rung_of_side_two`). *The first rungs of the cold orbit are cold settings, and the
+first rung of SU(2) is one inequality on the box of side 2.* Let `x_k` be the orbit of a
+setting `x₀` under the two-loop step and `K ≥ 0`. There is a base side `M₁` such that for every
+`M ≥ M₁` and every `k ≤ K` the box of side `2^k M` reads at most `1/700` at `x_k`, if and only
+if each of the settings `x₀, …, x_K` has a cold box. A cold side `N` makes every side from
+`32 N` on read at most `1/700` (`carrier_far`), and the base `32 (N₀ + … + N_K)` serves the
+`K + 1` settings at once. So a finite stretch of the cold orbit is a list of cold settings;
+beyond that list the whole orbit asks one base side for every `k`.
+
+For SU(2) and `0 < x₀ ≤ 241/2000` the box at `x₀` is in hand (2.9), and the first rung is the
+next point alone: the box of side `M` at `x₀` and the box of side `2M` at `x₁ = T₂(x₀)` read at
+most `1/700` for every large `M` if and only if `x₁` has a cold box. If the box of side 2 reads
+at most `1/45` at `x₁`, the box of side 32 is cold at `x₁` (4.1), and for every large `M`
+
+    A(x₁; 2M)  ≤  A(x₀; M) + 1/700,        A(x₀; M) ≤ 1/700,
+
+the first inequality of the one-sided matching. From every `x₀ > 0` the point `x₁` is at or
+above `8/25` (`su2_carrierTwoLoopStep_ge`); the cold windows of SU(2) in the library end at
+`187/1000` (`su2ColdWindowUpTo_187_thousandths`). The hypothesis on the box of side 2 at `x₁`
+is the statement the first rung stands on.
+
+**Proven** (`swapDefect4D_le_of_eventually_normTrace_le_exp`,
+`swapDefect4D_le_two_mul_of_eventually_excited_le`,
+`eventually_normTrace_le_exp_of_swapDefect4D_le`, `su2_first_rung_of_normTrace`). *The first
+rung on the levels of the slice `4³`.* In the notation of 2.4, at a truncation `K` write
+`1 + r_t` for the sum of the `t`-th powers of the levels of a slice over the `t`-th power of
+its top level (`normTrace`). The box of side `N` has `N` stops on the time knob and the slice
+`(2N)³`. For every compact group, every continuous unitary representation, every `β ≥ 0` and
+every side `N`:
+
+    1 + r_N ≤ exp(a/2) at every large truncation        gives   A(β; N) ≤ a,
+    r_N ≤ ε at every large truncation                   gives   A(β; N) ≤ 2ε,
+    A(β; N) ≤ a   gives, for every ε > 0,   1 + r_N ≤ exp(a + ε) at every large truncation.
+
+These are the two bounds `1 + r_t ≤ e^D ≤ (1 + r_t)²` of 2.4, carried from every truncation to
+the wave itself: the truncated comparisons tend to the comparison of the box
+(`tendsto_polyAxis0Defect`), and on the cube the comparison is the one of 2.5 at `L = N` over
+the slice `(2N)³` (`swapDefect4D_eq_exactAxis0Defect_cubeRep`).
+
+For SU(2), `0 < x₀ ≤ 241/2000` and `x₁ = T₂(x₀)`: if at the setting `x₁` the slice `4³` has
+`1 + r_2 ≤ exp(1/90)` at every large truncation, then `x₁` has a cold box and the first
+inequality of the one-sided matching holds, as in the statement above. The first rung is one
+inequality on the levels of one slice: on the slice `4³` at `x₁`, the squares of the ratios of
+the levels beneath the top one to the top one sum to at most `exp(1/90) − 1 = 0.01117`. To the
+leading order of the series that sum is `240 t⁸`, which is `1.13·10⁻⁴` at `0.3296` (not a
+statement of the library).
+
+**Proven** (`normTrace_two_sub_one_le_trialBound`, `normTrace_two_le_polyPartition4D_mul_sq`,
+`exists_trialBound_eq_excited_trace`, `swapDefect4D_two_le_of_eventually_trialBound_le`,
+`eventually_exists_trialBound_le_of_swapDefect4D_two_le`, `su2_first_rung_of_trial_vectors`,
+`sum_sq_sub_sq_le_deflatedSq`, `sum_sq_deflate`, `deflatedSq_nonneg`,
+`form_le_of_eigenvalues_le`, `mulVec_sq_le_of_eigenvalues`, `dotProduct_mulVec_self_pos`,
+`exists_unit_eigenvector`, `trialBound_of_eigenvector`, `mulVec_sq_le_gramTopEig_mul`,
+`trace_mul_self_eq_sum_gramEig_sq`; the definitions `deflate`, `deflatedSq`, `trialBound`).
+*A trial vector bounds the levels beneath the top one at two stops of the time knob.* At a
+truncation `K` let `T` be the symmetric matrix of the slice whose powers have the totals as
+their traces (2.3; `gramSlice`), with levels `λ_i ≥ 0` and top level `λ₀`. Take any vector `v`
+of its space with `q = v·Tv > 0`, write `t = Tv`, and take the vector out of the matrix:
+
+    T_v = T − t tᵀ / q,        so that   T_v v = 0.
+
+Then, for every compact group, every continuous unitary representation, every `β ≥ 0`, every
+slice and every truncation,
+
+    r_2 = Σ_{i ≥ 1} (λ_i / λ₀)²   ≤   tr(T_v²) · ( q / (t·t) )²,
+    tr(T_v²) = tr(T²) − 2 (t·Tt)/q + ( (t·t)/q )²,
+
+and `tr(T_v²)` is the sum of the squares of the entries of `T_v`. Two steps give it, and
+neither orders the levels. With `a = (t·t)/q`: the top level is at least `a`; and since
+`t·Tt ≤ λ₀ (t·t)`,
+
+    tr(T_v²)  ≥  Σ_i λ_i² − 2 λ₀ a + a²  =  ( Σ_i λ_i² − λ₀² ) + ( λ₀ − a )².
+
+The bound loses nothing: at a unit vector of the top level it is an equality. In its plain
+form `1 + r_2 ≤ Z_K(2) · ( q/(t·t) )²`, with `Z_K(2)` the truncated total of two stops of the
+time knob over the slice (`polyPartition4D`).
+
+The box of side 2 has two stops and the slice `4³`. If at every large truncation some `v` has
+the right side of the first display at most `ε`, the box reads at most `2ε`; if the box reads
+at most `a`, then for every `ε > 0`, at every large truncation, some `v` has it at most
+`exp(a + ε) − 1`. For SU(2), `0 < x₀ ≤ 241/2000` and `x₁ = T₂(x₀)`: if at the setting `x₁`, at
+every large truncation, some `v` has it at most `exp(1/90) − 1`, then `x₁` has a cold box and
+the first inequality of the one-sided matching holds, as in the statement above. The first rung
+is now one sum of squares on the slice `4³` at `x₁`, read with a trial vector of one's choice:
+the squares of the entries of `T_v`, times `( q/(t·t) )²`, at most `0.01117`.
+
+**Proven** (`normTrace_two_sub_one_le_topTraceBound`, `normTrace_two_sub_one_le_of_layer_bound`,
+`deflate_form_le_of_layer_bound`, `deflate_form_eq_integral`, `dotProduct_gramSlice_mulVec`,
+`gramSlice_form_nonneg`, `trace_gramSlice_eq_polyPartition4D`, `deflatedSq_le_top_mul_trace`,
+`sum_sq_le_top_mul_trace`, `deflate_form_nonneg`, `deflate_isHermitian`,
+`dotProduct_deflate_mulVec`, `trace_deflate`, `continuous_liftWave`, `integral_mul_liftWave`,
+`polyModeFn_default`, `avgSliceFeat_default`, `liftWave_zeroModeVec`,
+`gramSlice_mulVec_zeroModeVec`, `zeroModeVec_form_pos`,
+`swapDefect4D_two_le_of_eventually_topTraceBound_le`, `su2_first_rung_of_top_and_trace`,
+`su2_first_rung_of_layer_bound`; the definitions `topTraceBound`, `liftWave`, `zeroModeVec`).
+*The sum of squares is at most a top level times a trace, and the top level is a variance of
+the slice.* Keep the notation of the passage above. Each vector `w` of the space of `T` is a
+function on the slice, `F_w = Σ_Γ w_Γ φ_Γ`, with `φ_Γ` the features whose products make `T`
+(`avgSliceFeat`), and
+
+    w·T w′ = ∫ F_w F_w′,        w·T_v w = ∫ F_w² − ( ∫ F_w F_v )² / ∫ F_v²,
+
+the integrals over the slice with every coupler free: taking `v` out of the matrix measures
+each `F_w` by its distance from the line of the trial function `F_v`. So `T_v` has no negative
+level. If `ρ` is at least its top level, that is `w·T_v w ≤ ρ (w·w)` for every `w`, then
+
+    tr(T_v²) ≤ ρ · tr(T_v),        tr(T_v) = Z_K(1) − (t·t)/q,
+    r_2 ≤ ρ · ( Z_K(1) − (t·t)/q ) · ( q/(t·t) )²,
+
+with `Z_K(1)` the truncated total of one stop of the time knob over the slice. The top level
+can be read on the slice itself: for `ρ ≥ 0`, if every continuous function `f` of the slice
+with `∫ f F_v = 0` has
+
+    Σ_Γ ( ∫ φ_Γ f )²  ≤  ρ ∫ f²,
+
+then `w·T_v w ≤ ρ (w·w)` for every `w`. The left side is `∫∫ f(x) L(x, y) f(y)` with
+`L = Σ_Γ φ_Γ ⊗ φ_Γ` the weight of one layer between two slices: `ρ` is the top level of the
+layer on the functions orthogonal to the trial function.
+
+For the trial vector take the one whose function is `h`, the square root of the weight of the
+slice (`halfSpat3D`): then `q = ∫ h² ≥ 1` is the total of the slice alone, `t_Γ = ∫ φ_Γ h`,
+and for a function `f = h ψ` the condition `∫ f h = 0` says that `ψ` has mean zero under the
+law of the slice. The top level is then a bound of a variance: it asks how far one layer can
+correlate a function of mean zero of one slice with the same function of the next.
+
+For SU(2), `0 < x₀ ≤ 241/2000` and `x₁ = T₂(x₀)`: if at the setting `x₁`, at every large
+truncation, some `ρ ≥ 0` bounds the layer of the slice `4³` on the functions orthogonal to `h`
+and has `ρ · ( Z_K(1) − (t·t)/q ) · ( q/(t·t) )² ≤ exp(1/90) − 1`, then `x₁` has a cold box and
+the first inequality of the one-sided matching holds. In a sample of the slice `4³` at `0.3296`
+(heat bath, `1.12·10⁸` sweeps; not a statement of the library) the covariance matrix of the
+240 shortest closed loops under the law of the slice has the top level `1.003`, which the
+layer weight `t⁴` of such a loop turns into `6.9·10⁻⁴`; with the means left in, the same matrix
+has the top level `21.1`, that is `1.45·10⁻²`; the trace, times `t⁴`, is `0.158`.
+
+The numbers at the first rung (not statements of the library). For SU(2) the two-loop step is
+`T₂(y) = y + h + q/y` with `h = 0.128756` and `q = 0.010081`; it is least at `y = 0.100403`,
+where it is `0.329562`. The criterion that carries the window of SU(2) to `187/1000`,
+`110 (2 k β)² < 1` with `k = 2549/10000`, ends at `β = 0.18703` and reads `3.105` at `0.3296`.
+To the leading order of the series in `t = I₂(2β)/I₁(2β)`, the first coefficient of the
+character series of the weight, the box of side 2 reads `480 t⁸`: on the half box, of two
+layers, the 192 tubes over a square of the slice and the 48 planes over a straight line around
+the slice wind the time knob with eight squares each. That is `2.27·10⁻⁴` at `0.3296`, against
+`1/45 = 2.22·10⁻²`. The same term reads `5.32·10⁻³` and `2.00·10⁻²` at `0.50` and `0.60`,
+where the record of 2026-11-20 reads `(5.22 ± 1.55)·10⁻³` and `(1.92 ± 0.17)·10⁻²`. A
+heat-bath run of 2026-12-21, whose stakes were written before it (the half box at `1.25·10⁷`
+sweeps and the full box at `7.2·10⁶` sweeps at each of the settings `0.0206 k`,
+`k = 1, …, 16`), reads the comparison of side 2 at `0.3296` as `(0.6 ± 2.8)·10⁻⁴`, the slope of
+4.1 summed by the trapezoid rule from the setting zero: with five errors it is `1.44·10⁻³`,
+against the bar `1/80 = 1.25·10⁻²`. Its two known answers held: the two means at `0.30` against
+the record, and the value `2t` of both means at `0.0206`.
+
+The numbers at one setting. By the numerical record at the first order below the setting
+(above; not a statement of the library), to the order `1/β` the right side of the identity of
+the doubling is `−0.1288 · A′` at every sharpness: the fall of one doubling on a box far above
+the bar is `0.1288` times the slope of 4.1 of the comparison. A second numerical record
+(heat-bath sampling of SU(2), taken 2026-11-20 and 2026-12-21; not a statement of the library,
+and none of its numbers is a bound) reads `A(β; N)` at the sides 2, 3 and 4. The slope of `A`
+in the setting is `96 N⁴` times the difference of the mean of Wilson's square function in the
+half box and in the full box; each column is the integral of that sampled slope from a setting
+where the box is taken to read zero (`0.30`, `0.30`, `0.90`).
+
+    β        side 2     side 3     side 4
+    1.10     12.872      2.627      0.259
+    1.16     14.874      8.270      2.654
+    1.20     15.491     10.381      6.384
+    1.40     17.083     13.431     10.492
+    2.00     19.208     15.921     12.909
+    2.50     20.173     16.973     13.873
+
+The sampling errors are at most `0.016`, `0.072` and `0.197` in the three columns. In every
+row the side 3 reads less than the side 2 and the side 4 less than the side 3. The values of
+the side 4 above `1.40` were staked before their run: its slope is positive at each of the
+twelve settings `1.40` to `2.50` (the least is `1.586 ± 0.132`), the side 4 stays below the
+side 3 by `2.95` to `3.10`, and `β` times its slope is `3.97` to `5.02` from `2.0` on. That
+product falls with the setting at each side: at the side 2 it reads `6.80 ± 0.07` at `1.5`,
+`4.70 ± 0.06` at `2.0` and `3.91 ± 0.05` at `2.5`; at the side 3, `8.1 ± 0.3`, `5.0 ± 0.2` and
+`4.4 ± 0.2`; at the side 4, `8.7 ± 0.5`, `5.0 ± 0.4` and `4.0 ± 0.3`. It is no constant at
+these sides. The falls the record reads here, `6.30` to `6.47` from the side 2 to the side 4
+between `1.5` and `2.5`, are many times `0.1288 · A′`: at sides this small the first order in
+`1/β` is not their main part.
+The slope of a side is greatest at `1.04`, `1.12`, `1.18` for the sides 2, 3, 4: the place of
+the rise moves up with the side. In thermal words the half box is the theory at the
+temperature `1/N` in the volume `(2N)³` and the full box the same volume at `1/(2N)`; with the
+pressure `p = (T/V) log Z`, `A` is `16 p/T⁴` at `1/N` less `p/T⁴` at `1/(2N)`. For the circle
+group the same record reads `10.57`, `9.67`, `6.25` at the sides 2, 3, 4 at `β = 1.10`, so its
+readings fall with the side at these sides too; its slope is greatest at `0.94`, `1.00`,
+`1.00`, a place that stops moving with the side.
 
 **Proven** (`tiltSlope_zero_le_of_twoSlice_sandwich`,
 `swapDefect4D_le_of_twoSlice_sandwich_and_curvature`, `StapledTwoSliceSandwich`,
@@ -4949,6 +5523,14 @@ nothing else (4.5, 4.6).
 | `exp_fortythree_mul_sub_one_le`, `box_twoSliceFn_family_mean_shift_of_le`, `comparison_step_le_of_twoSlice_terms`, `unboundedCold_of_step_below_two_deep_cold_couplings`, `simple_unboundedCold_of_two_deep_step_below`, `TwoSliceTermStep`, `swapDefect4D_le_of_twoSliceTermStep`, `simple_gap_along_lastCold_and_tendsto_of_twoSliceTermStep_where_cold_at_a_depth`, `simple_gap_along_lastCold_and_tendsto_of_twoSliceTermStep_at_a_depth` | `StepOfTheComparisonFromTermsOnTwoSlicesWithTheFirstOrderPartPaid4D` |
 | `one_sub_exp_neg_le_mul_exp_of_deriv_le`, `mul_exp_neg_le_one_sub_exp_neg_of_le_deriv`, `le_two_mul_of_one_sub_exp_neg_le`, `sliceEnergy`, `sliceTiltDefect`, `sliceTiltDefect_zero`, `tiltGram`, `tiltIns`, `poly_integral_prod_eq_trace_pow`, `poly_integral_prod_mul_eq_trace`, `tilted_slice_shift_abs_le`, `hasDerivAt_sliceTiltDefect`, `abs_sliceTiltSlope_le`, `one_sub_exp_neg_sliceTiltDefect_le`, `mul_exp_neg_le_one_sub_exp_neg_sliceTiltDefect`, `comparison_step_le_of_slice_potential`, `comparison_step_mul_law_of_slice_potential`, `comparison_step_le_of_slice_potential_of_cold`, `simple_gap_along_lastCold_and_tendsto_of_slice_potential`, `simple_gap_along_lastCold_and_tendsto_of_slice_potential_at_a_depth` | `MultiplicativeLawOfTheComparisonUnderASliceEnergyAtEverySlice4D` |
 | `effShift`, `polymerRem_stapled_eq`, `continuous_coarseEffAction_stapled`, `continuous_wilsonAction4D_eff`, `ymExpect4D_polymerRem_stapled`, `tiltSlope_zero_eq_effShift_sub`, `tiltSlope_zero_le_effShift_add`, `effShift_sub_le_tiltSlope_zero`, `swapDefect4D_le_of_effShift_and_curvature`, `simple_gap_along_lastCold_and_tendsto_of_deep_step_below`, `simple_gap_along_lastCold_and_tendsto_of_sliceTermStep_where_cold_at_a_depth`, `simple_gap_along_lastCold_and_tendsto_of_tiltZeroSlopeBound_where_cold_at_a_depth`, `simple_gap_along_lastCold_and_tendsto_of_effShift_and_curvature_where_cold_at_a_depth` | `EffectiveActionInTheSlopeAtTiltZeroAndBudgetsWhereTheColderBoxIsDeepCold4D` |
+| `integral_one_sub_mul_const`, `integral_one_sub_mul_affine`, `continuous_tiltCurvature`, `swapDefect4D_eq_tiltSlope_zero_add_integral_tiltCurvature`, `swapDefect4D_le_of_tiltSlope_zero_and_ceiling`, `swapDefect4D_le_of_tiltSlope_zero_and_affine_ceiling`, `swapDefect4D_le_of_tiltSlope_zero_and_pieces`, `swapDefect4D_le_of_effShift_and_ceiling`, `simple_gap_along_lastCold_and_tendsto_of_stapled_slope_and_ceiling_below`, `simple_gap_along_lastCold_and_tendsto_of_effShift_and_ceiling_where_cold_at_a_depth` | `WeightedIntegralOfTheCurvatureOfTheStapledTiltAndTheStepFromTheSlopeAtTiltZero4D` |
+| `exists_le_of_fall_while_above`, `unboundedCold_of_fall_under_doubling`, `swapDefect4D_cold_of_fall_above_one_fortyfifth`, `unboundedCold_of_fall_above_one_fortyfifth`, `swapDefect4D_double_sub_eq_equalCoupling_tilt`, `swapDefect4D_double_le_of_equalCoupling_tilt_ceiling`, `unboundedCold_of_equalCoupling_stapled_fall`, `simple_gap_along_lastCold_and_tendsto_of_fall_under_doubling`, `simple_gap_along_lastCold_and_tendsto_of_equalCoupling_stapled_fall` | `FallOfTheReadingUnderADoublingAtOneCouplingGivesColdBoxesAtUnboundedCouplings4D` |
+| `swapDefect4D_dyadic_le_one_fortyfifth`, `fall_above_one_fortyfifth_of_le`, `exists_fall_base_iff_coldCoupling`, `unboundedCold_iff_fall_at_unbounded_couplings`, `swapDefect4D_cold_of_equalCoupling_stapled_fall_at_one_coupling`, `coldSequence_of_fall_at_one_coupling_and_sandwich`, `coldSequence_of_equalCoupling_stapled_fall_at_one_coupling_and_sandwich` | `AnchorOfTheTargetFromAFallOfTheReadingAtOneCouplingAndTheConverseOfTheFall4D` |
+| `equalCoupling_tilt_fall_iff`, `equalCoupling_tilt_le_of_le_one_fortyfifth`, `fall_on_base_iff_coldCoupling_and_strict`, `equalCoupling_tilt_le_of_step_and_rise`, `swapDefect4D_add_le_of_defectSlope_ge`, `equalCoupling_tilt_le_of_step_and_slope`, `EqualCouplingTiltPaysTheRise`, `equalCouplingTiltPaysTheRise_iff_oneSided_matching`, `coldSequence_of_entry_and_equalCoupling_tilt_paying_the_rise`, `su2_coldSequence_of_equalCoupling_tilt_paying_the_rise` | `FallOfTheTiltAtEqualCouplingsOnColdBoxesAndTheMatchingAlongTheTwoLoopOrbit4D` |
+| `swapDefect4D_far_of_cold_side`, `swapDefect4D_far_of_side_under_one_fortyfifth`, `cold_orbit_rungs_iff_coldCouplings`, `su2_first_rung_iff_coldCoupling`, `su2_first_rung_of_side_two` | `FirstRungsOfTheColdOrbitAreColdCouplingsAndTheFirstRungOfSU2OnTheSideTwo4D` |
+| `swapDefect4D_le_of_eventually_normTrace_le_exp`, `swapDefect4D_le_two_mul_of_eventually_excited_le`, `eventually_normTrace_le_exp_of_swapDefect4D_le`, `su2_first_rung_of_normTrace` | `FirstRungOfSU2FromTheNormalisedTraceOfTheSliceAtTheTimeTwo4D` |
+| `form_le_of_eigenvalues_le`, `mulVec_sq_le_of_eigenvalues`, `dotProduct_mulVec_self_pos`, `deflate`, `deflatedSq`, `trialBound`, `sum_sq_deflate`, `deflatedSq_nonneg`, `sum_sq_sub_sq_le_deflatedSq`, `exists_unit_eigenvector`, `trialBound_of_eigenvector`, `mulVec_sq_le_gramTopEig_mul`, `trace_mul_self_eq_sum_gramEig_sq`, `normTrace_two_sub_one_le_trialBound`, `normTrace_two_le_polyPartition4D_mul_sq`, `exists_trialBound_eq_excited_trace`, `swapDefect4D_two_le_of_eventually_trialBound_le`, `eventually_exists_trialBound_le_of_swapDefect4D_two_le`, `su2_first_rung_of_trial_vectors` | `TrialVectorBoundOfTheExcitedTraceOfTheGramSliceAtTheTimeTwo4D` |
+| `dotProduct_deflate_mulVec`, `trace_deflate`, `deflate_isHermitian`, `deflate_form_nonneg`, `sum_sq_le_top_mul_trace`, `deflatedSq_le_top_mul_trace`, `topTraceBound`, `liftWave`, `dotProduct_gramSlice_mulVec`, `gramSlice_form_nonneg`, `deflate_form_eq_integral`, `trace_gramSlice_eq_polyPartition4D`, `normTrace_two_sub_one_le_topTraceBound`, `continuous_liftWave`, `integral_mul_liftWave`, `deflate_form_le_of_layer_bound`, `zeroModeVec`, `polyModeFn_default`, `avgSliceFeat_default`, `liftWave_zeroModeVec`, `gramSlice_mulVec_zeroModeVec`, `zeroModeVec_form_pos`, `normTrace_two_sub_one_le_of_layer_bound`, `swapDefect4D_two_le_of_eventually_topTraceBound_le`, `su2_first_rung_of_top_and_trace`, `su2_first_rung_of_layer_bound` | `TopLevelTimesTraceBoundOfTheDeflatedGramSliceAtTheTimeTwo4D` |
 | `ymExpect4D_polymerRem_stapled_congr_coarse`, `continuous_polymerRem_stapled`, `tiltSlope_zero_le_of_twoSlice_sandwich`, `swapDefect4D_le_of_twoSlice_sandwich_and_curvature`, `StapledTwoSliceSandwich`, `swapDefect4D_le_of_stapledTwoSliceSandwich`, `simple_gap_along_lastCold_and_tendsto_of_stapledTwoSliceSandwich_where_cold_at_a_depth` | `SlopeAtTiltZeroOfTheStapledStepFromTermsOnTwoSlicesAndTheStepWithTheCurvature4D` |
 | `abs_two_mul_mean_sub_mean_of_slab_terms`, `comparison_step_le_of_slab_terms`, `tiltSlope_zero_le_of_energy_sandwich`, `swapDefect4D_le_of_energy_sandwich_and_curvature`, `tiltSlope_zero_le_of_slab_sandwich`, `swapDefect4D_le_of_slab_sandwich_and_curvature`, `SlabTermStep`, `swapDefect4D_le_of_slabTermStep`, `slabTermStep_of_tiltVar`, `StapledSlabSandwich`, `swapDefect4D_le_of_stapledSlabSandwich`, `simple_gap_along_lastCold_and_tendsto_of_slabTermStep_where_cold_at_a_depth`, `simple_gap_along_lastCold_and_tendsto_of_stapledSlabSandwich_where_cold_at_a_depth` | `StepOfTheComparisonFromTermsOfSlabsWithTheFirstOrderPartPaid4D` |
 | `tiltMean_wilson_zero`, `comparison_step_le_of_energy_bounds_slope_and_curvature`, `comparison_step_le_of_slab_terms_and_curvature`, `SlabTermCurvatureStep`, `swapDefect4D_le_of_slabTermCurvatureStep`, `simple_gap_along_lastCold_and_tendsto_of_slabTermCurvatureStep_where_cold_at_a_depth` | `StepFromTermsOfSlabsWithTheCurvatureOfTheTiltOfTheTwoEnergies4D` |
@@ -4974,6 +5556,8 @@ nothing else (4.5, 4.6).
 | `relRate`, `relRate_pos`, `barW`, `barB`, `hasDerivAt_barW_comp`, `hasDerivAt_barB_comp`, `one_sub_exp_neg_le_rpow_of_deriv_lt_rate_mul_relRate`, `one_sub_exp_neg_le_rpow_of_deriv_le_relRate`, `le_of_one_sub_exp_neg_le_one_div_46`, `RelativeSlopeRateAtCold`, `RelativeSlopeBoundAtCold`, `relativeSlopeRateAtCold_mono`, `one_sub_exp_neg_swapDefect4D_le_rpow_of_relativeSlopeRateAtCold`, `exp_neg_mul_log_le_log_of_relativeSlopeRateAtCold`, `one_sub_exp_neg_swapDefect4D_le_rpow_of_relativeSlopeBoundAtCold`, `swapDefect4D_le_of_relativeSlopeRateAtCold`, `swapDefect4D_le_of_relativeSlopeBoundAtCold`, `deepBar_succ_rpow_le`, `simple_gap_along_lastCold_and_tendsto_of_relative_rate_where_cold_at_a_depth`, `simple_gap_along_lastCold_and_tendsto_of_relative_rate_integral_where_cold_at_a_depth`, `simple_gap_along_lastCold_and_tendsto_of_relative_slope_where_cold_at_a_depth` | `RelativeSlopeAlongTheTiltOfTheStapledStepAndRatesPaidByADepth4D` |
 | `swapDefect4D_le_taylor_of_curvature_forward`, `swapDefect4D_double_le_bar_of_slope_and_curvature`, `lastColdOf_add_le_double_of_slope_at_bar_and_curvature`, `slope_or_curvature_large_of_failed_gain`, `lastColdOf_dyadic_ge_of_slope_at_bar_and_curvature`, `lastColdOf_test_ladders_ge_of_slope_at_bar_and_curvature`, `unboundedCold_of_log_slope_at_bar_and_logSq_curvature`, `unboundedCold_of_envelope_vorticityShift`, `hasDerivAt_scaling_comparison_at_level`, `scalingModelDefect`, `scalingModelDefect_le_bar_iff`, `hasDerivAt_scalingModelDefect`, `hasDerivAt_scalingModelDefect_at_bar`, `hasDerivAt_twoLoopSpacing`, `asympFreeModel_slope_at_bar_and_on_the_band`, `unboundedCold_asympFreeModel`, `criticalModelDefect`, `criticalModelDefect_le_bar_iff`, `criticalModel_isGreatest_cold`, `not_unboundedCold_criticalModel`, `hasDerivAt_criticalModel_at_lastCold`, `criticalModel_reciprocal_slopes_le`, `le_taylor_of_hasDerivAt_of_le`, `isGreatest_lastColdOf`, `unboundedCold_of_log_slope_and_logSq_curvature_of_doubling`, `HotFrom`, `not_unboundedCold_of_hotFrom`, `exists_hotFrom_iff_not_unboundedCold`, `exists_isGreatest_cold_of_hotFrom`, `lastColdOf_lt_of_hotFrom`, `lastColdOf_add_sum_gains_lt_of_hotFrom`, `lastColdOf_test_ladders_lt_of_hotFrom`, `frequently_slope_or_curvature_gt_of_hotFrom`, `swapDefect4D_frequently_slope_or_curvature_gt_of_hotFrom`, `lastColdOf_frequently_slope_or_curvature_gt_of_hotFrom`, `frequently_band_slope_gt_envelope_of_hotFrom`, `frequently_vorticityShift_gt_envelope_of_hotFrom`, `criticalModel_hotFrom`, `criticalModel_double_of_le_seventy_five`, `criticalModel_eventually_slope_at_lastCold_gt`, `analyticControlLastCold`, `analyticControlLastCold_pos`, `analyticControlLastCold_lt_one`, `analyticControlLastCold_pow`, `analyticControl_eq_of_nonneg`, `analyticControl_isGreatest_lastCold`, `analyticControl_hotFrom_one`, `hasDerivAt_analyticControl`, `deriv_analyticControl_at_lastCold_ge`, `analyticControl_eventually_slope_at_lastCold_gt`, `analyticControl_eventually_slope_at_lastCold_gt_envelope`, `analyticControl_counterexample`, `flatBarModelDefect`, `flatBarModelSlope`, `flatBarModelCurvature`, `hasDerivAt_flatBarModelDefect`, `hasDerivAt_flatBarModelSlope`, `flatBarModel_double_of_le_seventy_five`, `flatBarModel_hotFrom`, `flatBarModel_isGreatest_cold`, `flatBarModelSlope_at_lastCold`, `flatBarModel_frequently_curvature_gt` | `MultiscaleUVRGBlockPolymerEngine4D` |
 | `exists_first_noncold_with_zeros_at_all_large_sides`, `mem_coldSet_of_zeros_away_from_every_coupling`, `eventually_le_lastColdOf_of_mem_coldSet`, `eventually_le_lastColdScheduleOf_of_mem_coldSet`, `tendsto_lastColdOf_of_zeros_away_from_every_coupling`, `tendsto_lastColdScheduleOf_of_zeros_away_from_every_coupling`; `all_sides_on_disc`, `all_sides_at_first_failure`, `every_coupling_of_arbitrary_frequent_sides`, `tendsto_lastColdOf_of_zero_free_discs_at_frequent_sides`, `tendsto_lastColdScheduleOf_of_zero_free_discs_at_frequent_sides`; the count: `survives`, `survivorCount`, `survivorCount_eq_zero_of_no_zero`, `survivors_finite`, `strip_zeros`, `logDeriv_bound`, `regularized_ratio`, `wilson_logDeriv`, `wilson_regular`, `real_sub_zero_ge`, `weight_real_ge`, `cold_of_few_survivors`, `survivors_of_not_cold`, `survivors_at_first_failure`, `every_coupling_of_sparse_survivors`, `tendsto_lastColdOf_of_sparse_survivors`, `tendsto_lastColdScheduleOf_of_sparse_survivors`; `disc_of_diameter`, `annulus_bound`, `small_on_large_disc`, `rate_of_floor`, `split_pow`, `exists_far_interval`, `exists_far_point`, `zeros_finite`, `weight_ge_of_proj`, `ratio_along_segment`, `ratio_along_path`, `norm_ratio_real`, `path_step`, `pow_le_pow_const`, `rpow_log_div`, `cold_point_of_linearly_few_survivors`, `linearly_many_survivors_of_bounded_cold`, `unboundedCold_of_linearly_sparse_survivors`, `tendsto_lastColdOf_of_linearly_sparse_survivors`, `tendsto_lastColdScheduleOf_of_linearly_sparse_survivors`; `contourMoment`, `moment_formula`, `hankel_rank`, `contour_rank`, `ratio_poles`, `wilson_poles`, `survivor_rank`; the failed doubling: `response`, `response_eq_defectSlope`, `failed_step`, `failed_step_slope` | `ZerosAtTheFirstCouplingWithNoColdBoxAndTheLastColdCouplingsOfTheLadder4D` |
+| `slopeCoeff`, `slope_coefficients`, `slopeCoeff_eq_response`, `reading`, `direction`, `surplus`, `survives_iff`, `NearestLaw`, `nearest_law`, `transform_real`, `nearest_law_at_first_failure`, `radius_ge`, `no_survivor_of_bounded_coefficients`, `bounded_coefficients_of_no_survivor`, `every_coupling_of_bounded_coefficients`, `part_conj`, `surplus_conj`, `survives_conj`, `zero_of_survives`, `im_ne_of_survives`, `tendsto_cesaro_pow_ne`, `tendsto_cesaro_pow_one`, `tendsto_cesaro_sum_pow`, `tendsto_cesaro_correlation`, `tendsto_cesaro_correlation_real`, `hasSum_of_poles`, `tendsto_nearest_poles`, `coeff_eq_of_hasSum`, `real_coeff_of_hasSum`, `analyticOrderAt_conj`, `analyticOrderNatAt_conj` | `TheDistributionLawOfTheNearestSurvivingZerosAtAFirstFailure4D` |
+| `integral_mul_of_disjoint_complex`, `totalC`, `activityC`, `totalC_rec`, `eq_polymerZ_of_rec`, `polymerZ_clusters_ne_zero`, `LocalFns`, `mayerC`, `measurable_prod_fns`, `prod_fns_dep`, `integrable_prod_fns`, `mayerC_union`, `integral_prod_one_add`, `totalC_empty`, `integral_eq_polymerZ`, `norm_mayerC_le`, `norm_activityC_le`, `integral_prod_one_add_ne_zero`, `plaqFn`, `localFns_plaq`, `wilsonPartition4DComplex_eq_integral_prod`, `wilsonPartition4DComplex_ne_zero_of_small`, `bounded_coefficients_of_no_zero`, `bounded_coefficients_at_every_side`, `bounded_coefficients_of_variance`, `bounded_coefficients_at_small_coupling`, `eventually_bounded_coefficients_at_small_coupling`, `survivorCount_eq_zero_of_bounded_coefficients`, `unbounded_coefficients_at_first_failure`, `unbounded_coefficients_at_sup_of_bounded_cold`, `unboundedCold_iff_bounded_coefficients_at_hot_ends`, `hasCumulantRadius_at_small_coupling` | `BoundsOfTheCoefficientsOfTheSlopeAtEverySideAtSmallCouplingAndAtTheHotEnds4D` |
 | `gammaFinite_reflection`, `gammaReal_reflection`, `gammaOne_reflection`, `amp4Finite_eq_gamma_prod`, `tendsto_amp4Finite_placeOne`, `theorem_C4_common_poles_and_zeros`, `theorem_S_five_finite`, `theorem_S_five_one`, `theorem_Z_five_finite`, `theorem_Z_five_one`, `card_total_strata6`, `amp6Finite_pointCount`, `mobius_star_triangle_jacobian`, `edgeG_mobius_and_family`, `theorem_G_four_move_gamma_identity`, `theoremG_convergence_witness`, `theoremG_vanishes_on_family_F`, `planeC1_embeds_in_F`, `theoremG_slice_A_zero`, `theoremG_S3_invariance`, `kg2_kg3_kg4_P1_matches_236_trees`, `kf1_F1_nonsplit_classO_zero`, `koff_OFF1_disagrees`, `clearedDivDiff_polynomial_eq_zero`, `ramanujan_691_divides_clearedDivDiff_11`, `genus1Count_indep_le_10_and_cusp_at_11`, `genus1Count_11_at_5_and_7` | `KampyleAdelicAmplitudes` |
 
 ---
@@ -6787,6 +7371,142 @@ both families and every triple,
 
     ‖P₀‖  ≤  √(8 · 17/36),        ‖Q₀‖ · ‖Q₀*‖  ≤  17/36    for  Q₀ = P₀/√8.
 
+**Proven** (`inv_coarse_variable`, `rung_conj`, `coarse_conj`, `inv_blockDiagonal`, `rootJet`,
+`rootJet_mul_self`, `rootRadii`, `rootRadii_mul_self`, `rootRadii_c0`, `penalty_eq_root`,
+`normQ`, `normQd`, `centred_rung_eq_scalar`, `centred_coarse_eq_scalar`, `normQ_c0`, `normQd_c0`,
+`opNorm_normQ_c0_mul_normQd_c0_le`, `centred_step_of_posRe`, `centred_two_steps`).
+Two centred steps with the variable sharpness, and the response to a source. The centred
+step holds on every fine operator `H` whose form has positive real part at zero amplitude.
+With `P` the centred map, `D` the sharpness matrix at a sharpness `a > 0`, `R = H + P† D P`
+and `S = D − D P R⁻¹ P† D`, both `R` and `S` have forms of positive real part at zero
+amplitude, the second-order coefficient of `H` is that of `R` plus that of `S` plus the
+correction of the radii, and the response of the coarse field to a source is
+
+    S⁻¹  =  D⁻¹ + P H⁻¹ P†,
+
+the inverse sharpness plus the fine propagator read by the map. This identity holds for
+every map, every map back and every sharpness matrix, when `H`, `D` and `R` are invertible at
+zero amplitude. The step is therefore applied to the coarse operators it generates. At a side
+`M ≥ 2`, start from the free operators of the sixty-four momentum triples at the side `4M`,
+take the eight steps to the side `2M` at a sharpness `a₁ > 0`, and take the step to the side
+`M` at a sharpness `a₂ > 0` on the eight coarse operators of the first steps. Both operators
+`R₂`, `S₂` of the second step have forms of positive real part at zero amplitude. The
+second-order coefficients of the sixty-four determinants are those of the eight fluctuation
+operators of the first steps, of `R₂` and of `S₂`, plus eight times the correction of the
+radii at the side `2M` and the correction at the side `M`. The response at the top is the
+inverse sharpness plus the reading, by the second map, of the inverse sharpnesses and of the
+free propagators read by the first maps. In the convention of the tower the sharpness is a
+real number: `D` is `a` times the square of the diagonal matrix `T` of the jets
+`(1, 0, −v/4)`, `v` the variance of the first phase coefficients of the 192 paths of a coarse
+link, and with `Q = T P / √8` and `Q′ = P† T / √8`, for every fine operator `H` and every
+matrix `X`,
+
+    H + P† D P  =  H + 8a · Q′ Q,        D − D P X P† D  =  (1/8) · T (8a − (8a)² Q X Q′) T.
+
+At zero amplitude `Q` is `P₀/√8`, `Q′` is its conjugate transpose, and the product of their
+norms is at most `17/36`.
+
+**Proven** (`vstep`, `vstep_conj`, `inv_mul_mul_mul_inv`, `vstep_unit`, `vdescend`,
+`vdescend_succ`, `conjQ`, `conjQd`, `conj_step_eq`, `vdescend_eq_descend`, `logDetJet2_mul`,
+`logDetJet2_conj`, `logDetJet2_vdescend`, `tendsto_logDetJet2_vdescend`, `diagJet`,
+`diagJet_mul`, `diagJet_zero`, `diagJet_mul_neg`, `isUnit_det_diagJet`, `inv_diagJet`,
+`diagJet_c0`, `diagJet_c1`, `diagJet_c2`, `coefficientNorm_diagJet_le`,
+`coefficientNorm_nonneg'`, `coefficientNorm_mono`, `jn_opLevelNorm_eq`, `allT`, `allV`,
+`allT_eq_diagJet`, `isUnit_det_allT`, `inv_allT`, `allT_c0`, `oneP`, `onePd`, `oneQ_eq`,
+`oneQd_eq`, `allP`, `allPd`, `allQ_eq`, `allQd_eq`, `cQ`, `cQd`, `cG`, `conjQ_eq`, `conjQd_eq`,
+`centred_tower_eq_descend`, `cQ_c0`, `cQd_c0`, `cQd_adjoint`, `cG_posRe`, `norm_allV_le`, `w1`,
+`w1_pos`, `w1_le_towerWeight`, `sq_mul_le_of_le_w1`, `coefficientNorm_inv_allT_le`,
+`jn_cQ_mul_jn_cQd_le`, `tendsto_logDetJet2_top_matrixPenalty`).
+The tower with the variable sharpness at every depth. A step with the sharpness matrix
+`D = b T²` on the coarse side, applied to a fine operator `H`, is a step with the scalar
+sharpness `b` between two radii: for every map `P`, every map back `P′` and every matrix `S`
+on the fine side that is invertible,
+
+    D − D P (H + P′ D P)⁻¹ P′ D  =  T ( b − b² Q̃ (S⁻¹ H S⁻¹ + b Q̃′ Q̃)⁻¹ Q̃′ ) T,
+    Q̃ = T P S⁻¹,        Q̃′ = S⁻¹ P′ T.
+
+By induction on the depth, for maps `P_k`, maps back `P′_k` and invertible radii `T_k` at
+every depth, the operator at the top after the steps with the sharpness matrices `b_k T_k²`
+from the depth `J`, started at a fine operator `H`, is
+
+    T₀ · X · T₀,
+
+`X` the operator at the top of the tower with the real sharpnesses `b_k` and the maps
+`T_k P_k T_{k+1}⁻¹`, `T_{k+1}⁻¹ P′_k T_k`, started at `T_J⁻¹ H T_J⁻¹`. The second-order
+coefficient of the log determinant of a product of matrices invertible at zero amplitude is
+the sum of the two coefficients, so the coefficient at the top with the sharpness matrices
+is that of `X` plus twice that of `T₀`. With the maps multiplied by a scalar `v` whose square
+is invertible and the sharpness matrix `D`, the step is the step of the maps themselves with
+the sharpness matrix `v² D`, divided by `v²`. On the one-loop instrument the amplitude of the
+depth `j` is `2⁻ʲ` and the side is `2ʲ M`; the radii of the depth are, on each of its `8ʲ`
+alias blocks, the diagonal matrix of the jets `(1, 0, −4⁻ʲ v/4)`, `v` the variances at that
+side; the maps are the centred maps divided by `√8`, and the maps of the tower are these
+maps after the radii of their coarse side. The inverse of a diagonal matrix of jets
+`(1, 0, u)` is the diagonal matrix of the jets `(1, 0, −u)`, with the weighted bound at most
+`1 + t² · max |u|`. The variances `v` are at most `(2 · 13¹⁰)²`. Let `w1` be the smaller of
+the weight of the tower and `1/(1 + 1000 · 13²⁰)`. At every weight `0 ≤ t ≤ w1` the inverse
+radii have the weighted bound at most `1001/1000`, and with the product `35/72` of the
+weighted bounds of the two maps of the tower, the maps between the radii satisfy
+
+    ‖Q̃_k‖_t · ‖Q̃′_k‖_t  ≤  49/100,        ‖Q̃′_k‖_t  ≤  1001/1000,        49/100 · 2  <  1.
+
+At zero amplitude `Q̃′_k` is the conjugate transpose of `Q̃_k`, and the free operators between
+the inverse radii have forms of positive real part for sides `M ≥ 3`. Hence, for `M ≥ 3`,
+sharpnesses with a positive floor and a weight `0 < t ≤ w1`: when the two unit defects of
+the free propagators between the inverse radii are bounded and the defect of the composed
+maps and the intertwining defect between the radii are at most constants times `2ᴶ`, the
+second-order coefficient at the top of the tower with the variable sharpness, started at
+the free operators of the depth `J`, converges as `J` grows. The weight of the tower is
+about `3.6 · 10⁻¹⁹²` and `1/(1 + 1000 · 13²⁰)` is about `5.3 · 10⁻²⁶`.
+
+**Proven** (`Pure2`, `pure2_add`, `pure2_sub`, `pure2_mul_left`, `pure2_mul_right`, `pure2_smul`,
+`pure2_diagJet_sub_one`, `jn_le_add_pure`, `jn_le_sub_pure`, `norm_c0_le_jn`, `cDiff`,
+`conj_eq_add`, `cDiff_pure`, `freeProp_conj`, `mDiff`, `mid_eq_add`, `mDiff_pure`, `pDiff1`,
+`pDiff2`, `left_eq_add`, `right_eq_add`, `pDiff1_pure`, `pDiff2_pure`, `jn_theta_conj_le`,
+`jn_theta'_conj_le`, `jn_alpha_conj_le`, `jn_phi_conj_le`, `opNorm_mul_le_of_le`,
+`norm_theta_extra_le`, `norm_theta'_extra_le`, `norm_alpha_extra_le`, `phi_extra_eq`,
+`norm_phi_extra_le`, `kap`, `eps`, `omg`, `omg_nonneg`, `side_mul_amplitude`, `kap_mul_eps`,
+`kap_succ`, `eps_succ`, `allG_c0`, `det_allG_c0_ne_zero`, `norm_inv_allG_c0_le`,
+`norm_allV_scaled_le`, `norm_diagonal_neg_allV_le`, `norm_allQ_c0_le`, `normSq_one_sub_le_four`,
+`normSq_one_sub_oddPhase_le`, `dispersion_le`, `norm_vecOp_c0_le`, `norm_allG_c0_le`, `cG_eq`,
+`cQ_eq`, `cQd_eq`, `jn_theta_cG_le`, `jn_theta'_cG_le`, `jn_alpha_c_le`, `phi_arith`,
+`jn_phi_c_le`, `defects_between_the_radii`,
+`tendsto_logDetJet2_top_matrixPenalty_of_tower_defects`).
+The four defect bounds between the radii. A matrix of jets is of pure second order when its
+value and its first order vanish; adding one to a matrix of jets raises its weighted bound by
+at most `t²` times the operator norm of its second order. The inverse radii of a depth are
+the diagonal matrix of the jets `(1, 0, e)`, so an operator, a map and their products taken
+between two such diagonals differ from the operator, the map and the products themselves by
+matrices of pure second order, and the free propagator of the operator between the diagonals
+is the one of the operator. With `E`, `E′` the diagonals of the second orders at the two
+sides, `K = G₀⁻¹`, `K′ = G′₀⁻¹`, `c₀` the value of the intertwining factor and
+`D = Q₀ K′ − c₀ K Q₀` the intertwining defect at zero amplitude, the four defects change by
+matrices of pure second order whose second orders are
+
+    −K (E G₀ + G₀ E),        −(E G₀ + G₀ E) K,        c₀ K Q₀ (E′ + E′) Q′₀,
+    K E G₀ D + c₀ K E Q₀ + E Q₀ K′ − 2 c₀ K Q₀ E′ + D G′₀ E′ K′,
+
+every term of the last with one propagator beside one diagonal of second orders. On the
+one-loop instrument at the depth `J` the free propagators at zero amplitude are at most
+`(N_J/4)²` in operator norm and the second orders of the inverse radii at most `4⁻ᴶ · 13²⁰`;
+the side `N_J` of the depth times its amplitude `2⁻ᴶ` is the side `M` of the depth zero, so
+the product of the two bounds is the number `ω = (M/4)² · 13²⁰` at every depth. At zero
+amplitude the free vector operator of a side `N ≥ 3` is, on the plane waves, the
+multiplication by the dispersion, a sum of four squared chords of the unit circle, so its
+operator norm is at most `16`, at every momentum triple and every depth; the two maps of the
+tower are at most `1` in operator norm at zero amplitude. Hence, for `M ≥ 3` and a weight
+`t ≥ 0`: when the two unit defects of the free propagators of the tower are at most `θ` and
+`θ′` and the defect of the composed maps and the intertwining defect are at most `α 2ᴶ` and
+`φ 2ᴶ`, the same four defects between the radii are at most
+
+    θ + 32 t² ω,        θ′ + 32 t² ω,        (α + t² |c₀| ω) 2ᴶ,
+    (φ + t² (32 ω φ + (4 + 2 |c₀|) ω)) 2ᴶ,
+
+and for `0 < t ≤ w1` and sharpnesses with a positive floor the second-order coefficient at
+the top of the tower with the variable sharpness converges as `J` grows. At `t ≤ w1` the
+added terms are at most `4.9 · 10⁻³⁶¹ M²`, `1.6 · 10⁻³⁶² |c₀| M²` and
+`1.6 · 10⁻³⁶² (32 φ + 4 + 2 |c₀|) M²`.
+
 **Proven** (`rungPartD_nonTree_haar_parity_twoLoop_cumulant`,
 `rungPartD_zero_beta_and_abelian_beds`,
 `rungPartD_caswellJones_51_div_121_unifies_S1_and_S6`). Combining all-orders Haar-Jacobian
@@ -6863,6 +7583,173 @@ zero-Gribov local non-tree chart localization splits `stepStapledWeight` into
 `coarseSmallFieldCutoff = 1` on the chart ball; and the exact `2^{#Site4D Nc}` local
 cell-by-cell polymer partition of unity (`cellPolymerZoneWeight_partition_of_unity`) controls
 multi-cell non-chart Peierls tails with **zero coarse-volume factor**.
+
+**Proven** (`drift_field_at_matched_coupling`, `coarseCoupling_sub_eq`,
+`faithfulOneLoopSlope_su2F`, `faithfulOneLoopShift2_su2F`). The step witness
+`ThreeZoneSmallFieldStepWitness` of the three-zone step asks of the coarse coupling `β'_eff`
+the drift field
+
+    | β'_eff − ( β_eff − c₁ log 2 − (51/121) c₁² log 2 / β_eff ) |   ≤   C_rem / β_eff² .
+
+For SU(2), `c₁ = 11/(6π²)` and `c₁ log 2` is the one-loop step `su2OneLoopStep`, of value
+`0.1288`. Module `OneLoopCurvatureMatchingOfTheCentredWilsonStep4D` holds the coupling
+`coarseCoupling` of the coarse lattice of side `2M` whose quadratic integral has, at the longest
+wave of the box, the curvature of the blocked quadratic integral of the fine lattice of side `4M`
+at the coupling `y`. That coupling is `y` less a number of the side alone, the same at every
+coupling and at every sharpness of the block map, and at `β'_eff = coarseCoupling`, `β_eff = y`
+the inequality of the drift field holds with
+
+    C_rem   =   y² · 608522355 / (2 √M)   +   (51/121) c₁² log 2 · y .
+
+**Proven** (`coarseCoupling_dyadic_error`, `sq_mul_three_quarters_pow_le`,
+`drift_field_along_doubling_schedule`, `drift_field_along_doubling_schedule_with_two_loop`).
+Along the doubling of the sides the constant does not grow. On the sides `2^(j+1) M` the matched
+coupling is within `(608522355/2) (3/4)^j` of `y − c₁ log 2`, a bound below the step itself from
+`j = 76` on. For couplings on a schedule `y ≤ Y + s j`, since `j² (3/4)^j ≤ 7` at every `j`,
+
+    | coarseCoupling − ( y − c₁ log 2 ) |   ≤   (608522355/2) (2 Y² + 14 s²) / y²       at every j,
+
+the drift field at one-loop strength with one constant. With the two-loop term of the field on
+the left, the right side gains `(51/121) c₁² log 2 / y`.
+
+**Proven** (`iterated_threeZone_firstEntry_from_bareWilson`,
+`faithful_threeZone_unboundedCold_of_eighthSlopeDrift_weld`,
+`eighthSlope_constant_of_fixed_constant`). The tower enters the exit window from a drift known to
+an eighth of the slope. The iteration `iterated_threeZone_twoLoop_from_bareWilson` starts from
+the bare couplings of the two-loop schedule, takes a number of steps fixed in advance, and asks
+the field `hβ_drift` of `ThreeZoneSmallFieldStepWitness` with one constant `C_rem` at every
+coupling: the drift to the order `1/β²`, with the coefficient `51/121` of the second order.
+Stopping at the first entry into the window asks less. The window
+`[β_center − c₁/2, β_center + c₁/2]` has the width of the slope `c₁`, and a step lowers the
+coupling by `c₁ log 2`. Let the step witness exist at every tower of coupling `β > β_uv_min`
+with a constant of its own,
+
+    C_rem   ≤   (c₁/8) β² ,        that is        | β' − ( β − c₁ log 2 − c₂/β ) |   ≤   c₁/8 .
+
+Then every bare coupling at or above the top of the window has a number of steps `k` and an exit
+theory at the side `M₀`, of that bare coupling and of `k` sharpnesses, inside the window, with
+the budget `1/10240` of the tower. With the two exit hypotheses of
+`faithful_threeZone_formB_and_momentumCold_weld`, every coupling above a threshold has a cold box
+of a side `2^k M₀`, and the boxes are cold at unbounded couplings. A constant `C_rem` at every
+coupling is at most `(c₁/8) β²` above the coupling `√(8 max(C_rem, 0)/c₁)`, so the field as
+typed gives the field asked here.
+
+The steps. Above the top of the window the witness gives `β − c₁ ≤ β' ≤ β − c₁/2`: the coupling
+falls by at least `c₁/2`, and the first coupling at or under the top is above the bottom, which
+lies `c₁` under it. Going back from the entry the couplings rise by `c₁/2` a step, above half of
+the two-loop schedule, so the errors of the steps sum as they do on the schedule.
+
+The numbers. Above the window a step lowers the coupling by between `0.568 c₁` and `0.965 c₁`.
+For SU(2), `c₁ = 11/(6π²) = 0.18575`, the step is `0.12876`, and the drift is asked to within
+`0.02322`.
+
+**Proven** (`disjunctive_unboundedCold_weld_of_eighthSlopeDrift`). The weld of the three routes
+takes the drift to the first order. `disjunctive_route2_route4_q1_unboundedCold_weld` concludes
+that the boxes are cold at unbounded couplings from one of three routes, the first being the
+block tower with the step witness at one constant `C_rem` for every coupling. The same
+conclusion holds with the first route changed in one place: at every tower of coupling
+`β > β_uv_min` the step witness has a constant `C_rem ≤ (c₁/8) β²` of its own. The other two
+routes are unchanged.
+
+**Proven** (`iterated_threeZone_firstEntry_of_twoSidedFall`,
+`faithful_threeZone_unboundedCold_of_twoSidedFall_weld`,
+`disjunctive_unboundedCold_weld_of_twoSidedFall`, `twoSidedFall_of_eighthSlope_constant`). What
+the entry asks of the step is the fall of the coupling. The field `hβ_drift` holds for every new
+coupling `β'` at the constant `C_rem = |β' − (β − c₁ log 2 − c₂/β)| β²`, so with the constant
+free at each tower it asks nothing. The three statements above hold with the hypothesis on the
+witness in the form their proofs use: every tower of coupling `β > β_uv_min` has a step witness,
+at some constant `C_rem`, whose new coupling obeys
+
+    β − c₁   ≤   β'   ≤   β − c₁/2 .
+
+No logarithm, no coefficient of the second order and no bound on `C_rem` is asked. A drift known
+to within `c₁/8` gives this fall at `β ≥ 2 c₁`.
+
+The numbers. The fall asked is between `0.5 c₁` and `c₁`, and the one-loop step `c₁ log 2` is
+`0.6931 c₁`. For SU(2) the fall is asked between `0.0929` and `0.1858`; the one-loop step is
+`0.12876`.
+
+**Proven** (`iterated_threeZone_firstEntry_of_fallAfterFirstSteps`,
+`faithful_threeZone_unboundedCold_of_fallAfterFirstSteps_weld`,
+`disjunctive_unboundedCold_weld_of_fallAfterFirstSteps`, `firstSteps_invariant_step`). The first
+steps of the tower may lower the coupling by more than the slope. Let `k₀` be a number of steps
+and `D ≥ 0`. Let every tower of coupling `β > β_uv_min` have a step witness, at some constant
+`C_rem`, whose new coupling obeys
+
+    β − D   ≤   β'   ≤   β − c₁/2 ,
+    β − c₁  ≤   β'        once the tower carries k₀ sharpnesses.
+
+Then from every bare coupling at or above `β_center + c₁/2 + k₀ D` the tower reaches an exit
+theory in the window `[β_center − c₁/2, β_center + c₁/2]` with the budget `1/10240`, and with
+the two exit hypotheses of the three-zone weld the boxes are cold at unbounded couplings. At
+`k₀ = 0` and `D = c₁` this is the statement before it.
+
+The proof is the induction of that statement with one more clause: while `k ≤ k₀` the coupling
+after `k` steps is at least the top of the window plus `(k₀ − k) D`. A step of a tower with fewer
+than `k₀` sharpnesses then ends above the top; a step of a tower with `k₀` or more falls by at
+most `c₁` from above the top and ends at or above the bottom.
+
+The numbers. A numerical evaluation of the first stapled step from Wilson's action for SU(2), at
+the sharpness `a = 8 β`, on long waves (a numerical record of 2026-12-21, not a statement of the
+library) reads a fall of `0.4648` of the coefficient of the action, two and a half slopes: the
+one-loop determinant of the cells gives `0.5585`, and the normalization of the kernel gives
+back `3/32`. With `k₀ = 1` and `D = 0.5` the bare coupling starts `0.5` above the top of the
+window.
+
+**Proven** (`staggeredTransverseMode_schur_lt_plaq_and_rect_zero`,
+`checkerboardMode4D_schur_le_two_thirds_plaq`, `schurCoarseMat_gaussian_integral_pushforward`).
+The quadratic form of the stapled step. At the order of the coupling the stapled step sends the
+Gaussian of the fine plaquette form to the Gaussian of its Schur form `schurCoarseMat`: the
+integral over the non-tree fine field of
+
+    exp( −(β/2) ( plaquette form + a · stapled mismatch² ) )
+
+is a constant times `exp(−(β/2) · Schur form)` of the coarse field. The Schur form is not
+Wilson's form. Let `staggeredTransverseMode` be the field on the box of coarse side `2L` that is
+the site sign `stagSign` times the polarization `stagPolarization`. Its plaquette form is
+`512 L⁴`, each of its `1 × 2` rectangle curls `linRect1x2Curl` is zero, and its Schur form over
+the fine fields of the doubled box (`fineStapledSchurQuadForm`) lies between zero and its Schur
+form over the non-tree fields of the cells (`treeSchurQuadForm`), which at the sharpness
+`aBlockUV`, of value 8, is at most `256 L⁴`. So for every coupling `β > 0` and every rectangle
+coefficient, on this mode,
+
+    β ( plaquette form + c · rectangle form )   −   β · Schur form   ≥   256 β L⁴ .
+
+On the checkerboard mode the Schur form is at most two thirds of the plaquette form at `a = 8`,
+and below the plaquette form at every sharpness `0 < a < 12`.
+
+The step witness `ThreeZoneSmallFieldStepWitness` compares the blocked weight, in the mean, with
+Wilson's weight at the new coupling times a rectangle term, a patch term of range six and polymer
+terms, each under a bound that does not grow with the coupling.
+
+The numbers. A numerical record of 2026-12-21 (not a statement of the library) reads, for the
+quadratic models at `a = 8`, the ratio of the Schur form to the plaquette form between `18/53`
+and `1.063` over the momenta, and a Bhattacharyya exponent, for a coarse site and a Lie
+component, of `0.0543` against the plaquette Gaussian of the same long-wave coefficient and of
+`0.0037` against the nearest plaquette-and-rectangle Gaussian. For SU(2) on a half box of side 4
+the Bhattacharyya coefficient of the two Gaussians is below `e^(−22)`. The same record reads the
+one-loop fall of the coefficient of the action on long waves, in the first stapled step from
+Wilson's action, at `0.4648` for SU(2): the determinant of the cells gives `0.5585`, and the
+normalization of the kernel gives back `3/32`. The one-loop step of the matched coupling
+`coarseCoupling` within Wilson's action is `0.1288`, and the excess over it is `0.3360`.
+
+**Proven** (`faithfulTwoLoopBetaSchedule_eq_mul_twoLoopBetaSchedule`,
+`spin4k_killingRatio_eq_two_mul_dirac_and_slope_half`, `faithfulTwoLoop_dyadic_subbox_shift_eq`,
+`faithfulTwoLoop_step_drift_telescope`, `faithful_cold_schedule_implies_cover_transfer_schedule`,
+`faithfulCarrier_exp_swapDefect_ge`, `faithful_exists_threshold_wilsonTheory_notMem_of_defect_le`,
+`faithful_not_coldAt_of_unbounded_wilsonTheory_mem`). The same module holds the schedule of a
+faithful carrier. The two-loop schedule of the carrier is the schedule of the group times the
+ratio `killingCouplingRatio`, with the slope and the transmuted scale; on Spin(4k) with the Dirac
+carrier the ratio is `1/2`, so the slope of the carrier is half the slope of the group. The
+schedule read from a dyadic sub-box is the schedule of the shifted crossing coupling. Along the
+schedule the drifts of the two-loop step sum to at most `4 c₁ / √(β/c₁)`, and a sequence that
+starts on the schedule and obeys the drift field with a constant `C_rem` ends within
+`(8 c₁ + 16 C_rem/c₁²) / √(β/c₁)` of the centre `faithfulTwoLoopTargetCenter` when that bound is
+at most `c₁/2`. A cold schedule on the carrier is a cold schedule in the couplings of the group.
+At a fixed side `exp` of `swapDefect4D` is at least a constant times `√β` for `β ≥ 1`; so a class
+of side theories with a ceiling on the defect at one side holds Wilson's theory at no coupling
+above a threshold, and a class that holds Wilson's theory at unbounded couplings is cold at no
+side.
 
 *(d) Covariant quarter-angle nonlinear relaxation, discrete Yang–Mills EOM cancellation,
 stapled-kernel normalisation, and normalized Gaussian determinant ratio.*
@@ -7483,6 +8370,272 @@ the quarter-angle shifts of `V`, and `20 τ + 3 ε + (27/2) s < r_f / 2`,
 
 Every term on the right is a closed expression of `a`, `β`, the radii, the Haar masses of the
 two small balls, the free link partition, the chart constant and the two determinants.
+
+**Proven** (`frobNorm_covCurvGrad_le_of_deficit`, `frobNorm_coarseCurvMat_le_of_deficit`,
+`norm_coarseCurvVec_le_of_deficit`). The bound `η_g` of the covariant differences of the
+curvature, asked above as a premise, follows from the plaquette deficits. Let `F` be a faithful
+carrier and `V` a coarse background whose plaquette deficits are all at most `δ`, with
+`2 √(2 δ)` below the chart radius `faithfulChartExtRadius` of `F`. Then the coarse curvature of
+every plaquette has Frobenius norm at most `2 √(2 δ)`, and at every site, along every link and
+in every plane the Frobenius norm of `covCurvGrad` is at most `4 √(2 δ)`.
+
+The steps. The deficit of a plaquette is half the square of the distance of its matrix from the
+unit matrix (`wilsonDeficit_eq_half_frobNorm_sq`), so that distance is at most `√(2 δ)`
+(`frobNorm_rep_sub_one_le_of_deficit`). Inside half the chart radius the chart logarithm has
+norm at most twice that distance (`norm_logVec_le_two_frobNorm`), and the chart keeps norms. The
+covariant difference is one curvature matrix conjugated by the matrix of a link, less another;
+the matrices of the carrier are unitary and leave the Frobenius norm (`frobNorm_rep_mul_left`,
+`frobNorm_rep_mul_right`, `frobNorm_rep_conj`).
+
+**Proven** (`covSmoothQuarter_effectiveAction_detRatio_rankMTail_of_deficit`,
+`stepStapledWeight_wilson_log_ratio_sandwich_of_deficit`,
+`covSmoothQuarter_chartIntegral_absolute_bounds_of_deficit`,
+`stepStapledWeight_wilson_log_ratio_sandwich_relative_of_deficit`,
+`stepStapledWeight_wilson_log_ratio_sandwich_closedForm_of_deficit`). The five statements of
+this subsection that take the bound `η_g` of `covCurvGrad` as a premise hold at
+`η_g = 4 √(2 δ_V)` with no premise on the covariant differences: the sandwich of the ratio of
+the two block integrals, the sandwich of the logarithm of the ratio of the two step weights in
+its three forms, and the chart integrals between their closed expressions. Their condition
+`12 √(2 δ_V) + 8 η_g ≤ 1/10` follows from `1053 √(2 δ_V) ≤ 1` and is not asked. Of the coarse
+background these statements now ask the bound of its plaquette deficits and nothing else.
+
+**Proven** (`posDef_logDet_sub_mercator_abs_le`, `posDef_inv_sqrt_det_mercator_split`,
+`posDef_logDet_second_order`). The difference `log det H_V − log det H_1` of the sandwich above
+is a series of traces with a remainder at every order. Let `H₀`, `H` be symmetric coercive
+matrices of size `n` with `(1 − η) xᵀH₀x ≤ xᵀHx ≤ (1 + η) xᵀH₀x` for every `x`, with `η < 1`, and
+put `Y = H₀⁻¹ (H − H₀)`. Then both determinants are positive and, for every `N`,
+
+    | log det H − log det H₀ − Σ_{j<N} ((−1)^j / (j+1)) Tr(Y^{j+1}) |   ≤   n η^{N+1} / (1 − η) ,
+
+a bound on both sides. At `N = 2`, with a remainder `R` of absolute value at most
+`n η³ / (1 − η)`,
+
+    (det H)^{−1/2}  =  (det H₀)^{−1/2} · exp(−(1/2) Tr Y) · exp((1/4) Tr Y²) · exp(−(1/2) R) .
+
+The steps. The two forms are diagonalized together: with `S² = H₀⁻¹`, the matrix `S H S` has
+eigenvalues `λ_i` in `[1 − η, 1 + η]`, `log det H − log det H₀` is the sum of the `log λ_i`, and
+the trace of the `k`-th power of `Y` is the sum of the `(λ_i − 1)^k`. On each eigenvalue the
+partial sums of the series of the logarithm are within `η^{N+1} / (1 − η)` of `log λ_i`.
+
+**Proven** (`trace_first_two_orders_as_sums_over_sets`, `posDef_logDet_polymer_split`). Every
+term of the split is a sum over sets of coarse sites with a bound free of the volume. Let the
+index set be enumerated by the sites of the coarse torus and a finite fibre `α`, and let the
+entries of `Y` decay: `|Y((x, a), (y, b))| ≤ η_ct · exp(−κ · dist(x, y))`, with
+`q = |α| η_ct S < 1` for `S = (2 / (1 − exp(−κ/8)))⁴`. Then `Tr Y` and `Tr Y²` are the sums over
+the sets `X` of sites of the closed-walk activities `walkTraceSupport` of length one and two,
+the terms of order three to `N + 2` are the sum of the activities `detRem3Polymer`, written
+`P_X`, and
+
+    (det H)^{−1/2}  =  (det H₀)^{−1/2} · exp(−(1/2) Tr Y) · exp((1/4) Tr Y²)
+                         · exp(−(1/2) Σ_X P_X) · exp(−(1/2) R) ,        |R| ≤ n η^{N+3} / (1 − η) .
+
+The norm of an activity pinned at a site, the sum over the sets `X` that hold the site of its
+absolute value times `exp((κ/2) span X)`, is at most `|α| η_ct` for the first trace, at most
+`(|α| η_ct)² S` for half the second, and at most `(|α| η_ct)³ S² / (1 − q)` for `P_X`. The part
+of `Σ_X P_X` on the sets of span at least `L` is at most the number of sites times
+`(|α| η_ct)³ S² / (1 − q) · exp(−(κ/2) L)`. The remainder `R` falls geometrically in `N`.
+
+**Proven** (`curvedQuadHessMat_twoBg_logDet_mercator`,
+`curvedQuadHessMat_smallLink_logDet_mercator`,
+`curvedQuadHessMat_smoothBackground_logDet_mercator`). The block Hessian meets the hypotheses
+of the split. For `β > 0`, `a > 0` and two fine backgrounds within `ε` in Frobenius norm on
+every link, the second with a Hessian coercive at a constant `c₀`, put
+`η₀ = √((384 β + 320000 a) ε² / c₀)`. If `3 η₀ < 1`, the split holds between the two Hessians
+with `η = 3 η₀` at every order `N`. Against the unit field `c₀ = min(β/46208, a/32) + c_R/12`.
+At the smooth background of a coarse field with quarter-angle shifts at most `s ≤ 1/10` and
+links within `ε_V` of one, `ε = (27/2) s + ε_V`.
+
+**Proven** (`inv_mul_sub_entry_decay`, `abs_entry_le_of_abs_form_le`, `card_index_near_le`,
+`posDef_logDet_polymer_split_of_range`). The decay of the entries of `Y` asked above follows from
+the range of the two matrices. Let `H₀`, `H` be symmetric on an index set with a distance, with
+`δ |v|² ≤ vᵀH₀v ≤ c_hi |v|²` and the two forms within a factor `1 ± η`, both matrices zero at
+pairs of indices at distance above `R`, at most `N_r` indices within `R` of an index, and a rate
+`γ ≥ 0` with `(exp(γ R) − 1) N_r c_hi ≤ δ/2`. Then `H₀` is invertible and
+
+    | Y(k, l) |   ≤   (2/δ) · N_r · η c_hi · exp(γ R) · exp(−γ dist(k, l)) .
+
+With the index set enumerated by the sites of the coarse torus and a finite fibre `α`, the count
+`N_r = |α| e^R (2/(1 − e^{−1/4}))⁴` holds with no factor of the volume, and the split of the
+determinant with its sum over sets of sites holds with `κ = γ` and
+`η_ct = (2/δ) N_r η c_hi exp(γ R)` under the one further condition
+`|α| η_ct (2/(1 − exp(−γ/8)))⁴ < 1`.
+
+The steps. The inverse of `H₀` decays at the rate `γ`, by the bound for banded coercive matrices
+of `ToronRigidityAndGraphCombesThomas4D`. The entries of `H₀` are at most `c_hi` and those of
+`H − H₀` at most `η c_hi` in absolute value, by the parallelogram law of the form on two basis
+vectors. The sum over the indices within `R` of `l` has at most `N_r` terms, and the distance
+obeys the triangle inequality.
+
+The numbers. `2/(1 − e^{−1/4}) = 9.042`, of fourth power `6683`. At `|α| = 147` (the 49 non-tree
+links of a cell times the dimension 3 of SU(2)), `R = 1` and `c_hi/δ = 10⁶`: `N_r = 2.67·10⁶`,
+the condition on the rate reads `γ ≤ 1.87·10⁻¹³`, and the condition on `η` reads
+`η < 2.4·10⁻⁷¹`.
+
+**Proven** (`curvedQuadHessMat_apply_eq_zero_of_far`, `curvedQuadHessMat_form_le`,
+`curvedQuadHessMat_twoBg_polymer_split`; definition `blockHessianIndex`). The block Hessian has
+range one and a bounded form, and with them its determinant split asks nothing of the kernel.
+Enumerate the coordinates of the block Hessian by the coarse sites and the fibre of a cell, the
+49 non-tree links of the cell times the dimension `m` of the group (`blockHessianIndex`). At
+every fine background the entry at two coordinates whose coarse sites are at distance above one
+is zero, and for `β ≥ 0`, `a ≥ 0`
+
+    xᵀ H x   ≤   (24 β + 800 a + c_R/12) · |x|² .
+
+Hence, for two fine backgrounds within `ε` on every link, the second with a Hessian coercive at
+`c₀`: put `η₀ = √((384 β + 320000 a) ε² / c₀)`, `c_hi = 24 β + 800 a + c_R/12`,
+`N_r = 49 m · e · (2/(1 − e^{−1/4}))⁴`, take a rate `γ > 0` with
+`(exp γ − 1) N_r c_hi ≤ c₀/2`, and put `η_ct = (2/c₀) N_r (3 η₀) c_hi exp γ`. If `3 η₀ < 1` and
+`49 m · η_ct (2/(1 − exp(−γ/8)))⁴ < 1`, the kernel decays,
+
+    | Y((x, i), (y, j)) |   ≤   η_ct · exp(−γ dist(x, y)) ,
+
+and the split of the determinant holds between the two Hessians: the two traces, the sum over
+the sets of coarse sites of the closed-walk activities with its pinned norm and its bound on
+the sets of large span, and a remainder of absolute value at most
+`n (3 η₀)^{N+3} / (1 − 3 η₀)`.
+
+The steps. An entry of the block Hessian is `β` times the sum over the plaquettes of the inner
+products of the curls of two one-link fluctuations, plus `a` times the sum over the coarse
+links of the inner products of their stapled means. A plaquette reads four fine links, whose
+sites lie in cells at distance at most one of the cell of its base site. A stapled path of a
+coarse link reads ten fine links of the two cells of that coarse link. The matrices of the
+carrier leave the Frobenius norm; a fine link lies in six plaquettes and a cell in eight coarse
+links.
+
+The numbers. For SU(2) at `a/β = 32/46208` and large `β`: `c_hi/c₀ = 1.13·10⁶`,
+`N_r = 2.67·10⁶`, the rate obeys `γ ≤ 1.65·10⁻¹³`, and the last condition reads
+`η₀ < 4.2·10⁻⁷²`, that is the two backgrounds within `8.0·10⁻⁷⁶` on every link.
+
+**Proven** (`sum_range_two_mercator`, `curvedQuadHessMat_curve_logDet_sub_two_traces_abs_le`,
+`curvedQuadHessMat_curve_logDet_sub_two_traces_isLittleO`). Along a curve of backgrounds the
+determinant moves the coefficient of `t²` through its first two traces alone. Let `t ↦ U(t)` be
+fine backgrounds with `‖ρ(U(t) e) − ρ(U(0) e)‖ ≤ L |t|` on every link, the block Hessian at
+`U(0)` coercive at `c₀`, and `κ = √((384 β + 320000 a) L² / c₀)`. Write `H(t)` for the block
+Hessian at `U(t)`, `Y(t) = H(0)⁻¹ (H(t) − H(0))`, and `n` for the number of coordinates. Wherever
+`3 κ |t| < 1`,
+
+    | log det H(t) − log det H(0) − ( Tr Y(t) − ½ Tr Y(t)² ) |   ≤   n (3 κ |t|)³ / (1 − 3 κ |t|) ,
+
+and the left side is `o(t²)` at `t = 0`. The coupling of the coarse lattice is read from the
+curvature, at zero amplitude, of the logarithm of the block integral along such a curve. The part
+of that curvature carried by the determinant is the curvature of `Tr Y(t) − ½ Tr Y(t)²`: the sum
+over the sets of coarse sites and the remainder of the split do not enter it.
+
+**Proven** (`curvedQuadHessMat_det_eq_fine_mul_retained`,
+`curvedQuadHessMat_fine_det_eq_mul_schur`, `curvedQuadHessMat_logDet_eq_fine_add_retained`,
+`curvedQuadHessMat_twoBg_logDet_sub_eq_fine_add_retained`; with
+`curvedQuadHessMat_eq_fine_add_gram`, `stapledMeanMat_transpose_mul_self_apply`,
+`curvedQuadHessMat_apply_unitFluct`, `curvedQuadHessMat_det_pos`,
+`det_add_smul_transpose_mul_self`, `det_sub_smul_transpose_mul_self`; definitions
+`blockUnitFluct`, `blockUnitFluctLie`, `stapledMeanMat`, `blockRetainedMat`). The determinant of
+the block Hessian is the fine determinant times the retained determinant. At every fine
+background the block Hessian at the sharpness `a` is
+
+    H(β, a)   =   Q + a Mᵀ M ,        Q = H(β, 0) .
+
+Here `Q` is the Hessian of the fine action alone in the coordinates of the non-tree links, and
+`M` is the matrix of the stapled means: a row for each coarse link and each real coordinate of a
+matrix of the carrier, a column for each coordinate of the block Hessian. For `β ≥ 0` and every
+real `a`,
+
+    det H(β, a)   =   det Q · det ( 1 + a M Q⁻¹ Mᵀ ) .
+
+For `a ≥ 0` both determinants on the right are positive, the logarithms add, the factor
+`(√det H(β, a))⁻¹` of the block integral is the product of the two factors, and
+
+    det Q   =   det H(β, a) · det ( 1 − a M H(β, a)⁻¹ Mᵀ ) .
+
+The matrix `a (1 − a M H(β, a)⁻¹ Mᵀ)` is the Hessian that the block integral leaves to the
+coarse field. Between two backgrounds the logarithm of the determinant of the block Hessian moves
+by the move of `log det Q`, which does not hold the sharpness, plus the move of the logarithm of
+the retained determinant. The part of the curvature at zero amplitude carried by the determinant
+is therefore the curvature of the fine determinant plus the curvature of the retained
+determinant.
+
+The steps. The inner product of two matrices of the carrier is the sum of the products of the
+real parts and of the imaginary parts of their entries, so the stapled part of the block Hessian
+is a Gram matrix. Then `Q + a Mᵀ M = Q (1 + Q⁻¹ (a Mᵀ) M)`, and `det (1 + A B) = det (1 + B A)`
+for rectangular `A`, `B`.
+
+**Proven** (`curvedQuadHessMat_curve_logDet_second_order`, `two_traces_second_order`,
+`mul_sub_sq_mul_isLittleO`). The coefficient of `t²` of the determinant along a curve is a trace
+formula. Under the hypotheses of the statement on the cubic remainder, let the block Hessian
+along the curve be `H(t) = H(0) + t H₁ + t² H₂ + o(t²)` in every entry. Then, up to `o(t²)`,
+
+    log det H(t) − log det H(0)   =   t Tr( H(0)⁻¹ H₁ )
+                                      + t² [ Tr( H(0)⁻¹ H₂ ) − ½ Tr( (H(0)⁻¹ H₁)² ) ] .
+
+The part of the curvature at zero amplitude carried by the determinant is the trace of
+`H(0)⁻¹ H₂` less half the trace of the square of `H(0)⁻¹ H₁`. The statement on the two traces,
+`Tr Y(t) − ½ Tr Y(t)² = t Tr A + t² (Tr B − ½ Tr A²) + o(t²)` with `A = H(0)⁻¹ H₁` and
+`B = H(0)⁻¹ H₂`, holds for every curve of square matrices with a second-order expansion in every
+entry.
+
+**Proven** (`symmetricFamily_logDet_second_order`,
+`symmetricFamily_logDet_sub_two_traces_isLittleO`, `secondOrderCoefficient_three_traces`,
+`reweighted_logDet_second_order`). The trace formula holds for every symmetric family, and its
+three traces have signs. Let `H(t)` be real symmetric matrices with `H(0)` coercive and
+`H(t) = H(0) + t H₁ + t² H₂ + o(t²)` in every entry; the expansion is the only hypothesis on the
+family. Then, up to `o(t²)`,
+
+    log det H(t) − log det H(0)   =   t Tr( H(0)⁻¹ H₁ )
+                                      + t² [ Tr( H(0)⁻¹ H₂ ) − ½ Tr( (H(0)⁻¹ H₁)² ) ] .
+
+Let `H₁` be symmetric and `H₂ = D − T` with `D` and `T` of nonnegative form. The three traces
+`Tr(H(0)⁻¹ D)`, `Tr(H(0)⁻¹ T)`, `Tr((H(0)⁻¹ H₁)²)` are nonnegative (`trace_inv_mul_nonneg`,
+`trace_inv_mul_sq_nonneg`, from `inv_form_nonneg` and `coercive_det_pos`), the coefficient of
+`t²` is the first less the second less half the third, and it is at most the first. The term of
+the first order and the part `T` lower the determinant; the part `D` raises it.
+
+One family of this kind puts weights on the squares of given rows. Let `H₀` be real symmetric
+and coercive, `c(π)` rows, and `u(π, t) = t² v(π) + o(t²)` with `u(π, 0) = 0` (`reweighted`,
+`reweighted_apply`, `reweighted_isSymm`). Then
+
+    log det ( H₀ + Σ_π u(π, t) c(π) c(π)ᵀ ) − log det H₀   =   t² Σ_π v(π) τ(π) + o(t²) ,
+    τ(π) = c(π) · H₀⁻¹ c(π) ,      Σ_π τ(π) = n − Tr( H₀⁻¹ (H₀ − Σ_π c(π) c(π)ᵀ) ) .
+
+There is no term of the first order. If the form of `H₀` is at least the square of `c(π) · x`,
+then `0 ≤ τ(π) ≤ 1`; if it is at least the sum of the squares, the sum of the `τ(π)` is at most
+`n` (`resistance_le_one`, `sum_resistance_eq`, `sum_resistance_le`, `trace_mul_vecMulVec`,
+`form_sum_vecMulVec`). A cosine `cos(t f(π))` on the square of each row is the case
+`v(π) = −f(π)² / 2`: the determinant falls by `(t² / 2) Σ_π f(π)² τ(π)` to the second order.
+
+**Proven** (`sum_plaqResistance_eq`, `sum_plaqResistance_bounds`,
+`plaqResistance_nonneg_and_le_one`). In the stapled block step the weights `τ(π)` of the last
+statement have a closed sum. At the trivial background the form of the block integral on the
+`49 |Nc|` non-tree links, the form of `nonTreeHessMat`, is the sum of the squares of the
+`96 |Nc|` rows of the fine plaquettes plus `a` times the sum of the squares of the `4 |Nc|` rows
+of the stapled average (`nonTreeHessMat_form_rows`, `nonTreeHessMat_entry`, with `plaqRow`,
+`stapledRow`, `CellPlaq`). Call the value of the inverse form at a row the resistance of the row
+(`plaqResistance`, `stapledResistance`). For every sharpness `a > 0`:
+
+    0 ≤ τ(plaquette) ≤ 1 ,          0 ≤ a τ(stapled row) ≤ 1 ,
+    Σ τ(plaquettes) + a Σ τ(stapled rows)   =   49 |Nc| ,
+    Σ τ(plaquettes)   =   45 |Nc| + Tr( Schur form ) / a   ∈   [ 45 |Nc| , 49 |Nc| ]
+
+(`stapledResistance_nonneg_and_le_one`, `sum_plaqResistance_add_stapled`,
+`schurCoarseMat_trace_eq`), the Schur form being `schurCoarseMat`, the form of the coarse field
+at the tree level. The resistances of the plaquettes are the weights `τ(π)` of the preceding
+statement when its rows are the plaquette rows of the stapled step: the number of unknowns
+`49 |Nc|` is shared between the plaquettes and the rows of the stapled average, and the share of
+the plaquettes is fixed by the trace of the Schur form.
+
+**Proven** (`plaquetteCosines_logDet_second_order`, `plaquetteWeights_logDet_second_order`).
+The cosines of the plaquette angles lower the determinant of the stapled block step by the
+resistances. The second variation of the abelian plaquette action `Σ (1 − cos)` at plaquette
+angles `t f(π)` carries the square of each plaquette row with the weight `cos(t f(π))`. Put
+these weights on the squares of the `96 |Nc|` fine plaquette rows of the block Hessian of the
+stapled step at a sharpness `a > 0`, the rows of the stapled average as at the trivial
+background. Then, up to `o(t²)`,
+
+    log det ( block Hessian with the cosines ) − log det ( block Hessian )
+        =   − (t² / 2) Σ_π f(π)² τ(π) ,
+
+`τ(π)` the resistance of the plaquette `π`. The same holds for any weights `1 + u(π, t)` with
+`u(π, t) = t² v(π) + o(t²)`: the coefficient of `t²` is the sum of the `v(π) τ(π)`
+(`reweighted_logDet_second_order_of_fintype`, the statement on weights for a finite index type
+of any kind; `cos_mul_sub_one_isLittleO`). By the bounds on the resistances the fall of
+`log det` lies between zero and `(t² / 2) Σ_π f(π)²` to the second order.
 
 **Proven** (`coarseBoltzmann4D_stapled_eq_exp_mul_stepStapledWeight_and_polymerRem`). For every
 faithful carrier `F` of dimension `d`, every sharpness `a`, every fine and coarse setting `β, b`,
@@ -9375,6 +10528,9 @@ it presses the logarithm down.
 | `energy`, `logDensity`, `density`, `cost`, `density_normalized`, `tilt_identity`, `angular_log_mgf`, `mean_eq`, `angular_covariance`, `angular_compensation`, `wilson_angular_mean`, `wilson_insertion` | `AngularCompensationInTheWilsonBlock4D` |
 | `map_c0_centred_variable_rung`, `centred_vector_step`, `floor_centred_variable_rung` | `VariableSharpnessStepOfTheCentredMapOnTheInstrument4D` |
 | `norm_entry_le_opNorm`, `opNorm_one_le`, `opNorm_le_of_sum_normSq_le`, `opLevelNorm`, `opLevelNorm_apply`, `jn_opNorm_one_le`, `jn_opNorm_const_smul_one_le`, `tendsto_logDetJet2_top_of_free_bounds_opNorm`, `opNorm_centredP_c0_le`, `opNorm_normalised_centredP_mul_adjoint_le` | `OperatorNormOfMatricesIsALevelNormOfTheGaussianTower4D` |
+| `inv_coarse_variable`, `rung_conj`, `coarse_conj`, `inv_blockDiagonal`, `rootJet`, `rootJet_mul_self`, `rootRadii`, `rootRadii_mul_self`, `rootRadii_c0`, `penalty_eq_root`, `normQ`, `normQd`, `centred_rung_eq_scalar`, `centred_coarse_eq_scalar`, `normQ_c0`, `normQd_c0`, `opNorm_normQ_c0_mul_normQd_c0_le`, `centred_step_of_posRe`, `centred_two_steps` | `TwoCentredStepsWithTheVariablePenaltyAndTheResponseToASource4D` |
+| `vstep`, `vstep_conj`, `inv_mul_mul_mul_inv`, `vstep_unit`, `vdescend`, `vdescend_succ`, `conjQ`, `conjQd`, `conj_step_eq`, `vdescend_eq_descend`, `logDetJet2_mul`, `logDetJet2_conj`, `logDetJet2_vdescend`, `tendsto_logDetJet2_vdescend`, `diagJet`, `diagJet_mul`, `diagJet_zero`, `diagJet_mul_neg`, `isUnit_det_diagJet`, `inv_diagJet`, `diagJet_c0`, `diagJet_c1`, `diagJet_c2`, `coefficientNorm_diagJet_le`, `coefficientNorm_nonneg'`, `coefficientNorm_mono`, `jn_opLevelNorm_eq`, `allT`, `allV`, `allT_eq_diagJet`, `isUnit_det_allT`, `inv_allT`, `allT_c0`, `oneP`, `onePd`, `oneQ_eq`, `oneQd_eq`, `allP`, `allPd`, `allQ_eq`, `allQd_eq`, `cQ`, `cQd`, `cG`, `conjQ_eq`, `conjQd_eq`, `centred_tower_eq_descend`, `cQ_c0`, `cQd_c0`, `cQd_adjoint`, `cG_posRe`, `norm_allV_le`, `w1`, `w1_pos`, `w1_le_towerWeight`, `sq_mul_le_of_le_w1`, `coefficientNorm_inv_allT_le`, `jn_cQ_mul_jn_cQd_le`, `tendsto_logDetJet2_top_matrixPenalty` | `TowerWithTheMatrixPenaltyIsTheScalarTowerOfTheConjugatedMaps4D` |
+| `Pure2`, `pure2_add`, `pure2_sub`, `pure2_mul_left`, `pure2_mul_right`, `pure2_smul`, `pure2_diagJet_sub_one`, `jn_le_add_pure`, `jn_le_sub_pure`, `norm_c0_le_jn`, `cDiff`, `conj_eq_add`, `cDiff_pure`, `freeProp_conj`, `mDiff`, `mid_eq_add`, `mDiff_pure`, `pDiff1`, `pDiff2`, `left_eq_add`, `right_eq_add`, `pDiff1_pure`, `pDiff2_pure`, `jn_theta_conj_le`, `jn_theta'_conj_le`, `jn_alpha_conj_le`, `jn_phi_conj_le`, `opNorm_mul_le_of_le`, `norm_theta_extra_le`, `norm_theta'_extra_le`, `norm_alpha_extra_le`, `phi_extra_eq`, `norm_phi_extra_le`, `kap`, `eps`, `omg`, `omg_nonneg`, `side_mul_amplitude`, `kap_mul_eps`, `kap_succ`, `eps_succ`, `allG_c0`, `det_allG_c0_ne_zero`, `norm_inv_allG_c0_le`, `norm_allV_scaled_le`, `norm_diagonal_neg_allV_le`, `norm_allQ_c0_le`, `normSq_one_sub_le_four`, `normSq_one_sub_oddPhase_le`, `dispersion_le`, `norm_vecOp_c0_le`, `norm_allG_c0_le`, `cG_eq`, `cQ_eq`, `cQd_eq`, `jn_theta_cG_le`, `jn_theta'_cG_le`, `jn_alpha_c_le`, `phi_arith`, `jn_phi_c_le`, `defects_between_the_radii`, `tendsto_logDetJet2_top_matrixPenalty_of_tower_defects` | `DefectBoundsBetweenTheRadiiFromThoseOfTheScalarTower4D` |
 | `rungPartD_nonTree_haar_parity_twoLoop_cumulant`, `rungPartD_zero_beta_and_abelian_beds`, `rungPartD_caswellJones_51_div_121_unifies_S1_and_S6` | `UVScoreboardSeamFastCoolAndTwoLoopRung4D` |
 | `faithfulPlaq_bch_curv_bound`, `lieSchurSaddle`, `lieSchurSaddle_frobNorm_and_square_completion`, `multiplicative_saddle_action_cubic_sandwich`, `faithful_multiscale_polymer_and_l1_flow_bound` | `FaithfulCurvedBCHAndIteratedPolymerFlow4D` |
 | `faithfulNonTreeSaddlePullback`, `sharp_doubled_cover_nonTreeHess_log_det_diff_le`, `faithful_curved_saddle_integral_two_sided_sandwich` | `FaithfulCurvedSaddleIntegralAndDeckDet4D` |
@@ -9386,6 +10542,12 @@ it presses the logarithm down.
 | `orbitCovLapQuad4D_nonneg_and_landau_neg_witness`, `boxMomentumRenyi2Cube_cold_one_and_six_species`, `faithful_banachPolymer_formB_and_momentumCold_weld` | `IntrinsicOrbitLaplacianAndBanachStep4D` |
 | `stapled_smallFieldDomain_l1_bootstrap` | `CoarseSmallFieldCutoffAndPeierlsMismatch4D` |
 | `threeZone_stapled_l1_bootstrap` | `BalabanThreeZoneCutoffAndDressedAnnulus4D` |
+| `faithfulOneLoopSlope_su2F`, `faithfulOneLoopShift2_su2F`, `coarseCoupling_sub_eq`, `drift_field_at_matched_coupling`, `coarseCoupling_dyadic_error`, `sq_mul_three_quarters_pow_le`, `drift_field_along_doubling_schedule`, `drift_field_along_doubling_schedule_with_two_loop` | `DriftFieldOfTheStepWitnessAtTheMatchedOneLoopCouplingOfSU2AlongTheDoublingSchedule4D` |
+| `iterated_threeZone_firstEntry_from_bareWilson`, `eighthSlope_constant_of_fixed_constant`, `faithful_threeZone_unboundedCold_of_eighthSlopeDrift_weld` | `FirstEntryOfTheBlockTowerIntoTheExitWindowFromADriftKnownToAnEighthOfTheSlope4D` |
+| `disjunctive_unboundedCold_weld_of_eighthSlopeDrift` | `DisjunctiveColdWeldWithTheDriftOfTheStepAskedToAnEighthOfTheSlope4D` |
+| `twoSidedFall_of_eighthSlope_constant`, `iterated_threeZone_firstEntry_of_twoSidedFall`, `faithful_threeZone_unboundedCold_of_twoSidedFall_weld`, `disjunctive_unboundedCold_weld_of_twoSidedFall` | `FirstEntryOfTheBlockTowerIntoTheExitWindowFromTheFallOfTheCouplingInOneStep4D` |
+| `firstSteps_invariant_step`, `iterated_threeZone_firstEntry_of_fallAfterFirstSteps`, `faithful_threeZone_unboundedCold_of_fallAfterFirstSteps_weld`, `disjunctive_unboundedCold_weld_of_fallAfterFirstSteps` | `FirstEntryOfTheBlockTowerIntoTheExitWindowWithTheFirstStepsFallingByMoreThanTheSlope4D` |
+| `stagSign`, `stagPolarization`, `staggeredTransverseMode`, `linRect1x2Curl`, `fineStapledSchurQuadForm`, `treeSchurQuadForm`, `staggeredTransverseMode_schur_lt_plaq_and_rect_zero`, `faithfulTwoLoopBetaSchedule_eq_mul_twoLoopBetaSchedule`, `spin4k_killingRatio_eq_two_mul_dirac_and_slope_half`, `faithfulTwoLoop_dyadic_subbox_shift_eq`, `faithfulTwoLoopTargetCenter`, `faithfulTwoLoop_step_drift_telescope`, `faithful_cold_schedule_implies_cover_transfer_schedule`, `faithfulCarrier_exp_swapDefect_ge`, `faithful_exists_threshold_wilsonTheory_notMem_of_defect_le`, `faithful_not_coldAt_of_unbounded_wilsonTheory_mem` | `FaithfulTwoLoopScheduleAndStaggeredSchur4D` |
 | `symanzikRect_deficit_le_eight_wilsonDeficit`, `dressedExit_cutoffRemoval_to_generalRangeExit` | `SymanzikRectDominationAndDressedCutoffRemoval4D` |
 | `stepStapledWeight_eq_nonTreeChart_add_tail`, `stepStapledNonChartTail_l1_le` | `NonTreeChartLocalizationAndSaddleSplit4D` |
 | `peierls_plaqAnimal_and_summedCluster_exp_le_evenBox` | `Stride5OneLoopResetAndLocalCubePeierlsDischarge4D` |
@@ -9405,6 +10567,16 @@ it presses the logarithm down.
 | `curvedQuadHessMat_smallLink_logDet_and_trace_bounds`, `frobNorm_smoothBackground_sub_one_le_of_links_near_one`, `curvedQuadHessMat_smoothBackground_logDet_and_trace_bounds` | `TraceTermsOfTheBlockHessianAtBackgroundsWithEveryLinkNearOne4D` |
 | `covSmoothQuarter_normalized_stapledSaddle_pullback_of_gradBound`, `covSmoothQuarter_effectiveAction_detRatio_rankMTail_of_gradBound`, `curvedQuadHessMat_twoBg_spectral_sandwich`, `curvedQuadHessMat_smoothBg_vs_coarseBlockBg_linearTransport_detRatio`, `curvedQuadHessMat_smoothBg_vs_coarseBlockBg_logDet_and_trace_bounds`, `curvedQuadHessMat_gaugeTransform_det_eq`, `setIntegral_compl_chartSet_wilson_le_peierls`, `stepStapledWeight_wilson_log_ratio_sandwich_of_gradBound` | `CurvedBlockIntegralFullStepAndLargeGaugeSpectral4D` |
 | `stapledLinkNorm_ge_haarBumpMass_mul_exp_stapledLinkAct`, `stapledLinkKer_le_linkKerCap`, `stapledBlockKer_le_pow_linkKerCap`, `haarBumpMass_ge_half_inv_pow`, `linkKerCap_le_two_mul_pow_mul_exp`, `linkKerCap_at_inverse_scale_le`, `blockIntegrand_le_chartComplementCap_of_not_mem_chartSet`, `setIntegral_compl_chartSet_wilson_le_chartComplementCap`, `stepStapledWeight_wilson_eq_chartSet_add_compl`, `stepStapledWeight_wilson_log_ratio_le_max_compl_ratio`, `stepStapledNonChartTail_eq_sum_exactNonChartSector`, `setIntegral_compl_chartSet_wilson_le_sum_exactNonChartSector_add_roughCap`, `stepStapledWeight_wilson_log_ratio_sandwich_relative`, `covSmoothQuarter_chartIntegral_absolute_bounds_of_gradBound`, `stepStapledWeight_wilson_log_ratio_sandwich_closedForm` | `BlockStepComplementWithSmallBallNormalizerAndCellwiseTail4D` |
+| `wilsonDeficit_eq_half_frobNorm_sq`, `frobNorm_rep_sub_one_le_of_deficit`, `norm_logVec_le_two_frobNorm`, `frobNorm_rep_mul_left`, `frobNorm_rep_mul_right`, `frobNorm_rep_conj`, `norm_coarseCurvVec_le_of_deficit`, `frobNorm_coarseCurvMat_le_of_deficit`, `frobNorm_covCurvGrad_le_of_deficit`, `covSmoothQuarter_effectiveAction_detRatio_rankMTail_of_deficit`, `stepStapledWeight_wilson_log_ratio_sandwich_of_deficit`, `covSmoothQuarter_chartIntegral_absolute_bounds_of_deficit`, `stepStapledWeight_wilson_log_ratio_sandwich_relative_of_deficit`, `stepStapledWeight_wilson_log_ratio_sandwich_closedForm_of_deficit` | `CovariantGradientOfTheCoarseCurvatureFromThePlaquetteDeficitsAndTheBlockIntegralBounds4D` |
+| `posDef_logDet_sub_mercator_abs_le`, `posDef_inv_sqrt_det_mercator_split`, `posDef_logDet_second_order`, `trace_first_two_orders_as_sums_over_sets`, `posDef_logDet_polymer_split`, `curvedQuadHessMat_twoBg_logDet_mercator`, `curvedQuadHessMat_smallLink_logDet_mercator`, `curvedQuadHessMat_smoothBackground_logDet_mercator` | `SplitOfTheDeterminantOfTheBlockHessianIntoTracesASumOverSetsOfSitesAndARemainder4D` |
+| `abs_entry_le_of_abs_form_le`, `inv_mul_sub_entry_decay`, `card_index_near_le`, `posDef_logDet_polymer_split_of_range` | `DecayOfTheKernelOfTheDeterminantSplitForABandedCoercivePair4D` |
+| `blockHessianIndex`, `curvedQuadHessMat_form_le`, `curvedQuadHessMat_apply_eq_zero_of_far`, `curvedQuadHessMat_twoBg_polymer_split` | `RangeAndUpperBoundOfTheBlockHessianAtEveryBackgroundAndItsDeterminantSplit4D` |
+| `sum_range_two_mercator`, `curvedQuadHessMat_curve_logDet_sub_two_traces_abs_le`, `curvedQuadHessMat_curve_logDet_sub_two_traces_isLittleO` | `CubicRemainderOfTheDeterminantOfTheBlockHessianAlongACurveOfBackgrounds4D` |
+| `blockUnitFluct`, `blockUnitFluctLie`, `curvedQuadHessMat_apply_unitFluct`, `stapledMeanMat`, `stapledMeanMat_transpose_mul_self_apply`, `curvedQuadHessMat_eq_fine_add_gram`, `det_add_smul_transpose_mul_self`, `det_sub_smul_transpose_mul_self`, `curvedQuadHessMat_det_pos`, `blockRetainedMat`, `curvedQuadHessMat_det_eq_fine_mul_retained`, `curvedQuadHessMat_fine_det_eq_mul_schur`, `curvedQuadHessMat_logDet_eq_fine_add_retained`, `curvedQuadHessMat_twoBg_logDet_sub_eq_fine_add_retained` | `FactorizationOfTheDeterminantOfTheBlockHessianIntoTheFineAndTheRetainedDeterminants4D` |
+| `mul_sub_sq_mul_isLittleO`, `two_traces_second_order`, `curvedQuadHessMat_curve_logDet_second_order` | `SecondOrderCoefficientOfTheDeterminantOfTheBlockHessianAlongACurveOfBackgrounds4D` |
+| `symmetricFamily_logDet_sub_two_traces_isLittleO`, `symmetricFamily_logDet_second_order`, `coercive_det_pos`, `inv_form_nonneg`, `trace_inv_mul_nonneg`, `trace_inv_mul_sq_nonneg`, `secondOrderCoefficient_three_traces`, `reweighted`, `reweighted_apply`, `reweighted_isSymm`, `trace_mul_vecMulVec`, `reweighted_logDet_second_order`, `resistance_le_one`, `form_sum_vecMulVec`, `sum_resistance_eq`, `sum_resistance_le` | `SecondOrderCoefficientOfTheLogDeterminantOfASymmetricFamilyAndTheSignsOfItsThreeTraces4D` |
+| `CellPlaq`, `plaqRow`, `stapledRow`, `plaqResistance`, `stapledResistance`, `nonTreeHessMat_entry`, `nonTreeHessMat_form_rows`, `plaqResistance_nonneg_and_le_one`, `stapledResistance_nonneg_and_le_one`, `sum_plaqResistance_add_stapled`, `schurCoarseMat_trace_eq`, `sum_plaqResistance_eq`, `sum_plaqResistance_bounds` | `ResistancesOfTheFinePlaquettesInTheStapledBlockStepAndTheTraceOfItsSchurForm4D` |
+| `reweighted_logDet_second_order_of_fintype`, `plaquetteWeights_logDet_second_order`, `cos_mul_sub_one_isLittleO`, `plaquetteCosines_logDet_second_order` | `CosineOfThePlaquetteAnglesInTheDeterminantOfTheStapledBlockStep4D` |
 | `curvedQuadHessMat_isSymm_and_quadForm_eq`, `covSmoothQuarter_normalized_effectiveAction_detRatio_sandwich`, `posDef_logDet_oddTaylor_upper_bound`, `posDef_linearTransport_half_thirdOrder_bound`, `linearTransport_jensen_freeEnergy_upper_bound` | `CurvedGaussianDetEvaluationAndOddTaylorFlow4D` |
 | `nonTree_plaq_stapled_quadratic_coercive`, `chartPullback_log_det_cancels_jacobian`, `hasDerivAt_log_coarseBoltzmann4D_stapled_oneParam`, `nielsenHughes_spin1_minus_orbital_eq_11_div_3` | `OneLoopBackgroundDetShift4D` |
 | `coverSite4D_wilsonAction4D_eq_two_mul`, `doubled_cover_log_det_diff_le`, `nonTree_curved_haar_enhanced_coercive`, `smallField_fibre_and_peierls_swapDefect_le` | `SmallFieldBrascampLiebFibre4D` |
@@ -12547,6 +13719,183 @@ differ by at most `(2M)⁴ exp(−pm)`, for every radius `R ≥ 1` and every `c 
 of `cost` carries the factor `486` to the power `cutoff`; the equivalences use only that the
 errors tend to zero along the sequence.
 
+**Proven** (`endpoint_transfer`, `fullRow`, `su2_run_full`, `su2_marked_estimate_full`). The
+second moment of the annulus on the sparse event from the unrestricted law. Fix an open event
+`S` of positive mass, a continuous field `f` bounded by `1` and positive multipliers `b`. Under
+the Wilson law at the coupling `b(j)` restricted to `S`, let the shell signal at the radius
+`r` be `r⁴` times the conditional mean of `f` minus its mean, given the links outside the
+ball of the radius `r` about the origin, and let the running energy at the rung `k` be
+`b(j − k)²` times the second moment of the shell signal at the radius `2^k`. The least loss
+of a rung is the positive part of the relative increase of the running energy from that rung
+to the next, so the running energy at the rung `n` is at most the exponential of the sum of
+the least losses below `n` times the running energy at the rung `0`. With `q` the mass of
+the complement of `S`, the second moments of the shell signal at one radius `r` under the
+unrestricted law and under the restricted law, the second multiplied by the mass of `S`,
+differ by at most `4 r⁸ q` (`signal_excision`). Telescoping under the unrestricted law, with
+its least losses `ℓ`, and converting at the two ends of the chain gives for the running
+energy `u` of the restricted law
+
+    P(S) · u(n) ≤ exp(Σ_{k<n} ℓ(k)) · (P(S) · u(0) + 4 b(j)² q) + 4 b(j − n)² (2ⁿ)⁸ q.
+
+The error of the excision enters at the two ends of the chain and no energy is divided. For
+`SU(2)`, the cube field at the origin and the sparse event of the annulus of the radius `R`
+(the cap `ballCap` on the rough plaquettes of the balls of the radius `2R`), from some index
+`j` of the diagonal sequence on, when `b(j)` is above the linear floor of the schedule, for
+every `R` with `2 b(j) < c R⁴`, `c` the inverse of the Killing ratio, and every `n` with
+`2ⁿ ≤ R`,
+
+    u(n) ≤ 2 exp(Σ_{k<n} ℓ(k)) · (32/e² + (2M)⁴) + 32 (2M)⁴ b(j − n)² exp(−4 b(j)),
+
+with `ℓ` the least losses of `fullRow`, the running energy of the cube field under the
+unrestricted law. On the faithful schedule of two loops, for `2ⁿ ≤ R ≤ 2 · 2ⁿ` and every
+measurable event `D`, `b(j − n)²` times the mean under the restricted law of
+`(R⁴ |Y_R|)²` on `D`, with `Y_R` the average over the radii `R` to `2R − 1` of the
+conditional means of the cube field minus its mean, is at most `256` times the right-hand
+side. The statement `su2_marked_estimate` bounds the same moment by the least losses of the
+restricted law; here the losses are those of the law to which the reflections of the torus
+apply.
+
+**Proven** (`secondOrders`, `orderTransport`, `transport_at_order_two`, `restricted_power_le`,
+`signal_orders_of_transport`, `innerOrders_of_transport`, `dyadicBound_of_transport`,
+`su2_largeOrders_of_transport`, `su2_spanning_estimate_of_transport`).
+*Every order of the shell signal from its second orders and a transport of the order between
+two radii.* The exponential moment of the annulus on the good event asks, on the sparse event,
+the dyadic orders `p ≤ R⁴` of `R⁴ |Y_R|` with the growth `(B p)^p`, at the radii above the
+crossover (`largeOrders`, `su2_spanning_estimate`), and these follow from the same orders of
+the shell signal at one dyadic radius `r` with `r ≤ R < 2r` (`all_orders_of_inner`,
+`scaled_inner`). Let the restricted law, `S`, `f` and the shell signal be as in the statement
+before, and `r` a dyadic radius. Two statements are asked of that law. The first
+(`secondOrders`): at every dyadic radius `q ≤ r` the second moment of the shell signal is at
+most `C₂`. The second (`orderTransport`), with constants `c ≥ 1` and `K ≥ 0`: for dyadic
+`q ≤ r` and dyadic `p` with `c p q⁴ ≤ r⁴`, the mean of the `p`-th power of the absolute value
+of the conditional mean, given the links outside the ball of the radius `r`, of the shell
+signal of the radius `q` is at most `K^p` times the `p/2`-th power of the second moment of
+that signal. At `p = 2` the second statement holds for every law, every pair of radii and
+`K = 1` (`transport_at_order_two`): a conditional mean lowers a second moment.
+
+From the two statements, for every dyadic `p`, with `u_r` the shell signal at the radius `r`,
+
+    E_S |u_r|^p  ≤  (max(2c, 16 c K √C₂) · p)^p
+
+(`signal_orders_of_transport`). Where `c p ≤ r⁴`, let `e` be the least exponent with
+`c p ≤ 16^e` and `q = r / 2^e`: the shell signal at `r` is `16^e` times the conditional mean
+at the radius `r` of the shell signal at `q`, and `16^e ≤ 16 c p`. Where `c p > r⁴`, the shell
+signal is at most `2 r⁴ < 2 c p` in absolute value (`restricted_power_le`). Hence the orders
+at the inner radius (`innerOrders_of_transport`); the dyadic orders of `R⁴ |Y_R|` on every
+measurable event, with `16 max(2, max(2c, 16 c K √C₂))` in the place of `B`
+(`dyadicBound_of_transport`); and, for `SU(2)`, the cube field at the origin and the sparse
+event of the annulus, the orders that the exponential moment of the annulus asks
+(`su2_largeOrders_of_transport`). Along the faithful schedule of two loops, if from some index
+on the two statements hold with one `C₂`, one `c` and one `K` at the dyadic inner radius of
+every radius of the ultraviolet window, then at some strength of the annulus weight its mean
+on the good event of the spanning cut-set is bounded under the unrestricted law, uniformly in
+the index and in the radius of the window (`su2_spanning_estimate_of_transport`). On a
+schedule whose coupling runs, one `K` in the second statement has to cover the ratio of the
+couplings of the two radii; the statement after this one carries that ratio as a unit.
+
+The numbers at the order of the coupling. By the numerical record of this statement (the
+Gaussian of the plaquette form, three components, the radii `0` to `16`; not a statement of
+the kernel): the covariance of the conditional mean of the 24 face fields of the cube, given
+the links outside the ball of the radius `r`, multiplied by `(r + 1/2)⁴`, has the trace
+`0.880, 0.905, 0.961` at `r = 4, 8, 16`, and six of its eigenvalues carry `99.6 %` of the
+trace at `r = 16`; the `p`-th root of the `p`-th moment of the shell signal, divided by `p`,
+is greatest at `p = 2`, where it is `4.4 · 10⁻³ / β` at `r = 16`; the squared correlation
+between the exteriors of the radii `r` and `2r` is `0.107, 0.089, 0.077` at `r = 2, 4, 8`; and
+at every dyadic pair `q < r ≤ 16` and every dyadic `2 ≤ p ≤ (r/q)⁴` the left side of the
+second statement is at most `0.394^p` times its right side with `c = K = 1`. In that model,
+with a constant multiplier, the running energy rises, with the least losses
+`1.014, 0.903, 0.819, 0.467` at the rungs `0` to `3`: the shell signal carries the factor
+`r⁴`, and the conditional mean falls as the fourth power of the half side of the ball, near
+`r + 0.7`.
+
+**Proven** (`absoluteOrderTransport`, `weightedSecondOrders`, `weightedOrderTransport`,
+`signal_orders_of_absolute_transport`, `absoluteOrderTransport_mono`, `absolute_of_weighted`,
+`signal_orders_of_weighted_transport`, `innerOrders_of_absolute_transport`,
+`dyadicBound_of_absolute_transport`, `rowUnit`, `rowUnit_two_pow`,
+`weightedSecondOrders_of_row`, `unweighted_constant_ge_of_floor`,
+`su2_largeOrders_of_row_and_transport`, `su2_spanning_estimate_of_row_and_transport`). *The
+orders of the shell signal from the running energy and a transport of the order in its units.*
+The running energy at the rung `k` is `b(j − k)²` times the second moment of the shell signal at
+the radius `2^k`: where it is of the order one, the shell signal at that radius is of the order
+`1 / b(j − k)`, a unit that grows with the radius. The second statement of the passage before
+has no unit, and one `K` in it has to be at least the ratio of the units of the two radii: if at
+one pair of radii and one order the `p`-th order in units is at least `κ^p` times the near
+second order in units, then `κ · w(q) ≤ K · w(r)` (`unweighted_constant_ge_of_floor`). At one
+coupling the numerical record of the passage before reads `κ` between `0.22` and `0.39` at the
+last order of each pair, and `b(j) / b(j − n)` is not bounded along the schedule. So ask, with a
+unit `w(q) ≥ 0` at every radius and `w(r) > 0` (`weightedSecondOrders`,
+`weightedOrderTransport`): `w(q)²` times the second moment of the shell signal at `q` is at most
+`C₂` at the dyadic radii `q ≤ r`, and, for dyadic `q ≤ r` and dyadic `p` with `c p q⁴ ≤ r⁴`,
+
+    w(r)^p · E_S |P_r u_q|^p  ≤  (K · w(q) · (E_S u_q²)^{1/2})^p,
+
+with `u_q` the shell signal at `q` and `P_r` the conditional mean given the links outside the
+ball of the radius `r`. Then the mean on the left is at most `(K √C₂ / w(r))^p`
+(`absolute_of_weighted`; `absoluteOrderTransport` is that statement with a constant on the
+right, kept by a greater constant, `absoluteOrderTransport_mono`), and for every dyadic `p`
+
+    E_S |u_r|^p  ≤  (max(2c, 16 c K √C₂ / w(r)) · p)^p
+
+(`signal_orders_of_absolute_transport`, `signal_orders_of_weighted_transport`), with the orders
+at the inner radius and the dyadic orders of `R⁴ |Y_R|` as before
+(`innerOrders_of_absolute_transport`, `dyadicBound_of_absolute_transport`). With the unit of the
+running energy, `w(2^k) = b(j − k)` (`rowUnit`, `rowUnit_two_pow`), the first statement is the
+running energy itself at most `C₂` at the rungs up to the inner radius
+(`weightedSecondOrders_of_row`). For `SU(2)`, the cube field at the origin and the sparse event
+of the annulus, on a schedule with `b ≥ b_low > 0`: the running energy at most `C₂` at those
+rungs and the transport in its units give the orders that the exponential moment of the annulus
+asks, with a constant that depends on `c`, `K`, `C₂` and `b_low` alone
+(`su2_largeOrders_of_row_and_transport`). Along the faithful schedule of two loops, whose floor
+is the one-loop step, the same two statements from some index on, at the dyadic inner radius of
+every radius of the ultraviolet window, bound the mean of the annulus weight on the good event
+of the spanning cut-set under the unrestricted law
+(`su2_spanning_estimate_of_row_and_transport`). The two statements are hypotheses on the
+restricted law.
+
+**Proven** (`projected_orders`, `restricted_abs_le_sqrt`, `weighted_transport_at_order_two`,
+`weighted_transport_at_order_one`, `ordersInUnit`, `rowFloor`,
+`absoluteOrderTransport_of_ordersInUnit`, `weightedOrderTransport_of_ordersInUnit_and_floor`,
+`orders_below_of_absolute_transport`, `ordersInUnit_of_weighted`,
+`su2_weightedOrderTransport_of_ordersInUnit_and_floor`, `su2_largeOrders_of_ordersInUnit`,
+`su2_spanning_estimate_of_ordersInUnit`). *The transport in units at the orders one and two, and
+as the orders of the shell signal at one radius.* The conditional mean at `r` of the shell
+signal at `q ≤ r` is `(q / r)⁴` times the shell signal at `r`, so
+
+    E_S |P_r u_q|^p  =  (q⁴ / r⁴)^p · E_S |u_r|^p
+
+(`projected_orders`): the transport of the passage before names two radii and holds one random
+variable, the shell signal at the outer radius. At the dyadic orders `p = 2` and `p = 1` its
+inequality holds with `K = 1` for every compact group, every continuous plaquette function,
+every measurable event and every source bounded by one, whenever `0 ≤ w(r) ≤ w(q)`
+(`weighted_transport_at_order_two`, by the fall of the energy under a conditional mean;
+`weighted_transport_at_order_one`, by `E_S |g| ≤ (E_S g²)^{1/2}`, `restricted_abs_le_sqrt`). For
+the orders above two, write the orders at the one radius `r` in a unit `u` (`ordersInUnit`): for
+dyadic `p` with `c p ≤ r⁴`,
+
+    u^p · E_S |u_r|^p  ≤  (A p)^p,
+
+and a floor of the running energy (`rowFloor`): `ℓ ≤ w(q) (E_S u_q²)^{1/2}` at the dyadic
+`q ≤ r`. The orders in a unit `u > 0` give the transport with the constant `A / (c u)` on the
+right (`absoluteOrderTransport_of_ordersInUnit`); the orders in the unit `w(r)` and a floor
+`ℓ > 0` give the transport in units with `K = A / (c ℓ)`
+(`weightedOrderTransport_of_ordersInUnit_and_floor`). Conversely, at a dyadic radius, the
+transport with a constant `A` on the right gives `E_S |u_r|^p ≤ (16 c A p)^p` at the dyadic `p`
+with `c p ≤ r⁴` (`orders_below_of_absolute_transport`), and the second orders in units at most
+`C₂` with the transport in units give the orders at the one radius in the unit `w(r)`, with the
+constant `16 c K √C₂` (`ordersInUnit_of_weighted`). For `SU(2)`, the cube field at the origin
+and the sparse event of the annulus: the transport in the units of the running energy follows
+from the orders at the dyadic inner radius `2^n` in the unit `b(j − n)` and the running energy
+at least `ℓ²` at the rungs up to `n` (`su2_weightedOrderTransport_of_ordersInUnit_and_floor`);
+the orders that the exponential moment of the annulus asks, and the bound of the mean of the
+annulus weight along the faithful schedule of two loops, follow from the orders at the inner
+radius in that unit alone, with no floor (`su2_largeOrders_of_ordersInUnit`,
+`su2_spanning_estimate_of_ordersInUnit`). At the orders above two the orders at the one radius
+and the floor are hypotheses on the restricted law. The statements of the library at every order
+of a Wilson observable are the moments of one plaquette, the conditional Jensen inequalities and
+the moments of the transported currents on supports `S` with `16 |S| budget² ≤ β`; the fall
+`r⁻⁸` of the second order is held at the radii with `r⁴⁰ ≤ β`; the exponential moment of the
+annulus asks the orders at the radii with `r⁴ > 8β`.
+
 ### 7.5 Osterwalder–Schrader reconstruction to Wightman quantum field theory
 
 From any off-diagonal Euclidean Schwinger limit obeying `OffDiagLimitLaws` (linear growth,
@@ -12715,6 +14064,10 @@ consistency (7.5).
 | `hasDerivAt_duhamelDynCentered_prod_and_ftc`, `duhamelDynTruncCovPair_anchor_eq_macroCov`, `frozenMean_twoPoint_offset_eq_sq` | `DynamicCenteredDuhamelFTC4D` |
 | `hypercubic_B4_dim4_curvature_form_o4_isotropic`, `frobenius_sq_ortho_conj_invariant`, `chiral_dual_pontryagin_violates_reflection_foil`, `dim6_cellAveraged_dyadic_contraction_le`, `pureUV_dim6_anisotropy_tendsto_zero`, `cellAveraged_symanzik_cauchy_summable_bound`, `thinLink_kline_linear_perimeter_diverges_foil`, `pureUV_movingOctave_af_and_nonAbelian_ursell4_pos`, `abelian_planarSquare_commutator_eq_one` | `PureUVCellAveragedSymanzikIsotropyAndUrsell4D` |
 | `selfDualSq_add_antiSelfDualSq`, `selfDualSq_sub_antiSelfDualSq`, `two_pontryagin_abs_le`, `pontryagin_axisReflect`, `selfDualSq_axisReflect`, `antiSelfDualSq_axisReflect`, `twoHalvesDensity_reflection_invariant_iff`, `interpolatingDensity_eq`, `interpolatingDensity_eq_sixSq`, `interpolatingDensity_ge`, `interpolatingDensity_reflection_invariant_iff` | `TwoHalvesOfATwoFormAndAxisReflection4D` |
+| `endpoint_transfer`, `fullRow`, `su2_run_full`, `su2_marked_estimate_full` | `ShellRowOfTheSparseEventFromTheLossOfTheFullWilsonLaw4D` |
+| `secondOrders`, `orderTransport`, `transport_at_order_two`, `restricted_power_le`, `signal_orders_of_transport`, `innerOrders_of_transport`, `dyadicBound_of_transport`, `su2_largeOrders_of_transport`, `su2_spanning_estimate_of_transport` | `OrdersOfTheShellSignalFromItsSecondOrdersAndATransportOfTheOrderBetweenTwoRadii4D` |
+| `absoluteOrderTransport`, `weightedSecondOrders`, `weightedOrderTransport`, `signal_orders_of_absolute_transport`, `absoluteOrderTransport_mono`, `absolute_of_weighted`, `signal_orders_of_weighted_transport`, `innerOrders_of_absolute_transport`, `dyadicBound_of_absolute_transport`, `rowUnit`, `rowUnit_two_pow`, `weightedSecondOrders_of_row`, `unweighted_constant_ge_of_floor`, `su2_largeOrders_of_row_and_transport`, `su2_spanning_estimate_of_row_and_transport` | `OrdersOfTheShellSignalFromTheRowAndATransportInTheUnitsOfTheRow4D` |
+| `projected_orders`, `restricted_abs_le_sqrt`, `weighted_transport_at_order_two`, `weighted_transport_at_order_one`, `ordersInUnit`, `rowFloor`, `absoluteOrderTransport_of_ordersInUnit`, `weightedOrderTransport_of_ordersInUnit_and_floor`, `orders_below_of_absolute_transport`, `ordersInUnit_of_weighted`, `su2_weightedOrderTransport_of_ordersInUnit_and_floor`, `su2_largeOrders_of_ordersInUnit`, `su2_spanning_estimate_of_ordersInUnit` | `TransportInTheUnitsOfTheRowFromTheOrdersAtOneRadiusAndAFloor4D` |
 
 ---
 
@@ -13139,6 +14492,124 @@ schedule of 6.2), `FourScalarBounds` along it and the thirteen dynamical clauses
 an inhabitant of `GroundedYangMills4D G L`, an inhabitant of `ClayCompleteYangMills4D G L` and
 an inhabitant of `ClayCompleteFaithfulYangMills4D G F` (`complete_on_diagonal`).
 
+**Proven** (`carrier_exp_plaquette_deficit_le`, `carrier_plaquette_largeField`,
+`simple_exp_plaquette_deficit_le`, `simple_plaquette_largeField`, `carrier_annulus`,
+`carrier_diagonal`, `ordersAbove`, `carrier_orders_all_radii`, `carrier_spanning_estimate`).
+The deficit of one plaquette at the full strength, for every carrier. Let `s` be a continuous
+class function on a compact group that takes the same value at an element and at its inverse,
+and let `ι` be a continuous map of the group into a Euclidean space of the dimension `2r` such
+that the value of `s` at `B A⁻¹` is the value of `s` at the unit less the squared distance of
+`ι(A)` from `ι(B)`. Then the deficit of `g`, the value at the unit less the value at `g`, is
+the squared distance of `ι(g)` from the image of the unit (`embedded_deficit_eq`,
+`embedded_deficit_nonneg`); the root of a sum of squares being subadditive
+(`sqrt_sum_sq_add_le`), the root of the deficit of a product is at most the sum of the roots
+of the deficits of its factors (`sqrt_deficit_mul_le`); and, a plaquette being the product of
+conjugates of the other five faces of a cube, its deficit is at most five times the sum of
+their deficits (`embedded_cube_bianchi`). With the positivity of the Wilson measure under the
+reflection in one plane this gives, for every plaquette `p` of a periodic box whose two sides
+along the plaquette are even and at least four, every coupling `β > 0` and every `0 ≤ θ ≤ β`,
+
+    E exp(θ · deficit(U_p)) ≤ exp(25 r)
+
+(`embedded_exp_plaquette_deficit_le`). The matrix entries of a continuous unitary
+representation of the dimension `d`, real and imaginary parts divided by `√2` and indexed by
+`entryIdx`, are such a map with `r = d²` (`carrierEmbed`, `carrierEmbed_continuous`,
+`carrierEmbed_dist_sq`). So for the plaquette function of every carrier, the real part of the
+trace,
+
+    E exp(θ (d − Re tr U_p)) ≤ exp(25 d²),    P(d − Re tr U_p ≥ δ) ≤ exp(25 d²) exp(−β δ),
+
+with a constant that does not depend on the coupling, and the same holds for every compact
+connected simple datum. Every plaquette lies in a cube along a third axis (`third_axis`), and
+averaging over the 24 faces of a cube and conditioning on the links outside a ball keep the
+exponent: on every even cube of side at least four, at every annulus radius and for
+`0 ≤ a ≤ d β`, the mean of the exponential of `a` times the absolute value of the annulus
+mean of the cube field is at most `1 + exp(25 d²)`. For a faithful carrier on its diagonal
+sequence of two loops this is the first clause of the Layer-2A statement at the radii `R`
+with `R⁴ ≤ 2 c C β`, `c` the Killing ratio and `β` the coupling of the rung, for every
+`C ≥ 1`, with no hypothesis. At the larger radii of the ultraviolet window that clause
+follows from the finite restricted orders `ordersAbove`: for one `B ≥ 1`, under the Wilson
+law restricted to the sparse event of the annulus, the mean of `(R⁴ |Y_R|)^p` on the event of
+the spanning cut set is at most `(B p)^p` at every dyadic order `p ≤ R⁴`, with `Y_R` the
+average over the radii `R` to `2R − 1` of the conditional means of the cube field minus its
+mean.
+
+**Proven** (`carrier_plaquette_mgf`, `carrier_plaquette_deficit_mean_le`,
+`carrier_plaquette_moment_bound`, `carrier_cube_second`, `carrier_uniform_start`,
+`carrier_run_estimate`, `carrier_marked_estimate`, `carrier_excision_sum`).
+The moments of one plaquette and the run of the shell energy, for every carrier. With the map
+`carrierEmbed` of the passage before, the domination of the Wilson measure by a Gaussian
+shift across one reflection plane holds for the plaquette function of every continuous
+unitary representation of the dimension `d`, with `r = d²`. For a plaquette `p` of a periodic
+box with one side along the plaquette even and at least four, a coupling `β ≥ 0` and
+`X = β (d − Re tr U_p)`,
+
+    E exp(θ X) ≤ (1 − θ)^(−d²)  (0 ≤ θ < 1),    E X ≤ d²,
+
+    E X^k ≤ ((k + d²)/e)^k ((k + d²)/d²)^(d²)
+
+(`momentBound` is the last bound as a function of `d²` and `k`); the bound of the moments
+follows from that of the generating function at `θ = k/(k + d²)`. Averaged over the 24 faces
+of a cube by convexity, the mean of the square of `β` times one less the cube field is at
+most `secondMoment`, the bound of the second moment divided by `d²`, on every even cube of
+side at least four; at `d = 2` it is `(1/4)(6/e)²(3/2)⁴`.
+
+For a faithful carrier on its two-loop boxes let `carrierTarget` be the sparse event of the
+annulus of radius `R`, `carrierSource` the cube field at the origin and `carrierRow` the
+running energy of that field under the law restricted to that event: the square of the
+coupling at the depth of the shell times the energy of the signal of the shell. Under the
+restricted law the energy of the centred cube field times the mass of the event is at most
+`secondMoment` over `β²` (`carrier_initial_second`); above the crossover, `2β < R⁴/c` with
+`c` the Killing ratio, the event has mass at least one half (`carrier_target_mass`), so the
+row starts at most at twice `secondMoment`. The two-loop schedule of the carrier is at least
+its slope times the index plus one, and the allowances along it have a bounded product
+(`carrier_schedule_lower`, `carrier_schedule_product`). The cube field is bounded by one and
+continuous and the event is open (`carrier_cube_bounded`, `carrier_cube_continuous`,
+`carrier_target_open`); bounded products of one-step factors of the row and bounded sums of
+its losses are the same statement (`carrier_cumulative_criterion`); and the row at the shell
+`n` is at most twice `secondMoment` times the exponential of the sum of its losses up to
+`n`. Hence, for every measurable event `D`, every radius `R` above the crossover and
+`2^n ≤ R ≤ 2^(n+1)`,
+
+    β_(j−n)² E_S[(R⁴ |Y_R|)² ; D] ≤ 512 secondMoment(d) exp(Σ_(k<n) loss_k),
+
+the order two of the restricted orders `ordersAbove` of the passage before, with `E_S` the
+law restricted to the event `S` and `Y_R` the retained cube field. The sum over the dyadic
+radii up to `R` of the change of the energy of the signal between the full law and the
+restricted law is at most `32 (2M)⁴ exp(−4β)`.
+
+**Proven** (`carrier_const_exp_cube`, `carrier_hexp_even`, `carrier_plaqDeficit_moments`,
+`carrier_cube_moments`, `carrier_stress_moment_dichotomy`,
+`carrier_subtractedPlaqCombo_subWeibull_mgf_evenBox`, `carrier_coldPair_mgf`).
+The thermal level of the deficit with no logarithm, for every carrier. The moments of the
+deficit of one plaquette, of the cube field and of the stress field at the scale of the
+coupling, the bound of the annulus means of the subtracted words of the tuned tower, and the
+reduction of the cold-pair bound of the annulus to the radii above the crossover all follow
+from one hypothesis: a bound
+
+    E exp(θ β (s(1) − s(U_p))) ≤ C_exp
+
+at every plaquette of an even cube and every coupling `β > 0`, with constants `θ > 0` and
+`C_exp` that do not depend on the coupling. For the groups SU(2) and SU(n) it is the
+domination of the Wilson measure by a Gaussian shift across one reflection plane. By the
+passage on the full strength above it holds for the plaquette function of every continuous
+unitary representation of the dimension `d` of every compact group, with `θ = 1` and
+`C_exp = exp(25 d²)`. Hence, for every such carrier, on every even cube of side at least four
+and at every `β > 0`:
+
+    E (d − Re tr U_p)^k ≤ exp(25 d²) β^(−k) k!,    E |1 − f|^k ≤ exp(25 d²) (d β)^(−k) k!,
+
+    E |T_μν|^k ≤ exp(25 d²) (3/(d β))^k k!,    E |z β T_μν|^k ≤ exp(25 d²) (3 |z|/d)^k k!,
+
+with `f` the cube field and `T_μν` the stress field of the lattice; the moments of the cube
+field less its mean are at most twice the second bound. The last bound does not depend on the
+coupling: the stress field multiplied by the coupling has bounded moments of every order, for
+every carrier. For a word of `k` plaquettes the six conjuncts of the bound of the separated
+annulus means of its subtracted combination hold in the window
+`(2n)^k 768 k^k R^(4k) ≤ c_w β^k`, with the constant `(2 + 4 exp(25 d²))^n`. For a faithful
+carrier the cold-pair bound of the annulus at every radius follows from the same bound at the
+radii `R` with `2R⁴ > c C d β` alone, `c` the Killing ratio.
+
 ### 8.6 What Section 8 establishes
 
 The twenty compact connected simple Lie families partition cleanly into nine cyclic-centre
@@ -13182,6 +14653,9 @@ with a terminal-hot refutation (8.5).
 | `hnf_exp_one_entry_zero`, `hnfFreeCount_eq_sum_sub_choose`, `tamagawa_satake_powerSeries_reciprocity` | `SatakeGLn` |
 | `btStep_involutive`, `btSphere_product_laws`, `btHecke_eq_heckeSeq` | `BruhatTitsTreeHecke` |
 | `hurwitz_transfer`, `hurwitzTheta8Coeff_eq` | `HurwitzTransfer` |
+| `sqrt_sum_sq_add_le`, `embedded_deficit_eq`, `embedded_deficit_nonneg`, `sqrt_deficit_mul_le`, `embedded_cube_bianchi`, `embedded_exp_plaquette_deficit_le`, `entryIdx`, `carrierEmbed`, `carrierEmbed_continuous`, `carrierEmbed_dist_sq`, `carrier_exp_plaquette_deficit_le`, `carrier_plaquette_largeField`, `simple_exp_plaquette_deficit_le`, `simple_plaquette_largeField`, `third_axis`, `carrier_annulus`, `carrier_diagonal`, `ordersAbove`, `carrier_orders_all_radii`, `carrier_spanning_estimate` | `FullPlaquetteExponentAndSpanningAnnulusEstimateForEveryFaithfulCarrier4D` |
+| `momentBound`, `secondMoment`, `carrier_plaquette_mgf`, `carrier_plaquette_deficit_mean_le`, `carrier_plaquette_moment_bound`, `carrier_cube_second`, `carrier_initial_second`, `carrierTarget`, `carrierSource`, `carrier_target_mass`, `carrier_uniform_start`, `carrier_schedule_lower`, `carrier_schedule_product`, `carrierRow`, `carrier_cube_bounded`, `carrier_cube_continuous`, `carrier_target_open`, `carrier_cumulative_criterion`, `carrier_run_estimate`, `carrier_marked_estimate`, `carrier_excision_sum` | `PlaquetteMomentsAndTheShellEnergyRunForEveryFaithfulCarrier4D` |
+| `carrier_const_exp_cube`, `carrier_plaqDeficit_moments`, `carrier_cube_moments`, `carrier_stress_moment_dichotomy`, `carrier_subtractedPlaqCombo_subWeibull_mgf_evenBox`, `carrier_hexp_even`, `carrier_coldPair_mgf` | `ConstantPrefactorPlaquetteBoundForEveryCarrierAndItsConsumers4D` |
 
 ---
 

@@ -1,0 +1,214 @@
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.V' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.spin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.spin_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.spin_onto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.spin_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.spin_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.normal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.mid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.arm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.blend' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.arm_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.blend_first' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.blend_last' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.lift_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.endpoints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.linear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.two_lifts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.two_blends' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.edge_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.angle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.angle_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.angle_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.Triple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.Field' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.arc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.normal_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.path_exchange' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.value_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.value_exchange' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.spin_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.close_edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.close_field' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.close_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.bump' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.bump_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.mass_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.bump_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.kernel_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.kernel_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.kernel_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.cross_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.Frame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.Gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.Staples' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.act' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.act_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.pair_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.act_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.transport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.frames' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.align' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.start' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.external' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.external_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.external_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.line_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.lineKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.haar_align' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.line_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.wilson_cross_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.line_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.line_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourStepCrossRatioForTheSU2WilsonLineInExternalFields4D.mass_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,97 @@
+'Aperanton.LossOfBoundaryDependenceAlongAStapledSU2WilsonLine4D.comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LossOfBoundaryDependenceAlongAStapledSU2WilsonLine4D.weighed_cross' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LossOfBoundaryDependenceAlongAStapledSU2WilsonLine4D.contraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LossOfBoundaryDependenceAlongAStapledSU2WilsonLine4D.K' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LossOfBoundaryDependenceAlongAStapledSU2WilsonLine4D.Positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LossOfBoundaryDependenceAlongAStapledSU2WilsonLine4D.Positive.left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LossOfBoundaryDependenceAlongAStapledSU2WilsonLine4D.Positive.right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LossOfBoundaryDependenceAlongAStapledSU2WilsonLine4D.Cross' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LossOfBoundaryDependenceAlongAStapledSU2WilsonLine4D.join' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LossOfBoundaryDependenceAlongAStapledSU2WilsonLine4D.Positive.join' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LossOfBoundaryDependenceAlongAStapledSU2WilsonLine4D.contraction_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LossOfBoundaryDependenceAlongAStapledSU2WilsonLine4D.contract_join' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LossOfBoundaryDependenceAlongAStapledSU2WilsonLine4D.productKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LossOfBoundaryDependenceAlongAStapledSU2WilsonLine4D.positive_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LossOfBoundaryDependenceAlongAStapledSU2WilsonLine4D.excess' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LossOfBoundaryDependenceAlongAStapledSU2WilsonLine4D.product_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LossOfBoundaryDependenceAlongAStapledSU2WilsonLine4D.factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LossOfBoundaryDependenceAlongAStapledSU2WilsonLine4D.factor_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LossOfBoundaryDependenceAlongAStapledSU2WilsonLine4D.Piece' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LossOfBoundaryDependenceAlongAStapledSU2WilsonLine4D.step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LossOfBoundaryDependenceAlongAStapledSU2WilsonLine4D.step_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LossOfBoundaryDependenceAlongAStapledSU2WilsonLine4D.step_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LossOfBoundaryDependenceAlongAStapledSU2WilsonLine4D.line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LossOfBoundaryDependenceAlongAStapledSU2WilsonLine4D.line_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LossOfBoundaryDependenceAlongAStapledSU2WilsonLine4D.factor_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LossOfBoundaryDependenceAlongAStapledSU2WilsonLine4D.excess_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LossOfBoundaryDependenceAlongAStapledSU2WilsonLine4D.interval_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LossOfBoundaryDependenceAlongAStapledSU2WilsonLine4D.spacing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LossOfBoundaryDependenceAlongAStapledSU2WilsonLine4D.spacing_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LossOfBoundaryDependenceAlongAStapledSU2WilsonLine4D.two_spacings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LossOfBoundaryDependenceAlongAStapledSU2WilsonLine4D.accumulated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LossOfBoundaryDependenceAlongAStapledSU2WilsonLine4D.spaced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0
