@@ -1,0 +1,52 @@
+'Aperanton.ExteriorBandChessboardCutoff4D.unitRamp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExteriorBandChessboardCutoff4D.continuous_unitRamp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorBandChessboardCutoff4D.unitRamp_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExteriorBandChessboardCutoff4D.unitRamp_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExteriorBandChessboardCutoff4D.unitRamp_of_le_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorBandChessboardCutoff4D.unitRamp_of_one_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExteriorBandChessboardCutoff4D.half_lt_of_one_sub_unitRamp_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorBandChessboardCutoff4D.smoothPlaqRoughDeficit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorBandChessboardCutoff4D.continuous_smoothPlaqRoughDeficit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorBandChessboardCutoff4D.smoothPlaqRoughDeficit_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorBandChessboardCutoff4D.smoothPlaqRoughDeficit_eq_zero_of_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorBandChessboardCutoff4D.smoothPlaqRoughDeficit_eq_of_rough' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorBandChessboardCutoff4D.extBandPlaqs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExteriorBandChessboardCutoff4D.extBandCutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ExteriorBandChessboardCutoff4D.continuous_extBandCutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorBandChessboardCutoff4D.extBandCutoff_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorBandChessboardCutoff4D.extBandCutoff_congr_exterior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorBandChessboardCutoff4D.extBandCutoff_eq_zero_of_rough_density' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorBandChessboardCutoff4D.six_mul_pow_four_le_card_extBandPlaqs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorBandChessboardCutoff4D.extBandCutoff_one_sub_expect_le_evenBox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExteriorBandChessboardCutoff4D.shellBandCutoff_sum_mul_exp_two_a_le_one_evenBox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

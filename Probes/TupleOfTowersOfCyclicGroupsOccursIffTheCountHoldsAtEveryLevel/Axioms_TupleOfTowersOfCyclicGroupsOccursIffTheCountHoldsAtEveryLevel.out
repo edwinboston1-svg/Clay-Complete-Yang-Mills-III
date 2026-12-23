@@ -1,0 +1,42 @@
+'Aperanton.TupleOfTowersOfCyclicGroupsOccursIffTheCountHoldsAtEveryLevel.layer' depends on axioms: [propext]
+'Aperanton.TupleOfTowersOfCyclicGroupsOccursIffTheCountHoldsAtEveryLevel.mem_layer' depends on axioms: [propext]
+'Aperanton.TupleOfTowersOfCyclicGroupsOccursIffTheCountHoldsAtEveryLevel.card_layer_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TupleOfTowersOfCyclicGroupsOccursIffTheCountHoldsAtEveryLevel.card_layer_pi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TupleOfTowersOfCyclicGroupsOccursIffTheCountHoldsAtEveryLevel.layer_zmod_eq_bot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TupleOfTowersOfCyclicGroupsOccursIffTheCountHoldsAtEveryLevel.mulEmb_eq_cast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TupleOfTowersOfCyclicGroupsOccursIffTheCountHoldsAtEveryLevel.layer_zmod_eq_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TupleOfTowersOfCyclicGroupsOccursIffTheCountHoldsAtEveryLevel.card_layer_zmod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TupleOfTowersOfCyclicGroupsOccursIffTheCountHoldsAtEveryLevel.card_layer_tower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TupleOfTowersOfCyclicGroupsOccursIffTheCountHoldsAtEveryLevel.card_filter_others' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TupleOfTowersOfCyclicGroupsOccursIffTheCountHoldsAtEveryLevel.level_count_of_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TupleOfTowersOfCyclicGroupsOccursIffTheCountHoldsAtEveryLevel.exists_injective_of_entropyGroup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TupleOfTowersOfCyclicGroupsOccursIffTheCountHoldsAtEveryLevel.level_count_of_entropyGroup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TupleOfTowersOfCyclicGroupsOccursIffTheCountHoldsAtEveryLevel.tower_occurs_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TupleOfTowersOfCyclicGroupsOccursIffTheCountHoldsAtEveryLevel.tower_occurs_iff_embeds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1816,6 +1816,236 @@ commutator quadruple on `SU(2)`). On simply connected groups each of three hypot
 proliferation bridge along an unbounded sequence of settings and even sides, and a Route-4
 adiabatic twisted-gap witness.
 
+*The area law of the centre flux, with a logarithm, from one cold box at one setting of the dial.*
+
+**Proven** (`site_eq_zero_congr`, `snd_ne_zero_of_lt`, `forall_ne_zero_of_forall_succ`,
+`cons4_comp_swap`, `ratio_fourth_identity`, `log_ratio_fourth_le`, `twBoltzmann_perm_axes`,
+`timeTwist_mem_center_of_ne_zero`, `timeTwist_planeExchange_pres`, `timeTwist_planeExchange_rev`,
+`twPartition_perm_axes`, `Zt_planeExchange`, `sector_planeExchange`, `sector_exchange_sides`,
+`sector_double_second_le_sq`, `sector_double_plane_le_pow_four`, `sector_plane_iterate_le_pow`,
+`fluxRatio_double_plane_le`, `log_fluxRatio_double_plane_le`, `neutral_plane_defect_nonneg`,
+`sector_zero_le_partition`, `neutral_defect_le_partition`). *The sector of a character when the
+plane of its twists is doubled.* Let `A` be a finite commutative group and `a ↦ τ a` a family of
+central twists that is multiplicative in `a` and sits in the plane of the time knob and one space
+knob `b`: the entries of `τ a` at the two other space knobs are `1`. For a character `ψ` of `A`, the
+**sector** of `ψ` on a box is
+
+    S_ψ = |A|⁻¹ · Σ_{a ∈ A} Re ψ(a) · Zt(τ a) ,
+
+and the flux sum of the box is the sum of the ratios `S_ψ / S₀` over the characters other than the
+trivial one, `S₀` being the sector of the trivial character. For every compact group, every
+continuous unitary representation, every setting `β`, and every box with `L` stops on the time knob
+and `M = (M₁, M₂, M₃)` on the slice, the sector does not change when the two knobs of the plane
+exchange their numbers of stops (`sector_exchange_sides`). The space knob of the plane therefore
+obeys the law of the time knob: at every setting `β ≥ 0`, for every character `ψ`,
+
+    S_ψ( L; M with M_b doubled )   ≤  S_ψ( L; M )²        (`sector_double_second_le_sq`),
+    S_ψ( 2L; M with M_b doubled )  ≤  S_ψ( L; M )⁴        (`sector_double_plane_le_pow_four`),
+
+and after `k` doublings of both knobs of the plane, the two other knobs unchanged, the sector is at
+most its power `4^k`, the ratio of the areas of the plane in the two boxes
+(`sector_plane_iterate_le_pow`). In ratios to the sector of the trivial character,
+
+    S_ψ / S₀ at ( 2L; M with M_b doubled )  ≤  ( S_ψ / S₀ at ( L; M ) )⁴ · S₀( L; M )⁴ / S₀( 2L; M with M_b doubled )
+
+(`fluxRatio_double_plane_le`; in logarithms, where the sector of the doubled box is positive,
+`log_fluxRatio_double_plane_le`). The bracket `4 · log S₀ − log S₀′`, the prime at the doubled box,
+is not negative (`neutral_plane_defect_nonneg`); where `τ 0 = 1`, the sector of the trivial
+character is at most the total (`sector_zero_le_partition`), and for any two boxes the bracket is at
+most `4 · log Z − log Z′ + log( 1 + flux sum′ )` (`neutral_defect_le_partition`).
+
+The steps. Let `s(u⁻¹) = s(u)`. A permutation of the knobs carries the wave twisted by a field of
+central values on the squares to the wave twisted by the field that takes the same value on the
+squares whose orientation the permutation keeps and the inverse value on those it reverses, and so
+for the twisted totals (`twBoltzmann_perm_axes`, `twPartition_perm_axes`). Under the exchange of the
+time knob with the knob `b`, the squares whose orientation is kept carry the twist `1` on both boxes
+(`timeTwist_planeExchange_pres`); those whose orientation is reversed are the twisted squares of the
+plane, carried to themselves with the twist turned into its inverse, or carry the twist `1`
+(`timeTwist_planeExchange_rev`); every value is central (`timeTwist_mem_center_of_ne_zero`). So the
+twisted total of the exchanged box is the twisted total of the box at the inverse twist
+(`Zt_planeExchange`), and the sum over `A` does not see the passage from `a` to `−a`
+(`sector_planeExchange`). The square law of the time knob holds on every box
+(`sector_double_le_sq_of_centralTwists`); read at the knob `b` and then at the time knob, it gives
+the fourth power. The other names are the accounts of the exchange and of the ratios
+(`site_eq_zero_congr`, `snd_ne_zero_of_lt`, `forall_ne_zero_of_forall_succ`, `cons4_comp_swap`,
+`ratio_fourth_identity`, `log_ratio_fourth_le`).
+
+**Proven** (`spaceSides`, `sideOf_eq_cons4`, `sideOf_bump_zero_eq_cons4`, `fluxSum_congr_sides`,
+`wilsonPartition4D_le_sector_zero_mul_of_sector_facts`, `log_one_add_fluxSum_le_of_sector_facts`,
+`sector_zero_le_partition_of_nonneg`, `fluxSum_nonneg_of_nonneg`, `sector_div_le_fluxSum`,
+`log_one_add_fluxSum_le_exactAxis0Defect`, `boxDefect_logZBox_zero_eq`, `sector_sideOf_nonneg`,
+`log_one_add_fluxSum_le_boxDefect`, `sectorRatio_le_exp_boxDefect_sub_one`). *The flux under the
+comparison, on every box.* Throughout, `τ 0 = 1`. For any two boxes, any continuous `s` and any
+family of twists: if every sector of the second box is at most the square of the sector of the
+first, and every sector of the first is not negative, then `Z₂ ≤ S₀ · Z`, with `Z` and `S₀` at the
+first box and `Z₂` at the second, and
+
+    log( 1 + flux sum of the first box )  ≤  2 · log Z − log Z₂
+
+(`wilsonPartition4D_le_sector_zero_mul_of_sector_facts`, `log_one_add_fluxSum_le_of_sector_facts`).
+Where the sectors of a box are not negative, `S₀ ≤ Z`, the flux sum is not negative, and the ratio
+`S_ψ / S₀` of each character other than the trivial one is at most the flux sum
+(`sector_zero_le_partition_of_nonneg`, `fluxSum_nonneg_of_nonneg`, `sector_div_le_fluxSum`). For a
+family of central twists, multiplicative in `a`, the two conditions hold at every setting `β ≥ 0`
+between every box and the box with its time knob doubled (`sector_nonneg_of_centralTwists`,
+`sector_double_le_sq_of_centralTwists`). Hence, for every compact group, every continuous unitary
+representation, every `β ≥ 0`, every `L ≥ 1` and every slice `M`,
+
+    log( 1 + flux sum of (L; M) )  ≤  D(L) = 2 · log Z(β; L, M) − log Z(β; 2L, M)
+                                                        (`log_one_add_fluxSum_le_exactAxis0Defect`),
+
+with `D` the comparison of 2.5: the flux lies under the comparison of every box, whatever its four
+numbers of stops. For a base side `N` and exponents `s = (s₀, s₁, s₂, s₃)` take the box with
+`2^(s_μ) · N` stops on the knob `μ` (`sideOf`), write `g(s)` for the logarithm of its total
+(`logZBox`) and `D^i(s) = 2 · g(s) − g(s + e_i)` for its comparison in the knob `i` (`boxDefect`).
+Then `D⁰(s)` is the comparison `D` of that box (`boxDefect_logZBox_zero_eq`, with `spaceSides`,
+`sideOf_eq_cons4`, `sideOf_bump_zero_eq_cons4`, `fluxSum_congr_sides`), every sector of a family of
+central twists, multiplicative in `a`, is not negative (`sector_sideOf_nonneg`), and for every
+character `ψ` other than the trivial one
+
+    log( 1 + flux sum )  ≤  D⁰(s) ,        S_ψ / S₀  ≤  exp( D⁰(s) ) − 1
+
+(`log_one_add_fluxSum_le_boxDefect`, `sectorRatio_le_exp_boxDefect_sub_one`).
+
+**Proven** (`bump_apply_self`, `bump_apply_of_ne`, `le_bump`, `bump_mono`, `bump_zero`, `bump_succ`,
+`sum_bump`, `constBox`, `sum_constBox`, `boxDensity`, `boxDensity_sub_bump`,
+`boxDensity_bump_one_le`, `boxDensity_bump_le`, `boxDensity_antitone`, `boxDefect_le_density_gap`,
+`scaled_sub_le_density_gap`, `boxDensity_constBox`, `density_drop_cubes_le`,
+`cubicDefect_eq_logZBox_constBox`, `logZBox_density_drop_le`, `boxDefect_logZBox_le_of_cold_cubes`,
+`scaled_logZBox_sub_le_of_cold_cubes`). *The comparison of a box with unequal sides, from the
+cubes.* For a function `g` on the boxes of exponents, in any number of knobs, the **density** of `g`
+at `s` is `g(s) / 2^(Σ s)`, with `Σ s` the sum of the exponents (`boxDensity`); for `g` the
+logarithm of the total it is that logarithm over the volume of the box in units of the base cube.
+One doubling lowers the density by the comparison over twice the volume,
+
+    density(s) − density(s + e_i)  =  D^i(s) / 2^(Σ s + 1)        (`boxDensity_sub_bump`),
+
+so where every comparison in every knob is not negative, a box that has at least the exponents of
+another in every knob has at most its density (`boxDensity_antitone`, by `boxDensity_bump_one_le`
+and `boxDensity_bump_le`). Between two boxes `c` and `C` that enclose a doubling, `c ≤ s` and
+`s + e_i ≤ C` knob by knob,
+
+    D^i(s)  ≤  2^(Σ s + 1) · ( density(c) − density(C) )        (`boxDefect_le_density_gap`),
+
+and for `c ≤ s` and `t ≤ C` knob by knob, with `Σ t = Σ s + k`,
+
+    2^k · g(s) − g(t)  ≤  2^(Σ s + k) · ( density(c) − density(C) )        (`scaled_sub_le_density_gap`).
+
+The **cubic comparison** of a side `N` is
+
+    C(β; N) = 16 · log Z(β; N, N, N, N) − log Z(β; 2N, 2N, 2N, 2N)        (`cubicDefect`),
+
+sixteen copies of the cube against the cube of twice the side; at `β ≥ 0` the comparison `A(β; N)`
+of 2.2 is at most `C(β; N)` (`swapDefect4D_le_cubicDefect`). In four knobs write `[a]` for the cube
+of exponent `a` (`constBox`, `sum_constBox`, `boxDensity_constBox`). If
+`16 · g([a + j]) − g([a + j + 1]) ≤ ε` for every `j < n`, with `ε ≥ 0`, then
+
+    density([a]) − density([a + n])  ≤  ε / (15 · 16^a)        (`density_drop_cubes_le`),
+
+and for the wave the left sides of the condition are the cubic comparisons at the sides
+`2^(a+j) · N` (`cubicDefect_eq_logZBox_constBox`, `logZBox_density_drop_le`). At every setting
+`β ≥ 0` every comparison of the wave in every knob is not negative (`boxDefect_logZBox_nonneg`).
+Hence, for every compact group, every continuous unitary representation and every `β ≥ 0`: let
+`C(β; 2^(a+j) · N) ≤ ε` for every `j < n`. A box `s` whose exponents, the doubled one included, lie
+between `a` and `a + n` has, in every knob `i`,
+
+    D^i(s)  ≤  2^(Σ s + 1) · ε / (15 · 16^a)        (`boxDefect_logZBox_le_of_cold_cubes`),
+
+and boxes `s` and `t` with the exponents of `s` at least `a`, those of `t` at most `a + n`, and
+`Σ t = Σ s + k` have
+
+    2^k · log Z(s) − log Z(t)  ≤  2^(Σ s + k) · ε / (15 · 16^a)        (`scaled_logZBox_sub_le_of_cold_cubes`).
+
+The factor `2^(Σ s) / 16^a` is the volume of the box in units of the smallest of the cubes, and `15`
+and `16` name no group, no setting and no side. The lemmas on the raising of one exponent are
+`bump_apply_self`, `bump_apply_of_ne`, `le_bump`, `bump_mono`, `bump_zero`, `bump_succ` and
+`sum_bump`.
+
+**Proven** (`exp_le_inv_one_sub`, `areaBase`, `areaBase_nonneg`, `areaBase_le_three_mul`,
+`pow_div_le_exp_pow`, `ratio_le_of_parts`, `planeUp`, `sum_planeUp`, `planeUp_zero`,
+`planeUp_succ_self`, `planeUp_succ_of_ne`, `le_planeUp`, `sideOf_planeUp_zero`,
+`spaceSides_planeUp`, `squareBox`, `squareBox_zero`, `squareBox_succ`, `planeUp_squareBox`,
+`sum_ite_ne_const`, `sum_squareBox_zero`, `coldTheta`, `coldTheta_nonneg`, `coldTheta_squareBox`,
+`sector_sideOf_planeUp_le_pow`, `fluxRatio_le_pow_of_cold_cubes`, `fluxRatio_le_three_theta_pow`,
+`fluxRatio_squareBox_le_pow`, `neg_log_fluxRatio_squareBox_ge`). *The area law with a logarithm,
+from cold cubes.* Let the twists sit in the plane of the time knob and the space knob `b`, with
+`τ 0 = 1`. For a box `s` over the base side `N`, let `s′` be the box with both knobs of the plane
+raised by `k` doublings (`planeUp`), and put
+
+    Θ = 2^(Σ s) · ε / (15 · 16^a)        (`coldTheta`),        base(Θ) = ( e^(2Θ) − 1 ) · e^(3Θ)        (`areaBase`).
+
+At a setting `β ≥ 0` let the cubic comparison be at most `ε ≥ 0` at the sides `2^(a+j) · N`,
+`j < n`, and let the exponents of `s` be at least `a` and those of `s′`, one more doubling of its
+time knob included, at most `a + n`. Then, for every compact group, every continuous unitary
+representation and every character `ψ` other than the trivial one,
+
+    S_ψ / S₀ at s′  ≤  base(Θ)^(4^k)        (`fluxRatio_le_pow_of_cold_cubes`),
+
+and where `0 ≤ Θ ≤ 1/16` the base is at most `3Θ` and the ratio at most `(3Θ)^(4^k)`
+(`areaBase_le_three_mul`, `fluxRatio_le_three_theta_pow`). Take the box whose plane has
+`R = 2^k · N` stops on each of its two knobs and whose two other knobs have `M = 2^m · N` stops,
+`k ≤ m` (`squareBox`). With the cubic comparison at most `ε` at the sides `N, 2N, …, 2^m · N` and
+`4^m · ε ≤ 15/16`,
+
+    S_ψ / S₀  ≤  ( 4^m · ε / 5 )^(4^k)  =  ( (M/N)² · ε / 5 )^((R/N)²)        (`fluxRatio_squareBox_le_pow`),
+
+and, where the ratio is positive and `ε > 0`, with `F = −log( S_ψ / S₀ )`,
+
+    F  ≥  (R/N)² · ( log 5 + log(1/ε) − 2 · log(M/N) )        (`neg_log_fluxRatio_squareBox_ge`).
+
+The exponent `(R/N)²` is the area of the plane of the twists in units of `N²`, and `(M/N)²` is the
+number of places of the base square in the two knobs across the plane. The numbers `15`, `5`, `3`
+and `1/16` name no group, no setting and no side.
+
+The steps. With the stops across the plane unchanged, the sector at `s′` is at most the power `4^k`
+of the sector at `s` (`sector_sideOf_planeUp_le_pow`). At `s` the sector of `ψ` is at most
+`( e^D − 1 ) · Z`, by the flux under the comparison `D` of `s` in the time knob. By the statement on
+boxes with unequal sides, `D ≤ 2Θ`, the comparison of `s′` in the time knob is at most `4^k · 2Θ`,
+and `4^k · log Z(s) − log Z(s′) ≤ 4^k · Θ`; the three are put together in `ratio_le_of_parts`, with
+`pow_div_le_exp_pow` and `exp_le_inv_one_sub`. No bound of the flux under a doubling of a knob
+across the plane is used. The accounts of the two boxes are `sum_planeUp`, `planeUp_zero`,
+`planeUp_succ_self`, `planeUp_succ_of_ne`, `le_planeUp`, `sideOf_planeUp_zero`,
+`spaceSides_planeUp`, `squareBox_zero`, `squareBox_succ`, `planeUp_squareBox`, `sum_ite_ne_const`,
+`sum_squareBox_zero`, `areaBase_nonneg`, `coldTheta_nonneg` and `coldTheta_squareBox`.
+
+**Proven** (`coldRate`, `coldRate_pos`, `coldRate_eq`, `coldRate_antitone`, `coldRate_zero`,
+`four_pow_mul_coldRate_le`, `swapDefect4D_dyadic_le_of_cold_box`,
+`cubicDefect_dyadic_le_of_cold_box`, `cubicDefect_above_le_of_cold_box`,
+`fluxRatio_squareBox_le_pow_of_cold_box`, `neg_log_fluxRatio_squareBox_ge_of_cold_box`). *The area
+law with a logarithm, from one cold box.* Let a box of side `N₀ ≥ 1` be cold at a setting `β ≥ 0`:
+`A(β; N₀) ≤ 1/80`. Along its doublings, at the same setting, the comparison of the box of side
+`2^i · N₀` is not negative, at most `(17/20)^(2^i) / 68` and under the bar
+(`swapDefect4D_dyadic_le_of_cold_box`, from `dyadic_decay` of 3.6). Where `A(β; N) ≤ 1/80`, the
+cubic comparison of the doubled cube is at most `140` times the square of the comparison,
+`C(β; 2N) ≤ 140 · A(β; N)²` (`cubicDefect_two_mul_le_140_swapDefect_sq`). So with
+
+    rate(i) = (35/1156) · (17/20)^(2^(i+1))  =  140 · ( (17/20)^(2^i) / 68 )²        (`coldRate`, `coldRate_eq`),
+
+which is positive and falls as `i` grows (`coldRate_pos`, `coldRate_antitone`), the cubic comparison
+at the side `2^(i+1) · N₀` is at most `rate(i)` (`cubicDefect_dyadic_le_of_cold_box`), and so is the
+cubic comparison at every side `2^j · N` over `N = 2^(i+1) · N₀`
+(`cubicDefect_above_le_of_cold_box`). Hence, for every compact group, every continuous unitary
+representation, every finite commutative group of central twists, multiplicative and with `τ 0 = 1`,
+in the plane of the time knob and one space knob, and every character `ψ` other than the trivial
+one: on the box over `N = 2^(i+1) · N₀` whose plane has `R = 2^k · N` stops on each of its two knobs
+and whose two other knobs have `M = 2^m · N` stops, `k ≤ m`, with `4^m · rate(i) ≤ 15/16`,
+
+    S_ψ / S₀  ≤  ( (7/1156) · (M/N)² · (17/20)^(N/N₀) )^((R/N)²)        (`fluxRatio_squareBox_le_pow_of_cold_box`),
+
+and, where the ratio is positive, with `F = −log( S_ψ / S₀ )`,
+
+    F  ≥  (R/N)² · ( (N/N₀) · log(20/17) + log(1156/7) − 2 · log(M/N) )
+                                                        (`neg_log_fluxRatio_squareBox_ge_of_cold_box`).
+
+The condition `4^m · rate(i) ≤ 15/16` holds at every `i` where `m ≤ 2` (`four_pow_mul_coldRate_le`),
+and `rate(0) = 7/320`, which is `140/80²` (`coldRate_zero`). The one hypothesis on the wave is one
+cold box at one setting of the dial. At that setting `F`, the free energy of the flux of `ψ`, is at
+least the area of the plane of the twists, in units of `N²`, times a bracket that grows with `N/N₀`
+and falls by twice the logarithm of the number of stops across the plane, in units of `N`: an area
+law with a logarithm. It holds at every setting that has a cold box, on the boxes over the doublings
+of the cold side. The numbers `35/1156`, `7/1156`, `17/20` and `15/16` name no group, no setting and
+no side.
+
 ### 3.9 What the step asks
 
 The step asks one thing of a box off the dial: that its wave, with the phases of 3.1, not total
@@ -1873,6 +2103,15 @@ every continuous `s` of the stated kind (1.17).
 | `su2_ad_eater_simultaneous_fixed_eq_zero`, `zmod_antiperiodic_dirichlet_floor`, `su2_eater_covariant_grad_coercive_4D`, `su2_untwisted_eater_has_nonzero_cartan_zero_mode` | `Su2ToronEaterAdjointRigidityAndAntiperiodicGap4D` |
 | `one_add_fluxSum_eq_inv_avg_twistRatio`, `su2_one_add_fluxSum_eq_inv_avg_twistRatio`, `even_freeEnergy_le_half_stiffness_mul_sq`, `v1a_four_dropped_twists_avg_le_half`, `abs_sub_sin_le_one_sub_cos_of_le_two_pi_div_three`, `sun_frustrated_staple_barrier_ge_four`, `su3_frustrated_staple_barrier` | `PeriodicWalshTwistAndSUNFrustratedBarrier4D` |
 | `su2_negAdjoint_fails_posDef_foil`, `coerciveClassPlaq_largeField_evenBox`, `coerciveClassPlaq_initialCutoff_l1_le`, `coerciveClassPlaq_dobrushin_coldBase`, `card_pfaffian_zero_and_one_eq`, `twPartition_twoPlane_le_singlePlane_and_untwisted`, `q1_proliferation_forces_singlePlane_twistRatio_ge`, `twistEaterSlabConfig4D_exact_zero_deficit`, `abelian_no_flat_twistEater_and_slice_holonomy`, `su2_no_flat_q1_commutator_quadruple`, `disjunctive_route2_route4_q1_unboundedCold_weld` | `AdjointRPAndPfaffianTwistDeletion4D` |
+| `sector_nonneg_of_centralTwists`, `sector_double_le_sq_of_centralTwists` | `FluxUnderTheDefectForEveryGroupOfCentralTwists4D` |
+| `site_eq_zero_congr`, `snd_ne_zero_of_lt`, `forall_ne_zero_of_forall_succ`, `cons4_comp_swap`, `ratio_fourth_identity`, `log_ratio_fourth_le`, `twBoltzmann_perm_axes`, `timeTwist_mem_center_of_ne_zero`, `timeTwist_planeExchange_pres`, `timeTwist_planeExchange_rev`, `twPartition_perm_axes`, `Zt_planeExchange`, `sector_planeExchange`, `sector_exchange_sides`, `sector_double_second_le_sq`, `sector_double_plane_le_pow_four`, `sector_plane_iterate_le_pow`, `fluxRatio_double_plane_le`, `log_fluxRatio_double_plane_le`, `neutral_plane_defect_nonneg`, `sector_zero_le_partition`, `neutral_defect_le_partition` | `CentreFluxSectorUnderItsFourthPowerWhenBothSidesOfItsPlaneAreDoubled4D` |
+| `sideOf`, `logZBox`, `boxDefect_logZBox_nonneg`, `cubicDefect`, `swapDefect4D_le_cubicDefect` | `CubicColdBoxCriterion4D` |
+| `boxDefect` | `SwapDefectSpine` |
+| `spaceSides`, `sideOf_eq_cons4`, `sideOf_bump_zero_eq_cons4`, `fluxSum_congr_sides`, `wilsonPartition4D_le_sector_zero_mul_of_sector_facts`, `log_one_add_fluxSum_le_of_sector_facts`, `sector_zero_le_partition_of_nonneg`, `fluxSum_nonneg_of_nonneg`, `sector_div_le_fluxSum`, `log_one_add_fluxSum_le_exactAxis0Defect`, `boxDefect_logZBox_zero_eq`, `sector_sideOf_nonneg`, `log_one_add_fluxSum_le_boxDefect`, `sectorRatio_le_exp_boxDefect_sub_one` | `FluxUnderTheDefectOnABoxWithUnequalSides4D` |
+| `bump_apply_self`, `bump_apply_of_ne`, `le_bump`, `bump_mono`, `bump_zero`, `bump_succ`, `sum_bump`, `constBox`, `sum_constBox`, `boxDensity`, `boxDensity_sub_bump`, `boxDensity_bump_one_le`, `boxDensity_bump_le`, `boxDensity_antitone`, `boxDefect_le_density_gap`, `scaled_sub_le_density_gap`, `boxDensity_constBox`, `density_drop_cubes_le`, `cubicDefect_eq_logZBox_constBox`, `logZBox_density_drop_le`, `boxDefect_logZBox_le_of_cold_cubes`, `scaled_logZBox_sub_le_of_cold_cubes` | `DefectOfABoxWithUnequalSidesFromTheCubes4D` |
+| `exp_le_inv_one_sub`, `areaBase`, `areaBase_nonneg`, `areaBase_le_three_mul`, `pow_div_le_exp_pow`, `ratio_le_of_parts`, `planeUp`, `sum_planeUp`, `planeUp_zero`, `planeUp_succ_self`, `planeUp_succ_of_ne`, `le_planeUp`, `sideOf_planeUp_zero`, `spaceSides_planeUp`, `squareBox`, `squareBox_zero`, `squareBox_succ`, `planeUp_squareBox`, `sum_ite_ne_const`, `sum_squareBox_zero`, `coldTheta`, `coldTheta_nonneg`, `coldTheta_squareBox`, `sector_sideOf_planeUp_le_pow`, `fluxRatio_le_pow_of_cold_cubes`, `fluxRatio_le_three_theta_pow`, `fluxRatio_squareBox_le_pow`, `neg_log_fluxRatio_squareBox_ge` | `AreaLawWithALogarithmForACentreFluxFromColdCubes4D` |
+| `cubicDefect_two_mul_le_140_swapDefect_sq` | `CubicColdBoxEquivalence4D` |
+| `coldRate`, `coldRate_pos`, `coldRate_eq`, `coldRate_antitone`, `coldRate_zero`, `four_pow_mul_coldRate_le`, `swapDefect4D_dyadic_le_of_cold_box`, `cubicDefect_dyadic_le_of_cold_box`, `cubicDefect_above_le_of_cold_box`, `fluxRatio_squareBox_le_pow_of_cold_box`, `neg_log_fluxRatio_squareBox_ge_of_cold_box` | `AreaLawWithALogarithmForACentreFluxFromOneColdBox4D` |
 
 ---
 
@@ -17070,6 +17309,858 @@ the moments of the transported currents on supports `S` with `16 |S| budget² �
 `r⁻⁸` of the second order is held at the radii with `r⁴⁰ ≤ β`; the exponential moment of the
 annulus asks the orders at the radii with `r⁴ > 8β`.
 
+**Proven** (`ReadsUpperHalf`, `ReadsUpperHalf.add`, `ReadsUpperHalf.mul`,
+`ReadsUpperHalf.const_mul`, `ReadsUpperHalf.sub_const`, `reflPairing`, `reflPairing_comm`,
+`reflPairing_self_nonneg`, `reflPairing_add_smul_self`, `reflPairing_sq_le`, `expect_sub_const_mul`,
+`expect_sub_const_mul_sub_const`, `expect_reflected_product`, `reflPairing_centredProduct`,
+`reflPairing_centredProduct_self`, `reflCumulant3`, `reflCumulant4`, `reflCumulant3_of_mean_zero`,
+`reflCumulant4_eq`, `reflCumulant3_sq_le`, `reflCumulant4_add_pairings_nonneg`, `reflCumulant4_ge`,
+`reflCumulant4_ge_of_three`). *The fourth cumulant of a reflected pair from its third cumulant.* Let
+knob `0` have `2n` stops, `n ≥ 1`, and write `θU` for the reflected configuration of 1.15. Call a
+pickup a pickup of the upper half when it reads only the steps that the positivity of 1.15 admits
+(`ReadsUpperHalf`; sums, products, multiples and shifts by a constant of such pickups are such
+pickups: `ReadsUpperHalf.add`, `ReadsUpperHalf.mul`, `ReadsUpperHalf.const_mul`,
+`ReadsUpperHalf.sub_const`). For two pickups `F`, `H` write
+
+    ⟨F, H⟩ = ⟨ F(θU) · H(U) ⟩        (`reflPairing`).
+
+The pairing is symmetric (`reflPairing_comm`), it is not negative on a continuous pickup of the
+upper half (`reflPairing_self_nonneg`, by `ymExpect4D_site_reflection_positive`), `⟨F + tH, F + tH⟩`
+is a quadratic in `t` (`reflPairing_add_smul_self`), and so
+
+    ⟨F, H⟩² ≤ ⟨F, F⟩ · ⟨H, H⟩        (`reflPairing_sq_le`).
+
+For three pickups `A`, `B`, `D` write
+
+    κ₃(A, B; D) = ⟨ A(θU) B(θU) D(U) ⟩ − ⟨A B⟩ ⟨D⟩        (`reflCumulant3`),
+    κ₄(A, B)    = ⟨ A(θU) B(θU) A(U) B(U) ⟩ − ⟨A B⟩² − ⟨A, A⟩⟨B, B⟩ − ⟨A, B⟩⟨B, A⟩        (`reflCumulant4`);
+
+for `A`, `B` that read zero, `κ₄` is the fourth joint cumulant of `A(θU)`, `B(θU)`, `A(U)`, `B(U)`,
+and for `D` that reads zero `κ₃` is the reading of `A(θU) B(θU) D(U)`
+(`reflCumulant3_of_mean_zero`). With `X = A B − ⟨A B⟩`: `⟨X, D⟩ = κ₃(A, B; D)` and
+`⟨X, X⟩ = κ₄(A, B) + ⟨A, A⟩⟨B, B⟩ + ⟨A, B⟩⟨B, A⟩` (`expect_sub_const_mul`,
+`expect_sub_const_mul_sub_const`, `expect_reflected_product`, `reflPairing_centredProduct`,
+`reflPairing_centredProduct_self`, `reflCumulant4_eq`). Hence, for continuous pickups `A`, `B`, `D`
+of the upper half, every continuous `s` unchanged by re-basing and by reversal, and every real `β`,
+
+    κ₃(A, B; D)² ≤ ( κ₄(A, B) + ⟨A, A⟩⟨B, B⟩ + ⟨A, B⟩⟨B, A⟩ ) · ⟨D, D⟩        (`reflCumulant3_sq_le`),
+
+so `κ₄(A, B) + ⟨A, A⟩⟨B, B⟩ + ⟨A, B⟩⟨B, A⟩ ≥ 0` (`reflCumulant4_add_pairings_nonneg`), and where
+`⟨D, D⟩ > 0`,
+
+    κ₄(A, B) ≥ κ₃(A, B; D)² / ⟨D, D⟩ − ⟨A, A⟩⟨B, B⟩ − ⟨A, B⟩⟨B, A⟩        (`reflCumulant4_ge`);
+
+in particular `δ ≤ κ₄(A, B)` whenever `(δ + ⟨A, A⟩⟨B, B⟩ + ⟨A, B⟩⟨B, A⟩) · ⟨D, D⟩ ≤ κ₃(A, B; D)²`
+(`reflCumulant4_ge_of_three`). For a wave whose pickups have pair correlations only, `κ₃` is zero
+and the bound is the rule of the pairs; a third cumulant across the plane forces a fourth cumulant
+across it. The library held the case in which `D` is `A` itself, on polynomials in smeared fields
+(`os_refl_skewness_sq_le_ursellCumulant4`); here `D` is any continuous pickup of the upper half.
+
+**Proven** (`wCov`, `wCum3`, `quotient_rule_value`, `sum_cum_combo`,
+`hasDerivAt_integral_boltzmann_mul`, `hasDerivAt_ymExpect4D`, `hasDerivAt_wCov`,
+`expect_const_mul_sum`, `expect_mul_const_mul_sum`, `wCov_const_mul_sum_right`,
+`wCum3_const_mul_sum_right`, `plaqSum_eq_const_mul_sum_cube`, `wCov_action_eq_cube`,
+`wCum3_action_eq_cube`, `hasDerivAt_ymExpect4D_cube`, `hasDerivAt_wCov_cube`, `hasDerivAt_cubeCov`).
+*The dial identity: the slope of a reading and of a covariance in the setting of the dial.* For
+pickups `F`, `H`, `K` write
+
+    Cov(F, H)   = ⟨F H⟩ − ⟨F⟩⟨H⟩        (`wCov`),
+    κ₃(F, H, K) = ⟨F H K⟩ − ⟨F H⟩⟨K⟩ − ⟨F K⟩⟨H⟩ − ⟨H K⟩⟨F⟩ + 2 ⟨F⟩⟨H⟩⟨K⟩        (`wCum3`),
+
+and let `S(U)` be the sum of `s` over the squares of the box, so that the wave is `exp(β S)`
+(`plaqSum`). For every compact group, every continuous `s`, every box and every real `β`: the total
+of the wave carried through a continuous pickup `F` has in `β` the slope the total of the wave
+carried through `F · S` (`hasDerivAt_integral_boltzmann_mul`), and so, for continuous `F`, `H`,
+
+    d/dβ ⟨F⟩ = Cov(F, S),        d/dβ Cov(F, H) = κ₃(F, H, S)        (`hasDerivAt_ymExpect4D`, `hasDerivAt_wCov`)
+
+(`quotient_rule_value` is the rule of the quotient; the library held the slopes of the total and of
+the reading of `S`: `hasDerivAt_wilsonPartition4D`, `hasDerivAt_ymExpect4D_plaqSum`). The reading,
+the covariance and the third cumulant of a constant times a finite sum in the last place are the
+constant times the sums (`expect_const_mul_sum`, `expect_mul_const_mul_sum`,
+`wCov_const_mul_sum_right`, `wCum3_const_mul_sum_right`, `sum_cum_combo`). Where `s(1) ≠ 0`, the
+cube field `f(x)`, the mean of `s / s(1)` over the 24 faces of the unit cube at the stop `x`
+(`plaqCubeCellField`), sums over the stops to `S / (6 s(1))` (`sum_plaqCubeCellField`), so `S` is
+`6 s(1)` times the sum of `f(x)` over the stops (`plaqSum_eq_const_mul_sum_cube`), and
+
+    Cov(F, S) = 6 s(1) Σ_x Cov(F, f(x)),        κ₃(F, H, S) = 6 s(1) Σ_x κ₃(F, H, f(x))
+        (`wCov_action_eq_cube`, `wCum3_action_eq_cube`).
+
+Hence the slope of the reading of `F` is `6 s(1)` times the sum over the stops of `Cov(F, f(x))`
+(`hasDerivAt_ymExpect4D_cube`), the slope of `Cov(F, H)` is `6 s(1)` times the sum over the stops of
+`κ₃(F, H, f(x))` (`hasDerivAt_wCov_cube`), and for two stops `y`, `z`
+
+    d/dβ Cov(f(y), f(z)) = 6 s(1) Σ_x κ₃(f(y), f(z), f(x))        (`hasDerivAt_cubeCov`):
+
+the slope in the dial of the two-point function of the cube field is the sum over a third stop of
+its three-point cumulant. Each turn of the dial puts the sum of the field itself into the cumulant;
+no size of the box and no order of an expansion stands in the identity. For the trace of `SU(2)` the
+constant `6 s(1)` is 12.
+
+**Proven** (`latS_subProd_eq_expect`, `latS_subProd_pair`, `latS_subProd_four`,
+`reflCumulant4_eq_of_seven_means`, `ursellCumulant4_eq_reflCumulant4_of_reflected_quadruple`,
+`ursellCumulant4_osRefl_eq_reflCumulant4`, `readsUpperHalf_smeared`,
+`reflCumulant3_sq_le_ursellCumulant4_osRefl`, `ursellCumulant4_osRefl_ge_of_three_point`,
+`continuous_faithfulRescaledCubeField`, `faithfulRescaledCubeField_cellRefl0`,
+`faithfulRescaledCubeField_local`, `ursellCumulant4_cubeFam_osRefl_eq_reflCumulant4`,
+`ursellCumulant4_cubeFam_osRefl_ge_of_three_point`, `rungSmeared`, `ReflectedThreePointFloorAt`,
+`fourPointClause_of_reflected_three_point_floor`,
+`exists_fourPointClause_of_reflected_three_point_floor`). *The four-point statement of the cube
+field from a three-point floor of a reflected pair.* Take two real test functions `f₀`, `f₁` of
+compact support at positive time and the quadruple `T = (f₀, f₁, f₀ ∘ θ, f₁ ∘ θ)` of them and of
+their time reflections (`osReflQuadruple4D`). For a continuous site field on a box, the values of
+its lattice Schwinger functions at the pairs of `T` and at `T` itself are the readings of the
+products of the smeared fields (`latS_subProd_eq_expect`, `latS_subProd_pair`, `latS_subProd_four`,
+by `latticeSchwinger_prod_eq_expect`). If the field reads the cell (the field at the reflected cell
+is the field at the reflected configuration) and its one-point functions are zero, then, with `A`,
+`B` the smeared fields of `f₀`, `f₁` and with `κ₄`, `κ₃` and the pairing of the passage on the
+reflected pair,
+
+    the four-point Ursell cumulant at T  =  κ₄(A, B),   a real number
+        (`ursellCumulant4_eq_reflCumulant4_of_reflected_quadruple`, `ursellCumulant4_osRefl_eq_reflCumulant4`),
+
+by the reduction of the Ursell cumulant of a field of mean zero to the four-fold reading less the
+three products of pairs (`ursellCumulant4_eq_of_one_eq_zero`) and the form of `κ₄` in the seven
+readings (`reflCumulant4_eq_of_seven_means`). On a box whose knob `0` has `2n` stops, the smeared
+field of a test function supported at times at least `t₀`, in a ball of radius `R`, with `r a ≤ t₀`
+and `R + r a < n a` for the reach `r` of the field and the spacing `a`, is a pickup of the upper
+half (`readsUpperHalf_smeared`). Hence, for every continuous pickup `D` of the upper half,
+
+    κ₃(A, B; D)²  ≤  ( Re (Ursell cumulant at T) + ⟨A, A⟩⟨B, B⟩ + ⟨A, B⟩⟨B, A⟩ ) · ⟨D, D⟩
+        (`reflCumulant3_sq_le_ursellCumulant4_osRefl`),
+
+and `δ` is at most the norm of the Ursell cumulant at `T` whenever `⟨D, D⟩ > 0` and
+`(δ + ⟨A, A⟩⟨B, B⟩ + ⟨A, B⟩⟨B, A⟩) · ⟨D, D⟩ ≤ κ₃(A, B; D)²`
+(`ursellCumulant4_osRefl_ge_of_three_point`); `os_refl_skewness_sq_le_ursellCumulant4` is the case
+`D = A`. The rescaled cube field of a faithful carrier is continuous, reads the cell and has the
+reach one (`continuous_faithfulRescaledCubeField`, `faithfulRescaledCubeField_cellRefl0`,
+`faithfulRescaledCubeField_local`), and its one-point functions are zero
+(`faithfulRescaledCubeFam_one_eq_zero`); so the two statements hold for its family at every rung
+(`ursellCumulant4_cubeFam_osRefl_eq_reflCumulant4`,
+`ursellCumulant4_cubeFam_osRefl_ge_of_three_point`). Along the faithful schedule of two loops, let
+`A`, `B` be the smeared rescaled cube fields of the rung `m` (`rungSmeared`), and say that the
+three-point floor of the reflected pair holds at the rung `m` with the constant `δ`
+(`ReflectedThreePointFloorAt`) when there is a continuous pickup `D` of the upper half of the box of
+the rung with `⟨D, D⟩ > 0` and
+
+    ( δ + ⟨A, A⟩⟨B, B⟩ + ⟨A, B⟩⟨B, A⟩ ) · ⟨D, D⟩  ≤  κ₃(A, B; D)².
+
+For test functions in a ball of a radius `R < ℓ` at times at least `t₀ > 0`, for every faithful
+carrier, every sequence of settings and every `K`: if the floor holds with `δ₄` at all large rungs,
+then at all large rungs
+
+    δ₄  ≤  ‖ the four-point Ursell cumulant of the family of the rescaled cube field at T ‖
+        (`fourPointClause_of_reflected_three_point_floor`),
+
+and with `δ₄ > 0` this is the fourth statement of `CoverSpanningCutSetLayer2AHyp`, a quadruple and a
+positive constant with the lower bound at all large rungs
+(`exists_fourPointClause_of_reflected_three_point_floor`). The spacing of the rung `m` times half
+the side of its box is `2^(K m) ℓ ≥ ℓ`, so the two conditions on the supports hold at all large
+rungs. For a wave whose pickups have pair correlations only the third cumulant is zero and the floor
+fails for every `δ > 0`: the floor is a statement on the third cumulant of the wave across the
+plane.
+
+**Proven** (`ActionSplit`, `wCov_mul_reflected_eq_reflCumulant3`, `wCov_split_right`,
+`hasDerivAt_expect_mul_of_actionSplit`, `reflCumulant3_eq_of_slope`, `reflCumulant4_ge_of_slope`,
+`exists_coupling_slope_eq`, `val_neg_sub_one`, `cellRefl0_time_val`, `midCells`,
+`disjoint_midCells_image`, `halfAction`, `planeAction`, `continuous_halfAction`,
+`continuous_planeAction`, `readsUpperHalf_halfAction`, `actionSplit_halfAction`,
+`reflCumulant4_ge_of_slope_halfAction`). *The third cumulant across the plane from the slope in the
+dial.* Say that the sum `S` of `s` over the squares is split by a pickup `D`, a remainder `P` and a
+constant `c` (`ActionSplit`) when at every configuration
+
+    S(U) = c · ( D(U) + D(θU) + P(U) ).
+
+The covariance of `A B` with the reflected pickup `D(θU)` is the third cumulant `κ₃(A, B; D)` of the
+reflected pair (`wCov_mul_reflected_eq_reflCumulant3`), and the covariance with `c (X + Y + W)` in
+the last place is `c` times the sum of the three covariances (`wCov_split_right`). So, for
+continuous `A`, `B`, `D`, `P`, every continuous `s` unchanged by re-basing and by reversal and every
+real `β`, by the dial identity,
+
+    d/dβ ⟨A B⟩ = c · ( Cov(A B, D) + κ₃(A, B; D) + Cov(A B, P) )        (`hasDerivAt_expect_mul_of_actionSplit`),
+
+and for `c ≠ 0`
+
+    κ₃(A, B; D) = (d/dβ ⟨A B⟩) / c − Cov(A B, D) − Cov(A B, P)        (`reflCumulant3_eq_of_slope`):
+
+the third cumulant across the plane is a slope in the dial less two covariances on one side of the
+plane. With the bound of the reflected pair: on a box whose knob `0` has `2n` stops, for continuous
+pickups `A`, `B`, `D` of the upper half with `⟨D, D⟩ > 0`,
+
+    ( δ + ⟨A, A⟩⟨B, B⟩ + ⟨A, B⟩⟨B, A⟩ ) · ⟨D, D⟩ ≤ ( (d/dβ ⟨A B⟩) / c − Cov(A B, D) − Cov(A B, P) )²
+        gives   δ ≤ κ₄(A, B)        (`reflCumulant4_ge_of_slope`).
+
+Between two settings `β₁ < β₂` there is a setting at which
+`c (Cov(A B, D) + κ₃(A, B; D) + Cov(A B, P))` is the difference of the readings of `A B` at `β₂` and
+at `β₁` over `β₂ − β₁` (`exists_coupling_slope_eq`): a reading of `A B` that differs at two settings
+gives a setting between them at which the three terms do not all vanish. A split by the cube field:
+where `s(1) ≠ 0`, on a box whose knob `0` has `2n` stops, let `D` be the sum of the cube field over
+the cells of time coordinate `1, …, n − 2` (`midCells`, `halfAction`) and `P` the sum over the cells
+that are neither such cells nor reflections of such cells (`planeAction`: the time coordinates `0`,
+`n − 1`, `n`, `2n − 1`). The reflection of the cells sends the time coordinate `t` to `2n − 1 − t`
+(`val_neg_sub_one`, `cellRefl0_time_val`), so it sends the cells of `D` to cells outside them
+(`disjoint_midCells_image`); `D` and `P` are continuous and `D` is a pickup of the upper half
+(`continuous_halfAction`, `continuous_planeAction`, `readsUpperHalf_halfAction`, by the reach one of
+the cube field, `plaqCubeCellField_local`); and
+
+    S(U) = 6 s(1) · ( D(U) + D(θU) + P(U) )        (`actionSplit_halfAction`),
+
+so the bound above holds with `c = 6 s(1)` and these `D`, `P`
+(`reflCumulant4_ge_of_slope_halfAction`). The pairing `⟨D, D⟩` of this half of the sum with itself
+is the sum of the covariances of the cube field over the pairs of cells on the two sides of the
+plane.
+
+**Proven** (`reflCumulant3_centredProduct_eq_pairing`,
+`reflPairing_centredProduct_self_eq_cumulant4`, `exists_third_function_iff_le_reflCumulant4`,
+`wCum3_reflected_third`, `wCum3_split_right`, `hasDerivAt_wCov_reflected_of_actionSplit`,
+`exists_coupling_reflected_slope_eq`, `wCum3_const_right`, `wCum3_affine_right`,
+`reflCumulant3_self_eq_wCum3_of_mean_zero`, `reflCumulant3_self_eq_of_slope`,
+`reflCumulant4_ge_of_reflected_slope`, `profileAction`, `continuous_profileAction`,
+`profileAction_reflected`, `actionSplit_profile`, `smeared_aff_eq_profileAction`,
+`expect_smeared_eq_zero`, `symbolProfile`, `restProfile`, `profileAction_symbolProfile`,
+`profileAction_symbolProfile_eq_smeared`, `rungSmeared_facts`,
+`reflectedThreePointFloorAt_iff_le_reflCumulant4`, `reflectedThreePointFloorAt_of_reflected_slope`).
+*The three-point floor of a reflected pair: it is the fourth cumulant, and it follows from the slope
+of the reflected two-point function in the dial.* With `X = A B − ⟨A B⟩` the centred product of two
+continuous pickups of the upper half, `κ₃(A, B; X) = ⟨X, X⟩` and
+`⟨X, X⟩ = κ₄(A, B) + ⟨A, A⟩⟨B, B⟩ + ⟨A, B⟩⟨B, A⟩` (`reflCumulant3_centredProduct_eq_pairing`,
+`reflPairing_centredProduct_self_eq_cumulant4`). Hence, for `δ > 0`, there is a continuous pickup
+`D` of the upper half with `⟨D, D⟩ > 0` and
+
+    ( δ + ⟨A, A⟩⟨B, B⟩ + ⟨A, B⟩⟨B, A⟩ ) · ⟨D, D⟩ ≤ κ₃(A, B; D)²
+
+if and only if `δ ≤ κ₄(A, B)`, and `X` is such a `D` (`exists_third_function_iff_le_reflCumulant4`):
+the floor asks the fourth cumulant across the plane and nothing more. The slope of the reflected
+two-point function: for continuous `A`, `D`, `P` and a split `S = c (D + D∘θ + P)` of the sum of `s`
+over the squares, with `Cov` and `κ₃(F, H, K)` of the dial identity,
+
+    d/dβ Cov(A∘θ, A) = c · ( 2 κ₃(A∘θ, A, D) + κ₃(A∘θ, A, P) )        (`hasDerivAt_wCov_reflected_of_actionSplit`),
+
+since the third cumulant with the reflected `D` is the third cumulant with `D`
+(`wCum3_reflected_third`) and the third cumulant is linear in its last place (`wCum3_split_right`);
+between two settings there is a setting at which the right side is the difference of `Cov(A∘θ, A)`
+at the two settings over their distance (`exists_coupling_reflected_slope_eq`). The third cumulant
+with a constant in the last place is zero, and with `ρ (B + k)` there it is `ρ` times that with `B`
+(`wCum3_const_right`, `wCum3_affine_right`); for `A`, `B` that read zero,
+`κ₃(A, B; A) = κ₃(A∘θ, A, B)` (`reflCumulant3_self_eq_wCum3_of_mean_zero`). So, for `A`, `B` that
+read zero and a split by `D = ρ (B + k)` with `c ≠ 0` and `ρ ≠ 0`,
+
+    κ₃(A, B; A) = ( (d/dβ Cov(A∘θ, A)) / c − κ₃(A∘θ, A, P) ) / (2ρ)        (`reflCumulant3_self_eq_of_slope`),
+
+and, on a box whose knob `0` has `2n` stops, for such `A`, `B` of the upper half with `⟨A, A⟩ > 0`,
+
+    ( δ + ⟨A, A⟩⟨B, B⟩ + ⟨A, B⟩⟨B, A⟩ ) · ⟨A, A⟩ ≤ ( ( (d/dβ Cov(A∘θ, A)) / c − κ₃(A∘θ, A, P) ) / (2ρ) )²
+        gives   δ ≤ κ₄(A, B)        (`reflCumulant4_ge_of_reflected_slope`).
+
+A split by any weights: where `s(1) ≠ 0`, for every weight `p` on the stops, with `S(p)` the sum of
+the cube field with the weights `p` (`profileAction`; continuous: `continuous_profileAction`),
+`S(p)` at the reflected configuration is the sum with the reflected weights
+(`profileAction_reflected`) and
+
+    S = 6 s(1) · ( S(p) + S(p)∘θ + S(q) ),   q(w) = 1 − p(w) − p(θw)        (`actionSplit_profile`).
+
+The smeared field of `Z (f − κ)` at a test function is `Z` times the sum of the cube field with the
+cell integrals of the test function as weights, less a constant (`smeared_aff_eq_profileAction`),
+and it reads zero when the field reads zero at every stop (`expect_smeared_eq_zero`); with the
+weights `a⁻⁴` times the cell integrals (`symbolProfile`, `profileAction_symbolProfile`) and
+`Z = c_R⁻¹ a⁻⁴`, the sum `S(p)` is `c_R` times (the smeared field plus a constant)
+(`profileAction_symbolProfile_eq_smeared`); `restProfile` is the weight `q` of this `p`. At a rung
+of the faithful schedule of two loops, for two real test functions at times at least `t₀` in a ball
+of radius `R`, with the spacing at most `t₀` and `R` plus the spacing below half the side of the box
+times the spacing: the two smeared rescaled cube fields `A`, `B` are continuous pickups of the upper
+half that read zero (`rungSmeared_facts`); for `δ > 0` the three-point floor of the passage before
+holds at the rung if and only if `δ ≤ κ₄(A, B)` (`reflectedThreePointFloorAt_iff_le_reflCumulant4`);
+and it holds whenever `⟨A, A⟩ > 0` and
+
+    ( δ + ⟨A, A⟩⟨B, B⟩ + ⟨A, B⟩⟨B, A⟩ ) · ⟨A, A⟩ ≤ ( ( g′ / (6 s(1)) − κ₃(A∘θ, A, S(q)) ) / (2 c_R) )²
+        (`reflectedThreePointFloorAt_of_reflected_slope`),
+
+`g′` the slope at the setting of the rung of `Cov(A∘θ, A)` on the box of the rung, and `S(q)` the
+sum of the cube field outside the profile of the second test function and its mirror image; `s(1)`
+is the dimension of the carrier (`charPlaq_one_dim`). The pairing of the half of the sum with
+itself, which grows with the area of the plane, stands in no term of this condition. With
+`g = ⟨A, A⟩` the condition reads
+
+    δ ≤ g · ( ( d/dβ log g − 6 s(1) κ₃(A∘θ, A, S(q)) / g )² / (12 s(1) c_R)² − ⟨B, B⟩ ) − ⟨A, B⟩²:
+
+a reflected two-point function whose logarithm moves with the dial faster than `12 s(1) c_R` times
+the root of `⟨B, B⟩ + ⟨A, B⟩² / g`, after the term of the rest of the sum, gives the floor.
+
+**Proven** (`exists_deriv_between_of_two_values`, `exists_second_deriv_ge_of_three_values`, `wCum4`,
+`hasDerivAt_wCum3`, `exists_coupling_wCum3_of_two_values`, `exists_coupling_wCum4_of_three_values`,
+`continuous_su2Plaq`, `su2Plaq_one`, `cubeCubeCov_eq_wCov`, `cubePair_dial_law`,
+`exists_coupling_thirdCumulant_with_action`, `exists_coupling_thirdCumulant_with_action_le_floor`,
+`exists_three_cubes_with_negative_thirdCumulant`, `exists_coupling_fourthCumulant_with_two_actions`,
+`exists_coupling_fourthCumulant_with_two_actions_ge_floor`). *The slope inequality with no
+hypothesis, on the power window of SU(2): a negative third cumulant of two separated cube fields
+with the sum over the squares, and a positive fourth cumulant with that sum twice.* For a function
+`c` of the setting with the derivative `c′`: if `β² c(β)` and `(2β)² c(2β)` are within `ε ≤ k/5` of
+`k`, there is a setting `b` between `β` and `2β` with `−k/β³ ≤ c′(b) ≤ −k/(2β³)`
+(`exists_deriv_between_of_two_values`); if also `(3β)² c(3β)` is within `ε ≤ k/20` of `k` and `c′`
+has the derivative `c″`, there is a setting `b` between `β` and `3β` with `k/(4β⁴) ≤ c″(b)`
+(`exists_second_deriv_ge_of_three_values`). The fourth joint cumulant `κ₄(F, H, K, L)` of four
+pickups under the Wilson reading (`wCum4`) is the slope of the third in the dial: for continuous
+`F`, `H`, `K`, with `S` the sum of `s` over the squares,
+
+    d/dβ κ₃(F, H, K) = κ₄(F, H, K, S)        (`hasDerivAt_wCum3`).
+
+Hence, for every compact group and every continuous `s`: two continuous pickups whose covariance
+times `b²` is within `ε ≤ k/5` of `k` at `b = β` and at `b = 2β` have, at a setting between,
+`−k/β³ ≤ κ₃(F, H, S) ≤ −k/(2β³)` (`exists_coupling_wCum3_of_two_values`); with the same at `b = 3β`
+and `ε ≤ k/20` they have, at a setting between `β` and `3β`, `κ₄(F, H, S, S) ≥ k/(4β⁴)`
+(`exists_coupling_wCum4_of_three_values`). For SU(2) with its trace (continuous, and `2` at the
+identity: `continuous_su2Plaq`, `su2Plaq_one`; the covariance of two cube fields is the covariance
+of the dial identity: `cubeCubeCov_eq_wCov`), with the kernel `pairKernel`, the floor `pairFloor`
+and the first scale `start` of the power window: for `t` at least `start`, a box of even side
+`M = 2m` with `m ≥ 2` and `M ≥ 16 t³⁶`, and a displacement `x` with `|x| + 1 ≤ 8t` and
+`2 pairFloor ≤ t⁸ pairKernel x`, at every setting `b ≥ t³⁰⁰`
+
+    | b² · Cov_b(f_z, f_{z+x}) − pairKernel x |  ≤  pairKernel x / (2 t⁹)        (`cubePair_dial_law`),
+
+from `all_pairs` and the definition of `start`: the law of the inverse square in the dial, with a
+relative precision at most `1/1024`. With the displacement of `kernel_lower`, which has
+`t + 1 < |x| ≤ 2t + 5`: for every stop `z` and every `β ≥ t³⁰⁰` there is a setting `b` between `β`
+and `2β` at which
+
+    − pairKernel x / β³  ≤  κ₃(f_z, f_{z+x}, S)  ≤  − pairKernel x / (2β³)  ≤  − pairFloor / (t⁸ β³)
+        (`exists_coupling_thirdCumulant_with_action`, `exists_coupling_thirdCumulant_with_action_le_floor`),
+
+at that setting there is a third stop `w` at which the third cumulant of the three cube fields at
+`z`, `z + x`, `w` is strictly negative (`exists_three_cubes_with_negative_thirdCumulant`), and there
+is a setting `b` between `β` and `3β` at which
+
+    κ₄(f_z, f_{z+x}, S, S)  ≥  pairKernel x / (4β⁴)  ≥  pairFloor / (2 t⁸ β⁴)
+        (`exists_coupling_fourthCumulant_with_two_actions`,
+         `exists_coupling_fourthCumulant_with_two_actions_ge_floor`).
+
+No hypothesis is asked of the measure. These statements stand at the distances `t` of the box with
+`t³⁰⁰ ≤ β` and for the dial of the whole box; the rungs stand at the distances `2^m` at settings of
+the order `m`, outside this window.
+
+**Proven** (`hasDerivAt_expect_mul_exp`, `hasDerivAt_expect_exp`, `dialMean`, `dialCov`,
+`dialMean_zero`, `hasDerivAt_dialMean_zero`, `hasDerivAt_dialCov_zero`, `readsUpperHalf_mul_exp`,
+`expect_reflected_dial_nonneg`, `dialMean_reflected_nonneg`,
+`reflectedThreePointFloorAt_of_thirdCumulant`, `reflectedThreePointFloorAt_of_local_dial_slope`).
+*The three-point floor from the local dial of the second field: the term of the rest of the sum over
+the squares does not stand.* For continuous pickups `F`, `W` the Wilson reading of `F e^{λW}` has in
+`λ` the slope the reading of `F W e^{λW}` (`hasDerivAt_expect_mul_exp`; for `F = 1`:
+`hasDerivAt_expect_exp`). The dial of `W`: the reading `⟨F⟩_λ` under the weight tilted by `e^{λW}`
+is the reading of `F e^{λW}` over that of `e^{λW}` (`dialMean`), with the covariance
+`Cov_λ(F, H) = ⟨F H⟩_λ − ⟨F⟩_λ ⟨H⟩_λ` (`dialCov`). At `λ = 0` it is the Wilson reading
+(`dialMean_zero`), and
+
+    d/dλ ⟨F⟩_λ |₀ = Cov(F, W),        d/dλ Cov_λ(F, H) |₀ = κ₃(F, H, W)
+        (`hasDerivAt_dialMean_zero`, `hasDerivAt_dialCov_zero`):
+
+the third cumulant with `W`, and no other term. The measures of a reflected dial are reflection
+positive: on a box whose knob `0` has `2n` stops, for continuous pickups `F`, `D` of the upper half
+and every `λ`, the product `F e^{λD}` is a pickup of the upper half (`readsUpperHalf_mul_exp`), the
+reading of `(F∘θ) F e^{λ(D∘θ + D)}` is nonnegative (`expect_reflected_dial_nonneg`), and so is
+`⟨(F∘θ) F⟩_λ` along the dial of `D∘θ + D` (`dialMean_reflected_nonneg`). At a rung of the faithful
+schedule of two loops, for two real test functions at times at least `t₀` in a ball of radius `R`,
+with the spacing at most `t₀` and `R` plus the spacing below half the side of the box times the
+spacing, and with `A`, `B` the two smeared rescaled cube fields: the three-point floor holds with
+the constant `δ` whenever `⟨A, A⟩ > 0` and
+
+    ( δ + ⟨A, A⟩⟨B, B⟩ + ⟨A, B⟩⟨B, A⟩ ) · ⟨A, A⟩ ≤ κ₃(A∘θ, A, B)²        (`reflectedThreePointFloorAt_of_thirdCumulant`),
+
+and, with `g′` the slope at `λ = 0` of `Cov_λ(A∘θ, A)` along the dial of `B∘θ + B`, whenever
+`⟨A, A⟩ > 0` and
+
+    ( δ + ⟨A, A⟩⟨B, B⟩ + ⟨A, B⟩⟨B, A⟩ ) · ⟨A, A⟩ ≤ ( g′ / 2 )²        (`reflectedThreePointFloorAt_of_local_dial_slope`).
+
+By `profileAction_symbolProfile_eq_smeared`, `c_R (B + constant)` is the sum of the cube field with
+the weights of the profile of the second test function, so the weight `e^{βS + λ(B∘θ + B)}` is
+Wilson's weight with the setting of the cubes raised in proportion to that profile and to its mirror
+image and unchanged elsewhere: the local dial of the second field. In the passage on the slope in
+the dial of the whole box, the third cumulant with the sum over the cubes outside the profile is the
+slope less `2 c_R` times `κ₃(A∘θ, A, B)` (`reflCumulant3_self_eq_of_slope`); it holds the cubes at
+the first field, at its mirror image and between the two. Along the local dial that term does not
+stand. With `g = ⟨A, A⟩` and `G(λ) = Cov_λ(A∘θ, A)` the condition reads
+`δ ≤ g · ( (d/dλ log G |₀)² / 4 − ⟨B, B⟩ ) − ⟨A, B⟩²`.
+
+**Proven** (`rungPairing`, `rungThird`, `eventually_rung_fits`,
+`eventually_floor_of_thirdCumulant_excess`, `exists_fourPointClause_of_thirdCumulant_excess`,
+`exists_fourPointClause_of_limits`). *The fourth statement of the second input from one inequality
+at the large rungs, and from four limits.* For two real test functions `f₀`, `f₁` and the rung `m`,
+write `⟨X, Y⟩ₘ` for the pairing across the plane of the smeared rescaled cube fields of two of them
+(`rungPairing`), with `A` the field of `f₀` and `B` that of `f₁`, and `κ₃(m)` for the third cumulant
+`κ₃(A∘θ, A, B)` of the reflected first field, the first field and the second field at the rung
+(`rungThird`). For `t₀ > 0` and `R < ℓ`, at all large rungs the spacing is at most `t₀` and `R` plus
+the spacing is below half the side of the box times the spacing (`eventually_rung_fits`). Hence, for
+test functions in a ball of a radius `R < ℓ` at times at least `t₀ > 0`: if at all large rungs
+`⟨A, A⟩ₘ > 0` and
+
+    ( δ + ⟨A, A⟩ₘ ⟨B, B⟩ₘ + ⟨A, B⟩ₘ ⟨B, A⟩ₘ ) · ⟨A, A⟩ₘ ≤ κ₃(m)²,
+
+the three-point floor holds with `δ` at all large rungs
+(`eventually_floor_of_thirdCumulant_excess`); and if the two test functions are at a positive
+distance from each other and `δ > 0`, there are a separated quadruple and a positive constant with
+the lower bound of the four-point Ursell cumulant at all large rungs, which is the fourth statement
+of `CoverSpanningCutSetLayer2AHyp` (`exists_fourPointClause_of_thirdCumulant_excess`). The same
+conclusion holds from limits along the schedule: if `⟨A, A⟩ₘ → a`, `⟨B, B⟩ₘ → b`, `⟨A, B⟩ₘ → c`,
+`⟨B, A⟩ₘ → c′` and `κ₃(m) → k` with `a > 0` and
+
+    a · ( a b + c c′ ) < k²        (`exists_fourPointClause_of_limits`),
+
+with the constant `(k² − a (a b + c c′)) / (2a)` in the inequality at the large rungs. Every
+faithful carrier, every sequence of settings, every `K`. The fourth statement is thus one strict
+inequality between the limits of one three-point function and of the two-point functions of the
+reflected pair.
+
+**Proven** (`sub_pow_four_le`, `add_sq_le2`, `markFourth`, `markFourth_nonneg`, `mark_fourth`,
+`pairMark`, `pairMark_cont`, `pairMark_cost`, `cov2`, `cov2_sq`, `inserted2`, `remainder2`,
+`inserted2_identity`, `inserted2_change`, `pairMark_face`, `marked_pair_change`, `rowPrice2`,
+`double_row`, `cycPrice2`, `double_cycle`, `tailConstant2`, `double_tail`, `dotF_apply`,
+`doubleForm`, `doubleForm_apply`, `contactPrice2`, `double_contact`, `third`, `wick3`,
+`third_split`, `corr_self_sum`, `wickError3`, `third_wick_bound`). *The Wick law of three squares of
+SU(2) in one chart, by a Ward identity with two energy insertions.* For a square `q` write `m_q` for
+its centred energy, `β` times the defect of the square less the mean of that, and `c_j(p, q)` for
+the signed pair of the component `j` of two squares in the frame of the chart. The fourth power of a
+difference is at most eight times the sum of the fourth powers, and the square of a sum of two
+numbers is at most twice the sum of two bounds of their squares (`sub_pow_four_le`, `add_sq_le2`).
+With the fourth moment of the scaled defect, the fourth moment of a centred energy is at most
+`markFourth`, equal to `8 ((6/e)⁴ · 9 + (64/e²)²)` (`markFourth_nonneg`, `mark_fourth`); so the
+product `m_q m_t` of two centred energies (`pairMark`, continuous: `pairMark_cont`) has a second
+moment at most that (`pairMark_cost`), and their covariance (`cov2`) has a square at most that
+(`cov2_sq`). THE WARD IDENTITY WITH TWO ENERGY INSERTIONS. Write `I₂(Z)` for the mean of `m_q m_t`
+times `β` times the field component `φ_p` of the square `p` times a pickup `Z` (`inserted2`). In the
+frame adapted to a link `e`, at the row of `e`, with `inc` the incidence of the link in a square,
+
+    I₂(row e) = inc(e, p) · E[ m_q m_t · face p ] + inc(e, q) · E[ m_t · β φ_p φ_q ]
+              + inc(e, t) · E[ m_q · β φ_p φ_t ]        (`inserted2_identity`).
+
+THE DOUBLY CANCELLED INSERTION (`remainder2`) is
+
+    R₂(Z) = I₂(Z) − cov(m_q, m_t) · E[ β φ_p Z ] − ½ c_j(p, q) · I(q, t; Z)
+          − ½ c_j(p, t) · I(t, q; Z),
+
+with `I(q, t; Z)` the insertion of one centred energy of the law of two squares; it is a linear form
+of `Z` (`doubleForm`, `doubleForm_apply`, `dotF_apply`). On a row of the Wilson equations all its
+main terms cancel: its square is at most `rowPrice2`, which holds the changes between the common
+frame and the adapted frame (`inserted2_change`, `marked_pair_change`), the distance of the mean of
+two centred energies with the face of `p` from twice their covariance (`pairMark_face`), the errors
+of the plain rows, and two bounds `C_q`, `C_t` of the singly cancelled insertions at the fields of
+`q` and of `t` (`double_row`). On a Bianchi defect its square is at most `cycPrice2`
+(`double_cycle`), and on a distant average at most `tailConstant2` over the radius `K`
+(`double_tail`). By the equation of the lattice Laplacian with zero source of the law of two squares
+(`zero_source`), at the field of a face of the chart
+
+    R₂(field of a face)² ≤ 2 ( tailConstant2 / K + (K⁴/4) ( 32 rowPrice2 + 128 cycPrice2 ) )
+        (`contactPrice2`, `double_contact`).
+
+THE WICK LAW. Write `third` for the mean of `m_p m_q m_t`, the third cumulant of the three centred
+energies, and `wick3` for one eighth of the sum over the three components of the product of the
+three signed pairs around the triangle,
+
+    wick3 = ( Σ_j c_j(p, q) · c_j(q, t) · c_j(t, p) ) / 8.
+
+By the Pauli identity `4 defect = Σ_j φ_j² + defect²` at `p` under the two other centred energies
+(`third_split`, `corr_self_sum`): for a box of even side `M = 2m`, `m ≥ 2`, every `β > 0`, two radii
+`K`, `K₁ ≥ 1` with `2d + 2K + 1 < r`, `2d + 2K₁ + 1 < r`, `32 (4K + 1)³ ≤ β` and
+`32 (4K₁ + 1)³ ≤ β`, a chart of the reach `r` with `2r + 4 ≤ M`, and three faces of the chart in the
+box of radius `2d`,
+
+    ( third − wick3 )² ≤ 3 contactPrice2 + 6 (productPrice / 4) contactPrice + 2 markFourth fourthPrice
+        (`wickError3`, `third_wick_bound`),
+
+with the two singly cancelled insertions inside `rowPrice2` bounded by the contact estimate
+`contactPrice` of the law of two squares at the second radius `K₁`. No separation of the three faces
+is asked and no hypothesis of the measure. The term `256 K⁴ (C_q + C_t)` of `contactPrice2` forces
+the two radii, `K₁` above `K⁴` times the constants of the tails, which are of the orders `10²⁴` and
+`10²⁶`: the law is a statement at very large `β`.
+
+**Proven** (`three_product`, `proj_bound`, `tri`, `tripleCost`, `free_triple`, `wCum3_centred`,
+`face_source`, `cube_third`, `face_cube_cube_third`, `cubeFace`, `tile_face`, `cubeFace_mem`,
+`tripleKernel`, `planeKernel`, `cube_triple`, `face_cube_cube`, `innerRadius`, `outerS`, `widthS`,
+`lenS`, `fluxLenS`, `fluxS`, `divS`, `cycleS`, `productPrice_nn`, `secondPrice_nn`, `fluxOverS`,
+`changeOverS`, `invSqS`, `divPriceS`, `row2S`, `cyc2S`, `innerS`, `innerInvS`, `smooth2S`,
+`tailConstant2_nn`, `contact2S`, `wick3S`, `tripleS`, `triple_scale`, `triple_sizes`, `all_triples`,
+`all_face_cube_cube`). *The third cumulant of three cube fields of SU(2), and of one square with two
+cube fields, on the power window; what its kernel holds at the leading order.* Write `P(a, b)` for
+the value of the lattice projection between two faces, at most one in absolute value (`proj_bound`),
+and
+
+    tri(a, b, c) = 3 · P(a, b) · P(b, c) · P(c, a)        (`tri`)
+
+for the free triangle of three faces. The signed pair of the projection is `2P` up to the root of
+the free error; with a bound of a product of three numbers against a product of three others
+(`three_product`) and the Wick law of three squares (`third_wick_bound`): for a box of even side
+`M = 2m`, `m ≥ 2`, every `β > 0`, two radii and a chart as in that law and three faces `a`, `b`, `c`
+of the chart in the box of radius `2d`,
+
+    | third(a, b, c) − tri(a, b, c) | ≤ √wickError3 + (3/8) √freeError · ( productPrice + 2 √productPrice + 4 )
+        (`tripleCost`, `free_triple`).
+
+The third joint cumulant `κ₃` of three continuous pickups under the Wilson reading is the mean of
+the product of the three centred pickups (`wCum3_centred`), and `β` times the centred trace of a
+square is the opposite of its centred energy (`face_source`). Hence `β³ κ₃` of three cube fields is
+`−1/48³` times the sum over the `24³` triples of faces of the three cubes of the third cumulants of
+their centred energies (`cube_third`); with the trace of one square in the place of the first cube
+field the factor is `−1/48²` and the sum runs over `24²` pairs (`face_cube_cube_third`). With the
+face of the integer lattice under a face of a displaced cube (`cubeFace`, `tile_face`,
+`cubeFace_mem`), the kernel `tripleKernel` of three cubes, `−1/48³` times the sum of `tri` over the
+faces of the three cubes, and the kernel `planeKernel` of one face and two cubes, `−1/48²` times the
+sum of `tri` over the faces of the two cubes: under the same conditions, for displacements with
+`|x_i| + 1 ≤ 2d`,
+
+    | β³ κ₃(f_{z+x₁}, f_{z+x₂}, f_{z+x₃}) − tripleKernel(x₁, x₂, x₃) | ≤ tripleCost / 8
+        (`cube_triple`),
+    | β³ κ₃(trace of the face a, f_{z+x₂}, f_{z+x₃}) − planeKernel(a, x₂, x₃) | ≤ tripleCost / 4
+        (`face_cube_cube`).
+
+THE SCALE. With the radii `T⁷` (`innerRadius`) and `T³⁶` in the chart of the reach `6 T³⁶`, every
+price of the error is compared with its own value at the unit sizes (`outerS`, `widthS`, `lenS`,
+`fluxLenS`, `fluxS`, `divS`, `cycleS`, `productPrice_nn`, `secondPrice_nn`, `fluxOverS`,
+`changeOverS`, `invSqS`, `divPriceS`, `row2S`, `cyc2S`, `innerS`, `innerInvS`, `smooth2S`,
+`tailConstant2_nn`, `contact2S`, `wick3S`, `tripleS`), and for `T ≥ 1` and `β ≥ T³⁰⁰`
+
+    T³ · tripleCost(β, 6T³⁶, T⁷, T³⁶) ≤ tripleCost(1, 6, 1, 1)        (`triple_scale`),
+
+with the sizes of the chart of the law of two cubes (`triple_sizes`). Hence, for `T ≥ 2`, a box of
+even side `M = 2m ≥ 16 T³⁶` with `m ≥ 2`, and `β ≥ T³⁰⁰`, at all displacements with
+`|x_i| + 1 ≤ 8T`,
+
+    T³ · | β³ κ₃(three cube fields) − tripleKernel | ≤ tripleCost(1, 6, 1, 1) / 8        (`all_triples`),
+    T³ · | β³ κ₃(trace of one square, two cube fields) − planeKernel | ≤ tripleCost(1, 6, 1, 1) / 4
+        (`all_face_cube_cube`).
+
+No separation of the cubes is asked and no hypothesis of the measure; the number
+`tripleCost(1, 6, 1, 1)` is about `1.4 · 10¹⁴`. The statements bound the distance to the two kernels
+and say nothing of their size. Read on the desk, not in the kernel: in the continuum form of the
+projection, `P(x) = c |x|⁻⁴` times the action on 2-forms of the reflection of `ℝ⁴` along `x`, the
+triangle of three fields summed over all six planes is the trace on 2-forms of a product of three
+reflections, an orthogonal map of determinant `−1`, and that trace is zero. So at separated points
+the third cumulant of three cube fields has no term at the leading order: the inequality at the
+large rungs of the passage on the fourth statement from one inequality, whose third function is the
+first field, has no term at the leading order on its right side. A term at the leading order is held
+by the kernel of one face and two cubes (the field of one plane as the third function of the
+three-point floor) and by the four-cycle of the forms of the fourth statement that carry the tree
+kernel. The two laws stand at distances below `8T` of the box with `T³⁰⁰ ≤ β`; the rungs stand at
+distances of the order `2^m` at settings of the order `m`, outside this window, and no statement on
+file carries a law from this window to the rungs.
+
+**Proven** (`sq3`, `sq4`, `sq5`, `sub_pow_six_le`, `amgm3`, `markSixth`, `markSixth_nonneg`,
+`markPrice_nn`, `mark_sixth`, `tripleMark`, `tripleMark_cont`, `tripleMark_cost`, `third_sq`,
+`inserted3`, `remainder3`, `inserted3_identity`, `inserted3_change`, `tripleMark_face`,
+`pairMarked_pair_change`, `facePrice`, `insert2_face`, `rowExpandPrice`, `insert2_row`, `rowPrice3`,
+`triple_row`, `cycPrice3`, `triple_cycle`, `tailConstant3`, `triple_tail`, `insert2Form`,
+`insert2Form_apply`, `tripleForm`, `tripleForm_apply`, `contactPrice3`, `triple_contact`, `fourth`,
+`cum4`, `wick4`, `cov2_eq_covariance`, `weighted_split`, `componentPrice4`, `wickError4`,
+`fourth_wick_bound`). *The Wick law of four squares of SU(2) in one chart, by a Ward identity with
+three energy insertions.* As in the law of three squares, `m_q` is the centred energy of a square
+`q` and `c_j(p, q)` the signed pair of the component `j` of two squares in the frame of the chart.
+Three rules on the square of a sum of three, of four and of five numbers (`sq3`, `sq4`, `sq5`); the
+sixth power of a difference is at most thirty-two times the sum of the sixth powers
+(`sub_pow_six_le`); the product of three numbers that are not negative is at most the mean of their
+cubes (`amgm3`). The sixth moment of a centred energy is at most `markSixth`, which is
+`32 ((8/e)⁶ · 16 + (64/e²)³)`, about `3.5·10⁵` (`mark_sixth`, `markSixth_nonneg`, `markPrice_nn`);
+so the second moment of the product `tripleMark` of three centred energies is at most the same
+number (`tripleMark_cont`, `tripleMark_cost`), and the square of the third cumulant `κ₃` of three
+centred energies is at most `markPrice` times `markFourth` (`third_sq`).
+
+THE WARD IDENTITY WITH THREE ENERGY INSERTIONS. Write `φ_p` for the component `j` of the field of
+the square `p` in the frame, and `I₃(Z)` for the mean of the product of three centred energies,
+`β φ_p` and a tested function `Z` (`inserted3`). In the frame adapted to a link `e`, at the row of
+the Wilson equations of `e`,
+
+    I₃(row e) = inc(e, p) · E[ m_q m_t m_u · face p ] + inc(e, q) · E[ m_t m_u · β φ_p φ_q ]
+              + inc(e, t) · E[ m_q m_u · β φ_p φ_t ] + inc(e, u) · E[ m_q m_t · β φ_p φ_u ]
+        (`inserted3_identity`).
+
+THE TRIPLY CANCELLED INSERTION `R₃` (`remainder3`) is
+
+    R₃(Z) = I₃(Z) − κ₃(q, t, u) · E[ β φ_p Z ] − ½ c_j(p, q) · I₂(q; t, u; Z)
+          − ½ c_j(p, t) · I₂(t; q, u; Z) − ½ c_j(p, u) · I₂(u; q, t; Z),
+
+with `I₂(x; a, b; Z)` the insertion at `x` of the two centred energies of `a` and `b` of the law of
+three squares; it is a linear form of `Z` (`tripleForm`, `tripleForm_apply`, `insert2Form`,
+`insert2Form_apply`). The insertion of two centred energies is known up to the cancelled insertions
+of the two lower laws: tested on the field of a face `w`,
+
+    I₂(x; a, b; φ_w) = cov(m_a, m_b) c(x, w) + ¼ c(x, a) c(a, b) c(b, w) + ¼ c(x, b) c(b, a) c(a, w)
+
+up to `facePrice` (`insert2_face`), and tested on a row of the Wilson equations it is the same three
+terms with twice the incidence in the place of the last factor, up to `rowExpandPrice`
+(`insert2_row`). On a row of the Wilson equations every main term of the triply cancelled insertion
+cancels: its square is at most `rowPrice3`, which holds the changes between the common frame and the
+adapted frame (`inserted3_change`, `pairMarked_pair_change`), the distance of the mean of three
+centred energies against a face from twice their third cumulant (`tripleMark_face`), and the two
+prices above (`triple_row`). On a Bianchi defect its square is at most `cycPrice3` (`triple_cycle`);
+on a distant average of the radius `K` it is at most `tailConstant3` over `K` (`triple_tail`), a
+constant of the order `10²⁹`. So at the field of a face of the chart,
+
+    R₃(field of a face)² ≤ 2 ( tailConstant3 / K + (K⁴/4) ( 32 rowPrice3 + 128 cycPrice3 ) )
+        (`contactPrice3`, `triple_contact`).
+
+THE WICK LAW. Write `fourth` for the mean of the product of the four centred energies, `cum4` for
+their fourth cumulant, `fourth` less the three products of two covariances, and `wick4` for one
+sixteenth of the sum over the three components of the three four-cycles of signed pairs,
+
+    wick4 = ( Σ_j [ c₁₂ c₂₃ c₃₄ c₁₄ + c₁₂ c₂₄ c₃₄ c₁₃ + c₁₃ c₂₃ c₂₄ c₁₄ ] ) / 16.
+
+By the Pauli identity `4 defect = Σ_j φ_j² + defect²` at the first square under a continuous weight
+(`weighted_split`; `cov2_eq_covariance` reads a covariance in its two orders): for a box of even
+side `M = 2m`, `m ≥ 2`, every `β > 0`, three radii `K`, `K₁`, `K₂ ≥ 1` with `2d + 2K + 1 < r` and
+`32 (4K + 1)³ ≤ β` for each of the three, a chart of the reach `r` with `2r + 4 ≤ M`, and four faces
+of the chart in the box of radius `2d`,
+
+    ( cum4 − wick4 )² ≤ wickError4        (`componentPrice4`, `wickError4`, `fourth_wick_bound`).
+
+The right side holds, for each of the three components, the contact estimate of the triply cancelled
+insertion at the radius `K` and three times `facePrice`, with `contactPrice2` of the law of three
+squares at the radius `K₁` and `contactPrice` of the law of two squares at the radius `K₂` inside
+them; the two small terms of the Pauli identity, with `fourthPrice`; and, for the three products of
+covariances, three times sixteen times `wickError` of the law of two squares times the fourth moment
+of a centred energy. No separation of the four faces is asked and no hypothesis of the measure. The
+three radii are nested: the contact estimate at `K` holds `K⁴` times the estimate at `K₁`, which
+holds `K₁⁴` times the estimate at `K₂`; the law stands at lattice distances inside one chart at
+couplings `β ≥ 32 (4K₂ + 1)³`. The three four-cycles are those of the free connected four-point
+function `ymFreeUrsell4`, there with the free two-point kernel in the place of the signed pairs.
+
+**Proven** (`four_product`, `quad`, `quadCost`, `free_quad`, `fieldMean_cube`, `centred_source`,
+`sum_pair_one`, `sum_pair_two`, `sum_pair_three`, `mean_two_sums`, `mean_four_sums`, `cube_fourth`,
+`quadKernel`, `cube_quad`, `cube_quad_lower`). *Wilson's own connected four-point function of the
+cube field of SU(2) as a sum of fourth cumulants of centred energies, and the law of four cubes in
+one chart.* The connected four-point function `connSiteCumulant4` of a field at four sites is the
+mean of the product of the four centred values less the three products of the means of two pairs,
+and the centred value subtracts the mean at the site `0`. For the cube field `plaqCubeCellField`
+that mean is the mean at every site, by the invariance of Wilson's weight under the shifts of the
+box (`fieldMean_cube`), and `β` times the centred cube field at a site is `−1/48` times the sum of
+the centred energies of the 24 faces of its cube (`centred_source`). The means of the products of
+these sums for two and for four cubes are the double sum of the covariances and the fourfold sum of
+the means of four centred energies (`mean_two_sums`, `mean_four_sums`), and a fourfold sum of a
+product of two functions of two indices is a product of two double sums in each of the three
+pairings (`sum_pair_one`, `sum_pair_two`, `sum_pair_three`). So at every real `β` and every four
+sites `σ₀, σ₁, σ₂, σ₃` of the box,
+
+    β⁴ · connSiteCumulant4( cube field; σ₀, σ₁, σ₂, σ₃ ) = 48⁻⁴ Σ_q Σ_p Σ_u Σ_w cum4( m_q, m_p, m_u, m_w )
+        (`cube_fourth`),
+
+the sums over the 24 faces of the four cubes and `cum4` the fourth cumulant of the four centred
+energies of the law of four squares. This is an identity: no size of `β` and no separation of the
+sites is asked.
+
+THE FREE FOUR-CYCLES. Write `g(a, b)` for the value of the lattice projection onto closed forms
+between two faces, and
+
+    quad(a₁, a₂, a₃, a₄) = 3 [ g₁₂ g₂₃ g₃₄ g₁₄ + g₁₂ g₂₄ g₃₄ g₁₃ + g₁₃ g₂₃ g₂₄ g₁₄ ]        (`quad`).
+
+A product of four numbers within `ε` of four others, the first four bounded by `B` and the others by
+2, differs from the product of the others by at most `ε (B³ + 2B² + 4B + 8)` (`four_product`). With
+the Wick law of four squares (`fourth_wick_bound`) and the free pair law (`free_pair`) at the
+largest radius: under the conditions of the Wick law of four squares, for four faces of the chart in
+the box of radius `2d`,
+
+    | cum4 − quad | ≤ √wickError4 + 9 √freeError ( s³ + 2s² + 4s + 8 ) / 16,   s = √productPrice
+        (`quadCost`, `free_quad`).
+
+THE LAW OF FOUR CUBES. Write `quadKernel` for `48⁻⁴` times the sum of the free four-cycles over the
+faces of four cubes at four displacements. For a box of even side `M = 2m`, `m ≥ 2`, every `β > 0`,
+three radii and a chart as in the law of four squares, and four sites at displacements
+`x₀, x₁, x₂, x₃` from a site `z` with `|x| + 1 ≤ 2d` each,
+
+    | β⁴ · connSiteCumulant4( cube field at the four sites ) − quadKernel | ≤ quadCost / 16
+        (`cube_quad`),
+    quadKernel − quadCost / 16 ≤ β⁴ · connSiteCumulant4( cube field at the four sites )
+        (`cube_quad_lower`).
+
+The second line has the form of the inequality from which the floor of the four-point clause is
+taken: the kernel of the four-cycles less a remainder, below Wilson's own connected four-point
+function of the cube field. Here the kernel is the lattice kernel of the four-cycles and the factor
+is `β⁻⁴`, at lattice distances inside one chart and couplings `β ≥ 32 (4K₂ + 1)³`. In the clause the
+kernel is the free function `ymFreeUrsell4` at the corners of a square of one octave, the factor is
+a window bounded below, and the lattice side of the square doubles from each rung to the next while
+the coupling grows by a fixed step.
+
+**Proven** (`selfInvS`, `fourthS`, `wickS`, `faceS`, `rowExpandS`, `row3S`, `cyc3S`, `smooth3S`,
+`tailConstant3_nn`, `contact3S`, `wick4S`, `quadPrice`, `quad_scale`, `quad_sizes`, `all_quads`,
+`proj_gram`, `proj_symm`, `column_face`, `column_norm`, `proj_diag_lower`, `fourCycle_lower`,
+`oneCubeFloor`, `oneCubeFloor_pos`, `quadKernel_same`, `one_cube_fourth`, `le_two_pow`,
+`torus_sizes`, `quad_along`, `one_cube_fourth_along`, `one_cube_fourth_twoLoop`). *The law of four
+cubes of SU(2) on the power window, and the fourth cumulant of the cube field at one site along
+every faithful two-loop schedule.* The prices of the law of four squares are carried through the
+scale calculus of the law of three cubes with the three radii `T`, `T⁷` and `T³⁶`: the inverse of
+`T` (`selfInvS`), the price of the fourth moment and the error of the law of two squares (`fourthS`,
+`wickS`), the prices of the insertion of two centred energies at a face and at a row (`faceS`,
+`rowExpandS`), the row, the Bianchi and the smoothing prices of the triply cancelled insertion
+(`row3S`, `cyc3S`, `smooth3S`) and its contact estimate (`tailConstant3_nn`, `contact3S`). So on the
+window `β ≥ T³⁰⁰` the error of the law of four squares is at most its value at the unit sizes over
+`T` (`wick4S`), and `T` times the square of the error of the law of four cubes is at most the
+constant `quadPrice` (`quad_scale`), with the sizes of the chart in `quad_sizes`. By the law of four
+cubes in one chart (`cube_quad`): for `T ≥ 2`, a box of even side `M = 2m ≥ 16 T³⁶`, `m ≥ 2`, and
+`β ≥ T³⁰⁰`, at every site and all displacements of sup norm below `8T`,
+
+    T · ( β⁴ · connSiteCumulant4( cube field at the four sites ) − quadKernel )² ≤ quadPrice
+        (`all_quads`).
+
+THE DIAGONAL OF THE LATTICE PROJECTION. The value of the lattice projection onto closed forms
+between two faces is the inner product of the projections of their unit forms, so these values are a
+symmetric Gram matrix (`proj_gram`, `proj_symm`). The column of a link, the lattice field strength
+of the unit potential on that link, is a closed form of norm at most 8 that takes the value `−1` on
+a face that starts at the link (`column_face`, `column_norm`); by the Cauchy–Schwarz inequality
+every diagonal value of the projection is at least `1/64` (`proj_diag_lower`).
+
+THE KERNEL AT ONE SITE. For a symmetric kernel `g` on a finite set, each of the three sums of
+four-cycles over four indices is the sum over two indices of the square of `Σ_p g(q, p) g(p, u)`, so
+
+    Σ_q Σ_p Σ_u Σ_w [ g_qp g_pu g_uw g_qw + g_qp g_pw g_uw g_qu + g_qu g_pu g_pw g_qw ] ≥ 3 Σ_q g(q, q)⁴
+        (`fourCycle_lower`).
+
+With the Gram matrix of the 24 faces of one cube, the kernel `quadKernel` of four cubes at four
+equal displacements is at least `oneCubeFloor`, which is `48⁻⁴ · 9 · 24 · (1/64)⁴`, about
+`2.4·10⁻¹²` (`oneCubeFloor_pos`, `quadKernel_same`). So for `T ≥ 2` with
+`4 quadPrice ≤ T · oneCubeFloor²`, on the same window, at every site `z`,
+
+    oneCubeFloor / 2 ≤ β⁴ · connSiteCumulant4( cube field at z, z, z, z )        (`one_cube_fourth`):
+
+the fourth cumulant of the cube field at one site is positive, at least `(oneCubeFloor / 2) / β⁴`. A
+Gaussian reading has fourth cumulant zero.
+
+ALONG THE RUNGS. The side `twoLoopTorusSide` of the box of the rung `n` is twice a number at least
+two and is at least `n` (`le_two_pow`, `torus_sizes`). So for every sequence of settings of the dial
+that tends to infinity, on the boxes of the rungs: at every large rung the law of four cubes holds
+at all displacements below `8T`, for each fixed `T ≥ 2` (`quad_along`), and at every site `z` of the
+box of the rung
+
+    oneCubeFloor / 2 ≤ β_n⁴ · connSiteCumulant4( cube field at z, z, z, z )
+        (`one_cube_fourth_along`).
+
+Every faithful two-loop schedule `faithfulTwoLoopBetaSchedule` of a faithful carrier of SU(2), with
+its start at least twice `faithfulOneLoopSlope` and its correction at least minus that slope and
+tending to zero, tends to infinity, so both hold along it (`one_cube_fourth_twoLoop`). This is the
+inequality of the floor of the four-point clause along the two-loop schedule at four equal sites,
+with `β_n⁴` in the place of the fourth power of the scale. The constant `quadPrice` is above `10²⁸`
+and `oneCubeFloor` is about `2.4·10⁻¹²`, so the `T` of the statement is above `10⁵²` and the
+statement holds from a rung whose setting is above `10¹⁵⁰⁰⁰`. The floor of the clause asks the
+inequality at four sites whose lattice displacements double from each rung to the next; the laws
+above hold the four-point function at each large rung at displacements below `8T`.
+
+**Proven** (`plaq_deriv`, `sd_monomial`, `sd_mean`, `sd_force_sq`, `sd_staple_force_sq`,
+`sd_force_fourth`, `stapleMean`, `stapleSquare`, `stapleVariance`, `forceSquare`, `forceFourth`,
+`forceCumulant4`, `force_mean`, `force_sq`, `staple_force_sq`, `force_fourth_moment`,
+`force_fourth_cumulant`, `staple_axis`, `momentOne`, `momentTwo`, `momentOne_nn`, `momentTwo_nn`,
+`plaq_moment_one`, `plaq_moment_two`, `deficit_mean_le`, `deficit_sq_le`, `stapleMean_le`,
+`stapleVariance_nn`, `forceConstant`, `forceConstant_nn`, `force_fourth_cumulant_bounds`,
+`abs_force_cumulant_add_le`, `card_plaquette`, `sum_force_sq`, `mean_force_sq_coefficient`). *The
+fourth cumulant of the link force of SU(2) at every setting, and its coefficient in the inverse
+setting.* For a coupler `e` let `σ` be the sum of the characters of the six squares on `e`
+(`stapleSum`) and `f` the link force of `e` (`linkForce`): minus the value of `σ` after the diagonal
+quarter turn of the coupler, which is the rate of `−σ` along the diagonal turn. Along that turn by
+the angle `θ` the two turn into each other, `σ` into `cos θ · σ − sin θ · f` and `f` into
+`sin θ · σ + cos θ · f`, and on a box with sides at least two the character of a square on `e` has
+a rate at most 4 (`plaq_deriv`).
+THE EQUATION OF ONE COUPLER FOR A MONOMIAL. On every box with sides at least two, for every coupler,
+every real setting `β`, every continuous pickup `H` that does not touch the coupler and all `i`,
+`j`,
+
+    ⟨ H · ( j σ^(i+1) f^(j−1) − i σ^(i−1) f^(j+1) ) ⟩ = β ⟨ H σ^i f^(j+1) ⟩        (`sd_monomial`),
+
+by the equation of one coupler (`ymExpect4D_linkMul_schwingerDyson_infinitesimal`) at the pickup
+`H σ^i f^j`. Its cases are `β ⟨H f⟩ = 0` (`sd_mean`), `⟨H σ⟩ = β ⟨H f²⟩` (`sd_force_sq`),
+`⟨H (σ² − f²)⟩ = β ⟨H σ f²⟩` (`sd_staple_force_sq`) and `3 ⟨H σ f²⟩ = β ⟨H f⁴⟩` (`sd_force_fourth`).
+
+THE MOMENTS OF THE FORCE. Write `stapleMean` for `⟨σ⟩`, `stapleSquare` for `⟨σ²⟩`, `stapleVariance`
+for `⟨σ²⟩ − ⟨σ⟩²`, `forceSquare` for `⟨f²⟩`, `forceFourth` for `⟨f⁴⟩` and `forceCumulant4` for
+`⟨f⁴⟩ − 3 ⟨f²⟩²`. With `H = 1`: `β ⟨f⟩ = 0` (`force_mean`), `β ⟨f²⟩ = ⟨σ⟩` (`force_sq`),
+`β ⟨σ f²⟩ = ⟨σ²⟩ − ⟨f²⟩` (`staple_force_sq`) and `β² ⟨f⁴⟩ = 3 (⟨σ²⟩ − ⟨f²⟩)`
+(`force_fourth_moment`). So on a box with sides at least two, at every real setting and coupler
+
+    β³ · ( ⟨f⁴⟩ − 3 ⟨f²⟩² ) = 3 β · ( ⟨σ²⟩ − ⟨σ⟩² ) − 3 ⟨σ⟩        (`force_fourth_cumulant`).
+
+ITS COEFFICIENT. Every square on `e` has the knob of `e` among its two knobs (`staple_axis`). On a
+box with sides at least two whose side along the coupler is even and at least four, at every
+positive setting `β > 0`, the first and the second moment of `β (2 − χ)` at a square on `e` are at
+most `momentOne`, which is `(3/e)(9/4)`,
+and `momentTwo`, which is `(4/e)² · 4` (`momentOne_nn`, `momentTwo_nn`, `plaq_moment_one`,
+`plaq_moment_two`, by `su2_plaquette_moment_bound_4D`). The number `12 − σ` is the sum of the six
+deficits, so `β (12 − ⟨σ⟩) ≤ 6 momentOne` and `β² ⟨(12 − σ)²⟩ ≤ 36 momentTwo` (`deficit_mean_le`,
+`deficit_sq_le`); `⟨σ⟩ ≤ 12` (`stapleMean_le`) and the variance of `σ` is not negative
+(`stapleVariance_nn`). With `forceConstant`, which is `108 momentTwo + 18 momentOne`, about `980`
+(`forceConstant_nn`),
+
+    −36 ≤ β³ · ( ⟨f⁴⟩ − 3 ⟨f²⟩² ) ≤ −36 + forceConstant / β
+        (`force_fourth_cumulant_bounds`, `abs_force_cumulant_add_le`).
+
+The scaled force `√β · f` has the variance `⟨σ⟩`, near 12, and the fourth cumulant
+`β² (⟨f⁴⟩ − 3 ⟨f²⟩²)`: this has no term of the order one, and its coefficient of `1/β` is `−36`. A
+Gaussian reading has fourth cumulant zero.
+
+THE SECOND CUMULANT. The number of the squares is six times the number of the positions
+(`card_plaquette`) and every square lies on four couplers, so the sum over the couplers of
+`β (β ⟨f²⟩ − 12)` is `−4 β (12 V − ⟨plaqSum⟩)`, with `V` the number of the positions and `plaqSum`
+the sum of the characters of all squares (`sum_force_sq`). By the leading coefficient `9/2` of the
+action (`equipartition`): for every `ε > 0` there are `T > 0` and `R > 0` such that on every box
+whose four sides are even, at least four and at least `R`, at every setting `t ≥ T`, the mean over
+the couplers of `t (t ⟨f²⟩ − 12)` is within `ε` of `−9/2` (`mean_force_sq_coefficient`).
+
+The laws of the squares above hold `βⁿ` times a connected reading of `n` squares within a power of
+`β` of its kernel and carry no term of the order `1/β`. The link force is the field that the
+equation of one coupler closes: its second and fourth cumulants are held here to the order `1/β`,
+with the coefficients `−9/2`, in the mean over the couplers, and `−36`.
+
+**Proven** (`mn_const`, `mn_smul`, `mn_sub`, `mn_sum`, `mn_full`, `mark_fixed`, `triple_fixed`,
+`sum_mark`, `forceCentred`, `forceCentred_cont`, `forceCentred_mean`, `forceCum4`,
+`beta_mul_forceCum4`, `linkPlane`, `starFace`, `shift_back`, `starFace_mem`, `back_ne`,
+`starFace_lift_injective`, `star_eq_image`, `star_sum`, `star_box`, `star_quad`,
+`star_quad_window`). *The link force in the four-point reading with three square energies, and its
+coefficient of the inverse setting at a fixed lattice distance.* On the cubic box the mean of
+Wilson's wave is linear (`mn_const`, `mn_smul`, `mn_sub`, `mn_sum`) and is the reading of the wave
+(`mn_full`). The centred energy of a square that does not lie on a coupler `e` does not touch `e`,
+and neither does the product of three such centred energies (`mark_fixed`, `triple_fixed`). On a
+cubic box with side at least two the sum of the centred energies of the six squares on `e` is
+`−β (σ − ⟨σ⟩)`, with `σ` the sum `stapleSum` of the six characters (`sum_mark`). Let `f` be the link
+force `linkForce` of `e`, and `forceCentred` the continuous pickup `β f² − ⟨β f²⟩`
+(`forceCentred_cont`). THE EQUATION OF ONE COUPLER INSIDE A READING. Given the other couplers `β f²`
+has the mean `σ` (`sd_force_sq`), so on a cubic box with side at least two, for every continuous
+pickup `H` that does not touch `e`, at every real setting,
+
+    β ⟨ ( β f² − ⟨β f²⟩ ) · H ⟩ = − Σ over the six squares p on e of ⟨ (centred energy of p) · H ⟩
+        (`forceCentred_mean`).
+
+THE FOUR-POINT READING. Let `forceCum4` be the connected four-point reading of `β f²` with the
+centred energies of three squares `q`, `t`, `u`: the reading of the product of the four, less the
+three products of the reading of two of them with the reading of the other two. For three squares
+that do not lie on `e`, at every real setting and on every cubic box with side at least two,
+
+    β · forceCum4( e; q, t, u ) = − Σ over the six squares p on e of cum4( p, q, t, u )
+        (`beta_mul_forceCum4`),
+
+with `cum4` the fourth cumulant of four centred energies.
+
+THE SIX SQUARES ON A COUPLER. On the integer lattice the coupler `(y, μ)` lies on six faces: for
+each knob `ν ≠ μ`, the face of the plane `linkPlane` of `μ` and `ν` at `y`, and the one at the
+position behind `y` along `ν` (`starFace`). The step forward from the position behind returns
+(`shift_back`), and on a box with side at least two the position behind is another position
+(`back_ne`). The lifts `liftFace` of the six faces to the box are squares on the coupler
+(`starFace_mem`) and, on a box with side at least two, are six different squares
+(`starFace_lift_injective`); so on such a box they are the six squares on it, and a sum over these
+is a sum over the six faces (`star_eq_image`, `star_sum`). The faces of a coupler at a position `y`
+with `|y| + 1 ≤ 2d` in the sup norm lie in the box of radius `2d` (`star_box`).
+
+THE COEFFICIENT. By the law of four squares with the kernel `quad` of the lattice projection
+(`free_quad`): for a box of even side `M = 2m`, `m ≥ 2`, every `β > 0`, three radii and a chart as
+in the law of four squares, a coupler at a position `y` with `|y| + 1 ≤ 2d` and three faces of the
+box of radius `2d` whose squares do not lie on the coupler,
+
+    | β · forceCum4 + Σ over the six faces a of quad( a, a₂, a₃, a₄ ) | ≤ 6 quadCost        (`star_quad`),
+
+with `quadCost` the error of that law; and on the power window, for `T ≥ 2`, a box of even side
+`M = 2m ≥ 16 T³⁶`, `m ≥ 2`, and `β ≥ T³⁰⁰`, for a coupler at a position `y` with `|y| + 1 ≤ 8T` and
+three faces of the box of radius `8T` whose squares do not lie on the coupler,
+
+    T · ( β · forceCum4 + Σ over the six faces a of quad( a, a₂, a₃, a₄ ) )² ≤ 9216 quadPrice
+        (`star_quad_window`),
+
+with the constant `quadPrice` of the law of four cubes. So the four-point reading of the scaled
+square `β f²` of the link force with three square energies at a fixed lattice distance has no term
+of the order one, and its coefficient of `1/β` is minus the sum of the kernels of four faces over
+the six faces of the coupler. Under a Gaussian wave with the covariance of the lattice projection
+the link force is independent of the faces that do not lie on its coupler, and this reading is zero:
+the coefficient reads the part of Wilson's wave that is not Gaussian. For four cube fields none of
+the four is a force; the laws above hold their four-point reading within a power of `β` of its
+kernel.
+
 ### 7.5 Osterwalder–Schrader reconstruction to Wightman quantum field theory
 
 From any off-diagonal Euclidean Schwinger limit obeying `OffDiagLimitLaws` (linear growth,
@@ -17255,6 +18346,21 @@ consistency (7.5).
 | `mtsr_cllc1_hso4_log_of_symanzik_covariant_kernel`, `mtsr_mgfw3a_hrot_sc_of_symanzik_covariant_kernel` | `MultiChannelTensorSO4Dim6Suppression4D` |
 | `hasDerivAt_twoLoopFlowIter_and_cdj_jacobian_bound`, `su2_semicircle_haar_fourth_cumulant_eq_neg_one`, `faithful_hUrsell4_lb_of_sourceCarrying_mandatoryCover_and_ballGauss` | `UVSourceCarryingCumulantAndCoarseBox4D` |
 | `CubeFieldFourPointFloorHyp`, `hUrs_of_cubeFieldFourPointFloor`, `cubeFieldFourPointFloor_of_condPlanarSquareBox` | `FinishLineOnTheFloorOfTheFourPointCumulantOfTheCubeField4D` |
+| `ReadsUpperHalf`, `ReadsUpperHalf.add`, `ReadsUpperHalf.mul`, `ReadsUpperHalf.const_mul`, `ReadsUpperHalf.sub_const`, `reflPairing`, `reflPairing_comm`, `reflPairing_self_nonneg`, `reflPairing_add_smul_self`, `reflPairing_sq_le`, `expect_sub_const_mul`, `expect_sub_const_mul_sub_const`, `expect_reflected_product`, `reflPairing_centredProduct`, `reflPairing_centredProduct_self`, `reflCumulant3`, `reflCumulant4`, `reflCumulant3_of_mean_zero`, `reflCumulant4_eq`, `reflCumulant3_sq_le`, `reflCumulant4_add_pairings_nonneg`, `reflCumulant4_ge`, `reflCumulant4_ge_of_three` | `FourthCumulantOfAReflectedPairFromItsThirdCumulantByReflectionPositivity4D` |
+| `wCov`, `wCum3`, `quotient_rule_value`, `sum_cum_combo`, `hasDerivAt_integral_boltzmann_mul`, `hasDerivAt_ymExpect4D`, `hasDerivAt_wCov`, `expect_const_mul_sum`, `expect_mul_const_mul_sum`, `wCov_const_mul_sum_right`, `wCum3_const_mul_sum_right`, `plaqSum_eq_const_mul_sum_cube`, `wCov_action_eq_cube`, `wCum3_action_eq_cube`, `hasDerivAt_ymExpect4D_cube`, `hasDerivAt_wCov_cube`, `hasDerivAt_cubeCov` | `DialIdentityOfTheMeansAndTheCovariancesOfWilsonsMeasureAndOfTheCubeField4D` |
+| `latS_subProd_eq_expect`, `latS_subProd_pair`, `latS_subProd_four`, `reflCumulant4_eq_of_seven_means`, `ursellCumulant4_eq_reflCumulant4_of_reflected_quadruple`, `ursellCumulant4_osRefl_eq_reflCumulant4`, `readsUpperHalf_smeared`, `reflCumulant3_sq_le_ursellCumulant4_osRefl`, `ursellCumulant4_osRefl_ge_of_three_point`, `continuous_faithfulRescaledCubeField`, `faithfulRescaledCubeField_cellRefl0`, `faithfulRescaledCubeField_local`, `ursellCumulant4_cubeFam_osRefl_eq_reflCumulant4`, `ursellCumulant4_cubeFam_osRefl_ge_of_three_point`, `rungSmeared`, `ReflectedThreePointFloorAt`, `fourPointClause_of_reflected_three_point_floor`, `exists_fourPointClause_of_reflected_three_point_floor` | `FourPointClauseOfTheCubeFieldFromAThreePointFloorOfAReflectedPair4D` |
+| `ActionSplit`, `wCov_mul_reflected_eq_reflCumulant3`, `wCov_split_right`, `hasDerivAt_expect_mul_of_actionSplit`, `reflCumulant3_eq_of_slope`, `reflCumulant4_ge_of_slope`, `exists_coupling_slope_eq`, `val_neg_sub_one`, `cellRefl0_time_val`, `midCells`, `disjoint_midCells_image`, `halfAction`, `planeAction`, `continuous_halfAction`, `continuous_planeAction`, `readsUpperHalf_halfAction`, `actionSplit_halfAction`, `reflCumulant4_ge_of_slope_halfAction` | `ThirdCumulantOfAReflectedPairWithAHalfOfTheActionFromTheSlopeInTheCoupling4D` |
+| `reflCumulant3_centredProduct_eq_pairing`, `reflPairing_centredProduct_self_eq_cumulant4`, `exists_third_function_iff_le_reflCumulant4`, `wCum3_reflected_third`, `wCum3_split_right`, `hasDerivAt_wCov_reflected_of_actionSplit`, `exists_coupling_reflected_slope_eq`, `wCum3_const_right`, `wCum3_affine_right`, `reflCumulant3_self_eq_wCum3_of_mean_zero`, `reflCumulant3_self_eq_of_slope`, `reflCumulant4_ge_of_reflected_slope`, `profileAction`, `continuous_profileAction`, `profileAction_reflected`, `actionSplit_profile`, `smeared_aff_eq_profileAction`, `expect_smeared_eq_zero`, `symbolProfile`, `restProfile`, `profileAction_symbolProfile`, `profileAction_symbolProfile_eq_smeared`, `rungSmeared_facts`, `reflectedThreePointFloorAt_iff_le_reflCumulant4`, `reflectedThreePointFloorAt_of_reflected_slope` | `ThreePointFloorOfAReflectedPairFromTheSlopeOfItsTwoPointFunctionInTheCoupling4D` |
+| `exists_deriv_between_of_two_values`, `exists_second_deriv_ge_of_three_values`, `wCum4`, `hasDerivAt_wCum3`, `exists_coupling_wCum3_of_two_values`, `exists_coupling_wCum4_of_three_values`, `continuous_su2Plaq`, `su2Plaq_one`, `cubeCubeCov_eq_wCov`, `cubePair_dial_law`, `exists_coupling_thirdCumulant_with_action`, `exists_coupling_thirdCumulant_with_action_le_floor`, `exists_three_cubes_with_negative_thirdCumulant`, `exists_coupling_fourthCumulant_with_two_actions`, `exists_coupling_fourthCumulant_with_two_actions_ge_floor` | `NegativeThirdCumulantOfASeparatedCubePairWithTheActionOnThePowerWindow4D` |
+| `hasDerivAt_expect_mul_exp`, `hasDerivAt_expect_exp`, `dialMean`, `dialCov`, `dialMean_zero`, `hasDerivAt_dialMean_zero`, `hasDerivAt_dialCov_zero`, `readsUpperHalf_mul_exp`, `expect_reflected_dial_nonneg`, `dialMean_reflected_nonneg`, `reflectedThreePointFloorAt_of_thirdCumulant`, `reflectedThreePointFloorAt_of_local_dial_slope` | `ThreePointFloorOfAReflectedPairFromTheLocalDialOfItsSecondField4D` |
+| `rungPairing`, `rungThird`, `eventually_rung_fits`, `eventually_floor_of_thirdCumulant_excess`, `exists_fourPointClause_of_thirdCumulant_excess`, `exists_fourPointClause_of_limits` | `FourPointClauseFromTheThirdCumulantExcessOfAReflectedPairAtTheLargeRungs4D` |
+| `sub_pow_four_le`, `add_sq_le2`, `markFourth`, `markFourth_nonneg`, `mark_fourth`, `pairMark`, `pairMark_cont`, `pairMark_cost`, `cov2`, `cov2_sq`, `inserted2`, `remainder2`, `inserted2_identity`, `inserted2_change`, `pairMark_face`, `marked_pair_change`, `rowPrice2`, `double_row`, `cycPrice2`, `double_cycle`, `tailConstant2`, `double_tail`, `dotF_apply`, `doubleForm`, `doubleForm_apply`, `contactPrice2`, `double_contact`, `third`, `wick3`, `third_split`, `corr_self_sum`, `wickError3`, `third_wick_bound` | `WickEstimateForThreeWilsonPlaquettesInAnAxialChart4D` |
+| `three_product`, `proj_bound`, `tri`, `tripleCost`, `free_triple`, `wCum3_centred`, `face_source`, `cube_third`, `face_cube_cube_third`, `cubeFace`, `tile_face`, `cubeFace_mem`, `tripleKernel`, `planeKernel`, `cube_triple`, `face_cube_cube`, `innerRadius`, `outerS`, `widthS`, `lenS`, `fluxLenS`, `fluxS`, `divS`, `cycleS`, `productPrice_nn`, `secondPrice_nn`, `fluxOverS`, `changeOverS`, `invSqS`, `divPriceS`, `row2S`, `cyc2S`, `innerS`, `innerInvS`, `smooth2S`, `tailConstant2_nn`, `contact2S`, `wick3S`, `tripleS`, `triple_scale`, `triple_sizes`, `all_triples`, `all_face_cube_cube` | `ThirdCumulantOfThreeWilsonCubesOnThePowerWindow4D` |
+| `sq3`, `sq4`, `sq5`, `sub_pow_six_le`, `amgm3`, `markSixth`, `markSixth_nonneg`, `markPrice_nn`, `mark_sixth`, `tripleMark`, `tripleMark_cont`, `tripleMark_cost`, `third_sq`, `inserted3`, `remainder3`, `inserted3_identity`, `inserted3_change`, `tripleMark_face`, `pairMarked_pair_change`, `facePrice`, `insert2_face`, `rowExpandPrice`, `insert2_row`, `rowPrice3`, `triple_row`, `cycPrice3`, `triple_cycle`, `tailConstant3`, `triple_tail`, `insert2Form`, `insert2Form_apply`, `tripleForm`, `tripleForm_apply`, `contactPrice3`, `triple_contact`, `fourth`, `cum4`, `wick4`, `cov2_eq_covariance`, `weighted_split`, `componentPrice4`, `wickError4`, `fourth_wick_bound` | `WickEstimateForFourWilsonPlaquettesInAnAxialChart4D` |
+| `four_product`, `quad`, `quadCost`, `free_quad`, `fieldMean_cube`, `centred_source`, `sum_pair_one`, `sum_pair_two`, `sum_pair_three`, `mean_two_sums`, `mean_four_sums`, `cube_fourth`, `quadKernel`, `cube_quad`, `cube_quad_lower` | `ConnectedFourPointFunctionOfFourWilsonCubesInOneAxialChart4D` |
+| `selfInvS`, `fourthS`, `wickS`, `faceS`, `rowExpandS`, `row3S`, `cyc3S`, `smooth3S`, `tailConstant3_nn`, `contact3S`, `wick4S`, `quadPrice`, `quad_scale`, `quad_sizes`, `all_quads`, `proj_gram`, `proj_symm`, `column_face`, `column_norm`, `proj_diag_lower`, `fourCycle_lower`, `oneCubeFloor`, `oneCubeFloor_pos`, `quadKernel_same`, `one_cube_fourth`, `le_two_pow`, `torus_sizes`, `quad_along`, `one_cube_fourth_along`, `one_cube_fourth_twoLoop` | `FourCubeLawOnThePowerWindowAndTheFourthCumulantOfOneCube4D` |
+| `plaq_deriv`, `sd_monomial`, `sd_mean`, `sd_force_sq`, `sd_staple_force_sq`, `sd_force_fourth`, `stapleMean`, `stapleSquare`, `stapleVariance`, `forceSquare`, `forceFourth`, `forceCumulant4`, `force_mean`, `force_sq`, `staple_force_sq`, `force_fourth_moment`, `force_fourth_cumulant`, `staple_axis`, `momentOne`, `momentTwo`, `momentOne_nn`, `momentTwo_nn`, `plaq_moment_one`, `plaq_moment_two`, `deficit_mean_le`, `deficit_sq_le`, `stapleMean_le`, `stapleVariance_nn`, `forceConstant`, `forceConstant_nn`, `force_fourth_cumulant_bounds`, `abs_force_cumulant_add_le`, `card_plaquette`, `sum_force_sq`, `mean_force_sq_coefficient` | `FourthCumulantOfTheLinkForceOfSU2AndItsCoefficientInTheInverseCoupling4D` |
+| `mn_const`, `mn_smul`, `mn_sub`, `mn_sum`, `mn_full`, `mark_fixed`, `triple_fixed`, `sum_mark`, `forceCentred`, `forceCentred_cont`, `forceCentred_mean`, `forceCum4`, `beta_mul_forceCum4`, `linkPlane`, `starFace`, `shift_back`, `starFace_mem`, `back_ne`, `starFace_lift_injective`, `star_eq_image`, `star_sum`, `star_box`, `star_quad`, `star_quad_window` | `LinkForceInTheFourPointFunctionWithThreePlaquetteEnergiesAtAFixedDistance4D` |
 | `WilsonPlanarSquareBox`, `WilsonTwoLoopTwoPointMatch`, `named_statements_of_wilson_statements_along_cold_twoLoop` | `FourthAndSixthStatementsFromWilsonsOwnCorrelators4D` |
 | `box`, `slope`, `slope_pos`, `rate`, `cutoff`, `retained`, `cost`, `cost_summable`, `diagonal_escape`, `Z`, `scaled_cost`, `weighted_summable`, `scaled_cost_zero`, `fullTwo`, `sparseTwo`, `fullFour`, `sparseFour`, `diagonal_excision`, `schedule_floor`, `testFloor`, `cube_floor_iff`, `pairTest`, `sparsePair`, `pair_match_iff`, `wilson_match_iff`, `sourceRate`, `sourceError`, `sparseMoment`, `fullMoment`, `sourceError_nonneg`, `sourceError_summable`, `moment_excision`, `midpointTest`, `midpoint_iff`, `seats`, `witness_powerset`, `escape_powerset`, `ballCap`, `weighted_escape`, `annulusIntegrand`, `annulus_integrand_bound`, `annulusWeight`, `annulus_excision` | `SparseWilsonCubeCorrelators4D` |
 | `hmatch_uvWindow_cAFCube_of_spanningCutSet_logSubgrid`, `uvWindow_goodEvent_and_coverSpanningCutSet_of_named_statements`, `ymExpect4D_totalPlaqDeficit_tail_and_cell_pinch`, `fastCoolSchedule`, `fastCoolSchedule_tendsto_S5_holds_and_refutes_S4_and_S6` | `UVScoreboardSeamFastCoolAndTwoLoopRung4D` |

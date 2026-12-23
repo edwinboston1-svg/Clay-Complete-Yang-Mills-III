@@ -1,0 +1,76 @@
+'Aperanton.ThreePointFloorOfAReflectedPairFromTheSlopeOfItsTwoPointFunctionInTheCoupling4D.reflCumulant3_centredProduct_eq_pairing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreePointFloorOfAReflectedPairFromTheSlopeOfItsTwoPointFunctionInTheCoupling4D.reflPairing_centredProduct_self_eq_cumulant4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreePointFloorOfAReflectedPairFromTheSlopeOfItsTwoPointFunctionInTheCoupling4D.exists_third_function_iff_le_reflCumulant4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreePointFloorOfAReflectedPairFromTheSlopeOfItsTwoPointFunctionInTheCoupling4D.wCum3_reflected_third' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreePointFloorOfAReflectedPairFromTheSlopeOfItsTwoPointFunctionInTheCoupling4D.wCum3_split_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreePointFloorOfAReflectedPairFromTheSlopeOfItsTwoPointFunctionInTheCoupling4D.hasDerivAt_wCov_reflected_of_actionSplit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreePointFloorOfAReflectedPairFromTheSlopeOfItsTwoPointFunctionInTheCoupling4D.exists_coupling_reflected_slope_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreePointFloorOfAReflectedPairFromTheSlopeOfItsTwoPointFunctionInTheCoupling4D.wCum3_const_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreePointFloorOfAReflectedPairFromTheSlopeOfItsTwoPointFunctionInTheCoupling4D.wCum3_affine_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreePointFloorOfAReflectedPairFromTheSlopeOfItsTwoPointFunctionInTheCoupling4D.reflCumulant3_self_eq_wCum3_of_mean_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreePointFloorOfAReflectedPairFromTheSlopeOfItsTwoPointFunctionInTheCoupling4D.reflCumulant3_self_eq_of_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreePointFloorOfAReflectedPairFromTheSlopeOfItsTwoPointFunctionInTheCoupling4D.reflCumulant4_ge_of_reflected_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreePointFloorOfAReflectedPairFromTheSlopeOfItsTwoPointFunctionInTheCoupling4D.profileAction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreePointFloorOfAReflectedPairFromTheSlopeOfItsTwoPointFunctionInTheCoupling4D.continuous_profileAction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreePointFloorOfAReflectedPairFromTheSlopeOfItsTwoPointFunctionInTheCoupling4D.profileAction_reflected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreePointFloorOfAReflectedPairFromTheSlopeOfItsTwoPointFunctionInTheCoupling4D.actionSplit_profile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreePointFloorOfAReflectedPairFromTheSlopeOfItsTwoPointFunctionInTheCoupling4D.smeared_aff_eq_profileAction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreePointFloorOfAReflectedPairFromTheSlopeOfItsTwoPointFunctionInTheCoupling4D.expect_smeared_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreePointFloorOfAReflectedPairFromTheSlopeOfItsTwoPointFunctionInTheCoupling4D.symbolProfile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreePointFloorOfAReflectedPairFromTheSlopeOfItsTwoPointFunctionInTheCoupling4D.restProfile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreePointFloorOfAReflectedPairFromTheSlopeOfItsTwoPointFunctionInTheCoupling4D.profileAction_symbolProfile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreePointFloorOfAReflectedPairFromTheSlopeOfItsTwoPointFunctionInTheCoupling4D.profileAction_symbolProfile_eq_smeared' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreePointFloorOfAReflectedPairFromTheSlopeOfItsTwoPointFunctionInTheCoupling4D.rungSmeared_facts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreePointFloorOfAReflectedPairFromTheSlopeOfItsTwoPointFunctionInTheCoupling4D.reflectedThreePointFloorAt_iff_le_reflCumulant4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreePointFloorOfAReflectedPairFromTheSlopeOfItsTwoPointFunctionInTheCoupling4D.reflectedThreePointFloorAt_of_reflected_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

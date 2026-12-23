@@ -1,0 +1,52 @@
+'Aperanton.FreeTupleOfEntropyGroupsOccursIffEachRankIsAtMostTheSumOfTheOthers.entropyGroup_eq_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeTupleOfEntropyGroupsOccursIffEachRankIsAtMostTheSumOfTheOthers.card_entropyGroup_of_onto_of_loc_eq_bot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeTupleOfEntropyGroupsOccursIffEachRankIsAtMostTheSumOfTheOthers.nonempty_addEquiv_entropyGroup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeTupleOfEntropyGroupsOccursIffEachRankIsAtMostTheSumOfTheOthers.restr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeTupleOfEntropyGroupsOccursIffEachRankIsAtMostTheSumOfTheOthers.restr_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeTupleOfEntropyGroupsOccursIffEachRankIsAtMostTheSumOfTheOthers.restrGroup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeTupleOfEntropyGroupsOccursIffEachRankIsAtMostTheSumOfTheOthers.exists_mem_restrGroup_apply_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeTupleOfEntropyGroupsOccursIffEachRankIsAtMostTheSumOfTheOthers.loc_restrGroup_eq_bot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeTupleOfEntropyGroupsOccursIffEachRankIsAtMostTheSumOfTheOthers.card_entropyGroup_restrGroup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeTupleOfEntropyGroupsOccursIffEachRankIsAtMostTheSumOfTheOthers.nonempty_addEquiv_entropyGroup_restrGroup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeTupleOfEntropyGroupsOccursIffEachRankIsAtMostTheSumOfTheOthers.exists_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeTupleOfEntropyGroupsOccursIffEachRankIsAtMostTheSumOfTheOthers.exists_sets_of_polygon' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeTupleOfEntropyGroupsOccursIffEachRankIsAtMostTheSumOfTheOthers.exists_subgroup_entropyGroup_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeTupleOfEntropyGroupsOccursIffEachRankIsAtMostTheSumOfTheOthers.le_sum_of_card_entropyGroup_eq_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeTupleOfEntropyGroupsOccursIffEachRankIsAtMostTheSumOfTheOthers.free_tuple_occurs_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeTupleOfEntropyGroupsOccursIffEachRankIsAtMostTheSumOfTheOthers.ghz_orders' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeTupleOfEntropyGroupsOccursIffEachRankIsAtMostTheSumOfTheOthers.no_subgroup_of_orders_four_two_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

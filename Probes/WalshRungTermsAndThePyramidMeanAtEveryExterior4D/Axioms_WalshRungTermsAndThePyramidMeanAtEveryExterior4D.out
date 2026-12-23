@@ -1,0 +1,39 @@
+'Aperanton.WalshRungTermsAndThePyramidMeanAtEveryExterior4D.abs_sub_le_sum_range_of_abs_step_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalshRungTermsAndThePyramidMeanAtEveryExterior4D.pyrCondExpect_congr_off_pyrLinkPred' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalshRungTermsAndThePyramidMeanAtEveryExterior4D.exists_pyrCondExpect_levels_iff_uniform_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalshRungTermsAndThePyramidMeanAtEveryExterior4D.walshRungTermsAlongReadSchedules_of_uniform_pyrCondExpect_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalshRungTermsAndThePyramidMeanAtEveryExterior4D.walshRungTermsAlongReadSchedules_of_uniform_pyrCondExpect_inv16_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalshRungTermsAndThePyramidMeanAtEveryExterior4D.trajCondExpect_const_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalshRungTermsAndThePyramidMeanAtEveryExterior4D.trajCondExpect_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalshRungTermsAndThePyramidMeanAtEveryExterior4D.abs_trajCondExpect_le_of_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalshRungTermsAndThePyramidMeanAtEveryExterior4D.trajCondExpect_le_of_exp_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalshRungTermsAndThePyramidMeanAtEveryExterior4D.abs_trajCondExpect_le_of_signed_exp_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalshRungTermsAndThePyramidMeanAtEveryExterior4D.abs_trajCondExpect_sum_le_of_nested_signed_exp_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalshRungTermsAndThePyramidMeanAtEveryExterior4D.walshRungTermsUVWindow_condMean_bound_at_every_exterior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'probe_chain_three_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'probe_su2_mean_zero_of_signed_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

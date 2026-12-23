@@ -1,0 +1,11 @@
+import Aperanton.StapledLinkActionMidpointWithEveryOrderKept4D
+
+open Aperanton.StapledLinkActionMidpointWithEveryOrderKept4D
+
+#print axioms intraBlockLinkSq_nonneg
+#print axioms frobNorm_intraLink_sq_le
+#print axioms frobNorm_intraLink_le_sqrt
+#print axioms frobNorm_add_sq_ge
+#print axioms frobNorm_conj_pair
+#print axioms normMidTuple_K_le
+#print axioms stapledLinkAct_active_midpoint_allOrders

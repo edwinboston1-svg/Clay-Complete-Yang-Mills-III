@@ -1,0 +1,19 @@
+'Aperanton.FourPointClauseFromTheThirdCumulantExcessOfAReflectedPairAtTheLargeRungs4D.rungPairing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseFromTheThirdCumulantExcessOfAReflectedPairAtTheLargeRungs4D.rungThird' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseFromTheThirdCumulantExcessOfAReflectedPairAtTheLargeRungs4D.eventually_rung_fits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseFromTheThirdCumulantExcessOfAReflectedPairAtTheLargeRungs4D.eventually_floor_of_thirdCumulant_excess' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseFromTheThirdCumulantExcessOfAReflectedPairAtTheLargeRungs4D.exists_fourPointClause_of_thirdCumulant_excess' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseFromTheThirdCumulantExcessOfAReflectedPairAtTheLargeRungs4D.exists_fourPointClause_of_limits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

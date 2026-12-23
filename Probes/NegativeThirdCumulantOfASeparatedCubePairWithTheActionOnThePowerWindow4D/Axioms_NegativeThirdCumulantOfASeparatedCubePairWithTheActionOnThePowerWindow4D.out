@@ -1,0 +1,46 @@
+'Aperanton.NegativeThirdCumulantOfASeparatedCubePairWithTheActionOnThePowerWindow4D.exists_deriv_between_of_two_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NegativeThirdCumulantOfASeparatedCubePairWithTheActionOnThePowerWindow4D.exists_second_deriv_ge_of_three_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NegativeThirdCumulantOfASeparatedCubePairWithTheActionOnThePowerWindow4D.wCum4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NegativeThirdCumulantOfASeparatedCubePairWithTheActionOnThePowerWindow4D.hasDerivAt_wCum3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NegativeThirdCumulantOfASeparatedCubePairWithTheActionOnThePowerWindow4D.exists_coupling_wCum3_of_two_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NegativeThirdCumulantOfASeparatedCubePairWithTheActionOnThePowerWindow4D.exists_coupling_wCum4_of_three_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NegativeThirdCumulantOfASeparatedCubePairWithTheActionOnThePowerWindow4D.continuous_su2Plaq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NegativeThirdCumulantOfASeparatedCubePairWithTheActionOnThePowerWindow4D.su2Plaq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NegativeThirdCumulantOfASeparatedCubePairWithTheActionOnThePowerWindow4D.cubeCubeCov_eq_wCov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NegativeThirdCumulantOfASeparatedCubePairWithTheActionOnThePowerWindow4D.cubePair_dial_law' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NegativeThirdCumulantOfASeparatedCubePairWithTheActionOnThePowerWindow4D.exists_coupling_thirdCumulant_with_action' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NegativeThirdCumulantOfASeparatedCubePairWithTheActionOnThePowerWindow4D.exists_coupling_thirdCumulant_with_action_le_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NegativeThirdCumulantOfASeparatedCubePairWithTheActionOnThePowerWindow4D.exists_three_cubes_with_negative_thirdCumulant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NegativeThirdCumulantOfASeparatedCubePairWithTheActionOnThePowerWindow4D.exists_coupling_fourthCumulant_with_two_actions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NegativeThirdCumulantOfASeparatedCubePairWithTheActionOnThePowerWindow4D.exists_coupling_fourthCumulant_with_two_actions_ge_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

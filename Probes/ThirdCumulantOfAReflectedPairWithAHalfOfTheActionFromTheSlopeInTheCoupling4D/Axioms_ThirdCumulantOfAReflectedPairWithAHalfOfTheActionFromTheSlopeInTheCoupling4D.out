@@ -1,0 +1,53 @@
+'Aperanton.ThirdCumulantOfAReflectedPairWithAHalfOfTheActionFromTheSlopeInTheCoupling4D.ActionSplit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThirdCumulantOfAReflectedPairWithAHalfOfTheActionFromTheSlopeInTheCoupling4D.wCov_mul_reflected_eq_reflCumulant3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThirdCumulantOfAReflectedPairWithAHalfOfTheActionFromTheSlopeInTheCoupling4D.wCov_split_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThirdCumulantOfAReflectedPairWithAHalfOfTheActionFromTheSlopeInTheCoupling4D.hasDerivAt_expect_mul_of_actionSplit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThirdCumulantOfAReflectedPairWithAHalfOfTheActionFromTheSlopeInTheCoupling4D.reflCumulant3_eq_of_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThirdCumulantOfAReflectedPairWithAHalfOfTheActionFromTheSlopeInTheCoupling4D.reflCumulant4_ge_of_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThirdCumulantOfAReflectedPairWithAHalfOfTheActionFromTheSlopeInTheCoupling4D.exists_coupling_slope_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThirdCumulantOfAReflectedPairWithAHalfOfTheActionFromTheSlopeInTheCoupling4D.val_neg_sub_one' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ThirdCumulantOfAReflectedPairWithAHalfOfTheActionFromTheSlopeInTheCoupling4D.cellRefl0_time_val' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ThirdCumulantOfAReflectedPairWithAHalfOfTheActionFromTheSlopeInTheCoupling4D.midCells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThirdCumulantOfAReflectedPairWithAHalfOfTheActionFromTheSlopeInTheCoupling4D.disjoint_midCells_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThirdCumulantOfAReflectedPairWithAHalfOfTheActionFromTheSlopeInTheCoupling4D.halfAction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThirdCumulantOfAReflectedPairWithAHalfOfTheActionFromTheSlopeInTheCoupling4D.planeAction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThirdCumulantOfAReflectedPairWithAHalfOfTheActionFromTheSlopeInTheCoupling4D.continuous_halfAction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThirdCumulantOfAReflectedPairWithAHalfOfTheActionFromTheSlopeInTheCoupling4D.continuous_planeAction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThirdCumulantOfAReflectedPairWithAHalfOfTheActionFromTheSlopeInTheCoupling4D.readsUpperHalf_halfAction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThirdCumulantOfAReflectedPairWithAHalfOfTheActionFromTheSlopeInTheCoupling4D.actionSplit_halfAction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThirdCumulantOfAReflectedPairWithAHalfOfTheActionFromTheSlopeInTheCoupling4D.reflCumulant4_ge_of_slope_halfAction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

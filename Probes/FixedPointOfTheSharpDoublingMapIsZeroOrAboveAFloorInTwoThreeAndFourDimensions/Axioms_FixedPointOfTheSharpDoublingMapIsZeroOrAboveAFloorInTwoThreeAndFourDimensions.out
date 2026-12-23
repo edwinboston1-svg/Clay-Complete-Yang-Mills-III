@@ -1,0 +1,73 @@
+'Aperanton.FixedPointOfTheSharpDoublingMapIsZeroOrAboveAFloorInTwoThreeAndFourDimensions.B_sharp_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FixedPointOfTheSharpDoublingMapIsZeroOrAboveAFloorInTwoThreeAndFourDimensions.B_sharp_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FixedPointOfTheSharpDoublingMapIsZeroOrAboveAFloorInTwoThreeAndFourDimensions.B_sharp_le_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FixedPointOfTheSharpDoublingMapIsZeroOrAboveAFloorInTwoThreeAndFourDimensions.exists_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FixedPointOfTheSharpDoublingMapIsZeroOrAboveAFloorInTwoThreeAndFourDimensions.cap_of_rat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FixedPointOfTheSharpDoublingMapIsZeroOrAboveAFloorInTwoThreeAndFourDimensions.lt_log_two_of_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FixedPointOfTheSharpDoublingMapIsZeroOrAboveAFloorInTwoThreeAndFourDimensions.exp_sub_one_le_quartic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FixedPointOfTheSharpDoublingMapIsZeroOrAboveAFloorInTwoThreeAndFourDimensions.two_log_one_add_le_pade' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FixedPointOfTheSharpDoublingMapIsZeroOrAboveAFloorInTwoThreeAndFourDimensions.B_sharp_le_wide' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FixedPointOfTheSharpDoublingMapIsZeroOrAboveAFloorInTwoThreeAndFourDimensions.chain_2d' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FixedPointOfTheSharpDoublingMapIsZeroOrAboveAFloorInTwoThreeAndFourDimensions.chain_3d' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FixedPointOfTheSharpDoublingMapIsZeroOrAboveAFloorInTwoThreeAndFourDimensions.chain_4d' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FixedPointOfTheSharpDoublingMapIsZeroOrAboveAFloorInTwoThreeAndFourDimensions.chain_2d_at_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FixedPointOfTheSharpDoublingMapIsZeroOrAboveAFloorInTwoThreeAndFourDimensions.F_2d_sharp_lt_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FixedPointOfTheSharpDoublingMapIsZeroOrAboveAFloorInTwoThreeAndFourDimensions.chain_3d_at_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FixedPointOfTheSharpDoublingMapIsZeroOrAboveAFloorInTwoThreeAndFourDimensions.F_3d_sharp_lt_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FixedPointOfTheSharpDoublingMapIsZeroOrAboveAFloorInTwoThreeAndFourDimensions.chain_4d_at_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FixedPointOfTheSharpDoublingMapIsZeroOrAboveAFloorInTwoThreeAndFourDimensions.F_4d_sharp_lt_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FixedPointOfTheSharpDoublingMapIsZeroOrAboveAFloorInTwoThreeAndFourDimensions.F_4d_sharp_le_cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FixedPointOfTheSharpDoublingMapIsZeroOrAboveAFloorInTwoThreeAndFourDimensions.q0_4d_le_of_le_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FixedPointOfTheSharpDoublingMapIsZeroOrAboveAFloorInTwoThreeAndFourDimensions.fixed_point_floor_2d' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FixedPointOfTheSharpDoublingMapIsZeroOrAboveAFloorInTwoThreeAndFourDimensions.fixed_point_floor_3d' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FixedPointOfTheSharpDoublingMapIsZeroOrAboveAFloorInTwoThreeAndFourDimensions.fixed_point_floor_4d' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FixedPointOfTheSharpDoublingMapIsZeroOrAboveAFloorInTwoThreeAndFourDimensions.scale_invariant_reading_floor_4d' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

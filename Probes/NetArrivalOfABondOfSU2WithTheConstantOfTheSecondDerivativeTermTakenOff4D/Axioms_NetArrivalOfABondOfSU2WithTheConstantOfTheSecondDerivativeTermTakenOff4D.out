@@ -1,0 +1,34 @@
+'Aperanton.NetArrivalWithTheConstantTakenOff4D.sum_netArrX_open_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NetArrivalWithTheConstantTakenOff4D.sum_netArrX_closed_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NetArrivalWithTheConstantTakenOff4D.TP_update_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NetArrivalWithTheConstantTakenOff4D.netArrX_update_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NetArrivalWithTheConstantTakenOff4D.PP_update_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NetArrivalWithTheConstantTakenOff4D.netArrX_one_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NetArrivalWithTheConstantTakenOff4D.netArrX_congr_s' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NetArrivalWithTheConstantTakenOff4D.netArrX_le_open_low' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NetArrivalWithTheConstantTakenOff4D.netArrX_le_closed_low' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NetArrivalWithTheConstantTakenOff4D.linkArrX_le_open_low' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NetArrivalWithTheConstantTakenOff4D.linkArrX_le_closed_low' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

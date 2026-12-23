@@ -1,0 +1,35 @@
+import Aperanton.OneBondOfSU2WithFurtherBondsSummedOverTheSetsOfLinksAgainstTheWeightOfTheSlice4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.BondWithFurtherBondsOverTheSets4D.xt
+#print axioms Aperanton.BondWithFurtherBondsOverTheSets4D.xsrc
+#print axioms Aperanton.BondWithFurtherBondsOverTheSets4D.xdst
+#print axioms Aperanton.BondWithFurtherBondsOverTheSets4D.xW
+#print axioms Aperanton.BondWithFurtherBondsOverTheSets4D.xoth
+#print axioms Aperanton.BondWithFurtherBondsOverTheSets4D.xwalk
+#print axioms Aperanton.BondWithFurtherBondsOverTheSets4D.xlinks
+#print axioms Aperanton.BondWithFurtherBondsOverTheSets4D.prodF_disjSum
+#print axioms Aperanton.BondWithFurtherBondsOverTheSets4D.disjSum_erase_inl
+#print axioms Aperanton.BondWithFurtherBondsOverTheSets4D.disjSum_erase_inr
+#print axioms Aperanton.BondWithFurtherBondsOverTheSets4D.sum_atF_disjSum
+#print axioms Aperanton.BondWithFurtherBondsOverTheSets4D.xt_nonneg
+#print axioms Aperanton.BondWithFurtherBondsOverTheSets4D.x_ne
+#print axioms Aperanton.BondWithFurtherBondsOverTheSets4D.holF_inr
+#print axioms Aperanton.BondWithFurtherBondsOverTheSets4D.walkVal_update_notMem
+#print axioms Aperanton.BondWithFurtherBondsOverTheSets4D.TX
+#print axioms Aperanton.BondWithFurtherBondsOverTheSets4D.PX
+#print axioms Aperanton.BondWithFurtherBondsOverTheSets4D.TX_eq
+#print axioms Aperanton.BondWithFurtherBondsOverTheSets4D.PX_eq
+#print axioms Aperanton.BondWithFurtherBondsOverTheSets4D.PX_empty
+#print axioms Aperanton.BondWithFurtherBondsOverTheSets4D.TX_nonneg
+#print axioms Aperanton.BondWithFurtherBondsOverTheSets4D.PX_nonneg
+#print axioms Aperanton.BondWithFurtherBondsOverTheSets4D.PX_eq_TX
+#print axioms Aperanton.BondWithFurtherBondsOverTheSets4D.TX_le
+#print axioms Aperanton.BondWithFurtherBondsOverTheSets4D.continuous_TX
+#print axioms Aperanton.BondWithFurtherBondsOverTheSets4D.continuous_PX
+#print axioms Aperanton.BondWithFurtherBondsOverTheSets4D.PX_update_field
+#print axioms Aperanton.BondWithFurtherBondsOverTheSets4D.LX
+#print axioms Aperanton.BondWithFurtherBondsOverTheSets4D.LX_eq
+#print axioms Aperanton.BondWithFurtherBondsOverTheSets4D.LX_nonneg
+#print axioms Aperanton.BondWithFurtherBondsOverTheSets4D.sum_TX_le

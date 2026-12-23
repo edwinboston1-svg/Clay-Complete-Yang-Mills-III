@@ -1,0 +1,88 @@
+'Aperanton.EntropyOfAFrameSummedOverThePlacesIsTheLogarithmOfItsHeight.spectral_transpose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EntropyOfAFrameSummedOverThePlacesIsTheLogarithmOfItsHeight.det_le_one_of_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EntropyOfAFrameSummedOverThePlacesIsTheLogarithmOfItsHeight.exists_congruence_to_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EntropyOfAFrameSummedOverThePlacesIsTheLogarithmOfItsHeight.proj_idem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EntropyOfAFrameSummedOverThePlacesIsTheLogarithmOfItsHeight.contraction_posSemidef' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EntropyOfAFrameSummedOverThePlacesIsTheLogarithmOfItsHeight.abs_det_transpose_mul_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EntropyOfAFrameSummedOverThePlacesIsTheLogarithmOfItsHeight.J_transpose_mul_J' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EntropyOfAFrameSummedOverThePlacesIsTheLogarithmOfItsHeight.gram' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EntropyOfAFrameSummedOverThePlacesIsTheLogarithmOfItsHeight.sympGram' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EntropyOfAFrameSummedOverThePlacesIsTheLogarithmOfItsHeight.abs_det_sympGram_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EntropyOfAFrameSummedOverThePlacesIsTheLogarithmOfItsHeight.realTerm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EntropyOfAFrameSummedOverThePlacesIsTheLogarithmOfItsHeight.placeTerm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EntropyOfAFrameSummedOverThePlacesIsTheLogarithmOfItsHeight.realTerm_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EntropyOfAFrameSummedOverThePlacesIsTheLogarithmOfItsHeight.placeTerm_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EntropyOfAFrameSummedOverThePlacesIsTheLogarithmOfItsHeight.half_log_abs_eq_sum_placeTerm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EntropyOfAFrameSummedOverThePlacesIsTheLogarithmOfItsHeight.sum_places' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EntropyOfAFrameSummedOverThePlacesIsTheLogarithmOfItsHeight.det_gram_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EntropyOfAFrameSummedOverThePlacesIsTheLogarithmOfItsHeight.det_sympGram_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EntropyOfAFrameSummedOverThePlacesIsTheLogarithmOfItsHeight.realTerm_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EntropyOfAFrameSummedOverThePlacesIsTheLogarithmOfItsHeight.realTerm_eq_zero_of_complex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EntropyOfAFrameSummedOverThePlacesIsTheLogarithmOfItsHeight.J_map_intCast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EntropyOfAFrameSummedOverThePlacesIsTheLogarithmOfItsHeight.ofInt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EntropyOfAFrameSummedOverThePlacesIsTheLogarithmOfItsHeight.det_sympGram_ofInt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EntropyOfAFrameSummedOverThePlacesIsTheLogarithmOfItsHeight.sum_places_int' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EntropyOfAFrameSummedOverThePlacesIsTheLogarithmOfItsHeight.exFrame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EntropyOfAFrameSummedOverThePlacesIsTheLogarithmOfItsHeight.det_gram_exFrame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EntropyOfAFrameSummedOverThePlacesIsTheLogarithmOfItsHeight.det_sympGram_exFrame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EntropyOfAFrameSummedOverThePlacesIsTheLogarithmOfItsHeight.one_sub_exp_neg_two_realTerm_exFrame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EntropyOfAFrameSummedOverThePlacesIsTheLogarithmOfItsHeight.sq_rate_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

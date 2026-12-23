@@ -1,0 +1,22 @@
+'Aperanton.StapledLinkActionMidpointWithEveryOrderKept4D.intraBlockLinkSq_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledLinkActionMidpointWithEveryOrderKept4D.frobNorm_intraLink_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledLinkActionMidpointWithEveryOrderKept4D.frobNorm_intraLink_le_sqrt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledLinkActionMidpointWithEveryOrderKept4D.frobNorm_add_sq_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledLinkActionMidpointWithEveryOrderKept4D.frobNorm_conj_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledLinkActionMidpointWithEveryOrderKept4D.normMidTuple_K_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledLinkActionMidpointWithEveryOrderKept4D.stapledLinkAct_active_midpoint_allOrders' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

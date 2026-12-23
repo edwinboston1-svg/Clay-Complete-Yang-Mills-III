@@ -1,0 +1,71 @@
+'Aperanton.LinkForceInTheFourPointFunctionWithThreePlaquetteEnergiesAtAFixedDistance4D.mn_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinkForceInTheFourPointFunctionWithThreePlaquetteEnergiesAtAFixedDistance4D.mn_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinkForceInTheFourPointFunctionWithThreePlaquetteEnergiesAtAFixedDistance4D.mn_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinkForceInTheFourPointFunctionWithThreePlaquetteEnergiesAtAFixedDistance4D.mn_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinkForceInTheFourPointFunctionWithThreePlaquetteEnergiesAtAFixedDistance4D.mn_full' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinkForceInTheFourPointFunctionWithThreePlaquetteEnergiesAtAFixedDistance4D.mark_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinkForceInTheFourPointFunctionWithThreePlaquetteEnergiesAtAFixedDistance4D.triple_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinkForceInTheFourPointFunctionWithThreePlaquetteEnergiesAtAFixedDistance4D.sum_mark' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinkForceInTheFourPointFunctionWithThreePlaquetteEnergiesAtAFixedDistance4D.forceCentred' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinkForceInTheFourPointFunctionWithThreePlaquetteEnergiesAtAFixedDistance4D.forceCentred_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinkForceInTheFourPointFunctionWithThreePlaquetteEnergiesAtAFixedDistance4D.forceCentred_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinkForceInTheFourPointFunctionWithThreePlaquetteEnergiesAtAFixedDistance4D.forceCum4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinkForceInTheFourPointFunctionWithThreePlaquetteEnergiesAtAFixedDistance4D.beta_mul_forceCum4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinkForceInTheFourPointFunctionWithThreePlaquetteEnergiesAtAFixedDistance4D.linkPlane' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinkForceInTheFourPointFunctionWithThreePlaquetteEnergiesAtAFixedDistance4D.starFace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinkForceInTheFourPointFunctionWithThreePlaquetteEnergiesAtAFixedDistance4D.shift_back' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.LinkForceInTheFourPointFunctionWithThreePlaquetteEnergiesAtAFixedDistance4D.starFace_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinkForceInTheFourPointFunctionWithThreePlaquetteEnergiesAtAFixedDistance4D.back_ne' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.LinkForceInTheFourPointFunctionWithThreePlaquetteEnergiesAtAFixedDistance4D.starFace_lift_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinkForceInTheFourPointFunctionWithThreePlaquetteEnergiesAtAFixedDistance4D.star_eq_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinkForceInTheFourPointFunctionWithThreePlaquetteEnergiesAtAFixedDistance4D.star_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinkForceInTheFourPointFunctionWithThreePlaquetteEnergiesAtAFixedDistance4D.star_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinkForceInTheFourPointFunctionWithThreePlaquetteEnergiesAtAFixedDistance4D.star_quad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LinkForceInTheFourPointFunctionWithThreePlaquetteEnergiesAtAFixedDistance4D.star_quad_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

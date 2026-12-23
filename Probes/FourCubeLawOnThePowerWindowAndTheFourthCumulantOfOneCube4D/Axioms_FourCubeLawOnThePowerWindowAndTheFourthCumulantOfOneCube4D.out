@@ -1,0 +1,89 @@
+'Aperanton.FourCubeLawOnThePowerWindowAndTheFourthCumulantOfOneCube4D.selfInvS' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourCubeLawOnThePowerWindowAndTheFourthCumulantOfOneCube4D.fourthS' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourCubeLawOnThePowerWindowAndTheFourthCumulantOfOneCube4D.wickS' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourCubeLawOnThePowerWindowAndTheFourthCumulantOfOneCube4D.faceS' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourCubeLawOnThePowerWindowAndTheFourthCumulantOfOneCube4D.rowExpandS' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourCubeLawOnThePowerWindowAndTheFourthCumulantOfOneCube4D.row3S' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourCubeLawOnThePowerWindowAndTheFourthCumulantOfOneCube4D.cyc3S' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourCubeLawOnThePowerWindowAndTheFourthCumulantOfOneCube4D.smooth3S' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourCubeLawOnThePowerWindowAndTheFourthCumulantOfOneCube4D.tailConstant3_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourCubeLawOnThePowerWindowAndTheFourthCumulantOfOneCube4D.contact3S' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourCubeLawOnThePowerWindowAndTheFourthCumulantOfOneCube4D.wick4S' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourCubeLawOnThePowerWindowAndTheFourthCumulantOfOneCube4D.quadPrice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourCubeLawOnThePowerWindowAndTheFourthCumulantOfOneCube4D.quad_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourCubeLawOnThePowerWindowAndTheFourthCumulantOfOneCube4D.quad_sizes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourCubeLawOnThePowerWindowAndTheFourthCumulantOfOneCube4D.all_quads' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourCubeLawOnThePowerWindowAndTheFourthCumulantOfOneCube4D.proj_gram' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourCubeLawOnThePowerWindowAndTheFourthCumulantOfOneCube4D.proj_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourCubeLawOnThePowerWindowAndTheFourthCumulantOfOneCube4D.column_face' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourCubeLawOnThePowerWindowAndTheFourthCumulantOfOneCube4D.column_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourCubeLawOnThePowerWindowAndTheFourthCumulantOfOneCube4D.proj_diag_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourCubeLawOnThePowerWindowAndTheFourthCumulantOfOneCube4D.fourCycle_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourCubeLawOnThePowerWindowAndTheFourthCumulantOfOneCube4D.oneCubeFloor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourCubeLawOnThePowerWindowAndTheFourthCumulantOfOneCube4D.oneCubeFloor_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourCubeLawOnThePowerWindowAndTheFourthCumulantOfOneCube4D.quadKernel_same' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourCubeLawOnThePowerWindowAndTheFourthCumulantOfOneCube4D.one_cube_fourth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourCubeLawOnThePowerWindowAndTheFourthCumulantOfOneCube4D.le_two_pow' depends on axioms: [propext]
+'Aperanton.FourCubeLawOnThePowerWindowAndTheFourthCumulantOfOneCube4D.torus_sizes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourCubeLawOnThePowerWindowAndTheFourthCumulantOfOneCube4D.quad_along' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourCubeLawOnThePowerWindowAndTheFourthCumulantOfOneCube4D.one_cube_fourth_along' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourCubeLawOnThePowerWindowAndTheFourthCumulantOfOneCube4D.one_cube_fourth_twoLoop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

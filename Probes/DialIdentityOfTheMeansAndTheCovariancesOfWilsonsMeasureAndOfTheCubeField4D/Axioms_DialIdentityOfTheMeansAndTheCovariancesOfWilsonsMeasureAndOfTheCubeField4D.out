@@ -1,0 +1,52 @@
+'Aperanton.DialIdentityOfTheMeansAndTheCovariancesOfWilsonsMeasureAndOfTheCubeField4D.wCov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DialIdentityOfTheMeansAndTheCovariancesOfWilsonsMeasureAndOfTheCubeField4D.wCum3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DialIdentityOfTheMeansAndTheCovariancesOfWilsonsMeasureAndOfTheCubeField4D.quotient_rule_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DialIdentityOfTheMeansAndTheCovariancesOfWilsonsMeasureAndOfTheCubeField4D.sum_cum_combo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DialIdentityOfTheMeansAndTheCovariancesOfWilsonsMeasureAndOfTheCubeField4D.hasDerivAt_integral_boltzmann_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DialIdentityOfTheMeansAndTheCovariancesOfWilsonsMeasureAndOfTheCubeField4D.hasDerivAt_ymExpect4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DialIdentityOfTheMeansAndTheCovariancesOfWilsonsMeasureAndOfTheCubeField4D.hasDerivAt_wCov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DialIdentityOfTheMeansAndTheCovariancesOfWilsonsMeasureAndOfTheCubeField4D.expect_const_mul_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DialIdentityOfTheMeansAndTheCovariancesOfWilsonsMeasureAndOfTheCubeField4D.expect_mul_const_mul_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DialIdentityOfTheMeansAndTheCovariancesOfWilsonsMeasureAndOfTheCubeField4D.wCov_const_mul_sum_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DialIdentityOfTheMeansAndTheCovariancesOfWilsonsMeasureAndOfTheCubeField4D.wCum3_const_mul_sum_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DialIdentityOfTheMeansAndTheCovariancesOfWilsonsMeasureAndOfTheCubeField4D.plaqSum_eq_const_mul_sum_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DialIdentityOfTheMeansAndTheCovariancesOfWilsonsMeasureAndOfTheCubeField4D.wCov_action_eq_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DialIdentityOfTheMeansAndTheCovariancesOfWilsonsMeasureAndOfTheCubeField4D.wCum3_action_eq_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DialIdentityOfTheMeansAndTheCovariancesOfWilsonsMeasureAndOfTheCubeField4D.hasDerivAt_ymExpect4D_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DialIdentityOfTheMeansAndTheCovariancesOfWilsonsMeasureAndOfTheCubeField4D.hasDerivAt_wCov_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DialIdentityOfTheMeansAndTheCovariancesOfWilsonsMeasureAndOfTheCubeField4D.hasDerivAt_cubeCov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

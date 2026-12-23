@@ -1,0 +1,127 @@
+'Aperanton.ConverseOfTheEmbeddingLawOfEntropyGroupsOnTowersOfCyclicGroups.total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConverseOfTheEmbeddingLawOfEntropyGroupsOnTowersOfCyclicGroups.others' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConverseOfTheEmbeddingLawOfEntropyGroupsOnTowersOfCyclicGroups.total_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConverseOfTheEmbeddingLawOfEntropyGroupsOnTowersOfCyclicGroups.others_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConverseOfTheEmbeddingLawOfEntropyGroupsOnTowersOfCyclicGroups.total_single' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConverseOfTheEmbeddingLawOfEntropyGroupsOnTowersOfCyclicGroups.others_single' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConverseOfTheEmbeddingLawOfEntropyGroupsOnTowersOfCyclicGroups.total_eq_add_others' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConverseOfTheEmbeddingLawOfEntropyGroupsOnTowersOfCyclicGroups.sumKer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConverseOfTheEmbeddingLawOfEntropyGroupsOnTowersOfCyclicGroups.loc_sumKer_eq_bot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConverseOfTheEmbeddingLawOfEntropyGroupsOnTowersOfCyclicGroups.exists_mem_sumKer_apply_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConverseOfTheEmbeddingLawOfEntropyGroupsOnTowersOfCyclicGroups.nonempty_addEquiv_entropyGroup_sumKer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConverseOfTheEmbeddingLawOfEntropyGroupsOnTowersOfCyclicGroups.mulEmb' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConverseOfTheEmbeddingLawOfEntropyGroupsOnTowersOfCyclicGroups.mulEmb_natCast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConverseOfTheEmbeddingLawOfEntropyGroupsOnTowersOfCyclicGroups.mulEmb_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConverseOfTheEmbeddingLawOfEntropyGroupsOnTowersOfCyclicGroups.tiltHom' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ConverseOfTheEmbeddingLawOfEntropyGroupsOnTowersOfCyclicGroups.tiltHom_one' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ConverseOfTheEmbeddingLawOfEntropyGroupsOnTowersOfCyclicGroups.mulEmb_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConverseOfTheEmbeddingLawOfEntropyGroupsOnTowersOfCyclicGroups.mulEmb_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConverseOfTheEmbeddingLawOfEntropyGroupsOnTowersOfCyclicGroups.ht' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConverseOfTheEmbeddingLawOfEntropyGroupsOnTowersOfCyclicGroups.le_ht' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConverseOfTheEmbeddingLawOfEntropyGroupsOnTowersOfCyclicGroups.NeedyFor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConverseOfTheEmbeddingLawOfEntropyGroupsOnTowersOfCyclicGroups.needyFor_eq_ht' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConverseOfTheEmbeddingLawOfEntropyGroupsOnTowersOfCyclicGroups.needyFor_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConverseOfTheEmbeddingLawOfEntropyGroupsOnTowersOfCyclicGroups.emb' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConverseOfTheEmbeddingLawOfEntropyGroupsOnTowersOfCyclicGroups.emb_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConverseOfTheEmbeddingLawOfEntropyGroupsOnTowersOfCyclicGroups.emb_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConverseOfTheEmbeddingLawOfEntropyGroupsOnTowersOfCyclicGroups.single_one_mem_of_coord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConverseOfTheEmbeddingLawOfEntropyGroupsOnTowersOfCyclicGroups.single_mem_of_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConverseOfTheEmbeddingLawOfEntropyGroupsOnTowersOfCyclicGroups.tilt_single_one' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ConverseOfTheEmbeddingLawOfEntropyGroupsOnTowersOfCyclicGroups.emb_single_same' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConverseOfTheEmbeddingLawOfEntropyGroupsOnTowersOfCyclicGroups.emb_single_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConverseOfTheEmbeddingLawOfEntropyGroupsOnTowersOfCyclicGroups.emb_single_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConverseOfTheEmbeddingLawOfEntropyGroupsOnTowersOfCyclicGroups.single_one_mem_range_others' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConverseOfTheEmbeddingLawOfEntropyGroupsOnTowersOfCyclicGroups.exists_others_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConverseOfTheEmbeddingLawOfEntropyGroupsOnTowersOfCyclicGroups.exists_anchor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConverseOfTheEmbeddingLawOfEntropyGroupsOnTowersOfCyclicGroups.exists_donor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConverseOfTheEmbeddingLawOfEntropyGroupsOnTowersOfCyclicGroups.exists_scheme' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConverseOfTheEmbeddingLawOfEntropyGroupsOnTowersOfCyclicGroups.exists_subgroup_entropyGroup_tower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConverseOfTheEmbeddingLawOfEntropyGroupsOnTowersOfCyclicGroups.exTower' depends on axioms: [propext]
+'Aperanton.ConverseOfTheEmbeddingLawOfEntropyGroupsOnTowersOfCyclicGroups.exTower_le_two' depends on axioms: [propext]
+'Aperanton.ConverseOfTheEmbeddingLawOfEntropyGroupsOnTowersOfCyclicGroups.exTower_antitone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConverseOfTheEmbeddingLawOfEntropyGroupsOnTowersOfCyclicGroups.exTower_level_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConverseOfTheEmbeddingLawOfEntropyGroupsOnTowersOfCyclicGroups.exists_subgroup_entropyGroup_exTower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConverseOfTheEmbeddingLawOfEntropyGroupsOnTowersOfCyclicGroups.exControl' depends on axioms: [propext]
+'Aperanton.ConverseOfTheEmbeddingLawOfEntropyGroupsOnTowersOfCyclicGroups.exControl_level_count_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

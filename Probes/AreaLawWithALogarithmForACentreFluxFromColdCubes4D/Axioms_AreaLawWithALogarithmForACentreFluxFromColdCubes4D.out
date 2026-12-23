@@ -1,0 +1,65 @@
+'Aperanton.AreaLawWithALogarithmForACentreFluxFromColdCubes4D.exp_le_inv_one_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaLawWithALogarithmForACentreFluxFromColdCubes4D.areaBase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaLawWithALogarithmForACentreFluxFromColdCubes4D.areaBase_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaLawWithALogarithmForACentreFluxFromColdCubes4D.areaBase_le_three_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaLawWithALogarithmForACentreFluxFromColdCubes4D.pow_div_le_exp_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaLawWithALogarithmForACentreFluxFromColdCubes4D.ratio_le_of_parts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaLawWithALogarithmForACentreFluxFromColdCubes4D.planeUp' depends on axioms: [propext]
+'Aperanton.AreaLawWithALogarithmForACentreFluxFromColdCubes4D.sum_planeUp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaLawWithALogarithmForACentreFluxFromColdCubes4D.planeUp_zero' depends on axioms: [propext]
+'Aperanton.AreaLawWithALogarithmForACentreFluxFromColdCubes4D.planeUp_succ_self' depends on axioms: [propext]
+'Aperanton.AreaLawWithALogarithmForACentreFluxFromColdCubes4D.planeUp_succ_of_ne' depends on axioms: [propext]
+'Aperanton.AreaLawWithALogarithmForACentreFluxFromColdCubes4D.le_planeUp' depends on axioms: [propext]
+'Aperanton.AreaLawWithALogarithmForACentreFluxFromColdCubes4D.sideOf_planeUp_zero' depends on axioms: [propext]
+'Aperanton.AreaLawWithALogarithmForACentreFluxFromColdCubes4D.spaceSides_planeUp' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.AreaLawWithALogarithmForACentreFluxFromColdCubes4D.squareBox' depends on axioms: [propext]
+'Aperanton.AreaLawWithALogarithmForACentreFluxFromColdCubes4D.squareBox_zero' depends on axioms: [propext]
+'Aperanton.AreaLawWithALogarithmForACentreFluxFromColdCubes4D.squareBox_succ' depends on axioms: [propext]
+'Aperanton.AreaLawWithALogarithmForACentreFluxFromColdCubes4D.planeUp_squareBox' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.AreaLawWithALogarithmForACentreFluxFromColdCubes4D.sum_ite_ne_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaLawWithALogarithmForACentreFluxFromColdCubes4D.sum_squareBox_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaLawWithALogarithmForACentreFluxFromColdCubes4D.coldTheta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaLawWithALogarithmForACentreFluxFromColdCubes4D.coldTheta_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaLawWithALogarithmForACentreFluxFromColdCubes4D.coldTheta_squareBox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaLawWithALogarithmForACentreFluxFromColdCubes4D.sector_sideOf_planeUp_le_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaLawWithALogarithmForACentreFluxFromColdCubes4D.fluxRatio_le_pow_of_cold_cubes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaLawWithALogarithmForACentreFluxFromColdCubes4D.fluxRatio_le_three_theta_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaLawWithALogarithmForACentreFluxFromColdCubes4D.fluxRatio_squareBox_le_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AreaLawWithALogarithmForACentreFluxFromColdCubes4D.neg_log_fluxRatio_squareBox_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

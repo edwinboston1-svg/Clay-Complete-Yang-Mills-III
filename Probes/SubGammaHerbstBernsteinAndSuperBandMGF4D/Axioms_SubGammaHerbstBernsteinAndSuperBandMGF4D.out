@@ -1,0 +1,34 @@
+'Aperanton.SubGammaHerbstBernsteinAndSuperBandMGF4D.herbst_lsi_subgamma_bernstein_mgf_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SubGammaHerbstBernsteinAndSuperBandMGF4D.superBandCutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SubGammaHerbstBernsteinAndSuperBandMGF4D.continuous_superBandCutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SubGammaHerbstBernsteinAndSuperBandMGF4D.superBandCutoff_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SubGammaHerbstBernsteinAndSuperBandMGF4D.superBandCutoff_congr_exterior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SubGammaHerbstBernsteinAndSuperBandMGF4D.superBandCutoff_sum_mul_exp_two_a_le_one_evenBox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SubGammaHerbstBernsteinAndSuperBandMGF4D.exp_le_one_add_id_add_half_sq_exp_abs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SubGammaHerbstBernsteinAndSuperBandMGF4D.annulusCondCentred_cutoff_mgf_with_outer_var_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SubGammaHerbstBernsteinAndSuperBandMGF4D.ballCondExpect_eq_ymExpect4D_of_div_two_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SubGammaHerbstBernsteinAndSuperBandMGF4D.annulusCondCentred_superBand_mgf_le_five_of_subgamma' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SubGammaHerbstBernsteinAndSuperBandMGF4D.coldPair_mgf_above_beta_star_of_subgamma' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

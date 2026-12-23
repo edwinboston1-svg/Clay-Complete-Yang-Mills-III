@@ -1,0 +1,25 @@
+import Aperanton.SpinThreeHalvesAtALinkOfSU2ByTheBondsThroughItFromItsTwoEnds4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.SpinThreeHalvesByItsTwoEnds4D.sP_two_poly
+#print axioms Aperanton.SpinThreeHalvesByItsTwoEnds4D.derivative_sP_two
+#print axioms Aperanton.SpinThreeHalvesByItsTwoEnds4D.X_mul_derivative_sP_two
+#print axioms Aperanton.SpinThreeHalvesByItsTwoEnds4D.X_mul_sP_two
+#print axioms Aperanton.SpinThreeHalvesByItsTwoEnds4D.bondF_update_away
+#print axioms Aperanton.SpinThreeHalvesByItsTwoEnds4D.TP_eq_zero_of_alone_off
+#print axioms Aperanton.SpinThreeHalvesByItsTwoEnds4D.TP_eq_zero_of_spinOne_at_base
+#print axioms Aperanton.SpinThreeHalvesByItsTwoEnds4D.farM
+#print axioms Aperanton.SpinThreeHalvesByItsTwoEnds4D.twoM
+#print axioms Aperanton.SpinThreeHalvesByItsTwoEnds4D.threeHalves_far_end
+#print axioms Aperanton.SpinThreeHalvesByItsTwoEnds4D.half_far_end
+#print axioms Aperanton.SpinThreeHalvesByItsTwoEnds4D.threeHalves_base_end
+#print axioms Aperanton.SpinThreeHalvesByItsTwoEnds4D.threeHalves_two_ends
+#print axioms Aperanton.SpinThreeHalvesByItsTwoEnds4D.PP_threeHalves_le_sum_far
+#print axioms Aperanton.SpinThreeHalvesByItsTwoEnds4D.farM_spinOne_le_sum_base
+#print axioms Aperanton.SpinThreeHalvesByItsTwoEnds4D.nine_PP_threeHalves_le
+#print axioms Aperanton.SpinThreeHalvesByItsTwoEnds4D.thruTP3
+#print axioms Aperanton.SpinThreeHalvesByItsTwoEnds4D.continuous_thruTP3
+#print axioms Aperanton.SpinThreeHalvesByItsTwoEnds4D.twoM_link
+#print axioms Aperanton.SpinThreeHalvesByItsTwoEnds4D.linkPP_threeHalves_two_ends
+#print axioms Aperanton.SpinThreeHalvesByItsTwoEnds4D.wmean_linkPP_threeHalves_two_ends_le

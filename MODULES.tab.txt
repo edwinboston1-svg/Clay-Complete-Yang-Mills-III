@@ -579,6 +579,7 @@
 692	imported by the main module	SpanningCutSetLayer2ARotAFUrsellReduction4D	declaration FaithfulUVBoxCumulant4Hyp; declaration TestFreeOffDiagMidpointHyp
 693	imported by the main module	IdentityCoverSpecSO4AndReflDischarge4D	
 694	cited, not imported by the main module	ReverseMartingaleShellMGF4D	
+695	cited, not imported by the main module	ExteriorBandChessboardCutoff4D	
 696	cited, not imported by the main module	ColdSublevelSuperExpSlopeAndFeynmanHellmann4D	
 697	imported by the main module	MidpointLocalShiftUnwrapping4D	
 698	imported by the main module	KovacsTomboulisCosetTwistIdentity4D	
@@ -609,6 +610,7 @@
 726	imported by the main module	AxisSwapSymmetryGapAndKlineGradedKPDischarge4D	declaration unboundedCold_of_linear_slopes_above_coldPair_and_su2_logConcave
 727	imported by the main module	SmallFieldLaplaceCoulombAndIROctaveStability4D	
 728	imported by the main module	IdentityCoverAllChannelAsympReflAndFourSectorGram4D	
+729	cited, not imported by the main module	SubGammaHerbstBernsteinAndSuperBandMGF4D	
 731	cited, not imported by the main module	PinnedBoundaryHolonomyReflectionPositivity4D	
 732	cited, not imported by the main module	MonopoleFreeCosetIsingAndThinVortexFreeze4D	
 733	cited, not imported by the main module	CovariantKatoDiamagneticAndGaugeInvFriedrichs4D	
@@ -757,6 +759,7 @@
 907	imported by the main module	ConcentricBallBufferedFourPointRatio4D	
 909	imported by the main module	ConcentricBallLipschitzPickupTwoExteriorsMeanResponse4D	
 910	imported by the main module	ConcentricBallCentredOneRungMeanBetaFree4D	
+911	cited, not imported by the main module	CurvedIntegratedSliceWeightConvexityAndCleanOffBoxTower4D	
 912	imported by the main module	ClassTowerCentredReductionAndRoughGroupRules4D	
 913	imported by the main module	AnnularFreeEnergyMixedDiffAndOneRungFourPointRatio4D	
 914	imported by the main module	OneRungNestedSetsClassTower4D	
@@ -838,6 +841,7 @@
 993	cited, not imported by the main module	IntegratedSliceLiftFormulaInEveryDirectionKernelFree4D	
 995	imported by the main module	IntegratedSliceLiftLawUnderHaarAlongAnyConfigurationFlow4D	
 998	imported by the main module	IntegratedSliceSecondDifferenceSofteningAlongAnyLift4D	
+1000	cited, not imported by the main module	StapledLinkActionMidpointWithEveryOrderKept4D	
 1001	cited, not imported by the main module	PuncturedFreeHoleChartEquipartitionAndFading4D	
 1002	cited, not imported by the main module	IntegratedSliceStiffnessOneLoopStep4D	root 1002
 1003	cited, not imported by the main module	IntegratedSliceStiffnessTwoLoopStep4D	declaration stepInvariant_and_twoPointMatch_uniquely_force_51_div_121
@@ -860,8 +864,11 @@
 1025	cited, not imported by the main module	CoMovingFirstDifferenceTorqueVarianceAndCramerRao4D	name
 1026	cited, not imported by the main module	LadderTrajectoryFirstDifferenceVarianceAndPatchFluctuation4D	
 1027	cited, not imported by the main module	LadderCompositeTransportedMoveAndRungSumOfFirstDifferences4D	
+1028	cited, not imported by the main module	SharpVarianceConstantForTheSecondDifferenceAlongAnyMove4D	
 1030	cited, not imported by the main module	ColdReadSchedulePadRadiusAndPlaqPickupShield4D	
 1031	cited, not imported by the main module	CoarseTimeSlabLocalityAndBandGapHarmonicS24D	declaration HarmonicLadderLogRatesHyp
+1033	cited, not imported by the main module	ConstantPyramidFiltrationPointwiseRungTelescope4D	
+1034	cited, not imported by the main module	WalshRungTermsAndThePyramidMeanAtEveryExterior4D	
 1036	cited, not imported by the main module	SecondDifferenceCeilingAtAMinimumBoundsTheRise4D	
 1038	cited, not imported by the main module	FibreMeanOfWilsonDeficitAtMostTheFreeEnergyOfTheFibre4D	
 1039	cited, not imported by the main module	MixedSecondDifferenceOfTheIntegratedSliceIsAFibreCovariance4D	
@@ -1003,6 +1010,7 @@
 1209	cited, not imported by the main module	MomentsOfTheHessianKernelAtTheOrderOfTheSharpnessUpToDoublyExponentialSides4D	root 1209
 1210	cited, not imported by the main module	HessianKernelEntriesOfTheOrderOfTheSharpnessAtEveryCleanCoarseField4D	root 1210
 1211	cited, not imported by the main module	ParametricJetsOfUnitaryWordsUnderOneParameterRightMoves4D	root 1211
+1212	cited, not imported by the main module	HessianOfTheIntegratedSliceAlongTheTreeRightLift4D	
 1213	cited, not imported by the main module	ColdReadSchedulesTendToInfinityUnderTheFirstTwoStatements4D	root 1213
 1215	cited, not imported by the main module	VelocitiesOfWordsAndCharacterSecondDerivativeAtAUnitStart4D	
 1216	imported by the main module	AnchorRefutesTheUnreachedThresholdOfTheSandwich4D	root 1216
@@ -1898,6 +1906,233 @@
 2125	cited, not imported by the main module	RecursionOfTheSpinCharacterOfALinkOfSU2AtBothItsEndsInAFamilyOfBonds4D	root 2125
 2126	cited, not imported by the main module	RadiusOfThePathsOfACoarseLinkAndItsLogarithmOverOneTwoAndThreeBackgrounds4D	root 2126
 2127	cited, not imported by the main module	StencilOfCoarseFieldsAtAnExactFrameAndTheFramesOfItsClassicalPoints4D	root 2127
+2128	cited, not imported by the main module	LowerOrdersOfTheDifferencesOfTheRadiusOfThePathsOverTwoAndThreeBackgrounds4D	root 2128
+2129	cited, not imported by the main module	OneBondOfSU2WithFurtherBondsSummedOverTheSetsOfLinksAgainstTheWeightOfTheSlice4D	root 2129
+2130	cited, not imported by the main module	OneBondWithFurtherBondsThroughALinkByTheNumbersOfTheWalksWithNoBacktracking4D	root 2130
+2131	cited, not imported by the main module	SpinOfALinkOfSU2SummedOverTheSetsOfLinksByTheBondsThroughTheLink4D	root 2131
+2132	cited, not imported by the main module	MidpointConvexityOfTheRegionalChartPotentialAtSharpnessOneFromTheLawOfThePeak4D	root 2132
+2133	cited, not imported by the main module	FlatChainOfTheChartOfACleanRingGroupAtSharpnessOneAndItsResponseToAnOuterTerm4D	root 2133
+2134	cited, not imported by the main module	CovarianceAndBracketUnderTheChartLawOfACleanRingGroupAtSharpnessOne4D	root 2134
+2135	cited, not imported by the main module	BoxCovarianceOfACorePickupAndAnOuterPickupOnTheCleanBallAtSharpnessOne4D	root 2135
+2136	cited, not imported by the main module	ThreeBondsThroughALinkOfSU2ByTheSeriesOfTheWalksSummedOverTheLinksAtItsEnds4D	root 2136
+2137	cited, not imported by the main module	MixedThirdCumulantAndSecondDifferenceOfAnOuterPickupOnTheCleanBallAtSharpnessOne4D	root 2137
+2138	cited, not imported by the main module	SecondDifferenceInACoarseLinkOfTheMeanOfAnOuterPickupOnTheCleanBallAtSharpnessOne4D	root 2138
+2139	cited, not imported by the main module	SecondDifferenceAlongACurveOfCoarseFieldsOnTheCleanBallWithNoRemainderSharp4D	root 2139
+2140	cited, not imported by the main module	SecondDifferenceInACoarseLinkOfTheMeanOfASumOfLocalTermsOnTheCleanBallSharp4D	root 2140
+2141	cited, not imported by the main module	SupremumOfTheDilationDefectOfTheRegionalChartPotentialAtAnExactFrameOnABox4D	root 2141
+2142	cited, not imported by the main module	SecondDifferenceOfTheMeanOfASumOverARegionHoldsNoSizeOfTheBallAtSharpnessOne4D	root 2142
+2143	cited, not imported by the main module	SecondVariationAlongAOneParameterSubgroupAtACoarseLinkOfASumOverARegionSharp4D	root 2143
+2144	cited, not imported by the main module	SecondVariationAtACoarseLinkOfTheMeanOfThePlaquetteDeficitsOfARegionSharp4D	root 2144
+2145	cited, not imported by the main module	SecondVariationAtACoarseLinkOfTheDeficitsOfThePlaquettesFarFromTheLinkSharp4D	root 2145
+2146	cited, not imported by the main module	PointsOfMinimumOfTheChartOfACleanRingGroupAtTwoCoarseFieldsAtSharpnessOne4D	root 2146
+2147	cited, not imported by the main module	OneLinkAtASpinFromThreeHalvesSummedOverTheLinksOfTheSliceOfSideFourAtTheWindow4D	root 2147
+2148	cited, not imported by the main module	FirstRungOfSU2FromTheSumOverThePairsOfLinksInTheCutLayer4D	root 2148
+2149	cited, not imported by the main module	ClassicalPointsOfMinimumOfTheChartOfACleanRingGroupAtSharpnessOne4D	root 2149
+2150	cited, not imported by the main module	ExactFramesOfTheClassicalChainAndOfAStencilOfCoarseFieldsAtSharpnessOne4D	root 2150
+2151	cited, not imported by the main module	CovarianceOfInnerAndOuterPickupsOfAFlatChainAndOfTheChartOfACleanRingGroup4D	root 2151
+2152	cited, not imported by the main module	SupremumOfTheDefectAtAFrameOfTheClassicalChainAndTheThreeFamiliesOfAStencil4D	root 2152
+2153	cited, not imported by the main module	SecondDifferenceOfThreeMeansAlongACurveInAMovingFrameWithNoCubicRemainder4D	root 2153
+2154	cited, not imported by the main module	PickupsOfTheInnerAndOfTheOuterShellsOfACleanRingGroupAndTheirCovariance4D	root 2154
+2155	cited, not imported by the main module	LimitAtTheInfiniteDialOfTheSecondDifferenceOfTheFreeEnergiesOfThreeFamilies4D	root 2155
+2156	cited, not imported by the main module	CovarianceOfTwoSumsOfLocalTermsOverTheShellsHoldsNoSizeOfTheRegion4D	root 2156
+2157	cited, not imported by the main module	CovarianceOfASumOfLocalTermsWithTheSquareOfASumOverTheShellsHoldsNoSize4D	root 2157
+2158	cited, not imported by the main module	RegionalChartCoordinatesOfTheLinksOfTheShellsOfARingGroupAndTheirCovariance4D	root 2158
+2159	cited, not imported by the main module	SecondDifferenceOfThreeGrowthPointsOfALayeredEnergyFromFunctionValues4D	root 2159
+2160	cited, not imported by the main module	CovarianceOfTwoFunctionsOfTheChartByTheirShellWindowsOnACleanRingGroup4D	root 2160
+2161	cited, not imported by the main module	CovariancesOfSumsOfLocalTermsOfTheChartOfACleanRingGroupOverItsShells4D	root 2161
+2162	cited, not imported by the main module	LayerForcesOfTheSecondDifferenceOfAChainEnergyAndThreeGrowthPointsOfAChain4D	root 2162
+2163	cited, not imported by the main module	MixedSecondAndThirdDifferencesOfATermOnAComplexChartByCauchyEstimates4D	root 2163
+2164	cited, not imported by the main module	StepOfACurveOfChartLawsOfACleanRingGroupFromSumsOfLocalTerms4D	root 2164
+2165	cited, not imported by the main module	RulesOfABondThroughTheLinksOfASliceOfSU2AgainstTheWeightOfTheSlice4D	root 2165
+2166	cited, not imported by the main module	MaskOfAChartVectorByALinkSetAndTheTwoBlocksOfACoarseLink4D	root 2166
+2167	cited, not imported by the main module	FirstRungOfSU2FromTheCutPartAtOneLinkWithTheWholeCutWeightAtTheOtherLinks4D	root 2167
+2168	cited, not imported by the main module	PlaquetteTermsOfTheDilationDefectAsLocalTermsOfTheChartOfARingGroup4D	root 2168
+2169	cited, not imported by the main module	TermsOnADoubledChartAndTheirDifferencesOverFramesByCauchyEstimates4D	root 2169
+2170	cited, not imported by the main module	WordOfAPlaquetteAtAMovedFrameAsAWordOfTheDoubledChart4D	root 2170
+2171	cited, not imported by the main module	MixedThirdDifferenceOfTheClassicalPartOfTheChartWithAConstantFreeOfTheLattice4D	root 2171
+2172	cited, not imported by the main module	NetArrivalOfABondOfSU2AtASiteWithNoStepBackAtEveryStepOfItsWalk4D	root 2172
+2173	cited, not imported by the main module	ChangesOfThePlaquetteTermsBetweenFramesAsLocalTermsOfARingGroup4D	root 2173
+2174	cited, not imported by the main module	ShellCouplingsOfTheClassicalChainAndItsChangeWithTheInnermostCoarseLinks4D	root 2174
+2175	cited, not imported by the main module	RealBoundsOfATermOfTheDoubledChartOverTwoAndThreeFrames4D	root 2175
+2176	cited, not imported by the main module	HeadSourceOfTheSecondDifferenceOfTheClassicalFramesAtThreeCoarseFields4D	root 2176
+2177	cited, not imported by the main module	SecondDifferenceOfTheClassicalFramesOfACleanRingGroupAtThreeCoarseFields4D	root 2177
+2178	cited, not imported by the main module	LinkActionOfTheKernelAtAMovedFrameAsATermOfTheDoubledChart4D	root 2178
+2179	cited, not imported by the main module	RadiusOfThePathsOfACoarseLinkAtAMovedFrameAsATermOfTheDoubledChart4D	root 2179
+2180	cited, not imported by the main module	FramesOfTwoCoarseFieldsAsMovesOfOneAnotherByTheClassicalPointsOfTheirCharts4D	root 2180
+2181	cited, not imported by the main module	CentreFluxSectorUnderItsFourthPowerWhenBothSidesOfItsPlaneAreDoubled4D	root 2181
+2182	cited, not imported by the main module	TermsOfACoarseLinkThatReadItsTwoBlocksTheirShellsAndTheirCounts4D	root 2182
+2183	cited, not imported by the main module	MovesBetweenTheFramesOfThreeCoarseFieldsAndTheirSecondDifference4D	root 2183
+2184	cited, not imported by the main module	LipschitzOnABoxOfTheRealFunctionalsOfATermAndOfADoubledTermOverFrames4D	root 2184
+2185	cited, not imported by the main module	SlicesOfAPointOfTheChainAtTheLinksOfAShellAndTheGaugesOfAMoveOfTheFrame4D	root 2185
+2186	cited, not imported by the main module	LinkActionOfACoarseLinkOverOneTwoAndThreeFramesOnTheRegionalBox4D	root 2186
+2187	cited, not imported by the main module	FluxUnderTheDefectOnABoxWithUnequalSides4D	root 2187
+2188	cited, not imported by the main module	DefectOfABoxWithUnequalSidesFromTheCubes4D	root 2188
+2189	cited, not imported by the main module	AreaLawWithALogarithmForACentreFluxFromColdCubes4D	root 2189
+2190	cited, not imported by the main module	FramesAndMovesOfACurveOfCoarseFieldsAtOneInnermostLink4D	root 2190
+2191	cited, not imported by the main module	SlopesOfThePartOfPeakInTheRadiusAndTheDialAndTheirCompositesOnABox4D	root 2191
+2192	cited, not imported by the main module	AreaLawWithALogarithmForACentreFluxFromOneColdBox4D	root 2192
+2193	cited, not imported by the main module	NormaliserModelWithARadiusTermItsLogarithmAndThePartOfPeakOverFramesOnABox4D	root 2193
+2194	cited, not imported by the main module	NormaliserOfACoarseLinkOfSU2OverOneTwoAndThreeFramesOnTheRegionalBox4D	root 2194
+2195	cited, not imported by the main module	LawInTheDialOfACurveOfFramesOfACleanRingGroupFromItsLocalStepData4D	root 2195
+2196	cited, not imported by the main module	JacobianTermsOfTheDilationDefectAsLocalTermsOfTheChartOfARingGroup4D	root 2196
+2197	cited, not imported by the main module	SpinOneAtAnIndexOfAFamilyOfSU2ByTheBondsFromItsTwoEndsWithNoTermOfTheFirstOrder4D	root 2197
+2198	cited, not imported by the main module	TelescopeOfThePyramidMeanDownTheLevelsAndTheTwoLadderBoundsFromRungIdentities4D	root 2198
+2199	cited, not imported by the main module	NetArrivalOfABondOfSU2WithTheWholeTermOfXAtEveryStepOfItsWalk4D	root 2199
+2200	cited, not imported by the main module	LocalDataOfAStepOfACurveFromTheTermsOfThreeFramesAndFamiliesOverASum4D	root 2200
+2201	cited, not imported by the main module	SpinOneAtALinkOfTheSliceOfSU2ByTheBondsThroughItFromItsTwoEndsAgainstTheWeight4D	root 2201
+2202	cited, not imported by the main module	SpinOneOfAFamilyOfSU2ByTheNetArrivalsAtItsBaseOfTheBondsFromItsFarSite4D	root 2202
+2203	cited, not imported by the main module	RegionalChartPotentialAndItsDilationDefectAtAnExactFrameAsSumsOfTerms4D	root 2203
+2204	cited, not imported by the main module	NetArrivalOfABondThroughTheLinksOfASliceOfSU2AgainstTheWeightOfTheSlice4D	root 2204
+2205	cited, not imported by the main module	CurveOfExactFramesWithMovesOfTheFirstOrderFromACurveOfCoarseFieldsAtOneLink4D	root 2205
+2206	cited, not imported by the main module	JensenSplitOfTheLadderMeanAlongADecompositionOfTheFinestFunction4D	root 2206
+2207	cited, not imported by the main module	RotationInvarianceOfATwoPointFunctionAtEverySeparationFromShortSeparations4D	root 2207
+2208	cited, not imported by the main module	ConstantsOfAStepOfACurveOfFramesAndTheirScalingInTheStep4D	root 2208
+2209	cited, not imported by the main module	FourthCumulantOfAReflectedPairFromItsThirdCumulantByReflectionPositivity4D	root 2209
+2210	cited, not imported by the main module	RotationInvarianceOfAManyPointFunctionAtEverySeparationFromShortSeparations4D	root 2210
+2211	cited, not imported by the main module	LayersOfTheExteriorOfThePyramidAsRungTermsOfANestedChainOfLinkSets4D	root 2211
+2212	cited, not imported by the main module	DialIdentityOfTheMeansAndTheCovariancesOfWilsonsMeasureAndOfTheCubeField4D	root 2212
+2213	cited, not imported by the main module	TwoLadderBoundsFromTheOscillationOfThePinnedBlockAndTheLevelDifferences4D	root 2213
+2214	cited, not imported by the main module	LocalStepDataOfTheChartPotentialsOfSU2AlongACurveOfExactFrames4D	root 2214
+2215	cited, not imported by the main module	LadderBoundsFromRungContractionsOfTheLevelBlocksAndTheLevelDifferences4D	root 2215
+2216	cited, not imported by the main module	LawInTheDialFromLocalStepDataWithOneRadiusForEveryCountableIndexType4D	root 2216
+2217	cited, not imported by the main module	RotationInvarianceOfAManyPointFunctionFromSeparateAnalyticityInEachDirection4D	root 2217
+2218	cited, not imported by the main module	TwoLadderBoundsOfASumOfFunctionsOfTheFinestLattice4D	root 2218
+2219	cited, not imported by the main module	FourPointClauseOfTheCubeFieldFromAThreePointFloorOfAReflectedPair4D	root 2219
+2220	cited, not imported by the main module	O4InvarianceOfAManyPointFunctionAtEverySeparationFromOneTurnAtShortSeparations4D	root 2220
+2221	cited, not imported by the main module	ScalingInTheDialOfTheConstantsOfAStepAndOfTheConstantOfTheStepLaw4D	root 2221
+2222	cited, not imported by the main module	ThirdCumulantOfAReflectedPairWithAHalfOfTheActionFromTheSlopeInTheCoupling4D	root 2222
+2223	cited, not imported by the main module	LawInTheDialOfTheChartPotentialsOfSU2AlongACurveOfExactFrames4D	root 2223
+2224	cited, not imported by the main module	O4InvarianceOfAManyPointFunctionFromTheWordsOfTheSemigroupOfOneDirection4D	root 2224
+2225	cited, not imported by the main module	FirstRungOfSU2FromTheSpinOneAtOneLinkInTheSeaCutAtTheSpinOne4D	root 2225
+2226	cited, not imported by the main module	StiffnessInTheDialOfTheIntegratedChartBoxesOfSU2AlongACurveOfExactFrames4D	root 2226
+2227	cited, not imported by the main module	ThreePointFloorOfAReflectedPairFromTheSlopeOfItsTwoPointFunctionInTheCoupling4D	root 2227
+2228	cited, not imported by the main module	LawAndStiffnessInTheDialOfSU2WithAConstantFreeOfTheFirstDial4D	root 2228
+2229	cited, not imported by the main module	EntropyGroupOfAPartyEmbedsInTheProductOfTheEntropyGroupsOfTheOthers	root 2229
+2230	cited, not imported by the main module	TailOfABoxLawOutsideASmallerBoxAndTheFreeEnergiesOfTheTwoBoxes4D	root 2230
+2231	cited, not imported by the main module	StiffnessOfTheWholeChartBoxesOfSU2InTheDialAlongACurveOfExactFrames4D	root 2231
+2232	cited, not imported by the main module	FixedPointOfTheSharpDoublingMapIsZeroOrAboveAFloorInTwoThreeAndFourDimensions	root 2232
+2233	cited, not imported by the main module	O4InvarianceOfAManyPointFunctionFromLimitsOfExtensionsInGeneralPosition4D	root 2233
+2234	cited, not imported by the main module	FramesAndMovesOfACurveOfCoarseFieldsThatMovesTheLinksOfTheInnermostShell4D	root 2234
+2235	cited, not imported by the main module	CurveOfExactFramesFromACurveThatMovesTheLinksOfTheInnermostShell4D	root 2235
+2236	cited, not imported by the main module	StiffnessInTheDialOfTheFibreIntegralOfTheStapledStepOfSU2AlongACurveOfFrames4D	root 2236
+2237	cited, not imported by the main module	DoublingOfTheSwapDefectAsSquaringInACoordinateAndTheBoseLawOfTheChannelWeight	root 2237
+2238	cited, not imported by the main module	O4InvarianceOfTheManyPointFunctionsOfAMultiChannelFamilyFromItsWordsOfBumps4D	root 2238
+2239	cited, not imported by the main module	CouplingsOfThePuncturedShellsAtTwoCoarseFieldsThatDifferOnAnyShell4D	root 2239
+2240	cited, not imported by the main module	SlopeInTheDialOfTheFibreIntegralOfTheStapledStepOfSU2AlongACurveOfFrames4D	root 2240
+2241	cited, not imported by the main module	EntropyOfAFrameSummedOverThePlacesIsTheLogarithmOfItsHeight	root 2241
+2242	cited, not imported by the main module	SecondRungOfSU2FromTheDoublyCentredLayerOnAnIntervalOfCouplings4D	root 2242
+2243	cited, not imported by the main module	NegativeThirdCumulantOfASeparatedCubePairWithTheActionOnThePowerWindow4D	root 2243
+2244	cited, not imported by the main module	DerivativeInTheSharpnessOfTheNormaliserAndTheKernelOfACoarseLink4D	root 2244
+2245	cited, not imported by the main module	DisplacementAndSecondDifferenceOfGrowthPointsOfAChainWithForcesOnEveryLayer4D	root 2245
+2246	cited, not imported by the main module	FreeTupleOfEntropyGroupsOccursIffEachRankIsAtMostTheSumOfTheOthers	root 2246
+2247	cited, not imported by the main module	ClassicalChainOfARingGroupAtCoarseFieldsThatDifferOnEveryShellForcesAndSources4D	root 2247
+2248	cited, not imported by the main module	ThreePointFloorOfAReflectedPairFromTheLocalDialOfItsSecondField4D	root 2248
+2249	cited, not imported by the main module	FramesOfTwoCoarseFieldsThatDifferOnEveryShellAsMovesOfOneAnother4D	root 2249
+2250	cited, not imported by the main module	RatioOfTheLevelsOfTwoSpinsOfSU2DoesNotFallWhenTheCouplingRises4D	root 2250
+2251	cited, not imported by the main module	MovesBetweenTheFramesOfThreeCoarseFieldsThatDifferOnEveryShell4D	root 2251
+2252	cited, not imported by the main module	FourPointClauseFromTheThirdCumulantExcessOfAReflectedPairAtTheLargeRungs4D	root 2252
+2253	cited, not imported by the main module	DialDerivativesOfTheRegionalPartitionIntegralOfTheStapledStepAsFibreMeans4D	root 2253
+2254	cited, not imported by the main module	NetArrivalOfABondThroughTheLinksOfASliceOfSU2ByTheClosingTermsOfItsWalks4D	root 2254
+2255	cited, not imported by the main module	FramesAndMovesOfACurveOfCoarseFieldsThatMovesEveryLinkOfARingGroup4D	root 2255
+2256	cited, not imported by the main module	CurveOfExactFramesFromACurveOfCoarseFieldsThatMovesTheLinksOfARegion4D	root 2256
+2257	cited, not imported by the main module	CentredFormsOfTwoExpansionsOverTheSameFunctionsWithComparedCoefficients4D	root 2257
+2258	cited, not imported by the main module	SpinOneAtALinkOfTheSliceOfSU2ByTheClosingTermsOfTheWalksOfItsFirstStrand4D	root 2258
+2259	cited, not imported by the main module	LayerOfSU2WithItsWeightCutAtASpinAndItsDistanceFromTheLayer4D	root 2259
+2260	cited, not imported by the main module	SecondDifferenceOfTheMeansOfThePlaquetteSumOfSU2OverThreeExactFramesInTheDial4D	root 2260
+2261	cited, not imported by the main module	LayerOfSU2CutAtASpinAsASumOverTheSpinsOfTheLinksOfProductsOfFunctionsOfOneSlice4D	root 2261
+2262	cited, not imported by the main module	MeanOfAFamilyOfSU2AgainstACeilingWithItsMembersSplitAlongAListOfLinks4D	root 2262
+2263	cited, not imported by the main module	ClosingTermsOfTheWalksOfABondOfSU2UnderTheMeanByAPotentialOfNumbers4D	root 2263
+2264	cited, not imported by the main module	SecondDifferenceOfTheClassicalLevelsOfACurveOfFramesIsAtMostTheKernels4D	root 2264
+2265	cited, not imported by the main module	WickEstimateForThreeWilsonPlaquettesInAnAxialChart4D	root 2265
+2266	cited, not imported by the main module	FunctionsOfTheSpinExpansionOfTheLayerOfSU2VanishAtASiteWithOneLinkOfASpinAboveZero4D	root 2266
+2267	cited, not imported by the main module	ClassicalStiffnessOfSU2AlongACurveOfARegionIsAtMostTheStiffnessOfTheKernel4D	root 2267
+2268	cited, not imported by the main module	FirstRungOfSU2FromTheClosingTermsOfTheWalksOfTheSpinOneInTheSeaCutAtTheSpinOne4D	root 2268
+2269	cited, not imported by the main module	CentredQuantityOfTheLayerOfSU2AtATimeCouplingFromARaisedTimeCoupling4D	root 2269
+2270	cited, not imported by the main module	FibreMeansOfPlaquetteSumsOfSU2OverThreeFramesAgainstTheFramesInTheDial4D	root 2270
+2271	cited, not imported by the main module	SecondRungOfSU2FromTheCentredQuantityAtARaisedTimeCouplingOnTheSliceOfSideFour4D	root 2271
+2272	cited, not imported by the main module	ThirdCumulantOfThreeWilsonCubesOnThePowerWindow4D	root 2272
+2273	cited, not imported by the main module	EnvelopeOfTheClassicalLevelsOfTwoFramesAndTheirSecondDifferenceFromBothSides4D	root 2273
+2274	cited, not imported by the main module	SecondRungOfSU2FromTheCentredQuantityAtTheTimeCouplingThreeQuarters4D	root 2274
+2275	cited, not imported by the main module	AnnulusMomentBoundFromTheLadderMeansOfAFunctionOfTheTrajectory4D	root 2275
+2276	cited, not imported by the main module	LadderLawOfTheTopPairAndTheAnnulusBoundForAFieldCorrectedAtTheTopStep4D	root 2276
+2277	cited, not imported by the main module	ZeroMeanUnderTheBlockKernelOfTheDialObservablesOfTheCoarseLinks4D	root 2277
+2278	cited, not imported by the main module	SpinOneOfAFamilyOfSU2ByTheNetArrivalsWithTheConstantFifteenAndTheFirstRungFromIt4D	root 2278
+2279	cited, not imported by the main module	FreeEnergyOfTheFibreIntegralOfSU2BetweenTwoDialsAtOneExactFrame4D	root 2279
+2280	cited, not imported by the main module	MeanOfTheCharacterOfASquareOfSU2OnTheSliceAtTheWindowOfTheSecondRung4D	root 2280
+2281	cited, not imported by the main module	AnnulusMomentBoundFromTheTermsOfADecompositionOfTheDialCorrectedCellField4D	root 2281
+2282	cited, not imported by the main module	WickEstimateForFourWilsonPlaquettesInAnAxialChart4D	root 2282
+2283	cited, not imported by the main module	SliceRulesOfTheWalksAndOfTheSquaresOfSU2OnTheWindowOfTheSecondRung4D	root 2283
+2284	cited, not imported by the main module	LadderStepKeepsTheSplitFormOfTheEffectiveWeightAndAddsTheCompliances4D	root 2284
+2285	cited, not imported by the main module	ClosingTermsOfTheWalksOfSU2ByOneSplitMemberAndTheMultipliersOfTheFamily4D	root 2285
+2286	cited, not imported by the main module	LevelDifferencesOfTheDialCorrectedCellFieldAndTheAnnulusMomentBound4D	root 2286
+2287	cited, not imported by the main module	CovarianceOfTwoFarSquaresOfTheSliceFromTheRangesOfTheirConditionalMeans4D	root 2287
+2288	cited, not imported by the main module	ConverseOfTheEmbeddingLawOfEntropyGroupsOnTowersOfCyclicGroups	root 2288
+2289	cited, not imported by the main module	KernelNullFunctionsOfTheLadderAndTheAnnulusBoundForAFieldCorrectedAtEveryStep4D	root 2289
+2290	cited, not imported by the main module	AnnulusMomentBoundFromPointwiseBoundsOfTheLevelDifferencesOnTheCutoff4D	root 2290
+2291	cited, not imported by the main module	ConnectedFourPointFunctionOfFourWilsonCubesInOneAxialChart4D	root 2291
+2292	cited, not imported by the main module	ChessboardOfClosedTilesForSeveralFunctionsOnTheFourTorusAtEveryCoupling4D	root 2292
+2293	cited, not imported by the main module	TupleOfTowersOfCyclicGroupsOccursIffTheCountHoldsAtEveryLevel	root 2293
+2294	cited, not imported by the main module	TopPairOfALadderPointInTrajectoryCoordinatesAndTheCorrectedCellField4D	root 2294
+2295	cited, not imported by the main module	SelfCalibratingTiltedBoxChessboardForConditionalExponentialMoments4D	root 2295
+2296	cited, not imported by the main module	ConditionalMeansOfTheCorrectedCellFieldOverTheFinestLevelAreOneRungMeans4D	root 2296
+2297	cited, not imported by the main module	CovarianceOfTwoSquaresOfSU2ThatShareALinkOnTheWindowOfTheSecondRung4D	root 2297
+2298	cited, not imported by the main module	ExcessConditionalVarianceBoundsTheCentredConditionalMeanOfABox4D	root 2298
+2299	cited, not imported by the main module	ConverseOfTheEmbeddingLawOnProductsOfTowersOfSeveralBases	root 2299
+2300	cited, not imported by the main module	SecondDifferenceAlongAnyMoveFromBelowWithTheVarianceAtEveryDepthOfTheLadder4D	root 2300
+2301	cited, not imported by the main module	OscillationOfAConditionalMeanFallsAtEveryCleanLevelOfAClassTower4D	root 2301
+2302	cited, not imported by the main module	MomentClauseOfTheAnnulusMeanFromTheExcessConditionalVarianceOfOneBox4D	root 2302
+2303	cited, not imported by the main module	SharpCovarianceOfTwoSquaresFromTheRangesOfTheirMeansOverSomeOfTheirLinks4D	root 2303
+2304	cited, not imported by the main module	FiniteAbelianGroupsAreEntropyGroupsIffEachEmbedsInTheProductOfTheOthers	root 2304
+2305	cited, not imported by the main module	ExcessVarianceOfAQuadraticObservableOfAGaussianVectorIsBoundedByTheCasimirShift	root 2305
+2306	cited, not imported by the main module	StapledReadingMeetsTheContractionOfTheSplitFormStepModuloGradients4D	root 2306
+2307	cited, not imported by the main module	TiltOfWilsonsLawByTheCellFieldIsAWilsonLawWithACouplingOnEveryPlaquette4D	root 2307
+2308	cited, not imported by the main module	FourCubeLawOnThePowerWindowAndTheFourthCumulantOfOneCube4D	root 2308
+2309	cited, not imported by the main module	TileInteriorsTranslatesAndTheSusceptibilityFormOfTheCalibratedChessboard4D	root 2309
+2310	cited, not imported by the main module	MidpointDefectOfTheLinkKernelFromTheVarianceOfTheLinkMeasureAtTheMeanAction4D	root 2310
+2311	cited, not imported by the main module	ThreeChannelsReadFromTheTilesAndTheCouplingsOfTheAllTileTilt4D	root 2311
+2312	cited, not imported by the main module	VarianceOfTheCharacterOfASquareOfSU2OnTheSliceAtTheWindowOfTheSecondRung4D	root 2312
+2313	cited, not imported by the main module	ClosingTermsOfTheWalksWithMarkedLinksByTheSeriesOfThePlainWalks4D	root 2313
+2314	cited, not imported by the main module	SeveralAnnulusMeansFromTheJointExcessVarianceOfTheirBoxes4D	root 2314
+2315	cited, not imported by the main module	ScreenedContractionOfAConditionalMeanFromRunWeightsOnAClassTower4D	root 2315
+2316	cited, not imported by the main module	NumbersOfTheWalksBetweenTwoStepsOfTheTorusOfSideFourByClass4D	root 2316
+2317	cited, not imported by the main module	MeanOfTheExcessVarianceIsMinusTheVarianceOfTheConditionalMeans4D	root 2317
+2318	cited, not imported by the main module	HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds	root 2318
+2319	cited, not imported by the main module	WalksOfABondOfSU2InTheSeaCutAtTheSpinOneWithMarkedLinksByTheirPhases4D	root 2319
+2320	cited, not imported by the main module	JointMidpointOfTheKernelTermOfACoarseLinkAtThreeFineFieldsAndThreeCoarseValues4D	root 2320
+2321	cited, not imported by the main module	PointwiseCertificateOfTheScreenedContractionOfAConditionalMeanOnAClassTower4D	root 2321
+2322	cited, not imported by the main module	VarianceOfTheMeanOfASquareOfSU2OverOneOfItsLinksOnTheWindowOfTheSecondRung4D	root 2322
+2323	cited, not imported by the main module	NumbersOfThePhasesOfTheMarkedLinksFromTablesAndTheDensityOfXAtALinkOfTheSea4D	root 2323
+2324	cited, not imported by the main module	SeparatedProductsOfSmearedFieldsFromTheExcessVarianceOfTheirTiles4D	root 2324
+2325	cited, not imported by the main module	ReflectionPositivityOfTheTiltedLawAtTileFacesAndTheLargestVarianceOfItsCopies4D	root 2325
+2326	cited, not imported by the main module	OneRungMeanReadsTheTreeGaugeOfItsCollarAndStrideCutoffsLeaveInnerMeans4D	root 2326
+2327	cited, not imported by the main module	GreenFunctionOfTheLatticeZ4AsTheTimeIntegralOfItsHeatKernel4D	root 2327
+2328	cited, not imported by the main module	FourthCumulantOfTheLinkForceOfSU2AndItsCoefficientInTheInverseCoupling4D	root 2328
+2329	cited, not imported by the main module	SpinThreeHalvesAtALinkOfSU2ByTheBondsThroughItFromItsTwoEnds4D	root 2329
+2330	cited, not imported by the main module	CentreFlipOfTheSliceAndTheCharactersOfTheWindingLinesAgainstTheSquares4D	root 2330
+2331	cited, not imported by the main module	LadderStepInTheSplitFormWithErrorsProportionalToTheNormsOfTheDisplacements4D	root 2331
+2332	cited, not imported by the main module	ClosingTermsOfTheWalksOfTheSpinOneByTwoStrandsWithTheNumbersOfThePhases4D	root 2332
+2333	cited, not imported by the main module	SeriesOfTheWalksBetweenTheMarkedStepsOfTheSliceOfSideFourByPathsAndClasses4D	root 2333
+2334	cited, not imported by the main module	EntriesOfTheLatticeProjectionAsSecondDifferencesOfTheGreenFunction4D	root 2334
+2335	cited, not imported by the main module	GaussianFieldFromItsActionPinnedAtABoundaryAndTheCopiesOfAnObservable	root 2335
+2336	cited, not imported by the main module	VarianceOfTheCharacterOfAWindingLineOfSU2AndPairsOfParallelLinesAtTheSecondWindow4D	root 2336
+2337	cited, not imported by the main module	JointMidpointOfTheKernelTermsAndOfTheThreePartPotentialOfARegion4D	root 2337
+2338	cited, not imported by the main module	CasimirShiftOfATiltedFieldFromTheTraceOfTheHarmonicPartOnTheCore	root 2338
+2339	cited, not imported by the main module	SecondDifferencesOfTheGreenFunctionOfZ4AgainstTheContinuumKernel4D	root 2339
+2340	cited, not imported by the main module	SecondRungOfSU2FromTheSumOverTheFourLinkWalksAndTheRestOfTheLayer4D	root 2340
+2341	cited, not imported by the main module	NetArrivalOfABondOfSU2WithTheConstantOfTheSecondDerivativeTermTakenOff4D	root 2341
+2342	cited, not imported by the main module	ExcessVarianceOfTheFreeLatticeFieldIsBoundedBelowAtEverySideOfTheBox4D	root 2342
+2343	cited, not imported by the main module	DensitiesOfThePhasesAndTheTwoStrandsOfTheSpinOneWithRationalTables4D	root 2343
+2344	cited, not imported by the main module	LimitOfTheSecondDifferencesOfTheGreenFunctionOfZ4AtLargeDistance4D	root 2344
+2345	cited, not imported by the main module	SecondDifferenceOfThePotentialAlongTheTreeRightLiftAtACleanFineFieldFromBelow4D	root 2345
+2346	cited, not imported by the main module	PotentialOfAClosedLatticeTwoFormOnACubeWithNormOfTheOrderOfTheSide4D	root 2346
+2347	cited, not imported by the main module	CutoffOfALatticePotentialAndTheSumOfTheSquaresOfItsCurl4D	root 2347
+2348	cited, not imported by the main module	LinkForceInTheFourPointFunctionWithThreePlaquetteEnergiesAtAFixedDistance4D	root 2348
+2349	cited, not imported by the main module	OneRungShieldAtEveryOutsideWithScreensChosenByTheCoarseField4D	root 2349
+2350	cited, not imported by the main module	LimitOfThePairKernelOfTwoCubeFieldsAtLargeDistance4D	root 2350
+2351	cited, not imported by the main module	ValuesOfTheTwoStrandsOfTheSpinOneOnTheSliceOfSideFourInTheRationalNumbers4D	root 2351
+2352	cited, not imported by the main module	ExtensionOfAClosedLatticeTwoFormFromACubeToACurlInTheDoubleCube4D	root 2352
+2353	cited, not imported by the main module	VarianceOfTheCoreOfTheFreeLatticeFieldRisesWithTheBoundaryFieldOnTheCore4D	root 2353
+2354	cited, not imported by the main module	TwoPointFunctionOfTheSU2CubeFieldAtTheScaleOfTheLatticeWithItsConstant4D	root 2354
 -	cited, not imported by the main module	AffineNodeDeterminant	
 -	cited, not imported by the main module	AffineNodeEdgeForm	
 -	imported by the main module	BlockedWitnessTransport	

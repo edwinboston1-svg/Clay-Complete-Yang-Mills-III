@@ -1,0 +1,21 @@
+'Aperanton.SharpVarianceConstantForTheSecondDifferenceAlongAnyMove4D.neg_log_gibbs_exp_neg_le_gibbs_sub_sharp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SharpVarianceConstantForTheSecondDifferenceAlongAnyMove4D.neg_log_integral_sub_le_gibbs_sub_sharp_of_measurePreserving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SharpVarianceConstantForTheSecondDifferenceAlongAnyMove4D.neg_log_integral_secondDifference_le_gibbs_sub_sharp_of_measurePreserving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SharpVarianceConstantForTheSecondDifferenceAlongAnyMove4D.neg_log_iterTrajPartition_secondDifference_le_mean_sub_sharp_var' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SharpVarianceConstantForTheSecondDifferenceAlongAnyMove4D.neg_log_iterStapledBoltzmann4D_secondDifference_le_mean_sub_sharp_var_of_ladderMove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SharpVarianceConstantForTheSecondDifferenceAlongAnyMove4D.stapled_integratedSlice_secondDifference_le_mean_sub_sharp_var_of_transMove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'probe_sharp_cumulant_at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'probe_su2_ladder_sharp_quarter' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

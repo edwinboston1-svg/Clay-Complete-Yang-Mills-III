@@ -1,0 +1,106 @@
+'Aperanton.FourthCumulantOfTheLinkForceOfSU2AndItsCoefficientInTheInverseCoupling4D.plaq_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfTheLinkForceOfSU2AndItsCoefficientInTheInverseCoupling4D.sd_monomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfTheLinkForceOfSU2AndItsCoefficientInTheInverseCoupling4D.sd_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfTheLinkForceOfSU2AndItsCoefficientInTheInverseCoupling4D.sd_force_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfTheLinkForceOfSU2AndItsCoefficientInTheInverseCoupling4D.sd_staple_force_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfTheLinkForceOfSU2AndItsCoefficientInTheInverseCoupling4D.sd_force_fourth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfTheLinkForceOfSU2AndItsCoefficientInTheInverseCoupling4D.stapleMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfTheLinkForceOfSU2AndItsCoefficientInTheInverseCoupling4D.stapleSquare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfTheLinkForceOfSU2AndItsCoefficientInTheInverseCoupling4D.stapleVariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfTheLinkForceOfSU2AndItsCoefficientInTheInverseCoupling4D.forceSquare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfTheLinkForceOfSU2AndItsCoefficientInTheInverseCoupling4D.forceFourth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfTheLinkForceOfSU2AndItsCoefficientInTheInverseCoupling4D.forceCumulant4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfTheLinkForceOfSU2AndItsCoefficientInTheInverseCoupling4D.force_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfTheLinkForceOfSU2AndItsCoefficientInTheInverseCoupling4D.force_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfTheLinkForceOfSU2AndItsCoefficientInTheInverseCoupling4D.staple_force_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfTheLinkForceOfSU2AndItsCoefficientInTheInverseCoupling4D.force_fourth_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfTheLinkForceOfSU2AndItsCoefficientInTheInverseCoupling4D.force_fourth_cumulant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfTheLinkForceOfSU2AndItsCoefficientInTheInverseCoupling4D.staple_axis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfTheLinkForceOfSU2AndItsCoefficientInTheInverseCoupling4D.momentOne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfTheLinkForceOfSU2AndItsCoefficientInTheInverseCoupling4D.momentTwo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfTheLinkForceOfSU2AndItsCoefficientInTheInverseCoupling4D.momentOne_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfTheLinkForceOfSU2AndItsCoefficientInTheInverseCoupling4D.momentTwo_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfTheLinkForceOfSU2AndItsCoefficientInTheInverseCoupling4D.plaq_moment_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfTheLinkForceOfSU2AndItsCoefficientInTheInverseCoupling4D.plaq_moment_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfTheLinkForceOfSU2AndItsCoefficientInTheInverseCoupling4D.deficit_mean_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfTheLinkForceOfSU2AndItsCoefficientInTheInverseCoupling4D.deficit_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfTheLinkForceOfSU2AndItsCoefficientInTheInverseCoupling4D.stapleMean_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfTheLinkForceOfSU2AndItsCoefficientInTheInverseCoupling4D.stapleVariance_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfTheLinkForceOfSU2AndItsCoefficientInTheInverseCoupling4D.forceConstant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfTheLinkForceOfSU2AndItsCoefficientInTheInverseCoupling4D.forceConstant_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfTheLinkForceOfSU2AndItsCoefficientInTheInverseCoupling4D.force_fourth_cumulant_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfTheLinkForceOfSU2AndItsCoefficientInTheInverseCoupling4D.abs_force_cumulant_add_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfTheLinkForceOfSU2AndItsCoefficientInTheInverseCoupling4D.card_plaquette' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfTheLinkForceOfSU2AndItsCoefficientInTheInverseCoupling4D.sum_force_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfTheLinkForceOfSU2AndItsCoefficientInTheInverseCoupling4D.mean_force_sq_coefficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

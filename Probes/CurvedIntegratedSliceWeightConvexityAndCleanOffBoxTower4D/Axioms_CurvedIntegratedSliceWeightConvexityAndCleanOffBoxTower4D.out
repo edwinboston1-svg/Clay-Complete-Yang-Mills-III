@@ -1,0 +1,50 @@
+'Aperanton.CurvedIntegratedSliceWeightConvexityAndCleanOffBoxTower4D.topStepPairOfTower' does not depend on any axioms
+'Aperanton.CurvedIntegratedSliceWeightConvexityAndCleanOffBoxTower4D.measurePreserving_topStepPairOfTower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedIntegratedSliceWeightConvexityAndCleanOffBoxTower4D.iterTowerExpect4D_topStep_bddMeasurable_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedIntegratedSliceWeightConvexityAndCleanOffBoxTower4D.iterTowerExpect4D_topStep_indicator_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedIntegratedSliceWeightConvexityAndCleanOffBoxTower4D.iterTowerExpect4D_topStep_perCell_bad_and_collar_compl_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedIntegratedSliceWeightConvexityAndCleanOffBoxTower4D.iterTowerExpect4D_topStep_badCellSet_and_spanningPocket_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedIntegratedSliceWeightConvexityAndCleanOffBoxTower4D.regOffChartRatio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedIntegratedSliceWeightConvexityAndCleanOffBoxTower4D.regChartBoxWeight_add_regOffChartRatio_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedIntegratedSliceWeightConvexityAndCleanOffBoxTower4D.regTreeGaugeCondExpect_sub_boxProbExpect_le_offChartRatio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedIntegratedSliceWeightConvexityAndCleanOffBoxTower4D.iterTowerExpect4D_mul_regOffChartRatio_eq_indicator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedIntegratedSliceWeightConvexityAndCleanOffBoxTower4D.iterTowerExpect4D_cleanCollar_offChartRatio_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedIntegratedSliceWeightConvexityAndCleanOffBoxTower4D.tiltRadius4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedIntegratedSliceWeightConvexityAndCleanOffBoxTower4D.tiltRadius4D_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedIntegratedSliceWeightConvexityAndCleanOffBoxTower4D.regPlaqTiltPickup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedIntegratedSliceWeightConvexityAndCleanOffBoxTower4D.regTiltedStapledChartNegLogDensity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedIntegratedSliceWeightConvexityAndCleanOffBoxTower4D.regTiltedStapledChartNegLogDensity_collar_midpoint_strong_convex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurvedIntegratedSliceWeightConvexityAndCleanOffBoxTower4D.regTiltedFreeEnergy_localPlaq_diffQuot_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

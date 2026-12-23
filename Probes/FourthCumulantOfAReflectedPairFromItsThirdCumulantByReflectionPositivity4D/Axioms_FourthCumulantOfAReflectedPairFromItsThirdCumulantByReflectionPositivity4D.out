@@ -1,0 +1,70 @@
+'Aperanton.FourthCumulantOfAReflectedPairFromItsThirdCumulantByReflectionPositivity4D.ReadsUpperHalf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfAReflectedPairFromItsThirdCumulantByReflectionPositivity4D.ReadsUpperHalf.add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfAReflectedPairFromItsThirdCumulantByReflectionPositivity4D.ReadsUpperHalf.mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfAReflectedPairFromItsThirdCumulantByReflectionPositivity4D.ReadsUpperHalf.const_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfAReflectedPairFromItsThirdCumulantByReflectionPositivity4D.ReadsUpperHalf.sub_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfAReflectedPairFromItsThirdCumulantByReflectionPositivity4D.reflPairing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfAReflectedPairFromItsThirdCumulantByReflectionPositivity4D.reflPairing_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfAReflectedPairFromItsThirdCumulantByReflectionPositivity4D.reflPairing_self_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfAReflectedPairFromItsThirdCumulantByReflectionPositivity4D.reflPairing_add_smul_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfAReflectedPairFromItsThirdCumulantByReflectionPositivity4D.reflPairing_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfAReflectedPairFromItsThirdCumulantByReflectionPositivity4D.expect_sub_const_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfAReflectedPairFromItsThirdCumulantByReflectionPositivity4D.expect_sub_const_mul_sub_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfAReflectedPairFromItsThirdCumulantByReflectionPositivity4D.expect_reflected_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfAReflectedPairFromItsThirdCumulantByReflectionPositivity4D.reflPairing_centredProduct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfAReflectedPairFromItsThirdCumulantByReflectionPositivity4D.reflPairing_centredProduct_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfAReflectedPairFromItsThirdCumulantByReflectionPositivity4D.reflCumulant3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfAReflectedPairFromItsThirdCumulantByReflectionPositivity4D.reflCumulant4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfAReflectedPairFromItsThirdCumulantByReflectionPositivity4D.reflCumulant3_of_mean_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfAReflectedPairFromItsThirdCumulantByReflectionPositivity4D.reflCumulant4_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfAReflectedPairFromItsThirdCumulantByReflectionPositivity4D.reflCumulant3_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfAReflectedPairFromItsThirdCumulantByReflectionPositivity4D.reflCumulant4_add_pairings_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfAReflectedPairFromItsThirdCumulantByReflectionPositivity4D.reflCumulant4_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourthCumulantOfAReflectedPairFromItsThirdCumulantByReflectionPositivity4D.reflCumulant4_ge_of_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

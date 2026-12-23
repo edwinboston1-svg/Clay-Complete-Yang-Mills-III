@@ -1,0 +1,37 @@
+'Aperanton.ThreePointFloorOfAReflectedPairFromTheLocalDialOfItsSecondField4D.hasDerivAt_expect_mul_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreePointFloorOfAReflectedPairFromTheLocalDialOfItsSecondField4D.hasDerivAt_expect_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreePointFloorOfAReflectedPairFromTheLocalDialOfItsSecondField4D.dialMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreePointFloorOfAReflectedPairFromTheLocalDialOfItsSecondField4D.dialCov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreePointFloorOfAReflectedPairFromTheLocalDialOfItsSecondField4D.dialMean_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreePointFloorOfAReflectedPairFromTheLocalDialOfItsSecondField4D.hasDerivAt_dialMean_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreePointFloorOfAReflectedPairFromTheLocalDialOfItsSecondField4D.hasDerivAt_dialCov_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreePointFloorOfAReflectedPairFromTheLocalDialOfItsSecondField4D.readsUpperHalf_mul_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreePointFloorOfAReflectedPairFromTheLocalDialOfItsSecondField4D.expect_reflected_dial_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreePointFloorOfAReflectedPairFromTheLocalDialOfItsSecondField4D.dialMean_reflected_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreePointFloorOfAReflectedPairFromTheLocalDialOfItsSecondField4D.reflectedThreePointFloorAt_of_thirdCumulant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreePointFloorOfAReflectedPairFromTheLocalDialOfItsSecondField4D.reflectedThreePointFloorAt_of_local_dial_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,52 @@
+'Aperanton.HessianOfTheIntegratedSliceAlongTheTreeRightLift4D.movedAlong_derivatives_of_flow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAlongTheTreeRightLift4D.treeRightMove_treeRightMove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAlongTheTreeRightLift4D.stapledLinkNorm_treeRightMove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAlongTheTreeRightLift4D.fibrePotentialAt_eq_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAlongTheTreeRightLift4D.carrierRangeRep_oneParam' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAlongTheTreeRightLift4D.carrierRangeRep_oneParam_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAlongTheTreeRightLift4D.oneParam_of_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAlongTheTreeRightLift4D.turnField_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAlongTheTreeRightLift4D.continuous_treeLift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAlongTheTreeRightLift4D.turnField_eq_one_of_tree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAlongTheTreeRightLift4D.measurePreserving_treeLift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAlongTheTreeRightLift4D.treeLift_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAlongTheTreeRightLift4D.treeLift_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAlongTheTreeRightLift4D.fibrePotentialAt_treeLift_eq_model' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAlongTheTreeRightLift4D.treeLiftPotential_regular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAlongTheTreeRightLift4D.hessFormAt_eq_of_treeRightLift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HessianOfTheIntegratedSliceAlongTheTreeRightLift4D.hessFormAt_le_of_treeRightLift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

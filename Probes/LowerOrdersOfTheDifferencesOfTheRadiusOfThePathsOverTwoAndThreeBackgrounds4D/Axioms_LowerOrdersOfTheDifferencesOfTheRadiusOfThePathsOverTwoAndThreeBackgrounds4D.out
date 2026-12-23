@@ -1,0 +1,94 @@
+'Aperanton.LowerOrdersOfTheRadiusOfThePathsOverSeveralBackgrounds4D.norm_two_complex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerOrdersOfTheRadiusOfThePathsOverSeveralBackgrounds4D.iterDiff_one_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerOrdersOfTheRadiusOfThePathsOverSeveralBackgrounds4D.iterDiff_two_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerOrdersOfTheRadiusOfThePathsOverSeveralBackgrounds4D.iterDiff_two_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerOrdersOfTheRadiusOfThePathsOverSeveralBackgrounds4D.norm_mixed11_comp_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerOrdersOfTheRadiusOfThePathsOverSeveralBackgrounds4D.norm_second20_comp_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerOrdersOfTheRadiusOfThePathsOverSeveralBackgrounds4D.norm_mixed21_comp_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerOrdersOfTheRadiusOfThePathsOverSeveralBackgrounds4D.abs_mixed11_comp_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerOrdersOfTheRadiusOfThePathsOverSeveralBackgrounds4D.abs_second20_comp_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerOrdersOfTheRadiusOfThePathsOverSeveralBackgrounds4D.abs_mixed21_comp_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerOrdersOfTheRadiusOfThePathsOverSeveralBackgrounds4D.half_le_of_diff33' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerOrdersOfTheRadiusOfThePathsOverSeveralBackgrounds4D.half_le_of_diff23' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerOrdersOfTheRadiusOfThePathsOverSeveralBackgrounds4D.abs_mixed11_comp_of_diff23' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerOrdersOfTheRadiusOfThePathsOverSeveralBackgrounds4D.abs_second20_comp_of_diff33' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerOrdersOfTheRadiusOfThePathsOverSeveralBackgrounds4D.abs_mixed21_comp_of_diff33' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerOrdersOfTheRadiusOfThePathsOverSeveralBackgrounds4D.half_le_sqrt_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerOrdersOfTheRadiusOfThePathsOverSeveralBackgrounds4D.abs_sqrt_half_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerOrdersOfTheRadiusOfThePathsOverSeveralBackgrounds4D.abs_log_sub_log_le_of_half_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerOrdersOfTheRadiusOfThePathsOverSeveralBackgrounds4D.abs_diff10_sqrt_half_of_diff23' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerOrdersOfTheRadiusOfThePathsOverSeveralBackgrounds4D.abs_mixed11_sqrt_half_of_diff23' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerOrdersOfTheRadiusOfThePathsOverSeveralBackgrounds4D.abs_mixed11_log_sqrt_half_of_diff23' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerOrdersOfTheRadiusOfThePathsOverSeveralBackgrounds4D.abs_second20_sqrt_half_of_diff33' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerOrdersOfTheRadiusOfThePathsOverSeveralBackgrounds4D.abs_second20_log_sqrt_half_of_diff33' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerOrdersOfTheRadiusOfThePathsOverSeveralBackgrounds4D.abs_mixed21_sqrt_half_of_diff33' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerOrdersOfTheRadiusOfThePathsOverSeveralBackgrounds4D.abs_mixed21_log_sqrt_half_of_diff33' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerOrdersOfTheRadiusOfThePathsOverSeveralBackgrounds4D.abs_diff10_matPathRadius_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerOrdersOfTheRadiusOfThePathsOverSeveralBackgrounds4D.abs_mixed11_matPathRadius_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerOrdersOfTheRadiusOfThePathsOverSeveralBackgrounds4D.abs_second20_matPathRadius_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerOrdersOfTheRadiusOfThePathsOverSeveralBackgrounds4D.abs_mixed21_matPathRadius_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerOrdersOfTheRadiusOfThePathsOverSeveralBackgrounds4D.abs_lower_rangePathRadius_two_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LowerOrdersOfTheRadiusOfThePathsOverSeveralBackgrounds4D.abs_lower_rangePathRadius_three_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

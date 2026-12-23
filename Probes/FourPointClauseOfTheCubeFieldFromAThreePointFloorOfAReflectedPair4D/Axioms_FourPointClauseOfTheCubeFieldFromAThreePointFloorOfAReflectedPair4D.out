@@ -1,0 +1,55 @@
+'Aperanton.FourPointClauseOfTheCubeFieldFromAThreePointFloorOfAReflectedPair4D.latS_subProd_eq_expect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfTheCubeFieldFromAThreePointFloorOfAReflectedPair4D.latS_subProd_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfTheCubeFieldFromAThreePointFloorOfAReflectedPair4D.latS_subProd_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfTheCubeFieldFromAThreePointFloorOfAReflectedPair4D.reflCumulant4_eq_of_seven_means' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfTheCubeFieldFromAThreePointFloorOfAReflectedPair4D.ursellCumulant4_eq_reflCumulant4_of_reflected_quadruple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfTheCubeFieldFromAThreePointFloorOfAReflectedPair4D.ursellCumulant4_osRefl_eq_reflCumulant4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfTheCubeFieldFromAThreePointFloorOfAReflectedPair4D.readsUpperHalf_smeared' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfTheCubeFieldFromAThreePointFloorOfAReflectedPair4D.reflCumulant3_sq_le_ursellCumulant4_osRefl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfTheCubeFieldFromAThreePointFloorOfAReflectedPair4D.ursellCumulant4_osRefl_ge_of_three_point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfTheCubeFieldFromAThreePointFloorOfAReflectedPair4D.continuous_faithfulRescaledCubeField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfTheCubeFieldFromAThreePointFloorOfAReflectedPair4D.faithfulRescaledCubeField_cellRefl0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfTheCubeFieldFromAThreePointFloorOfAReflectedPair4D.faithfulRescaledCubeField_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfTheCubeFieldFromAThreePointFloorOfAReflectedPair4D.ursellCumulant4_cubeFam_osRefl_eq_reflCumulant4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfTheCubeFieldFromAThreePointFloorOfAReflectedPair4D.ursellCumulant4_cubeFam_osRefl_ge_of_three_point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfTheCubeFieldFromAThreePointFloorOfAReflectedPair4D.rungSmeared' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfTheCubeFieldFromAThreePointFloorOfAReflectedPair4D.ReflectedThreePointFloorAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfTheCubeFieldFromAThreePointFloorOfAReflectedPair4D.fourPointClause_of_reflected_three_point_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfTheCubeFieldFromAThreePointFloorOfAReflectedPair4D.exists_fourPointClause_of_reflected_three_point_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,38 @@
+'Aperanton.BondWithFurtherBondsOverTheSets4D.xt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondWithFurtherBondsOverTheSets4D.xsrc' does not depend on any axioms
+'Aperanton.BondWithFurtherBondsOverTheSets4D.xdst' depends on axioms: [propext, Quot.sound]
+'Aperanton.BondWithFurtherBondsOverTheSets4D.xW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondWithFurtherBondsOverTheSets4D.xoth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondWithFurtherBondsOverTheSets4D.xwalk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondWithFurtherBondsOverTheSets4D.xlinks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondWithFurtherBondsOverTheSets4D.prodF_disjSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondWithFurtherBondsOverTheSets4D.disjSum_erase_inl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BondWithFurtherBondsOverTheSets4D.disjSum_erase_inr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BondWithFurtherBondsOverTheSets4D.sum_atF_disjSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondWithFurtherBondsOverTheSets4D.xt_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondWithFurtherBondsOverTheSets4D.x_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondWithFurtherBondsOverTheSets4D.holF_inr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondWithFurtherBondsOverTheSets4D.walkVal_update_notMem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BondWithFurtherBondsOverTheSets4D.TX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondWithFurtherBondsOverTheSets4D.PX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondWithFurtherBondsOverTheSets4D.TX_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondWithFurtherBondsOverTheSets4D.PX_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondWithFurtherBondsOverTheSets4D.PX_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondWithFurtherBondsOverTheSets4D.TX_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondWithFurtherBondsOverTheSets4D.PX_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondWithFurtherBondsOverTheSets4D.PX_eq_TX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondWithFurtherBondsOverTheSets4D.TX_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondWithFurtherBondsOverTheSets4D.continuous_TX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondWithFurtherBondsOverTheSets4D.continuous_PX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondWithFurtherBondsOverTheSets4D.PX_update_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondWithFurtherBondsOverTheSets4D.LX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondWithFurtherBondsOverTheSets4D.LX_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondWithFurtherBondsOverTheSets4D.LX_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondWithFurtherBondsOverTheSets4D.sum_TX_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,62 @@
+'Aperanton.CentreFluxSectorUnderItsFourthPowerWhenBothSidesOfItsPlaneAreDoubled4D.site_eq_zero_congr' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.CentreFluxSectorUnderItsFourthPowerWhenBothSidesOfItsPlaneAreDoubled4D.snd_ne_zero_of_lt' depends on axioms: [propext]
+'Aperanton.CentreFluxSectorUnderItsFourthPowerWhenBothSidesOfItsPlaneAreDoubled4D.forall_ne_zero_of_forall_succ' depends on axioms: [propext]
+'Aperanton.CentreFluxSectorUnderItsFourthPowerWhenBothSidesOfItsPlaneAreDoubled4D.cons4_comp_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentreFluxSectorUnderItsFourthPowerWhenBothSidesOfItsPlaneAreDoubled4D.ratio_fourth_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentreFluxSectorUnderItsFourthPowerWhenBothSidesOfItsPlaneAreDoubled4D.log_ratio_fourth_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentreFluxSectorUnderItsFourthPowerWhenBothSidesOfItsPlaneAreDoubled4D.twBoltzmann_perm_axes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentreFluxSectorUnderItsFourthPowerWhenBothSidesOfItsPlaneAreDoubled4D.timeTwist_mem_center_of_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentreFluxSectorUnderItsFourthPowerWhenBothSidesOfItsPlaneAreDoubled4D.timeTwist_planeExchange_pres' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentreFluxSectorUnderItsFourthPowerWhenBothSidesOfItsPlaneAreDoubled4D.timeTwist_planeExchange_rev' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentreFluxSectorUnderItsFourthPowerWhenBothSidesOfItsPlaneAreDoubled4D.twPartition_perm_axes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentreFluxSectorUnderItsFourthPowerWhenBothSidesOfItsPlaneAreDoubled4D.Zt_planeExchange' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentreFluxSectorUnderItsFourthPowerWhenBothSidesOfItsPlaneAreDoubled4D.sector_planeExchange' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentreFluxSectorUnderItsFourthPowerWhenBothSidesOfItsPlaneAreDoubled4D.sector_exchange_sides' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentreFluxSectorUnderItsFourthPowerWhenBothSidesOfItsPlaneAreDoubled4D.sector_double_second_le_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentreFluxSectorUnderItsFourthPowerWhenBothSidesOfItsPlaneAreDoubled4D.sector_double_plane_le_pow_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentreFluxSectorUnderItsFourthPowerWhenBothSidesOfItsPlaneAreDoubled4D.sector_plane_iterate_le_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentreFluxSectorUnderItsFourthPowerWhenBothSidesOfItsPlaneAreDoubled4D.fluxRatio_double_plane_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentreFluxSectorUnderItsFourthPowerWhenBothSidesOfItsPlaneAreDoubled4D.log_fluxRatio_double_plane_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentreFluxSectorUnderItsFourthPowerWhenBothSidesOfItsPlaneAreDoubled4D.neutral_plane_defect_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentreFluxSectorUnderItsFourthPowerWhenBothSidesOfItsPlaneAreDoubled4D.sector_zero_le_partition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentreFluxSectorUnderItsFourthPowerWhenBothSidesOfItsPlaneAreDoubled4D.neutral_defect_le_partition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

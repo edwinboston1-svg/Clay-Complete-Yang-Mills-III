@@ -1,10 +1,10 @@
 # ClayMasterAssembly4D: the verification folder
 
 Main file: `Aperanton/ClayMasterAssembly4D.lean` (Lean 4.35.0, Mathlib at the revision pinned in
-`lake-manifest.json`). Library commit: `f2cbaa1ba76095f448d589c3ad7d039841acd7ff`, 2026-12-22.
+`lake-manifest.json`). Library commit: `725f608a4e4b678ba2b0229c5274a9f74dfb3628`, 2026-12-23.
 The main file is the library's file as of commit `8fe940b75e1997b5697f10452d5dea5f543e1365`.
 
-The [index](INDEX.md) links all 2,024 Lean modules. Its first table lists the 1024 files
+The [index](INDEX.md) links all 2,259 Lean modules. Its first table lists the 1259 files
 beyond the first 1,000 shown on GitHub.
 
 The [sparse Wilson comparison](Aperanton/SparseWilson4D.lean) accompanies Sections 6.2
@@ -18,22 +18,22 @@ below).
 
 ## 1. What is in the folder
 
-* `Aperanton/`: 2,024 library modules. 914 are the main module and every library module it
-  imports, down to Mathlib. 1110 more are the modules cited beside the main file that it does not
+* `Aperanton/`: 2,259 library modules. 914 are the main module and every library module it
+  imports, down to Mathlib. 1345 more are the modules cited beside the main file that it does not
   import, with their imports; among them are the roots entered after the main file (section 4)
   and every module of the library that the preprint names.
   `MODULES.tab.txt` lists every module with its root line in the library and its place.
 * `Aperanton.lean`: the root file. It imports the main module, then the cited modules.
 * `lakefile.toml`, `lean-toolchain`, `lake-manifest.json`: the package files of the library.
 * `Probes/`: for each module that has one, the axiom probe `Axioms_<Module>.lean` and its
-  record `Axioms_<Module>.out` (2,808 files).
+  record `Axioms_<Module>.out` (2,890 files).
 * `records/`: the records of the five entries of the main module (the root builds, the probe
   runs, the compiles of the text alone before the entries).
 * `timeline/`: the dated records of the two folders of the library at the commit above. For each
   root, the commit that entered it and the time of that commit; for each file, the commit that
   created it, the time of that commit, and the SHA-256 of its content (`timeline/README.md`).
 * `The mass gap of four-dimensional Yang-Mills theory from the Wilson lattice - Edwin Boston III - 2026-12-12.md`:
-  the preprint, as its text stood on 2026-12-22. Each statement it marks **Proven** names the
+  the preprint, as its text stood on 2026-12-23. Each statement it marks **Proven** names the
   Lean declarations that state it.
 * `MANIFEST.sha256.txt`: every file with its SHA-256, its size and, for a library file, its git
   blob at the library commit above. `SHA256SUMS`: the same digests in the form `sha256sum -c`
@@ -48,7 +48,7 @@ files of the library at the commit above. The module list follows both `import` 
 1. Install `elan` (the Lean toolchain manager). The file `lean-toolchain` selects Lean 4.35.0.
 2. In this folder: `lake exe cache get` (the compiled files of Mathlib at the pinned revision).
 3. `lake build Aperanton.ClayMasterAssembly4D` compiles the main module and the 913 library
-   modules it imports. `lake build` compiles all 2,024.
+   modules it imports. `lake build` compiles all 2,259.
 4. The axioms: `lake env lean Probes/ClayMasterAssembly4D/Axioms_ClayMasterAssembly4D.lean`.
    Compare the output with `Probes/ClayMasterAssembly4D/Axioms_ClayMasterAssembly4D.out`:
    58 statements; 57 depend on `propext`, `Classical.choice`, `Quot.sound` and one
@@ -89,17 +89,28 @@ includes the exit code on the last line.
 A build of this folder from an empty `.lake` directory was not run before the folder was
 written. The files are the library's, and every import of a file of the folder is a file of the
 folder or of a pinned dependency (Mathlib, Batteries). The library's own records are the build of
-record. At the commit above the record of the last entry (`timeline/build_set1222ke.verdict.txt`)
-reads: the module of root 2127 built with no error line, and the root file of the commit, 2,127
+record. At the commit above the record of the last entry (`timeline/build_set1223kg.verdict.txt`)
+reads: the module of root 2354 built with no error line, and the root file of the commit, 2,354
 lines, elaborated as a file of imports with no error line.
 
 ## 4. The roots entered after the main file
 
-The library's root file has 2,127 lines at the commit above; the main file is root 1264. The
-863 modules of the roots 1265 to 2127 are in this folder with their imports and their probes.
-Each probe record `Probes/<Module>/Axioms_<Module>.out` lists the axioms of every statement of
-its module; for the roots 1338 to 2127 (18,831 statements in 790 modules) every statement
-depends on `propext`, `Classical.choice` and `Quot.sound` only.
+The library's root file has 2,354 lines at the commit above; the main file is root 1264. The 1090
+modules of the roots 1265 to 2354 are in this folder with their imports. 897 of them have their
+probe in `Probes/`; 193 have none at the commit above. Each probe record
+`Probes/<Module>/Axioms_<Module>.out` lists the axioms of every statement of its module; for the
+roots 1338 to 2354, 824 modules have a probe record (19,631 statements), and every statement of
+these records depends on `propext`, `Classical.choice` and `Quot.sound` only.
+
+The 193 modules with no probe record are those of the roots 2131 to 2180, 2182 to 2186, 2190 to
+2191, 2193 to 2208, 2210 to 2211, 2213 to 2218, 2220 to 2221, 2223 to 2226, 2228, 2230 to 2231,
+2233 to 2236, 2238 to 2240, 2242, 2244 to 2245, 2247, 2249 to 2251, 2253 to 2264, 2266 to 2271,
+2273 to 2281, 2283 to 2287, 2289 to 2290, 2292, 2294 to 2298, 2300 to 2303, 2305 to 2307, 2309 to
+2327, 2330 to 2340, 2342 to 2347, 2349 to 2354. Each of them entered the library after
+`lake build` of the module ended with no error line and the root file, with the line of the
+module, elaborated as a file of imports with no error line: its record of entry in the library, a
+file `build_set<tag>.verdict.txt`, names the module and reads so. The run of `#print axioms` on
+the statements of these modules is owed.
 
 The roots entered on 2026-12-15:
 
@@ -757,14 +768,18 @@ interval of root 1973.
   a block at a distance between `4` and `M − 1` from `z₀`, a set that carries no hypothesis
   (`concentricBall_second_variation_of_farPlaquettes_le`).
 
-The roots entered after those, later on 2026-12-22 (2020 to 2127), from 06:05:49 to 21:23:34 at
-the offset −05:00 from UTC. Each module's header states its statements with every hypothesis they
-take, and the table below lists the modules. For each root, `timeline/ROOTS.tsv` gives the commit
-of the library that entered it and the time of that commit; the second list below gives that time
-and the subject of the module for each of these 108 roots. The first bullets cite statements of
-these roots on the first rung of SU(2), in the notation of the bullets on the roots 1978 to 2019:
-the slice is `fun _ : Fin 3 ↦ 2 * 2`, the weight of the slice is `spatW SU2Group (wilsonP χ β) V`,
-`q` is its integral over the slice, and the window is `32956/100000 ≤ β ≤ 32957/100000`.
+The roots entered after those, on 2026-12-22 and on 2026-12-23 (2020 to 2354), from 2026-12-22
+06:05:49 to 2026-12-23 17:52:56 at the offset −05:00 from UTC. Each module's header states its
+statements with every hypothesis they take, and the table below lists the modules. For each root,
+`timeline/ROOTS.tsv` gives the commit of the library that entered it and the time of that commit;
+the second list below gives that time and the subject of the module for each of these 335 roots.
+The first bullets cite statements of these roots on the first rung of SU(2), in the notation of
+the bullets on the roots 1978 to 2019: the slice is `fun _ : Fin 3 ↦ 2 * 2`, the weight of the
+slice is `spatW SU2Group (wilsonP χ β) V`, `q` is its integral over the slice, and the window is
+`32956/100000 ≤ β ≤ 32957/100000`. The bullets after them cite statements of later roots on the
+link force of SU(2) in four dimensions: there `N` is a periodic box, `Ex β N` is
+`ymExpect4D SU2Group (charPlaq SU2Group su2FundRep) β N`, the mean under Wilson's weight at the
+coupling `β`, and `χ` is `charPlaq SU2Group su2FundRep`.
 
 * 2059, 2077, the first rung from the trace of one step. If for every `β` of the window the
   integral over the slice of the weight of the slice times the layer on the diagonal,
@@ -828,208 +843,709 @@ the slice is `fun _ : Fin 3 ↦ 2 * 2`, the weight of the slice is `spatW SU2Gro
   spin `k/2` at the link is at most `(2^k/(k+1)!)²` times the sum over `k` successive choices of
   an index at each end of the product of their coefficients `t` times the integral of the family
   left with the `k` bonds through the link (`spinF_le_peel`).
+* 2328, the fourth cumulant of the link force. For a link `e` of a box `N` with `2 ≤ N μ` at every
+  `μ`: `stapleSum e U` is the sum of `χ` over the six plaquettes on `e`, `linkForce e U` is minus
+  `stapleSum e` at `U` with the link `e` multiplied by `su2DiagRot (π / 2)`, `stapleMean β e` and
+  `stapleVariance β e` are the mean and the variance of `stapleSum e U` under `Ex β N`, and
+  `forceCumulant4 β e` is the mean of `linkForce e U ^ 4` less three times the square of the mean
+  of `linkForce e U ^ 2`. At every real `β`,
+  `β ^ 3 * forceCumulant4 β e = 3 * β * stapleVariance β e - 3 * stapleMean β e`
+  (`force_fourth_cumulant`). If also `N e.2 = 2 * m` with `2 ≤ m`, and `0 < β`, then
+  `-36 ≤ β ^ 3 * forceCumulant4 β e` and `β ^ 3 * forceCumulant4 β e ≤ -36 + forceConstant / β`
+  (`force_fourth_cumulant_bounds`), with `forceConstant` equal to
+  `108 * momentTwo + 18 * momentOne`, `momentOne` to `3 / Real.exp 1 * (9 / 4)` and `momentTwo` to
+  `(4 / Real.exp 1) ^ 2 * 4`.
+* 2348, the link force with three plaquette energies. On the cubic box of side `M` (`N` is
+  `cube4 M`): `mark β q U` is `β` times the defect `2 - χ` of the plaquette `q` less the mean of
+  that, `cum4 β p q t u` is the fourth cumulant of four such centred energies, and
+  `forceCum4 β e q t u` is the connected four-point function of `β * linkForce e U ^ 2` less its
+  mean with `mark β q`, `mark β t` and `mark β u`: the mean of the product of the four, less the
+  three products of the mean of two of them with the mean of the other two. For `2 ≤ M`, every
+  real `β`, a link `e` and three plaquettes `q`, `t`, `u` outside `linkStaplePlaquettes N e`:
+  `β * forceCum4 β e q t u = -∑ p ∈ linkStaplePlaquettes N e, cum4 β p q t u`
+  (`beta_mul_forceCum4`). For `M = 2 * m` with `2 ≤ m`, `2 ≤ T`, `16 * T ^ 36 ≤ M` and
+  `(T : ℝ) ^ 300 ≤ β`, a site `z`, a direction `μ₀`, a lattice position `y` with
+  `infNormZ4 y + 1 ≤ 2 * (4 * T)` and three faces `a₂`, `a₃`, `a₄` with positions in
+  `boxZ4 (2 * (4 * T))` whose plaquettes `liftFace z a₂`, `liftFace z a₃`, `liftFace z a₄` are
+  outside `linkStaplePlaquettes N (atSite z y, μ₀)`: `T` times the square of the sum of
+  `β * forceCum4 β (atSite z y, μ₀) (liftFace z a₂) (liftFace z a₃) (liftFace z a₄)` and of
+  `quad (starFace y μ₀ a) a₂ a₃ a₄` summed over `a : {ν : Fin 4 // ν ≠ μ₀} × Bool`, the six faces
+  of the link, is at most `9216 * quadPrice` (`star_quad_window`).
 * The first rung at this commit. Every statement of the folder that concludes the first rung of
   SU(2) takes a hypothesis. `su2_first_rung_from_tenth_of_rest` takes the one above: the bound, at
   every `β` of the window, of the two sums after the leading one by `191/10000` of the integral of
   the whole cut layer.
 
-The time of entry on 2026-12-22 (offset −05:00) and the subject of each root from 2020 to 2127:
+The day and the time of entry (offset −05:00) and the subject of each root from 2020 to 2354:
 
-* 2020, 06:05:49: the second moment of a walk of SU(2) that may repeat the links off its free set.
-* 2021, 06:19:00: the second difference of a box mean in a frame that moves with the parameter.
-* 2022, 06:29:02: the first variation of a function with second differences bounded by a form.
-* 2023, 07:14:31: the Haar moments of products of linear forms on SU(2) up to the sixth order.
-* 2024, 07:19:32: the covariance of a product with a walk of SU(2) through free links on the
-  slice, and the lower end of the second moment of a walk.
-* 2025, 07:22:21: second differences of the matrix exponential and of plaquette words.
-* 2026, 07:26:14: the square mean of a kernel of positive type is at most the square of the mean
-  of its diagonal.
-* 2027, 07:29:46: the characters of the closed walks are eigenfunctions of the layer of SU(2).
-* 2028, 07:40:25: second differences of a plaquette term of the chart field at one and at two
+* 2020, 2026-12-22 06:05:49: the second moment of a walk of SU(2) that may repeat the links off
+  its free set.
+* 2021, 2026-12-22 06:19:00: the second difference of a box mean in a frame that moves with the
+  parameter.
+* 2022, 2026-12-22 06:29:02: the first variation of a function with second differences bounded by
+  a form.
+* 2023, 2026-12-22 07:14:31: the Haar moments of products of linear forms on SU(2) up to the sixth
+  order.
+* 2024, 2026-12-22 07:19:32: the covariance of a product with a walk of SU(2) through free links
+  on the slice, and the lower end of the second moment of a walk.
+* 2025, 2026-12-22 07:22:21: second differences of the matrix exponential and of plaquette words.
+* 2026, 2026-12-22 07:26:14: the square mean of a kernel of positive type is at most the square of
+  the mean of its diagonal.
+* 2027, 2026-12-22 07:29:46: the characters of the closed walks are eigenfunctions of the layer of
+  SU(2).
+* 2028, 2026-12-22 07:40:25: second differences of a plaquette term of the chart field at one and
+  at two backgrounds.
+* 2029, 2026-12-22 07:50:26: closed walks with no backtracking on the torus of side four.
+* 2030, 2026-12-22 07:57:57: the Haar integral of a product of characters on SU(2), with an open
+  or a closed bond, by its first factor.
+* 2031, 2026-12-22 08:01:54: mixed differences bounded by the geometric mean of the forms, and
+  terms with no linear part.
+* 2032, 2026-12-22 08:04:58: the characters of closed walks are orthonormal, and the layer less
+  their terms is of positive type.
+* 2033, 2026-12-22 08:11:32: a bond of SU(2) followed through the gauge members of the sites of
+  the slice, one site at a time.
+* 2034, 2026-12-22 08:19:42: closed trails of a length are at most the closed walks with no
+  backtracking over twice the length.
+* 2035, 2026-12-22 08:25:45: second differences of the Wilson action of the chart field at one and
+  at two backgrounds.
+* 2036, 2026-12-22 08:34:52: the spin one half part of the trace of one step of the layer of SU(2)
+  under the law of the slice.
+* 2037, 2026-12-22 08:40:24: jets of finite differences in a ring with a multiplier bound and a
+  norm, and their products.
+* 2038, 2026-12-22 08:49:40: entries of the sum of squares from the covariance rules of SU(2) on
+  the slice.
+* 2039, 2026-12-22 08:52:44: the multiplier bound one on the unitary matrices, and the jets of a
+  link at several backgrounds.
+* 2040, 2026-12-22 08:57:12: the exponent of the spin one half part of the trace as a sum over
+  rooted closed trails, and its bound by the numbers of closed walks.
+* 2041, 2026-12-22 09:02:48: the first rung of SU(2) at the bar 49/2000, by eight stages of the
+  chain of root 1994.
+* 2042, 2026-12-22 09:06:14: the second difference over three backgrounds of a plaquette term of
+  the chart field.
+* 2043, 2026-12-22 09:09:36: walks from a site by a list of moves, and their codes on the torus of
+  side four.
+* 2044, 2026-12-22 09:33:43: the exponent of the spin one half part of the trace with a family of
+  closed trails at the covered lengths.
+* 2045, 2026-12-22 09:38:00: the cycles of the lengths four and six on the torus of side four, as
+  walks with their free links.
+* 2046, 2026-12-22 09:46:14: jets of the stapled path and its differences at one, two and three
   backgrounds.
-* 2029, 07:50:26: closed walks with no backtracking on the torus of side four.
-* 2030, 07:57:57: the Haar integral of a product of characters on SU(2), with an open or a closed
-  bond, by its first factor.
-* 2031, 08:01:54: mixed differences bounded by the geometric mean of the forms, and terms with no
-  linear part.
-* 2032, 08:04:58: the characters of closed walks are orthonormal, and the layer less their terms
-  is of positive type.
-* 2033, 08:11:32: a bond of SU(2) followed through the gauge members of the sites of the slice,
-  one site at a time.
-* 2034, 08:19:42: closed trails of a length are at most the closed walks with no backtracking over
-  twice the length.
-* 2035, 08:25:45: second differences of the Wilson action of the chart field at one and at two
-  backgrounds.
-* 2036, 08:34:52: the spin one half part of the trace of one step of the layer of SU(2) under the
-  law of the slice.
-* 2037, 08:40:24: jets of finite differences in a ring with a multiplier bound and a norm, and
-  their products.
-* 2038, 08:49:40: entries of the sum of squares from the covariance rules of SU(2) on the slice.
-* 2039, 08:52:44: the multiplier bound one on the unitary matrices, and the jets of a link at
-  several backgrounds.
-* 2040, 08:57:12: the exponent of the spin one half part of the trace as a sum over rooted closed
-  trails, and its bound by the numbers of closed walks.
-* 2041, 09:02:48: the first rung of SU(2) at the bar 49/2000, by eight stages of the chain of root
-  1994.
-* 2042, 09:06:14: the second difference over three backgrounds of a plaquette term of the chart
-  field.
-* 2043, 09:09:36: walks from a site by a list of moves, and their codes on the torus of side four.
-* 2044, 09:33:43: the exponent of the spin one half part of the trace with a family of closed
-  trails at the covered lengths.
-* 2045, 09:38:00: the cycles of the lengths four and six on the torus of side four, as walks with
-  their free links.
-* 2046, 09:46:14: jets of the stapled path and its differences at one, two and three backgrounds.
-* 2047, 09:50:58: ceilings of the entries of the pairs of the cycles of the lengths four and six.
-* 2048, 09:58:27: the error of the share of a rung in a moving frame, from covariances on the box.
-* 2049, 10:07:25: the number of the exponent of the spin one half part of the trace on the slice
-  of side four, at the window of the first rung.
-* 2050, 10:11:28: every closed trail of four steps on the torus of side four is a square or a
-  line, every one of six steps is a cycle of the family, and the ceilings of their second moments.
-* 2051, 10:15:14: the error of the share with changes of mean zero, and covariances of sums of
-  local terms on a box.
-* 2052, 10:30:43: the spin one half part of the trace of one step on the slice of side four, at
-  the window of the first rung, is at most a number.
-* 2053, 10:54:52: the sum over the pairs of the cycles of the lengths four and six, by the
-  translations of the torus.
-* 2054, 11:02:20: the dial derivative of the free energy of a box, and its second difference over
-  three energies is affine in the dial.
-* 2055, 11:04:40: the floor of the weighted second moments of the cycles of the lengths four and
-  six.
-* 2056, 11:24:29: the Haar integral of a product of characters on SU(2) by its first factor, at
-  every number of factors.
-* 2057, 11:36:12: the share of a rung in the dial for three families of potentials on one box.
-* 2058, 11:47:51: a family of bonds of SU(2) followed through the gauge members of the sites of
-  the slice, at every number of ends at a site.
-* 2059, 11:51:30: the centred condition of the first rung from the trace of one step, the pairs
-  and the floor of an index set.
-* 2060, 11:53:41: the dilation of a box, and the law in the dial of the free energies with no
-  derivative.
-* 2061, 11:58:16: the cycles of the length eight on the torus of side four, as walks with their
-  free links.
-* 2062, 12:07:43: the ceilings of the entries of the pairs with a cycle of the length eight.
-* 2063, 12:38:58: powers of one character against a product at a site of SU(2), by the number of
-  fused factors.
-* 2064, 12:41:29: a chain of small dilations, and the law in the dial from the chart laws alone.
-* 2065, 13:18:22: the sum over the pairs of a cycle of the length eight and a cycle of the lengths
+* 2047, 2026-12-22 09:50:58: ceilings of the entries of the pairs of the cycles of the lengths
   four and six.
-* 2066, 13:20:47: the law in the dial on the boxes of the fluctuations for three families of
-  potentials, with a majorant.
-* 2067, 13:33:54: the cycles of the lengths four, six and eight have different sets of links.
-* 2068, 13:51:16: the sum over the pairs of two cycles of the length eight, by the cycles through
-  a link.
-* 2069, 13:55:13: the dilation defect of a function analytic on a disc, by Cauchy estimates.
-* 2070, 14:03:50: the square of a bond of SU(2) less one in a family of bonds, with its two ends
-  integrated.
-* 2071, 14:08:27: the floor of the weighted second moments of the cycles of the lengths four, six
-  and eight.
-* 2072, 14:11:29: the exponent of the spin one half part of the trace with families that cover a
-  part of a length.
-* 2073, 14:14:43: the sum over the pairs of the cycles of the lengths four, six and eight.
-* 2074, 14:18:18: the dilation defect of an integrated potential is the fibre mean of the joint
-  defect.
-* 2075, 14:30:50: the trace of one step of the layer of SU(2), split into the spin one half part
-  and the part with a spin from one on a link.
-* 2076, 14:39:56: two bonds of SU(2) summed over the sets of links, against the weight of the
-  slice.
-* 2077, 14:44:11: the first rung of SU(2) from the start 1/10, from the trace of one step alone.
-* 2078, 14:45:42: the dilation defect of a differentiable term on a complex chart, and its change
-  along a line.
-* 2079, 14:48:21: the layer with the spin one at one link, summed over the sets of the other
+* 2048, 2026-12-22 09:58:27: the error of the share of a rung in a moving frame, from covariances
+  on the box.
+* 2049, 2026-12-22 10:07:25: the number of the exponent of the spin one half part of the trace on
+  the slice of side four, at the window of the first rung.
+* 2050, 2026-12-22 10:11:28: every closed trail of four steps on the torus of side four is a
+  square or a line, every one of six steps is a cycle of the family, and the ceilings of their
+  second moments.
+* 2051, 2026-12-22 10:15:14: the error of the share with changes of mean zero, and covariances of
+  sums of local terms on a box.
+* 2052, 2026-12-22 10:30:43: the spin one half part of the trace of one step on the slice of side
+  four, at the window of the first rung, is at most a number.
+* 2053, 2026-12-22 10:54:52: the sum over the pairs of the cycles of the lengths four and six, by
+  the translations of the torus.
+* 2054, 2026-12-22 11:02:20: the dial derivative of the free energy of a box, and its second
+  difference over three energies is affine in the dial.
+* 2055, 2026-12-22 11:04:40: the floor of the weighted second moments of the cycles of the lengths
+  four and six.
+* 2056, 2026-12-22 11:24:29: the Haar integral of a product of characters on SU(2) by its first
+  factor, at every number of factors.
+* 2057, 2026-12-22 11:36:12: the share of a rung in the dial for three families of potentials on
+  one box.
+* 2058, 2026-12-22 11:47:51: a family of bonds of SU(2) followed through the gauge members of the
+  sites of the slice, at every number of ends at a site.
+* 2059, 2026-12-22 11:51:30: the centred condition of the first rung from the trace of one step,
+  the pairs and the floor of an index set.
+* 2060, 2026-12-22 11:53:41: the dilation of a box, and the law in the dial of the free energies
+  with no derivative.
+* 2061, 2026-12-22 11:58:16: the cycles of the length eight on the torus of side four, as walks
+  with their free links.
+* 2062, 2026-12-22 12:07:43: the ceilings of the entries of the pairs with a cycle of the length
+  eight.
+* 2063, 2026-12-22 12:38:58: powers of one character against a product at a site of SU(2), by the
+  number of fused factors.
+* 2064, 2026-12-22 12:41:29: a chain of small dilations, and the law in the dial from the chart
+  laws alone.
+* 2065, 2026-12-22 13:18:22: the sum over the pairs of a cycle of the length eight and a cycle of
+  the lengths four and six.
+* 2066, 2026-12-22 13:20:47: the law in the dial on the boxes of the fluctuations for three
+  families of potentials, with a majorant.
+* 2067, 2026-12-22 13:33:54: the cycles of the lengths four, six and eight have different sets of
   links.
-* 2080, 14:50:39: the spin one half part of the trace of one step on the slice of side four, with
-  the lines and the cycles of the length eight.
-* 2081, 14:55:37: the weights of the closed walks of one bond and of two bonds, by the numbers of
-  the walks with no backtracking.
-* 2082, 14:59:04: the mean over the gauge members of a product of characters of every spin of
-  bonds of SU(2) is not negative.
-* 2083, 15:01:55: the layer with the spin one at one link, by the numbers of the walks through the
-  link.
-* 2084, 15:04:48: the first rung of SU(2) from the part of the trace of one step with a spin from
-  one on a link.
-* 2085, 15:07:34: the displacement of the minimiser of a layered energy under a change at one end.
-* 2086, 15:17:44: words of constant matrices and exponentials on a complex chart, and their
-  dilation defect.
-* 2087, 15:21:15: a character of SU(2) against polynomials of characters at a site, by the
-  derivatives of the polynomials.
-* 2088, 15:31:49: the second difference of three points of minimum of a layered energy, as a
-  system over the layers.
-* 2089, 15:34:20: the part of the trace of one step of SU(2) with a spin from one on a link, cut
-  at the spin three.
-* 2090, 15:45:52: a plaquette term of the chart field is the real part of the trace of a word of
-  four letters on the complexified chart, and its dilation defect.
-* 2091, 16:25:49: the displacement of a minimiser decays, from the joint modulus, by weighted tail
-  sums.
-* 2092, 16:29:03: a cold sequence from a step with violations of scaling of the power three halves
-  of the coupling.
-* 2093, 16:46:59: the derivatives of the characters of the spins of SU(2), and the cone of their
-  sums with coefficients that are not negative.
-* 2094, 16:50:17: the layer of SU(2) cut at the spin three, split by the first two links in a
-  rank.
-* 2095, 16:52:57: the second difference of three points of minimum decays, from the joint modulus.
-* 2096, 16:55:35: a cold sequence from any powers at finitely many rungs and losses of the power
-  three halves after them.
-* 2097, 17:05:13: the layer with the spin one at one link on the slice of side four, at the window
-  of the first rung, is at most a number.
-* 2098, 17:12:19: a flat chain of layers in the layer format, and the couplings of its
+* 2068, 2026-12-22 13:51:16: the sum over the pairs of two cycles of the length eight, by the
+  cycles through a link.
+* 2069, 2026-12-22 13:55:13: the dilation defect of a function analytic on a disc, by Cauchy
+  estimates.
+* 2070, 2026-12-22 14:03:50: the square of a bond of SU(2) less one in a family of bonds, with its
+  two ends integrated.
+* 2071, 2026-12-22 14:08:27: the floor of the weighted second moments of the cycles of the lengths
+  four, six and eight.
+* 2072, 2026-12-22 14:11:29: the exponent of the spin one half part of the trace with families
+  that cover a part of a length.
+* 2073, 2026-12-22 14:14:43: the sum over the pairs of the cycles of the lengths four, six and
+  eight.
+* 2074, 2026-12-22 14:18:18: the dilation defect of an integrated potential is the fibre mean of
+  the joint defect.
+* 2075, 2026-12-22 14:30:50: the trace of one step of the layer of SU(2), split into the spin one
+  half part and the part with a spin from one on a link.
+* 2076, 2026-12-22 14:39:56: two bonds of SU(2) summed over the sets of links, against the weight
+  of the slice.
+* 2077, 2026-12-22 14:44:11: the first rung of SU(2) from the start 1/10, from the trace of one
+  step alone.
+* 2078, 2026-12-22 14:45:42: the dilation defect of a differentiable term on a complex chart, and
+  its change along a line.
+* 2079, 2026-12-22 14:48:21: the layer with the spin one at one link, summed over the sets of the
+  other links.
+* 2080, 2026-12-22 14:50:39: the spin one half part of the trace of one step on the slice of side
+  four, with the lines and the cycles of the length eight.
+* 2081, 2026-12-22 14:55:37: the weights of the closed walks of one bond and of two bonds, by the
+  numbers of the walks with no backtracking.
+* 2082, 2026-12-22 14:59:04: the mean over the gauge members of a product of characters of every
+  spin of bonds of SU(2) is not negative.
+* 2083, 2026-12-22 15:01:55: the layer with the spin one at one link, by the numbers of the walks
+  through the link.
+* 2084, 2026-12-22 15:04:48: the first rung of SU(2) from the part of the trace of one step with a
+  spin from one on a link.
+* 2085, 2026-12-22 15:07:34: the displacement of the minimiser of a layered energy under a change
+  at one end.
+* 2086, 2026-12-22 15:17:44: words of constant matrices and exponentials on a complex chart, and
+  their dilation defect.
+* 2087, 2026-12-22 15:21:15: a character of SU(2) against polynomials of characters at a site, by
+  the derivatives of the polynomials.
+* 2088, 2026-12-22 15:31:49: the second difference of three points of minimum of a layered energy,
+  as a system over the layers.
+* 2089, 2026-12-22 15:34:20: the part of the trace of one step of SU(2) with a spin from one on a
+  link, cut at the spin three.
+* 2090, 2026-12-22 15:45:52: a plaquette term of the chart field is the real part of the trace of
+  a word of four letters on the complexified chart, and its dilation defect.
+* 2091, 2026-12-22 16:25:49: the displacement of a minimiser decays, from the joint modulus, by
+  weighted tail sums.
+* 2092, 2026-12-22 16:29:03: a cold sequence from a step with violations of scaling of the power
+  three halves of the coupling.
+* 2093, 2026-12-22 16:46:59: the derivatives of the characters of the spins of SU(2), and the cone
+  of their sums with coefficients that are not negative.
+* 2094, 2026-12-22 16:50:17: the layer of SU(2) cut at the spin three, split by the first two
+  links in a rank.
+* 2095, 2026-12-22 16:52:57: the second difference of three points of minimum decays, from the
+  joint modulus.
+* 2096, 2026-12-22 16:55:35: a cold sequence from any powers at finitely many rungs and losses of
+  the power three halves after them.
+* 2097, 2026-12-22 17:05:13: the layer with the spin one at one link on the slice of side four, at
+  the window of the first rung, is at most a number.
+* 2098, 2026-12-22 17:12:19: a flat chain of layers in the layer format, and the couplings of its
   neighbouring layers.
-* 2099, 17:15:02: the potentials of the punctured shells at two coarse fields that differ on the
-  innermost shell.
-* 2100, 17:26:12: polynomials of the bonds of a family of SU(2), with a bond through the gauge
-  members at a site.
-* 2101, 17:31:48: the first rung of SU(2) from the leading term and the weight of the terms after
-  it in the cut layer.
-* 2102, 17:34:44: the point of minimum of a flat chain moves little far from a change of its head
-  potential.
-* 2103, 17:41:50: the point of minimum of the chart potential of a clean ring group moves little
-  far from its innermost shell.
-* 2104, 17:47:12: the link action of the kernel on the chart field as traces of words on the
-  complexified chart.
-* 2105, 18:15:12: the second differences of the Jacobian term of the exponential chart are bounded
-  by a form, and its dilation defect in a frame is of the first order.
-* 2106, 18:30:22: the dilation defect on a gauge ball of a complex chart, for a term with a dial
-  and for a term with none.
-* 2107, 18:38:14: the classical frame of a family of potentials in a dial, as the limit of its
-  points of minimum.
-* 2108, 18:47:44: the classical points of minimum of the chart of a clean ring group at two coarse
-  fields.
-* 2109, 19:00:20: the normaliser of SU(2) at the chart field in closed form, and the mean over the
-  pairs of the paths of a coarse link as traces of words.
-* 2110, 19:10:20: the classical points of minimum of the chart of a clean ring group, from the
-  centred potentials.
-* 2111, 19:28:16: the radius of the paths of a coarse link and its logarithm as terms on a gauge
-  ball of the complexified chart, and the centred normaliser of SU(2) with a bound that holds no
-  dial.
-* 2112, 19:31:29: the rule of a bond of SU(2) through a sea of sums of spin characters, with no
-  step back.
-* 2113, 19:36:32: the regional chart potential in the dial, from a law of the normalisers of its
-  coarse links.
-* 2114, 19:55:23: the normaliser of one coarse link of SU(2) in the dial, and the part of peak of
-  the order of the inverse sharpness.
-* 2115, 20:10:20: the chart potential of SU(2) in the dial, and its classical points of minimum at
-  two coarse fields with no hypothesis on the potentials.
-* 2116, 20:16:03: the dilation defect of the regional chart potential as words, normalisers and
-  Jacobians.
-* 2117, 20:22:37: the differences of a holomorphic function of a family on nodes, by its
-  interpolating polynomial.
-* 2118, 20:26:24: the moved background of a regional chart, and a point of minimum as the zero of
-  its own chart.
-* 2119, 20:29:12: the start of the lines of a link at a spin of SU(2), in a sea of sums of spin
-  characters.
-* 2120, 20:36:47: a local point of minimum of a midpoint convex function on a box, its growth, and
-  the bound of a point of minimum by the force at zero.
-* 2121, 20:42:57: the collar and the alignment of the moved background of a regional chart.
-* 2122, 20:47:26: the pair mean of the paths of a coarse link over one, two and three backgrounds,
-  with the bounds of its differences.
-* 2123, 20:51:44: the exact frame of the classical chain at the background moved to its point of
-  minimum.
-* 2124, 21:03:21: the force of a background on the classical chain, and the classical point inside
-  the box.
-* 2125, 21:13:28: the recursion of the spin character of a link of SU(2) at both its ends, in a
-  family of bonds.
-* 2126, 21:19:00: the radius of the paths of a coarse link and its logarithm over one, two and
-  three backgrounds.
-* 2127, 21:23:34: a stencil of coarse fields at an exact frame, and the frames of its classical
-  points.
+* 2099, 2026-12-22 17:15:02: the potentials of the punctured shells at two coarse fields that
+  differ on the innermost shell.
+* 2100, 2026-12-22 17:26:12: polynomials of the bonds of a family of SU(2), with a bond through
+  the gauge members at a site.
+* 2101, 2026-12-22 17:31:48: the first rung of SU(2) from the leading term and the weight of the
+  terms after it in the cut layer.
+* 2102, 2026-12-22 17:34:44: the point of minimum of a flat chain moves little far from a change
+  of its head potential.
+* 2103, 2026-12-22 17:41:50: the point of minimum of the chart potential of a clean ring group
+  moves little far from its innermost shell.
+* 2104, 2026-12-22 17:47:12: the link action of the kernel on the chart field as traces of words
+  on the complexified chart.
+* 2105, 2026-12-22 18:15:12: the second differences of the Jacobian term of the exponential chart
+  are bounded by a form, and its dilation defect in a frame is of the first order.
+* 2106, 2026-12-22 18:30:22: the dilation defect on a gauge ball of a complex chart, for a term
+  with a dial and for a term with none.
+* 2107, 2026-12-22 18:38:14: the classical frame of a family of potentials in a dial, as the limit
+  of its points of minimum.
+* 2108, 2026-12-22 18:47:44: the classical points of minimum of the chart of a clean ring group at
+  two coarse fields.
+* 2109, 2026-12-22 19:00:20: the normaliser of SU(2) at the chart field in closed form, and the
+  mean over the pairs of the paths of a coarse link as traces of words.
+* 2110, 2026-12-22 19:10:20: the classical points of minimum of the chart of a clean ring group,
+  from the centred potentials.
+* 2111, 2026-12-22 19:28:16: the radius of the paths of a coarse link and its logarithm as terms
+  on a gauge ball of the complexified chart, and the centred normaliser of SU(2) with a bound that
+  holds no dial.
+* 2112, 2026-12-22 19:31:29: the rule of a bond of SU(2) through a sea of sums of spin characters,
+  with no step back.
+* 2113, 2026-12-22 19:36:32: the regional chart potential in the dial, from a law of the
+  normalisers of its coarse links.
+* 2114, 2026-12-22 19:55:23: the normaliser of one coarse link of SU(2) in the dial, and the part
+  of peak of the order of the inverse sharpness.
+* 2115, 2026-12-22 20:10:20: the chart potential of SU(2) in the dial, and its classical points of
+  minimum at two coarse fields with no hypothesis on the potentials.
+* 2116, 2026-12-22 20:16:03: the dilation defect of the regional chart potential as words,
+  normalisers and Jacobians.
+* 2117, 2026-12-22 20:22:37: the differences of a holomorphic function of a family on nodes, by
+  its interpolating polynomial.
+* 2118, 2026-12-22 20:26:24: the moved background of a regional chart, and a point of minimum as
+  the zero of its own chart.
+* 2119, 2026-12-22 20:29:12: the start of the lines of a link at a spin of SU(2), in a sea of sums
+  of spin characters.
+* 2120, 2026-12-22 20:36:47: a local point of minimum of a midpoint convex function on a box, its
+  growth, and the bound of a point of minimum by the force at zero.
+* 2121, 2026-12-22 20:42:57: the collar and the alignment of the moved background of a regional
+  chart.
+* 2122, 2026-12-22 20:47:26: the pair mean of the paths of a coarse link over one, two and three
+  backgrounds, with the bounds of its differences.
+* 2123, 2026-12-22 20:51:44: the exact frame of the classical chain at the background moved to its
+  point of minimum.
+* 2124, 2026-12-22 21:03:21: the force of a background on the classical chain, and the classical
+  point inside the box.
+* 2125, 2026-12-22 21:13:28: the recursion of the spin character of a link of SU(2) at both its
+  ends, in a family of bonds.
+* 2126, 2026-12-22 21:19:00: the radius of the paths of a coarse link and its logarithm over one,
+  two and three backgrounds.
+* 2127, 2026-12-22 21:23:34: a stencil of coarse fields at an exact frame, and the frames of its
+  classical points.
+* 2128, 2026-12-22 21:55:55: the lower orders of the differences of the radius of the paths of a
+  coarse link over two and three backgrounds.
+* 2129, 2026-12-22 22:27:25: one bond of SU(2) with further bonds, summed over the sets of links,
+  against the weight of the slice.
+* 2130, 2026-12-22 22:48:12: one bond with further bonds through a link, by the numbers of the
+  walks with no backtracking.
+* 2131, 2026-12-22 23:24:03: the spin of a link of SU(2), summed over the sets of the other links,
+  by the bonds through it.
+* 2132, 2026-12-22 23:27:17: midpoint convexity of the regional chart potential of the stapled
+  block step at a sharpness of the order one, from the closed form of the normaliser.
+* 2133, 2026-12-22 23:31:39: the flat chain of the chart of a clean ring group at a sharpness of
+  the order one, and its response to a term of the outermost shell.
+* 2134, 2026-12-23 00:06:36: the covariance and the second-order bracket under the chart law of a
+  clean ring group at a sharpness of the order one.
+* 2135, 2026-12-23 00:11:31: the box covariance of a core pickup and an outer pickup on the clean
+  ball, at a sharpness of the order one.
+* 2136, 2026-12-23 00:13:57: three bonds through a link of SU(2), by the series of the walks with
+  no backtracking summed over the links at its two ends.
+* 2137, 2026-12-23 00:15:30: the mixed third cumulant and the second difference of an outer pickup
+  on the clean ball, at a sharpness of the order one.
+* 2138, 2026-12-23 00:17:28: the second difference in a coarse link of the mean of an outer pickup
+  on the clean ball, at a sharpness of the order one.
+* 2139, 2026-12-23 00:18:56: the second difference along a curve of coarse fields on the clean
+  ball, with no remainder, at a sharpness of the order one.
+* 2140, 2026-12-23 00:20:49: the second difference in a coarse link of the mean of a sum of local
+  terms on the clean ball, at a sharpness of the order one.
+* 2141, 2026-12-23 00:22:18: the supremum of the centred dilation defect of the regional chart
+  potential on the boxes of a dial, at an exact frame.
+* 2142, 2026-12-23 00:23:48: the second difference of the mean of a sum over a region holds no
+  size of the ball, at a sharpness of the order one.
+* 2143, 2026-12-23 00:25:04: the second variation along a one-parameter subgroup at a coarse link
+  of a sum over a region, at a sharpness of the order one.
+* 2144, 2026-12-23 00:26:36: the second variation at a coarse link of the mean of the plaquette
+  deficits of a region, at a sharpness of the order one.
+* 2145, 2026-12-23 00:28:53: the second variation at a coarse link of the deficits of the
+  plaquettes far from the link, at a sharpness of the order one.
+* 2146, 2026-12-23 00:37:20: the points of minimum of the chart of a clean ring group at two
+  coarse fields, at a sharpness of the order one.
+* 2147, 2026-12-23 00:38:41: the sum over the links of the layers with one link at a spin from
+  three halves, on the slice of side four at the window of the first rung, is at most 303 /
+  1000000 of the total of the weight.
+* 2148, 2026-12-23 00:41:43: the first rung of SU(2) from the sum over the pairs of links in the
+  cut layer alone.
+* 2149, 2026-12-23 00:43:17: the classical points of minimum of the chart of a clean ring group at
+  two coarse fields, at a sharpness of the order one.
+* 2150, 2026-12-23 00:46:04: the exact frames of the classical chain and of a stencil of coarse
+  fields, at a sharpness of the order one.
+* 2151, 2026-12-23 00:48:35: the covariance of a pickup of the inner layers and a pickup of the
+  outer layers, on a flat chain by the positions of the coordinates and on the chart of a clean
+  punctured ring group at a sharpness of the order one.
+* 2152, 2026-12-23 00:53:01: the supremum of the defect at a frame of the classical chain, and the
+  hypothesis hsup of the law in the dial for three families.
+* 2153, 2026-12-23 00:54:11: the second difference of three means along a curve in a moving frame,
+  with no cubic remainder.
+* 2154, 2026-12-23 00:59:21: pickups of the inner shells and of the outer shells of a clean
+  punctured ring group, and their covariance at a sharpness of the order one.
+* 2155, 2026-12-23 01:02:40: the limit at the infinite dial of the second difference of the free
+  energies of three families.
+* 2156, 2026-12-23 01:08:11: the covariance of two sums of local terms over the shells holds no
+  size of the region.
+* 2157, 2026-12-23 01:12:23: the covariance of a sum of local terms with the square of a sum over
+  the shells holds no size of the region.
+* 2158, 2026-12-23 01:18:49: the regional chart coordinates of the links of the shells of a
+  punctured ring group, and the covariance of two functions of the chart that read the inner and
+  the outer shells, at a sharpness of the order one.
+* 2159, 2026-12-23 01:27:06: the second difference of three growth points of a layered energy,
+  from function values.
+* 2160, 2026-12-23 01:29:39: the covariance of two functions of the chart of a clean punctured
+  ring group by the shells they read, at a sharpness of the order one.
+* 2161, 2026-12-23 01:33:33: covariances of sums of local terms of the chart of a clean punctured
+  ring group over its shells, at a sharpness of the order one.
+* 2162, 2026-12-23 01:43:47: the layer forces of the second difference of a chain energy, and
+  three growth points of a chain whose head potential changes.
+* 2163, 2026-12-23 01:48:20: mixed second and third differences of a term on a complex chart, by
+  Cauchy estimates on two complex lines.
+* 2164, 2026-12-23 01:51:37: a step of a curve of chart laws of a clean punctured ring group from
+  sums of local terms, and the second difference of the three means with a constant that holds no
+  size of the region.
+* 2165, 2026-12-23 02:03:44: the rules of a bond through the links of a slice of SU(2), against
+  the weight of the slice.
+* 2166, 2026-12-23 02:05:01: the mask of a chart vector by a set of links, and the two blocks of a
+  coarse link.
+* 2167, 2026-12-23 02:12:34: the first rung of SU(2) from the layer with the cut part at one link
+  and the whole cut weight at every other link.
+* 2168, 2026-12-23 02:15:08: the plaquette terms of the dilation defect as local terms of the
+  chart of a punctured ring group.
+* 2169, 2026-12-23 02:24:40: terms on a doubled chart and their differences over frames, by Cauchy
+  estimates.
+* 2170, 2026-12-23 02:32:30: the word of a plaquette at a moved frame as a word of the doubled
+  chart.
+* 2171, 2026-12-23 02:34:12: the mixed third difference of the classical part of the chart of a
+  punctured ring group, with a constant that holds no size of the lattice.
+* 2172, 2026-12-23 02:35:41: the net arrival of a bond of SU(2) at a site, with no step back at
+  every step of its walk.
+* 2173, 2026-12-23 02:38:48: the changes of the plaquette terms between frames as local terms of
+  the chart of a ring group.
+* 2174, 2026-12-23 02:43:45: the shell couplings of the classical chain of a clean ring group, and
+  its change with the innermost coarse links.
+* 2175, 2026-12-23 02:50:34: real bounds of a term of the doubled chart over two and three frames.
+* 2176, 2026-12-23 02:56:57: the head source of the second difference of the classical frames at
+  three coarse fields.
+* 2177, 2026-12-23 03:05:00: the second difference of the classical frames of a clean ring group
+  at three coarse fields.
+* 2178, 2026-12-23 03:08:20: the link action of the kernel at a moved frame as a term of the
+  doubled chart.
+* 2179, 2026-12-23 03:19:17: the radius of the paths of a coarse link at a moved frame as a term
+  of the doubled chart.
+* 2180, 2026-12-23 03:28:56: the frames of two coarse fields are moves of one another by the
+  classical point of the chart.
+* 2181, 2026-12-23 03:30:15: a centre-flux sector under its fourth power when both sides of its
+  plane are doubled.
+* 2182, 2026-12-23 03:34:25: the terms of a coarse link that read its two blocks, their shells and
+  their counts.
+* 2183, 2026-12-23 03:35:58: the moves between the frames of three coarse fields and their second
+  difference.
+* 2184, 2026-12-23 03:43:42: Lipschitz constants on a box of the real functionals of a term and of
+  a doubled term over frames.
+* 2185, 2026-12-23 03:45:02: the slices of a point of the chain at the links of a shell, and the
+  gauges of a move of the frame.
+* 2186, 2026-12-23 03:54:25: the link action of a coarse link over one, two and three frames on
+  the regional box.
+* 2187, 2026-12-23 04:12:53: the flux under the defect on a box with unequal sides.
+* 2188, 2026-12-23 04:14:08: the defect of a box with unequal sides from the cubes.
+* 2189, 2026-12-23 04:16:49: the area law with a logarithm for a centre flux, from cold cubes.
+* 2190, 2026-12-23 04:28:13: the frames of a curve of coarse fields at one innermost link, and the
+  moves between them.
+* 2191, 2026-12-23 04:29:32: slopes of the part of peak in the radius and in the dial, and their
+  composites on a box.
+* 2192, 2026-12-23 04:37:32: the area law with a logarithm for a centre flux, from one cold box.
+* 2193, 2026-12-23 04:49:48: the model of a normaliser with a radius term, its logarithm and the
+  part of peak, over one, two and three frames on a box.
+* 2194, 2026-12-23 05:20:41: the normaliser of a coarse link of SU(2) over one, two and three
+  frames on the regional box.
+* 2195, 2026-12-23 05:22:13: the law in the dial of a curve of frames of a clean ring group from
+  its local step data.
+* 2196, 2026-12-23 05:42:34: the Jacobian terms of the dilation defect as local terms of the chart
+  of a ring group.
+* 2197, 2026-12-23 05:47:52: the spin one at an index of a family of SU(2), by the bonds from its
+  two ends, in a sea of sums of spin characters.
+* 2198, 2026-12-23 05:51:13: the telescope of the pyramid's mean down the levels, and the two
+  ladder bounds from rung identities.
+* 2199, 2026-12-23 05:54:50: the net arrival of a bond of SU(2) with the whole term of x, at every
+  step of its walk.
+* 2200, 2026-12-23 05:56:17: the local data of a step of a curve from the terms of three frames,
+  and families of local terms over a sum of index types.
+* 2201, 2026-12-23 06:02:14: the spin one at a link of the slice of SU(2), by the bonds through it
+  from its two ends, against the weight of the slice.
+* 2202, 2026-12-23 06:09:07: the spin one of a family of SU(2), by the net arrivals at its base of
+  the bonds from its far site.
+* 2203, 2026-12-23 06:16:05: the regional chart potential and its centred dilation defect at an
+  exact frame as sums of local terms.
+* 2204, 2026-12-23 06:19:50: the net arrival of a bond through the links of a slice of SU(2),
+  against the weight of the slice.
+* 2205, 2026-12-23 06:22:35: a curve of exact frames with moves of the first order, and the curve
+  of coarse fields at one innermost link as such a curve.
+* 2206, 2026-12-23 06:23:53: the split of the ladder's exponential moment along a decomposition of
+  the finest function.
+* 2207, 2026-12-23 06:35:38: rotation invariance of a two-point function at every separation, from
+  short separations.
+* 2208, 2026-12-23 06:37:09: the constants of a step of a curve of frames and their scaling in the
+  step (real numbers; no lattice).
+* 2209, 2026-12-23 06:54:13: the fourth cumulant of a reflected pair from its third cumulant, by
+  reflection positivity.
+* 2210, 2026-12-23 06:58:00: rotation invariance of a many-point function at every separation,
+  from short separations.
+* 2211, 2026-12-23 07:00:05: the layers of the exterior of the pyramid as rung terms of a nested
+  chain of link sets.
+* 2212, 2026-12-23 07:10:36: the dial identity of the means and the covariances of Wilson's
+  measure, and of the cube field.
+* 2213, 2026-12-23 07:14:00: the two ladder bounds from the oscillation of the pinned block and
+  the level differences.
+* 2214, 2026-12-23 07:24:14: the local step data of the chart potentials of SU(2) along a curve of
+  exact frames.
+* 2215, 2026-12-23 07:26:43: the ladder bounds from contractions of the level blocks at the rungs
+  and the level differences.
+* 2216, 2026-12-23 07:32:56: the law in the dial from local step data, with one radius for every
+  countable index type.
+* 2217, 2026-12-23 07:34:16: rotation invariance of a many-point function from separate
+  analyticity in each direction.
+* 2218, 2026-12-23 07:35:37: the two ladder bounds of a sum of functions of the finest lattice.
+* 2219, 2026-12-23 07:39:14: the four-point clause of the cube field from a three-point floor of a
+  reflected pair.
+* 2220, 2026-12-23 07:44:23: o(4) invariance of a many-point function at every separation, from
+  one turn at short separations.
+* 2221, 2026-12-23 07:52:08: the constants of a step in the dial, and the constant of the step law
+  (real numbers; no lattice and no group).
+* 2222, 2026-12-23 07:54:31: the third cumulant of a reflected pair with a half of the action from
+  the slope in the coupling.
+* 2223, 2026-12-23 08:08:55: the law in the dial of the chart potentials of SU(2) along a curve of
+  exact frames.
+* 2224, 2026-12-23 08:14:32: o(4) invariance of a many-point function from the words of the
+  semigroup of one direction.
+* 2225, 2026-12-23 08:24:01: the first rung of SU(2) from the spin one at one link in the sea cut
+  at the spin one.
+* 2226, 2026-12-23 08:27:41: the stiffness in the dial of the integrated chart boxes of SU(2)
+  along a curve of exact frames.
+* 2227, 2026-12-23 08:37:19: the three-point floor of a reflected pair from the slope of its
+  two-point function in the coupling.
+* 2228, 2026-12-23 08:39:24: the law and the stiffness in the dial of SU(2) with a constant free
+  of the first dial.
+* 2229, 2026-12-23 08:50:16: the entropy group of a party embeds in the product of the entropy
+  groups of the others.
+* 2230, 2026-12-23 08:53:38: the tail of a box law outside a smaller box, and the free energies of
+  the two boxes (every dimension; no derivative of the potential).
+* 2231, 2026-12-23 08:58:34: the stiffness of the whole chart boxes of SU(2) in the dial along a
+  curve of exact frames.
+* 2232, 2026-12-23 08:59:51: a fixed point of the sharp doubling map is zero or above a floor, in
+  dimensions two, three and four.
+* 2233, 2026-12-23 09:01:24: o(4) invariance of a many-point function from limits of bounded
+  extensions at the configurations in general position.
+* 2234, 2026-12-23 09:03:08: the frames of a curve of coarse fields that moves every link of the
+  innermost shell, and the moves between them.
+* 2235, 2026-12-23 09:06:09: a curve of exact frames from a curve of coarse fields that moves
+  every link of the innermost shell.
+* 2236, 2026-12-23 09:10:20: the stiffness in the dial of the fibre integral of the stapled step
+  of SU(2).
+* 2237, 2026-12-23 09:12:07: doubling of the swap defect as squaring in a coordinate, and the bose
+  law of the channel weight.
+* 2238, 2026-12-23 09:16:58: o(4) invariance of the many-point functions of a multi-channel family
+  from its words of bumps.
+* 2239, 2026-12-23 09:18:43: the couplings of the punctured shells at two coarse fields that
+  differ on any shell.
+* 2240, 2026-12-23 09:24:12: the slope in the dial of the stiffness of the fibre integral of the
+  stapled step of SU(2).
+* 2241, 2026-12-23 09:27:06: the entropy of a frame summed over the places is the logarithm of its
+  height.
+* 2242, 2026-12-23 09:37:45: the second rung of SU(2) from the doubly centred layer on an interval
+  of couplings.
+* 2243, 2026-12-23 09:39:14: the slope inequality on the power window of SU(2), with no hypothesis
+  on the measure.
+* 2244, 2026-12-23 09:44:38: the derivative in the sharpness of the normaliser and of the kernel
+  of a coarse link (every compact group, every continuous plaquette function, every pair of
+  lattices, every fine field).
+* 2245, 2026-12-23 09:48:00: the displacement and the second difference of the growth points of a
+  chain, with forces on every layer.
+* 2246, 2026-12-23 09:57:43: a free tuple of entropy groups occurs if and only if each rank is at
+  most the sum of the others.
+* 2247, 2026-12-23 10:01:32: the classical chain of a ring group at coarse fields that differ on
+  every shell.
+* 2248, 2026-12-23 10:03:05: the three-point floor of a reflected pair from the local dial of its
+  second field, with no term of the action outside the profile.
+* 2249, 2026-12-23 10:08:06: the frames of two coarse fields that differ on every shell, as moves
+  of one another.
+* 2250, 2026-12-23 10:09:27: the ratio of the levels of two spins of SU(2) does not fall when the
+  coupling rises.
+* 2251, 2026-12-23 10:12:54: the moves between the frames of three coarse fields that differ on
+  every shell.
+* 2252, 2026-12-23 10:15:14: the last conjunct of the second premise from one inequality at the
+  large rungs, and from four limits.
+* 2253, 2026-12-23 10:23:35: dial derivatives of the regional partition integral of the stapled
+  step as fibre means, and the identity of the two dials (every compact Hausdorff second countable
+  group, every continuous plaquette function, every region, every coarse field, every exterior,
+  every sharpness and coupling).
+* 2254, 2026-12-23 10:27:35: the net arrival of a bond through the links of a slice of SU(2) is at
+  most the closing terms of its walks.
+* 2255, 2026-12-23 10:29:19: the frames and the moves of a curve of coarse fields that moves every
+  link of a ring group.
+* 2256, 2026-12-23 10:35:26: the curve of exact frames of a curve of coarse fields that moves the
+  links of a region.
+* 2257, 2026-12-23 10:38:07: the centred forms of two expansions over the same functions with
+  compared coefficients.
+* 2258, 2026-12-23 10:42:11: the spin one at a link of the slice of SU(2) is at most 2/25 of the
+  closing terms of the walks of its first strand.
+* 2259, 2026-12-23 10:46:56: the layer of SU(2) with its weight cut at a spin, and its distance
+  from the layer.
+* 2260, 2026-12-23 10:53:01: the second difference over three exact frames of the box means of the
+  plaquette sum of SU(2), in the dial.
+* 2261, 2026-12-23 10:54:28: the layer of SU(2) cut at a spin as a sum over the spins of the links
+  of products of functions of one slice.
+* 2262, 2026-12-23 10:55:53: the mean of a factor times a family of SU(2) against a ceiling, with
+  the members split along a list of links.
+* 2263, 2026-12-23 11:04:26: the closing terms of the walks of a bond of SU(2) under the mean are
+  at most a potential of numbers.
+* 2264, 2026-12-23 11:07:39: the second difference of the classical levels of a curve of frames is
+  at most the stiffness of the kernel, at every centre.
+* 2265, 2026-12-23 11:11:06: the Wick law of three Wilson plaquettes of SU(2) in one axial chart,
+  by a Ward identity with two energy insertions.
+* 2266, 2026-12-23 11:14:23: the functions of the spin expansion of the layer of SU(2) vanish at a
+  site with one link of a spin above zero.
+* 2267, 2026-12-23 11:17:14: the classical stiffness of SU(2) along a curve that moves the links
+  of a region is at most the stiffness of the kernel.
+* 2268, 2026-12-23 11:21:21: the first rung of SU(2) from the closing terms of the walks of the
+  spin one in the sea cut at the spin one.
+* 2269, 2026-12-23 11:25:41: the centred quantity of the layer of SU(2) at a time coupling from a
+  raised time coupling.
+* 2270, 2026-12-23 11:33:28: the second difference over three frames of the conditional means of a
+  plaquette sum of SU(2), on the fibre integral of the lattice.
+* 2271, 2026-12-23 11:39:58: the second rung of SU(2) from the centred quantity at a raised time
+  coupling on the slice of side four.
+* 2272, 2026-12-23 11:43:12: the third cumulant of three Wilson cubes of SU(2), and of one
+  plaquette with two cubes, on the power window.
+* 2273, 2026-12-23 11:49:31: the envelope of the classical levels of two frames, and their second
+  difference from both sides.
+* 2274, 2026-12-23 11:56:05: the second rung of SU(2) from the centred quantity at the time
+  coupling three quarters.
+* 2275, 2026-12-23 12:02:02: the annulus moment bound from the ladder means of a function of the
+  trajectory.
+* 2276, 2026-12-23 12:24:28: the ladder's law of the top pair, and the annulus bound for a field
+  corrected at the top step.
+* 2277, 2026-12-23 12:31:43: the dial observables of the coarse links have mean zero under the
+  block kernel, and their exponential moments are ratios of normalisers.
+* 2278, 2026-12-23 12:34:08: the spin one of a family of SU(2) by the net arrivals with the
+  constant fifteen, and the first rung of SU(2) from it.
+* 2279, 2026-12-23 12:39:10: the free energy of the fibre integral of SU(2) between two dials at
+  one exact frame.
+* 2280, 2026-12-23 12:40:54: the mean of the character of a square of SU(2) on the slice, the
+  links off it given, on the window of the second rung.
+* 2281, 2026-12-23 12:45:03: the annulus moment bound from the terms of a decomposition of the
+  dial corrected cell field.
+* 2282, 2026-12-23 12:48:53: the Wick law of four Wilson plaquettes of SU(2) in one axial chart,
+  by a Ward identity with three energy insertions.
+* 2283, 2026-12-23 12:51:09: the slice rules of the walks and of the squares of SU(2) on the
+  window of the second rung.
+* 2284, 2026-12-23 13:00:39: the step of the ladder keeps the split form of the effective weight
+  and adds the compliances.
+* 2285, 2026-12-23 13:11:22: the closing terms of the walks of SU(2) by one split member and the
+  multipliers of the family.
+* 2286, 2026-12-23 13:13:39: the annulus moment bound from the level differences of the dial
+  corrected cell field.
+* 2287, 2026-12-23 13:15:01: the covariance of two far squares of the slice from the ranges of
+  their conditional means.
+* 2288, 2026-12-23 13:16:38: the converse of the embedding law of entropy groups on towers of
+  cyclic groups.
+* 2289, 2026-12-23 13:18:21: the kernel-null functions of the ladder, and the annulus bound for a
+  field corrected at every step.
+* 2290, 2026-12-23 13:24:42: the annulus moment bound from pointwise bounds of the level
+  differences on the support of the cutoff.
+* 2291, 2026-12-23 13:27:28: Wilson's own connected four-point function of the cube field of SU(2)
+  as a sum of fourth cumulants of marks, and the law of four cubes in one axial chart.
+* 2292, 2026-12-23 13:28:54: the chessboard of closed tiles for several functions on the four
+  torus, at every coupling.
+* 2293, 2026-12-23 13:30:49: a tuple of towers of cyclic groups occurs if and only if the count
+  holds at every level, and if and only if every tower embeds in the product of the others.
+* 2294, 2026-12-23 13:38:40: the top pair of a ladder point in trajectory coordinates, and the
+  corrected cell field at a pair.
+* 2295, 2026-12-23 13:39:58: the self-calibrating chessboard for conditional exponential moments.
+* 2296, 2026-12-23 13:45:09: the conditional means of the corrected cell field over the finest
+  level are one-rung means.
+* 2297, 2026-12-23 13:47:03: the covariance of two squares of SU(2) that share a link, on the
+  window of the second rung.
+* 2298, 2026-12-23 13:48:37: the excess conditional variance bounds the centred conditional mean
+  of a box.
+* 2299, 2026-12-23 13:49:59: the embedding law and its converse on products of towers of several
+  bases.
+* 2300, 2026-12-23 13:56:01: the second difference along any move from below, with the variance,
+  at every depth of the ladder.
+* 2301, 2026-12-23 13:59:00: the oscillation of a conditional mean falls at every clean level of a
+  class tower, with no additive term.
+* 2302, 2026-12-23 14:01:00: the moment clause of the annulus mean from the excess conditional
+  variance of one box.
+* 2303, 2026-12-23 14:03:03: the covariance of two squares from the ranges of their means over
+  some of their links.
+* 2304, 2026-12-23 14:04:24: finitely many finite abelian groups are the entropy groups of a
+  subgroup of their product if and only if each embeds in the product of the others.
+* 2305, 2026-12-23 14:14:02: the excess variance of a quadratic observable of a Gaussian vector is
+  bounded by the Casimir shift.
+* 2306, 2026-12-23 14:15:24: the stapled reading meets the contraction of the split form step
+  modulo gradients.
+* 2307, 2026-12-23 14:20:51: the tilt of Wilson's law by the cell field is a Wilson law with a
+  coupling on every plaquette.
+* 2308, 2026-12-23 14:22:34: the law of four cubes of SU(2) on the power window, and the fourth
+  cumulant of the cube field at one site along every faithful two-loop schedule.
+* 2309, 2026-12-23 14:24:01: the interiors of the tiles, the translates, and the susceptibility
+  form of the excess variance.
+* 2310, 2026-12-23 14:34:39: the midpoint defect of the link kernel from the variance of the link
+  measure at the mean action.
+* 2311, 2026-12-23 14:36:09: the three channels read from the tiles, and the couplings of the
+  all-tile tilt.
+* 2312, 2026-12-23 14:39:15: the variance of the character of a square of SU(2) on the slice, on
+  the window of the second rung.
+* 2313, 2026-12-23 14:41:57: the closing terms of the walks with marked links by the series of the
+  plain walks.
+* 2314, 2026-12-23 14:43:35: several annulus means from the joint excess variance of their boxes.
+* 2315, 2026-12-23 15:04:23: screened contraction of a conditional mean from the weights of runs
+  of unclean screens, with no hypothesis at every point on the weight of an unclean screen.
+* 2316, 2026-12-23 15:09:49: the numbers of the walks between two steps of the torus of side four,
+  by the class of the steps, to the length fifty.
+* 2317, 2026-12-23 15:21:45: the mean of the excess variance is minus the variance of the
+  conditional means.
+* 2318, 2026-12-23 15:23:27: the heat kernel of the integer line, its differences and their
+  Gaussian bounds.
+* 2319, 2026-12-23 15:27:46: the walks of a bond of SU(2) in the sea cut at the spin one, with
+  marked links, by their phases.
+* 2320, 2026-12-23 15:32:29: the kernel term of a coarse link at three fine fields and three
+  coarse values.
+* 2321, 2026-12-23 15:34:52: the pointwise certificate of the screened contraction of a
+  conditional mean, and its passage to any mean.
+* 2322, 2026-12-23 15:37:37: the mean of the character of a square of SU(2) over one of its links
+  is exact, its variance on the window of the second rung, and the pairs of squares at a right
+  angle.
+* 2323, 2026-12-23 15:44:51: the numbers of the phases of the marked links from tables, and the
+  density of x at a link of the sea.
+* 2324, 2026-12-23 15:46:18: separated products of smeared fields from the excess variance of
+  their tiles.
+* 2325, 2026-12-23 15:47:45: reflection positivity of the tilted law at the faces of the tiles and
+  its largest variance.
+* 2326, 2026-12-23 15:54:06: the one-rung mean reads the tree gauge of its collar, and the cutoff
+  of a stride group leaves an inner one-rung mean.
+* 2327, 2026-12-23 15:57:08: the Green function of the lattice z^4 as the time integral of its
+  heat kernel.
+* 2328, 2026-12-23 15:59:15: the fourth cumulant of the link force of SU(2) at every coupling, and
+  its coefficient in the inverse coupling.
+* 2329, 2026-12-23 16:01:21: the spin three halves at a link of SU(2) by the bonds through it from
+  its two ends.
+* 2330, 2026-12-23 16:04:02: the centre flip of the slice, and the characters of the winding lines
+  against the squares.
+* 2331, 2026-12-23 16:08:49: one step of the ladder in the split form with errors proportional to
+  the norms.
+* 2332, 2026-12-23 16:11:08: the closing terms of the walks of the spin one by two strands, with
+  the numbers of the phases as one recursion.
+* 2333, 2026-12-23 16:21:52: the series of the walks between the marked steps of the slice of side
+  four, by paths and classes.
+* 2334, 2026-12-23 16:24:29: the entries of the lattice projection onto closed two-forms of z^4 as
+  second differences of the Green function.
+* 2335, 2026-12-23 16:33:28: a Gaussian field from its action, pinned at a boundary, and the
+  copies of an observable.
+* 2336, 2026-12-23 16:34:47: the variance of the character of a winding line of SU(2) and the
+  pairs of lines of one direction, on the window of the second rung.
+* 2337, 2026-12-23 16:38:47: the kernel terms and the three-part potential of a region at three
+  pairs.
+* 2338, 2026-12-23 16:43:31: the Casimir shift of a tilted field from the trace of the harmonic
+  part on the core.
+* 2339, 2026-12-23 16:44:52: the second differences of the Green function of z^4 against the
+  continuum kernel.
+* 2340, 2026-12-23 16:48:19: the second rung of SU(2) from a finite sum of squares of covariances
+  and the rest of the layer, with no raised time coupling.
+* 2341, 2026-12-23 16:50:26: the net arrival of a bond of SU(2) with the constant of the term of
+  the second derivative taken off the member that goes on.
+* 2342, 2026-12-23 16:53:58: the excess variance of the free lattice field is bounded below at
+  every side of the box.
+* 2343, 2026-12-23 17:02:04: the densities of the phases, and the two strands of the spin one with
+  rational tables.
+* 2344, 2026-12-23 17:04:31: the limit of the second differences of the Green function of z^4 at
+  large distance.
+* 2345, 2026-12-23 17:06:02: the potential along the tree right lift at a clean fine field.
+* 2346, 2026-12-23 17:09:06: a potential of a closed lattice two-form on a cube with norm of the
+  order of the side.
+* 2347, 2026-12-23 17:10:29: the cutoff of a lattice potential and the sum of the squares of its
+  curl.
+* 2348, 2026-12-23 17:15:13: the link force in the four-point function with three plaquette
+  energies, and its coefficient of the inverse coupling at a fixed lattice distance.
+* 2349, 2026-12-23 17:19:04: the one-rung shield at every outside with no hypothesis at the centre
+  ball and with the screens chosen by the coarse field.
+* 2350, 2026-12-23 17:24:23: the limit of the pair kernel of two cube fields at large distance.
+* 2351, 2026-12-23 17:26:33: the values of the two strands of the spin one on the slice of side
+  four, in the rational numbers.
+* 2352, 2026-12-23 17:28:42: extension of a closed lattice two-form from a cube to a curl in the
+  double cube.
+* 2353, 2026-12-23 17:44:56: the variance of the core of the free lattice field rises with the
+  boundary field on the core.
+* 2354, 2026-12-23 17:52:56: the two-point function of the SU(2) cube field at the scale of the
+  lattice, with its constant.
 
 | root | module |
 |---|---|
@@ -1896,3 +2412,230 @@ The time of entry on 2026-12-22 (offset −05:00) and the subject of each root f
 | 2125 | `RecursionOfTheSpinCharacterOfALinkOfSU2AtBothItsEndsInAFamilyOfBonds4D` |
 | 2126 | `RadiusOfThePathsOfACoarseLinkAndItsLogarithmOverOneTwoAndThreeBackgrounds4D` |
 | 2127 | `StencilOfCoarseFieldsAtAnExactFrameAndTheFramesOfItsClassicalPoints4D` |
+| 2128 | `LowerOrdersOfTheDifferencesOfTheRadiusOfThePathsOverTwoAndThreeBackgrounds4D` |
+| 2129 | `OneBondOfSU2WithFurtherBondsSummedOverTheSetsOfLinksAgainstTheWeightOfTheSlice4D` |
+| 2130 | `OneBondWithFurtherBondsThroughALinkByTheNumbersOfTheWalksWithNoBacktracking4D` |
+| 2131 | `SpinOfALinkOfSU2SummedOverTheSetsOfLinksByTheBondsThroughTheLink4D` |
+| 2132 | `MidpointConvexityOfTheRegionalChartPotentialAtSharpnessOneFromTheLawOfThePeak4D` |
+| 2133 | `FlatChainOfTheChartOfACleanRingGroupAtSharpnessOneAndItsResponseToAnOuterTerm4D` |
+| 2134 | `CovarianceAndBracketUnderTheChartLawOfACleanRingGroupAtSharpnessOne4D` |
+| 2135 | `BoxCovarianceOfACorePickupAndAnOuterPickupOnTheCleanBallAtSharpnessOne4D` |
+| 2136 | `ThreeBondsThroughALinkOfSU2ByTheSeriesOfTheWalksSummedOverTheLinksAtItsEnds4D` |
+| 2137 | `MixedThirdCumulantAndSecondDifferenceOfAnOuterPickupOnTheCleanBallAtSharpnessOne4D` |
+| 2138 | `SecondDifferenceInACoarseLinkOfTheMeanOfAnOuterPickupOnTheCleanBallAtSharpnessOne4D` |
+| 2139 | `SecondDifferenceAlongACurveOfCoarseFieldsOnTheCleanBallWithNoRemainderSharp4D` |
+| 2140 | `SecondDifferenceInACoarseLinkOfTheMeanOfASumOfLocalTermsOnTheCleanBallSharp4D` |
+| 2141 | `SupremumOfTheDilationDefectOfTheRegionalChartPotentialAtAnExactFrameOnABox4D` |
+| 2142 | `SecondDifferenceOfTheMeanOfASumOverARegionHoldsNoSizeOfTheBallAtSharpnessOne4D` |
+| 2143 | `SecondVariationAlongAOneParameterSubgroupAtACoarseLinkOfASumOverARegionSharp4D` |
+| 2144 | `SecondVariationAtACoarseLinkOfTheMeanOfThePlaquetteDeficitsOfARegionSharp4D` |
+| 2145 | `SecondVariationAtACoarseLinkOfTheDeficitsOfThePlaquettesFarFromTheLinkSharp4D` |
+| 2146 | `PointsOfMinimumOfTheChartOfACleanRingGroupAtTwoCoarseFieldsAtSharpnessOne4D` |
+| 2147 | `OneLinkAtASpinFromThreeHalvesSummedOverTheLinksOfTheSliceOfSideFourAtTheWindow4D` |
+| 2148 | `FirstRungOfSU2FromTheSumOverThePairsOfLinksInTheCutLayer4D` |
+| 2149 | `ClassicalPointsOfMinimumOfTheChartOfACleanRingGroupAtSharpnessOne4D` |
+| 2150 | `ExactFramesOfTheClassicalChainAndOfAStencilOfCoarseFieldsAtSharpnessOne4D` |
+| 2151 | `CovarianceOfInnerAndOuterPickupsOfAFlatChainAndOfTheChartOfACleanRingGroup4D` |
+| 2152 | `SupremumOfTheDefectAtAFrameOfTheClassicalChainAndTheThreeFamiliesOfAStencil4D` |
+| 2153 | `SecondDifferenceOfThreeMeansAlongACurveInAMovingFrameWithNoCubicRemainder4D` |
+| 2154 | `PickupsOfTheInnerAndOfTheOuterShellsOfACleanRingGroupAndTheirCovariance4D` |
+| 2155 | `LimitAtTheInfiniteDialOfTheSecondDifferenceOfTheFreeEnergiesOfThreeFamilies4D` |
+| 2156 | `CovarianceOfTwoSumsOfLocalTermsOverTheShellsHoldsNoSizeOfTheRegion4D` |
+| 2157 | `CovarianceOfASumOfLocalTermsWithTheSquareOfASumOverTheShellsHoldsNoSize4D` |
+| 2158 | `RegionalChartCoordinatesOfTheLinksOfTheShellsOfARingGroupAndTheirCovariance4D` |
+| 2159 | `SecondDifferenceOfThreeGrowthPointsOfALayeredEnergyFromFunctionValues4D` |
+| 2160 | `CovarianceOfTwoFunctionsOfTheChartByTheirShellWindowsOnACleanRingGroup4D` |
+| 2161 | `CovariancesOfSumsOfLocalTermsOfTheChartOfACleanRingGroupOverItsShells4D` |
+| 2162 | `LayerForcesOfTheSecondDifferenceOfAChainEnergyAndThreeGrowthPointsOfAChain4D` |
+| 2163 | `MixedSecondAndThirdDifferencesOfATermOnAComplexChartByCauchyEstimates4D` |
+| 2164 | `StepOfACurveOfChartLawsOfACleanRingGroupFromSumsOfLocalTerms4D` |
+| 2165 | `RulesOfABondThroughTheLinksOfASliceOfSU2AgainstTheWeightOfTheSlice4D` |
+| 2166 | `MaskOfAChartVectorByALinkSetAndTheTwoBlocksOfACoarseLink4D` |
+| 2167 | `FirstRungOfSU2FromTheCutPartAtOneLinkWithTheWholeCutWeightAtTheOtherLinks4D` |
+| 2168 | `PlaquetteTermsOfTheDilationDefectAsLocalTermsOfTheChartOfARingGroup4D` |
+| 2169 | `TermsOnADoubledChartAndTheirDifferencesOverFramesByCauchyEstimates4D` |
+| 2170 | `WordOfAPlaquetteAtAMovedFrameAsAWordOfTheDoubledChart4D` |
+| 2171 | `MixedThirdDifferenceOfTheClassicalPartOfTheChartWithAConstantFreeOfTheLattice4D` |
+| 2172 | `NetArrivalOfABondOfSU2AtASiteWithNoStepBackAtEveryStepOfItsWalk4D` |
+| 2173 | `ChangesOfThePlaquetteTermsBetweenFramesAsLocalTermsOfARingGroup4D` |
+| 2174 | `ShellCouplingsOfTheClassicalChainAndItsChangeWithTheInnermostCoarseLinks4D` |
+| 2175 | `RealBoundsOfATermOfTheDoubledChartOverTwoAndThreeFrames4D` |
+| 2176 | `HeadSourceOfTheSecondDifferenceOfTheClassicalFramesAtThreeCoarseFields4D` |
+| 2177 | `SecondDifferenceOfTheClassicalFramesOfACleanRingGroupAtThreeCoarseFields4D` |
+| 2178 | `LinkActionOfTheKernelAtAMovedFrameAsATermOfTheDoubledChart4D` |
+| 2179 | `RadiusOfThePathsOfACoarseLinkAtAMovedFrameAsATermOfTheDoubledChart4D` |
+| 2180 | `FramesOfTwoCoarseFieldsAsMovesOfOneAnotherByTheClassicalPointsOfTheirCharts4D` |
+| 2181 | `CentreFluxSectorUnderItsFourthPowerWhenBothSidesOfItsPlaneAreDoubled4D` |
+| 2182 | `TermsOfACoarseLinkThatReadItsTwoBlocksTheirShellsAndTheirCounts4D` |
+| 2183 | `MovesBetweenTheFramesOfThreeCoarseFieldsAndTheirSecondDifference4D` |
+| 2184 | `LipschitzOnABoxOfTheRealFunctionalsOfATermAndOfADoubledTermOverFrames4D` |
+| 2185 | `SlicesOfAPointOfTheChainAtTheLinksOfAShellAndTheGaugesOfAMoveOfTheFrame4D` |
+| 2186 | `LinkActionOfACoarseLinkOverOneTwoAndThreeFramesOnTheRegionalBox4D` |
+| 2187 | `FluxUnderTheDefectOnABoxWithUnequalSides4D` |
+| 2188 | `DefectOfABoxWithUnequalSidesFromTheCubes4D` |
+| 2189 | `AreaLawWithALogarithmForACentreFluxFromColdCubes4D` |
+| 2190 | `FramesAndMovesOfACurveOfCoarseFieldsAtOneInnermostLink4D` |
+| 2191 | `SlopesOfThePartOfPeakInTheRadiusAndTheDialAndTheirCompositesOnABox4D` |
+| 2192 | `AreaLawWithALogarithmForACentreFluxFromOneColdBox4D` |
+| 2193 | `NormaliserModelWithARadiusTermItsLogarithmAndThePartOfPeakOverFramesOnABox4D` |
+| 2194 | `NormaliserOfACoarseLinkOfSU2OverOneTwoAndThreeFramesOnTheRegionalBox4D` |
+| 2195 | `LawInTheDialOfACurveOfFramesOfACleanRingGroupFromItsLocalStepData4D` |
+| 2196 | `JacobianTermsOfTheDilationDefectAsLocalTermsOfTheChartOfARingGroup4D` |
+| 2197 | `SpinOneAtAnIndexOfAFamilyOfSU2ByTheBondsFromItsTwoEndsWithNoTermOfTheFirstOrder4D` |
+| 2198 | `TelescopeOfThePyramidMeanDownTheLevelsAndTheTwoLadderBoundsFromRungIdentities4D` |
+| 2199 | `NetArrivalOfABondOfSU2WithTheWholeTermOfXAtEveryStepOfItsWalk4D` |
+| 2200 | `LocalDataOfAStepOfACurveFromTheTermsOfThreeFramesAndFamiliesOverASum4D` |
+| 2201 | `SpinOneAtALinkOfTheSliceOfSU2ByTheBondsThroughItFromItsTwoEndsAgainstTheWeight4D` |
+| 2202 | `SpinOneOfAFamilyOfSU2ByTheNetArrivalsAtItsBaseOfTheBondsFromItsFarSite4D` |
+| 2203 | `RegionalChartPotentialAndItsDilationDefectAtAnExactFrameAsSumsOfTerms4D` |
+| 2204 | `NetArrivalOfABondThroughTheLinksOfASliceOfSU2AgainstTheWeightOfTheSlice4D` |
+| 2205 | `CurveOfExactFramesWithMovesOfTheFirstOrderFromACurveOfCoarseFieldsAtOneLink4D` |
+| 2206 | `JensenSplitOfTheLadderMeanAlongADecompositionOfTheFinestFunction4D` |
+| 2207 | `RotationInvarianceOfATwoPointFunctionAtEverySeparationFromShortSeparations4D` |
+| 2208 | `ConstantsOfAStepOfACurveOfFramesAndTheirScalingInTheStep4D` |
+| 2209 | `FourthCumulantOfAReflectedPairFromItsThirdCumulantByReflectionPositivity4D` |
+| 2210 | `RotationInvarianceOfAManyPointFunctionAtEverySeparationFromShortSeparations4D` |
+| 2211 | `LayersOfTheExteriorOfThePyramidAsRungTermsOfANestedChainOfLinkSets4D` |
+| 2212 | `DialIdentityOfTheMeansAndTheCovariancesOfWilsonsMeasureAndOfTheCubeField4D` |
+| 2213 | `TwoLadderBoundsFromTheOscillationOfThePinnedBlockAndTheLevelDifferences4D` |
+| 2214 | `LocalStepDataOfTheChartPotentialsOfSU2AlongACurveOfExactFrames4D` |
+| 2215 | `LadderBoundsFromRungContractionsOfTheLevelBlocksAndTheLevelDifferences4D` |
+| 2216 | `LawInTheDialFromLocalStepDataWithOneRadiusForEveryCountableIndexType4D` |
+| 2217 | `RotationInvarianceOfAManyPointFunctionFromSeparateAnalyticityInEachDirection4D` |
+| 2218 | `TwoLadderBoundsOfASumOfFunctionsOfTheFinestLattice4D` |
+| 2219 | `FourPointClauseOfTheCubeFieldFromAThreePointFloorOfAReflectedPair4D` |
+| 2220 | `O4InvarianceOfAManyPointFunctionAtEverySeparationFromOneTurnAtShortSeparations4D` |
+| 2221 | `ScalingInTheDialOfTheConstantsOfAStepAndOfTheConstantOfTheStepLaw4D` |
+| 2222 | `ThirdCumulantOfAReflectedPairWithAHalfOfTheActionFromTheSlopeInTheCoupling4D` |
+| 2223 | `LawInTheDialOfTheChartPotentialsOfSU2AlongACurveOfExactFrames4D` |
+| 2224 | `O4InvarianceOfAManyPointFunctionFromTheWordsOfTheSemigroupOfOneDirection4D` |
+| 2225 | `FirstRungOfSU2FromTheSpinOneAtOneLinkInTheSeaCutAtTheSpinOne4D` |
+| 2226 | `StiffnessInTheDialOfTheIntegratedChartBoxesOfSU2AlongACurveOfExactFrames4D` |
+| 2227 | `ThreePointFloorOfAReflectedPairFromTheSlopeOfItsTwoPointFunctionInTheCoupling4D` |
+| 2228 | `LawAndStiffnessInTheDialOfSU2WithAConstantFreeOfTheFirstDial4D` |
+| 2229 | `EntropyGroupOfAPartyEmbedsInTheProductOfTheEntropyGroupsOfTheOthers` |
+| 2230 | `TailOfABoxLawOutsideASmallerBoxAndTheFreeEnergiesOfTheTwoBoxes4D` |
+| 2231 | `StiffnessOfTheWholeChartBoxesOfSU2InTheDialAlongACurveOfExactFrames4D` |
+| 2232 | `FixedPointOfTheSharpDoublingMapIsZeroOrAboveAFloorInTwoThreeAndFourDimensions` |
+| 2233 | `O4InvarianceOfAManyPointFunctionFromLimitsOfExtensionsInGeneralPosition4D` |
+| 2234 | `FramesAndMovesOfACurveOfCoarseFieldsThatMovesTheLinksOfTheInnermostShell4D` |
+| 2235 | `CurveOfExactFramesFromACurveThatMovesTheLinksOfTheInnermostShell4D` |
+| 2236 | `StiffnessInTheDialOfTheFibreIntegralOfTheStapledStepOfSU2AlongACurveOfFrames4D` |
+| 2237 | `DoublingOfTheSwapDefectAsSquaringInACoordinateAndTheBoseLawOfTheChannelWeight` |
+| 2238 | `O4InvarianceOfTheManyPointFunctionsOfAMultiChannelFamilyFromItsWordsOfBumps4D` |
+| 2239 | `CouplingsOfThePuncturedShellsAtTwoCoarseFieldsThatDifferOnAnyShell4D` |
+| 2240 | `SlopeInTheDialOfTheFibreIntegralOfTheStapledStepOfSU2AlongACurveOfFrames4D` |
+| 2241 | `EntropyOfAFrameSummedOverThePlacesIsTheLogarithmOfItsHeight` |
+| 2242 | `SecondRungOfSU2FromTheDoublyCentredLayerOnAnIntervalOfCouplings4D` |
+| 2243 | `NegativeThirdCumulantOfASeparatedCubePairWithTheActionOnThePowerWindow4D` |
+| 2244 | `DerivativeInTheSharpnessOfTheNormaliserAndTheKernelOfACoarseLink4D` |
+| 2245 | `DisplacementAndSecondDifferenceOfGrowthPointsOfAChainWithForcesOnEveryLayer4D` |
+| 2246 | `FreeTupleOfEntropyGroupsOccursIffEachRankIsAtMostTheSumOfTheOthers` |
+| 2247 | `ClassicalChainOfARingGroupAtCoarseFieldsThatDifferOnEveryShellForcesAndSources4D` |
+| 2248 | `ThreePointFloorOfAReflectedPairFromTheLocalDialOfItsSecondField4D` |
+| 2249 | `FramesOfTwoCoarseFieldsThatDifferOnEveryShellAsMovesOfOneAnother4D` |
+| 2250 | `RatioOfTheLevelsOfTwoSpinsOfSU2DoesNotFallWhenTheCouplingRises4D` |
+| 2251 | `MovesBetweenTheFramesOfThreeCoarseFieldsThatDifferOnEveryShell4D` |
+| 2252 | `FourPointClauseFromTheThirdCumulantExcessOfAReflectedPairAtTheLargeRungs4D` |
+| 2253 | `DialDerivativesOfTheRegionalPartitionIntegralOfTheStapledStepAsFibreMeans4D` |
+| 2254 | `NetArrivalOfABondThroughTheLinksOfASliceOfSU2ByTheClosingTermsOfItsWalks4D` |
+| 2255 | `FramesAndMovesOfACurveOfCoarseFieldsThatMovesEveryLinkOfARingGroup4D` |
+| 2256 | `CurveOfExactFramesFromACurveOfCoarseFieldsThatMovesTheLinksOfARegion4D` |
+| 2257 | `CentredFormsOfTwoExpansionsOverTheSameFunctionsWithComparedCoefficients4D` |
+| 2258 | `SpinOneAtALinkOfTheSliceOfSU2ByTheClosingTermsOfTheWalksOfItsFirstStrand4D` |
+| 2259 | `LayerOfSU2WithItsWeightCutAtASpinAndItsDistanceFromTheLayer4D` |
+| 2260 | `SecondDifferenceOfTheMeansOfThePlaquetteSumOfSU2OverThreeExactFramesInTheDial4D` |
+| 2261 | `LayerOfSU2CutAtASpinAsASumOverTheSpinsOfTheLinksOfProductsOfFunctionsOfOneSlice4D` |
+| 2262 | `MeanOfAFamilyOfSU2AgainstACeilingWithItsMembersSplitAlongAListOfLinks4D` |
+| 2263 | `ClosingTermsOfTheWalksOfABondOfSU2UnderTheMeanByAPotentialOfNumbers4D` |
+| 2264 | `SecondDifferenceOfTheClassicalLevelsOfACurveOfFramesIsAtMostTheKernels4D` |
+| 2265 | `WickEstimateForThreeWilsonPlaquettesInAnAxialChart4D` |
+| 2266 | `FunctionsOfTheSpinExpansionOfTheLayerOfSU2VanishAtASiteWithOneLinkOfASpinAboveZero4D` |
+| 2267 | `ClassicalStiffnessOfSU2AlongACurveOfARegionIsAtMostTheStiffnessOfTheKernel4D` |
+| 2268 | `FirstRungOfSU2FromTheClosingTermsOfTheWalksOfTheSpinOneInTheSeaCutAtTheSpinOne4D` |
+| 2269 | `CentredQuantityOfTheLayerOfSU2AtATimeCouplingFromARaisedTimeCoupling4D` |
+| 2270 | `FibreMeansOfPlaquetteSumsOfSU2OverThreeFramesAgainstTheFramesInTheDial4D` |
+| 2271 | `SecondRungOfSU2FromTheCentredQuantityAtARaisedTimeCouplingOnTheSliceOfSideFour4D` |
+| 2272 | `ThirdCumulantOfThreeWilsonCubesOnThePowerWindow4D` |
+| 2273 | `EnvelopeOfTheClassicalLevelsOfTwoFramesAndTheirSecondDifferenceFromBothSides4D` |
+| 2274 | `SecondRungOfSU2FromTheCentredQuantityAtTheTimeCouplingThreeQuarters4D` |
+| 2275 | `AnnulusMomentBoundFromTheLadderMeansOfAFunctionOfTheTrajectory4D` |
+| 2276 | `LadderLawOfTheTopPairAndTheAnnulusBoundForAFieldCorrectedAtTheTopStep4D` |
+| 2277 | `ZeroMeanUnderTheBlockKernelOfTheDialObservablesOfTheCoarseLinks4D` |
+| 2278 | `SpinOneOfAFamilyOfSU2ByTheNetArrivalsWithTheConstantFifteenAndTheFirstRungFromIt4D` |
+| 2279 | `FreeEnergyOfTheFibreIntegralOfSU2BetweenTwoDialsAtOneExactFrame4D` |
+| 2280 | `MeanOfTheCharacterOfASquareOfSU2OnTheSliceAtTheWindowOfTheSecondRung4D` |
+| 2281 | `AnnulusMomentBoundFromTheTermsOfADecompositionOfTheDialCorrectedCellField4D` |
+| 2282 | `WickEstimateForFourWilsonPlaquettesInAnAxialChart4D` |
+| 2283 | `SliceRulesOfTheWalksAndOfTheSquaresOfSU2OnTheWindowOfTheSecondRung4D` |
+| 2284 | `LadderStepKeepsTheSplitFormOfTheEffectiveWeightAndAddsTheCompliances4D` |
+| 2285 | `ClosingTermsOfTheWalksOfSU2ByOneSplitMemberAndTheMultipliersOfTheFamily4D` |
+| 2286 | `LevelDifferencesOfTheDialCorrectedCellFieldAndTheAnnulusMomentBound4D` |
+| 2287 | `CovarianceOfTwoFarSquaresOfTheSliceFromTheRangesOfTheirConditionalMeans4D` |
+| 2288 | `ConverseOfTheEmbeddingLawOfEntropyGroupsOnTowersOfCyclicGroups` |
+| 2289 | `KernelNullFunctionsOfTheLadderAndTheAnnulusBoundForAFieldCorrectedAtEveryStep4D` |
+| 2290 | `AnnulusMomentBoundFromPointwiseBoundsOfTheLevelDifferencesOnTheCutoff4D` |
+| 2291 | `ConnectedFourPointFunctionOfFourWilsonCubesInOneAxialChart4D` |
+| 2292 | `ChessboardOfClosedTilesForSeveralFunctionsOnTheFourTorusAtEveryCoupling4D` |
+| 2293 | `TupleOfTowersOfCyclicGroupsOccursIffTheCountHoldsAtEveryLevel` |
+| 2294 | `TopPairOfALadderPointInTrajectoryCoordinatesAndTheCorrectedCellField4D` |
+| 2295 | `SelfCalibratingTiltedBoxChessboardForConditionalExponentialMoments4D` |
+| 2296 | `ConditionalMeansOfTheCorrectedCellFieldOverTheFinestLevelAreOneRungMeans4D` |
+| 2297 | `CovarianceOfTwoSquaresOfSU2ThatShareALinkOnTheWindowOfTheSecondRung4D` |
+| 2298 | `ExcessConditionalVarianceBoundsTheCentredConditionalMeanOfABox4D` |
+| 2299 | `ConverseOfTheEmbeddingLawOnProductsOfTowersOfSeveralBases` |
+| 2300 | `SecondDifferenceAlongAnyMoveFromBelowWithTheVarianceAtEveryDepthOfTheLadder4D` |
+| 2301 | `OscillationOfAConditionalMeanFallsAtEveryCleanLevelOfAClassTower4D` |
+| 2302 | `MomentClauseOfTheAnnulusMeanFromTheExcessConditionalVarianceOfOneBox4D` |
+| 2303 | `SharpCovarianceOfTwoSquaresFromTheRangesOfTheirMeansOverSomeOfTheirLinks4D` |
+| 2304 | `FiniteAbelianGroupsAreEntropyGroupsIffEachEmbedsInTheProductOfTheOthers` |
+| 2305 | `ExcessVarianceOfAQuadraticObservableOfAGaussianVectorIsBoundedByTheCasimirShift` |
+| 2306 | `StapledReadingMeetsTheContractionOfTheSplitFormStepModuloGradients4D` |
+| 2307 | `TiltOfWilsonsLawByTheCellFieldIsAWilsonLawWithACouplingOnEveryPlaquette4D` |
+| 2308 | `FourCubeLawOnThePowerWindowAndTheFourthCumulantOfOneCube4D` |
+| 2309 | `TileInteriorsTranslatesAndTheSusceptibilityFormOfTheCalibratedChessboard4D` |
+| 2310 | `MidpointDefectOfTheLinkKernelFromTheVarianceOfTheLinkMeasureAtTheMeanAction4D` |
+| 2311 | `ThreeChannelsReadFromTheTilesAndTheCouplingsOfTheAllTileTilt4D` |
+| 2312 | `VarianceOfTheCharacterOfASquareOfSU2OnTheSliceAtTheWindowOfTheSecondRung4D` |
+| 2313 | `ClosingTermsOfTheWalksWithMarkedLinksByTheSeriesOfThePlainWalks4D` |
+| 2314 | `SeveralAnnulusMeansFromTheJointExcessVarianceOfTheirBoxes4D` |
+| 2315 | `ScreenedContractionOfAConditionalMeanFromRunWeightsOnAClassTower4D` |
+| 2316 | `NumbersOfTheWalksBetweenTwoStepsOfTheTorusOfSideFourByClass4D` |
+| 2317 | `MeanOfTheExcessVarianceIsMinusTheVarianceOfTheConditionalMeans4D` |
+| 2318 | `HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds` |
+| 2319 | `WalksOfABondOfSU2InTheSeaCutAtTheSpinOneWithMarkedLinksByTheirPhases4D` |
+| 2320 | `JointMidpointOfTheKernelTermOfACoarseLinkAtThreeFineFieldsAndThreeCoarseValues4D` |
+| 2321 | `PointwiseCertificateOfTheScreenedContractionOfAConditionalMeanOnAClassTower4D` |
+| 2322 | `VarianceOfTheMeanOfASquareOfSU2OverOneOfItsLinksOnTheWindowOfTheSecondRung4D` |
+| 2323 | `NumbersOfThePhasesOfTheMarkedLinksFromTablesAndTheDensityOfXAtALinkOfTheSea4D` |
+| 2324 | `SeparatedProductsOfSmearedFieldsFromTheExcessVarianceOfTheirTiles4D` |
+| 2325 | `ReflectionPositivityOfTheTiltedLawAtTileFacesAndTheLargestVarianceOfItsCopies4D` |
+| 2326 | `OneRungMeanReadsTheTreeGaugeOfItsCollarAndStrideCutoffsLeaveInnerMeans4D` |
+| 2327 | `GreenFunctionOfTheLatticeZ4AsTheTimeIntegralOfItsHeatKernel4D` |
+| 2328 | `FourthCumulantOfTheLinkForceOfSU2AndItsCoefficientInTheInverseCoupling4D` |
+| 2329 | `SpinThreeHalvesAtALinkOfSU2ByTheBondsThroughItFromItsTwoEnds4D` |
+| 2330 | `CentreFlipOfTheSliceAndTheCharactersOfTheWindingLinesAgainstTheSquares4D` |
+| 2331 | `LadderStepInTheSplitFormWithErrorsProportionalToTheNormsOfTheDisplacements4D` |
+| 2332 | `ClosingTermsOfTheWalksOfTheSpinOneByTwoStrandsWithTheNumbersOfThePhases4D` |
+| 2333 | `SeriesOfTheWalksBetweenTheMarkedStepsOfTheSliceOfSideFourByPathsAndClasses4D` |
+| 2334 | `EntriesOfTheLatticeProjectionAsSecondDifferencesOfTheGreenFunction4D` |
+| 2335 | `GaussianFieldFromItsActionPinnedAtABoundaryAndTheCopiesOfAnObservable` |
+| 2336 | `VarianceOfTheCharacterOfAWindingLineOfSU2AndPairsOfParallelLinesAtTheSecondWindow4D` |
+| 2337 | `JointMidpointOfTheKernelTermsAndOfTheThreePartPotentialOfARegion4D` |
+| 2338 | `CasimirShiftOfATiltedFieldFromTheTraceOfTheHarmonicPartOnTheCore` |
+| 2339 | `SecondDifferencesOfTheGreenFunctionOfZ4AgainstTheContinuumKernel4D` |
+| 2340 | `SecondRungOfSU2FromTheSumOverTheFourLinkWalksAndTheRestOfTheLayer4D` |
+| 2341 | `NetArrivalOfABondOfSU2WithTheConstantOfTheSecondDerivativeTermTakenOff4D` |
+| 2342 | `ExcessVarianceOfTheFreeLatticeFieldIsBoundedBelowAtEverySideOfTheBox4D` |
+| 2343 | `DensitiesOfThePhasesAndTheTwoStrandsOfTheSpinOneWithRationalTables4D` |
+| 2344 | `LimitOfTheSecondDifferencesOfTheGreenFunctionOfZ4AtLargeDistance4D` |
+| 2345 | `SecondDifferenceOfThePotentialAlongTheTreeRightLiftAtACleanFineFieldFromBelow4D` |
+| 2346 | `PotentialOfAClosedLatticeTwoFormOnACubeWithNormOfTheOrderOfTheSide4D` |
+| 2347 | `CutoffOfALatticePotentialAndTheSumOfTheSquaresOfItsCurl4D` |
+| 2348 | `LinkForceInTheFourPointFunctionWithThreePlaquetteEnergiesAtAFixedDistance4D` |
+| 2349 | `OneRungShieldAtEveryOutsideWithScreensChosenByTheCoarseField4D` |
+| 2350 | `LimitOfThePairKernelOfTwoCubeFieldsAtLargeDistance4D` |
+| 2351 | `ValuesOfTheTwoStrandsOfTheSpinOneOnTheSliceOfSideFourInTheRationalNumbers4D` |
+| 2352 | `ExtensionOfAClosedLatticeTwoFormFromACubeToACurlInTheDoubleCube4D` |
+| 2353 | `VarianceOfTheCoreOfTheFreeLatticeFieldRisesWithTheBoundaryFieldOnTheCore4D` |
+| 2354 | `TwoPointFunctionOfTheSU2CubeFieldAtTheScaleOfTheLatticeWithItsConstant4D` |

@@ -1,0 +1,28 @@
+'Aperanton.ConverseOfTheEmbeddingLawOnProductsOfTowersOfSeveralBases.exists_spanning_tower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConverseOfTheEmbeddingLawOnProductsOfTowersOfSeveralBases.exists_spanning_towers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConverseOfTheEmbeddingLawOnProductsOfTowersOfSeveralBases.exists_subgroup_entropyGroup_towers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConverseOfTheEmbeddingLawOnProductsOfTowersOfSeveralBases.layer_zmod_eq_bot_of_coprime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConverseOfTheEmbeddingLawOnProductsOfTowersOfSeveralBases.card_layer_tower_of_coprime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConverseOfTheEmbeddingLawOnProductsOfTowersOfSeveralBases.card_layer_towers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConverseOfTheEmbeddingLawOnProductsOfTowersOfSeveralBases.level_count_of_injective_towers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConverseOfTheEmbeddingLawOnProductsOfTowersOfSeveralBases.exists_injective_of_addEquiv_entropyGroup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ConverseOfTheEmbeddingLawOnProductsOfTowersOfSeveralBases.towers_occur_iff_embed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

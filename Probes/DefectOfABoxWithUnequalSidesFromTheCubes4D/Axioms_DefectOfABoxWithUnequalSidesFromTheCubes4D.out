@@ -1,0 +1,57 @@
+'Aperanton.DefectOfABoxWithUnequalSidesFromTheCubes4D.bump_apply_self' does not depend on any axioms
+'Aperanton.DefectOfABoxWithUnequalSidesFromTheCubes4D.bump_apply_of_ne' does not depend on any axioms
+'Aperanton.DefectOfABoxWithUnequalSidesFromTheCubes4D.le_bump' does not depend on any axioms
+'Aperanton.DefectOfABoxWithUnequalSidesFromTheCubes4D.bump_mono' does not depend on any axioms
+'Aperanton.DefectOfABoxWithUnequalSidesFromTheCubes4D.bump_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DefectOfABoxWithUnequalSidesFromTheCubes4D.bump_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DefectOfABoxWithUnequalSidesFromTheCubes4D.sum_bump' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DefectOfABoxWithUnequalSidesFromTheCubes4D.constBox' does not depend on any axioms
+'Aperanton.DefectOfABoxWithUnequalSidesFromTheCubes4D.sum_constBox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DefectOfABoxWithUnequalSidesFromTheCubes4D.boxDensity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DefectOfABoxWithUnequalSidesFromTheCubes4D.boxDensity_sub_bump' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DefectOfABoxWithUnequalSidesFromTheCubes4D.boxDensity_bump_one_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DefectOfABoxWithUnequalSidesFromTheCubes4D.boxDensity_bump_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DefectOfABoxWithUnequalSidesFromTheCubes4D.boxDensity_antitone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DefectOfABoxWithUnequalSidesFromTheCubes4D.boxDefect_le_density_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DefectOfABoxWithUnequalSidesFromTheCubes4D.scaled_sub_le_density_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DefectOfABoxWithUnequalSidesFromTheCubes4D.boxDensity_constBox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DefectOfABoxWithUnequalSidesFromTheCubes4D.density_drop_cubes_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DefectOfABoxWithUnequalSidesFromTheCubes4D.cubicDefect_eq_logZBox_constBox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DefectOfABoxWithUnequalSidesFromTheCubes4D.logZBox_density_drop_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DefectOfABoxWithUnequalSidesFromTheCubes4D.boxDefect_logZBox_le_of_cold_cubes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DefectOfABoxWithUnequalSidesFromTheCubes4D.scaled_logZBox_sub_le_of_cold_cubes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

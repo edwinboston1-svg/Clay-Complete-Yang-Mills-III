@@ -1,0 +1,130 @@
+'Aperanton.WickEstimateForFourWilsonPlaquettesInAnAxialChart4D.sq3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourWilsonPlaquettesInAnAxialChart4D.sq4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourWilsonPlaquettesInAnAxialChart4D.sq5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourWilsonPlaquettesInAnAxialChart4D.sub_pow_six_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourWilsonPlaquettesInAnAxialChart4D.amgm3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourWilsonPlaquettesInAnAxialChart4D.markSixth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourWilsonPlaquettesInAnAxialChart4D.markSixth_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourWilsonPlaquettesInAnAxialChart4D.markPrice_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourWilsonPlaquettesInAnAxialChart4D.mark_sixth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourWilsonPlaquettesInAnAxialChart4D.tripleMark' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourWilsonPlaquettesInAnAxialChart4D.tripleMark_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourWilsonPlaquettesInAnAxialChart4D.tripleMark_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourWilsonPlaquettesInAnAxialChart4D.third_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourWilsonPlaquettesInAnAxialChart4D.inserted3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourWilsonPlaquettesInAnAxialChart4D.remainder3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourWilsonPlaquettesInAnAxialChart4D.inserted3_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourWilsonPlaquettesInAnAxialChart4D.inserted3_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourWilsonPlaquettesInAnAxialChart4D.tripleMark_face' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourWilsonPlaquettesInAnAxialChart4D.pairMarked_pair_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourWilsonPlaquettesInAnAxialChart4D.facePrice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourWilsonPlaquettesInAnAxialChart4D.insert2_face' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourWilsonPlaquettesInAnAxialChart4D.rowExpandPrice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourWilsonPlaquettesInAnAxialChart4D.insert2_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourWilsonPlaquettesInAnAxialChart4D.rowPrice3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourWilsonPlaquettesInAnAxialChart4D.triple_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourWilsonPlaquettesInAnAxialChart4D.cycPrice3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourWilsonPlaquettesInAnAxialChart4D.triple_cycle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourWilsonPlaquettesInAnAxialChart4D.tailConstant3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourWilsonPlaquettesInAnAxialChart4D.triple_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourWilsonPlaquettesInAnAxialChart4D.insert2Form' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourWilsonPlaquettesInAnAxialChart4D.insert2Form_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourWilsonPlaquettesInAnAxialChart4D.tripleForm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourWilsonPlaquettesInAnAxialChart4D.tripleForm_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourWilsonPlaquettesInAnAxialChart4D.contactPrice3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourWilsonPlaquettesInAnAxialChart4D.triple_contact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourWilsonPlaquettesInAnAxialChart4D.fourth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourWilsonPlaquettesInAnAxialChart4D.cum4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourWilsonPlaquettesInAnAxialChart4D.wick4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourWilsonPlaquettesInAnAxialChart4D.cov2_eq_covariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourWilsonPlaquettesInAnAxialChart4D.weighted_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourWilsonPlaquettesInAnAxialChart4D.componentPrice4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourWilsonPlaquettesInAnAxialChart4D.wickError4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WickEstimateForFourWilsonPlaquettesInAnAxialChart4D.fourth_wick_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

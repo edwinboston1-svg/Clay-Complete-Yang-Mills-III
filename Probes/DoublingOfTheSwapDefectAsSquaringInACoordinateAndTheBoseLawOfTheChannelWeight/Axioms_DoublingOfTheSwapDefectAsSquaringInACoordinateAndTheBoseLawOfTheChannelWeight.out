@@ -1,0 +1,112 @@
+'Aperanton.DoublingOfTheSwapDefectAsSquaringInACoordinateAndTheBoseLawOfTheChannelWeight.twoLevel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfTheSwapDefectAsSquaringInACoordinateAndTheBoseLawOfTheChannelWeight.exp_swapDefect_twoLevel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfTheSwapDefectAsSquaringInACoordinateAndTheBoseLawOfTheChannelWeight.psi_twoLevel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfTheSwapDefectAsSquaringInACoordinateAndTheBoseLawOfTheChannelWeight.B_sharp_twoLevel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfTheSwapDefectAsSquaringInACoordinateAndTheBoseLawOfTheChannelWeight.swapDefect_twoLevel_doubling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfTheSwapDefectAsSquaringInACoordinateAndTheBoseLawOfTheChannelWeight.levelRatio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfTheSwapDefectAsSquaringInACoordinateAndTheBoseLawOfTheChannelWeight.levelRatio_twoLevel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfTheSwapDefectAsSquaringInACoordinateAndTheBoseLawOfTheChannelWeight.levelRatio_doubling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfTheSwapDefectAsSquaringInACoordinateAndTheBoseLawOfTheChannelWeight.ratio_eq_psi_iff_two_level' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfTheSwapDefectAsSquaringInACoordinateAndTheBoseLawOfTheChannelWeight.one_sub_sq_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfTheSwapDefectAsSquaringInACoordinateAndTheBoseLawOfTheChannelWeight.boson' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfTheSwapDefectAsSquaringInACoordinateAndTheBoseLawOfTheChannelWeight.one_add_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfTheSwapDefectAsSquaringInACoordinateAndTheBoseLawOfTheChannelWeight.exp_swapDefect_boson' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfTheSwapDefectAsSquaringInACoordinateAndTheBoseLawOfTheChannelWeight.swapDefect_boson_doubling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfTheSwapDefectAsSquaringInACoordinateAndTheBoseLawOfTheChannelWeight.oscCoord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfTheSwapDefectAsSquaringInACoordinateAndTheBoseLawOfTheChannelWeight.oscCoord_eq_tanh' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfTheSwapDefectAsSquaringInACoordinateAndTheBoseLawOfTheChannelWeight.oscCoord_boson' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfTheSwapDefectAsSquaringInACoordinateAndTheBoseLawOfTheChannelWeight.oscCoord_doubling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfTheSwapDefectAsSquaringInACoordinateAndTheBoseLawOfTheChannelWeight.one_add_div_one_sub_oscCoord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfTheSwapDefectAsSquaringInACoordinateAndTheBoseLawOfTheChannelWeight.log_cosh_le_B_sharp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfTheSwapDefectAsSquaringInACoordinateAndTheBoseLawOfTheChannelWeight.bose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfTheSwapDefectAsSquaringInACoordinateAndTheBoseLawOfTheChannelWeight.exp_sub_one_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfTheSwapDefectAsSquaringInACoordinateAndTheBoseLawOfTheChannelWeight.one_add_inv_bose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfTheSwapDefectAsSquaringInACoordinateAndTheBoseLawOfTheChannelWeight.bose_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfTheSwapDefectAsSquaringInACoordinateAndTheBoseLawOfTheChannelWeight.bose_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfTheSwapDefectAsSquaringInACoordinateAndTheBoseLawOfTheChannelWeight.bose_two_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfTheSwapDefectAsSquaringInACoordinateAndTheBoseLawOfTheChannelWeight.bose_eq_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfTheSwapDefectAsSquaringInACoordinateAndTheBoseLawOfTheChannelWeight.finitePlace_w' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfTheSwapDefectAsSquaringInACoordinateAndTheBoseLawOfTheChannelWeight.finitePlace_w_add_of_bose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfTheSwapDefectAsSquaringInACoordinateAndTheBoseLawOfTheChannelWeight.tree4_hidden_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfTheSwapDefectAsSquaringInACoordinateAndTheBoseLawOfTheChannelWeight.classDefect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfTheSwapDefectAsSquaringInACoordinateAndTheBoseLawOfTheChannelWeight.classDefect_mixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfTheSwapDefectAsSquaringInACoordinateAndTheBoseLawOfTheChannelWeight.sum_classDefect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfTheSwapDefectAsSquaringInACoordinateAndTheBoseLawOfTheChannelWeight.classOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfTheSwapDefectAsSquaringInACoordinateAndTheBoseLawOfTheChannelWeight.classOf_single' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfTheSwapDefectAsSquaringInACoordinateAndTheBoseLawOfTheChannelWeight.index_ker_classOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DoublingOfTheSwapDefectAsSquaringInACoordinateAndTheBoseLawOfTheChannelWeight.card_nonzero_classes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

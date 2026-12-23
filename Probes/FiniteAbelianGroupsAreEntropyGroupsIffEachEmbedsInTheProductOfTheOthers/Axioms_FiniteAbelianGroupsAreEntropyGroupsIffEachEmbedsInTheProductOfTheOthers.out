@@ -1,0 +1,36 @@
+'Aperanton.FiniteAbelianGroupsAreEntropyGroupsIffEachEmbedsInTheProductOfTheOthers.exists_equiv_antitone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteAbelianGroupsAreEntropyGroupsIffEachEmbedsInTheProductOfTheOthers.padExp' does not depend on any axioms
+'Aperanton.FiniteAbelianGroupsAreEntropyGroupsIffEachEmbedsInTheProductOfTheOthers.nonempty_addEquiv_padExp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteAbelianGroupsAreEntropyGroupsIffEachEmbedsInTheProductOfTheOthers.exists_antitone_addEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteAbelianGroupsAreEntropyGroupsIffEachEmbedsInTheProductOfTheOthers.nonempty_addEquiv_fibres' depends on axioms: [Quot.sound]
+'Aperanton.FiniteAbelianGroupsAreEntropyGroupsIffEachEmbedsInTheProductOfTheOthers.exists_addEquiv_towers_of_directSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteAbelianGroupsAreEntropyGroupsIffEachEmbedsInTheProductOfTheOthers.exists_addEquiv_towers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteAbelianGroupsAreEntropyGroupsIffEachEmbedsInTheProductOfTheOthers.card_layer_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteAbelianGroupsAreEntropyGroupsIffEachEmbedsInTheProductOfTheOthers.card_layer_le_prod_of_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteAbelianGroupsAreEntropyGroupsIffEachEmbedsInTheProductOfTheOthers.exists_subgroup_of_addEquiv_towers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteAbelianGroupsAreEntropyGroupsIffEachEmbedsInTheProductOfTheOthers.exists_subgroup_of_card_layer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteAbelianGroupsAreEntropyGroupsIffEachEmbedsInTheProductOfTheOthers.tuple_occurs_iff_embeds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FiniteAbelianGroupsAreEntropyGroupsIffEachEmbedsInTheProductOfTheOthers.tuple_occurs_iff_card_layer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

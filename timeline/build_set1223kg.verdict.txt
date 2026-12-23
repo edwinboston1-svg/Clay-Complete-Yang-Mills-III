@@ -1,0 +1,7 @@
+the set 1223kg, entered on the fast path: the build of the module of 2026-12-23 17:52:51 at HEAD 5ea21a4858
+CB_RC=0 (lake build Aperanton.TwoPointFunctionOfTheSU2CubeFieldAtTheScaleOfTheLatticeWithItsConstant4D)
+18175:✔ [10330/10330] Built Aperanton.TwoPointFunctionOfTheSU2CubeFieldAtTheScaleOfTheLatticeWithItsConstant4D (25s)
+18176:Build completed successfully (10330 jobs).
+error lines in the build: 0; warning lines that name the module: 0
+the root file of the commit (HEAD's root file and the line of the module, 2354 lines) elaborated as a file of imports: LEAN_RC=0, 0 error line(s) (rootcheck.set1223kg.out)
+PROBE AND FORGED CLAIM OWED: the probe (#print axioms) and the forged claim of TwoPointFunctionOfTheSU2CubeFieldAtTheScaleOfTheLatticeWithItsConstant4D were not run (the user's order of 2026-12-22)

@@ -1,0 +1,73 @@
+'Aperanton.BondsThroughALinkByTheNumbersOfWalks4D.pS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondsThroughALinkByTheNumbersOfWalks4D.pS_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondsThroughALinkByTheNumbersOfWalks4D.pS_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondsThroughALinkByTheNumbersOfWalks4D.pS_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondsThroughALinkByTheNumbersOfWalks4D.unroll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondsThroughALinkByTheNumbersOfWalks4D.sum_targets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BondsThroughALinkByTheNumbersOfWalks4D.ind_le_followsW'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BondsThroughALinkByTheNumbersOfWalks4D.uS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondsThroughALinkByTheNumbersOfWalks4D.vS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondsThroughALinkByTheNumbersOfWalks4D.wS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondsThroughALinkByTheNumbersOfWalks4D.zS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondsThroughALinkByTheNumbersOfWalks4D.tbs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondsThroughALinkByTheNumbersOfWalks4D.tbe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondsThroughALinkByTheNumbersOfWalks4D.tbw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondsThroughALinkByTheNumbersOfWalks4D.thru_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondsThroughALinkByTheNumbersOfWalks4D.revWalk_thru' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BondsThroughALinkByTheNumbersOfWalks4D.stepSrc_uS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondsThroughALinkByTheNumbersOfWalks4D.stepDst_vS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondsThroughALinkByTheNumbersOfWalks4D.stepSrc_wS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondsThroughALinkByTheNumbersOfWalks4D.stepDst_zS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondsThroughALinkByTheNumbersOfWalks4D.mem_map_fst_thru' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BondsThroughALinkByTheNumbersOfWalks4D.mem_xlinks_tbw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BondsThroughALinkByTheNumbersOfWalks4D.onceOff_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BondsThroughALinkByTheNumbersOfWalks4D.ThruConfig' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondsThroughALinkByTheNumbersOfWalks4D.WalkInv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondsThroughALinkByTheNumbersOfWalks4D.onceOff_thru_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BondsThroughALinkByTheNumbersOfWalks4D.legs_notMem_thru' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BondsThroughALinkByTheNumbersOfWalks4D.walkInv_start' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BondsThroughALinkByTheNumbersOfWalks4D.walkInv_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BondsThroughALinkByTheNumbersOfWalks4D.walkInv_forward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BondsThroughALinkByTheNumbersOfWalks4D.walkInv_backward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BondsThroughALinkByTheNumbersOfWalks4D.GX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondsThroughALinkByTheNumbersOfWalks4D.GX_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondsThroughALinkByTheNumbersOfWalks4D.GX_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondsThroughALinkByTheNumbersOfWalks4D.LX_le_GX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondsThroughALinkByTheNumbersOfWalks4D.GX_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondsThroughALinkByTheNumbersOfWalks4D.gOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondsThroughALinkByTheNumbersOfWalks4D.GX_singleton' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BondsThroughALinkByTheNumbersOfWalks4D.gOne_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BondsThroughALinkByTheNumbersOfWalks4D.gTwoS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondsThroughALinkByTheNumbersOfWalks4D.gTwoS_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BondsThroughALinkByTheNumbersOfWalks4D.GX_pair_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0
