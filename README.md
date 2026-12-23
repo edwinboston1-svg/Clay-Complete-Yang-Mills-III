@@ -808,19 +808,26 @@ the slice is `fun _ : Fin 3 ↦ 2 * 2`, the weight of the slice is `spatW SU2Gro
   rung of SU(2) from the start `1/10` holds (`su2_first_rung_from_tenth_of_rest`). The module
   imports the roots 2094 and 2097: the split, and the ceiling `1139/100000` of its first sum
   (`lead_family_eq`, `lead_side_four_window_le`).
-* 2125, the spin of a link at both its ends. In a family of bonds with an index for the link,
-  factors `s i · X` at the other indices at its two ends and no other index with an end at both:
-  with `sP k` the polynomial of the spin `k/2` at the link, and `n`, `n'` the numbers of the
-  indices at the two ends, `(n + m + 4)(n' + m + 4)` times the integral over the gauge members
-  with `sP (m + 2)` at the link, plus `(n − m)(n' − m)` times the integral with `sP m`, is four
-  times the sum over an index `i` at the far end and an index `j` at the base of `s i · s j` times
-  the integral with `sP (m + 1)` at the link and a bond from the other site of `i` to the other
-  site of `j` through the link (`spin_both`). With fewer than `k` indices at an end the integral
-  with `sP k` is zero (`spin_vanish`, `spin_vanish_base`). For factors `2 t i · X` and an index
-  `θ i j` that carries that bond, the integral with the character of the spin `k/2` at the link is
-  at most `(2^k/(k+1)!)²` times the sum over `k` successive choices of an index at each end of the
-  product of their coefficients `t` times the integral of the family left with the `k` bonds
-  through the link (`spinF_le_peel`).
+* 2125, the spin of a link at both its ends. A family of bonds with two different sites at every
+  index has an index for the link; the other indices at the two ends of the link carry factors
+  `s i · X`, and none of them has an end at both ends. With `sP k` the polynomial of the spin
+  `k/2` at the link, and `n`, `n'` the numbers of those indices at the far end and at the base,
+  `(n + m + 4)(n' + m + 4)` times the integral over the gauge members with `sP (m + 2)` at the
+  link, plus `(n − m)(n' − m)` times the integral with `sP m`, is four times the sum over an index
+  `i` at the far end and an index `j` at the base of `s i · s j` times the integral with
+  `sP (m + 1)` at the link and a bond from the other site of `i` to the other site of `j` through
+  the link (`spin_both`). If moreover the `s i` at one end are not negative and every index but
+  the link carries a sum of the polynomials of the spins with coefficients that are not negative,
+  then with fewer than `k` indices at that end the integral with `sP k` is zero (`spin_vanish`,
+  `spin_vanish_base`). For a family of factors `2 t i · X` with `t i ≥ 0` that does not hold the
+  link, under the conditions `Peelable` (two different sites at every index, no index with an end
+  at both ends of the link, and for `i` at the far end and `j` at the base an index `θ i j` off
+  the family and other than the link, with the coefficient `1/2`, that carries the bond through
+  the link from the other site of `i` to the other site of `j`, those two sites different) and for
+  a pairing `θ` that is injective on all pairs of indices, the integral with the character of the
+  spin `k/2` at the link is at most `(2^k/(k+1)!)²` times the sum over `k` successive choices of
+  an index at each end of the product of their coefficients `t` times the integral of the family
+  left with the `k` bonds through the link (`spinF_le_peel`).
 * The first rung at this commit. Every statement of the folder that concludes the first rung of
   SU(2) takes a hypothesis. `su2_first_rung_from_tenth_of_rest` takes the one above: the bound, at
   every `β` of the window, of the two sums after the leading one by `191/10000` of the integral of
