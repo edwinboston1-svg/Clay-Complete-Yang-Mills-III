@@ -1,0 +1,89 @@
+'Aperanton.PairMeanOfThePathsOverSeveralBackgrounds4D.normPair_nu_le_mu_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairMeanOfThePathsOverSeveralBackgrounds4D.normPair_nu_sum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairMeanOfThePathsOverSeveralBackgrounds4D.jet3_nu_parts_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairMeanOfThePathsOverSeveralBackgrounds4D.jet2_nu_parts_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairMeanOfThePathsOverSeveralBackgrounds4D.jet3_jet3_nu_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairMeanOfThePathsOverSeveralBackgrounds4D.jet2_jet3_nu_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairMeanOfThePathsOverSeveralBackgrounds4D.jet3_nu_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairMeanOfThePathsOverSeveralBackgrounds4D.jet3_jet3_nu_readings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairMeanOfThePathsOverSeveralBackgrounds4D.jet2_jet3_nu_readings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairMeanOfThePathsOverSeveralBackgrounds4D.jet3_nu_readings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairMeanOfThePathsOverSeveralBackgrounds4D.pathPairSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairMeanOfThePathsOverSeveralBackgrounds4D.pathPairSum_apply_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairMeanOfThePathsOverSeveralBackgrounds4D.pathPairSum_apply_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairMeanOfThePathsOverSeveralBackgrounds4D.mu_pairProduct_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairMeanOfThePathsOverSeveralBackgrounds4D.nu_pathPairSum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairMeanOfThePathsOverSeveralBackgrounds4D.pairTr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PairMeanOfThePathsOverSeveralBackgrounds4D.pairTr_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairMeanOfThePathsOverSeveralBackgrounds4D.pairTr_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairMeanOfThePathsOverSeveralBackgrounds4D.abs_pairTr_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairMeanOfThePathsOverSeveralBackgrounds4D.matPairMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairMeanOfThePathsOverSeveralBackgrounds4D.pathPairMean_eq_matPairMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairMeanOfThePathsOverSeveralBackgrounds4D.le_mul_of_inv_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairMeanOfThePathsOverSeveralBackgrounds4D.le_mul_sq_of_inv_sq_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairMeanOfThePathsOverSeveralBackgrounds4D.abs_pairTr_le_of_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairMeanOfThePathsOverSeveralBackgrounds4D.diff33Le_of_jet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairMeanOfThePathsOverSeveralBackgrounds4D.diff23Le_of_jet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairMeanOfThePathsOverSeveralBackgrounds4D.diff3Le_of_jet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairMeanOfThePathsOverSeveralBackgrounds4D.diff33Le_matPairMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairMeanOfThePathsOverSeveralBackgrounds4D.diff23Le_matPairMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairMeanOfThePathsOverSeveralBackgrounds4D.diff3Le_matPairMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

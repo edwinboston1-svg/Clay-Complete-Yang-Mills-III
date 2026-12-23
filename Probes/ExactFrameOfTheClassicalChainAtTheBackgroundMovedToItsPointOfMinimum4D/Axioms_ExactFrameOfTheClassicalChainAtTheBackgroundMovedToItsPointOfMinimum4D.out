@@ -1,0 +1,22 @@
+'Aperanton.ExactFrameOfTheClassicalChainAtTheBackgroundMovedToItsPointOfMinimum4D.classicalField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactFrameOfTheClassicalChainAtTheBackgroundMovedToItsPointOfMinimum4D.classicalChart_radiusTerm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactFrameOfTheClassicalChainAtTheBackgroundMovedToItsPointOfMinimum4D.classicalChain_eq_classicalField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactFrameOfTheClassicalChainAtTheBackgroundMovedToItsPointOfMinimum4D.classicalChain_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactFrameOfTheClassicalChainAtTheBackgroundMovedToItsPointOfMinimum4D.midConvexOn_classicalChain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactFrameOfTheClassicalChainAtTheBackgroundMovedToItsPointOfMinimum4D.isLocalMin_classicalChain_movedBg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExactFrameOfTheClassicalChainAtTheBackgroundMovedToItsPointOfMinimum4D.exactFrame_of_classical_minimum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

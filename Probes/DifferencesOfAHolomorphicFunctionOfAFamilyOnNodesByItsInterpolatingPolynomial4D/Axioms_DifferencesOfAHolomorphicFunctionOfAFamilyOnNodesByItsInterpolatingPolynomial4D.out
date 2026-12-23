@@ -1,0 +1,133 @@
+'Aperanton.DifferencesOfAHolomorphicFunctionOfAFamilyOnNodes4D.iterDiff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DifferencesOfAHolomorphicFunctionOfAFamilyOnNodes4D.iterDiff_nil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DifferencesOfAHolomorphicFunctionOfAFamilyOnNodes4D.iterDiff_cons' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DifferencesOfAHolomorphicFunctionOfAFamilyOnNodes4D.norm_iterDiff_le_of_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DifferencesOfAHolomorphicFunctionOfAFamilyOnNodes4D.polyGauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DifferencesOfAHolomorphicFunctionOfAFamilyOnNodes4D.polyGauge_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DifferencesOfAHolomorphicFunctionOfAFamilyOnNodes4D.polyGauge_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DifferencesOfAHolomorphicFunctionOfAFamilyOnNodes4D.polyGauge_add_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DifferencesOfAHolomorphicFunctionOfAFamilyOnNodes4D.norm_le_of_polyGauge_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DifferencesOfAHolomorphicFunctionOfAFamilyOnNodes4D.polyGauge_mk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DifferencesOfAHolomorphicFunctionOfAFamilyOnNodes4D.discGauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DifferencesOfAHolomorphicFunctionOfAFamilyOnNodes4D.discGauge_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DifferencesOfAHolomorphicFunctionOfAFamilyOnNodes4D.discGauge_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DifferencesOfAHolomorphicFunctionOfAFamilyOnNodes4D.discGauge_add_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DifferencesOfAHolomorphicFunctionOfAFamilyOnNodes4D.norm_quad_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DifferencesOfAHolomorphicFunctionOfAFamilyOnNodes4D.interp3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DifferencesOfAHolomorphicFunctionOfAFamilyOnNodes4D.interp3_neg_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DifferencesOfAHolomorphicFunctionOfAFamilyOnNodes4D.interp3_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DifferencesOfAHolomorphicFunctionOfAFamilyOnNodes4D.interp3_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DifferencesOfAHolomorphicFunctionOfAFamilyOnNodes4D.differentiable_interp3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DifferencesOfAHolomorphicFunctionOfAFamilyOnNodes4D.norm_interp3_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DifferencesOfAHolomorphicFunctionOfAFamilyOnNodes4D.interp33' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DifferencesOfAHolomorphicFunctionOfAFamilyOnNodes4D.interp33_neg_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DifferencesOfAHolomorphicFunctionOfAFamilyOnNodes4D.interp33_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DifferencesOfAHolomorphicFunctionOfAFamilyOnNodes4D.interp33_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DifferencesOfAHolomorphicFunctionOfAFamilyOnNodes4D.differentiable_interp33' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DifferencesOfAHolomorphicFunctionOfAFamilyOnNodes4D.norm_interp33_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DifferencesOfAHolomorphicFunctionOfAFamilyOnNodes4D.interp23' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DifferencesOfAHolomorphicFunctionOfAFamilyOnNodes4D.interp23_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DifferencesOfAHolomorphicFunctionOfAFamilyOnNodes4D.interp23_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DifferencesOfAHolomorphicFunctionOfAFamilyOnNodes4D.differentiable_interp23' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DifferencesOfAHolomorphicFunctionOfAFamilyOnNodes4D.norm_interp23_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DifferencesOfAHolomorphicFunctionOfAFamilyOnNodes4D.iterDiff_two_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DifferencesOfAHolomorphicFunctionOfAFamilyOnNodes4D.iterDiff_one_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DifferencesOfAHolomorphicFunctionOfAFamilyOnNodes4D.iterDiff_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DifferencesOfAHolomorphicFunctionOfAFamilyOnNodes4D.norm_mixed22_comp_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DifferencesOfAHolomorphicFunctionOfAFamilyOnNodes4D.norm_mixed12_comp_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DifferencesOfAHolomorphicFunctionOfAFamilyOnNodes4D.norm_secondDiff3_comp_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DifferencesOfAHolomorphicFunctionOfAFamilyOnNodes4D.norm_interp33_ofReal_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DifferencesOfAHolomorphicFunctionOfAFamilyOnNodes4D.norm_interp23_ofReal_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DifferencesOfAHolomorphicFunctionOfAFamilyOnNodes4D.norm_interp3_ofReal_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DifferencesOfAHolomorphicFunctionOfAFamilyOnNodes4D.abs_mixed22_comp_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DifferencesOfAHolomorphicFunctionOfAFamilyOnNodes4D.abs_mixed12_comp_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DifferencesOfAHolomorphicFunctionOfAFamilyOnNodes4D.abs_secondDiff3_comp_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

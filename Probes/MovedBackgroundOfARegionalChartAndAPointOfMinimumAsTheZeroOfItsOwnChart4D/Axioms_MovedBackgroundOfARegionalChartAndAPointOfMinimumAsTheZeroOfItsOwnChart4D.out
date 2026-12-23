@@ -1,0 +1,55 @@
+'Aperanton.MovedBackgroundOfARegionalChartAndAPointOfMinimumAsTheZeroOfItsOwnChart4D.joinSlices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MovedBackgroundOfARegionalChartAndAPointOfMinimumAsTheZeroOfItsOwnChart4D.coordBlockSlice_joinSlices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MovedBackgroundOfARegionalChartAndAPointOfMinimumAsTheZeroOfItsOwnChart4D.apply_eq_coordBlockSlice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MovedBackgroundOfARegionalChartAndAPointOfMinimumAsTheZeroOfItsOwnChart4D.norm_toLp_slice_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MovedBackgroundOfARegionalChartAndAPointOfMinimumAsTheZeroOfItsOwnChart4D.eventually_exp_mul_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MovedBackgroundOfARegionalChartAndAPointOfMinimumAsTheZeroOfItsOwnChart4D.chartCompose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MovedBackgroundOfARegionalChartAndAPointOfMinimumAsTheZeroOfItsOwnChart4D.toLp_coordBlockSlice_chartCompose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MovedBackgroundOfARegionalChartAndAPointOfMinimumAsTheZeroOfItsOwnChart4D.eventually_chartCompose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MovedBackgroundOfARegionalChartAndAPointOfMinimumAsTheZeroOfItsOwnChart4D.patchNonTree_of_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MovedBackgroundOfARegionalChartAndAPointOfMinimumAsTheZeroOfItsOwnChart4D.patchNonTree_of_not_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MovedBackgroundOfARegionalChartAndAPointOfMinimumAsTheZeroOfItsOwnChart4D.nonTreeBgToGroupField_of_nonTree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MovedBackgroundOfARegionalChartAndAPointOfMinimumAsTheZeroOfItsOwnChart4D.nonTreeBgToGroupField_of_tree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MovedBackgroundOfARegionalChartAndAPointOfMinimumAsTheZeroOfItsOwnChart4D.regEuclField_of_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MovedBackgroundOfARegionalChartAndAPointOfMinimumAsTheZeroOfItsOwnChart4D.regEuclField_of_not' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MovedBackgroundOfARegionalChartAndAPointOfMinimumAsTheZeroOfItsOwnChart4D.movedBg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MovedBackgroundOfARegionalChartAndAPointOfMinimumAsTheZeroOfItsOwnChart4D.nonTreeBgToGroupField_movedBg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MovedBackgroundOfARegionalChartAndAPointOfMinimumAsTheZeroOfItsOwnChart4D.regChartField_movedBg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MovedBackgroundOfARegionalChartAndAPointOfMinimumAsTheZeroOfItsOwnChart4D.isLocalMin_movedChart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

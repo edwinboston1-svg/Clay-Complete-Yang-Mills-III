@@ -1,0 +1,58 @@
+'Aperanton.SecondDifferencesOfTheJacobianTermOfTheExponentialChartAndItsDilationDefect4D.exists_second_difference_bound_of_contDiffOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOfTheJacobianTermOfTheExponentialChartAndItsDilationDefect4D.isQuadForm_const_mul_norm_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOfTheJacobianTermOfTheExponentialChartAndItsDilationDefect4D.contDiff_adIntegral_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOfTheJacobianTermOfTheExponentialChartAndItsDilationDefect4D.contDiff_linComb' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOfTheJacobianTermOfTheExponentialChartAndItsDilationDefect4D.contDiff_det_jacMat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOfTheJacobianTermOfTheExponentialChartAndItsDilationDefect4D.contDiff_jacEucl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOfTheJacobianTermOfTheExponentialChartAndItsDilationDefect4D.negLogJac' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOfTheJacobianTermOfTheExponentialChartAndItsDilationDefect4D.negLogJac_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOfTheJacobianTermOfTheExponentialChartAndItsDilationDefect4D.negLogJac_eq_chartTerm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOfTheJacobianTermOfTheExponentialChartAndItsDilationDefect4D.exists_negLogJac_second_difference_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOfTheJacobianTermOfTheExponentialChartAndItsDilationDefect4D.jacFormConst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOfTheJacobianTermOfTheExponentialChartAndItsDilationDefect4D.jacFormConst_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOfTheJacobianTermOfTheExponentialChartAndItsDilationDefect4D.abs_negLogJac_second_difference_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOfTheJacobianTermOfTheExponentialChartAndItsDilationDefect4D.secondDiffLe_negLogJac' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOfTheJacobianTermOfTheExponentialChartAndItsDilationDefect4D.abs_mixedDiff_negLogJac_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOfTheJacobianTermOfTheExponentialChartAndItsDilationDefect4D.abs_negLogJac_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOfTheJacobianTermOfTheExponentialChartAndItsDilationDefect4D.jacDefect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOfTheJacobianTermOfTheExponentialChartAndItsDilationDefect4D.abs_jacDefect_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondDifferencesOfTheJacobianTermOfTheExponentialChartAndItsDilationDefect4D.abs_jacDefect_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

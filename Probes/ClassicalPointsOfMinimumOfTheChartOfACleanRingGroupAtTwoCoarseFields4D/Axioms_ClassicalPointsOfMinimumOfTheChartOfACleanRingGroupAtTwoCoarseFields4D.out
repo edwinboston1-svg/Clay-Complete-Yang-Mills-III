@@ -1,0 +1,13 @@
+'Aperanton.ClassicalPointsOfMinimumOfTheChartOfACleanRingGroupAtTwoCoarseFields4D.kappaStapledChart_eq_linear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClassicalPointsOfMinimumOfTheChartOfACleanRingGroupAtTwoCoarseFields4D.annulusCleanCrossConst_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClassicalPointsOfMinimumOfTheChartOfACleanRingGroupAtTwoCoarseFields4D.innerCoarseCrossConst_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClassicalPointsOfMinimumOfTheChartOfACleanRingGroupAtTwoCoarseFields4D.puncturedChart_classical_minimiser_displacement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,19 @@
+'Aperanton.DilationDefectOfTheRegionalChartPotentialAsWordsNormalisersAndJacobians4D.sum_four_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DilationDefectOfTheRegionalChartPotentialAsWordsNormalisersAndJacobians4D.wordsChart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DilationDefectOfTheRegionalChartPotentialAsWordsNormalisersAndJacobians4D.classicalChart_eq_wordsChart_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DilationDefectOfTheRegionalChartPotentialAsWordsNormalisersAndJacobians4D.regPotentialFam' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DilationDefectOfTheRegionalChartPotentialAsWordsNormalisersAndJacobians4D.famDefect_regPotentialFam' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DilationDefectOfTheRegionalChartPotentialAsWordsNormalisersAndJacobians4D.haarJacobianChartSum_smul_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

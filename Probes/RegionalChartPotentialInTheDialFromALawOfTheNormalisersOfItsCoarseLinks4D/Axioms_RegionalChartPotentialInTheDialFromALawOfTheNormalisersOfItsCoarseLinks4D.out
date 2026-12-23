@@ -1,0 +1,43 @@
+'Aperanton.RegionalChartPotentialInTheDialFromALawOfTheNormalisersOfItsCoarseLinks4D.sum_centred_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalChartPotentialInTheDialFromALawOfTheNormalisersOfItsCoarseLinks4D.le_pathPairMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalChartPotentialInTheDialFromALawOfTheNormalisersOfItsCoarseLinks4D.frobNorm_mul_inv_sub_one_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalChartPotentialInTheDialFromALawOfTheNormalisersOfItsCoarseLinks4D.pathPairMean_ge_of_aligned' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalChartPotentialInTheDialFromALawOfTheNormalisersOfItsCoarseLinks4D.embedRegChartVec_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalChartPotentialInTheDialFromALawOfTheNormalisersOfItsCoarseLinks4D.blockFibreGroupField_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalChartPotentialInTheDialFromALawOfTheNormalisersOfItsCoarseLinks4D.continuous_blockFibreGroupField_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalChartPotentialInTheDialFromALawOfTheNormalisersOfItsCoarseLinks4D.regChartField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalChartPotentialInTheDialFromALawOfTheNormalisersOfItsCoarseLinks4D.continuous_regChartField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalChartPotentialInTheDialFromALawOfTheNormalisersOfItsCoarseLinks4D.regChartField_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalChartPotentialInTheDialFromALawOfTheNormalisersOfItsCoarseLinks4D.classicalChart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalChartPotentialInTheDialFromALawOfTheNormalisersOfItsCoarseLinks4D.continuous_classicalChart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalChartPotentialInTheDialFromALawOfTheNormalisersOfItsCoarseLinks4D.regStapledChartNegLogDensity_eq_dial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RegionalChartPotentialInTheDialFromALawOfTheNormalisersOfItsCoarseLinks4D.abs_regStapledChartNegLogDensity_centred_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

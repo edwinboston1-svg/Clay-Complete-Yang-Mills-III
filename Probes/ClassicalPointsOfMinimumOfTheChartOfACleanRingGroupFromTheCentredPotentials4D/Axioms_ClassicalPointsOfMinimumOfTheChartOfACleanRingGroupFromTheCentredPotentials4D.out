@@ -1,0 +1,7 @@
+'Aperanton.ClassicalPointsOfMinimumOfTheChartOfACleanRingGroupFromTheCentredPotentials4D.midConvexOn_sub_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClassicalPointsOfMinimumOfTheChartOfACleanRingGroupFromTheCentredPotentials4D.puncturedChart_classical_minimiser_displacement_of_centred' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

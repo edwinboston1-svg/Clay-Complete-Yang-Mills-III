@@ -1,0 +1,23 @@
+'Aperanton.StartOfTheLinesOfALink4D.PP_update_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StartOfTheLinesOfALink4D.PP_update_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StartOfTheLinesOfALink4D.PP_update_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StartOfTheLinesOfALink4D.polyF_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StartOfTheLinesOfALink4D.TP_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StartOfTheLinesOfALink4D.PP_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StartOfTheLinesOfALink4D.mono_fam_of_update' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StartOfTheLinesOfALink4D.TP_mono_fam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StartOfTheLinesOfALink4D.PP_mono_fam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StartOfTheLinesOfALink4D.PP_update_X_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StartOfTheLinesOfALink4D.TP_along_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StartOfTheLinesOfALink4D.bondF_self_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StartOfTheLinesOfALink4D.TP_self_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StartOfTheLinesOfALink4D.TP_le_const_add_sum_parts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StartOfTheLinesOfALink4D.integral_sP_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StartOfTheLinesOfALink4D.PP_eq_zero_of_alone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StartOfTheLinesOfALink4D.TP_along_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StartOfTheLinesOfALink4D.TP_along_X_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StartOfTheLinesOfALink4D.spin_one_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StartOfTheLinesOfALink4D.spin_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

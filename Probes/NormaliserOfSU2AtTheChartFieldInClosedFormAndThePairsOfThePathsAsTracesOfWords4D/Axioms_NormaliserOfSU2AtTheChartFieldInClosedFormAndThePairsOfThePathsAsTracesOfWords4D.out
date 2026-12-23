@@ -1,0 +1,166 @@
+'Aperanton.RadiusOfThePathsAndTheNormaliserOfSU2OnTheChart4D.norm_sub_le_of_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAndTheNormaliserOfSU2OnTheChart4D.norm_secondDiff_le_of_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAndTheNormaliserOfSU2OnTheChart4D.norm_chartLetterVal_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAndTheNormaliserOfSU2OnTheChart4D.norm_chartWordVal_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAndTheNormaliserOfSU2OnTheChart4D.norm_chartWordTrace_le_of_unitary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAndTheNormaliserOfSU2OnTheChart4D.pathPairMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAndTheNormaliserOfSU2OnTheChart4D.pathPairMean_eq_mean_linkAct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAndTheNormaliserOfSU2OnTheChart4D.im_sum_trace_star_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAndTheNormaliserOfSU2OnTheChart4D.norm_pairAverage_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAndTheNormaliserOfSU2OnTheChart4D.su2_pathRadius_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAndTheNormaliserOfSU2OnTheChart4D.su2_log_stapledLinkNorm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAndTheNormaliserOfSU2OnTheChart4D.stapledLinkAct_carrierOnto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAndTheNormaliserOfSU2OnTheChart4D.stapledLinkNorm_carrierOnto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAndTheNormaliserOfSU2OnTheChart4D.pathPairMean_carrierOnto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAndTheNormaliserOfSU2OnTheChart4D.rangePathRadius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAndTheNormaliserOfSU2OnTheChart4D.rangePathRadius_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAndTheNormaliserOfSU2OnTheChart4D.rangePathRadius_ge_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAndTheNormaliserOfSU2OnTheChart4D.su2_rangePathRadius_carrierOnto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAndTheNormaliserOfSU2OnTheChart4D.su2_log_stapledLinkNorm_carrierOnto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAndTheNormaliserOfSU2OnTheChart4D.su2_log_stapledLinkNorm_carrierOnto_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAndTheNormaliserOfSU2OnTheChart4D.su2_log_stapledLinkNorm_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAndTheNormaliserOfSU2OnTheChart4D.fwdPathLetters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAndTheNormaliserOfSU2OnTheChart4D.chartWordVal_fwdPathLetters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAndTheNormaliserOfSU2OnTheChart4D.pairLetters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAndTheNormaliserOfSU2OnTheChart4D.length_pairLetters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAndTheNormaliserOfSU2OnTheChart4D.chartWordVal_pairLetters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAndTheNormaliserOfSU2OnTheChart4D.matrixPlaq_pair_eq_re_chartWordTrace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAndTheNormaliserOfSU2OnTheChart4D.pairMeanHol' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAndTheNormaliserOfSU2OnTheChart4D.pathPairMean_chartField_eq_re' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAndTheNormaliserOfSU2OnTheChart4D.pairMeanHol_ofReal_im' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAndTheNormaliserOfSU2OnTheChart4D.pairMeanHol_ofReal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAndTheNormaliserOfSU2OnTheChart4D.linkGauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAndTheNormaliserOfSU2OnTheChart4D.linkGauge_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAndTheNormaliserOfSU2OnTheChart4D.linkGauge_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAndTheNormaliserOfSU2OnTheChart4D.linkGauge_add_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAndTheNormaliserOfSU2OnTheChart4D.linkGauge_ofReal_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAndTheNormaliserOfSU2OnTheChart4D.linkLetter_oneLetter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAndTheNormaliserOfSU2OnTheChart4D.linkLetter_constLetter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAndTheNormaliserOfSU2OnTheChart4D.linkLetter_fwdLetter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAndTheNormaliserOfSU2OnTheChart4D.linkLetter_adjLetter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAndTheNormaliserOfSU2OnTheChart4D.linkLetter_condFwdLetter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAndTheNormaliserOfSU2OnTheChart4D.linkLetter_condAdjLetter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAndTheNormaliserOfSU2OnTheChart4D.linkLetter_fwdTransLetters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAndTheNormaliserOfSU2OnTheChart4D.linkLetter_adjTransLetters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAndTheNormaliserOfSU2OnTheChart4D.linkLetter_pathLetters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAndTheNormaliserOfSU2OnTheChart4D.linkLetter_fwdPathLetters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAndTheNormaliserOfSU2OnTheChart4D.linkLetter_pairLetters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAndTheNormaliserOfSU2OnTheChart4D.pairBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAndTheNormaliserOfSU2OnTheChart4D.pairBound_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAndTheNormaliserOfSU2OnTheChart4D.norm_pairWordTrace_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAndTheNormaliserOfSU2OnTheChart4D.norm_pairMeanHol_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAndTheNormaliserOfSU2OnTheChart4D.differentiable_pairMeanHol' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAndTheNormaliserOfSU2OnTheChart4D.ofReal_zero_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAndTheNormaliserOfSU2OnTheChart4D.abs_pathPairMean_chartField_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAndTheNormaliserOfSU2OnTheChart4D.su2_log_stapledLinkNorm_chartField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

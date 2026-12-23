@@ -1,0 +1,24 @@
+import Aperanton.StartOfTheLinesOfALinkAtASpinOfSU2InASeaOfSumsOfSpinCharacters4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.StartOfTheLinesOfALink4D.PP_update_add
+#print axioms Aperanton.StartOfTheLinesOfALink4D.PP_update_smul
+#print axioms Aperanton.StartOfTheLinesOfALink4D.PP_update_mono
+#print axioms Aperanton.StartOfTheLinesOfALink4D.polyF_congr
+#print axioms Aperanton.StartOfTheLinesOfALink4D.TP_congr
+#print axioms Aperanton.StartOfTheLinesOfALink4D.PP_congr
+#print axioms Aperanton.StartOfTheLinesOfALink4D.mono_fam_of_update
+#print axioms Aperanton.StartOfTheLinesOfALink4D.TP_mono_fam
+#print axioms Aperanton.StartOfTheLinesOfALink4D.PP_mono_fam
+#print axioms Aperanton.StartOfTheLinesOfALink4D.PP_update_X_mul
+#print axioms Aperanton.StartOfTheLinesOfALink4D.TP_along_eq
+#print axioms Aperanton.StartOfTheLinesOfALink4D.bondF_self_one
+#print axioms Aperanton.StartOfTheLinesOfALink4D.TP_self_one
+#print axioms Aperanton.StartOfTheLinesOfALink4D.TP_le_const_add_sum_parts
+#print axioms Aperanton.StartOfTheLinesOfALink4D.integral_sP_translate
+#print axioms Aperanton.StartOfTheLinesOfALink4D.PP_eq_zero_of_alone
+#print axioms Aperanton.StartOfTheLinesOfALink4D.TP_along_eq_zero
+#print axioms Aperanton.StartOfTheLinesOfALink4D.TP_along_X_eq
+#print axioms Aperanton.StartOfTheLinesOfALink4D.spin_one_start
+#print axioms Aperanton.StartOfTheLinesOfALink4D.spin_start

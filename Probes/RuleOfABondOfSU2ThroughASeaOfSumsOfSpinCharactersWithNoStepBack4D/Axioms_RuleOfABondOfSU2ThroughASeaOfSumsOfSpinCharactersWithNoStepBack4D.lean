@@ -1,0 +1,27 @@
+import Aperanton.RuleOfABondOfSU2ThroughASeaOfSumsOfSpinCharactersWithNoStepBack4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.BondThroughASeaOfSpinCharacters4D.posType_eval_bond
+#print axioms Aperanton.BondThroughASeaOfSpinCharacters4D.TP_nonneg_snn
+#print axioms Aperanton.BondThroughASeaOfSpinCharacters4D.PP_nonneg_snn
+#print axioms Aperanton.BondThroughASeaOfSpinCharacters4D.snn_update
+#print axioms Aperanton.BondThroughASeaOfSpinCharacters4D.polyF_update_state
+#print axioms Aperanton.BondThroughASeaOfSpinCharacters4D.TP_update_add
+#print axioms Aperanton.BondThroughASeaOfSpinCharacters4D.TP_update_smul
+#print axioms Aperanton.BondThroughASeaOfSpinCharacters4D.TP_update_zero
+#print axioms Aperanton.BondThroughASeaOfSpinCharacters4D.TP_update_mono
+#print axioms Aperanton.BondThroughASeaOfSpinCharacters4D.TP_eq_zero_of_const
+#print axioms Aperanton.BondThroughASeaOfSpinCharacters4D.TP_le_sum_parts_aux
+#print axioms Aperanton.BondThroughASeaOfSpinCharacters4D.TP_le_sum_parts
+#print axioms Aperanton.BondThroughASeaOfSpinCharacters4D.TP_open_le
+#print axioms Aperanton.BondThroughASeaOfSpinCharacters4D.mem_atF_othF
+#print axioms Aperanton.BondThroughASeaOfSpinCharacters4D.othF_othF
+#print axioms Aperanton.BondThroughASeaOfSpinCharacters4D.holF_othF
+#print axioms Aperanton.BondThroughASeaOfSpinCharacters4D.TPX_open_le
+#print axioms Aperanton.BondThroughASeaOfSpinCharacters4D.TPX_closed_le
+#print axioms Aperanton.BondThroughASeaOfSpinCharacters4D.stepTerm
+#print axioms Aperanton.BondThroughASeaOfSpinCharacters4D.two_mul_TP_derivative_le
+#print axioms Aperanton.BondThroughASeaOfSpinCharacters4D.TP_X_derivative_ge
+#print axioms Aperanton.BondThroughASeaOfSpinCharacters4D.TP_open_le2
+#print axioms Aperanton.BondThroughASeaOfSpinCharacters4D.TP_closed_le2

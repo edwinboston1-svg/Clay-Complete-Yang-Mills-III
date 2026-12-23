@@ -1,0 +1,103 @@
+'Aperanton.RadiusOfThePathsAsATermOnAGaugeBall4D.exp_half_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAsATermOnAGaugeBall4D.abs_log_le_add_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAsATermOnAGaugeBall4D.abs_peak_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RadiusOfThePathsAsATermOnAGaugeBall4D.abs_peak_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAsATermOnAGaugeBall4D.abs_closedForm_centred_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAsATermOnAGaugeBall4D.abs_real_sub_le_of_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAsATermOnAGaugeBall4D.abs_real_secondDiff_le_of_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAsATermOnAGaugeBall4D.realDefect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RadiusOfThePathsAsATermOnAGaugeBall4D.realDefect_eq_re_chartDefect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAsATermOnAGaugeBall4D.abs_realDefect_le_of_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAsATermOnAGaugeBall4D.abs_realDefect_sub_le_of_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAsATermOnAGaugeBall4D.abs_real_ray_le_of_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAsATermOnAGaugeBall4D.abs_real_ray_sub_le_of_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAsATermOnAGaugeBall4D.radBall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RadiusOfThePathsAsATermOnAGaugeBall4D.radBall_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RadiusOfThePathsAsATermOnAGaugeBall4D.radBall_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RadiusOfThePathsAsATermOnAGaugeBall4D.pairMeanHol_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAsATermOnAGaugeBall4D.norm_pairMeanHol_sub_centre_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAsATermOnAGaugeBall4D.radSqHol' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RadiusOfThePathsAsATermOnAGaugeBall4D.radSqHol_ofReal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAsATermOnAGaugeBall4D.radSqHol_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAsATermOnAGaugeBall4D.logRadHol' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RadiusOfThePathsAsATermOnAGaugeBall4D.radHol' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RadiusOfThePathsAsATermOnAGaugeBall4D.differentiableAt_logRadHol' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAsATermOnAGaugeBall4D.differentiableAt_radHol' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAsATermOnAGaugeBall4D.norm_radHol_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAsATermOnAGaugeBall4D.norm_logRadHol_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAsATermOnAGaugeBall4D.chartPathRadius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAsATermOnAGaugeBall4D.pathPairMean_chartField_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAsATermOnAGaugeBall4D.logRadHol_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAsATermOnAGaugeBall4D.radHol_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RadiusOfThePathsAsATermOnAGaugeBall4D.abs_chartPathRadius_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAsATermOnAGaugeBall4D.abs_chartPathRadius_secondDiff_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAsATermOnAGaugeBall4D.abs_logChartPathRadius_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAsATermOnAGaugeBall4D.abs_logChartPathRadius_secondDiff_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAsATermOnAGaugeBall4D.abs_chartPathRadius_dilationDefect_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAsATermOnAGaugeBall4D.abs_chartPathRadius_dilationDefect_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAsATermOnAGaugeBall4D.abs_logChartPathRadius_ray_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAsATermOnAGaugeBall4D.abs_logChartPathRadius_ray_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsAsATermOnAGaugeBall4D.su2_centred_log_stapledLinkNorm_chartField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

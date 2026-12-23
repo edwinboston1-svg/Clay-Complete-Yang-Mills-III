@@ -1,0 +1,16 @@
+'Aperanton.CollarAndAlignmentOfTheMovedBackgroundOfARegionalChart4D.frobNorm_inv_mul_sub_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CollarAndAlignmentOfTheMovedBackgroundOfARegionalChart4D.frobNorm_plaquetteHolonomy4D_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CollarAndAlignmentOfTheMovedBackgroundOfARegionalChart4D.frobNorm_regChartField_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CollarAndAlignmentOfTheMovedBackgroundOfARegionalChart4D.movedBg_plaquette_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CollarAndAlignmentOfTheMovedBackgroundOfARegionalChart4D.movedBg_aligned_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

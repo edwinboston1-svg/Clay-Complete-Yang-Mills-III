@@ -1,0 +1,7 @@
+'Aperanton.PointOfMinimumOfTheChartOfACleanRingGroupMovesLittleFarFromItsInnermostShell4D.flatLayeredDensity_congr_couplings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PointOfMinimumOfTheChartOfACleanRingGroupMovesLittleFarFromItsInnermostShell4D.puncturedChart_minimiser_displacement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

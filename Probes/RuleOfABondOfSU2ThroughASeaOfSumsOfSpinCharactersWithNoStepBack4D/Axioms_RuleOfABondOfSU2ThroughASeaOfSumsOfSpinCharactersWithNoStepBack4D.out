@@ -1,0 +1,36 @@
+'Aperanton.BondThroughASeaOfSpinCharacters4D.posType_eval_bond' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BondThroughASeaOfSpinCharacters4D.TP_nonneg_snn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondThroughASeaOfSpinCharacters4D.PP_nonneg_snn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondThroughASeaOfSpinCharacters4D.snn_update' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondThroughASeaOfSpinCharacters4D.polyF_update_state' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BondThroughASeaOfSpinCharacters4D.TP_update_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondThroughASeaOfSpinCharacters4D.TP_update_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondThroughASeaOfSpinCharacters4D.TP_update_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondThroughASeaOfSpinCharacters4D.TP_update_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondThroughASeaOfSpinCharacters4D.TP_eq_zero_of_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BondThroughASeaOfSpinCharacters4D.TP_le_sum_parts_aux' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BondThroughASeaOfSpinCharacters4D.TP_le_sum_parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondThroughASeaOfSpinCharacters4D.TP_open_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondThroughASeaOfSpinCharacters4D.mem_atF_othF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondThroughASeaOfSpinCharacters4D.othF_othF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondThroughASeaOfSpinCharacters4D.holF_othF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondThroughASeaOfSpinCharacters4D.TPX_open_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondThroughASeaOfSpinCharacters4D.TPX_closed_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondThroughASeaOfSpinCharacters4D.stepTerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondThroughASeaOfSpinCharacters4D.two_mul_TP_derivative_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BondThroughASeaOfSpinCharacters4D.TP_X_derivative_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BondThroughASeaOfSpinCharacters4D.TP_open_le2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BondThroughASeaOfSpinCharacters4D.TP_closed_le2' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

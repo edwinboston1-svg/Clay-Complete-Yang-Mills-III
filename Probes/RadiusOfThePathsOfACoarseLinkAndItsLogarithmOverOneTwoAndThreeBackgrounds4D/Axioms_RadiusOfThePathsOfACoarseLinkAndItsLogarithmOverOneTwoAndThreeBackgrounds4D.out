@@ -1,0 +1,130 @@
+'Aperanton.RadiusOfThePathsOverSeveralBackgrounds4D.logRootHalf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsOverSeveralBackgrounds4D.rootHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RadiusOfThePathsOverSeveralBackgrounds4D.half_mul_re' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsOverSeveralBackgrounds4D.norm_half_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsOverSeveralBackgrounds4D.differentiableAt_logRootHalf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsOverSeveralBackgrounds4D.differentiableAt_rootHalf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsOverSeveralBackgrounds4D.norm_rootHalf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsOverSeveralBackgrounds4D.norm_logRootHalf_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsOverSeveralBackgrounds4D.rootHalf_ofReal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsOverSeveralBackgrounds4D.logRootHalf_ofReal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsOverSeveralBackgrounds4D.rootHalf_disc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsOverSeveralBackgrounds4D.nodeC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RadiusOfThePathsOverSeveralBackgrounds4D.nodeB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.RadiusOfThePathsOverSeveralBackgrounds4D.norm_nodeC_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsOverSeveralBackgrounds4D.norm_nodeB_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsOverSeveralBackgrounds4D.interp3_nodeC' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsOverSeveralBackgrounds4D.interp33_nodeC' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsOverSeveralBackgrounds4D.interp23_node' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsOverSeveralBackgrounds4D.diff33_sum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsOverSeveralBackgrounds4D.diff23_sum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsOverSeveralBackgrounds4D.diff3_sum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsOverSeveralBackgrounds4D.inv_six_facts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsOverSeveralBackgrounds4D.abs_mixed22_comp_of_diff33' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsOverSeveralBackgrounds4D.abs_mixed12_comp_of_diff23' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsOverSeveralBackgrounds4D.abs_secondDiff3_comp_of_diff3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsOverSeveralBackgrounds4D.abs_mixed22_sqrt_half_of_diff33' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsOverSeveralBackgrounds4D.abs_mixed22_log_sqrt_half_of_diff33' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsOverSeveralBackgrounds4D.abs_mixed12_sqrt_half_of_diff23' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsOverSeveralBackgrounds4D.abs_mixed12_log_sqrt_half_of_diff23' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsOverSeveralBackgrounds4D.abs_secondDiff3_sqrt_half_of_diff3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsOverSeveralBackgrounds4D.abs_secondDiff3_log_sqrt_half_of_diff3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsOverSeveralBackgrounds4D.pairConst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsOverSeveralBackgrounds4D.matPathRadius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsOverSeveralBackgrounds4D.abs_mixed22_matPathRadius_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsOverSeveralBackgrounds4D.abs_mixed22_log_matPathRadius_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsOverSeveralBackgrounds4D.abs_mixed12_matPathRadius_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsOverSeveralBackgrounds4D.abs_mixed12_log_matPathRadius_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsOverSeveralBackgrounds4D.abs_secondDiff3_matPathRadius_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsOverSeveralBackgrounds4D.abs_secondDiff3_log_matPathRadius_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsOverSeveralBackgrounds4D.rangePathRadius_eq_matPathRadius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsOverSeveralBackgrounds4D.pathPairMean_eq_of_matrices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsOverSeveralBackgrounds4D.rangePathRadius_eq_of_matrices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsOverSeveralBackgrounds4D.abs_mixed22_rangePathRadius_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsOverSeveralBackgrounds4D.abs_mixed12_rangePathRadius_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RadiusOfThePathsOverSeveralBackgrounds4D.abs_secondDiff3_rangePathRadius_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

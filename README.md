@@ -1,10 +1,10 @@
 # ClayMasterAssembly4D: the verification folder
 
 Main file: `Aperanton/ClayMasterAssembly4D.lean` (Lean 4.35.0, Mathlib at the revision pinned in
-`lake-manifest.json`). Library commit: `da491dac370013b2371c0d1a16185c9d57ab8cf9`, 2026-12-22.
+`lake-manifest.json`). Library commit: `f2cbaa1ba76095f448d589c3ad7d039841acd7ff`, 2026-12-22.
 The main file is the library's file as of commit `8fe940b75e1997b5697f10452d5dea5f543e1365`.
 
-The [index](INDEX.md) links all 1,999 Lean modules. Its first table lists the 999 files
+The [index](INDEX.md) links all 2,024 Lean modules. Its first table lists the 1024 files
 beyond the first 1,000 shown on GitHub.
 
 The [sparse Wilson comparison](Aperanton/SparseWilson4D.lean) accompanies Sections 6.2
@@ -18,15 +18,15 @@ below).
 
 ## 1. What is in the folder
 
-* `Aperanton/`: 1,999 library modules. 914 are the main module and every library module it
-  imports, down to Mathlib. 1085 more are the modules cited beside the main file that it does not
+* `Aperanton/`: 2,024 library modules. 914 are the main module and every library module it
+  imports, down to Mathlib. 1110 more are the modules cited beside the main file that it does not
   import, with their imports; among them are the roots entered after the main file (section 4)
   and every module of the library that the preprint names.
   `MODULES.tab.txt` lists every module with its root line in the library and its place.
 * `Aperanton.lean`: the root file. It imports the main module, then the cited modules.
 * `lakefile.toml`, `lean-toolchain`, `lake-manifest.json`: the package files of the library.
 * `Probes/`: for each module that has one, the axiom probe `Axioms_<Module>.lean` and its
-  record `Axioms_<Module>.out` (2,758 files).
+  record `Axioms_<Module>.out` (2,808 files).
 * `records/`: the records of the five entries of the main module (the root builds, the probe
   runs, the compiles of the text alone before the entries).
 * `timeline/`: the dated records of the two folders of the library at the commit above. For each
@@ -48,7 +48,7 @@ files of the library at the commit above. The module list follows both `import` 
 1. Install `elan` (the Lean toolchain manager). The file `lean-toolchain` selects Lean 4.35.0.
 2. In this folder: `lake exe cache get` (the compiled files of Mathlib at the pinned revision).
 3. `lake build Aperanton.ClayMasterAssembly4D` compiles the main module and the 913 library
-   modules it imports. `lake build` compiles all 1,999.
+   modules it imports. `lake build` compiles all 2,024.
 4. The axioms: `lake env lean Probes/ClayMasterAssembly4D/Axioms_ClayMasterAssembly4D.lean`.
    Compare the output with `Probes/ClayMasterAssembly4D/Axioms_ClayMasterAssembly4D.out`:
    58 statements; 57 depend on `propext`, `Classical.choice`, `Quot.sound` and one
@@ -89,16 +89,16 @@ includes the exit code on the last line.
 A build of this folder from an empty `.lake` directory was not run before the folder was
 written. The files are the library's, and every import of a file of the folder is a file of the
 folder or of a pinned dependency (Mathlib, Batteries). The library's own records are the build of
-record. At the commit above the record of the last entry (`timeline/build_set1222yp.verdict.txt`)
-reads: the module of root 2102 built with no error line, and the root file of the commit, 2,102
+record. At the commit above the record of the last entry (`timeline/build_set1222ke.verdict.txt`)
+reads: the module of root 2127 built with no error line, and the root file of the commit, 2,127
 lines, elaborated as a file of imports with no error line.
 
 ## 4. The roots entered after the main file
 
-The library's root file has 2,102 lines at the commit above; the main file is root 1264. The
-838 modules of the roots 1265 to 2102 are in this folder with their imports and their probes.
+The library's root file has 2,127 lines at the commit above; the main file is root 1264. The
+863 modules of the roots 1265 to 2127 are in this folder with their imports and their probes.
 Each probe record `Probes/<Module>/Axioms_<Module>.out` lists the axioms of every statement of
-its module; for the roots 1338 to 2102 (18,294 statements in 765 modules) every statement
+its module; for the roots 1338 to 2127 (18,831 statements in 790 modules) every statement
 depends on `propext`, `Classical.choice` and `Quot.sound` only.
 
 The roots entered on 2026-12-15:
@@ -757,11 +757,11 @@ interval of root 1973.
   a block at a distance between `4` and `M − 1` from `z₀`, a set that carries no hypothesis
   (`concentricBall_second_variation_of_farPlaquettes_le`).
 
-The roots entered after those, later on 2026-12-22 (2020 to 2102), from 06:05:49 to 17:34:44 at
+The roots entered after those, later on 2026-12-22 (2020 to 2127), from 06:05:49 to 21:23:34 at
 the offset −05:00 from UTC. Each module's header states its statements with every hypothesis they
 take, and the table below lists the modules. For each root, `timeline/ROOTS.tsv` gives the commit
 of the library that entered it and the time of that commit; the second list below gives that time
-and the subject of the module for each of these 83 roots. The first bullets cite statements of
+and the subject of the module for each of these 108 roots. The first bullets cite statements of
 these roots on the first rung of SU(2), in the notation of the bullets on the roots 1978 to 2019:
 the slice is `fun _ : Fin 3 ↦ 2 * 2`, the weight of the slice is `spatW SU2Group (wilsonP χ β) V`,
 `q` is its integral over the slice, and the window is `32956/100000 ≤ β ≤ 32957/100000`.
@@ -808,12 +808,25 @@ the slice is `fun _ : Fin 3 ↦ 2 * 2`, the weight of the slice is `spatW SU2Gro
   rung of SU(2) from the start `1/10` holds (`su2_first_rung_from_tenth_of_rest`). The module
   imports the roots 2094 and 2097: the split, and the ceiling `1139/100000` of its first sum
   (`lead_family_eq`, `lead_side_four_window_le`).
+* 2125, the spin of a link at both its ends. In a family of bonds with an index for the link,
+  factors `s i · X` at the other indices at its two ends and no other index with an end at both:
+  with `sP k` the polynomial of the spin `k/2` at the link, and `n`, `n'` the numbers of the
+  indices at the two ends, `(n + m + 4)(n' + m + 4)` times the integral over the gauge members
+  with `sP (m + 2)` at the link, plus `(n − m)(n' − m)` times the integral with `sP m`, is four
+  times the sum over an index `i` at the far end and an index `j` at the base of `s i · s j` times
+  the integral with `sP (m + 1)` at the link and a bond from the other site of `i` to the other
+  site of `j` through the link (`spin_both`). With fewer than `k` indices at an end the integral
+  with `sP k` is zero (`spin_vanish`, `spin_vanish_base`). For factors `2 t i · X` and an index
+  `θ i j` that carries that bond, the integral with the character of the spin `k/2` at the link is
+  at most `(2^k/(k+1)!)²` times the sum over `k` successive choices of an index at each end of the
+  product of their coefficients `t` times the integral of the family left with the `k` bonds
+  through the link (`spinF_le_peel`).
 * The first rung at this commit. Every statement of the folder that concludes the first rung of
   SU(2) takes a hypothesis. `su2_first_rung_from_tenth_of_rest` takes the one above: the bound, at
   every `β` of the window, of the two sums after the leading one by `191/10000` of the integral of
   the whole cut layer.
 
-The time of entry on 2026-12-22 (offset −05:00) and the subject of each root from 2020 to 2102:
+The time of entry on 2026-12-22 (offset −05:00) and the subject of each root from 2020 to 2127:
 
 * 2020, 06:05:49: the second moment of a walk of SU(2) that may repeat the links off its free set.
 * 2021, 06:19:00: the second difference of a box mean in a frame that moves with the parameter.
@@ -960,6 +973,56 @@ The time of entry on 2026-12-22 (offset −05:00) and the subject of each root f
   it in the cut layer.
 * 2102, 17:34:44: the point of minimum of a flat chain moves little far from a change of its head
   potential.
+* 2103, 17:41:50: the point of minimum of the chart potential of a clean ring group moves little
+  far from its innermost shell.
+* 2104, 17:47:12: the link action of the kernel on the chart field as traces of words on the
+  complexified chart.
+* 2105, 18:15:12: the second differences of the Jacobian term of the exponential chart are bounded
+  by a form, and its dilation defect in a frame is of the first order.
+* 2106, 18:30:22: the dilation defect on a gauge ball of a complex chart, for a term with a dial
+  and for a term with none.
+* 2107, 18:38:14: the classical frame of a family of potentials in a dial, as the limit of its
+  points of minimum.
+* 2108, 18:47:44: the classical points of minimum of the chart of a clean ring group at two coarse
+  fields.
+* 2109, 19:00:20: the normaliser of SU(2) at the chart field in closed form, and the mean over the
+  pairs of the paths of a coarse link as traces of words.
+* 2110, 19:10:20: the classical points of minimum of the chart of a clean ring group, from the
+  centred potentials.
+* 2111, 19:28:16: the radius of the paths of a coarse link and its logarithm as terms on a gauge
+  ball of the complexified chart, and the centred normaliser of SU(2) with a bound that holds no
+  dial.
+* 2112, 19:31:29: the rule of a bond of SU(2) through a sea of sums of spin characters, with no
+  step back.
+* 2113, 19:36:32: the regional chart potential in the dial, from a law of the normalisers of its
+  coarse links.
+* 2114, 19:55:23: the normaliser of one coarse link of SU(2) in the dial, and the part of peak of
+  the order of the inverse sharpness.
+* 2115, 20:10:20: the chart potential of SU(2) in the dial, and its classical points of minimum at
+  two coarse fields with no hypothesis on the potentials.
+* 2116, 20:16:03: the dilation defect of the regional chart potential as words, normalisers and
+  Jacobians.
+* 2117, 20:22:37: the differences of a holomorphic function of a family on nodes, by its
+  interpolating polynomial.
+* 2118, 20:26:24: the moved background of a regional chart, and a point of minimum as the zero of
+  its own chart.
+* 2119, 20:29:12: the start of the lines of a link at a spin of SU(2), in a sea of sums of spin
+  characters.
+* 2120, 20:36:47: a local point of minimum of a midpoint convex function on a box, its growth, and
+  the bound of a point of minimum by the force at zero.
+* 2121, 20:42:57: the collar and the alignment of the moved background of a regional chart.
+* 2122, 20:47:26: the pair mean of the paths of a coarse link over one, two and three backgrounds,
+  with the bounds of its differences.
+* 2123, 20:51:44: the exact frame of the classical chain at the background moved to its point of
+  minimum.
+* 2124, 21:03:21: the force of a background on the classical chain, and the classical point inside
+  the box.
+* 2125, 21:13:28: the recursion of the spin character of a link of SU(2) at both its ends, in a
+  family of bonds.
+* 2126, 21:19:00: the radius of the paths of a coarse link and its logarithm over one, two and
+  three backgrounds.
+* 2127, 21:23:34: a stencil of coarse fields at an exact frame, and the frames of its classical
+  points.
 
 | root | module |
 |---|---|
@@ -1801,3 +1864,28 @@ The time of entry on 2026-12-22 (offset −05:00) and the subject of each root f
 | 2100 | `PolynomialsOfTheBondsOfAFamilyOfSU2WithABondThroughTheGaugeMembersAtASite4D` |
 | 2101 | `FirstRungOfSU2FromTheLeadingTermAndTheWeightOfTheTermsAfterItInTheCutLayer4D` |
 | 2102 | `PointOfMinimumOfAFlatChainMovesLittleFarFromAChangeOfItsHeadPotential4D` |
+| 2103 | `PointOfMinimumOfTheChartOfACleanRingGroupMovesLittleFarFromItsInnermostShell4D` |
+| 2104 | `LinkActionOfTheKernelOnTheChartFieldAsTracesOfWordsOnTheComplexifiedChart4D` |
+| 2105 | `SecondDifferencesOfTheJacobianTermOfTheExponentialChartAndItsDilationDefect4D` |
+| 2106 | `DilationDefectOnAGaugeBallOfAComplexChartOfATermWithADialAndOfATermWithNone4D` |
+| 2107 | `ClassicalFrameOfAFamilyOfPotentialsInADialAsTheLimitOfItsPointsOfMinimum4D` |
+| 2108 | `ClassicalPointsOfMinimumOfTheChartOfACleanRingGroupAtTwoCoarseFields4D` |
+| 2109 | `NormaliserOfSU2AtTheChartFieldInClosedFormAndThePairsOfThePathsAsTracesOfWords4D` |
+| 2110 | `ClassicalPointsOfMinimumOfTheChartOfACleanRingGroupFromTheCentredPotentials4D` |
+| 2111 | `RadiusOfThePathsOfACoarseLinkAsATermOnAGaugeBallOfTheComplexifiedChart4D` |
+| 2112 | `RuleOfABondOfSU2ThroughASeaOfSumsOfSpinCharactersWithNoStepBack4D` |
+| 2113 | `RegionalChartPotentialInTheDialFromALawOfTheNormalisersOfItsCoarseLinks4D` |
+| 2114 | `NormaliserOfSU2InTheDialAndThePartOfPeakOfTheOrderOfTheInverseSharpness4D` |
+| 2115 | `ChartPotentialOfSU2InTheDialAndItsClassicalPointsOfMinimumAtTwoCoarseFields4D` |
+| 2116 | `DilationDefectOfTheRegionalChartPotentialAsWordsNormalisersAndJacobians4D` |
+| 2117 | `DifferencesOfAHolomorphicFunctionOfAFamilyOnNodesByItsInterpolatingPolynomial4D` |
+| 2118 | `MovedBackgroundOfARegionalChartAndAPointOfMinimumAsTheZeroOfItsOwnChart4D` |
+| 2119 | `StartOfTheLinesOfALinkAtASpinOfSU2InASeaOfSumsOfSpinCharacters4D` |
+| 2120 | `LocalPointOfMinimumOfAMidpointConvexFunctionOnABoxItsGrowthAndTheForceBound4D` |
+| 2121 | `CollarAndAlignmentOfTheMovedBackgroundOfARegionalChart4D` |
+| 2122 | `PairMeanOfThePathsOfACoarseLinkOverOneTwoAndThreeBackgroundsAndItsDifferences4D` |
+| 2123 | `ExactFrameOfTheClassicalChainAtTheBackgroundMovedToItsPointOfMinimum4D` |
+| 2124 | `ForceOfABackgroundOnTheClassicalChainAndTheClassicalPointInsideTheBox4D` |
+| 2125 | `RecursionOfTheSpinCharacterOfALinkOfSU2AtBothItsEndsInAFamilyOfBonds4D` |
+| 2126 | `RadiusOfThePathsOfACoarseLinkAndItsLogarithmOverOneTwoAndThreeBackgrounds4D` |
+| 2127 | `StencilOfCoarseFieldsAtAnExactFrameAndTheFramesOfItsClassicalPoints4D` |

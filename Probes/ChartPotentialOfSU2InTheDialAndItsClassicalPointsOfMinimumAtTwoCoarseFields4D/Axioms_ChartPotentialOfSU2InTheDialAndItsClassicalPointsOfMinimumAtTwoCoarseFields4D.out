@@ -1,0 +1,37 @@
+'Aperanton.ChartPotentialOfSU2InTheDialAndItsClassicalPointsOfMinimumAtTwoCoarseFields4D.continuous_pathPairMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChartPotentialOfSU2InTheDialAndItsClassicalPointsOfMinimumAtTwoCoarseFields4D.RadiusNormaliserLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChartPotentialOfSU2InTheDialAndItsClassicalPointsOfMinimumAtTwoCoarseFields4D.radiusTerm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChartPotentialOfSU2InTheDialAndItsClassicalPointsOfMinimumAtTwoCoarseFields4D.continuous_radiusTerm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChartPotentialOfSU2InTheDialAndItsClassicalPointsOfMinimumAtTwoCoarseFields4D.regional_normaliser_law' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChartPotentialOfSU2InTheDialAndItsClassicalPointsOfMinimumAtTwoCoarseFields4D.classicalChain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChartPotentialOfSU2InTheDialAndItsClassicalPointsOfMinimumAtTwoCoarseFields4D.continuous_classicalChain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChartPotentialOfSU2InTheDialAndItsClassicalPointsOfMinimumAtTwoCoarseFields4D.puncturedChart_centred_chains_approx' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChartPotentialOfSU2InTheDialAndItsClassicalPointsOfMinimumAtTwoCoarseFields4D.ClassicalMinimiserDisplacement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChartPotentialOfSU2InTheDialAndItsClassicalPointsOfMinimumAtTwoCoarseFields4D.classicalMinimiserDisplacement_of_radiusLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChartPotentialOfSU2InTheDialAndItsClassicalPointsOfMinimumAtTwoCoarseFields4D.su2_radiusNormaliserLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChartPotentialOfSU2InTheDialAndItsClassicalPointsOfMinimumAtTwoCoarseFields4D.su2_classicalMinimiserDisplacement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

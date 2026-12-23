@@ -1873,6 +1873,31 @@
 2100	cited, not imported by the main module	PolynomialsOfTheBondsOfAFamilyOfSU2WithABondThroughTheGaugeMembersAtASite4D	root 2100
 2101	cited, not imported by the main module	FirstRungOfSU2FromTheLeadingTermAndTheWeightOfTheTermsAfterItInTheCutLayer4D	root 2101
 2102	cited, not imported by the main module	PointOfMinimumOfAFlatChainMovesLittleFarFromAChangeOfItsHeadPotential4D	root 2102
+2103	cited, not imported by the main module	PointOfMinimumOfTheChartOfACleanRingGroupMovesLittleFarFromItsInnermostShell4D	root 2103
+2104	cited, not imported by the main module	LinkActionOfTheKernelOnTheChartFieldAsTracesOfWordsOnTheComplexifiedChart4D	root 2104
+2105	cited, not imported by the main module	SecondDifferencesOfTheJacobianTermOfTheExponentialChartAndItsDilationDefect4D	root 2105
+2106	cited, not imported by the main module	DilationDefectOnAGaugeBallOfAComplexChartOfATermWithADialAndOfATermWithNone4D	root 2106
+2107	cited, not imported by the main module	ClassicalFrameOfAFamilyOfPotentialsInADialAsTheLimitOfItsPointsOfMinimum4D	root 2107
+2108	cited, not imported by the main module	ClassicalPointsOfMinimumOfTheChartOfACleanRingGroupAtTwoCoarseFields4D	root 2108
+2109	cited, not imported by the main module	NormaliserOfSU2AtTheChartFieldInClosedFormAndThePairsOfThePathsAsTracesOfWords4D	root 2109
+2110	cited, not imported by the main module	ClassicalPointsOfMinimumOfTheChartOfACleanRingGroupFromTheCentredPotentials4D	root 2110
+2111	cited, not imported by the main module	RadiusOfThePathsOfACoarseLinkAsATermOnAGaugeBallOfTheComplexifiedChart4D	root 2111
+2112	cited, not imported by the main module	RuleOfABondOfSU2ThroughASeaOfSumsOfSpinCharactersWithNoStepBack4D	root 2112
+2113	cited, not imported by the main module	RegionalChartPotentialInTheDialFromALawOfTheNormalisersOfItsCoarseLinks4D	root 2113
+2114	cited, not imported by the main module	NormaliserOfSU2InTheDialAndThePartOfPeakOfTheOrderOfTheInverseSharpness4D	root 2114
+2115	cited, not imported by the main module	ChartPotentialOfSU2InTheDialAndItsClassicalPointsOfMinimumAtTwoCoarseFields4D	root 2115
+2116	cited, not imported by the main module	DilationDefectOfTheRegionalChartPotentialAsWordsNormalisersAndJacobians4D	root 2116
+2117	cited, not imported by the main module	DifferencesOfAHolomorphicFunctionOfAFamilyOnNodesByItsInterpolatingPolynomial4D	root 2117
+2118	cited, not imported by the main module	MovedBackgroundOfARegionalChartAndAPointOfMinimumAsTheZeroOfItsOwnChart4D	root 2118
+2119	cited, not imported by the main module	StartOfTheLinesOfALinkAtASpinOfSU2InASeaOfSumsOfSpinCharacters4D	root 2119
+2120	cited, not imported by the main module	LocalPointOfMinimumOfAMidpointConvexFunctionOnABoxItsGrowthAndTheForceBound4D	root 2120
+2121	cited, not imported by the main module	CollarAndAlignmentOfTheMovedBackgroundOfARegionalChart4D	root 2121
+2122	cited, not imported by the main module	PairMeanOfThePathsOfACoarseLinkOverOneTwoAndThreeBackgroundsAndItsDifferences4D	root 2122
+2123	cited, not imported by the main module	ExactFrameOfTheClassicalChainAtTheBackgroundMovedToItsPointOfMinimum4D	root 2123
+2124	cited, not imported by the main module	ForceOfABackgroundOnTheClassicalChainAndTheClassicalPointInsideTheBox4D	root 2124
+2125	cited, not imported by the main module	RecursionOfTheSpinCharacterOfALinkOfSU2AtBothItsEndsInAFamilyOfBonds4D	root 2125
+2126	cited, not imported by the main module	RadiusOfThePathsOfACoarseLinkAndItsLogarithmOverOneTwoAndThreeBackgrounds4D	root 2126
+2127	cited, not imported by the main module	StencilOfCoarseFieldsAtAnExactFrameAndTheFramesOfItsClassicalPoints4D	root 2127
 -	cited, not imported by the main module	AffineNodeDeterminant	
 -	cited, not imported by the main module	AffineNodeEdgeForm	
 -	imported by the main module	BlockedWitnessTransport	

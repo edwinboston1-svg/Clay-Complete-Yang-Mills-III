@@ -1,0 +1,69 @@
+'Aperanton.NormaliserOfSU2InTheDial4D.exists_four_point_bound_of_contDiff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfSU2InTheDial4D.peakBox' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NormaliserOfSU2InTheDial4D.mem_peakBox' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NormaliserOfSU2InTheDial4D.exists_radialCorrection_four_point_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfSU2InTheDial4D.peakLip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NormaliserOfSU2InTheDial4D.peakMix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NormaliserOfSU2InTheDial4D.peakLip_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NormaliserOfSU2InTheDial4D.peakMix_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NormaliserOfSU2InTheDial4D.abs_radialCorrection_four_point_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfSU2InTheDial4D.norm_zero_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NormaliserOfSU2InTheDial4D.norm_pair_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NormaliserOfSU2InTheDial4D.abs_radialCorrection_four_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfSU2InTheDial4D.abs_radialCorrection_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfSU2InTheDial4D.abs_radialCorrection_mixed_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfSU2InTheDial4D.peakPart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NormaliserOfSU2InTheDial4D.peak_mul_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NormaliserOfSU2InTheDial4D.stepSize_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NormaliserOfSU2InTheDial4D.stepSize_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NormaliserOfSU2InTheDial4D.stepSize_sq_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NormaliserOfSU2InTheDial4D.abs_stepSize_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NormaliserOfSU2InTheDial4D.one_sub_inv_sq_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NormaliserOfSU2InTheDial4D.dial_identity_of_closedForms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfSU2InTheDial4D.peakDial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NormaliserOfSU2InTheDial4D.abs_peakDial_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NormaliserOfSU2InTheDial4D.linkGauge_real_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NormaliserOfSU2InTheDial4D.linkGauge_real_add_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NormaliserOfSU2InTheDial4D.abs_chartPathRadius_ray_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfSU2InTheDial4D.abs_chartPathRadius_ray_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfSU2InTheDial4D.radBall_su2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NormaliserOfSU2InTheDial4D.sqrt_three_repDim_su2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NormaliserOfSU2InTheDial4D.sqrt_six_le_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NormaliserOfSU2InTheDial4D.su2_chartPathRadius_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfSU2InTheDial4D.su2_log_stapledLinkNorm_gaugeBall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfSU2InTheDial4D.su2_gaugeBall_of_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NormaliserOfSU2InTheDial4D.su2_dial_log_stapledLinkNorm_chartField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfSU2InTheDial4D.su2_dial_log_stapledLinkNorm_chartField_realDefect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfSU2InTheDial4D.abs_su2_peakDial_centred_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NormaliserOfSU2InTheDial4D.abs_su2_peakDial_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0
