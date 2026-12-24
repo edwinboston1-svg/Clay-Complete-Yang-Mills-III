@@ -1,0 +1,11 @@
+import Aperanton.VectorsOfTheDescriptorsOfTheStatesOfTheMarkedLinkUnderTheLoweredStep4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.VectorsOfTheStatesOfTheMarkedLink4D.vecD
+#print axioms Aperanton.VectorsOfTheStatesOfTheMarkedLink4D.flatV_vecD_flat
+#print axioms Aperanton.VectorsOfTheStatesOfTheMarkedLink4D.nonneg_vecD
+#print axioms Aperanton.VectorsOfTheStatesOfTheMarkedLink4D.polyV_vecD
+#print axioms Aperanton.VectorsOfTheStatesOfTheMarkedLink4D.rhoV_of_le_right
+#print axioms Aperanton.VectorsOfTheStatesOfTheMarkedLink4D.nxV_vecD
+#print axioms Aperanton.VectorsOfTheStatesOfTheMarkedLink4D.bkV_vecD

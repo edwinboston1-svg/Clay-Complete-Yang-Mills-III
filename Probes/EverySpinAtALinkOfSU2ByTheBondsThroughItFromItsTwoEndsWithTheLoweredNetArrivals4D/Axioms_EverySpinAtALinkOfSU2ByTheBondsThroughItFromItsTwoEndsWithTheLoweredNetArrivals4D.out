@@ -1,0 +1,29 @@
+'Aperanton.EverySpinByItsTwoEnds4D.sP_first_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.EverySpinByItsTwoEnds4D.sP_second_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.EverySpinByItsTwoEnds4D.sP_far_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.EverySpinByItsTwoEnds4D.sP_near_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.EverySpinByItsTwoEnds4D.integral_char_translate_mul_conj_char_translate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EverySpinByItsTwoEnds4D.integral_spinChar_translates_of_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EverySpinByItsTwoEnds4D.integral_half_mul_sP_translate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EverySpinByItsTwoEnds4D.TP_eq_zero_of_spin_at_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.EverySpinByItsTwoEnds4D.far_end_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.EverySpinByItsTwoEnds4D.base_end_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.EverySpinByItsTwoEnds4D.sum_far_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.EverySpinByItsTwoEnds4D.sum_far_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.EverySpinByItsTwoEnds4D.two_ends' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.EverySpinByItsTwoEnds4D.PP_le_sum_parts_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.EverySpinByItsTwoEnds4D.PP_le_sum_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.EverySpinByItsTwoEnds4D.farM_le_sum_parts_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.EverySpinByItsTwoEnds4D.sum_lowArr_base_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.EverySpinByItsTwoEnds4D.lowered_two_ends_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.EverySpinByItsTwoEnds4D.lowered_two_ends_start_one_line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EverySpinByItsTwoEnds4D.linkPP_spin_two_ends_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

@@ -1,10 +1,10 @@
 # ClayMasterAssembly4D: the verification folder
 
 Main file: `Aperanton/ClayMasterAssembly4D.lean` (Lean 4.35.0, Mathlib at the revision pinned in
-`lake-manifest.json`). Library commit: `725f608a4e4b678ba2b0229c5274a9f74dfb3628`, 2026-12-23.
+`lake-manifest.json`). Library commit: `d086d735b06d0105e6292c0f7fd2c15e71b4c5a1`, 2026-12-24.
 The main file is the library's file as of commit `8fe940b75e1997b5697f10452d5dea5f543e1365`.
 
-The [index](INDEX.md) links all 2,259 Lean modules. Its first table lists the 1259 files
+The [index](INDEX.md) links all 2,319 Lean modules. Its first table lists the 1319 files
 beyond the first 1,000 shown on GitHub.
 
 The [sparse Wilson comparison](Aperanton/SparseWilson4D.lean) accompanies Sections 6.2
@@ -18,22 +18,22 @@ below).
 
 ## 1. What is in the folder
 
-* `Aperanton/`: 2,259 library modules. 914 are the main module and every library module it
-  imports, down to Mathlib. 1345 more are the modules cited beside the main file that it does not
+* `Aperanton/`: 2,319 library modules. 914 are the main module and every library module it
+  imports, down to Mathlib. 1405 more are the modules cited beside the main file that it does not
   import, with their imports; among them are the roots entered after the main file (section 4)
   and every module of the library that the preprint names.
   `MODULES.tab.txt` lists every module with its root line in the library and its place.
 * `Aperanton.lean`: the root file. It imports the main module, then the cited modules.
 * `lakefile.toml`, `lean-toolchain`, `lake-manifest.json`: the package files of the library.
 * `Probes/`: for each module that has one, the axiom probe `Axioms_<Module>.lean` and its
-  record `Axioms_<Module>.out` (2,890 files).
+  record `Axioms_<Module>.out` (2,908 files).
 * `records/`: the records of the five entries of the main module (the root builds, the probe
   runs, the compiles of the text alone before the entries).
 * `timeline/`: the dated records of the two folders of the library at the commit above. For each
   root, the commit that entered it and the time of that commit; for each file, the commit that
   created it, the time of that commit, and the SHA-256 of its content (`timeline/README.md`).
 * `The mass gap of four-dimensional Yang-Mills theory from the Wilson lattice - Edwin Boston III - 2026-12-12.md`:
-  the preprint, as its text stood on 2026-12-23. Each statement it marks **Proven** names the
+  the preprint, as its text stood on 2026-12-24. Each statement it marks **Proven** names the
   Lean declarations that state it.
 * `MANIFEST.sha256.txt`: every file with its SHA-256, its size and, for a library file, its git
   blob at the library commit above. `SHA256SUMS`: the same digests in the form `sha256sum -c`
@@ -48,7 +48,7 @@ files of the library at the commit above. The module list follows both `import` 
 1. Install `elan` (the Lean toolchain manager). The file `lean-toolchain` selects Lean 4.35.0.
 2. In this folder: `lake exe cache get` (the compiled files of Mathlib at the pinned revision).
 3. `lake build Aperanton.ClayMasterAssembly4D` compiles the main module and the 913 library
-   modules it imports. `lake build` compiles all 2,259.
+   modules it imports. `lake build` compiles all 2,319.
 4. The axioms: `lake env lean Probes/ClayMasterAssembly4D/Axioms_ClayMasterAssembly4D.lean`.
    Compare the output with `Probes/ClayMasterAssembly4D/Axioms_ClayMasterAssembly4D.out`:
    58 statements; 57 depend on `propext`, `Classical.choice`, `Quot.sound` and one
@@ -89,24 +89,25 @@ includes the exit code on the last line.
 A build of this folder from an empty `.lake` directory was not run before the folder was
 written. The files are the library's, and every import of a file of the folder is a file of the
 folder or of a pinned dependency (Mathlib, Batteries). The library's own records are the build of
-record. At the commit above the record of the last entry (`timeline/build_set1223kg.verdict.txt`)
-reads: the module of root 2354 built with no error line, and the root file of the commit, 2,354
+record. At the commit above the record of the last entry (`timeline/build_set1222mv.verdict.txt`)
+reads: the module of root 2413 built with no error line, and the root file of the commit, 2,413
 lines, elaborated as a file of imports with no error line.
 
 ## 4. The roots entered after the main file
 
-The library's root file has 2,354 lines at the commit above; the main file is root 1264. The 1090
-modules of the roots 1265 to 2354 are in this folder with their imports. 897 of them have their
-probe in `Probes/`; 193 have none at the commit above. Each probe record
+The library's root file has 2,413 lines at the commit above; the main file is root 1264. The 1149
+modules of the roots 1265 to 2413 are in this folder with their imports. 906 of them have their
+probe in `Probes/`; 243 have none at the commit above. Each probe record
 `Probes/<Module>/Axioms_<Module>.out` lists the axioms of every statement of its module; for the
-roots 1338 to 2354, 824 modules have a probe record (19,631 statements), and every statement of
+roots 1338 to 2413, 833 modules have a probe record (20,127 statements), and every statement of
 these records depends on `propext`, `Classical.choice` and `Quot.sound` only.
 
-The 193 modules with no probe record are those of the roots 2131 to 2180, 2182 to 2186, 2190 to
+The 243 modules with no probe record are those of the roots 2131 to 2180, 2182 to 2186, 2190 to
 2191, 2193 to 2208, 2210 to 2211, 2213 to 2218, 2220 to 2221, 2223 to 2226, 2228, 2230 to 2231,
 2233 to 2236, 2238 to 2240, 2242, 2244 to 2245, 2247, 2249 to 2251, 2253 to 2264, 2266 to 2271,
 2273 to 2281, 2283 to 2287, 2289 to 2290, 2292, 2294 to 2298, 2300 to 2303, 2305 to 2307, 2309 to
-2327, 2330 to 2340, 2342 to 2347, 2349 to 2354. Each of them entered the library after
+2327, 2330 to 2340, 2342 to 2347, 2349 to 2355, 2357 to 2360, 2362 to 2369, 2371 to 2377, 2379 to
+2382, 2384, 2386 to 2387, 2389, 2391 to 2399, 2401 to 2413. Each of them entered the library after
 `lake build` of the module ended with no error line and the root file, with the line of the
 module, elaborated as a file of imports with no error line: its record of entry in the library, a
 file `build_set<tag>.verdict.txt`, names the module and reads so. The run of `#print axioms` on
@@ -768,18 +769,20 @@ interval of root 1973.
   a block at a distance between `4` and `M − 1` from `z₀`, a set that carries no hypothesis
   (`concentricBall_second_variation_of_farPlaquettes_le`).
 
-The roots entered after those, on 2026-12-22 and on 2026-12-23 (2020 to 2354), from 2026-12-22
-06:05:49 to 2026-12-23 17:52:56 at the offset −05:00 from UTC. Each module's header states its
-statements with every hypothesis they take, and the table below lists the modules. For each root,
-`timeline/ROOTS.tsv` gives the commit of the library that entered it and the time of that commit;
-the second list below gives that time and the subject of the module for each of these 335 roots.
-The first bullets cite statements of these roots on the first rung of SU(2), in the notation of
-the bullets on the roots 1978 to 2019: the slice is `fun _ : Fin 3 ↦ 2 * 2`, the weight of the
-slice is `spatW SU2Group (wilsonP χ β) V`, `q` is its integral over the slice, and the window is
-`32956/100000 ≤ β ≤ 32957/100000`. The bullets after them cite statements of later roots on the
-link force of SU(2) in four dimensions: there `N` is a periodic box, `Ex β N` is
-`ymExpect4D SU2Group (charPlaq SU2Group su2FundRep) β N`, the mean under Wilson's weight at the
-coupling `β`, and `χ` is `charPlaq SU2Group su2FundRep`.
+The roots entered after those, on 2026-12-22 and on 2026-12-23 and on 2026-12-24 (2020 to 2413),
+from 2026-12-22 06:05:49 to 2026-12-24 01:10:15 at the offset −05:00 from UTC. Each module's
+header states its statements with every hypothesis they take, and the table below lists the
+modules. For each root, `timeline/ROOTS.tsv` gives the commit of the library that entered it and
+the time of that commit; the second list below gives that time and the subject of the module for
+each of these 394 roots. The first bullets cite statements of these roots on the first rung of
+SU(2), in the notation of the bullets on the roots 1978 to 2019: the slice is
+`fun _ : Fin 3 ↦ 2 * 2`, the weight of the slice is `spatW SU2Group (wilsonP χ β) V`, `q` is its
+integral over the slice, and the window is `32956/100000 ≤ β ≤ 32957/100000`. The bullets after
+them cite statements of later roots on the link force of SU(2) in four dimensions: there `N` is a
+periodic box, `Ex β N` is `ymExpect4D SU2Group (charPlaq SU2Group su2FundRep) β N`, the mean under
+Wilson's weight at the coupling `β`, and `χ` is `charPlaq SU2Group su2FundRep`. The two bullets
+before the last cite statements of the roots 2354 to 2408 on the second input of the end theorem
+of root 1594.
 
 * 2059, 2077, the first rung from the trace of one step. If for every `β` of the window the
   integral over the slice of the weight of the slice times the layer on the diagonal,
@@ -871,12 +874,41 @@ coupling `β`, and `χ` is `charPlaq SU2Group su2FundRep`.
   `β * forceCum4 β (atSite z y, μ₀) (liftFace z a₂) (liftFace z a₃) (liftFace z a₄)` and of
   `quad (starFace y μ₀ a) a₂ a₃ a₄` summed over `a : {ν : Fin 4 // ν ≠ μ₀} × Bool`, the six faces
   of the link, is at most `9216 * quadPrice` (`star_quad_window`).
-* The first rung at this commit. Every statement of the folder that concludes the first rung of
-  SU(2) takes a hypothesis. `su2_first_rung_from_tenth_of_rest` takes the one above: the bound, at
-  every `β` of the window, of the two sums after the leading one by `191/10000` of the integral of
-  the whole cut layer.
+* 2371 and 2374, the end theorem with annulus moment bounds. `CoverAnnulusOrdersLayer2AHyp` is the
+  second input `CoverSpanningCutSetLayer2AHyp` of the end theorem with annulus moment bounds in
+  the place of its exponential moment clause. `complete_of_cold_schedule_and_annulus_orders` takes
+  one cold schedule `ColdSchedule` of a simply connected group with a faithful carrier, that
+  bundle along the two-loop schedule of the cold schedule, and the tower statement
+  `FreeBaseTowerClassLayer3BAtScheduleLimitHyp`, and concludes that the three structures
+  `GroundedYangMills4D`, `ClayCompleteYangMills4D` and `ClayCompleteFaithfulYangMills4D` are
+  inhabited. The three inputs are hypotheses of it.
+* 2354, 2391 and 2408, the two-point clause of the second input from one statement on two levels.
+  `torusPair` is the two-point function of the rescaled cube field at the cells of a pair of
+  points at a level of the schedule. `TwoPointCarry` reads: there are windows `t j`, monotone and
+  unbounded with `(t j) ^ 300 ≤ β j` from a level on, and errors `η j` that tend to zero, such
+  that from a level `j` on, at all but finitely many levels `m`, at every pair of points whose
+  cells at the spacing of the level `j` are between `t j` and `8 * t j - 1` apart, `torusPair` at
+  the level `m` differs from `torusPair` at the level `j` by at most `η j` times the absolute
+  value of the latter. The law of the pair at the scale of the lattice is a theorem for SU(2):
+  `su2_cube_pair_law` (root 2354) gives the covariance of two cube fields at a lattice
+  displacement `x` in a window, times the square of the coupling and the eighth power of the
+  length of `x`, within any `ε` of `1 / (16 * π ^ 4)`. For SU(2) in the fundamental
+  representation, along couplings with `log (1 / a m) / β m` tending to the reciprocal of the
+  one-loop slope, `su2_two_point_clause_of_carry` (root 2391) concludes the two-point clause of
+  `CoverSpanningCutSetLayer2AHyp`, with the constant of the clause, from `TwoPointCarry`. For
+  every compact group and every faithful carrier, `two_point_clause_of_law_and_carry` (root 2408)
+  concludes the clause from `TwoPointLawAndCarry`: the law at the scale of the lattice with the
+  constant `N / (12 π⁴ d²)` and the carry. `TwoPointCarry` is a hypothesis of these statements; no
+  statement of the folder concludes it.
+* The first rung at this commit. `su2_first_rung_from_tenth` (root 2404) takes no hypothesis. It
+  states: the coupling `carrierTwoLoopStep F (1 / 10)` of the two-loop step from `1/10`, for the
+  carrier `F` of SU(2), is a cold coupling (`ColdCoupling`), and there is a positive `M₁` such
+  that for every `M ≥ M₁` the swap defect at `1/10` on the side `M` is at most `1/700` and the
+  swap defect at that step on the side `2 * M` is at most the swap defect at `1/10` on the side
+  `M` plus `1/700`. The module of root 2404 has no probe record at this commit; the run of
+  `#print axioms` on it is owed, as for the other roots listed above with none.
 
-The day and the time of entry (offset −05:00) and the subject of each root from 2020 to 2354:
+The day and the time of entry (offset −05:00) and the subject of each root from 2020 to 2413:
 
 * 2020, 2026-12-22 06:05:49: the second moment of a walk of SU(2) that may repeat the links off
   its free set.
@@ -1546,6 +1578,124 @@ The day and the time of entry (offset −05:00) and the subject of each root fro
   boundary field on the core.
 * 2354, 2026-12-23 17:52:56: the two-point function of the SU(2) cube field at the scale of the
   lattice, with its constant.
+* 2355, 2026-12-23 17:59:00: the sum over the two links of the values of the two strands of the
+  spin one, evaluated by the kernel.
+* 2356, 2026-12-23 18:08:58: the sum over the pairs of the 240 closed walks of four links of the
+  slice of side four, and the second rung of SU(2) from the rest of the layer alone.
+* 2357, 2026-12-23 18:15:25: the ball mean of a field against the block-kernel mean of its
+  one-rung means.
+* 2358, 2026-12-23 18:19:37: the regional chart potential at three coarse fields.
+* 2359, 2026-12-23 18:51:56: the first rung of SU(2) from the spins above one alone.
+* 2360, 2026-12-23 18:56:12: the product of two means from a pointwise bound of the product and
+  the range of one factor.
+* 2361, 2026-12-23 19:03:38: on the slice of side four the squares not far from a square are at
+  most 61, and the sum over the pairs of the 240 closed walks of four links is at most 85/10000
+  q^4.
+* 2362, 2026-12-23 19:05:07: the two-point clause of SU(2) at the scale of the lattice, with the
+  constant of the clause.
+* 2363, 2026-12-23 19:07:30: one-rung means of a centre field at every coarse field and every
+  outside, by the smooth screens of the coarse field.
+* 2364, 2026-12-23 19:11:01: time follows from space; what an edge hides; what a box remembers is
+  what it hides.
+* 2365, 2026-12-23 19:12:37: the reading of a box between the entropies of its levels at its
+  height and at twice its height.
+* 2366, 2026-12-23 19:14:09: the two-sheet reading of one side of a cut whose frame is free, from
+  the ways of its flux.
+* 2367, 2026-12-23 19:17:18: the covariant plaquette curl and the reference wire against their
+  linear forms at a background near the unit.
+* 2368, 2026-12-23 19:19:37: the joint midpoint inequality of the regional chart potential in the
+  form of the reference wire.
+* 2369, 2026-12-23 19:22:43: potentials of the walks of a bond with the branch on the torus of
+  side four, checked by the kernel.
+* 2370, 2026-12-23 19:24:36: the net arrival of a bond of SU(2) lowered by the bond with x at its
+  link.
+* 2371, 2026-12-23 19:26:15: annulus moment bounds in the place of the exponential moment clause
+  of the second premise.
+* 2372, 2026-12-23 19:33:54: moments of the annulus mean of a field less the kernel mean of a
+  function of the block field.
+* 2373, 2026-12-23 20:12:39: the spins above one of SU(2) from the densities of the spins at a
+  link of the two seas, and the first rung.
+* 2374, 2026-12-23 20:43:16: the complete theory from annulus moment bounds in the place of the
+  exponential moment clause.
+* 2375, 2026-12-23 20:55:28: the weight of the coarse fields with few smooth screens under the law
+  of one block step.
+* 2376, 2026-12-23 21:08:35: the potentials of the tables on the links of the slice of side four,
+  and the system of the walks.
+* 2377, 2026-12-23 21:10:30: the defect of the regional chart potential in the coarse displacement
+  alone, from the form of the wire near the unit, and the midpoint law of the box integral.
+* 2378, 2026-12-23 21:13:20: the seven coefficients of a sum of the spin characters of SU(2), and
+  the data of the lowered net arrival as functions of them.
+* 2379, 2026-12-23 21:16:41: the lowered net arrival of a bond of SU(2) by the sum over its walks
+  with the branch.
+* 2380, 2026-12-23 21:35:23: the moments of the annulus mean of the cell field below the
+  crossover, for every carrier.
+* 2381, 2026-12-23 21:38:13: the product of two means with a range on a good set and a wider range
+  off it.
+* 2382, 2026-12-23 21:40:30: descriptors of the states of the marked link under the lowered step
+  of a bond of SU(2).
+* 2383, 2026-12-23 21:42:13: the curl equation of the Wilson chart field to second order, with a
+  cubic remainder.
+* 2384, 2026-12-23 21:45:59: the sum over the walks with the branch of a bond of SU(2) by a
+  potential of numbers.
+* 2385, 2026-12-23 21:52:34: every spin at a link of SU(2), by the bonds through it from its two
+  ends, with the lowered net arrivals at its base.
+* 2386, 2026-12-23 22:03:12: the defect of the regional chart potential in the split form with the
+  weight of the fine curl.
+* 2387, 2026-12-23 22:07:44: the moments of the difference of two annulus means from a comparison
+  of their ball means.
+* 2388, 2026-12-23 22:09:22: the chain of the weight of SU(2) cut at the spin three under the
+  lowered step, on the window of the first rung.
+* 2389, 2026-12-23 22:22:08: the value of the split form from below by the value at any lift less
+  its gradient term.
+* 2390, 2026-12-23 22:25:18: the vectors of the descriptors of the states of the marked link under
+  the lowered step.
+* 2391, 2026-12-23 22:28:08: the two-point clause of SU(2) from the carry of its two-point
+  function.
+* 2392, 2026-12-23 22:30:12: the second difference of the regional free energy from below by the
+  box law at one exterior.
+* 2393, 2026-12-23 22:31:56: the spin one at a link of SU(2) by the lowered net arrivals at its
+  base, with the constant fifteen less three theta.
+* 2394, 2026-12-23 22:35:56: potentials of the walks for the spins up to three at the marked link,
+  checked by the kernel.
+* 2395, 2026-12-23 22:43:02: steps through the marked link with a branch, and the sums of the
+  starts, on the slice of side four.
+* 2396, 2026-12-23 22:45:35: the density of the spin one half at a link of a sea of SU(2) by the
+  potential of the walks with the branch.
+* 2397, 2026-12-23 22:48:37: the density of the spin one half at a link of the slice of side four,
+  from the tables of the potentials.
+* 2398, 2026-12-23 22:52:02: potentials of the states of the marked link, and the sum over the
+  walks with the branch.
+* 2399, 2026-12-23 22:54:29: densities of the spins at a link of a sea of SU(2), from the starts
+  and the potentials of the states.
+* 2400, 2026-12-23 22:57:08: the chain of the vectors with multipliers, and the two seas on the
+  window of the first rung.
+* 2401, 2026-12-23 23:01:52: ball means of two integrals over a block field, compared at every
+  value of that field.
+* 2402, 2026-12-23 23:05:17: the joint midpoint inequality of the two-level regional chart
+  potential in both coordinates.
+* 2403, 2026-12-23 23:08:05: the kernel sums of a chart triple of coarse fields in the norms of
+  the displacement.
+* 2404, 2026-12-23 23:13:06: the first rung of SU(2) from one tenth, by the densities of the spins
+  at a link of the two seas, with no hypothesis.
+* 2405, 2026-12-23 23:17:22: the classes of the pairs of squares of the slice of side four, and
+  the sum over the pairs of the 240 closed walks of four links at most 61/10000 q^4.
+* 2406, 2026-12-23 23:27:53: the large-field bound for sets of plaquettes of the first block
+  field.
+* 2407, 2026-12-23 23:30:46: the top step of the plaquette cell field in the moments of its
+  annulus mean, for every group.
+* 2408, 2026-12-24 00:25:46: the short-distance law of a two-point function from its law at the
+  scale of the lattice and its carry, and the two-point clause of the second input for every
+  group.
+* 2409, 2026-12-24 00:43:44: the mean over the ball and the first block field given the second
+  block field, and the ball means.
+* 2410, 2026-12-24 00:53:04: the ladder of the ball means through the composite kernels of the
+  block steps.
+* 2411, 2026-12-24 01:06:19: the first difference of the change of the Wilson action of the chart
+  between two backgrounds.
+* 2412, 2026-12-24 01:08:49: the regional partition integral is unchanged by a gauge change of the
+  coarse field inside the region.
+* 2413, 2026-12-24 01:10:15: the linear part of the outer difference of a product of triples of
+  unitary matrices.
 
 | root | module |
 |---|---|
@@ -2639,3 +2789,62 @@ The day and the time of entry (offset −05:00) and the subject of each root fro
 | 2352 | `ExtensionOfAClosedLatticeTwoFormFromACubeToACurlInTheDoubleCube4D` |
 | 2353 | `VarianceOfTheCoreOfTheFreeLatticeFieldRisesWithTheBoundaryFieldOnTheCore4D` |
 | 2354 | `TwoPointFunctionOfTheSU2CubeFieldAtTheScaleOfTheLatticeWithItsConstant4D` |
+| 2355 | `SumOverTheTwoLinksOfTheValuesOfTheTwoStrandsOfTheSpinOneEvaluatedByTheKernel4D` |
+| 2356 | `SumOverThePairsOfTheFourLinkWalksOfTheSliceOfSideFourAtTheSecondWindow4D` |
+| 2357 | `BallMeanOfAFieldAgainstTheBlockKernelMeanOfItsOneRungMeans4D` |
+| 2358 | `JointMidpointOfTheRegionalChartPotentialAtThreeCoarseFieldsWithItsFormModulus4D` |
+| 2359 | `FirstRungOfSU2FromTheSpinsAboveOneAloneByTheTwoStrandsOfTheSpinOneInItsSea4D` |
+| 2360 | `ProductOfTwoMeansFromAPointwiseBoundOfTheProductAndTheRangeOfOneFactor4D` |
+| 2361 | `SquaresNotFarFromASquareOfTheSliceOfSideFourAreSixtyOneAndTheSharperPairSum4D` |
+| 2362 | `TwoPointClauseOfSU2AtTheScaleOfTheLatticeWithTheConstantOfTheClause4D` |
+| 2363 | `OneRungMeansOfACentreFieldAtEveryOutsideByTheSmoothScreensOfTheCoarseField4D` |
+| 2364 | `TimeFollowsFromSpace4D` |
+| 2365 | `ReadingOfABoxBetweenTheEntropiesOfItsLevelsAtItsHeightAndAtTwiceItsHeight4D` |
+| 2366 | `TwoSheetReadingOfOneSideOfACutWhoseFrameIsFreeFromTheWaysOfItsFlux` |
+| 2367 | `CovariantPlaquetteCurlAndTheWireAgainstTheirLinearFormsNearTheUnit4D` |
+| 2368 | `JointMidpointOfTheRegionalChartPotentialInTheFormOfTheReferenceWire4D` |
+| 2369 | `PotentialsOfTheWalksOfABondWithTheBranchOnTheTorusOfSideFourCheckedByTheKernel4D` |
+| 2370 | `NetArrivalOfABondOfSU2LoweredByTheBondWithXAtItsLink4D` |
+| 2371 | `AnnulusMomentBoundsInThePlaceOfTheExponentialMomentClauseOfTheSecondPremise4D` |
+| 2372 | `MomentsOfTheAnnulusMeanOfAFieldLessTheKernelMeanOfAFunctionOfTheBlockField4D` |
+| 2373 | `SpinsAboveOneOfSU2FromTheDensitiesOfTheSpinsAtALinkOfTheTwoSeasAndTheFirstRung4D` |
+| 2374 | `CompleteTheoryFromAnnulusMomentBoundsInThePlaceOfTheExponentialMomentClause4D` |
+| 2375 | `WeightOfTheCoarseFieldsWithFewSmoothScreensUnderTheLawOfOneBlockStep4D` |
+| 2376 | `PotentialsOfTheTablesOnTheLinksOfTheSliceOfSideFourAndTheSystemOfTheWalks4D` |
+| 2377 | `CoarseDefectOfTheRegionalChartPotentialFromTheFormOfTheWireNearTheUnit4D` |
+| 2378 | `SevenCoefficientsOfASumOfSpinCharactersOfSU2AndTheDataOfTheLoweredNetArrival4D` |
+| 2379 | `LoweredNetArrivalOfABondOfSU2ByTheSumOverItsWalksWithTheBranch4D` |
+| 2380 | `MomentsOfTheAnnulusMeanOfTheCellFieldBelowTheCrossoverForEveryCarrier4D` |
+| 2381 | `ProductOfTwoMeansWithARangeOnAGoodSetAndAWiderRangeOffIt4D` |
+| 2382 | `DescriptorsOfTheStatesOfTheMarkedLinkUnderTheLoweredStepOfABondOfSU24D` |
+| 2383 | `CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D` |
+| 2384 | `SumOverTheWalksWithTheBranchOfABondOfSU2ByAPotentialOfNumbers4D` |
+| 2385 | `EverySpinAtALinkOfSU2ByTheBondsThroughItFromItsTwoEndsWithTheLoweredNetArrivals4D` |
+| 2386 | `DefectOfTheRegionalChartPotentialInTheSplitFormWithTheWeightOfTheFineCurl4D` |
+| 2387 | `MomentsOfTheDifferenceOfTwoAnnulusMeansFromAComparisonOfTheirBallMeans4D` |
+| 2388 | `ChainOfTheWeightOfSU2CutAtTheSpinThreeUnderTheLoweredStepOnTheWindowOfTheFirstRung4D` |
+| 2389 | `ValueOfTheSplitFormFromBelowByTheValueAtAnyLiftLessItsGradientTerm4D` |
+| 2390 | `VectorsOfTheDescriptorsOfTheStatesOfTheMarkedLinkUnderTheLoweredStep4D` |
+| 2391 | `TwoPointClauseOfSU2FromTheCarryOfItsTwoPointFunctionBeyondTheScaleOfTheLattice4D` |
+| 2392 | `SecondDifferenceOfTheRegionalFreeEnergyFromBelowByTheBoxLawAtOneExterior4D` |
+| 2393 | `SpinOneAtALinkOfSU2ByTheLoweredNetArrivalsAtItsBaseWithFifteenLessThreeTheta4D` |
+| 2394 | `PotentialsOfTheWalksForTheSpinsUpToThreeAtTheMarkedLinkCheckedByTheKernel4D` |
+| 2395 | `StepsThroughTheMarkedLinkWithABranchAndTheSumsOfTheStartsOnTheSliceOfSideFour4D` |
+| 2396 | `DensityOfTheSpinOneHalfAtALinkOfASeaOfSU2ByThePotentialOfTheWalksWithTheBranch4D` |
+| 2397 | `DensityOfTheSpinOneHalfAtALinkOfTheSliceOfSideFourFromTheTablesOfThePotentials4D` |
+| 2398 | `PotentialsOfTheStatesOfTheMarkedLinkAndTheSumOverTheWalksWithTheBranchOfSU24D` |
+| 2399 | `DensitiesOfTheSpinsAtALinkOfASeaOfSU2FromTheStartsAndThePotentialsOfTheStates4D` |
+| 2400 | `ChainOfTheVectorsWithMultipliersAndTheTwoSeasOnTheWindowOfTheFirstRung4D` |
+| 2401 | `BallMeansOfTwoIntegralsOverABlockFieldComparedAtEveryValueOfThatField4D` |
+| 2402 | `JointMidpointOfTheTwoLevelRegionalChartPotentialInBothCoordinates4D` |
+| 2403 | `KernelSumsOfAChartTripleOfCoarseFieldsInTheNormsOfTheDisplacement4D` |
+| 2404 | `FirstRungOfSU2FromOneTenthByTheDensitiesOfTheSpinsAtALinkOfTheTwoSeas4D` |
+| 2405 | `ClassesOfThePairsOfSquaresOfTheSliceOfSideFourAndTheSharperSumOverThePairs4D` |
+| 2406 | `LargeFieldBoundForSetsOfPlaquettesOfTheFirstBlockField4D` |
+| 2407 | `TopStepOfThePlaquetteCellFieldInMomentsOfItsAnnulusMeanForEveryGroup4D` |
+| 2408 | `ShortDistanceLawOfATwoPointFunctionFromItsLatticeScaleLawAndItsCarry4D` |
+| 2409 | `MeanOverTheBallAndTheFirstBlockFieldGivenTheSecondBlockFieldAndTheBallMeans4D` |
+| 2410 | `LadderOfTheBallMeansThroughTheCompositeKernelsOfTheBlockSteps4D` |
+| 2411 | `FirstDifferenceOfTheChangeOfTheWilsonActionOfTheChartBetweenTwoBackgrounds4D` |
+| 2412 | `RegionalPartitionIntegralUnchangedByAGaugeChangeOfTheCoarseFieldInside4D` |
+| 2413 | `LinearPartOfTheOuterDifferenceOfAProductOfTriplesOfUnitaryMatrices4D` |

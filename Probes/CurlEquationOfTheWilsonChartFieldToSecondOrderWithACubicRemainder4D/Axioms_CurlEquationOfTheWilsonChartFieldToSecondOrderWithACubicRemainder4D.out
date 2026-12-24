@@ -1,0 +1,280 @@
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.fin3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.abs_sub_le_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.chi_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.coord_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.entry01' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.entry11' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.mul00' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.mul10' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.table' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.chi_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.quat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.quat_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.quat_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.normSq_quat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.norm_quat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.quat_sub_re' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.norm_sub_one_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.imv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.cr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.cr_at0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.cr_at1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.cr_at2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.imv_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.imv_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.imv_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.imv_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.abs_imv_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.cr_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.abs_cr_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.cr_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.quat_sub_im' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.abs_coord_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.linPart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.quadPart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.wordSize' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.wordSize_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.norm_prod_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.norm_prod_sub_one_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.norm_prod_sub_lin_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.norm_prod_sub_quad_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.cvec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.linV' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.defSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.quadV' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.cubV' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.quat_prod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.norm_le_of_mem_map' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.defSum_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.lin_re' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.lin_im' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.quad_im' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.abs_linV_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.defSum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.abs_cubV_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.coord_prod_first' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.coord_prod_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.wordSize_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.chartLink' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.chartField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.chartPotential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.cubeWord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.curlQuad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.shifted_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.cubeWord_prod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.cubeWord_lin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.cubeWord_quad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.curl_abs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.curl_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.chartLink_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.cycleDiff_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.curlQuad_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.curl_diff_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.wsum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.wsum_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.wsum_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.Weighted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.Weighted.add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.Weighted.of_face' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.Weighted.of_area' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.Weighted.congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.Weighted.mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.chartLink_weighted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.cube_weighted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.fourthBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.fourthBound_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.fourth_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.mixed_fourth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.weighted_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.weighted_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.curlCost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.curlCost_nn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.curl_second_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D.conditional_curl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

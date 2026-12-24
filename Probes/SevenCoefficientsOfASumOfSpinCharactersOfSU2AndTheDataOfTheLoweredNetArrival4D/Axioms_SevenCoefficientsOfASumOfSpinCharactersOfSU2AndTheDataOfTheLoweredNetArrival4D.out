@@ -1,0 +1,122 @@
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.Vec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.Vec.Nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.Vec.Le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.polyV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.snn_polyV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.subV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.smulV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.constV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.xmV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.polyV_subV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.polyV_smulV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.polyV_constV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.polyV_xmV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.nonneg_constV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.snn_polyV_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.snn_smul_polyV_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.Vec.Le.of_le_smulV' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.le_smulV_constV' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.dS_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.dS_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.dS_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.dS_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.dS_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.dV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.derivative_polyV' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.xV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.X_mul_polyV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.tV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.d0V' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.muV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.rhoV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.nxV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.bkV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.tV_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.d0V_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.muV_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.muV_le_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.muV_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.muV_le_a1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.rhoV_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.rhoV_le_tV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.four_rhoV_add_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.four_sub_rhoV_add_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.four_rhoV_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.snn_sub_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.snn_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.snn_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.snn_der' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.polyV_nxV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.snn_d0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.snn_bkV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.nonneg_nxV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.nonneg_bkV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.flatV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.flatV_constV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.polyV_of_flatV' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.tV_of_flatV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.d0V_of_flatV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.muV_of_flatV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.rhoV_of_flatV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.polyV_nxV_of_flatV' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.bkV_of_flatV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.polyV_bkV_of_flatV' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.rhoV_of_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.rhoV_of_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.nxV_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.nxV_constV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.bkV_constV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.bkV_eq_constV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.topV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.topV_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.topV_le_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.topV_le_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.topV_le_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.topV_le_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.topV_le_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.topV_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.topV_le_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.seven_le_topV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.six_le_topV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.five_le_topV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.four_le_topV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.three_le_topV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.two_le_topV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.nxV_a6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.nxV_a5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.nxV_a4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.nxV_a3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.nxV_a2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.nxV_a1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.topV_nxV_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.bkV_a4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.bkV_a3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.bkV_a2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.bkV_a1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.bkV_a0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.topV_bkV_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.flatV_nxV_of_flatV' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SevenCoefficientsOfTheLoweredRule4D.flatV_bkV_of_flatV' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,24 @@
+import Aperanton.EverySpinAtALinkOfSU2ByTheBondsThroughItFromItsTwoEndsWithTheLoweredNetArrivals4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.EverySpinByItsTwoEnds4D.sP_first_order
+#print axioms Aperanton.EverySpinByItsTwoEnds4D.sP_second_order
+#print axioms Aperanton.EverySpinByItsTwoEnds4D.sP_far_identity
+#print axioms Aperanton.EverySpinByItsTwoEnds4D.sP_near_identity
+#print axioms Aperanton.EverySpinByItsTwoEnds4D.integral_char_translate_mul_conj_char_translate
+#print axioms Aperanton.EverySpinByItsTwoEnds4D.integral_spinChar_translates_of_ne
+#print axioms Aperanton.EverySpinByItsTwoEnds4D.integral_half_mul_sP_translate
+#print axioms Aperanton.EverySpinByItsTwoEnds4D.TP_eq_zero_of_spin_at_end
+#print axioms Aperanton.EverySpinByItsTwoEnds4D.far_end_rule
+#print axioms Aperanton.EverySpinByItsTwoEnds4D.base_end_rule
+#print axioms Aperanton.EverySpinByItsTwoEnds4D.sum_far_add
+#print axioms Aperanton.EverySpinByItsTwoEnds4D.sum_far_smul
+#print axioms Aperanton.EverySpinByItsTwoEnds4D.two_ends
+#print axioms Aperanton.EverySpinByItsTwoEnds4D.PP_le_sum_parts_far
+#print axioms Aperanton.EverySpinByItsTwoEnds4D.PP_le_sum_far
+#print axioms Aperanton.EverySpinByItsTwoEnds4D.farM_le_sum_parts_base
+#print axioms Aperanton.EverySpinByItsTwoEnds4D.sum_lowArr_base_ge
+#print axioms Aperanton.EverySpinByItsTwoEnds4D.lowered_two_ends_start
+#print axioms Aperanton.EverySpinByItsTwoEnds4D.lowered_two_ends_start_one_line
+#print axioms Aperanton.EverySpinByItsTwoEnds4D.linkPP_spin_two_ends_low

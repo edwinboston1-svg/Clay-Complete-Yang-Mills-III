@@ -1,0 +1,29 @@
+import Aperanton.NetArrivalOfABondOfSU2LoweredByTheBondWithXAtItsLink4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.LoweredNetArrival4D.lowArr
+#print axioms Aperanton.LoweredNetArrival4D.TP_update_low
+#print axioms Aperanton.LoweredNetArrival4D.TP_update_const
+#print axioms Aperanton.LoweredNetArrival4D.lowArr_eq
+#print axioms Aperanton.LoweredNetArrival4D.sum_lowArr_open_eq
+#print axioms Aperanton.LoweredNetArrival4D.sum_lowArr_closed_eq
+#print axioms Aperanton.LoweredNetArrival4D.lowArr_update_split
+#print axioms Aperanton.LoweredNetArrival4D.lowArr_one_self
+#print axioms Aperanton.LoweredNetArrival4D.lowArr_congr
+#print axioms Aperanton.LoweredNetArrival4D.lowered_part_le
+#print axioms Aperanton.LoweredNetArrival4D.lowStart_open
+#print axioms Aperanton.LoweredNetArrival4D.lowStart_closed
+#print axioms Aperanton.LoweredNetArrival4D.lowArr_le_open
+#print axioms Aperanton.LoweredNetArrival4D.lowArr_le_closed
+#print axioms Aperanton.LoweredNetArrival4D.four_TP_one_le_open
+#print axioms Aperanton.LoweredNetArrival4D.four_TP_one_le_closed
+#print axioms Aperanton.LoweredNetArrival4D.linkLow
+#print axioms Aperanton.LoweredNetArrival4D.lowArr_link
+#print axioms Aperanton.LoweredNetArrival4D.continuous_linkLow
+#print axioms Aperanton.LoweredNetArrival4D.linkLow_start_open
+#print axioms Aperanton.LoweredNetArrival4D.linkLow_start_closed
+#print axioms Aperanton.LoweredNetArrival4D.linkLow_le_open
+#print axioms Aperanton.LoweredNetArrival4D.linkLow_le_closed
+#print axioms Aperanton.LoweredNetArrival4D.four_linkTP_one_le_open
+#print axioms Aperanton.LoweredNetArrival4D.four_linkTP_one_le_closed

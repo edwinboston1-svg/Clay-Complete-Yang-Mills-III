@@ -6310,6 +6310,101 @@ of the first rung from the cut layer, and the first rung follows
 the window, the layers with one link at a spin from
 three halves and the terms of the pairs are together at most `0.0191` of the whole cut layer.
 
+**Proven** (`seaSys_of_SeaOK`, `gSys_of_GOK`, `gSys_of_G2OK`, `relc_target`, `potsOf`,
+`sumAll_AD_le`, `sumErase_AD_le`, `start_two_real`, `stage_num`, `stage_num_one`, `potsW`,
+`cert_W`, `dens_X_W`, `dens_two_W`, `dens_stage_W`, `densities_W`, `potsH`, `cert_H`, `dens_X_H`,
+`dens_two_H`, `dens_stage_H`, `densities_H`, `su2_first_rung_from_tenth`). *The first rung of
+SU(2) from the start `1/10`, with no hypothesis.* For SU(2) and `x₀ = 1/10` the setting
+`x₁ = T₂(x₀)` has a cold box, and there is a base side `M₁` such that for every `M ≥ M₁`
+
+    A(x₀; M) ≤ 1/700,        A(x₁; 2M)  ≤  A(x₀; M) + 1/700        (`su2_first_rung_from_tenth`).
+
+THE ONE HYPOTHESIS THAT WAS LEFT. Give every link `e` of the slice of side four a real polynomial
+`Pₑ`, and write `Π(P; V)` for the integral over the gauge members `τ` of the sites of the product
+over the links of `Pₑ` at the character of the member `τ(a_e) V(e) τ(b_e)⁻¹ V(e)⁻¹` of the link
+(`linkPP`). The sea of a polynomial `Q` is the family with `Q` at every link. Write `Sₘ` for the
+polynomial of the spin `m / 2` (`sP`), `cₘ` for the coefficient of that spin in Wilson's weight
+over its mean (`cJ`), `W_β` for the weight cut at the spin three, `1 + c₁ X + c₂ S₂ + … + c₆ S₆`
+(`wP`), and `H_β` for the weight cut at the spin one, `1 + c₁ X + c₂ S₂` (`h2P`). The first rung
+follows from one inequality on the window `0.32956 ≤ β ≤ 0.32957`: against the weight of the
+slice,
+
+    ∫ ( Π(sea of W_β; V) − Π(sea of H_β; V) ) ρ(V) dV   ≤   53 / 10000 · ∫ ρ(V) dV
+
+(`su2_first_rung_from_tenth_of_spins_above_one`). A density of a polynomial `S` at a link `g` of
+the sea of `Q` is a number `D` with `Π(sea of Q with S at g; V) ≤ D · Π(sea of Q; V)` at every
+field `V` (`Dens`); a density is a bound of the means (`wmean_le_of_pointwise`). The numbers
+`0.0057781`, `0.00047441`, `0.000031186`, `0.0000017097` are ceilings of `c₃, …, c₆` on the window.
+For densities `D₃, …, D₆` of `S₃, …, S₆` in the sea of `W_β` let `Δ_F` be
+
+    192 · ( 0.0057781 D₃ + 0.00047441 D₄ + 0.000031186 D₅ + 0.0000017097 D₆ ),
+
+and let `Δ_K` be the same for densities in the sea of `H_β`. If `Δ_F < 2` and
+`13486 / 10000 · (Δ_F + Δ_K) ≤ 53 / 10000 · (2 − Δ_F)`, the inequality above holds
+(`su2_first_rung_from_tenth_of_densities`).
+
+THE DENSITIES. On the window, at every link `g` of the slice of side four and at every field:
+
+    sea of W_β:   X  0.10731236,    S₂  0.012751227,
+                  S₃  0.002465575,  S₄  0.012637499,  S₅  0.038296864,  S₆  0.112436785,
+    sea of H_β:   X  0.098527497,   S₂  0.010604999,
+                  S₃  0.001689148,  S₄  0.010107815,  S₅  0.032256143,  S₆  0.095502197
+
+(`dens_X_W`, `dens_two_W`, `densities_W`, `dens_X_H`, `dens_two_H`, `densities_H`). With them
+`Δ_F = 0.004152625` and `Δ_K = 0.003019111`, and `13486 / 10000 · (Δ_F + Δ_K) = 0.009671802`
+against `53 / 10000 · (2 − Δ_F) = 0.010577991`.
+
+THE START OF A SPIN. The bond of a family from a site `a` to a site `c` along a walk with the
+member `W` is the integral of the family times the character of `τ(a) W τ(c)⁻¹ W⁻¹`; the family
+with `X` at `g` is the bond along `g` in the family with `1` at `g`. The net arrival of a bond
+through a link `i` at its site is twice the bond gone on along `i`, with the derivative `Pᵢ′` at
+`i`, less the bond before the step with `X Pᵢ′ − (Pᵢ − sᵢ)` at `i`, where `sᵢ` is the constant of
+`Pᵢ`. The lowered net arrival is the net arrival less `μ` times the bond with `X` at `i`, for a
+number `μ` such that `θ (Pᵢ − sᵢ) − μ X` is a sum of the `Sₘ` with coefficients that are not
+negative. Take a family of such sums in which these conditions hold at the links of the two ends
+of `g` (they hold in the two seas), and `θ ≤ 1`. For a link `i` at the far site of `g` other than
+`g`, take the bond from the other site of `i` to the base of `g` along `i` and `g`, with the
+derivative `Pᵢ′` at `i`. Then `(15 − 3 θ)` times the family with `S₂` at `g` is at most the sum,
+over `i` and over the links `j` at the base of `g` other than `g`, of the lowered net arrivals
+through `j` of those bonds in the family with `X` at `g`
+(`linkPP_spin_one_le_sum_low_fifteen`). For `n ≥ 1`, `(n + 2)(n + 5)` times the family with
+`S_{n+2}` at `g` is at most `(n − 1 + θ)` times the sum over `i` of those bonds, plus the sum
+over `i` and `j` of their lowered net arrivals, in the family with `S_{n+1}` at `g`
+(`linkPP_spin_two_ends_low`).
+
+THE WALKS. Follow a bond with the first site `a` that leaves a site `c` through a link `i`. Where
+the other site of `i` is `a` the walk closes, with the square of the character of the closed walk
+times the integral of the family after the step. It goes on, with one half of the sum over the
+links other than `i` at the other site, in the family after the step. And it branches at `c`, with
+the member of the branch at `i`: `1 / (4 − θ)` times the sum over all the links at `c`, and at
+`c = a` one quarter of twice the closing term plus that sum. The sum of the three over all the
+walks is `brSum`, and the lowered net arrival is at most it (`linkLow_le_brSum`).
+The members of the links are vectors of seven coefficients with a multiplier (`chainW`, `chainH`):
+a step multiplies the multiplier by `3297 / 10000` and a branch by `192 / 100000` in the sea of
+`W_β`, with `θ = 1/25`; by `3267 / 10000` and by zero in the sea of `H_β`, with `θ = 0`. The
+member of the marked link `g` runs through ten kinds of state (`Desc`, `vecD`). If numbers on the
+states, the sites and the links satisfy a finite system of inequalities, the sum over the walks is
+at most those numbers times the product of the multipliers of the other links times `Π(sea; V)`
+(`brSum_le_potential`, `brSum_le_AD`); for the ten kinds the system is nineteen inequalities of
+ten potentials (`Cert`).
+
+THE TABLES. The potentials are the entries of tables of natural numbers over `10¹²`, read at the
+coordinates of a site from the base of `g` and the code of the move of a link (`pot`, `potsOf`,
+`potsW`, `potsH`). The kernel has checked the inequalities of the tables, for the three axes of
+`g` and the five targets of a start (`full_ok`, `full_three`, `full_four`, `full_five`, and
+`cut_ok`, `cut_three`, `cut_four`, `cut_five` for the sea of `H_β`); the coordinates of the target
+of a link at the far site of `g` are those of the tables (`relc_target`). A table with the
+inequalities of the steps of the sea gives the system of the sea for its potential
+(`seaSys_of_SeaOK`), and tables with the inequalities at `g` give the system at `g`, without and
+with a branch (`gSys_of_GOK`, `gSys_of_G2OK`): these are the nineteen inequalities, for the
+target of every link at the far site (`cert_W`, `cert_H`). The sums of the potentials over the
+starts are at most the sums of the tables (`sumAll_AD_le`, `sumErase_AD_le`), and the numbers of
+the starts that the kernel has checked (`full_starts`, `full_start3`, `full_start4`,
+`full_start5`, `full_start6`, and the same with `cut`) are the inequalities the starts ask, over
+the real numbers (`start_two_real`, `stage_num_one`, `stage_num`). The density of `S₂` follows
+from the density of `X`, and the density of `S_{n+2}` from the densities of the spins below it
+(`dens_spin_one_of_start`, `dens_spin_of_start`, `dens_stage_W`, `dens_stage_H`).
+
 The numbers at the first rung (not statements of the library). For SU(2) the two-loop step is
 `T₂(y) = y + h + q/y` with `h = 0.128756` and `q = 0.010081`; it is least at `y = 0.100403`,
 where it is `0.329562`. The criterion that carries the window of SU(2) to `187/1000`,
@@ -8216,6 +8311,7 @@ nothing else (4.5, 4.6).
 | `chi_diagRot`, `exists_chi_eq`, `cJ`, `cJ_eq`, `cJ_zero`, `cJ_one`, `cJ_eq_div`, `rJ`, `continuous_rJ`, `rJ_chi`, `sum_range_seven`, `cut_weight_eq_sum`, `half_weight_eq_sum`, `full_weight_eq`, `rW_sub_rJ_chi`, `taylor_eq_sum_spinChar`, `abs_exp_sub_sum_tiltPoly_le`, `abs_exp_sub_sum_tiltB_le`, `ballot_tabC`, `tiltZ_window_ge`, `tiltZ_window_le`, `abs_exp_sub_sum_tiltB_window_le`, `abs_rW_sub_rJ_chi_le`, `exp_window_le`, `full_weight_ge`, `cut_weight_ge`, `full_weight_le_cut`, `abs_rW_sub_rJ_le`, `cut_weight_ge_real`, `full_weight_le_cut_real`, `hiLayerJ`, `hiTermJ`, `continuous_termJ_site`, `continuous_cutProd_site`, `continuous_cutProd_joint`, `half_add_hiJ`, `hiLayerJ_eq_sum`, `continuous_hiLayerJ`, `continuous_spinProd_site`, `cutProd_eq_sum`, `half_add_hiJ_eq_sum`, `halfProd_eq_sum`, `halfLayer_eq_sum_spins`, `filter_not_exists_eq`, `hiLayerJ_eq_sum_spins`, `fullProd_le_cutProd`, `pow_window_le`, `half_add_hi_le_cut`, `hiLayer_le_cut`, `integral_hiLayer_le_cut`, `integral_hiLayer_le_of_cut`, `su2_first_rung_from_tenth_of_hiLayerJ`, `su2_first_rung_from_tenth_of_hiLayerJ_number` | `PartOfTheTraceOfOneStepOfSU2WithASpinFromOneCutAtTheSpinThree4D` |
 | `tiltB_nonneg`, `spinLevel_nonneg`, `cJ_nonneg`, `ballot_tabD`, `tiltZ_window_floor`, `cJ_le_of_poly`, `cJ_two_window_le`, `cJ_three_window_le`, `cJ_four_window_le`, `cJ_five_window_le`, `cJ_six_window_le`, `prod_add_telescope`, `prod_full_eq_telescope`, `leadF`, `oneF`, `pairF`, `oneJ`, `pairJ`, `oneJ_eq`, `pairJ_eq`, `oneLayer_eq_integral_leadF`, `continuous_halfOn_site`, `continuous_cutOn_site`, `continuous_halfOn_joint`, `continuous_cutOn_joint`, `continuous_leadF_joint`, `continuous_oneF_joint`, `continuous_pairF_joint`, `continuous_leadF_site`, `continuous_oneF_site`, `continuous_pairF_site`, `integral_three_sums`, `three_sums_mul`, `cutProd_sub_halfProd_eq`, `hiLayerJ_eq_leading_add_one_add_pairs`, `continuous_oneLayer_slice`, `continuous_oneJ`, `continuous_pairJ`, `integral_hiLayerJ_split` | `LayerOfSU2CutAtTheSpinThreeSplitByTheFirstTwoLinksInARank4D` |
 | `lead_family_eq`, `integral_spatW_nonneg`, `integral_hiLayerJ_le_of_parts`, `su2_first_rung_from_tenth_of_parts`, `su2_first_rung_from_tenth_of_parts_number`, `su2_first_rung_from_tenth_of_rest` | `FirstRungOfSU2FromTheLeadingTermAndTheWeightOfTheTermsAfterItInTheCutLayer4D` |
+| `seaSys_of_SeaOK`, `gSys_of_GOK`, `gSys_of_G2OK`, `relc_target`, `potsOf`, `sumAll_AD_le`, `sumErase_AD_le`, `start_two_real`, `stage_num`, `stage_num_one`, `potsW`, `cert_W`, `dens_X_W`, `dens_two_W`, `dens_stage_W`, `densities_W`, `potsH`, `cert_H`, `dens_X_H`, `dens_two_H`, `dens_stage_H`, `densities_H`, `su2_first_rung_from_tenth` | `FirstRungOfSU2FromOneTenthByTheDensitiesOfTheSpinsAtALinkOfTheTwoSeas4D` |
 | `sq_add_le_of_le`, `continuous_diag`, `wint_div_sub_one_add_sum`, `optCoef`, `optFn`, `remK`, `continuous_walkChar`, `continuous_optFn`, `vacLevel_wilsonP_pos`, `halfTotal_wilsonP_pos`, `continuous_remK`, `remK_comm`, `remK_eq`, `remK_posForm`, `layerOf_eq_optSum`, `pairs_optSum`, `wint_remK_diag`, `centred_le_of_trace_pairs_floor`, `centred_lt_of_trace_pairs_floor`, `su2_first_rung_from_tenth_of_pieces` | `CentredConditionOfTheFirstRungFromTheTraceOfOneStepThePairsAndTheFloorOfAnIndexSet4D` |
 | `stapleAt`, `stapleAt_spec`, `stapleAt_update_of_forall_ne`, `continuous_stapleAt`, `plaqLinkSet`, `mem_plaqLinkSet`, `incid`, `mem_incid`, `self_mem_plaqLinkSet`, `starSet_eq_image`, `fst_injOn_incid`, `sum_starSet_eq`, `card_incid_le`, `nbhd`, `mem_nbhd_self`, `plaqLinkSet_subset_nbhd`, `norm_trace_le_two`, `slotRho`, `slotRho_cont`, `slotRho_shape`, `matCont_conjTranspose`, `matCont_stapleRho`, `stapleFill`, `QFill`, `qFill_stapleFill`, `stapleFill_update`, `Letter`, `letterVal`, `wordVal`, `slotLinks`, `letterVal_slot`, `letterVal_fill`, `wordVal_cons`, `slotLinks_slot`, `slotLinks_fill`, `wordVal_append`, `slotLinks_append`, `mem_slotLinks`, `GoodOff`, `letterVal_q`, `wordVal_q`, `wordVal_update`, `wordVal_update_of_not_mem`, `demoteLetter`, `demote`, `demoteLetter_slot_mem`, `demoteLetter_slot_not_mem`, `demoteLetter_fill`, `letterVal_demoteLetter`, `wordVal_demote`, `slotLinks_demote_sublist`, `mem_slotLinks_demote`, `fill_mem_demote`, `good_demote`, `goodOff_replace`, `slot_cond_replace`, `trailWord`, `slotLinks_trailWord`, `wordVal_trailWord`, `goodOff_trailWord`, `wilsonP_cont`, `wilsonP_pos`, `spatW_nonneg`, `stapleSum`, `starW_wilsonP_staples`, `su2_link_tilt_staples`, `su2_linkMean_staples`, `remMat`, `linkMean_eq_staples_add_rem`, `linkMean_conj_eq_staples_add_rem`, `remMat_shape`, `matCont_stapleSum`, `matCont_remMat`, `stapleSum_update`, `linkMean_update_of_not_mem_nbhd`, `remMat_update`, `remFill`, `qFill_remFill`, `remFill_update`, `linkMean_slotRho_eq`, `WordBound`, `norm_integral_le_of_bound`, `integral_lincomb`, `wordBound_two`, `wordBound_mono`, `wordBound_of_goodOff`, `wordBound_step`, `prod_le_prod_of_subset_of_one_le_real`, `wordBound_peel`, `wordBound_ranked`, `wordBound_chain`, `norm_integral_trail_le`, `wordBound_chain_numbers` | `FactorForEveryLinkOfAWordOfSU2OneLinkAtATimeOverAnySetOfLinks4D` |
 | `ballot_row_zero`, `ballot_row_one`, `factorial_values`, `tiltPoly_fourteen_zero`, `tiltPoly_fourteen_one`, `tangent_two`, `tangent_three`, `tangent_four`, `tangent_five`, `tangent_six`, `pow_add_le_mul`, `upFlat`, `upFlat_eq`, `upFlat_ge`, `loFlat`, `loFlat_eq`, `loFlat_ge`, `taylor_remainder_le`, `spinLevel_one_between`, `su2Level_re_eq`, `su2Level_norm_eq`, `su2Level_near_line`, `su2Level_four_norm_le`, `su2_wordBound_step`, `su2_wordBound_peel`, `su2_wordBound_ranked`, `chain_squares_of_links`, `su2_wordBound_chain`, `su2_norm_integral_trail_chain_le` | `LevelOfSU2NearALineOnTheWholeIntervalAndAFactorForEveryLinkOfAChain4D` |
@@ -17637,6 +17733,137 @@ No hypothesis is asked of the measure. These statements stand at the distances `
 `t³⁰⁰ ≤ β` and for the dial of the whole box; the rungs stand at the distances `2^m` at settings of
 the order `m`, outside this window.
 
+**Proven** (`su2_two_point_clause_of_carry`, `TwoPointCarry`, `torusPair`, `cellGap`,
+`CoverTwoPointCarryLayer2AHyp`, `su2_coverSpanningCutSetLayer2AHyp_of_carry`,
+`su2_coverSpanningCutSetLayer2AHyp_of_carry_twoLoop`, `one_loop_relation_twoLoop`,
+`su2_level_estimate`, `exists_level`). *The constant of the short-distance clause from Wilson's
+own reading, and the clause from the carry of the two-point function.* The kernel `pairKernel` of
+the law of a separated pair is made of the entries of the projection of the lattice onto the
+curls, and those entries are second differences of the Green function of the lattice. With `q`
+the heat kernel of the integer line and `green x = ∫₀^∞ ∏_μ q t (x_μ) dt`, the lattice Laplacian
+of `green` is minus one at the origin and zero at every other stop (`neg_lapZ4_green`); every
+entry of the projection is a combination of at most four second differences of `green`
+(`globalProj_basis_apply`); and for every fixed shift `c`, as `x` leaves every finite set,
+
+    |x|⁴ · (second difference of green in the directions α, β at x + c)
+        −  ( 8 x_α x_β − 2 δ_αβ |x|² ) / ( 4π² |x|² )   →   0        (`tendsto_dd_green`),
+
+so that
+
+    |x|⁸ · pairKernel x   →   1 / (16 π⁴)        (`tendsto_pairKernel`).
+
+With `all_pairs` this is the law of the pair with its constant. For SU(2) with its trace and every
+`ε > 0` there is a `T₀` such that for `t ≥ T₀`, a box of even side `M = 2m ≥ 16 t³⁶` with `m ≥ 2`,
+a setting `b ≥ t³⁰⁰`, every stop `z` and every displacement `x` whose largest coordinate is
+between `t` and `8t − 1`,
+
+    | |x|⁸ · b² · Cov_b(f_z, f_{z+x}) − 1/(16π⁴) |  ≤  ε        (`su2_cube_pair_law`).
+
+The constant of the clause is this constant: `cAFCube 2 4 3 · c₁² = (1/(16π⁴)) / 4²` with
+`c₁ = (11/(24π²)) · 4` the slope of one loop (`cAFCube_su2`), and along any spacings `a_k` and
+settings `b_k` with `log (1/a_k) / b_k → 1/c₁`, with windows `t_k → ∞` and boxes and settings as
+above, the inequality of the clause holds at the pairs of the window, at the distance `a_k |x|`
+(`su2_clause_form_at_the_lattice_scale`).
+
+The clause asks the same at a fixed distance `r`, which is `r / a_m` spacings at the rung `m`.
+Write `torusPair` for the two-point reading of the rescaled cube field on the box of the rung, at
+the spacing and the scale of the rung. It is the coarse two-point reading of the clause
+(`iterCoarse_eq_siteCorr_torus`, from `scaleBox_cube`, `clause_box_eq`, `siteCorr_box_congr`), and
+it is the square of the scale times the covariance of the cube fields of the cells of the two
+points (`siteCorr_two_eq_cov`); the second cell is the first displaced by the gap of the cells
+`cellGap` (`idxSite_one_eq`). THE CARRY (`TwoPointCarry`) is this statement on Wilson's own
+two-point readings along the settings: there are windows `t_j`, monotone and unbounded, with
+`t_j³⁰⁰ ≤ b_j` from a rung on, and errors `η_j → 0`, such that from a rung `j` on: at all large
+rungs `m`, for every pair of points whose cells are between `t_j` and `8 t_j − 1` apart at the
+rung `j`,
+
+    | pair_m − pair_j |  ≤  η_j · | pair_j |.
+
+For SU(2) in its fundamental representation (the weight of a square its trace, the constant `4`,
+the Lie algebra of the dimension `3`), a length `ℓ > 0`, the spacings `a_m = ℓ / (2^m M₁)` of the
+rungs and settings with `log (1/a_m) / b_m → 1/c₁`, the carry gives the third statement of
+`CoverSpanningCutSetLayer2AHyp` with its constant, for every choice of the two free data of that
+statement (`su2_two_point_clause_of_carry`): for every `ε > 0`
+there is an `r₀ > 0` such that for `0 < r ≤ r₀` and `0 < 4δ ≤ r`, at all large rungs `m`, for every
+pair with the first point within `δ` of the origin and the second within `δ` of `(r, 0, 0, 0)`,
+at the distance `ρ` of the two points,
+
+    r⁸ log²(1/r) · | pair_m − cAFCube 2 4 3 / ( ρ⁸ (1 + log²(1/ρ)) ) |  ≤  ε.
+
+The proof takes the first rung `j` at which `r` is at least `2 t_j + 2` spacings; it is then less
+than `4 t_j + 4` spacings (`exists_level`), and the cells of every pair of the window of the
+clause are between `t_j` and `8 t_j − 1` apart (`cellGap_window`, `abs_floor_sub_floor_sub_lt`,
+`sq_coord_le_euclidNormSq4`, `abs_coord_le_of_euclidNormSq4_le`). At that rung the law of the pair
+gives the reading of the pair: the squared distance in spacings is within `8N + 4` of the squared
+length of the gap, `N` its largest coordinate (`normSq_cellGap_near`, `ratio_normSq_near`,
+`abs_pow_four_sub_one_le`, `scaled_law_bound`); the logarithm of the inverse distance over the
+setting is near `1/c₁` and large (`log_ratio_at_distance`, `log_le_half`, `log_ge_of_ratio`); the
+total of the rung is `su2_level_estimate` (`level_estimate`, `level_total`, `eta_two_le`). The
+weight of the clause at `r` is at most `1024` times the weight at `ρ` (`clause_weight_le`,
+`weight_mul_model_le`), and the carry brings the reading to the rung `m` (`carry_combine`). That
+`t_j a_j → 0` and that the box of the rung is as large as the law asks follow from `t_j³⁰⁰ ≤ b_j`
+and the relation of one loop (`eventually_coupling_spacing`, `tendsto_const_mul_sqrt`,
+`tendsto_window_mul_spacing`, `eventually_side_of_window`, `two_le_half_side`).
+
+Hence the bundle `CoverTwoPointCarryLayer2AHyp`, which is `CoverSpanningCutSetLayer2AHyp` with the
+carry in the place of its third statement, gives `CoverSpanningCutSetLayer2AHyp` for SU(2)
+(`su2_coverSpanningCutSetLayer2AHyp_of_carry`); along every faithful schedule of two loops whose
+correction tends to zero the relation of one loop is a theorem (`one_loop_relation_twoLoop`), and
+the same holds there with no hypothesis on the relation
+(`su2_coverSpanningCutSetLayer2AHyp_of_carry_twoLoop`). The carry holds no constant of the model,
+no logarithm and no coefficient of the step: the constant `9/7744` and the squared logarithm of
+the clause are read off the law of the pair at the rung at which the pair is `t_j` cells apart.
+The windows of the proof have `t ≥ 13`, so its rungs have settings `b ≥ 13³⁰⁰`.
+
+**Proven** (`shortDistance_of_law_and_carry`, `two_point_clause_of_law_and_carry`,
+`TwoPointLawAndCarry`, `CoverTwoPointLawAndCarryLayer2AHyp`,
+`coverSpanningCutSetLayer2AHyp_of_law_and_carry`,
+`coverSpanningCutSetLayer2AHyp_of_law_and_carry_twoLoop`, `cAFCube_mul_scale_mul_slope`,
+`su2_twoPointLawAndCarry_of_carry`). *The clause for every group, from the law of the pair at the
+lattice scale and the carry.* The last proof names no group. Take readings `S_m` of a pair of
+points, positive spacings `a_m` that halve at every rung and tend to zero, settings `b_m` with
+`log (1/a_m) / b_m → 1/c₁` for a `c₁ > 0`, windows `t_j`, monotone and unbounded, with
+`t_j³ ≤ b_j` from a rung on, a scale `c > 0` and a constant `Lc > 0`. If (the law) for every
+`ε > 0`, from a rung on, at every pair whose cells are `n` apart with the largest coordinate of
+`n` between `t_j` and `8 t_j − 1`,
+
+    | |n|⁸ · b_j² · (c a_j⁴)² · S_j − Lc |  ≤  ε,
+
+and (the carry) for every `ε > 0`, from a rung `j` on, at all large rungs `m`, at those pairs,
+`|S_m − S_j| ≤ ε |S_j|`, then for every `ε > 0` there is an `r₀ > 0` such that for `0 < r ≤ r₀`
+and `0 < 4δ ≤ r`, at all large rungs `m`, for every pair with the first point within `δ` of the
+origin and the second within `δ` of `(r, 0, 0, 0)`, at the distance `ρ` of the two points,
+
+    r⁸ log²(1/r) · | S_m − ( Lc / (c² c₁²) ) / ( ρ⁸ (1 + log²(1/ρ)) ) |  ≤  ε
+
+(`shortDistance_of_law_and_carry`). Its steps are those of the proof for SU(2) with the scale `c`
+in the place of `4` (`clause_form_bound_gen`, `clause_expression_gen`, `level_estimate_gen`,
+`level_total_gen`, `window_geometry`, `eventually_coupling_spacing_pow`). The constant of the
+conclusion is the constant of the law over `c² c₁²`.
+
+For a compact simple group with a faithful carrier of the dimension `d`, the constant `c_R` and
+the Lie algebra of the dimension `N_g`, the constant of the clause is `cAFCube d c_R N_g`. It is
+positive (`cAFCube_pos_of_pos`), and with `c₁ = (11/(24π²)) c_R`, the slope of one loop,
+
+    cAFCube d c_R N_g · c_R² · c₁²  =  N_g / (12 π⁴ d²)        (`cAFCube_mul_scale_mul_slope`).
+
+`TwoPointLawAndCarry` is the law and the carry of `torusPair` with the scale `c_R` and a constant
+`Lc`, at the spacings `a_m = ℓ / (2^m M₁)` of a length `ℓ > 0`. Along settings with the relation
+of one loop, at the constant `Lc = cAFCube d c_R N_g · c_R² c₁²` it gives the third statement of
+`CoverSpanningCutSetLayer2AHyp` with its constant, for every group and every choice of the two
+free data of that statement (`two_point_clause_of_law_and_carry`). The bundle
+`CoverTwoPointLawAndCarryLayer2AHyp`, which is `CoverSpanningCutSetLayer2AHyp` with the law and
+the carry in the place of its third statement, gives `CoverSpanningCutSetLayer2AHyp`
+(`coverSpanningCutSetLayer2AHyp_of_law_and_carry`); along every faithful schedule of two loops
+whose correction tends to zero it does so with no hypothesis on the relation of one loop
+(`coverSpanningCutSetLayer2AHyp_of_law_and_carry_twoLoop`). For SU(2) the law is the theorem
+`su2_cube_pair_law`, with `(c a⁴)² · (c⁻¹ a⁻⁴)² = 1` (`scale_cancel`): along settings with the
+relation of one loop the carry gives `TwoPointLawAndCarry` with the constant `1/(16π⁴)`
+(`su2_twoPointLawAndCarry_of_carry`), which is the constant of the group, `3 / (12 π⁴ · 2²)`
+(`su2_twoPointLawAndCarry_at_group_constant`). For a group other than SU(2) the clause stands
+on two statements: the law of the pair at the lattice scale, with the constant
+`N_g / (12 π⁴ d²)`, and the carry.
+
 **Proven** (`hasDerivAt_expect_mul_exp`, `hasDerivAt_expect_exp`, `dialMean`, `dialCov`,
 `dialMean_zero`, `hasDerivAt_dialMean_zero`, `hasDerivAt_dialCov_zero`, `readsUpperHalf_mul_exp`,
 `expect_reflected_dial_nonneg`, `dialMean_reflected_nonneg`,
@@ -18161,6 +18388,165 @@ the coefficient reads the part of Wilson's wave that is not Gaussian. For four c
 the four is a force; the laws above hold their four-point reading within a power of `β` of its
 kernel.
 
+**Proven** (`fin3`, `abs_sub_le_sum`, `chi_entry`, `coord_entry`, `entry01`, `entry11`, `mul00`,
+`mul10`, `table`, `chi_one`, `quat`, `quat_mul`, `quat_one`, `normSq_quat`, `norm_quat`,
+`quat_sub_re`, `norm_sub_one_sq`, `imv`, `cr`, `cr_at0`, `cr_at1`, `cr_at2`, `imv_zero`, `imv_add`,
+`imv_sub`, `imv_mul`, `abs_imv_le`, `cr_half`, `abs_cr_le`, `cr_cont`, `quat_sub_im`,
+`abs_coord_le`, `linPart`, `quadPart`, `wordSize`, `wordSize_nonneg`, `norm_prod_le_one`,
+`norm_prod_sub_one_le`, `norm_prod_sub_lin_le`, `norm_prod_sub_quad_le`, `cvec`, `linV`, `defSum`,
+`quadV`, `cubV`, `quat_prod`, `norm_le_of_mem_map`, `defSum_nonneg`, `lin_re`, `lin_im`, `quad_im`,
+`abs_linV_le`, `defSum_le`, `abs_cubV_le`, `coord_prod_first`, `coord_prod_second`,
+`wordSize_sq_le`, `chartLink`, `chartField`, `chartPotential`, `cubeWord`, `curlQuad`, `shifted_eq`,
+`cubeWord_prod`, `cubeWord_lin`, `cubeWord_quad`, `curl_abs`, `curl_sq`, `chartLink_cont`,
+`cycleDiff_cont`, `curlQuad_cont`, `curl_diff_cont`, `wsum`, `wsum_cont`, `wsum_nonneg`, `Weighted`,
+`Weighted.add`, `Weighted.of_face`, `Weighted.of_area`, `Weighted.congr`, `Weighted.mono`,
+`chartLink_weighted`, `cube_weighted`, `fourthBound`, `fourthBound_nn`, `fourth_moment`,
+`mixed_fourth`, `weighted_step`, `weighted_cube`, `curlCost`, `curlCost_nn`, `curl_second_order`,
+`conditional_curl`). *The curl equation of the chart field of SU(2) to second order, with a cubic
+remainder.* THE TABLE OF A PRODUCT. For a turn `x` of SU(2) write `χ(x)` for its trace and `c(x)`
+for the vector of its three Pauli coordinates (`coordinate`). They are read off the first column of
+the matrix, `χ = 2 Re x₀₀`, `c₀ = 2 Im x₁₀`, `c₁ = −2 Re x₁₀`, `c₂ = 2 Im x₀₀` (`chi_entry`,
+`coord_entry`); the entries of the second column are `x₀₁ = −conj(x₁₀)` and `x₁₁ = conj(x₀₀)`
+(`entry01`, `entry11`), and the first column of a product is `(xy)₀₀ = x₀₀ y₀₀ − conj(x₁₀) y₁₀`,
+`(xy)₁₀ = x₁₀ y₀₀ + conj(x₀₀) y₁₀` (`mul00`, `mul10`). With the cross product `a × b` of two vectors
+of three numbers (`cr`, with its three entries `cr_at0`, `cr_at1`, `cr_at2`, its scaling `cr_half`,
+its bound `abs_cr_le` and its continuity `cr_cont`), for every two turns
+
+    χ(xy) = ( χ(x) χ(y) − c(x)·c(y) ) / 2,
+    c(xy) = ( χ(y) c(x) + χ(x) c(y) ) / 2 − ( c(x) × c(y) ) / 2        (`table`).
+
+The trace of the unit is 2 (`chi_one`). THE QUATERNION OF A TURN. The quaternion `quat` of a turn
+has the real part `χ(x)/2` and the three imaginary parts `−c(x)/2`. It is multiplicative,
+`quat(xy) = quat(x) quat(y)` (`quat_mul`), it is one at the unit (`quat_one`), it has the norm one
+(`normSq_quat`, `norm_quat`), and the square of its distance from one is the deficit of the turn:
+
+    ‖ quat(x) − 1 ‖² = 2 − χ(x)        (`norm_sub_one_sq`).
+
+The real part of `quat(x) − 1` is minus half the deficit (`quat_sub_re`) and its imaginary parts are
+`−c(x)/2` (`quat_sub_im`), so each coordinate is at most `2 ‖quat(x) − 1‖` in absolute value
+(`abs_coord_le`). The vector of the three imaginary parts of a quaternion is `imv` (`imv_zero`,
+`imv_add`, `imv_sub`); each of its entries is at most the norm in absolute value (`abs_imv_le`), and
+on a product `p q` it is `p₀ imv(q) + q₀ imv(p) + imv(p) × imv(q)`, with `p₀`, `q₀` the real parts
+(`imv_mul`). Two facts of arithmetic are used: a statement on the three indices holds when it holds
+at each (`fin3`), and `|a − b| ≤ |a| + |b|` (`abs_sub_le_sum`).
+
+A WORD IN A NORMED RING. In a normed ring whose unit has the norm one let `u₁, …, uₙ` be elements of
+norm at most one. Write `σ` for the sum of the distances `‖uᵢ − 1‖`, the size of the word
+(`wordSize`, `wordSize_nonneg`), `L` for the sum of the differences `uᵢ − 1` (`linPart`) and `Q` for
+the sum over `i < i′` of the products `(uᵢ − 1)(uᵢ′ − 1)` (`quadPart`). The product has norm at most
+one (`norm_prod_le_one`), and
+
+    ‖ u₁⋯uₙ − 1 ‖ ≤ σ,     ‖ u₁⋯uₙ − 1 − L ‖ ≤ σ² / 2,     ‖ u₁⋯uₙ − 1 − L − Q ‖ ≤ σ³ / 6
+        (`norm_prod_sub_one_le`, `norm_prod_sub_lin_le`, `norm_prod_sub_quad_le`).
+
+THE PRODUCT LAW TO SECOND ORDER. For a word `u₁, …, uₙ` of turns of SU(2) let `σ` be the size of the
+word of their quaternions: the sum of the square roots of the deficits of the turns. Let `D` be the
+sum of the deficits (`defSum`, `defSum_nonneg`), `Σ c(uᵢ)` the sum of the coordinate vectors
+(`cvec`, `linV`) and `Σ_{i<i′} c(uᵢ) × c(uᵢ′)` the sum of the cross products of the ordered pairs
+(`quadV`). The quaternion of the product is the product of the quaternions (`quat_prod`), each of
+norm at most one (`norm_le_of_mem_map`). The real part of `L` is `−D/2` and its imaginary parts are
+minus half the sum of the coordinates (`lin_re`, `lin_im`); the imaginary parts of `Q` are a quarter
+of the sum of the cross products plus a quarter of the sum `cubV` of the products of a deficit with
+a coordinate (`quad_im`), and `cubV` is at most `(2/3) σ³` in absolute value (`abs_cubV_le`, with
+`abs_linV_le` and `defSum_le`: the sum of the coordinates is at most `2σ` in absolute value and
+`D ≤ σ²`). So for every word of turns of SU(2), of any length and with no condition on the size of
+the turns, and every coordinate `j`,
+
+    | c_j(u₁⋯uₙ) − Σ c_j(uᵢ) | ≤ σ²        (`coord_prod_first`),
+    | c_j(u₁⋯uₙ) − Σ c_j(uᵢ) + ½ Σ_{i<i′} ( c(uᵢ) × c(uᵢ′) )_j | ≤ (2/3) σ³
+        (`coord_prod_second`),
+
+and `σ² ≤ n D` (`wordSize_sq_le`).
+
+THE CUBE AS ONE WORD. In a chart with the origin `v` the frame at a position `x` is the turn of the
+axial path, the straight legs of the axial re-basing, of the shifted configuration from the corner
+to `x + v`. The square with the knobs `l`, `k` at `x`, read in the frame of `x`, has the three
+coordinates `F_{lk}(x)`, the chart field (`chartField`), and `cycleDiff` is the exterior derivative
+of the chart field on the cube with the knobs `l`, `k`, `d` at `x`,
+
+    cycleDiff = [ F_{kd}(x + e_l) − F_{kd}(x) ] + [ F_{dl}(x + e_k) − F_{dl}(x) ]
+              + [ F_{lk}(x + e_d) − F_{lk}(x) ].
+
+The chart turn of the step `(x, μ)` is the turn of the step read between the frames of its two ends,
+
+    chartLink(x, μ) = frame(x) · U(x, μ) · frame(x + e_μ)⁻¹        (`chartLink`),
+
+a continuous function of the configuration (`chartLink_cont`) with the three coordinates `A_μ(x)`
+(`chartPotential`). A square at `x + e_d` carried back to `x` along the step `d` is the chart turn
+of that step, the square in its own frame, and the inverse of the chart turn (`shifted_eq`). For
+three different knobs `l`, `k`, `d` the twelve turns
+
+    square(x; l,k)⁻¹;  chartLink(x, l), square(x + e_l; k,d), chartLink(x, l)⁻¹;  square(x; l,d);
+    chartLink(x, d), square(x + e_d; l,k), chartLink(x, d)⁻¹;  square(x; k,d)⁻¹;
+    chartLink(x, k), square(x + e_k; d,l), chartLink(x, k)⁻¹        (`cubeWord`)
+
+have the product one at every configuration of a cubic box of any side (`cubeWord_prod`), and the
+sum of their coordinates is `cycleDiff` (`cubeWord_lin`).
+
+THE CURL EQUATION TO SECOND ORDER. Let
+
+    curlQuad = A_l × F_{kd}(x + e_l) + A_d × F_{lk}(x + e_d) + A_k × F_{dl}(x + e_k)
+             + ½ Σ of the cross products of the ordered pairs of the five vectors
+                 F_{kd}(x + e_l),  F_{ld}(x),  F_{lk}(x + e_d),  −F_{kd}(x),  F_{dl}(x + e_k)
+        (`curlQuad`).
+
+Half the sum of the cross products of the ordered pairs of the twelve turns is `curlQuad` less half
+the cross product of `F_{lk}(x)` with `cycleDiff` (`cubeWord_quad`). For every configuration of a
+cubic box of any side, three different knobs and every coordinate `j`,
+
+    | cycleDiff_j − curlQuad_j | ≤ (8/3) σ³        (`curl_abs`),
+    ( cycleDiff_j − curlQuad_j )² ≤ 12288 · D³        (`curl_sq`),
+
+with `σ` the size and `D` the sum of the deficits of the twelve turns; `12288` is `(8/3)² · 12³`. No
+size of the turns is asked. The exterior derivative, the quadratic term and their difference are
+continuous in the configuration (`cycleDiff_cont`, `curlQuad_cont`, `curl_diff_cont`).
+
+THE DEFICITS OF A CUBE IN A CHART. A sum of the defects of the squares of the box with weights is
+`wsum`; it is continuous, and it is not negative when the weights are not (`wsum_cont`,
+`wsum_nonneg`). A pickup is `Weighted` by a number when it lies below such a sum with weights that
+are not negative and of total at most that number; the sum of two such pickups is weighted by the
+sum of the two numbers, a pickup below the defect of one square is weighted by one, the area bounds
+of the chart with the length `a` are statements of this kind with the number `a²`, and the property
+passes to an equal pickup and to a larger number (`Weighted.add`, `Weighted.of_face`,
+`Weighted.of_area`, `Weighted.congr`, `Weighted.mono`). For a position `x` with `x + v` in the box
+`inBox4D` of the radius `R` and the coordinate `μ` of `x + v` below `M − 1`, the deficit of the
+chart turn of the step `(x, μ)` is weighted by `(4R + 1)²` (`chartLink_weighted`). For three
+different knobs, `x + v` in that box and every coordinate of `x + v` below `M − 1`, the sum `D` of
+the deficits of the twelve turns of the cube is weighted by `6 + 6 (4R + 1)²` (`cube_weighted`).
+
+THE FOURTH MOMENTS. Write `fourthBound` for `(6/e)⁴ · 9`, a number that is not negative
+(`fourthBound_nn`). For a box of even side `M = 2m`, `m ≥ 2`, and every `β > 0`: the mean of the
+fourth power of `β` times the defect of a square is at most `fourthBound` (`fourth_moment`), and the
+mean of `β⁴` times the product of the defects of four squares is at most `fourthBound`
+(`mixed_fourth`). On every cubic box and at every real `β`, for a continuous pickup `G`, weights
+that are not negative and a number `b` with the mean of the defect of each square times `G` at most
+`b`, the mean of the weighted sum times `G` is at most the total weight times `b` (`weighted_step`).
+Hence, for a box of even side `M = 2m`, `m ≥ 2`, every `β > 0` and weights that are not negative,
+the mean of `β⁴` times the cube of the weighted sum times the defect of a square is at most the cube
+of the total weight times `fourthBound` (`weighted_cube`).
+
+UNDER WILSON'S WAVE. Write `curlCost` for `12288 (6 + 6 (4R + 1)²)³`, not negative (`curlCost_nn`).
+For a box of even side `M = 2m`, `m ≥ 2`, every `β > 0`, three different knobs `l`, `k`, `d`, a
+position `x` with `x + v` in the box `inBox4D` of the radius `R` and every coordinate of `x + v`
+below `M − 1`, every coordinate `j` and every square `q`,
+
+    ⟨ β⁴ · ( cycleDiff_j − curlQuad_j )² · defect(q) ⟩ ≤ curlCost · fourthBound
+        (`curl_second_order`),
+
+and, under the same conditions, for every component `φ` of the chart field of every square `q` and
+every ball of the box, with `E[ · | outside ]` the mean given the turns outside the ball,
+
+    β² · ⟨ ( β · E[ ( cycleDiff_j − curlQuad_j ) · φ | outside ] )² ⟩ ≤ 4 curlCost · fourthBound
+        (`conditional_curl`).
+
+Under the same conditions the cycle estimate of the chart (`signed_estimate`) bounds the mean of
+`β³` times the square of `cycleDiff` times the defect of a square: the exterior derivative of the
+chart field on a cube has the size of a product of two fields. Here that product is written out, the
+chart turns of the three steps at `x` against the chart field of the faces they lead to and the
+chart field of the five faces against itself, and what is left carries one more power of `β`. The
+number `fourthBound` is about `213.6`; `curlCost` is `21233664` at `R = 0` and `46650359808` at
+`R = 1`.
+
 ### 7.5 Osterwalder–Schrader reconstruction to Wightman quantum field theory
 
 From any off-diagonal Euclidean Schwinger limit obeying `OffDiagLimitLaws` (linear growth,
@@ -18361,6 +18747,7 @@ consistency (7.5).
 | `selfInvS`, `fourthS`, `wickS`, `faceS`, `rowExpandS`, `row3S`, `cyc3S`, `smooth3S`, `tailConstant3_nn`, `contact3S`, `wick4S`, `quadPrice`, `quad_scale`, `quad_sizes`, `all_quads`, `proj_gram`, `proj_symm`, `column_face`, `column_norm`, `proj_diag_lower`, `fourCycle_lower`, `oneCubeFloor`, `oneCubeFloor_pos`, `quadKernel_same`, `one_cube_fourth`, `le_two_pow`, `torus_sizes`, `quad_along`, `one_cube_fourth_along`, `one_cube_fourth_twoLoop` | `FourCubeLawOnThePowerWindowAndTheFourthCumulantOfOneCube4D` |
 | `plaq_deriv`, `sd_monomial`, `sd_mean`, `sd_force_sq`, `sd_staple_force_sq`, `sd_force_fourth`, `stapleMean`, `stapleSquare`, `stapleVariance`, `forceSquare`, `forceFourth`, `forceCumulant4`, `force_mean`, `force_sq`, `staple_force_sq`, `force_fourth_moment`, `force_fourth_cumulant`, `staple_axis`, `momentOne`, `momentTwo`, `momentOne_nn`, `momentTwo_nn`, `plaq_moment_one`, `plaq_moment_two`, `deficit_mean_le`, `deficit_sq_le`, `stapleMean_le`, `stapleVariance_nn`, `forceConstant`, `forceConstant_nn`, `force_fourth_cumulant_bounds`, `abs_force_cumulant_add_le`, `card_plaquette`, `sum_force_sq`, `mean_force_sq_coefficient` | `FourthCumulantOfTheLinkForceOfSU2AndItsCoefficientInTheInverseCoupling4D` |
 | `mn_const`, `mn_smul`, `mn_sub`, `mn_sum`, `mn_full`, `mark_fixed`, `triple_fixed`, `sum_mark`, `forceCentred`, `forceCentred_cont`, `forceCentred_mean`, `forceCum4`, `beta_mul_forceCum4`, `linkPlane`, `starFace`, `shift_back`, `starFace_mem`, `back_ne`, `starFace_lift_injective`, `star_eq_image`, `star_sum`, `star_box`, `star_quad`, `star_quad_window` | `LinkForceInTheFourPointFunctionWithThreePlaquetteEnergiesAtAFixedDistance4D` |
+| `fin3`, `abs_sub_le_sum`, `chi_entry`, `coord_entry`, `entry01`, `entry11`, `mul00`, `mul10`, `table`, `chi_one`, `quat`, `quat_mul`, `quat_one`, `normSq_quat`, `norm_quat`, `quat_sub_re`, `norm_sub_one_sq`, `imv`, `cr`, `cr_at0`, `cr_at1`, `cr_at2`, `imv_zero`, `imv_add`, `imv_sub`, `imv_mul`, `abs_imv_le`, `cr_half`, `abs_cr_le`, `cr_cont`, `quat_sub_im`, `abs_coord_le`, `linPart`, `quadPart`, `wordSize`, `wordSize_nonneg`, `norm_prod_le_one`, `norm_prod_sub_one_le`, `norm_prod_sub_lin_le`, `norm_prod_sub_quad_le`, `cvec`, `linV`, `defSum`, `quadV`, `cubV`, `quat_prod`, `norm_le_of_mem_map`, `defSum_nonneg`, `lin_re`, `lin_im`, `quad_im`, `abs_linV_le`, `defSum_le`, `abs_cubV_le`, `coord_prod_first`, `coord_prod_second`, `wordSize_sq_le`, `chartLink`, `chartField`, `chartPotential`, `cubeWord`, `curlQuad`, `shifted_eq`, `cubeWord_prod`, `cubeWord_lin`, `cubeWord_quad`, `curl_abs`, `curl_sq`, `chartLink_cont`, `cycleDiff_cont`, `curlQuad_cont`, `curl_diff_cont`, `wsum`, `wsum_cont`, `wsum_nonneg`, `Weighted`, `Weighted.add`, `Weighted.of_face`, `Weighted.of_area`, `Weighted.congr`, `Weighted.mono`, `chartLink_weighted`, `cube_weighted`, `fourthBound`, `fourthBound_nn`, `fourth_moment`, `mixed_fourth`, `weighted_step`, `weighted_cube`, `curlCost`, `curlCost_nn`, `curl_second_order`, `conditional_curl` | `CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D` |
 | `WilsonPlanarSquareBox`, `WilsonTwoLoopTwoPointMatch`, `named_statements_of_wilson_statements_along_cold_twoLoop` | `FourthAndSixthStatementsFromWilsonsOwnCorrelators4D` |
 | `box`, `slope`, `slope_pos`, `rate`, `cutoff`, `retained`, `cost`, `cost_summable`, `diagonal_escape`, `Z`, `scaled_cost`, `weighted_summable`, `scaled_cost_zero`, `fullTwo`, `sparseTwo`, `fullFour`, `sparseFour`, `diagonal_excision`, `schedule_floor`, `testFloor`, `cube_floor_iff`, `pairTest`, `sparsePair`, `pair_match_iff`, `wilson_match_iff`, `sourceRate`, `sourceError`, `sparseMoment`, `fullMoment`, `sourceError_nonneg`, `sourceError_summable`, `moment_excision`, `midpointTest`, `midpoint_iff`, `seats`, `witness_powerset`, `escape_powerset`, `ballCap`, `weighted_escape`, `annulusIntegrand`, `annulus_integrand_bound`, `annulusWeight`, `annulus_excision` | `SparseWilsonCubeCorrelators4D` |
 | `hmatch_uvWindow_cAFCube_of_spanningCutSet_logSubgrid`, `uvWindow_goodEvent_and_coverSpanningCutSet_of_named_statements`, `ymExpect4D_totalPlaqDeficit_tail_and_cell_pinch`, `fastCoolSchedule`, `fastCoolSchedule_tendsto_S5_holds_and_refutes_S4_and_S6` | `UVScoreboardSeamFastCoolAndTwoLoopRung4D` |
@@ -18379,6 +18766,8 @@ consistency (7.5).
 | `secondOrders`, `orderTransport`, `transport_at_order_two`, `restricted_power_le`, `signal_orders_of_transport`, `innerOrders_of_transport`, `dyadicBound_of_transport`, `su2_largeOrders_of_transport`, `su2_spanning_estimate_of_transport` | `OrdersOfTheShellSignalFromItsSecondOrdersAndATransportOfTheOrderBetweenTwoRadii4D` |
 | `absoluteOrderTransport`, `weightedSecondOrders`, `weightedOrderTransport`, `signal_orders_of_absolute_transport`, `absoluteOrderTransport_mono`, `absolute_of_weighted`, `signal_orders_of_weighted_transport`, `innerOrders_of_absolute_transport`, `dyadicBound_of_absolute_transport`, `rowUnit`, `rowUnit_two_pow`, `weightedSecondOrders_of_row`, `unweighted_constant_ge_of_floor`, `su2_largeOrders_of_row_and_transport`, `su2_spanning_estimate_of_row_and_transport` | `OrdersOfTheShellSignalFromTheRowAndATransportInTheUnitsOfTheRow4D` |
 | `projected_orders`, `restricted_abs_le_sqrt`, `weighted_transport_at_order_two`, `weighted_transport_at_order_one`, `ordersInUnit`, `rowFloor`, `absoluteOrderTransport_of_ordersInUnit`, `weightedOrderTransport_of_ordersInUnit_and_floor`, `orders_below_of_absolute_transport`, `ordersInUnit_of_weighted`, `su2_weightedOrderTransport_of_ordersInUnit_and_floor`, `su2_largeOrders_of_ordersInUnit`, `su2_spanning_estimate_of_ordersInUnit` | `TransportInTheUnitsOfTheRowFromTheOrdersAtOneRadiusAndAFloor4D` |
+| `scaleBox_cube`, `clause_box_eq`, `two_le_half_side`, `siteCorr_box_congr`, `siteCorr_two_eq_cov`, `iterCoarse_eq_siteCorr_torus`, `torusPair`, `cellGap`, `idxSite_one_eq`, `abs_floor_sub_floor_sub_lt`, `sq_coord_le_euclidNormSq4`, `abs_coord_le_of_euclidNormSq4_le`, `cellGap_window`, `normSq_cellGap_near`, `ratio_normSq_near`, `abs_pow_four_sub_one_le`, `scaled_law_bound`, `level_estimate`, `clause_weight_le`, `weight_mul_model_le`, `log_le_half`, `log_ratio_at_distance`, `log_ge_of_ratio`, `eta_two_le`, `level_total`, `carry_combine`, `exists_level`, `eventually_coupling_spacing`, `tendsto_const_mul_sqrt`, `tendsto_window_mul_spacing`, `eventually_side_of_window`, `su2_level_estimate`, `TwoPointCarry`, `su2_two_point_clause_of_carry`, `CoverTwoPointCarryLayer2AHyp`, `su2_coverSpanningCutSetLayer2AHyp_of_carry`, `one_loop_relation_twoLoop`, `su2_coverSpanningCutSetLayer2AHyp_of_carry_twoLoop` | `TwoPointClauseOfSU2FromTheCarryOfItsTwoPointFunctionBeyondTheScaleOfTheLattice4D` |
+| `clause_form_bound_gen`, `clause_expression_gen`, `level_estimate_gen`, `level_total_gen`, `window_geometry`, `eventually_coupling_spacing_pow`, `shortDistance_of_law_and_carry`, `cAFCube_pos_of_pos`, `cAFCube_mul_scale_mul_slope`, `TwoPointLawAndCarry`, `two_point_clause_of_law_and_carry`, `CoverTwoPointLawAndCarryLayer2AHyp`, `coverSpanningCutSetLayer2AHyp_of_law_and_carry`, `coverSpanningCutSetLayer2AHyp_of_law_and_carry_twoLoop`, `scale_cancel`, `su2_twoPointLawAndCarry_of_carry`, `su2_twoPointLawAndCarry_at_group_constant` | `ShortDistanceLawOfATwoPointFunctionFromItsLatticeScaleLawAndItsCarry4D` |
 
 ---
 

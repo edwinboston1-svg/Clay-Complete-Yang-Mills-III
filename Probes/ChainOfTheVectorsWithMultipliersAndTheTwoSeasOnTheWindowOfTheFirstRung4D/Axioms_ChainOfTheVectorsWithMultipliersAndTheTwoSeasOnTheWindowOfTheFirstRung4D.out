@@ -1,0 +1,76 @@
+'Aperanton.ChainOfTheVectorsWithMultipliers4D.chainV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ChainOfTheVectorsWithMultipliers4D.chainV_flat_nxt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfTheVectorsWithMultipliers4D.chainV_flat_brn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfTheVectorsWithMultipliers4D.chainW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ChainOfTheVectorsWithMultipliers4D.seaW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ChainOfTheVectorsWithMultipliers4D.seaW_adm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ChainOfTheVectorsWithMultipliers4D.seaW_nxt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ChainOfTheVectorsWithMultipliers4D.seaW_brn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ChainOfTheVectorsWithMultipliers4D.seaW_brn_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ChainOfTheVectorsWithMultipliers4D.seaW_ml_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ChainOfTheVectorsWithMultipliers4D.seaW_dom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ChainOfTheVectorsWithMultipliers4D.seaW_ml_nxt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ChainOfTheVectorsWithMultipliers4D.seaW_ml_brn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ChainOfTheVectorsWithMultipliers4D.seaW_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ChainOfTheVectorsWithMultipliers4D.chainW_poly_start' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfTheVectorsWithMultipliers4D.seaW_der' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ChainOfTheVectorsWithMultipliers4D.chainW_poly_der' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfTheVectorsWithMultipliers4D.seaW_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ChainOfTheVectorsWithMultipliers4D.chainW_poly_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfTheVectorsWithMultipliers4D.chainW_flat_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfTheVectorsWithMultipliers4D.chainW_adm_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ChainOfTheVectorsWithMultipliers4D.snn_wP_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ChainOfTheVectorsWithMultipliers4D.snn_wP_sub_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ChainOfTheVectorsWithMultipliers4D.snn_wP_sub_one'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfTheVectorsWithMultipliers4D.snn_far_wP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ChainOfTheVectorsWithMultipliers4D.snn_low_wP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ChainOfTheVectorsWithMultipliers4D.chainH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ChainOfTheVectorsWithMultipliers4D.seaH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ChainOfTheVectorsWithMultipliers4D.seaH_adm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ChainOfTheVectorsWithMultipliers4D.seaH_nxt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ChainOfTheVectorsWithMultipliers4D.seaH_brn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ChainOfTheVectorsWithMultipliers4D.seaH_brn_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ChainOfTheVectorsWithMultipliers4D.seaH_ml_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ChainOfTheVectorsWithMultipliers4D.seaH_dom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ChainOfTheVectorsWithMultipliers4D.seaH_ml_nxt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ChainOfTheVectorsWithMultipliers4D.seaH_ml_brn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ChainOfTheVectorsWithMultipliers4D.seaH_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ChainOfTheVectorsWithMultipliers4D.chainH_poly_start' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfTheVectorsWithMultipliers4D.seaH_der' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ChainOfTheVectorsWithMultipliers4D.chainH_poly_der' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfTheVectorsWithMultipliers4D.seaH_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ChainOfTheVectorsWithMultipliers4D.chainH_poly_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfTheVectorsWithMultipliers4D.chainH_flat_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfTheVectorsWithMultipliers4D.chainH_adm_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ChainOfTheVectorsWithMultipliers4D.snn_h2P_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ChainOfTheVectorsWithMultipliers4D.snn_h2P_sub_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfTheVectorsWithMultipliers4D.snn_h2P_sub_one'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainOfTheVectorsWithMultipliers4D.snn_far_h2P' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ChainOfTheVectorsWithMultipliers4D.snn_low_h2P' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,31 @@
+import Aperanton.SquaresNotFarFromASquareOfTheSliceOfSideFourAreSixtyOneAndTheSharperPairSum4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.SixtyOneSquaresNotFar4D.trP
+#print axioms Aperanton.SixtyOneSquaresNotFar4D.trL
+#print axioms Aperanton.SixtyOneSquaresNotFar4D.shiftSite3D_add
+#print axioms Aperanton.SixtyOneSquaresNotFar4D.backSite3D_add
+#print axioms Aperanton.SixtyOneSquaresNotFar4D.plaqLinks3D_trP
+#print axioms Aperanton.SixtyOneSquaresNotFar4D.candSquare_trL
+#print axioms Aperanton.SixtyOneSquaresNotFar4D.trP_neg_trP
+#print axioms Aperanton.SixtyOneSquaresNotFar4D.trP_trP_neg
+#print axioms Aperanton.SixtyOneSquaresNotFar4D.trP_injective
+#print axioms Aperanton.SixtyOneSquaresNotFar4D.cand1
+#print axioms Aperanton.SixtyOneSquaresNotFar4D.cand2
+#print axioms Aperanton.SixtyOneSquaresNotFar4D.mem_cand1
+#print axioms Aperanton.SixtyOneSquaresNotFar4D.trP_mem_cand1
+#print axioms Aperanton.SixtyOneSquaresNotFar4D.cand1_trP
+#print axioms Aperanton.SixtyOneSquaresNotFar4D.cand2_trP
+#print axioms Aperanton.SixtyOneSquaresNotFar4D.card_cand2_trP
+#print axioms Aperanton.SixtyOneSquaresNotFar4D.nearSet_subset_cand1
+#print axioms Aperanton.SixtyOneSquaresNotFar4D.secondSet_subset_cand2
+#print axioms Aperanton.SixtyOneSquaresNotFar4D.card_cand2_base
+#print axioms Aperanton.SixtyOneSquaresNotFar4D.card_secondSet_side_four_le
+#print axioms Aperanton.SixtyOneSquaresNotFar4D.sum_covW_square_row_le_of_card
+#print axioms Aperanton.SixtyOneSquaresNotFar4D.sum_covW_walkFam_le_of_rows
+#print axioms Aperanton.SixtyOneSquaresNotFar4D.sum_pairs_le_of_sum
+#print axioms Aperanton.SixtyOneSquaresNotFar4D.sum_pairs_four_link_walks_le_sharp
+#print axioms Aperanton.SixtyOneSquaresNotFar4D.su2_second_rung_from_tenth_of_rest_sharp
+#print axioms Aperanton.SixtyOneSquaresNotFar4D.sqrt_add_sqrt_sq_lt_sharp
+#print axioms Aperanton.SixtyOneSquaresNotFar4D.su2_second_rung_from_tenth_of_rest_sharp_at

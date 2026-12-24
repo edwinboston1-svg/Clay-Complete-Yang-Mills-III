@@ -1,0 +1,12 @@
+'Aperanton.VectorsOfTheStatesOfTheMarkedLink4D.vecD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.VectorsOfTheStatesOfTheMarkedLink4D.flatV_vecD_flat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VectorsOfTheStatesOfTheMarkedLink4D.nonneg_vecD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.VectorsOfTheStatesOfTheMarkedLink4D.polyV_vecD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.VectorsOfTheStatesOfTheMarkedLink4D.rhoV_of_le_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VectorsOfTheStatesOfTheMarkedLink4D.nxV_vecD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.VectorsOfTheStatesOfTheMarkedLink4D.bkV_vecD' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0
