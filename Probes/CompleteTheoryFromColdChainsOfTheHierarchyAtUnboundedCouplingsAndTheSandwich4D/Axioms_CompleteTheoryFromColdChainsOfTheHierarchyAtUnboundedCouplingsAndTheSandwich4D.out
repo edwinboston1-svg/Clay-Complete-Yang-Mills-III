@@ -1,0 +1,13 @@
+'Aperanton.CompleteTheoryFromColdChainsOfTheHierarchyAtUnboundedCouplingsAndTheSandwich4D.completeTheory_of_coldChains_and_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompleteTheoryFromColdChainsOfTheHierarchyAtUnboundedCouplingsAndTheSandwich4D.su2DefCarrier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompleteTheoryFromColdChainsOfTheHierarchyAtUnboundedCouplingsAndTheSandwich4D.su2_complete_of_cold_schedule_excess_variance_and_two_carries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompleteTheoryFromColdChainsOfTheHierarchyAtUnboundedCouplingsAndTheSandwich4D.su2_complete_of_coldChains_sandwich_excess_variance_and_two_carries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

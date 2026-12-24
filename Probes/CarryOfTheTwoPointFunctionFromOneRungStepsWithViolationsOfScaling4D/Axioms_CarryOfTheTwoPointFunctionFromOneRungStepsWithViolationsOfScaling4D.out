@@ -1,0 +1,47 @@
+'Aperanton.CarryOfTheTwoPointFunctionFromOneRungStepsWithViolationsOfScaling4D.gronwall_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CarryOfTheTwoPointFunctionFromOneRungStepsWithViolationsOfScaling4D.carry_of_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CarryOfTheTwoPointFunctionFromOneRungStepsWithViolationsOfScaling4D.tendsto_exp_sub_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CarryOfTheTwoPointFunctionFromOneRungStepsWithViolationsOfScaling4D.TwoPointRungSteps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CarryOfTheTwoPointFunctionFromOneRungStepsWithViolationsOfScaling4D.twoPointCarry_of_rungSteps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CarryOfTheTwoPointFunctionFromOneRungStepsWithViolationsOfScaling4D.sum_half_pow_Ico_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CarryOfTheTwoPointFunctionFromOneRungStepsWithViolationsOfScaling4D.sum_inv_three_halves_Ico_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CarryOfTheTwoPointFunctionFromOneRungStepsWithViolationsOfScaling4D.tendsto_violation_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CarryOfTheTwoPointFunctionFromOneRungStepsWithViolationsOfScaling4D.twoPointRungSteps_of_scaling_violation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CarryOfTheTwoPointFunctionFromOneRungStepsWithViolationsOfScaling4D.twoPointCarry_of_scaling_violation_steps_twoLoop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CarryOfTheTwoPointFunctionFromOneRungStepsWithViolationsOfScaling4D.axisVec' depends on axioms: [propext]
+'Aperanton.CarryOfTheTwoPointFunctionFromOneRungStepsWithViolationsOfScaling4D.infNormZ4_axisVec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CarryOfTheTwoPointFunctionFromOneRungStepsWithViolationsOfScaling4D.normSq_axisVec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CarryOfTheTwoPointFunctionFromOneRungStepsWithViolationsOfScaling4D.axisPair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CarryOfTheTwoPointFunctionFromOneRungStepsWithViolationsOfScaling4D.cellGap_axisPair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CarryOfTheTwoPointFunctionFromOneRungStepsWithViolationsOfScaling4D.no_carry_of_law_at_every_distance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

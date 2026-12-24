@@ -1,0 +1,10 @@
+'Aperanton.SecondPremiseOfSU2FromTheExcessVarianceOfOneBoxAndTheTwoCarries4D.CoverExcessVarianceAndTwoCarriesLayer2AHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondPremiseOfSU2FromTheExcessVarianceOfOneBoxAndTheTwoCarries4D.coverTwoAndFourPointCarryLayer2AHyp_of_excessVariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondPremiseOfSU2FromTheExcessVarianceOfOneBoxAndTheTwoCarries4D.su2_coverSpanningCutSetLayer2AHyp_of_excessVariance_and_two_carries_twoLoop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

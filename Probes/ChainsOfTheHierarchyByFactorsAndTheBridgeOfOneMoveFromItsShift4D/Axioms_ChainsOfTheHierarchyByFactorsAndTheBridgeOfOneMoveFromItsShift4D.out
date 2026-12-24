@@ -1,0 +1,28 @@
+'Aperanton.ChainsOfTheHierarchyByFactorsAndTheBridgeOfOneMoveFromItsShift4D.le_exp_mul_of_rel_first_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainsOfTheHierarchyByFactorsAndTheBridgeOfOneMoveFromItsShift4D.swapDefect4D_le_exp_mul_convLog_of_rel_moveShift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainsOfTheHierarchyByFactorsAndTheBridgeOfOneMoveFromItsShift4D.levelDefect_two_mul_le_exp_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainsOfTheHierarchyByFactorsAndTheBridgeOfOneMoveFromItsShift4D.ColdFactorChainAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainsOfTheHierarchyByFactorsAndTheBridgeOfOneMoveFromItsShift4D.coldCoupling_of_coldFactorChainAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainsOfTheHierarchyByFactorsAndTheBridgeOfOneMoveFromItsShift4D.unboundedCold_of_coldFactorChains' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainsOfTheHierarchyByFactorsAndTheBridgeOfOneMoveFromItsShift4D.coldFactorChainAt_of_coldChainAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainsOfTheHierarchyByFactorsAndTheBridgeOfOneMoveFromItsShift4D.coldFactorChainAt_of_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChainsOfTheHierarchyByFactorsAndTheBridgeOfOneMoveFromItsShift4D.swapDefect4D_le_levelDefect_of_monotone_moves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

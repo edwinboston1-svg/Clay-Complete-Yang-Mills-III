@@ -2220,6 +2220,23 @@
 2437	cited, not imported by the main module	DefectOfTheRegionalChartPotentialInTheSplitFormThroughTheStapledAverage4D	root 2437
 2438	cited, not imported by the main module	AlignmentOfThePathsOfARegionalChartWithACoarseValueMovedAlongASubgroup4D	root 2438
 2439	cited, not imported by the main module	CarryOfTheTwoPointFunctionOfSU2OverAnyFixedNumberOfRungsWithinTheReachOfItsLaw4D	root 2439
+2440	cited, not imported by the main module	SquaresOfTheClosedTileWithTheirWeightsAndTheirSumOverTheTiles4D	root 2440
+2441	cited, not imported by the main module	WilsonsLawTiltedByItsTimeSquaresIsTheProductOfTheLawsOfTheSlices4D	root 2441
+2442	cited, not imported by the main module	SplitOfTheExcessVarianceOfABoxAtAReferenceOutsideFieldWithItsCasimirTerm4D	root 2442
+2443	cited, not imported by the main module	ColdBoxesAtUnboundedCouplingsFromTheHierarchyWithAFreeNumberOfZooms4D	root 2443
+2444	cited, not imported by the main module	CompleteTheoryFromColdChainsOfTheHierarchyAtUnboundedCouplingsAndTheSandwich4D	root 2444
+2445	cited, not imported by the main module	SecondDifferenceOfTheRegionalFreeEnergyFromBelowByTheFormOfTheBlockStep4D	root 2445
+2446	cited, not imported by the main module	LargestVarianceOfTheCopiesOfAFunctionOfTheClosedTileUnderTheLawOfTheSlice4D	root 2446
+2447	cited, not imported by the main module	LargestVarianceOfTheCopiesOfAFunctionOfATileInTheCovarianceFormOfTheSliceOfSU24D	root 2447
+2448	cited, not imported by the main module	CopiesOfAWalkOfTheClosedTileOfTheSliceAreTheWalksOfItsMirrorImages4D	root 2448
+2449	cited, not imported by the main module	FloorOfTheStiffnessOfARightMoveWithTheLossOfTheSecondOrderAtUnitaryPaths4D	root 2449
+2450	cited, not imported by the main module	RegionalChartPotentialAtThreeCoarseFieldsWithTheConstantOfTheKernel4D	root 2450
+2451	cited, not imported by the main module	StressFieldAsTheThirdFunctionOfAReflectedPairAndTheStressCubeOfSU2OnTheAxis4D	root 2451
+2452	cited, not imported by the main module	SecondPremiseOfSU2FromTheSplitVarianceTheTwoPointCarryAndTheStressLimits4D	root 2452
+2453	cited, not imported by the main module	OneZoomOfTheHierarchyInTheSquareMeanAndTheColdEndOfAChainOnEverySide4D	root 2453
+2454	cited, not imported by the main module	ChainsOfTheHierarchyByFactorsAndTheBridgeOfOneMoveFromItsShift4D	root 2454
+2455	cited, not imported by the main module	AnnulusMomentsInFixedOrdersFromThePinnedBlockAndTheLevelDifferencesOfALadder4D	root 2455
+2456	cited, not imported by the main module	MeanSquareOfTheMeanOfAWalkOfSU2OverFreeLinksFromTheMeanOfASquareOfTheSlice4D	root 2456
 -	cited, not imported by the main module	AffineNodeDeterminant	
 -	cited, not imported by the main module	AffineNodeEdgeForm	
 -	imported by the main module	BlockedWitnessTransport	

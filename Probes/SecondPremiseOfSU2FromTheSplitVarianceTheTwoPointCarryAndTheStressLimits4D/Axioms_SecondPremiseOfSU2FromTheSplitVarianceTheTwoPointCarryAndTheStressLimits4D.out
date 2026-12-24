@@ -1,0 +1,22 @@
+'Aperanton.SecondPremiseOfSU2FromTheSplitVarianceTheTwoPointCarryAndTheStressLimits4D.StressThreePointLimits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondPremiseOfSU2FromTheSplitVarianceTheTwoPointCarryAndTheStressLimits4D.fourPointConjunct_of_stressThreePointLimits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondPremiseOfSU2FromTheSplitVarianceTheTwoPointCarryAndTheStressLimits4D.CoverSplitVarianceCarryAndStressLimitsLayer2AHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondPremiseOfSU2FromTheSplitVarianceTheTwoPointCarryAndTheStressLimits4D.coverTwoPointCarryLayer2AHyp_of_split_and_stress_limits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondPremiseOfSU2FromTheSplitVarianceTheTwoPointCarryAndTheStressLimits4D.su2_coverSpanningCutSetLayer2AHyp_of_split_carry_and_stress_limits_twoLoop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondPremiseOfSU2FromTheSplitVarianceTheTwoPointCarryAndTheStressLimits4D.su2_h2A_of_split_carry_and_stress_limits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondPremiseOfSU2FromTheSplitVarianceTheTwoPointCarryAndTheStressLimits4D.su2_complete_of_cold_schedule_split_carry_and_stress_limits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

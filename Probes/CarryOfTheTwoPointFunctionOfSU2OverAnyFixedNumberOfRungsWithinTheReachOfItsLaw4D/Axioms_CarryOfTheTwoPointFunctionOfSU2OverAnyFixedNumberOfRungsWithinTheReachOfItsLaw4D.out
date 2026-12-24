@@ -1,0 +1,55 @@
+'Aperanton.CarryOfTheTwoPointFunctionOfSU2OverAnyFixedNumberOfRungsWithinTheReachOfItsLaw4D.floor_two_mul_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CarryOfTheTwoPointFunctionOfSU2OverAnyFixedNumberOfRungsWithinTheReachOfItsLaw4D.cellIdx_half_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CarryOfTheTwoPointFunctionOfSU2OverAnyFixedNumberOfRungsWithinTheReachOfItsLaw4D.cellGap_half_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CarryOfTheTwoPointFunctionOfSU2OverAnyFixedNumberOfRungsWithinTheReachOfItsLaw4D.infNormZ4_cellGap_half_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CarryOfTheTwoPointFunctionOfSU2OverAnyFixedNumberOfRungsWithinTheReachOfItsLaw4D.infNormZ4_cellGap_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CarryOfTheTwoPointFunctionOfSU2OverAnyFixedNumberOfRungsWithinTheReachOfItsLaw4D.gap_ratio_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CarryOfTheTwoPointFunctionOfSU2OverAnyFixedNumberOfRungsWithinTheReachOfItsLaw4D.scaled_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CarryOfTheTwoPointFunctionOfSU2OverAnyFixedNumberOfRungsWithinTheReachOfItsLaw4D.two_levels_close' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CarryOfTheTwoPointFunctionOfSU2OverAnyFixedNumberOfRungsWithinTheReachOfItsLaw4D.carry_over_rungs_of_law' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CarryOfTheTwoPointFunctionOfSU2OverAnyFixedNumberOfRungsWithinTheReachOfItsLaw4D.tendsto_log_inv_spacing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CarryOfTheTwoPointFunctionOfSU2OverAnyFixedNumberOfRungsWithinTheReachOfItsLaw4D.spacing_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CarryOfTheTwoPointFunctionOfSU2OverAnyFixedNumberOfRungsWithinTheReachOfItsLaw4D.log_inv_spacing_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CarryOfTheTwoPointFunctionOfSU2OverAnyFixedNumberOfRungsWithinTheReachOfItsLaw4D.eventually_coupling_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CarryOfTheTwoPointFunctionOfSU2OverAnyFixedNumberOfRungsWithinTheReachOfItsLaw4D.tendsto_coupling_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CarryOfTheTwoPointFunctionOfSU2OverAnyFixedNumberOfRungsWithinTheReachOfItsLaw4D.PairInReach' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CarryOfTheTwoPointFunctionOfSU2OverAnyFixedNumberOfRungsWithinTheReachOfItsLaw4D.su2_law_within_reach' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CarryOfTheTwoPointFunctionOfSU2OverAnyFixedNumberOfRungsWithinTheReachOfItsLaw4D.su2_carry_over_rungs_within_reach' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CarryOfTheTwoPointFunctionOfSU2OverAnyFixedNumberOfRungsWithinTheReachOfItsLaw4D.su2_carry_over_rungs_within_reach_of_one_loop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

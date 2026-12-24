@@ -19086,6 +19086,207 @@ colours a mutually free set holds at least a quarter of any finite set of links,
 product of two traces of words falls by one factor for each link of a mutually free set that stands
 in exactly one of the two words.
 
+**Proven** (`boxExcessVar_split`, `excessCondVar_split`, `casimir`, `continuous_condTiltVar`,
+`continuous_boxExcessVar`, `condLogMoment_sub_boxLogMoment_eq`, `condTiltMean_eq_deriv_cgf`,
+`torusTiltMean_eq_deriv_cgf`, `casimir_eq_deriv`, `hasDerivAt_casimir`, `casimir_zero`,
+`integral_casimir_sub`, `condLogMoment_sub_boxLogMoment_split`,
+`ymExpect4D_indicator_exp_abs_condMean_sub_mean_le_of_split`,
+`ymExpect4D_indicator_exp_abs_centredCondMean_le_of_split`, `momentClause_of_split`). *The split of
+the excess variance of a box at a reference outside field, with its Casimir term.* THE TWO
+VARIANCES. For a set of links (a box), a continuous function `H` of the configuration and a tilt
+`r`: the conditional law of the links of the box, the links outside it given at an outside field
+`W`, tilted by `exp (r H)`, has the variance `condTiltVar` of `H`; Wilson's law of the whole torus
+tilted by `exp (r H)` has its own; `boxExcessVar` is the first less the second, the excess
+conditional variance of the box at `W`. Both are continuous in the tilt (`continuous_condTiltVar`,
+`continuous_boxExcessVar`). Fix a reference outside field `W₀`.
+
+THE SPLIT. At every outside field `W` and every tilt `r`
+
+    boxExcessVar(r, W) = [ condTiltVar(r, W) − condTiltVar(r, W₀) ] + boxExcessVar(r, W₀)        (`boxExcessVar_split`),
+
+and the same holds for the copy of `H` at a tile (`excessCondVar_split`).
+
+THE EXACT FORMULA OF ONE BOX. Let `condLogMoment` be the logarithm of the conditional mean of
+`exp (a H)` at `W` and `boxLogMoment` the logarithm of its mean on the torus. Then
+
+    condLogMoment(a, W) − boxLogMoment(a) = a · (the conditional mean of H at W − its mean) + ∫ over r from 0 to a of (a − r) boxExcessVar(r, W)        (`condLogMoment_sub_boxLogMoment_eq`).
+
+THE CASIMIR FUNCTION. Let `casimir` at the tilt `r` be the mean of `H` under Wilson's law of the
+torus tilted by `r H`, less its mean under the conditional law at `W₀` tilted by `r H`. The two
+tilted means are the slopes of the two logarithmic moments (`condTiltMean_eq_deriv_cgf`,
+`torusTiltMean_eq_deriv_cgf`, `casimir_eq_deriv`). The slope of `casimir` in `r` is minus the excess
+conditional variance at `W₀` (`hasDerivAt_casimir`), its value at zero is the mean less the
+conditional mean at `W₀` (`casimir_zero`), and
+
+    ∫ over r from 0 to a of ( casimir(r) − casimir(0) ) = − ∫ over r from 0 to a of (a − r) boxExcessVar(r, W₀)        (`integral_casimir_sub`).
+
+So the difference of the logarithmic moments splits into three terms:
+
+    condLogMoment(a, W) − boxLogMoment(a) = a · (the conditional mean at W − the mean) − ∫ ( casimir(r) − casimir(0) ) + ∫ (a − r) [ condTiltVar(r, W) − condTiltVar(r, W₀) ]        (`condLogMoment_sub_boxLogMoment_split`),
+
+both integrals over `r` from `0` to `a`.
+
+THE TRANSFER. If the excess conditional variance at the one field `W₀` is at least `−γ` for the
+tilts `|r| ≤ σ`, and on an event `E` the tilted conditional variance at `W` is at least the one at
+`W₀` less `δ`, then the mean over `E` of `exp (σ |the conditional mean of H − its mean|)` is at most
+`2 exp ((γ + δ) σ² / 2)` (`ymExpect4D_indicator_exp_abs_condMean_sub_mean_le_of_split`; for the copy
+of `H` at a tile, `ymExpect4D_indicator_exp_abs_centredCondMean_le_of_split`). Along a two-loop
+schedule, with a reference field at each rung: the two bounds for the sum of the cube field over the
+core box, with the constants `C_c` at the reference field and `C_d` on the spanning event, and the
+bound `D` of the interior oscillation give the moment clause of the second premise with the constant
+`exp ((C_c + C_d) σ² / 2) + D / 2` at `σ = 32 (c_R C_ann₀)⁻¹` (`momentClause_of_split`).
+
+The identities hold for every compact group, every continuous function of a square, every coupling,
+every set of links and every torus. The bound at `W₀` is a statement on one conditional law, the box
+with one boundary against the torus; the comparison of the two conditional variances is a statement
+on the event. The moment clause is here from these two bounds, which are its hypotheses.
+
+**Proven** (`sg0`, `abs_sg0`, `wCum3_rotate`, `wCum3_const_mul_right`,
+`reflCumulant3_eq_wCum3_of_mean_zero`, `hasDerivAt_dialCov_reflected_pair`, `rungStress`,
+`rungStress_facts`, `rungStressPairing`, `rungStressThird`,
+`reflectedThreePointFloorAt_of_stress_third`, `reflectedThreePointFloorAt_of_stress_dial_slope`,
+`eventually_floor_of_stress_excess`, `exists_fourPointClause_of_stress_excess`,
+`exists_fourPointClause_of_stress_limits`, `sg0_p01`, `sg0_p02`, `sg0_p03`, `sg0_p12`, `sg0_p13`,
+`sg0_p23`, `planeFaces`, `sum_plane_mul_planeFaces`, `stress00_eq_half`, `stress00_eq_faces`,
+`prod_three_near`, `sum_cubeFace3`, `tri_diag`, `pn0_diag_vals`, `sum_pn0_cube`, `sum_sg0_pn0_cube`,
+`stress_main_cycle`, `sum_add_const3`, `sum3_upper`, `stress_cycle_upper`, `axis_entry_abs`,
+`stressKernel`, `stressKernel_eq`, `stressKernel_axis`, `stressFloor`, `stressFloor_pos`,
+`stress_axis_kernel`, `signed_sum_sub`, `stress_eq_faces`, `stress_cube_cube`,
+`su2_axis_stress_third`). *The stress field as the third function of a reflected pair, and the third
+cumulant of two cubes and a stress cube of SU(2) on the time axis.* THE THIRD CUMULANT WITH ANY
+THIRD FUNCTION. The third cumulant `wCum3` of three functions under Wilson's mean is unchanged when
+its three places are turned (`wCum3_rotate`) and linear in its last place (`wCum3_const_mul_right`).
+For two functions `A`, `B` of mean zero and every `D`, the third cumulant `reflCumulant3` of the
+reflected pair with `D` is the third cumulant of `A` after the time reflection, `B` after the time
+reflection, and `D` (`reflCumulant3_eq_wCum3_of_mean_zero`); for continuous `A`, `B`, `D` it is the
+slope at zero of the covariance of the two reflected functions under Wilson's weight tilted by
+`exp (r D)` (`hasDerivAt_dialCov_reflected_pair`). The statements hold for every compact group,
+every coupling and every torus.
+
+THE FLOOR AND THE CLAUSE. `rungStress` is the component `0 0` of the stress field of a cube, with
+the scale of the cube field, smeared with a test function at a rung of a two-loop schedule; for a
+test function supported at positive times it is continuous and reads the links of positive times
+only (`rungStress_facts`). `rungStressPairing` is its pairing with its own reflection, and
+`rungStressThird` is the third cumulant of the reflected pair of two smeared cube fields with it.
+Write `⟨A, A⟩`, `⟨B, B⟩`, `⟨A, B⟩`, `⟨B, A⟩` for the four pairings of the two cube fields, `e` for
+the pairing of the stress field and `k` for the third cumulant. At a rung, if `e > 0` and
+
+    (δ + ⟨A, A⟩ ⟨B, B⟩ + ⟨A, B⟩ ⟨B, A⟩) · e ≤ k²,
+
+the three-point floor of the reflected pair holds at that rung with the constant `δ`
+(`reflectedThreePointFloorAt_of_stress_third`); the same holds with `k` the slope at zero of the
+covariance of the reflected pair in the dial of the stress field
+(`reflectedThreePointFloorAt_of_stress_dial_slope`). If the inequality holds at every large rung, so
+does the floor (`eventually_floor_of_stress_excess`), and with a positive `δ` there are a separated
+test quadruple and a positive constant with the four-point lower bound at every large rung
+(`exists_fourPointClause_of_stress_excess`). If along the schedule the four pairings of the cube
+fields tend to `a`, `b`, `c`, `c'`, the pairing of the stress field tends to `e > 0` and the third
+cumulant tends to `k`, with
+
+    e · (a b + c c') < k²,
+
+the four-point lower bound holds at every large rung (`exists_fourPointClause_of_stress_limits`):
+the four-point conjunct of the second premise from six limits and one strict inequality between
+them, for every carrier.
+
+THE STRESS FIELD IN FACES. Let `sg0` be `+1` on the planes through the axis `0` and `−1` on the
+other planes (`abs_sg0`; its six values are `sg0_p01`, `sg0_p02`, `sg0_p03`, `sg0_p12`, `sg0_p13`,
+`sg0_p23`), and let `planeFaces` be the four faces of a cube in a plane; a sum over the planes and
+over the faces of each plane is a sum over the twenty-four faces of the cube
+(`sum_plane_mul_planeFaces`). The component `0 0` of the stress field of a cube is half of the sum
+of its three plane averages through the axis `0` less half of the sum of the three others
+(`stress00_eq_half`), and
+
+    T₀₀ = ( the sum over the twenty-four faces of the cube of sg0 · s(the square of the face) ) / (8 s(1))        (`stress00_eq_faces`),
+
+for every group and every class function `s` with `s(u⁻¹) = s(u)`.
+
+THE KERNEL ON THE AXIS. `stressKernel` of three positions is the sum over the faces of the first
+cube, with the sign `sg0`, of the kernel of a face and two cubes of the third cumulant of three
+cubes. It is `−3/36864` times the signed sum over the triples of faces of the products of three
+entries of the lattice projection round the triangle of the positions (`stressKernel_eq`, through
+`sum_cubeFace3` and `tri_diag`), and on the axis `0`, after the scaling by the fourth powers of the
+three differences, the entries are within any given distance of their numerators at both signs of a
+difference (`axis_entry_abs`, `stressKernel_axis`). On the axis the numerators are diagonal in the
+planes, `−4` on the three planes through the axis and `+4` on the three others (`pn0_diag_vals`).
+Without the sign the sum of their cubes over the planes is zero (`sum_pn0_cube`); with the sign
+
+    the sum over the planes of sg0 · (the numerator)³ = −384        (`sum_sg0_pn0_cube`),
+
+and the main term of the signed sum over the triples of faces is `−24576` (`stress_main_cycle`). A
+product of three factors within `η ≤ 1` of three numbers of size at most four is within `61 η` of
+their product (`prod_three_near`); with the sums `sum_add_const3` and `sum3_upper` the signed sum
+over the `13824` triples is at most `−24576 + 13824 · 61 η` (`stress_cycle_upper`). Let
+`stressFloor` be `(3/36864) · 23000 / (4π²)³`, a positive number (`stressFloor_pos`). There is `R`
+such that for three positions `n₁`, `n₂`, `n₃` of the axis whose three differences are at least `R`
+in size
+
+    stressFloor ≤ ( (n₂ − n₁)(n₃ − n₂)(n₁ − n₃) )⁴ · stressKernel(n₁, n₂, n₃)        (`stress_axis_kernel`).
+
+`stressFloor` is 3.04 · 10⁻⁵, and the limit of the right side is `1 / (32 π⁶)`, which is 3.25 ·
+10⁻⁵.
+
+THE LAW FOR SU(2). The stress field of a cube is the signed sum of the characters of the squares of
+its faces over `16` (`stress_eq_faces`, with the difference of two signed sums in `signed_sum_sub`).
+On the window `T ≥ 2`, the side of the torus even, at least four and at least `16 T³⁶`,
+`β ≥ T³⁰⁰`, for three positions `x₁`, `x₂`, `x₃` within `8T` of the origin:
+
+    T³ · | β³ · (the third cumulant of the cube fields at x₂ and x₃ and the stress field at x₁) − stressKernel(x₁, x₂, x₃) | ≤ 3 · tripleCost / 8        (`stress_cube_cube`),
+
+`tripleCost` the constant of the third cumulant of three cubes. On the axis, write `Q` for the
+fourth power of the product of the three differences; if `stressFloor ≤ Q · stressKernel` and
+`3 · tripleCost · Q ≤ 4 · stressFloor · T³`, then
+
+    β³ · (the third cumulant of the cube fields at n₂ and n₃ and the stress field at n₁) ≥ stressFloor / (2 Q)        (`su2_axis_stress_third`).
+
+With three cube fields the triangle carries no sign and its main term is zero; with the stress field
+as the third function the main term is `−384` on the axis, and the third cumulant of two cubes and a
+stress cube of SU(2) is not zero at the scale of the lattice. In the clause above the six limits
+along the schedule and the strict inequality between them are hypotheses; the law of SU(2) of this
+passage is at the scale of the lattice, at a fixed number of steps between the positions.
+
+**Proven** (`StressThreePointLimits`, `fourPointConjunct_of_stressThreePointLimits`,
+`CoverSplitVarianceCarryAndStressLimitsLayer2AHyp`,
+`coverTwoPointCarryLayer2AHyp_of_split_and_stress_limits`,
+`su2_coverSpanningCutSetLayer2AHyp_of_split_carry_and_stress_limits_twoLoop`,
+`su2_h2A_of_split_carry_and_stress_limits`,
+`su2_complete_of_cold_schedule_split_carry_and_stress_limits`). *The second premise and the end
+theorem of SU(2) from the split of the variance, the carry of the two-point function and the six
+limits of the stress field.* `StressThreePointLimits` at a two-loop schedule is the statement that
+there are three test functions supported at positive times within a radius below the length of the
+schedule, the first two a positive distance apart, for which the four pairings of the two smeared
+cube fields tend to `a`, `b`, `c`, `c'`, the pairing of the smeared stress field tends to `e > 0`
+and the third cumulant of the reflected pair of the cube fields with the stress field tends to `k`,
+with
+
+    e · (a b + c c') < k².
+
+For every carrier it gives the four-point conjunct of the second premise: a separated test quadruple
+and a positive constant with the four-point lower bound at every large rung
+(`fourPointConjunct_of_stressThreePointLimits`).
+
+`CoverSplitVarianceCarryAndStressLimitsLayer2AHyp` is the bundle of six statements at the schedule:
+the excess conditional variance of the sum of the cube field over the core box at one reference
+outside field of each rung is at least `−C_c` for the tilts up to `32 (c_R C_ann₀)⁻¹`; on the
+spanning event the tilted conditional variance at an outside field is at least the one at the
+reference field less `C_d`; the mean over the spanning event of the exponential of the interior
+oscillation is at most `D`; the midpoint clause; the carry of the two-point function; and
+`StressThreePointLimits`. For every carrier and every divergent number of doublings the bundle gives
+the bundle of the second premise with the two-point carry, with the moment constant
+`max 1 (exp ((C_c + C_d) σ² / 2) + D / 2)` at `σ = 32 (c_R C_ann₀)⁻¹`
+(`coverTwoPointCarryLayer2AHyp_of_split_and_stress_limits`). For SU(2) on a two-loop schedule it
+gives the second premise
+(`su2_coverSpanningCutSetLayer2AHyp_of_split_carry_and_stress_limits_twoLoop`; at a cold schedule,
+for an injective representation of the datum of SU(2), `su2_h2A_of_split_carry_and_stress_limits`),
+and from one cold schedule, the bundle at that schedule
+and the tower statement it gives the complete theory of SU(2), in its three forms
+(`su2_complete_of_cold_schedule_split_carry_and_stress_limits`).
+
+The moment clause enters through the split of the excess variance at a reference field, the
+two-point clause through the carry, and the four-point conjunct through the six limits of the stress
+field; the six members of the bundle, the cold schedule and the tower statement are the hypotheses
+of the end theorem in this form.
+
 ### 7.5 Osterwalder–Schrader reconstruction to Wightman quantum field theory
 
 From any off-diagonal Euclidean Schwinger limit obeying `OffDiagLimitLaws` (linear growth,
@@ -19292,6 +19493,9 @@ consistency (7.5).
 | `sq_neg_one_pow`, `neg_one_pow_succ'`, `neg_one_pow_add_succ`, `sum_Ico_checkerboard`, `dirForm`, `bracketForm`, `stag`, `dirForm_one`, `dirForm_stag`, `bracketForm_one_stag`, `twoMode_energy`, `twoMode_energy_quarter`, `twoMode_energy_neg`, `no_bound_of_bracket_by_curl` | `CheckerboardCurvatureOfZeroDyadicMeansAgainstTheCurlFormOfATwoModeField4D` |
 | `plaqLinks4D`, `plaquetteHolonomy4D_eq_plaqLinks4D`, `sitePar4`, `bump4`, `sitePar4_shiftSite4D`, `colour4`, `colour4_proper_vec`, `colour4_proper`, `linkColour4`, `linkColour4_injective_on_plaquette`, `linkColour4_bijective_on_plaquette`, `existsUnique_link_of_colour`, `MutuallyFree4`, `MutuallyFree4.mono`, `mutuallyFree4_colour_class`, `exists_mutuallyFree4_subset`, `mutuallyFree4_singleton`, `plaquetteHolonomy4D_update_of_forall_ne`, `plaquetteHolonomy4D_update_two_of_mutuallyFree4`, `starSet4`, `restSet4`, `mem_starSet4`, `mem_restSet4`, `starSet4_pairwiseDisjoint`, `prod_eq_rest_mul_stars4`, `plaqW4`, `starW4`, `restW4`, `wilsonBoltzmann4D_eq_plaqW4`, `starW4_update_of_ne`, `restW4_update_of_mem`, `plaqW4_eq_restW4_mul_prod_starW4`, `plaqW4_update_eq`, `continuous_update_pair4`, `integral_link_resample4`, `linkTotal4`, `condLink4`, `linkTotal4_update_self`, `condLink4_update_self`, `continuous_plaqW4`, `continuous_starW4`, `continuous_starW4_update`, `linkTotal4_pos`, `continuous_linkTotal4`, `continuous_condLink4`, `condLink4_indep_mul`, `condLink4_add`, `condLink4_sum`, `condLink4_of_indep`, `integral_mul_plaqW4_eq`, `integral_condLink4`, `linkTotal4_update_of_ne`, `condLink4_update_of_ne` | `FourColouringOfTheLinksOfTheEvenTorusAndTheMeanOverOneLinkUnderASquareWeight4D` |
 | `MatCont4`, `MatFree4`, `matCont4_mul`, `matCont4_trace`, `matCont4_link`, `matCont4_one`, `norm_trace_le_card_mul_opNorm`, `opNorm_le_one_of_mul_conjTranspose`, `norm_sum_conj_mul_le`, `opNorm_rho_le_one`, `sum_normSq_rho_mul`, `sum_normSq_integral_le`, `avgMat`, `opNorm_avgMat_le`, `tiltMat`, `opNorm_tiltMat_le`, `integral_rho_eq_zero_of_irreducible`, `linkMean4`, `matCont4_linkMean4`, `matFree4_linkMean4`, `condLink4_trace_sandwich`, `Slot4`, `wordProd4`, `meanProd4`, `SlotsOver4`, `wordProd4_update_of_not_mem`, `matCont4_wordProd4`, `matCont4_meanProd4`, `matFree4_meanProd4`, `integral_wordProd4_eq_integral_meanProd4`, `norm_integral_mul_le_of_bound`, `norm_integral_wordProd4_le`, `opNorm_meanProd4_le`, `linkMean4_eq_tiltMat`, `opNorm_linkMean4_le`, `opNorm_linkMean4_wilson_le`, `norm_integral_wordProd4_le_prod`, `integral_two_wordProd4_eq`, `norm_integral_two_wordProd4_le_prod`, `shiftSite4D_injective`, `card_starSet4_le_six`, `opNorm_linkMean4_wilson_le_six` | `MeanOfAWordOfMutuallyFreeLinksOfTheTorusAndARateForEveryCompactGroup4D` |
+| `boxExcessVar_split`, `excessCondVar_split`, `casimir`, `continuous_condTiltVar`, `continuous_boxExcessVar`, `condLogMoment_sub_boxLogMoment_eq`, `condTiltMean_eq_deriv_cgf`, `torusTiltMean_eq_deriv_cgf`, `casimir_eq_deriv`, `hasDerivAt_casimir`, `casimir_zero`, `integral_casimir_sub`, `condLogMoment_sub_boxLogMoment_split`, `ymExpect4D_indicator_exp_abs_condMean_sub_mean_le_of_split`, `ymExpect4D_indicator_exp_abs_centredCondMean_le_of_split`, `momentClause_of_split` | `SplitOfTheExcessVarianceOfABoxAtAReferenceOutsideFieldWithItsCasimirTerm4D` |
+| `sg0`, `abs_sg0`, `wCum3_rotate`, `wCum3_const_mul_right`, `reflCumulant3_eq_wCum3_of_mean_zero`, `hasDerivAt_dialCov_reflected_pair`, `rungStress`, `rungStress_facts`, `rungStressPairing`, `rungStressThird`, `reflectedThreePointFloorAt_of_stress_third`, `reflectedThreePointFloorAt_of_stress_dial_slope`, `eventually_floor_of_stress_excess`, `exists_fourPointClause_of_stress_excess`, `exists_fourPointClause_of_stress_limits`, `sg0_p01`, `sg0_p02`, `sg0_p03`, `sg0_p12`, `sg0_p13`, `sg0_p23`, `planeFaces`, `sum_plane_mul_planeFaces`, `stress00_eq_half`, `stress00_eq_faces`, `prod_three_near`, `sum_cubeFace3`, `tri_diag`, `pn0_diag_vals`, `sum_pn0_cube`, `sum_sg0_pn0_cube`, `stress_main_cycle`, `sum_add_const3`, `sum3_upper`, `stress_cycle_upper`, `axis_entry_abs`, `stressKernel`, `stressKernel_eq`, `stressKernel_axis`, `stressFloor`, `stressFloor_pos`, `stress_axis_kernel`, `signed_sum_sub`, `stress_eq_faces`, `stress_cube_cube`, `su2_axis_stress_third` | `StressFieldAsTheThirdFunctionOfAReflectedPairAndTheStressCubeOfSU2OnTheAxis4D` |
+| `StressThreePointLimits`, `fourPointConjunct_of_stressThreePointLimits`, `CoverSplitVarianceCarryAndStressLimitsLayer2AHyp`, `coverTwoPointCarryLayer2AHyp_of_split_and_stress_limits`, `su2_coverSpanningCutSetLayer2AHyp_of_split_carry_and_stress_limits_twoLoop`, `su2_h2A_of_split_carry_and_stress_limits`, `su2_complete_of_cold_schedule_split_carry_and_stress_limits` | `SecondPremiseOfSU2FromTheSplitVarianceTheTwoPointCarryAndTheStressLimits4D` |
 | `WilsonPlanarSquareBox`, `WilsonTwoLoopTwoPointMatch`, `named_statements_of_wilson_statements_along_cold_twoLoop` | `FourthAndSixthStatementsFromWilsonsOwnCorrelators4D` |
 | `box`, `slope`, `slope_pos`, `rate`, `cutoff`, `retained`, `cost`, `cost_summable`, `diagonal_escape`, `Z`, `scaled_cost`, `weighted_summable`, `scaled_cost_zero`, `fullTwo`, `sparseTwo`, `fullFour`, `sparseFour`, `diagonal_excision`, `schedule_floor`, `testFloor`, `cube_floor_iff`, `pairTest`, `sparsePair`, `pair_match_iff`, `wilson_match_iff`, `sourceRate`, `sourceError`, `sparseMoment`, `fullMoment`, `sourceError_nonneg`, `sourceError_summable`, `moment_excision`, `midpointTest`, `midpoint_iff`, `seats`, `witness_powerset`, `escape_powerset`, `ballCap`, `weighted_escape`, `annulusIntegrand`, `annulus_integrand_bound`, `annulusWeight`, `annulus_excision` | `SparseWilsonCubeCorrelators4D` |
 | `hmatch_uvWindow_cAFCube_of_spanningCutSet_logSubgrid`, `uvWindow_goodEvent_and_coverSpanningCutSet_of_named_statements`, `ymExpect4D_totalPlaqDeficit_tail_and_cell_pinch`, `fastCoolSchedule`, `fastCoolSchedule_tendsto_S5_holds_and_refutes_S4_and_S6` | `UVScoreboardSeamFastCoolAndTwoLoopRung4D` |

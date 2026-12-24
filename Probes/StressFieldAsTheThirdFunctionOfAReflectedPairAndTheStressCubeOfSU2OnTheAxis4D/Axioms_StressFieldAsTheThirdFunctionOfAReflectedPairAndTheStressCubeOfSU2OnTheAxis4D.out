@@ -1,0 +1,139 @@
+'Aperanton.StressFieldAsTheThirdFunctionOfAReflectedPairAndTheStressCubeOfSU2OnTheAxis4D.sg0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldAsTheThirdFunctionOfAReflectedPairAndTheStressCubeOfSU2OnTheAxis4D.abs_sg0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldAsTheThirdFunctionOfAReflectedPairAndTheStressCubeOfSU2OnTheAxis4D.wCum3_rotate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldAsTheThirdFunctionOfAReflectedPairAndTheStressCubeOfSU2OnTheAxis4D.wCum3_const_mul_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldAsTheThirdFunctionOfAReflectedPairAndTheStressCubeOfSU2OnTheAxis4D.reflCumulant3_eq_wCum3_of_mean_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldAsTheThirdFunctionOfAReflectedPairAndTheStressCubeOfSU2OnTheAxis4D.hasDerivAt_dialCov_reflected_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldAsTheThirdFunctionOfAReflectedPairAndTheStressCubeOfSU2OnTheAxis4D.rungStress' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldAsTheThirdFunctionOfAReflectedPairAndTheStressCubeOfSU2OnTheAxis4D.rungStress_facts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldAsTheThirdFunctionOfAReflectedPairAndTheStressCubeOfSU2OnTheAxis4D.rungStressPairing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldAsTheThirdFunctionOfAReflectedPairAndTheStressCubeOfSU2OnTheAxis4D.rungStressThird' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldAsTheThirdFunctionOfAReflectedPairAndTheStressCubeOfSU2OnTheAxis4D.reflectedThreePointFloorAt_of_stress_third' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldAsTheThirdFunctionOfAReflectedPairAndTheStressCubeOfSU2OnTheAxis4D.reflectedThreePointFloorAt_of_stress_dial_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldAsTheThirdFunctionOfAReflectedPairAndTheStressCubeOfSU2OnTheAxis4D.eventually_floor_of_stress_excess' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldAsTheThirdFunctionOfAReflectedPairAndTheStressCubeOfSU2OnTheAxis4D.exists_fourPointClause_of_stress_excess' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldAsTheThirdFunctionOfAReflectedPairAndTheStressCubeOfSU2OnTheAxis4D.exists_fourPointClause_of_stress_limits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldAsTheThirdFunctionOfAReflectedPairAndTheStressCubeOfSU2OnTheAxis4D.sg0_p01' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldAsTheThirdFunctionOfAReflectedPairAndTheStressCubeOfSU2OnTheAxis4D.sg0_p02' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldAsTheThirdFunctionOfAReflectedPairAndTheStressCubeOfSU2OnTheAxis4D.sg0_p03' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldAsTheThirdFunctionOfAReflectedPairAndTheStressCubeOfSU2OnTheAxis4D.sg0_p12' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldAsTheThirdFunctionOfAReflectedPairAndTheStressCubeOfSU2OnTheAxis4D.sg0_p13' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldAsTheThirdFunctionOfAReflectedPairAndTheStressCubeOfSU2OnTheAxis4D.sg0_p23' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldAsTheThirdFunctionOfAReflectedPairAndTheStressCubeOfSU2OnTheAxis4D.planeFaces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldAsTheThirdFunctionOfAReflectedPairAndTheStressCubeOfSU2OnTheAxis4D.sum_plane_mul_planeFaces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldAsTheThirdFunctionOfAReflectedPairAndTheStressCubeOfSU2OnTheAxis4D.stress00_eq_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldAsTheThirdFunctionOfAReflectedPairAndTheStressCubeOfSU2OnTheAxis4D.stress00_eq_faces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldAsTheThirdFunctionOfAReflectedPairAndTheStressCubeOfSU2OnTheAxis4D.prod_three_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldAsTheThirdFunctionOfAReflectedPairAndTheStressCubeOfSU2OnTheAxis4D.sum_cubeFace3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldAsTheThirdFunctionOfAReflectedPairAndTheStressCubeOfSU2OnTheAxis4D.tri_diag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldAsTheThirdFunctionOfAReflectedPairAndTheStressCubeOfSU2OnTheAxis4D.pn0_diag_vals' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldAsTheThirdFunctionOfAReflectedPairAndTheStressCubeOfSU2OnTheAxis4D.sum_pn0_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldAsTheThirdFunctionOfAReflectedPairAndTheStressCubeOfSU2OnTheAxis4D.sum_sg0_pn0_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldAsTheThirdFunctionOfAReflectedPairAndTheStressCubeOfSU2OnTheAxis4D.stress_main_cycle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldAsTheThirdFunctionOfAReflectedPairAndTheStressCubeOfSU2OnTheAxis4D.sum_add_const3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldAsTheThirdFunctionOfAReflectedPairAndTheStressCubeOfSU2OnTheAxis4D.sum3_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldAsTheThirdFunctionOfAReflectedPairAndTheStressCubeOfSU2OnTheAxis4D.stress_cycle_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldAsTheThirdFunctionOfAReflectedPairAndTheStressCubeOfSU2OnTheAxis4D.axis_entry_abs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldAsTheThirdFunctionOfAReflectedPairAndTheStressCubeOfSU2OnTheAxis4D.stressKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldAsTheThirdFunctionOfAReflectedPairAndTheStressCubeOfSU2OnTheAxis4D.stressKernel_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldAsTheThirdFunctionOfAReflectedPairAndTheStressCubeOfSU2OnTheAxis4D.stressKernel_axis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldAsTheThirdFunctionOfAReflectedPairAndTheStressCubeOfSU2OnTheAxis4D.stressFloor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldAsTheThirdFunctionOfAReflectedPairAndTheStressCubeOfSU2OnTheAxis4D.stressFloor_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldAsTheThirdFunctionOfAReflectedPairAndTheStressCubeOfSU2OnTheAxis4D.stress_axis_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldAsTheThirdFunctionOfAReflectedPairAndTheStressCubeOfSU2OnTheAxis4D.signed_sum_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldAsTheThirdFunctionOfAReflectedPairAndTheStressCubeOfSU2OnTheAxis4D.stress_eq_faces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldAsTheThirdFunctionOfAReflectedPairAndTheStressCubeOfSU2OnTheAxis4D.stress_cube_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldAsTheThirdFunctionOfAReflectedPairAndTheStressCubeOfSU2OnTheAxis4D.su2_axis_stress_third' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0
