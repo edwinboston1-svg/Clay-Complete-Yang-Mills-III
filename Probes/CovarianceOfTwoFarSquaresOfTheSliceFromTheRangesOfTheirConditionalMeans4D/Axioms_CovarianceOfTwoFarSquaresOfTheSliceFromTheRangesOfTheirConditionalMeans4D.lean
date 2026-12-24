@@ -1,0 +1,15 @@
+import Aperanton.CovarianceOfTwoFarSquaresOfTheSliceFromTheRangesOfTheirConditionalMeans4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.CovarianceOfTwoFarSquares4D.FarLink
+#print axioms Aperanton.CovarianceOfTwoFarSquares4D.FarLink.ne_link
+#print axioms Aperanton.CovarianceOfTwoFarSquares4D.listInt_update_of_free
+#print axioms Aperanton.CovarianceOfTwoFarSquares4D.sqE_update_of_far
+#print axioms Aperanton.CovarianceOfTwoFarSquares4D.condList_sq_update_of_far
+#print axioms Aperanton.CovarianceOfTwoFarSquares4D.abs_wint_le
+#print axioms Aperanton.CovarianceOfTwoFarSquares4D.wint_sub_const
+#print axioms Aperanton.CovarianceOfTwoFarSquares4D.wint_sub_mul_sub
+#print axioms Aperanton.CovarianceOfTwoFarSquares4D.cov_alg
+#print axioms Aperanton.CovarianceOfTwoFarSquares4D.abs_cov_far_squares
+#print axioms Aperanton.CovarianceOfTwoFarSquares4D.su2_abs_cov_far_squares_second

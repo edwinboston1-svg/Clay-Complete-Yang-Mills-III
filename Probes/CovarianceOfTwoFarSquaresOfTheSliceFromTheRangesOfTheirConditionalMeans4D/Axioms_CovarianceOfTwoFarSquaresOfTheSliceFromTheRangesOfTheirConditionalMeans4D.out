@@ -1,0 +1,18 @@
+'Aperanton.CovarianceOfTwoFarSquares4D.FarLink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CovarianceOfTwoFarSquares4D.FarLink.ne_link' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CovarianceOfTwoFarSquares4D.listInt_update_of_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfTwoFarSquares4D.sqE_update_of_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CovarianceOfTwoFarSquares4D.condList_sq_update_of_far' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CovarianceOfTwoFarSquares4D.abs_wint_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CovarianceOfTwoFarSquares4D.wint_sub_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CovarianceOfTwoFarSquares4D.wint_sub_mul_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CovarianceOfTwoFarSquares4D.cov_alg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CovarianceOfTwoFarSquares4D.abs_cov_far_squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CovarianceOfTwoFarSquares4D.su2_abs_cov_far_squares_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

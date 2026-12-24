@@ -1,7 +1,7 @@
 # Index of the folder
 
 The web page of a folder on GitHub lists the first 1,000 entries of the folder. `Aperanton/` holds
-2363 files, so its page ends with a notice that 1363 entries were left out of the list. Every file
+2379 files, so its page ends with a notice that 1379 entries were left out of the list. Every file
 is in the repository, in every clone of it and in `clay_master_assembly_4d.zip`; `SHA256SUMS` lists
 each one with its digest. This page links each file of `Aperanton/`. A file also opens by its name
 through the file finder of the repository page (the key `t`).
@@ -11,10 +11,16 @@ The folder is one Lean library: the module `Aperanton.X` is the file `Aperanton/
 
 The column *root* is the line of the module in the root file of the library (`MODULES.tab.txt`).
 
-## The 1363 files of `Aperanton/` that its web page does not list
+## The 1379 files of `Aperanton/` that its web page does not list
 
 | root | module |
 |---|---|
+| 2284 | [`LadderStepKeepsTheSplitFormOfTheEffectiveWeightAndAddsTheCompliances4D`](Aperanton/LadderStepKeepsTheSplitFormOfTheEffectiveWeightAndAddsTheCompliances4D.lean) |
+| 851 | [`LadderStepMidpointCoerciveEffectiveWeight4D`](Aperanton/LadderStepMidpointCoerciveEffectiveWeight4D.lean) |
+| 1026 | [`LadderTrajectoryFirstDifferenceVarianceAndPatchFluctuation4D`](Aperanton/LadderTrajectoryFirstDifferenceVarianceAndPatchFluctuation4D.lean) |
+| 1073 | [`LadderWeightIsCovariantUnderTheAxisPermutations4D`](Aperanton/LadderWeightIsCovariantUnderTheAxisPermutations4D.lean) |
+| 319 | [`Lane2LanglandsLawAtClosure`](Aperanton/Lane2LanglandsLawAtClosure.lean) |
+| 287 | [`Lane3ClayBSDClosure`](Aperanton/Lane3ClayBSDClosure.lean) |
 | 291 | [`Lane4ClayNavierStokesClosure`](Aperanton/Lane4ClayNavierStokesClosure.lean) |
 | 155 | [`LanglandsCentreDuality`](Aperanton/LanglandsCentreDuality.lean) |
 | 156 | [`LanglandsCentreDualityRootDatum`](Aperanton/LanglandsCentreDualityRootDatum.lean) |
@@ -81,6 +87,7 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 2097 | [`LayerWithTheSpinOneAtOneLinkOnTheSliceOfSideFourAtTheWindowIsAtMostANumber4D`](Aperanton/LayerWithTheSpinOneAtOneLinkOnTheSliceOfSideFourAtTheWindowIsAtMostANumber4D.lean) |
 | 2079 | [`LayerWithTheSpinOneAtOneLinkSummedOverTheSetsOfTheOtherLinks4D`](Aperanton/LayerWithTheSpinOneAtOneLinkSummedOverTheSetsOfTheOtherLinks4D.lean) |
 | 2211 | [`LayersOfTheExteriorOfThePyramidAsRungTermsOfANestedChainOfLinkSets4D`](Aperanton/LayersOfTheExteriorOfThePyramidAsRungTermsOfANestedChainOfLinkSets4D.lean) |
+| 2467 | [`LevelDifferenceOfALadderInFixedOrdersFromAScreenedComparisonOfConditionalMeans4D`](Aperanton/LevelDifferenceOfALadderInFixedOrdersFromAScreenedComparisonOfConditionalMeans4D.lean) |
 | 2286 | [`LevelDifferencesOfTheDialCorrectedCellFieldAndTheAnnulusMomentBound4D`](Aperanton/LevelDifferencesOfTheDialCorrectedCellFieldAndTheAnnulusMomentBound4D.lean) |
 | 2007 | [`LevelOfSU2NearALineOnTheWholeIntervalAndAFactorForEveryLinkOfAChain4D`](Aperanton/LevelOfSU2NearALineOnTheWholeIntervalAndAFactorForEveryLinkOfAChain4D.lean) |
 | 1985 | [`LevelOfSU2RisesWithTheTiltAndTheBoundOfAWordAtTheLevelOfFourCouplings4D`](Aperanton/LevelOfSU2RisesWithTheTiltAndTheBoundOfAWordAtTheLevelOfFourCouplings4D.lean) |
@@ -91,6 +98,8 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 2155 | [`LimitAtTheInfiniteDialOfTheSecondDifferenceOfTheFreeEnergiesOfThreeFamilies4D`](Aperanton/LimitAtTheInfiniteDialOfTheSecondDifferenceOfTheFreeEnergiesOfThreeFamilies4D.lean) |
 | 2350 | [`LimitOfThePairKernelOfTwoCubeFieldsAtLargeDistance4D`](Aperanton/LimitOfThePairKernelOfTwoCubeFieldsAtLargeDistance4D.lean) |
 | 2344 | [`LimitOfTheSecondDifferencesOfTheGreenFunctionOfZ4AtLargeDistance4D`](Aperanton/LimitOfTheSecondDifferencesOfTheGreenFunctionOfZ4AtLargeDistance4D.lean) |
+| 2462 | [`LimitOfTheTwoPointFunctionOfSU2AlongTheRungsFromItsStepsBeyondTheReachOfItsLaw4D`](Aperanton/LimitOfTheTwoPointFunctionOfSU2AlongTheRungsFromItsStepsBeyondTheReachOfItsLaw4D.lean) |
+| 2471 | [`LimitsOfTheReflectedPairingsOfTheSmearedCubeFieldsOfSU2FromItsTwoPointSteps4D`](Aperanton/LimitsOfTheReflectedPairingsOfTheSmearedCubeFieldsOfSU2FromItsTwoPointSteps4D.lean) |
 | 2014 | [`LineOrLevelAtEveryLinkOfAWordOfSU2AndAFactorForEveryFiniteSetOfLinks4D`](Aperanton/LineOrLevelAtEveryLinkOfAWordOfSU2AndAFactorForEveryFiniteSetOfLinks4D.lean) |
 | 21 | [`LinearAction`](Aperanton/LinearAction.lean) |
 | 1660 | [`LinearBoundForTheWilsonIntertwiningSymbolBetweenTwoFreeInverses4D`](Aperanton/LinearBoundForTheWilsonIntertwiningSymbolBetweenTwoFreeInverses4D.lean) |
@@ -170,6 +179,7 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 2317 | [`MeanOfTheExcessVarianceIsMinusTheVarianceOfTheConditionalMeans4D`](Aperanton/MeanOfTheExcessVarianceIsMinusTheVarianceOfTheConditionalMeans4D.lean) |
 | 2409 | [`MeanOverTheBallAndTheFirstBlockFieldGivenTheSecondBlockFieldAndTheBallMeans4D`](Aperanton/MeanOverTheBallAndTheFirstBlockFieldGivenTheSecondBlockFieldAndTheBallMeans4D.lean) |
 | 1997 | [`MeanOverTheFourLinksOfASquareOfTheSliceTheLinksOffItGiven4D`](Aperanton/MeanOverTheFourLinksOfASquareOfTheSliceTheLinksOffItGiven4D.lean) |
+| 2457 | [`MeanOverTheGaugeMembersOfAClosedChainOfCharactersOfSU2ContractedOneSiteAtATime4D`](Aperanton/MeanOverTheGaugeMembersOfAClosedChainOfCharactersOfSU2ContractedOneSiteAtATime4D.lean) |
 | 2082 | [`MeanOverTheGaugeMembersOfAProductOfCharactersOfEverySpinOfBondsOfSU2IsNotNegative4D`](Aperanton/MeanOverTheGaugeMembersOfAProductOfCharactersOfEverySpinOfBondsOfSU2IsNotNegative4D.lean) |
 | 1084 | [`MeanSquareInterdependenceFromTheMixedRatio4D`](Aperanton/MeanSquareInterdependenceFromTheMixedRatio4D.lean) |
 | 2456 | [`MeanSquareOfTheMeanOfAWalkOfSU2OverFreeLinksFromTheMeanOfASquareOfTheSlice4D`](Aperanton/MeanSquareOfTheMeanOfAWalkOfSU2OverFreeLinksFromTheMeanOfASquareOfTheSlice4D.lean) |
@@ -489,6 +499,7 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 1269 | [`OutsideStatementOfTheContinuumLimitOfSU2AndItsLatticeMeasure4D`](Aperanton/OutsideStatementOfTheContinuumLimitOfSU2AndItsLatticeMeasure4D.lean) |
 | 796 | [`PairLawChainFormAndOneStepSlope4D`](Aperanton/PairLawChainFormAndOneStepSlope4D.lean) |
 | 2122 | [`PairMeanOfThePathsOfACoarseLinkOverOneTwoAndThreeBackgroundsAndItsDifferences4D`](Aperanton/PairMeanOfThePathsOfACoarseLinkOverOneTwoAndThreeBackgroundsAndItsDifferences4D.lean) |
+| 2470 | [`PairingOfTheMeanOfTheWordOfThreeSidesOfASquareOfSU2WithEveryMemberAtTheSecondWindow4D`](Aperanton/PairingOfTheMeanOfTheWordOfThreeSidesOfASquareOfSU2WithEveryMemberAtTheSecondWindow4D.lean) |
 | 2436 | [`PairsWithNoCommonLinkOfAnExpansionOverTheSliceArePaidByTheConditionalMeans4D`](Aperanton/PairsWithNoCommonLinkOfAnExpansionOverTheSliceArePaidByTheConditionalMeans4D.lean) |
 | 1408 | [`ParamagneticAndQuarticSplitOfTheSlopeAndDivergenceOfInvariantGradients4D`](Aperanton/ParamagneticAndQuarticSplitOfTheSlopeAndDivergenceOfInvariantGradients4D.lean) |
 | 1337 | [`ParamagneticResolventFloorAndSpectralLogDetSplit4D`](Aperanton/ParamagneticResolventFloorAndSpectralLogDetSplit4D.lean) |
@@ -788,6 +799,7 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 392 | [`SectorPurityOptions`](Aperanton/SectorPurityOptions.lean) |
 | 1371 | [`SectorSplitOfABlockMatrixAndTheGainAtSecondOrder4D`](Aperanton/SectorSplitOfABlockMatrixAndTheGainAtSecondOrder4D.lean) |
 | 672 | [`SectorTimeExchangeAndNeutralSlabAntitone4D`](Aperanton/SectorTimeExchangeAndNeutralSlabAntitone4D.lean) |
+| 2458 | [`SectorsOfTheClosedWalksOfFourLinksInTheSpinExpansionOfTheLayerOfSU24D`](Aperanton/SectorsOfTheClosedWalksOfFourLinksInTheSpinExpansionOfTheLayerOfSU24D.lean) |
 | 2295 | [`SelfCalibratingTiltedBoxChessboardForConditionalExponentialMoments4D`](Aperanton/SelfCalibratingTiltedBoxChessboardForConditionalExponentialMoments4D.lean) |
 | 879 | [`SemiNormLayeredExteriorFadingAndRegionBlockShellLocality4D`](Aperanton/SemiNormLayeredExteriorFadingAndRegionBlockShellLocality4D.lean) |
 | 1835 | [`SeparatedPatchComparisonOnTheActualHalfAndFullWilsonBoxes4D`](Aperanton/SeparatedPatchComparisonOnTheActualHalfAndFullWilsonBoxes4D.lean) |
@@ -854,6 +866,7 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 206 | [`SingularModulus`](Aperanton/SingularModulus.lean) |
 | 410 | [`SiteReflectionSchwarz4D`](Aperanton/SiteReflectionSchwarz4D.lean) |
 | 1069 | [`SixteenMassesOfTheHessianFormAreAtMostTheirFarLayerSums4D`](Aperanton/SixteenMassesOfTheHessianFormAreAtMostTheirFarLayerSums4D.lean) |
+| 2469 | [`SixteenOffsetAverageContractsTheLinkNormModuloACoarseGradient4D`](Aperanton/SixteenOffsetAverageContractsTheLinkNormModuloACoarseGradient4D.lean) |
 | 1652 | [`SixteenSignedChildrenOfEachAntiperiodicWilsonFrequency4D`](Aperanton/SixteenSignedChildrenOfEachAntiperiodicWilsonFrequency4D.lean) |
 | 28 | [`Slab`](Aperanton/Slab.lean) |
 | 1438 | [`SlabOfCommutingProjectors`](Aperanton/SlabOfCommutingProjectors.lean) |
@@ -926,6 +939,7 @@ The column *root* is the line of the module in the root file of the library (`MO
 | - | [`SpinTelegraphWitness`](Aperanton/SpinTelegraphWitness.lean) |
 | 2329 | [`SpinThreeHalvesAtALinkOfSU2ByTheBondsThroughItFromItsTwoEnds4D`](Aperanton/SpinThreeHalvesAtALinkOfSU2ByTheBondsThroughItFromItsTwoEnds4D.lean) |
 | 2373 | [`SpinsAboveOneOfSU2FromTheDensitiesOfTheSpinsAtALinkOfTheTwoSeasAndTheFirstRung4D`](Aperanton/SpinsAboveOneOfSU2FromTheDensitiesOfTheSpinsAtALinkOfTheTwoSeasAndTheFirstRung4D.lean) |
+| 2466 | [`SplitFormThroughTheStapledAverageFromBelowByTheCoarseParallelForm4D`](Aperanton/SplitFormThroughTheStapledAverageFromBelowByTheCoarseParallelForm4D.lean) |
 | 1880 | [`SplitOfTheDeterminantOfTheBlockHessianIntoTracesASumOverSetsOfSitesAndARemainder4D`](Aperanton/SplitOfTheDeterminantOfTheBlockHessianIntoTracesASumOverSetsOfSitesAndARemainder4D.lean) |
 | 2442 | [`SplitOfTheExcessVarianceOfABoxAtAReferenceOutsideFieldWithItsCasimirTerm4D`](Aperanton/SplitOfTheExcessVarianceOfABoxAtAReferenceOutsideFieldWithItsCasimirTerm4D.lean) |
 | 1058 | [`SplitWeightConditionalAndDiscrepancyFromFibreMeanMatch4D`](Aperanton/SplitWeightConditionalAndDiscrepancyFromFibreMeanMatch4D.lean) |
@@ -970,6 +984,7 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 1463 | [`StepOfTheComparisonFromSliceTermsWithTheFirstOrderPartPaid4D`](Aperanton/StepOfTheComparisonFromSliceTermsWithTheFirstOrderPartPaid4D.lean) |
 | 1480 | [`StepOfTheComparisonFromTermsOfSlabsWithTheFirstOrderPartPaid4D`](Aperanton/StepOfTheComparisonFromTermsOfSlabsWithTheFirstOrderPartPaid4D.lean) |
 | 1475 | [`StepOfTheComparisonFromTermsOnTwoSlicesWithTheFirstOrderPartPaid4D`](Aperanton/StepOfTheComparisonFromTermsOnTwoSlicesWithTheFirstOrderPartPaid4D.lean) |
+| 2464 | [`StepsOfTheTwoPointFunctionBeyondTheReachOfItsLawFromViolationsOfScaling4D`](Aperanton/StepsOfTheTwoPointFunctionBeyondTheReachOfItsLawFromViolationsOfScaling4D.lean) |
 | 2395 | [`StepsThroughTheMarkedLinkWithABranchAndTheSumsOfTheStartsOnTheSliceOfSideFour4D`](Aperanton/StepsThroughTheMarkedLinkWithABranchAndTheSumsOfTheStartsOnTheSliceOfSideFour4D.lean) |
 | 1186 | [`StiffnessEntriesWithAThirdCoordinateAreOneNumberOnACubicTorus4D`](Aperanton/StiffnessEntriesWithAThirdCoordinateAreOneNumberOnACubicTorus4D.lean) |
 | 2236 | [`StiffnessInTheDialOfTheFibreIntegralOfTheStapledStepOfSU2AlongACurveOfFrames4D`](Aperanton/StiffnessInTheDialOfTheFibreIntegralOfTheStapledStepOfSU2AlongACurveOfFrames4D.lean) |
@@ -1152,6 +1167,7 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 1566 | [`TiltedMeansUnderAVarianceBoundOfTheTiltingFunction`](Aperanton/TiltedMeansUnderAVarianceBoundOfTheTiltingFunction.lean) |
 | 1568 | [`TiltedVarianceOfTheTransverseCoordinateOnAClassOfSU24D`](Aperanton/TiltedVarianceOfTheTransverseCoordinateOnAClassOfSU24D.lean) |
 | 2364 | [`TimeFollowsFromSpace4D`](Aperanton/TimeFollowsFromSpace4D.lean) |
+| 2465 | [`TopLevelDifferenceOfALadderInFixedOrdersFromTheSmoothScreensOfTheLevelBelow4D`](Aperanton/TopLevelDifferenceOfALadderInFixedOrdersFromTheSmoothScreensOfTheLevelBelow4D.lean) |
 | 1968 | [`TopLevelTimesTraceBoundOfTheDeflatedGramSliceAtTheTimeTwo4D`](Aperanton/TopLevelTimesTraceBoundOfTheDeflatedGramSliceAtTheTimeTwo4D.lean) |
 | 1517 | [`TopOfTheGaussianTowerSettlesAtAGeometricRate4D`](Aperanton/TopOfTheGaussianTowerSettlesAtAGeometricRate4D.lean) |
 | 2294 | [`TopPairOfALadderPointInTrajectoryCoordinatesAndTheCorrectedCellField4D`](Aperanton/TopPairOfALadderPointInTrajectoryCoordinatesAndTheCorrectedCellField4D.lean) |
@@ -1459,6 +1475,7 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 2281 | [`AnnulusMomentBoundFromTheTermsOfADecompositionOfTheDialCorrectedCellField4D`](Aperanton/AnnulusMomentBoundFromTheTermsOfADecompositionOfTheDialCorrectedCellField4D.lean) |
 | 2371 | [`AnnulusMomentBoundsInThePlaceOfTheExponentialMomentClauseOfTheSecondPremise4D`](Aperanton/AnnulusMomentBoundsInThePlaceOfTheExponentialMomentClauseOfTheSecondPremise4D.lean) |
 | 2455 | [`AnnulusMomentsInFixedOrdersFromThePinnedBlockAndTheLevelDifferencesOfALadder4D`](Aperanton/AnnulusMomentsInFixedOrdersFromThePinnedBlockAndTheLevelDifferencesOfALadder4D.lean) |
+| 2468 | [`AnnulusMomentsInFixedOrdersWithTheTopRungOfTheLadderFromItsSmoothScreens4D`](Aperanton/AnnulusMomentsInFixedOrdersWithTheTopRungOfTheLadderFromItsSmoothScreens4D.lean) |
 | 1863 | [`AnnulusMomentsOfThePairedWilsonElectricFieldAtEveryRadius4D`](Aperanton/AnnulusMomentsOfThePairedWilsonElectricFieldAtEveryRadius4D.lean) |
 | 1673 | [`AnnulusOrdersFromTheOrdersOfTheConditionalMeanAtEachRadius4D`](Aperanton/AnnulusOrdersFromTheOrdersOfTheConditionalMeanAtEachRadius4D.lean) |
 | 1705 | [`AntiConcentrationOfTheWilsonActionByDirectedLinkRotations4D`](Aperanton/AntiConcentrationOfTheWilsonActionByDirectedLinkRotations4D.lean) |
@@ -1556,6 +1573,7 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 1522 | [`CanonicalStarOfSU2AndTheOneLinkKantorovichStatement4D`](Aperanton/CanonicalStarOfSU2AndTheOneLinkKantorovichStatement4D.lean) |
 | 454 | [`CarrierSmallBallRate4D`](Aperanton/CarrierSmallBallRate4D.lean) |
 | 2435 | [`CarryOfTheTwoPointFunctionFromOneRungStepsWithViolationsOfScaling4D`](Aperanton/CarryOfTheTwoPointFunctionFromOneRungStepsWithViolationsOfScaling4D.lean) |
+| 2460 | [`CarryOfTheTwoPointFunctionOfSU2FromItsStepsBeyondTheReachOfItsLaw4D`](Aperanton/CarryOfTheTwoPointFunctionOfSU2FromItsStepsBeyondTheReachOfItsLaw4D.lean) |
 | 2439 | [`CarryOfTheTwoPointFunctionOfSU2OverAnyFixedNumberOfRungsWithinTheReachOfItsLaw4D`](Aperanton/CarryOfTheTwoPointFunctionOfSU2OverAnyFixedNumberOfRungsWithinTheReachOfItsLaw4D.lean) |
 | 1246 | [`CasimirFactorOfTheOneLoopDeterminantDifference4D`](Aperanton/CasimirFactorOfTheOneLoopDeterminantDifference4D.lean) |
 | 2338 | [`CasimirShiftOfATiltedFieldFromTheTraceOfTheHarmonicPartOnTheCore`](Aperanton/CasimirShiftOfATiltedFieldFromTheTraceOfTheHarmonicPartOnTheCore.lean) |
@@ -1954,8 +1972,11 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 220 | [`EichlerSelbergTwelve`](Aperanton/EichlerSelbergTwelve.lean) |
 | 820 | [`ElectricLatticeChainFormEverySliceRates4D`](Aperanton/ElectricLatticeChainFormEverySliceRates4D.lean) |
 | 88 | [`EnarmogeWeingartenCumulantGap`](Aperanton/EnarmogeWeingartenCumulantGap.lean) |
+| 2461 | [`EndOfTheHierarchyFromALevelOfSquareMeanAtMostOneEighth4D`](Aperanton/EndOfTheHierarchyFromALevelOfSquareMeanAtMostOneEighth4D.lean) |
 | 2433 | [`EndTheoremOfSU2WithTheCarriesOfItsTwoPointAndFourPointFunctions4D`](Aperanton/EndTheoremOfSU2WithTheCarriesOfItsTwoPointAndFourPointFunctions4D.lean) |
+| 2472 | [`EndTheoremOfSU2WithTheStepsOfItsTwoPointFunctionAndTwoLimitsOfItsStressField4D`](Aperanton/EndTheoremOfSU2WithTheStepsOfItsTwoPointFunctionAndTwoLimitsOfItsStressField4D.lean) |
 | 2418 | [`EndTheoremsOfEveryGroupWithTheLawOfThePairAndTheCarryForTheTwoPointClause4D`](Aperanton/EndTheoremsOfEveryGroupWithTheLawOfThePairAndTheCarryForTheTwoPointClause4D.lean) |
+| 2463 | [`EndTheoremsOfSU2WithTheStepsOfItsTwoPointFunctionBeyondTheReachOfItsLaw4D`](Aperanton/EndTheoremsOfSU2WithTheStepsOfItsTwoPointFunctionBeyondTheReachOfItsLaw4D.lean) |
 | 245 | [`EndomorphismRankTwo`](Aperanton/EndomorphismRankTwo.lean) |
 | 959 | [`EndpointHoleRemovalAndPuncturedEquipartitionPeierls4D`](Aperanton/EndpointHoleRemovalAndPuncturedEquipartitionPeierls4D.lean) |
 | 1451 | [`EnergyCutOffPartsOfTheComparisonStepFromTheLargeFieldBound4D`](Aperanton/EnergyCutOffPartsOfTheComparisonStepFromTheLargeFieldBound4D.lean) |
@@ -2030,6 +2051,7 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 986 | [`FibreMeanResponseToACoarseLinkIsAKernelCovariance4D`](Aperanton/FibreMeanResponseToACoarseLinkIsAKernelCovariance4D.lean) |
 | 987 | [`FibreMeanSecondResponseToACoarseLinkIsAThirdCumulant4D`](Aperanton/FibreMeanSecondResponseToACoarseLinkIsAThirdCumulant4D.lean) |
 | 2270 | [`FibreMeansOfPlaquetteSumsOfSU2OverThreeFramesAgainstTheFramesInTheDial4D`](Aperanton/FibreMeansOfPlaquetteSumsOfSU2OverThreeFramesAgainstTheFramesInTheDial4D.lean) |
+| 2459 | [`FifteenDoublesOfABoxAndTheBarOneTenth4D`](Aperanton/FifteenDoublesOfABoxAndTheBarOneTenth4D.lean) |
 | 1364 | [`FinalCurrentStateToClayStandard4D`](Aperanton/FinalCurrentStateToClayStandard4D.lean) |
 | 462 | [`FineFibreGaussianShift4D`](Aperanton/FineFibreGaussianShift4D.lean) |
 | 1495 | [`FineSquaresOfTheCoarsePlanesUnderTheBlockFieldAndTheCoarseWeightTheyCarry4D`](Aperanton/FineSquaresOfTheCoarsePlanesUnderTheBlockFieldAndTheCoarseWeightTheyCarry4D.lean) |
@@ -2449,6 +2471,7 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 2097 | [`LayerWithTheSpinOneAtOneLinkOnTheSliceOfSideFourAtTheWindowIsAtMostANumber4D`](Aperanton/LayerWithTheSpinOneAtOneLinkOnTheSliceOfSideFourAtTheWindowIsAtMostANumber4D.lean) |
 | 2079 | [`LayerWithTheSpinOneAtOneLinkSummedOverTheSetsOfTheOtherLinks4D`](Aperanton/LayerWithTheSpinOneAtOneLinkSummedOverTheSetsOfTheOtherLinks4D.lean) |
 | 2211 | [`LayersOfTheExteriorOfThePyramidAsRungTermsOfANestedChainOfLinkSets4D`](Aperanton/LayersOfTheExteriorOfThePyramidAsRungTermsOfANestedChainOfLinkSets4D.lean) |
+| 2467 | [`LevelDifferenceOfALadderInFixedOrdersFromAScreenedComparisonOfConditionalMeans4D`](Aperanton/LevelDifferenceOfALadderInFixedOrdersFromAScreenedComparisonOfConditionalMeans4D.lean) |
 | 2286 | [`LevelDifferencesOfTheDialCorrectedCellFieldAndTheAnnulusMomentBound4D`](Aperanton/LevelDifferencesOfTheDialCorrectedCellFieldAndTheAnnulusMomentBound4D.lean) |
 | 2007 | [`LevelOfSU2NearALineOnTheWholeIntervalAndAFactorForEveryLinkOfAChain4D`](Aperanton/LevelOfSU2NearALineOnTheWholeIntervalAndAFactorForEveryLinkOfAChain4D.lean) |
 | 1985 | [`LevelOfSU2RisesWithTheTiltAndTheBoundOfAWordAtTheLevelOfFourCouplings4D`](Aperanton/LevelOfSU2RisesWithTheTiltAndTheBoundOfAWordAtTheLevelOfFourCouplings4D.lean) |
@@ -2459,6 +2482,8 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 2155 | [`LimitAtTheInfiniteDialOfTheSecondDifferenceOfTheFreeEnergiesOfThreeFamilies4D`](Aperanton/LimitAtTheInfiniteDialOfTheSecondDifferenceOfTheFreeEnergiesOfThreeFamilies4D.lean) |
 | 2350 | [`LimitOfThePairKernelOfTwoCubeFieldsAtLargeDistance4D`](Aperanton/LimitOfThePairKernelOfTwoCubeFieldsAtLargeDistance4D.lean) |
 | 2344 | [`LimitOfTheSecondDifferencesOfTheGreenFunctionOfZ4AtLargeDistance4D`](Aperanton/LimitOfTheSecondDifferencesOfTheGreenFunctionOfZ4AtLargeDistance4D.lean) |
+| 2462 | [`LimitOfTheTwoPointFunctionOfSU2AlongTheRungsFromItsStepsBeyondTheReachOfItsLaw4D`](Aperanton/LimitOfTheTwoPointFunctionOfSU2AlongTheRungsFromItsStepsBeyondTheReachOfItsLaw4D.lean) |
+| 2471 | [`LimitsOfTheReflectedPairingsOfTheSmearedCubeFieldsOfSU2FromItsTwoPointSteps4D`](Aperanton/LimitsOfTheReflectedPairingsOfTheSmearedCubeFieldsOfSU2FromItsTwoPointSteps4D.lean) |
 | 2014 | [`LineOrLevelAtEveryLinkOfAWordOfSU2AndAFactorForEveryFiniteSetOfLinks4D`](Aperanton/LineOrLevelAtEveryLinkOfAWordOfSU2AndAFactorForEveryFiniteSetOfLinks4D.lean) |
 | 21 | [`LinearAction`](Aperanton/LinearAction.lean) |
 | 1660 | [`LinearBoundForTheWilsonIntertwiningSymbolBetweenTwoFreeInverses4D`](Aperanton/LinearBoundForTheWilsonIntertwiningSymbolBetweenTwoFreeInverses4D.lean) |
@@ -2538,6 +2563,7 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 2317 | [`MeanOfTheExcessVarianceIsMinusTheVarianceOfTheConditionalMeans4D`](Aperanton/MeanOfTheExcessVarianceIsMinusTheVarianceOfTheConditionalMeans4D.lean) |
 | 2409 | [`MeanOverTheBallAndTheFirstBlockFieldGivenTheSecondBlockFieldAndTheBallMeans4D`](Aperanton/MeanOverTheBallAndTheFirstBlockFieldGivenTheSecondBlockFieldAndTheBallMeans4D.lean) |
 | 1997 | [`MeanOverTheFourLinksOfASquareOfTheSliceTheLinksOffItGiven4D`](Aperanton/MeanOverTheFourLinksOfASquareOfTheSliceTheLinksOffItGiven4D.lean) |
+| 2457 | [`MeanOverTheGaugeMembersOfAClosedChainOfCharactersOfSU2ContractedOneSiteAtATime4D`](Aperanton/MeanOverTheGaugeMembersOfAClosedChainOfCharactersOfSU2ContractedOneSiteAtATime4D.lean) |
 | 2082 | [`MeanOverTheGaugeMembersOfAProductOfCharactersOfEverySpinOfBondsOfSU2IsNotNegative4D`](Aperanton/MeanOverTheGaugeMembersOfAProductOfCharactersOfEverySpinOfBondsOfSU2IsNotNegative4D.lean) |
 | 1084 | [`MeanSquareInterdependenceFromTheMixedRatio4D`](Aperanton/MeanSquareInterdependenceFromTheMixedRatio4D.lean) |
 | 2456 | [`MeanSquareOfTheMeanOfAWalkOfSU2OverFreeLinksFromTheMeanOfASquareOfTheSlice4D`](Aperanton/MeanSquareOfTheMeanOfAWalkOfSU2OverFreeLinksFromTheMeanOfASquareOfTheSlice4D.lean) |
@@ -2857,6 +2883,7 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 1269 | [`OutsideStatementOfTheContinuumLimitOfSU2AndItsLatticeMeasure4D`](Aperanton/OutsideStatementOfTheContinuumLimitOfSU2AndItsLatticeMeasure4D.lean) |
 | 796 | [`PairLawChainFormAndOneStepSlope4D`](Aperanton/PairLawChainFormAndOneStepSlope4D.lean) |
 | 2122 | [`PairMeanOfThePathsOfACoarseLinkOverOneTwoAndThreeBackgroundsAndItsDifferences4D`](Aperanton/PairMeanOfThePathsOfACoarseLinkOverOneTwoAndThreeBackgroundsAndItsDifferences4D.lean) |
+| 2470 | [`PairingOfTheMeanOfTheWordOfThreeSidesOfASquareOfSU2WithEveryMemberAtTheSecondWindow4D`](Aperanton/PairingOfTheMeanOfTheWordOfThreeSidesOfASquareOfSU2WithEveryMemberAtTheSecondWindow4D.lean) |
 | 2436 | [`PairsWithNoCommonLinkOfAnExpansionOverTheSliceArePaidByTheConditionalMeans4D`](Aperanton/PairsWithNoCommonLinkOfAnExpansionOverTheSliceArePaidByTheConditionalMeans4D.lean) |
 | 1408 | [`ParamagneticAndQuarticSplitOfTheSlopeAndDivergenceOfInvariantGradients4D`](Aperanton/ParamagneticAndQuarticSplitOfTheSlopeAndDivergenceOfInvariantGradients4D.lean) |
 | 1337 | [`ParamagneticResolventFloorAndSpectralLogDetSplit4D`](Aperanton/ParamagneticResolventFloorAndSpectralLogDetSplit4D.lean) |
@@ -3156,6 +3183,7 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 392 | [`SectorPurityOptions`](Aperanton/SectorPurityOptions.lean) |
 | 1371 | [`SectorSplitOfABlockMatrixAndTheGainAtSecondOrder4D`](Aperanton/SectorSplitOfABlockMatrixAndTheGainAtSecondOrder4D.lean) |
 | 672 | [`SectorTimeExchangeAndNeutralSlabAntitone4D`](Aperanton/SectorTimeExchangeAndNeutralSlabAntitone4D.lean) |
+| 2458 | [`SectorsOfTheClosedWalksOfFourLinksInTheSpinExpansionOfTheLayerOfSU24D`](Aperanton/SectorsOfTheClosedWalksOfFourLinksInTheSpinExpansionOfTheLayerOfSU24D.lean) |
 | 2295 | [`SelfCalibratingTiltedBoxChessboardForConditionalExponentialMoments4D`](Aperanton/SelfCalibratingTiltedBoxChessboardForConditionalExponentialMoments4D.lean) |
 | 879 | [`SemiNormLayeredExteriorFadingAndRegionBlockShellLocality4D`](Aperanton/SemiNormLayeredExteriorFadingAndRegionBlockShellLocality4D.lean) |
 | 1835 | [`SeparatedPatchComparisonOnTheActualHalfAndFullWilsonBoxes4D`](Aperanton/SeparatedPatchComparisonOnTheActualHalfAndFullWilsonBoxes4D.lean) |
@@ -3222,6 +3250,7 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 206 | [`SingularModulus`](Aperanton/SingularModulus.lean) |
 | 410 | [`SiteReflectionSchwarz4D`](Aperanton/SiteReflectionSchwarz4D.lean) |
 | 1069 | [`SixteenMassesOfTheHessianFormAreAtMostTheirFarLayerSums4D`](Aperanton/SixteenMassesOfTheHessianFormAreAtMostTheirFarLayerSums4D.lean) |
+| 2469 | [`SixteenOffsetAverageContractsTheLinkNormModuloACoarseGradient4D`](Aperanton/SixteenOffsetAverageContractsTheLinkNormModuloACoarseGradient4D.lean) |
 | 1652 | [`SixteenSignedChildrenOfEachAntiperiodicWilsonFrequency4D`](Aperanton/SixteenSignedChildrenOfEachAntiperiodicWilsonFrequency4D.lean) |
 | 28 | [`Slab`](Aperanton/Slab.lean) |
 | 1438 | [`SlabOfCommutingProjectors`](Aperanton/SlabOfCommutingProjectors.lean) |
@@ -3294,6 +3323,7 @@ The column *root* is the line of the module in the root file of the library (`MO
 | - | [`SpinTelegraphWitness`](Aperanton/SpinTelegraphWitness.lean) |
 | 2329 | [`SpinThreeHalvesAtALinkOfSU2ByTheBondsThroughItFromItsTwoEnds4D`](Aperanton/SpinThreeHalvesAtALinkOfSU2ByTheBondsThroughItFromItsTwoEnds4D.lean) |
 | 2373 | [`SpinsAboveOneOfSU2FromTheDensitiesOfTheSpinsAtALinkOfTheTwoSeasAndTheFirstRung4D`](Aperanton/SpinsAboveOneOfSU2FromTheDensitiesOfTheSpinsAtALinkOfTheTwoSeasAndTheFirstRung4D.lean) |
+| 2466 | [`SplitFormThroughTheStapledAverageFromBelowByTheCoarseParallelForm4D`](Aperanton/SplitFormThroughTheStapledAverageFromBelowByTheCoarseParallelForm4D.lean) |
 | 1880 | [`SplitOfTheDeterminantOfTheBlockHessianIntoTracesASumOverSetsOfSitesAndARemainder4D`](Aperanton/SplitOfTheDeterminantOfTheBlockHessianIntoTracesASumOverSetsOfSitesAndARemainder4D.lean) |
 | 2442 | [`SplitOfTheExcessVarianceOfABoxAtAReferenceOutsideFieldWithItsCasimirTerm4D`](Aperanton/SplitOfTheExcessVarianceOfABoxAtAReferenceOutsideFieldWithItsCasimirTerm4D.lean) |
 | 1058 | [`SplitWeightConditionalAndDiscrepancyFromFibreMeanMatch4D`](Aperanton/SplitWeightConditionalAndDiscrepancyFromFibreMeanMatch4D.lean) |
@@ -3338,6 +3368,7 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 1463 | [`StepOfTheComparisonFromSliceTermsWithTheFirstOrderPartPaid4D`](Aperanton/StepOfTheComparisonFromSliceTermsWithTheFirstOrderPartPaid4D.lean) |
 | 1480 | [`StepOfTheComparisonFromTermsOfSlabsWithTheFirstOrderPartPaid4D`](Aperanton/StepOfTheComparisonFromTermsOfSlabsWithTheFirstOrderPartPaid4D.lean) |
 | 1475 | [`StepOfTheComparisonFromTermsOnTwoSlicesWithTheFirstOrderPartPaid4D`](Aperanton/StepOfTheComparisonFromTermsOnTwoSlicesWithTheFirstOrderPartPaid4D.lean) |
+| 2464 | [`StepsOfTheTwoPointFunctionBeyondTheReachOfItsLawFromViolationsOfScaling4D`](Aperanton/StepsOfTheTwoPointFunctionBeyondTheReachOfItsLawFromViolationsOfScaling4D.lean) |
 | 2395 | [`StepsThroughTheMarkedLinkWithABranchAndTheSumsOfTheStartsOnTheSliceOfSideFour4D`](Aperanton/StepsThroughTheMarkedLinkWithABranchAndTheSumsOfTheStartsOnTheSliceOfSideFour4D.lean) |
 | 1186 | [`StiffnessEntriesWithAThirdCoordinateAreOneNumberOnACubicTorus4D`](Aperanton/StiffnessEntriesWithAThirdCoordinateAreOneNumberOnACubicTorus4D.lean) |
 | 2236 | [`StiffnessInTheDialOfTheFibreIntegralOfTheStapledStepOfSU2AlongACurveOfFrames4D`](Aperanton/StiffnessInTheDialOfTheFibreIntegralOfTheStapledStepOfSU2AlongACurveOfFrames4D.lean) |
@@ -3520,6 +3551,7 @@ The column *root* is the line of the module in the root file of the library (`MO
 | 1566 | [`TiltedMeansUnderAVarianceBoundOfTheTiltingFunction`](Aperanton/TiltedMeansUnderAVarianceBoundOfTheTiltingFunction.lean) |
 | 1568 | [`TiltedVarianceOfTheTransverseCoordinateOnAClassOfSU24D`](Aperanton/TiltedVarianceOfTheTransverseCoordinateOnAClassOfSU24D.lean) |
 | 2364 | [`TimeFollowsFromSpace4D`](Aperanton/TimeFollowsFromSpace4D.lean) |
+| 2465 | [`TopLevelDifferenceOfALadderInFixedOrdersFromTheSmoothScreensOfTheLevelBelow4D`](Aperanton/TopLevelDifferenceOfALadderInFixedOrdersFromTheSmoothScreensOfTheLevelBelow4D.lean) |
 | 1968 | [`TopLevelTimesTraceBoundOfTheDeflatedGramSliceAtTheTimeTwo4D`](Aperanton/TopLevelTimesTraceBoundOfTheDeflatedGramSliceAtTheTimeTwo4D.lean) |
 | 1517 | [`TopOfTheGaussianTowerSettlesAtAGeometricRate4D`](Aperanton/TopOfTheGaussianTowerSettlesAtAGeometricRate4D.lean) |
 | 2294 | [`TopPairOfALadderPointInTrajectoryCoordinatesAndTheCorrectedCellField4D`](Aperanton/TopPairOfALadderPointInTrajectoryCoordinatesAndTheCorrectedCellField4D.lean) |

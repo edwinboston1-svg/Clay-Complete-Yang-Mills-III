@@ -1,0 +1,18 @@
+'Aperanton.LargestVarianceOfTheCopiesOfAFunctionOfATileInTheCovarianceFormOfTheSliceOfSU24D.sliceRawCov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LargestVarianceOfTheCopiesOfAFunctionOfATileInTheCovarianceFormOfTheSliceOfSU24D.integral_spatW_wilsonP_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LargestVarianceOfTheCopiesOfAFunctionOfATileInTheCovarianceFormOfTheSliceOfSU24D.sliceRawCov_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LargestVarianceOfTheCopiesOfAFunctionOfATileInTheCovarianceFormOfTheSliceOfSU24D.sliceRawCov_tile_combination_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LargestVarianceOfTheCopiesOfAFunctionOfATileInTheCovarianceFormOfTheSliceOfSU24D.covW_eq_sliceRawCov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LargestVarianceOfTheCopiesOfAFunctionOfATileInTheCovarianceFormOfTheSliceOfSU24D.covW_tile_combination_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

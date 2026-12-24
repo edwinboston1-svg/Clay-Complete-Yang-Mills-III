@@ -1,0 +1,49 @@
+'Aperanton.CarryOfTheTwoPointFunctionOfSU2FromItsStepsBeyondTheReachOfItsLaw4D.two_mul_infNormZ4_cellGap_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CarryOfTheTwoPointFunctionOfSU2FromItsStepsBeyondTheReachOfItsLaw4D.pow_mul_infNormZ4_cellGap_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CarryOfTheTwoPointFunctionOfSU2FromItsStepsBeyondTheReachOfItsLaw4D.two_pow_le_infNormZ4_cellGap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CarryOfTheTwoPointFunctionOfSU2FromItsStepsBeyondTheReachOfItsLaw4D.carry_of_comparison_and_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CarryOfTheTwoPointFunctionOfSU2FromItsStepsBeyondTheReachOfItsLaw4D.two_levels_within_reach' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CarryOfTheTwoPointFunctionOfSU2FromItsStepsBeyondTheReachOfItsLaw4D.eventually_coupling_between' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CarryOfTheTwoPointFunctionOfSU2FromItsStepsBeyondTheReachOfItsLaw4D.level_gap_small_of_reach' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CarryOfTheTwoPointFunctionOfSU2FromItsStepsBeyondTheReachOfItsLaw4D.sq_ratio_close' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CarryOfTheTwoPointFunctionOfSU2FromItsStepsBeyondTheReachOfItsLaw4D.coupling_sq_ratio_close_within_reach' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CarryOfTheTwoPointFunctionOfSU2FromItsStepsBeyondTheReachOfItsLaw4D.TwoPointStepsBeyondReach' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CarryOfTheTwoPointFunctionOfSU2FromItsStepsBeyondTheReachOfItsLaw4D.window_within_reach' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CarryOfTheTwoPointFunctionOfSU2FromItsStepsBeyondTheReachOfItsLaw4D.su2_carry_at_every_size_of_steps_beyond_reach' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CarryOfTheTwoPointFunctionOfSU2FromItsStepsBeyondTheReachOfItsLaw4D.su2_twoPointLawAndCarry_of_steps_beyond_reach' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CarryOfTheTwoPointFunctionOfSU2FromItsStepsBeyondTheReachOfItsLaw4D.exists_errors_tendsto_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CarryOfTheTwoPointFunctionOfSU2FromItsStepsBeyondTheReachOfItsLaw4D.su2_twoPointCarry_of_steps_beyond_reach' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CarryOfTheTwoPointFunctionOfSU2FromItsStepsBeyondTheReachOfItsLaw4D.su2_twoPointCarry_of_steps_beyond_reach_twoLoop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

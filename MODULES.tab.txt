@@ -2237,6 +2237,22 @@
 2454	cited, not imported by the main module	ChainsOfTheHierarchyByFactorsAndTheBridgeOfOneMoveFromItsShift4D	root 2454
 2455	cited, not imported by the main module	AnnulusMomentsInFixedOrdersFromThePinnedBlockAndTheLevelDifferencesOfALadder4D	root 2455
 2456	cited, not imported by the main module	MeanSquareOfTheMeanOfAWalkOfSU2OverFreeLinksFromTheMeanOfASquareOfTheSlice4D	root 2456
+2457	cited, not imported by the main module	MeanOverTheGaugeMembersOfAClosedChainOfCharactersOfSU2ContractedOneSiteAtATime4D	root 2457
+2458	cited, not imported by the main module	SectorsOfTheClosedWalksOfFourLinksInTheSpinExpansionOfTheLayerOfSU24D	root 2458
+2459	cited, not imported by the main module	FifteenDoublesOfABoxAndTheBarOneTenth4D	root 2459
+2460	cited, not imported by the main module	CarryOfTheTwoPointFunctionOfSU2FromItsStepsBeyondTheReachOfItsLaw4D	root 2460
+2461	cited, not imported by the main module	EndOfTheHierarchyFromALevelOfSquareMeanAtMostOneEighth4D	root 2461
+2462	cited, not imported by the main module	LimitOfTheTwoPointFunctionOfSU2AlongTheRungsFromItsStepsBeyondTheReachOfItsLaw4D	root 2462
+2463	cited, not imported by the main module	EndTheoremsOfSU2WithTheStepsOfItsTwoPointFunctionBeyondTheReachOfItsLaw4D	root 2463
+2464	cited, not imported by the main module	StepsOfTheTwoPointFunctionBeyondTheReachOfItsLawFromViolationsOfScaling4D	root 2464
+2465	cited, not imported by the main module	TopLevelDifferenceOfALadderInFixedOrdersFromTheSmoothScreensOfTheLevelBelow4D	root 2465
+2466	cited, not imported by the main module	SplitFormThroughTheStapledAverageFromBelowByTheCoarseParallelForm4D	root 2466
+2467	cited, not imported by the main module	LevelDifferenceOfALadderInFixedOrdersFromAScreenedComparisonOfConditionalMeans4D	root 2467
+2468	cited, not imported by the main module	AnnulusMomentsInFixedOrdersWithTheTopRungOfTheLadderFromItsSmoothScreens4D	root 2468
+2469	cited, not imported by the main module	SixteenOffsetAverageContractsTheLinkNormModuloACoarseGradient4D	root 2469
+2470	cited, not imported by the main module	PairingOfTheMeanOfTheWordOfThreeSidesOfASquareOfSU2WithEveryMemberAtTheSecondWindow4D	root 2470
+2471	cited, not imported by the main module	LimitsOfTheReflectedPairingsOfTheSmearedCubeFieldsOfSU2FromItsTwoPointSteps4D	root 2471
+2472	cited, not imported by the main module	EndTheoremOfSU2WithTheStepsOfItsTwoPointFunctionAndTwoLimitsOfItsStressField4D	root 2472
 -	cited, not imported by the main module	AffineNodeDeterminant	
 -	cited, not imported by the main module	AffineNodeEdgeForm	
 -	imported by the main module	BlockedWitnessTransport	

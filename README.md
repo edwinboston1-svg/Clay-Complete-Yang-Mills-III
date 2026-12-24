@@ -1,10 +1,10 @@
 # ClayMasterAssembly4D: the verification folder
 
 Main file: `Aperanton/ClayMasterAssembly4D.lean` (Lean 4.35.0, Mathlib at the revision pinned in
-`lake-manifest.json`). Library commit: `0b770e7794b5d31f678c13a3fd166b752d4d1462`, 2026-12-24.
+`lake-manifest.json`). Library commit: `347f5260eb35ff58bc5585475c3757191e2b1e97`, 2026-12-24.
 The main file is the library's file as of commit `8fe940b75e1997b5697f10452d5dea5f543e1365`.
 
-The [index](INDEX.md) links all 2,363 Lean modules. Its first table lists the 1363 files
+The [index](INDEX.md) links all 2,379 Lean modules. Its first table lists the 1379 files
 beyond the first 1,000 shown on GitHub.
 
 The [sparse Wilson comparison](Aperanton/SparseWilson4D.lean) accompanies Sections 6.2
@@ -18,15 +18,15 @@ below).
 
 ## 1. What is in the folder
 
-* `Aperanton/`: 2,363 library modules. 914 are the main module and every library module it
-  imports, down to Mathlib. 1449 more are the modules cited beside the main file that it does not
+* `Aperanton/`: 2,379 library modules. 914 are the main module and every library module it
+  imports, down to Mathlib. 1465 more are the modules cited beside the main file that it does not
   import, with their imports; among them are the roots entered after the main file (section 4)
   and every module of the library that the preprint names.
   `MODULES.tab.txt` lists every module with its root line in the library and its place.
 * `Aperanton.lean`: the root file. It imports the main module, then the cited modules.
 * `lakefile.toml`, `lean-toolchain`, `lake-manifest.json`: the package files of the library.
 * `Probes/`: for each module that has one, the axiom probe `Axioms_<Module>.lean` and its
-  record `Axioms_<Module>.out` (3,080 files).
+  record `Axioms_<Module>.out` (3,120 files).
 * `records/`: the records of the five entries of the main module (the root builds, the probe
   runs, the compiles of the text alone before the entries).
 * `timeline/`: the dated records of the two folders of the library at the commit above. For each
@@ -48,7 +48,7 @@ files of the library at the commit above. The module list follows both `import` 
 1. Install `elan` (the Lean toolchain manager). The file `lean-toolchain` selects Lean 4.35.0.
 2. In this folder: `lake exe cache get` (the compiled files of Mathlib at the pinned revision).
 3. `lake build Aperanton.ClayMasterAssembly4D` compiles the main module and the 913 library
-   modules it imports. `lake build` compiles all 2,363.
+   modules it imports. `lake build` compiles all 2,379.
 4. The axioms: `lake env lean Probes/ClayMasterAssembly4D/Axioms_ClayMasterAssembly4D.lean`.
    Compare the output with `Probes/ClayMasterAssembly4D/Axioms_ClayMasterAssembly4D.out`:
    58 statements; 57 depend on `propext`, `Classical.choice`, `Quot.sound` and one
@@ -89,31 +89,30 @@ includes the exit code on the last line.
 A build of this folder from an empty `.lake` directory was not run before the folder was
 written. The files are the library's, and every import of a file of the folder is a file of the
 folder or of a pinned dependency (Mathlib, Batteries). The library's own records are the build of
-record. At the commit above the record of the last entry (`timeline/build_set1224tf.verdict.txt`)
-reads: the module of root 2456 built with no error line, and the root file of the commit, 2,456
+record. At the commit above the record of the last entry (`timeline/build_set1224kx.verdict.txt`)
+reads: the module of root 2472 built with no error line, and the root file of the commit, 2,472
 lines, elaborated as a file of imports with no error line.
 
 ## 4. The roots entered after the main file
 
-The library's root file has 2,456 lines at the commit above; the main file is root 1264. The 1192
-modules of the roots 1265 to 2456 are in this folder with their imports. 991 of them have their
-probe in `Probes/`; 201 have none at the commit above. Each probe record
+The library's root file has 2,472 lines at the commit above; the main file is root 1264. The 1208
+modules of the roots 1265 to 2472 are in this folder with their imports. 1011 of them have their
+probe in `Probes/`; 197 have none at the commit above. Each probe record
 `Probes/<Module>/Axioms_<Module>.out` lists the axioms of every statement of its module; for the
-roots 1338 to 2456, 918 modules have a probe record (22,453 statements), and every statement of
+roots 1338 to 2472, 938 modules have a probe record (22,813 statements), and every statement of
 these records depends on `propext`, `Classical.choice` and `Quot.sound` only.
 
-The 201 modules with no probe record are those of the roots 2131 to 2180, 2182 to 2186, 2190 to
+The 197 modules with no probe record are those of the roots 2131 to 2180, 2182 to 2186, 2190 to
 2191, 2193 to 2208, 2210 to 2211, 2213 to 2218, 2220 to 2221, 2223 to 2226, 2228, 2230 to 2231,
 2233 to 2236, 2238 to 2240, 2242, 2244 to 2245, 2247, 2249 to 2251, 2253 to 2264, 2266 to 2271,
-2273 to 2277, 2279 to 2281, 2283 to 2284, 2286 to 2287, 2289 to 2290, 2294, 2296 to 2297, 2300 to
-2301, 2303, 2306, 2310, 2312, 2315, 2320 to 2321, 2326, 2331, 2337, 2345, 2349, 2357 to 2358,
-2360, 2363, 2367 to 2368, 2371 to 2372, 2374 to 2375, 2377, 2380 to 2381, 2386 to 2387, 2389,
-2392, 2401 to 2403, 2406 to 2407, 2409 to 2415, 2417, 2419, 2423 to 2424, 2429, 2431, 2434, 2437
-to 2438, 2440 to 2441, 2445 to 2450, 2455 to 2456. Each of them entered the library after
-`lake build` of the module ended with no error line and the root file, with the line of the
-module, elaborated as a file of imports with no error line: its record of entry in the library, a
-file `build_set<tag>.verdict.txt`, names the module and reads so. The run of `#print axioms` on
-the statements of these modules is owed.
+2273 to 2277, 2279 to 2281, 2283 to 2284, 2286, 2289 to 2290, 2294, 2296, 2300 to 2301, 2306,
+2310, 2315, 2320 to 2321, 2326, 2331, 2337, 2345, 2349, 2357 to 2358, 2360, 2363, 2367 to 2368,
+2371 to 2372, 2374 to 2375, 2377, 2380 to 2381, 2386 to 2387, 2389, 2392, 2401 to 2403, 2406 to
+2407, 2409 to 2415, 2417, 2419, 2423 to 2424, 2429, 2431, 2434, 2437 to 2438, 2445, 2449 to 2450,
+2455, 2465 to 2470. Each of them entered the library after `lake build` of the module ended with
+no error line and the root file, with the line of the module, elaborated as a file of imports with
+no error line: its record of entry in the library, a file `build_set<tag>.verdict.txt`, names the
+module and reads so. The run of `#print axioms` on the statements of these modules is owed.
 
 The roots entered on 2026-12-15:
 
@@ -771,12 +770,12 @@ interval of root 1973.
   a block at a distance between `4` and `M − 1` from `z₀`, a set that carries no hypothesis
   (`concentricBall_second_variation_of_farPlaquettes_le`).
 
-The roots entered after those, on 2026-12-22 and on 2026-12-23 and on 2026-12-24 (2020 to 2456),
-from 2026-12-22 06:05:49 to 2026-12-24 04:48:12 at the offset −05:00 from UTC. Each module's
+The roots entered after those, on 2026-12-22 and on 2026-12-23 and on 2026-12-24 (2020 to 2472),
+from 2026-12-22 06:05:49 to 2026-12-24 06:44:50 at the offset −05:00 from UTC. Each module's
 header states its statements with every hypothesis they take, and the table below lists the
 modules. For each root, `timeline/ROOTS.tsv` gives the commit of the library that entered it and
 the time of that commit; the second list below gives that time and the subject of the module for
-each of these 437 roots. The first bullets cite statements of these roots on the first rung of
+each of these 453 roots. The first bullets cite statements of these roots on the first rung of
 SU(2), in the notation of the bullets on the roots 1978 to 2019: the slice is
 `fun _ : Fin 3 ↦ 2 * 2`, the weight of the slice is `spatW SU2Group (wilsonP χ β) V`, `q` is its
 integral over the slice, and the window is `32956/100000 ≤ β ≤ 32957/100000`. The bullets after
@@ -984,6 +983,32 @@ end theorem of root 1594.
   concludes that the three structures `GroundedYangMills4D`, `ClayCompleteYangMills4D` and
   `ClayCompleteFaithfulYangMills4D` are inhabited for SU(2); the six members of the bundle, the
   cold schedule and the tower statement are hypotheses of it.
+* 2460, 2462, 2463, 2464, 2471 and 2472, the two-point clause of SU(2) and four of the six limits
+  from one step of the two-point function. `TwoPointStepsBeyondReach` (root 2460) asks the step of
+  the two-point function `torusPair` of the cube field over one rung, with errors whose sums from
+  a level tend to zero, at the rungs where the pair is not within the reach of the law of the pair
+  (`PairInReach`) and at no other rung; within the reach the comparison of two levels a free
+  number of rungs apart is proved (`two_levels_within_reach`).
+  `su2_twoPointCarry_of_steps_beyond_reach_twoLoop` (root 2460) concludes the carry
+  `TwoPointCarry` of root 2391 from it. `su2_twoPoint_tendsto_of_steps_beyond_reach` and
+  `su2_twoPoint_limit_law_of_steps_beyond_reach` (root 2462): under the steps the two-point
+  function has a limit over all the rungs at every pair of the windows, with no subsequence taken,
+  and the limit obeys the law of the pair.
+  `su2_twoPointCarry_of_scaling_violation_steps_beyond_reach_twoLoop` (root 2464) concludes the
+  carry from one inequality with two constants at the rungs beyond the reach.
+  `su2_rungPairing_tendsto_of_steps_beyond_reach` (root 2471): under the steps, the reflected
+  pairing `rungPairing` of the smeared cube fields of two symbols of small support at positive
+  times has a limit along the rungs (`rungPairing_eq_integral`,
+  `tendsto_integral_mul_of_bounded_on_support`), so `StressThreePointLimits` of root 2452 follows
+  from the steps and `StressTwoLimitsAtSmallSupports`, the two limits of the stress field with one
+  inequality (`su2_stressThreePointLimits_of_steps_and_small_supports_twoLoop`). The end theorems
+  `su2_complete_of_cold_schedule_steps_and_four_point_carry`,
+  `su2_complete_of_cold_schedule_split_steps_and_stress_limits` (root 2463) and
+  `su2_complete_of_cold_schedule_split_steps_and_two_stress_limits` (root 2472) take one cold
+  schedule of the carrier of SU(2), a bundle of the second input with the steps as its member on
+  the two-point function, and the tower statement. The steps, the other members of the bundles,
+  the cold schedule and the tower statement are hypotheses: no statement of the folder concludes
+  them.
 * The first rung at this commit. `su2_first_rung_from_tenth` (root 2404) takes no hypothesis. It
   states: the coupling `carrierTwoLoopStep F (1 / 10)` of the two-loop step from `1/10`, for the
   carrier `F` of SU(2), is a cold coupling (`ColdCoupling`), and there is a positive `M₁` such
@@ -992,7 +1017,7 @@ end theorem of root 1594.
   `M` plus `1/700`. Its probe was run on 2026-12-23 and names the three standard axioms alone
   (propext, Classical.choice, Quot.sound); its forged claim is owed.
 
-The day and the time of entry (offset −05:00) and the subject of each root from 2020 to 2456:
+The day and the time of entry (offset −05:00) and the subject of each root from 2020 to 2472:
 
 * 2020, 2026-12-22 06:05:49: the second moment of a walk of SU(2) that may repeat the links off
   its free set.
@@ -1873,6 +1898,39 @@ The day and the time of entry (offset −05:00) and the subject of each root fro
 * 2456, 2026-12-24 04:48:12: the levels of free links under the integral, the exact identity of
   one link, and the mean square of the mean of a walk of SU(2) from the mean of a square of the
   slice.
+* 2457, 2026-12-24 05:29:13: the mean over the gauge members of a closed chain of characters of
+  SU(2), contracted one site at a time.
+* 2458, 2026-12-24 05:32:40: the sectors of the closed walks of four links in the spin expansion
+  of the layer of SU(2).
+* 2459, 2026-12-24 05:45:41: the fifteen doubles of a box, and the doubling law with the bar one
+  tenth.
+* 2460, 2026-12-24 05:47:48: the carry of the two-point function of SU(2) from its steps over one
+  rung at the rungs beyond the reach of its law.
+* 2461, 2026-12-24 05:51:43: the end of the hierarchy from a level of square mean at most one
+  eighth.
+* 2462, 2026-12-24 05:56:26: the limit of the two-point function of SU(2) along the rungs, from
+  its steps over one rung beyond the reach of its law.
+* 2463, 2026-12-24 05:59:54: the end theorems of SU(2) with the steps of its two-point function
+  beyond the reach of its law in the place of the carry.
+* 2464, 2026-12-24 06:03:29: the carry of the two-point function of SU(2) from one inequality at
+  the rungs beyond the reach of its law.
+* 2465, 2026-12-24 06:15:39: the top level difference of a ladder, in fixed orders, from the
+  smooth screens of the level below the finest.
+* 2466, 2026-12-24 06:26:28: the split form through the stapled average from below by the coarse
+  parallel form.
+* 2467, 2026-12-24 06:28:15: the level difference of a ladder at every level, in fixed orders,
+  from a screened comparison of two conditional means.
+* 2468, 2026-12-24 06:32:20: the moments of the annulus mean of the plaquette cell field, in fixed
+  orders, with the top rung of the ladder from its smooth screens.
+* 2469, 2026-12-24 06:35:36: the average over all sixteen offsets contracts the link norm modulo a
+  coarse gradient, and the hypothesis hK2 of the ladder step for it with the contraction one
+  quarter.
+* 2470, 2026-12-24 06:38:15: the mean over three sides of a square of SU(2) of its character with
+  any member at the fourth side is at most 0.76 on the window of the second rung.
+* 2471, 2026-12-24 06:41:34: the limits of the reflected pairings of the smeared cube fields of
+  SU(2) from the steps of its two-point function beyond the reach of its law.
+* 2472, 2026-12-24 06:44:50: the end theorem of SU(2) with the steps of its two-point function and
+  two limits of its stress field.
 
 | root | module |
 |---|---|
@@ -3068,3 +3126,19 @@ The day and the time of entry (offset −05:00) and the subject of each root fro
 | 2454 | `ChainsOfTheHierarchyByFactorsAndTheBridgeOfOneMoveFromItsShift4D` |
 | 2455 | `AnnulusMomentsInFixedOrdersFromThePinnedBlockAndTheLevelDifferencesOfALadder4D` |
 | 2456 | `MeanSquareOfTheMeanOfAWalkOfSU2OverFreeLinksFromTheMeanOfASquareOfTheSlice4D` |
+| 2457 | `MeanOverTheGaugeMembersOfAClosedChainOfCharactersOfSU2ContractedOneSiteAtATime4D` |
+| 2458 | `SectorsOfTheClosedWalksOfFourLinksInTheSpinExpansionOfTheLayerOfSU24D` |
+| 2459 | `FifteenDoublesOfABoxAndTheBarOneTenth4D` |
+| 2460 | `CarryOfTheTwoPointFunctionOfSU2FromItsStepsBeyondTheReachOfItsLaw4D` |
+| 2461 | `EndOfTheHierarchyFromALevelOfSquareMeanAtMostOneEighth4D` |
+| 2462 | `LimitOfTheTwoPointFunctionOfSU2AlongTheRungsFromItsStepsBeyondTheReachOfItsLaw4D` |
+| 2463 | `EndTheoremsOfSU2WithTheStepsOfItsTwoPointFunctionBeyondTheReachOfItsLaw4D` |
+| 2464 | `StepsOfTheTwoPointFunctionBeyondTheReachOfItsLawFromViolationsOfScaling4D` |
+| 2465 | `TopLevelDifferenceOfALadderInFixedOrdersFromTheSmoothScreensOfTheLevelBelow4D` |
+| 2466 | `SplitFormThroughTheStapledAverageFromBelowByTheCoarseParallelForm4D` |
+| 2467 | `LevelDifferenceOfALadderInFixedOrdersFromAScreenedComparisonOfConditionalMeans4D` |
+| 2468 | `AnnulusMomentsInFixedOrdersWithTheTopRungOfTheLadderFromItsSmoothScreens4D` |
+| 2469 | `SixteenOffsetAverageContractsTheLinkNormModuloACoarseGradient4D` |
+| 2470 | `PairingOfTheMeanOfTheWordOfThreeSidesOfASquareOfSU2WithEveryMemberAtTheSecondWindow4D` |
+| 2471 | `LimitsOfTheReflectedPairingsOfTheSmearedCubeFieldsOfSU2FromItsTwoPointSteps4D` |
+| 2472 | `EndTheoremOfSU2WithTheStepsOfItsTwoPointFunctionAndTwoLimitsOfItsStressField4D` |

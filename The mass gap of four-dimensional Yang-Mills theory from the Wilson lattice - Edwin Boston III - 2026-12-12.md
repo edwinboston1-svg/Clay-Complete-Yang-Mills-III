@@ -475,7 +475,7 @@ Two copies of the box of half the length stand against the one box of the full l
 (`continuous_swapDefect4D`), and by 1.13 it does not see how the wave is normalised.
 
 A box of side `N` is **cold** at the setting `β` when `A(β; N) ≤ 1/80`. The number `1/80` is the
-**bar**.
+**bar**. One box at `1/10` is enough: at `64` times its side it is at the bar (10.4).
 
 ### 2.3 Reflection positivity makes levels
 
@@ -590,7 +590,9 @@ compact group, every continuous unitary representation, every `β` and every `N`
                                                         (`interfaceICrit_swapDefect4D_char`).
 
 Since `68 · (1/80)² = 17/1600 < 1/80` (`first_doubling_margin`), a cold box that is doubled in
-every knob, at the same setting of the dial, is colder.
+every knob, at the same setting of the dial, is colder. Section 10.3 proves this law from the
+bar `1/10`, with the factor `10`, by boxes that are crossed through several walls and are not
+used here. Works with a step like that of 2.5 are named in 10.8.
 
 ### 2.7 One cold box gives a gap at every larger size
 
@@ -606,7 +608,8 @@ box, with `q^(2^k N) ≤ r_t`, obeys
 
 because `log(80/68) ≥ 13/80` (`rate_const_real`). The levels beneath the top one lie at least
 `(13/80)/N` below it, counted per click, however large the box has grown. The bound is set by
-the side of the one cold box.
+the side of the one cold box. From a box with `A₀ ≤ 1/10` these levels lie at least
+`log( 1 / (10 · A₀) ) / N` below the top one (10.4).
 
 ### 2.8 The box sets its own dial
 
@@ -2351,7 +2354,8 @@ Then `b ≤ lastColdOf G L N` for every side `N` from some side on; and for ever
 rung on.
 
 Say that **cold boxes exist beyond every bound** when for every `B` there are a setting `β ≥ B`
-and a side `N ≥ 1` with `A(β; N) ≤ 1/80` (`UnboundedCold`).
+and a side `N ≥ 1` with `A(β; N) ≤ 1/80` (`UnboundedCold`). It is the same to ask for
+`A(β; N) ≤ 1/10` (10.4).
 
 **Proven** (`unboundedCold_iff_tendsto_lastColdOf`,
 `unboundedCold_iff_tendsto_lastColdScheduleOf`). Cold boxes exist beyond every bound if and only
@@ -2634,8 +2638,8 @@ setting with no cold box. Then there is a setting `β_c ≤ β₁`, with `β_c >
 `1638400 · d · N⁴ · (β_c − b) > 1`.
 
 The settings with no cold box form a closed set, by 4.1 (c), and none of them lies at or below
-`1/(430·d)`, by 4.1 (a); `β_c` is the least of them. The wider stretch of 4.1 (c) sharpens
-(iii):
+`1/(430·d)`, by 4.1 (a); `β_c` is the least of them. There every box keeps more than `1/10`, not
+only more than `1/80` (10.4). The wider stretch of 4.1 (c) sharpens (iii):
 
 **Proven** (`one_lt_of_cold_below_not_cold`). Let `C` be a carrier of dimension `d`. Let
 `0 ≤ b ≤ x`, let the box of side `N ≥ 1` be cold at `b`, and let `x` have no cold box. Then
@@ -13601,7 +13605,8 @@ so with `h = a/2` and `√B₀ ≥ 12800 · C_bd · C₂ / a` the losses of all 
 most `3/1600`. Every box of the chain reads at most `17/1600 + 3/1600 = 1/80`, and
 `2 C₂ / y^(3/2) < κ` holds at every setting of the chain, because `y ≥ B₀ > 2 C₂ / κ` and
 `y ≥ 1`. The readings of such a chain need not fall: a step that keeps the reading up to losses
-of finite sum keeps the box cold.
+of finite sum keeps the box cold. Held against the box of the same side at the old setting, each
+step may lose `1/38`, and the losses need no finite sum (10.4).
 
 The loss of such a step can be read from the totals of the two boxes of the comparison. Write
 `Z(β; half N)` for the total of the box with `N` stops on knob 0 and `2N` on the other three,
@@ -17993,6 +17998,184 @@ window of a rung stay within the reach for a number of rungs that grows without 
 rung, when the windows grow slowly. The hypothesis of the carry asks the comparison at the
 rungs beyond that reach.
 
+**Proven** (`su2_twoPointCarry_of_steps_beyond_reach`,
+`su2_twoPointCarry_of_steps_beyond_reach_twoLoop`,
+`su2_twoPointLawAndCarry_of_steps_beyond_reach`,
+`su2_carry_at_every_size_of_steps_beyond_reach`, `TwoPointStepsBeyondReach`,
+`carry_of_comparison_and_steps`, `two_levels_within_reach`). *The carry of SU(2) from its steps
+over one rung at the rungs beyond the reach of the law.* The step over one rung gives the carry
+when it is asked at every rung. For SU(2) it is asked only where the law of the lattice scale
+is silent. `TwoPointStepsBeyondReach` says: there are windows `t_j`, monotone and unbounded,
+with `(8 t_j)³⁰⁰ ≤ b_j` from a rung on, errors `e_{j,m} ≥ 0` and bounds `σ_j → 0`, such that
+from a rung `j` on every partial sum of the errors over `m ≥ j` is at most `σ_j`, and at every
+rung `m ≥ j` and every pair of the window of the rung `j` that is NOT within the reach at the
+rung `m + 1` (`PairInReach`),
+
+    | S_{m+1} − S_m |  ≤  e_{j,m} · | S_m |.
+
+For SU(2) in the fundamental representation, along settings with the relation of one loop,
+these steps give the carry `TwoPointCarry` (`su2_twoPointCarry_of_steps_beyond_reach`), and the
+law and the carry with the constant `1 / (16 π⁴)`
+(`su2_twoPointLawAndCarry_of_steps_beyond_reach`). Along every faithful schedule of two loops
+with the first setting `β₀ ≥ 2 c₁` and corrections `δ_m ≥ −c₁` that tend to zero, for a datum
+of SU(2) with the constant `c_R = 4`, they give the carry
+(`su2_twoPointCarry_of_steps_beyond_reach_twoLoop`). The step is a hypothesis.
+
+The proof compares a rung `j` with EVERY later rung `m`, at every pair of the window of `j`:
+for every `ε > 0`, from a rung `j` on, `|S_m − S_j| ≤ ε |S_j|`
+(`su2_carry_at_every_size_of_steps_beyond_reach`). Where the pair is within the reach at the
+rung `m` the two readings are compared through the law, for a free number of rungs
+(`two_levels_within_reach`): the law reads `D⁴ c² b² S` against one constant at both rungs, and
+the squares of the two settings have a ratio near one. They do because a pair with cells at
+least two apart has cells at least `2^d` apart `d` rungs on (`two_mul_infNormZ4_cellGap_le`,
+`pow_mul_infNormZ4_cellGap_le`, `two_pow_le_infNormZ4_cellGap`), so within the reach `d log 2`
+is a small part of the logarithm of the inverse spacing (`level_gap_small_of_reach`), and two
+settings within a small fraction of `c₁` times two such logarithms have squares with a ratio
+near one (`eventually_coupling_between`, `sq_ratio_close`,
+`coupling_sq_ratio_close_within_reach`). The pairs of the window of a rung are within the reach
+at that rung (`window_within_reach`). At the other rungs the step is used: a comparison within
+`η` where a predicate holds and steps with errors of sum at most `σ` where it fails give the
+comparison within `(1 + η) e^σ − 1` at every rung (`carry_of_comparison_and_steps`). Errors at
+every size from a rung on give errors that tend to zero (`exists_errors_tendsto_zero`), the
+form of the carry. With cells thirteen apart, one rung within the reach asks a setting above
+`26³⁰⁰`: the rungs within the reach are few, and the step is asked at all the others.
+
+**Proven** (`su2_twoPoint_tendsto_of_steps_beyond_reach`,
+`su2_twoPoint_limit_law_of_steps_beyond_reach`,
+`su2_exists_twoPoint_limit_of_steps_beyond_reach`, `tendsto_of_summable_relative_steps`,
+`eventually_exists_beyond_reach`). *The limit of the reading of a pair along the rungs.* The
+carry compares the reading of a pair at a rung with its readings at all later rungs; it does
+not say that those readings converge. The step over one rung with errors of bounded sum says
+more. For SU(2) in the fundamental representation, along settings with the relation of one
+loop, under `TwoPointStepsBeyondReach`: for every `ε > 0`, from a rung `j` on, at every pair of
+the window of the rung `j`, the readings `S_m` have a limit `G` as `m → ∞`, over all the rungs,
+with
+
+    | G − S_j |  ≤  ε · | S_j |
+
+(`su2_twoPoint_tendsto_of_steps_beyond_reach`), and the limit obeys the law of the pair at the
+rung `j`: with `Q` the squared norm of the gap of the cells there,
+
+    | Q⁴ · b_j² · (c_R a_j⁴)² · G  −  1 / (16 π⁴) |  ≤  ε
+
+(`su2_twoPoint_limit_law_of_steps_beyond_reach`; from the bundle, with its windows,
+`su2_exists_twoPoint_limit_of_steps_beyond_reach`). No subsequence of the rungs is taken. The
+step is a hypothesis.
+
+The proof. A sequence whose step from an index on is at most `e_m` times its size, with
+`e_m ≥ 0` of partial sums at most `σ`, stays within `e^σ` times its size at the index
+(`gronwall_steps`), so its steps are summable and it has a limit
+(`tendsto_of_summable_relative_steps`). A pair whose cells are at least two apart at the rung
+`j` is within the reach `d` rungs on only if `d log 2 ≤ log (1 / a_j)`
+(`eventually_levels_within_reach_few`), so from some rung on it is beyond the reach at every
+rung (`eventually_exists_beyond_reach`), and there the step of the hypothesis is at hand. A
+bound of all later readings against the reading at `j` passes to the limit
+(`abs_limit_sub_le`), and the law at the rung `j` passes to a number within `ε₂ |S_j|` of `S_j`
+with the error `ε₂ (L + ε₁) + ε₁` (`scaled_limit_near`).
+
+**Proven** (`su2_complete_of_cold_schedule_steps_and_four_point_carry`,
+`su2_complete_of_cold_schedule_split_steps_and_stress_limits`,
+`CoverTwoPointStepsAndFourPointCarryLayer2AHyp`,
+`CoverSplitVarianceStepsAndStressLimitsLayer2AHyp`,
+`su2_coverTwoAndFourPointCarryLayer2AHyp_of_steps_twoLoop`,
+`su2_coverSplitVarianceCarryAndStressLimitsLayer2AHyp_of_steps_twoLoop`). *The end theorems of
+SU(2) with the steps of the reading of a pair in the place of the carry.* In the two bundles of
+the second premise of SU(2) the member on the two-point function was the carry. It is replaced
+by the steps over one rung at the rungs beyond the reach of the law,
+`TwoPointStepsBeyondReach`: `CoverTwoPointStepsAndFourPointCarryLayer2AHyp` is the bundle with
+the two carries with that one member replaced, and
+`CoverSplitVarianceStepsAndStressLimitsLayer2AHyp` is the bundle with the split of the
+variance and the six limits with that one member replaced. For a datum of SU(2) with the
+constant `c_R = 4`, along every faithful schedule of two loops with the first setting
+`β₀ ≥ 2 c₁` and corrections `δ_m ≥ −c₁` that tend to zero, each bundle with the steps gives
+the bundle with the carry (`su2_coverTwoAndFourPointCarryLayer2AHyp_of_steps_twoLoop`,
+`su2_coverSplitVarianceCarryAndStressLimitsLayer2AHyp_of_steps_twoLoop`). From one cold
+schedule of the defining datum of SU(2), a bundle with the steps at that schedule and the tower
+statement, on the tori of any `K` with `m ≤ K_m`, the complete theory of SU(2) follows in its
+three forms (`su2_complete_of_cold_schedule_steps_and_four_point_carry`,
+`su2_complete_of_cold_schedule_split_steps_and_stress_limits`). The cold schedule, the tower
+statement and the members of the bundles are the hypotheses of the end theorems in this form;
+of the two-point function they ask the step beyond the reach and nothing else.
+
+**Proven** (`su2_twoPointCarry_of_scaling_violation_steps_beyond_reach_twoLoop`,
+`twoPointStepsBeyondReach_of_scaling_violation`). *The carry of SU(2) from one inequality at the
+rungs beyond the reach.* The steps beyond the reach follow from one inequality with two
+constants. Let the settings have a linear floor `b₀ + γ m ≤ b_m` with `b₀ > 0` and `γ > 0`, and
+let the windows `t_j` be monotone and unbounded with `(8 t_j)³⁰⁰ ≤ b_j` from a rung on. If from
+a rung `j` on, at every rung `m ≥ j` and every pair of the window of the rung `j` that is not
+within the reach at the rung `m + 1`,
+
+    | S_{m+1} − S_m |  ≤  ( C / ( b_m √b_m )  +  B · (1/2)^(m − j) / t_j² ) · | S_m |
+
+with constants `C ≥ 0` and `B ≥ 0`, then `TwoPointStepsBeyondReach` holds, for every compact
+group (`twoPointStepsBeyondReach_of_scaling_violation`). For a datum of SU(2) with the constant
+`c_R = 4`, along every faithful schedule of two loops with the first setting `β₀ ≥ 2 c₁` and
+corrections `δ_m ≥ −c₁` that tend to zero, this inequality gives the carry `TwoPointCarry`
+(`su2_twoPointCarry_of_scaling_violation_steps_beyond_reach_twoLoop`). So the end theorems of
+SU(2) ask of the two-point function one inequality: the reading of a pair moves over one rung by
+at most a violation of scaling of the power three halves of the setting and an error of the
+lattice of the inverse square of the distance of the cells, at the rungs where the law of the
+lattice scale no longer reaches the pair. The inequality is a hypothesis. Along the schedule of
+SU(2) the sums of the first error from the rung `j` are at most `4.32 C` at `j = 100` and
+`0.433 C` at `j = 10000`: the statement is asymptotic.
+
+**Proven** (`su2_rungPairing_tendsto_of_steps_beyond_reach`, `rungPairing_eq_integral`,
+`tendsto_integral_mul_of_bounded_on_support`, `window_of_reflected_pair`,
+`su2_stressThreePointLimits_of_steps_beyond_reach`,
+`su2_stressThreePointLimits_of_steps_and_small_supports`,
+`su2_stressThreePointLimits_of_steps_and_small_supports_twoLoop`,
+`StressTwoLimitsAtSmallSupports`). *The limits of the reflected pairings, from the step.* The
+bundle with the six limits asks, beside the reading of a pair, that four reflected pairings of
+two smeared block fields have limits along the rungs. They have. For SU(2) in the fundamental
+representation, along settings with the relation of one loop, under `TwoPointStepsBeyondReach`:
+there is `τ > 0` such that for every two test functions `x`, `y` supported in a ball of a radius
+`R ≤ 2 t₀` at times at least `t₀`, with `0 < t₀ < τ`, the reflected pairing of their smeared
+block fields has a limit along the rungs, over all the rungs
+(`su2_rungPairing_tendsto_of_steps_beyond_reach`). So the six limits follow from the steps, two
+limits of the stress field and one inequality: `StressTwoLimitsAtSmallSupports` asks, for every
+`τ > 0`, three test functions supported in a ball of a radius `R ≤ 2 t₀`, `R < ℓ`, at times at
+least `t₀ < τ`, the first two at a positive distance, for which the reflected pairing of the
+smeared stress field of the third tends to `e > 0`, the third cumulant with that stress field
+tends to `k`, and `e (a b + c c′) < k²` at all limits `a`, `b`, `c`, `c′` of the four pairings;
+with the steps it gives `StressThreePointLimits`
+(`su2_stressThreePointLimits_of_steps_beyond_reach`,
+`su2_stressThreePointLimits_of_steps_and_small_supports`, and along a faithful schedule of two
+loops `su2_stressThreePointLimits_of_steps_and_small_supports_twoLoop`). The steps and the two
+limits with the inequality are hypotheses.
+
+The proof. At every rung the reflected pairing is an integral: the test function of the pair,
+the first test function reflected in time at the first point times the second at the second
+point (`reflPairTest`, `reflPairFam`, `reflPairFam_zero`, `reflPairFam_one`, `reflPairFam_bdd`,
+`reflPairFam_real`, `reflPairTest_apply`, `reflPairTest_ne_zero`), against the reading of a
+pair at that rung (`rungPairing_eq_integral`, with `rungSmeared_refl`: the smeared field of the
+reflected test function is the smeared field at the reflected field). On the support of that
+test function the first point is at a time at most `−t₀` and the second at a time at least
+`t₀`, with coordinates at most `R` in size, so at a spacing `a` with `(T + 1) a ≤ 2 t₀` and
+`2 R + 2 a ≤ 8 T a` the cells of the two points are between `T` and `8 T − 1` apart
+(`window_of_reflected_pair`): the whole support lies in the window of one rung `j`, chosen with
+`4 t₀` between `2 t_j + 2` and `4 t_j + 4` spacings. There the reading has a limit at every
+pair, and at all later rungs it is at most twice its bound at the rung `j`
+(`abs_torusPair_le`, `measurable_torusPair`). Integrals of a test function against measurable
+functions that are bounded by one number on its support from an index on, and have a limit at
+every point of it, have a limit (`tendsto_integral_mul_of_bounded_on_support`).
+
+**Proven** (`su2_complete_of_cold_schedule_split_steps_and_two_stress_limits`,
+`CoverSplitVarianceStepsAndTwoStressLimitsLayer2AHyp`,
+`su2_coverSplitVarianceStepsAndStressLimitsLayer2AHyp_of_two_stress_limits_twoLoop`). *The end
+theorem of SU(2) with the steps and two limits of the stress field.*
+`CoverSplitVarianceStepsAndTwoStressLimitsLayer2AHyp` is the bundle with the split of the
+variance in which the member on the two-point function is `TwoPointStepsBeyondReach` and the
+member on the six limits is `StressTwoLimitsAtSmallSupports`; the other members are unchanged.
+For a datum of SU(2) with the constant `c_R = 4`, along every faithful schedule of two loops
+with the first setting `β₀ ≥ 2 c₁` and corrections `δ_m ≥ −c₁` that tend to zero, it gives the
+bundle with the steps and the six limits
+(`su2_coverSplitVarianceStepsAndStressLimitsLayer2AHyp_of_two_stress_limits_twoLoop`). From one
+cold schedule of the defining datum of SU(2), this bundle at that schedule and the tower
+statement, on the tori of any `K` with `m ≤ K_m`, the complete theory of SU(2) follows in its
+three forms (`su2_complete_of_cold_schedule_split_steps_and_two_stress_limits`). The cold
+schedule, the tower statement and the members of the bundle are the hypotheses; the four limits
+of the reflected pairings are not among them.
+
 **Proven** (`hasDerivAt_expect_mul_exp`, `hasDerivAt_expect_exp`, `dialMean`, `dialCov`,
 `dialMean_zero`, `hasDerivAt_dialMean_zero`, `hasDerivAt_dialCov_zero`, `readsUpperHalf_mul_exp`,
 `expect_reflected_dial_nonneg`, `dialMean_reflected_nonneg`,
@@ -19520,6 +19703,12 @@ consistency (7.5).
 | `simpleLieDim_su2`, `su2_carrier_wilsonPlaq`, `su2_carrier_cR`, `su2_h2A_of_two_carries`, `su2_complete_of_cold_schedule_and_two_carries`, `su2_least_positive_energy_is_the_greatest_gap_of_two_carries` | `EndTheoremOfSU2WithTheCarriesOfItsTwoPointAndFourPointFunctions4D` |
 | `gronwall_steps`, `carry_of_steps`, `tendsto_exp_sub_one`, `TwoPointRungSteps`, `twoPointCarry_of_rungSteps`, `sum_half_pow_Ico_le`, `sum_inv_three_halves_Ico_le`, `tendsto_violation_bound`, `twoPointRungSteps_of_scaling_violation`, `twoPointCarry_of_scaling_violation_steps_twoLoop`, `axisVec`, `infNormZ4_axisVec`, `normSq_axisVec`, `axisPair`, `cellGap_axisPair`, `no_carry_of_law_at_every_distance` | `CarryOfTheTwoPointFunctionFromOneRungStepsWithViolationsOfScaling4D` |
 | `floor_two_mul_bounds`, `cellIdx_half_bounds`, `cellGap_half_bounds`, `infNormZ4_cellGap_half_ge`, `infNormZ4_cellGap_mono`, `gap_ratio_near`, `scaled_identity`, `two_levels_close`, `carry_over_rungs_of_law`, `tendsto_log_inv_spacing`, `spacing_add`, `log_inv_spacing_add`, `eventually_coupling_pos`, `tendsto_coupling_ratio`, `PairInReach`, `su2_law_within_reach`, `su2_carry_over_rungs_within_reach`, `su2_carry_over_rungs_within_reach_of_one_loop` | `CarryOfTheTwoPointFunctionOfSU2OverAnyFixedNumberOfRungsWithinTheReachOfItsLaw4D` |
+| `two_mul_infNormZ4_cellGap_le`, `pow_mul_infNormZ4_cellGap_le`, `two_pow_le_infNormZ4_cellGap`, `carry_of_comparison_and_steps`, `two_levels_within_reach`, `eventually_coupling_between`, `level_gap_small_of_reach`, `sq_ratio_close`, `coupling_sq_ratio_close_within_reach`, `TwoPointStepsBeyondReach`, `window_within_reach`, `su2_carry_at_every_size_of_steps_beyond_reach`, `su2_twoPointLawAndCarry_of_steps_beyond_reach`, `exists_errors_tendsto_zero`, `su2_twoPointCarry_of_steps_beyond_reach`, `su2_twoPointCarry_of_steps_beyond_reach_twoLoop` | `CarryOfTheTwoPointFunctionOfSU2FromItsStepsBeyondTheReachOfItsLaw4D` |
+| `tendsto_of_summable_relative_steps`, `abs_limit_sub_le`, `scaled_limit_near`, `eventually_levels_within_reach_few`, `eventually_exists_beyond_reach`, `su2_twoPoint_tendsto_of_steps_beyond_reach`, `su2_twoPoint_limit_law_of_steps_beyond_reach`, `su2_exists_twoPoint_limit_of_steps_beyond_reach` | `LimitOfTheTwoPointFunctionOfSU2AlongTheRungsFromItsStepsBeyondTheReachOfItsLaw4D` |
+| `CoverTwoPointStepsAndFourPointCarryLayer2AHyp`, `su2_coverTwoAndFourPointCarryLayer2AHyp_of_steps_twoLoop`, `CoverSplitVarianceStepsAndStressLimitsLayer2AHyp`, `su2_coverSplitVarianceCarryAndStressLimitsLayer2AHyp_of_steps_twoLoop`, `su2_complete_of_cold_schedule_steps_and_four_point_carry`, `su2_complete_of_cold_schedule_split_steps_and_stress_limits` | `EndTheoremsOfSU2WithTheStepsOfItsTwoPointFunctionBeyondTheReachOfItsLaw4D` |
+| `twoPointStepsBeyondReach_of_scaling_violation`, `su2_twoPointCarry_of_scaling_violation_steps_beyond_reach_twoLoop` | `StepsOfTheTwoPointFunctionBeyondTheReachOfItsLawFromViolationsOfScaling4D` |
+| `tendsto_integral_mul_of_bounded_on_support`, `reflPairFam`, `reflPairFam_zero`, `reflPairFam_one`, `reflPairFam_bdd`, `reflPairFam_real`, `reflPairTest`, `reflPairTest_apply`, `reflPairTest_ne_zero`, `rungSmeared_refl`, `rungPairing_eq_integral`, `window_of_reflected_pair`, `abs_torusPair_le`, `measurable_torusPair`, `su2_rungPairing_tendsto_of_steps_beyond_reach`, `su2_stressThreePointLimits_of_steps_beyond_reach`, `StressTwoLimitsAtSmallSupports`, `su2_stressThreePointLimits_of_steps_and_small_supports`, `su2_stressThreePointLimits_of_steps_and_small_supports_twoLoop` | `LimitsOfTheReflectedPairingsOfTheSmearedCubeFieldsOfSU2FromItsTwoPointSteps4D` |
+| `CoverSplitVarianceStepsAndTwoStressLimitsLayer2AHyp`, `su2_coverSplitVarianceStepsAndStressLimitsLayer2AHyp_of_two_stress_limits_twoLoop`, `su2_complete_of_cold_schedule_split_steps_and_two_stress_limits` | `EndTheoremOfSU2WithTheStepsOfItsTwoPointFunctionAndTwoLimitsOfItsStressField4D` |
 
 ---
 
@@ -20109,6 +20298,753 @@ with a terminal-hot refutation (8.5).
 | `momentBound`, `secondMoment`, `carrier_plaquette_mgf`, `carrier_plaquette_deficit_mean_le`, `carrier_plaquette_moment_bound`, `carrier_cube_second`, `carrier_initial_second`, `carrierTarget`, `carrierSource`, `carrier_target_mass`, `carrier_uniform_start`, `carrier_schedule_lower`, `carrier_schedule_product`, `carrierRow`, `carrier_cube_bounded`, `carrier_cube_continuous`, `carrier_target_open`, `carrier_cumulative_criterion`, `carrier_run_estimate`, `carrier_marked_estimate`, `carrier_excision_sum` | `PlaquetteMomentsAndTheShellEnergyRunForEveryFaithfulCarrier4D` |
 | `carrier_const_exp_cube`, `carrier_plaqDeficit_moments`, `carrier_cube_moments`, `carrier_stress_moment_dichotomy`, `carrier_subtractedPlaqCombo_subWeibull_mgf_evenBox`, `carrier_hexp_even`, `carrier_coldPair_mgf` | `ConstantPrefactorPlaquetteBoundForEveryCarrierAndItsConsumers4D` |
 
+## 9. What a box remembers
+
+Section 2 reads the comparison of two totals as a bound on the levels of a slice. This section
+reads the same number in a second way: as what a box still carries from one end of a knob to the
+other. Read so, it is an entropy (9.1). The flow that goes out and the flow that comes back meet
+in a square (9.2), and by such squares things that are closed still draw each other, rung over
+rung (9.3). On one lattice, the hierarchy, an inequality about the sphere says why a wave of
+`SU(2)`, in short *colour*, loses stiffness at every zoom, and a wave of `U(1)`, in short
+*light*, hardly any (9.4). Section 9.5 sets the box against the hierarchy and names the one sum
+that is left. The names of this section stand in the namespace `Aperanton.TimeFromSpace`.
+
+### 9.1 What a box remembers is what it hides
+
+Let `λ_i`, `i` in a finite set, be the positive levels of a slice (2.3). For real `t` put
+
+    Z(t) = Σ_i λ_i^t ,      p_t(i) = λ_i^t / Z(t) ,      D(t) = 2 · log Z(t) − log Z(2t)
+
+(`ways`, `often`, `left`), and for positive odds `p` of sum 1 let
+
+    H(p) = − Σ_i p(i) · log p(i)        (`hidden`)
+
+be their entropy. `p_t(i)` is how often the level `i` is met when the time knob has `t` stops.
+On the slice with `2N` stops on each of its three knobs, `D(N)` is the comparison `A(β; N)` of
+2.2 for the truncated wave.
+
+**Proven** (`memory_is_hidden`). For positive levels and every real `t`,
+
+    H(p_{2t})  ≤  D(t)  ≤  H(p_t) .
+
+The steps. For positive odds `p`, `q` of sum 1 the sum
+`K(p, q) = Σ_i p(i) · ( log p(i) − log q(i) )` is not negative (`wrong_odds`): each of its terms
+is at least `p(i) − q(i)`, because `log x ≤ x − 1`. And
+`log p_t(i) = t · log λ_i − log Z(t)` (`log_often`), so that
+
+    D(t)  =  H(p_t) − K(p_t, p_{2t})  =  H(p_{2t}) + 2 · K(p_{2t}, p_t) .
+
+So what a box carries from one end of the time knob to the other is at most its entropy at that
+length, and at least its entropy at twice the length. The two run out together, or neither does.
+For a truncated wave whose comparison is at or under the bar, the slice at the length `2N` holds
+an entropy of at most `1/80`, all its levels together.
+
+**Proven** (`light_never_runs_out`, `light_keeps_some`, `with_a_gap_it_runs_out`). Write
+`D[λ](t)` for the number `D(t)` of the levels `λ`.
+(i) For real numbers `c_i` and every `N > 0`, `D[e^{−c/N}](N) = D[e^{−c}](1)`.
+(ii) For positive levels, at least two of them, `D[λ](t) > 0` at every real `t`.
+(iii) If one of the positive levels is `1` and every other is at most `e^{−m}`, for one `m > 0`,
+then `D[λ](t)` tends to `0` as `t` grows.
+
+In (i) the cost `c_i / N` of a state, counted per click, falls as the box grows, as it does for a
+wave that can always be as long as the box. Such a box remembers the same amount at every size,
+and by (ii) more than nothing. In (iii), read after division by the top level (2.4), every state
+but one costs at least `m` per click. That is a gap, and with it the memory runs out. (i) and (ii)
+are statements about a list of levels and name no group; (iii) holds the levels of one slice
+fixed while the time knob grows.
+
+### 9.2 Where the two flows of time meet
+
+**Proven** (`forth_meets_back`, `it_is_somewhere`, `meeting_is_a_square`). Let `T` be a real
+square matrix on a finite set. For all whole numbers `s`, `t ≥ 0` and all `a`, `b`,
+
+    (T^{s+t})_{ab}  =  Σ_i (T^s)_{ai} · (T^t)_{ib} .
+
+Where the left side is not zero, the numbers `(T^s)_{ai} · (T^t)_{ib} / (T^{s+t})_{ab}` (`meets`)
+have the sum 1 over `i`. And where `T` is symmetric, as the matrix of 2.3 is,
+
+    (T^s)_{ai} · (T^s)_{ia}  =  ( (T^s)_{ai} )² .
+
+What passes through `i` on the way from `a` to `b` is the flow that comes forth from `a` times
+the flow that comes back from `b`. Where the way back is the way out in the mirror, the meeting is
+a square.
+
+**Proven** (`forth_look_and_back`, `forth_and_back_is_nothing`). Let `U` be a complex square
+matrix, `U*` its adjoint, `ψ` a vector, `s ≥ 0` a whole number, and `E_i` the matrix that keeps
+the entry `i` of a vector and no other. Then
+
+    ⟨ψ, (U*)^s · E_i · U^s ψ⟩  =  | (U^s ψ)_i |² ;
+
+and if `U*U = 1`, then `Σ_i |(U^s ψ)_i|² = Σ_i |ψ_i|²`.
+
+**Proven** (`one_flow_shows_nothing`, `forth_times_back_shows`). A vector `v` of a complex vector
+space with `c · v = v` for every `c` of modulus one is zero. For `|c| = 1` and every complex `z`,
+`conj(c z) · (c z) = |z|²`.
+
+A reading that is linear in the flow and does not change with its phase is therefore zero, and
+the flow times its own return is a reading that does not change with it. That a diffusion held at
+both of its ends has, in between, a density that is the product of a forward and a backward
+solution was observed by Schrödinger [7].
+
+### 9.3 What is closed still draws
+
+Let `E` be a real inner product space, `H` and `V` symmetric linear maps of `E`, and `Ω` a vector
+of `E` with `HΩ = 0`. `H` is what the states of a thing cost, `Ω` a state that costs nothing, and
+`V` a pull on the thing from outside.
+
+**Proven** (`closed_does_not_show`). If a linear map `S` of `E` keeps the inner product, and
+`SΩ = Ω` and `SV = −VS`, then `⟨Ω, VΩ⟩ = 0`.
+
+A thing that looks the same after the turn `S` does not feel, as it stands, a pull that the turn
+reverses.
+
+**Proven** (`trip_is_a_square`, `no_trip_counts_against`, `stir_dies`, `pull_is_all_the_trips`).
+Let `T` be a symmetric linear map of `E`. For every `v` and `k`, `⟨v, T^{2k} v⟩ = ‖T^k v‖²`; and
+if `⟨x, Tx⟩ ≥ 0` for every `x`, as for the matrix of 2.3, then `⟨v, Tⁿ v⟩ ≥ 0` for every `n`. Let
+moreover `TΩ = Ω`, and `‖Tx‖ ≤ q · ‖x‖` for every `x` orthogonal to `Ω`, with `0 ≤ q < 1`. Then
+for `v` orthogonal to `Ω`, `Tⁿ v` is orthogonal to `Ω` and `‖Tⁿ v‖ ≤ qⁿ · ‖v‖`. And for `u`
+orthogonal to `Ω` with `u − Tu = VΩ`,
+
+    Σ_{n<k} ⟨VΩ, Tⁿ VΩ⟩  →  ⟨VΩ, u⟩    as k → ∞ ,
+
+and with `H = 1 − T`
+
+    ⟨Ω − u, (H + V)(Ω − u)⟩  =  − ⟨VΩ, u⟩ + ⟨u, Vu⟩ .
+
+`VΩ` is the stir that the pull makes in the thing. The number `⟨VΩ, u⟩` is the sum of all the
+trips of the stir out and back, and where the levels of `T` are not negative no trip counts
+against it.
+
+**Proven** (`still_it_pulls`, `no_more_than_the_square_over_the_gap`, `one_rung`). Let `HΩ = 0`
+and `⟨Ω, VΩ⟩ = 0`.
+(i) If `VΩ ≠ 0`, some `ψ` of norm one has `⟨ψ, (H + V)ψ⟩ < 0`.
+(ii) If `‖Ω‖ = 1` and, for one `Δ > 0`, `⟨x, (H + V)x⟩ ≥ Δ · ‖x‖²` for every `x` orthogonal to
+`Ω`, then `⟨ψ, (H + V)ψ⟩ ≥ −( ‖VΩ‖² / Δ ) · ‖ψ‖²` for every `ψ`.
+(iii) With both, and `E₀(H + V)` the greatest lower bound of `⟨ψ, (H + V)ψ⟩` over the `ψ` of norm
+one (`lowest`),
+
+    − ‖VΩ‖² / Δ  ≤  E₀(H + V)  <  0 .
+
+**Proven** (`food_chain`). *Rung over rung.* For every `n ≥ 0` let there be a real inner product
+space with maps `H_n`, `V_n`, `S_n`, a vector `Ω_n` and a number `Δ_n > 0` such that `H_n` and
+`V_n` are symmetric, `S_n` keeps the inner product, `‖Ω_n‖ = 1`, `H_nΩ_n = 0`, `S_nΩ_n = Ω_n`,
+`S_nV_n = −V_nS_n`, `V_nΩ_n ≠ 0`, and `⟨x, (H_n + V_n)x⟩ ≥ Δ_n · ‖x‖²` for every `x` orthogonal to
+`Ω_n`. Let `b_n ≥ 1`, and let real numbers `M_n` satisfy `M_{n+1} = b_n · M_n + E₀(H_n + V_n)`.
+Then for every `n`
+
+    0  <  b_0 ⋯ b_n · M_0 − M_{n+1}  ≤  Σ_{k≤n} b_{k+1} ⋯ b_n · ‖V_kΩ_k‖² / Δ_k .
+
+`M_{n+1}` stands for the mass of a thing made of `b_n` things of the rung below. On every rung the
+whole is lighter than its parts, what is won on one rung is kept on all above it, and a rung can
+win no more than the square of a stir over a gap.
+
+The theorem asks for a gap on every rung and supplies none. On the rungs of the nucleus, the atom
+and the molecule the gap is measured; on the lowest rung, that of the wave itself, it is the
+subject of this paper. Nor is every pull a leftover of the rung below: the electric pull enters at
+the atom, and weight at the star, each as a `V` of its own.
+
+**Proven** (`weight_wins_in_the_end`). For `g > 0` and every real `p` there is an `N` with
+`p < g · n^{2/3}` for every `n ≥ N`.
+
+Weight has one sign, so it never closes. In a body of `n` equal parts at a fixed density it holds
+each part by an amount that grows like `n^{2/3}`, and so, from some `n` on, by more than any fixed
+amount.
+
+That neutral atoms draw each other at the second order is London's [8]. That any two neutral atoms
+or molecules do, their nuclei held still, was proved by Lieb and Thirring [9].
+
+### 9.4 Why colour forgets on the hierarchy
+
+The *hierarchy* is the lattice on which the recursion of Migdal and Kadanoff [10, 11] is exact. One
+zoom by the factor `b` takes a weight `f` on the squares to
+
+    ( f^{b²} )^{⋆ b²}    in four dimensions,        ( f^{b³} )^{⋆ b²}    in five.
+
+First `b²` sheets, or `b³`, are laid on each other, and their weights multiply; then `b²` squares
+of a sheet are joined to one, and their weights are convolved. In four dimensions, for `b = 2` and
+`f = e^{βs}`, the result is `( e^{4βs} )^{⋆4}`. This is the weight at the moved end of the move of
+4.6: the whole setting lies on the squares of the coarse planes.
+
+**Proven** (`sphere_has_less_room`). For `0 ≤ φ ≤ π`,
+
+    sin φ  ≤  φ · e^{−φ²/6} .
+
+The steps. `sin φ = φ · ∏_{j≥1} ( 1 − φ²/(π²j²) )`; each factor is at most `e^{−φ²/(π²j²)}`; and
+`Σ_j 1/j² = π²/6`.
+
+The turns of `SU(2)` by the half angle `φ` form a sphere of the radius `sin φ`, one point for each
+direction of the axis. Were the turns flat, its radius would be `φ`. So the axis of a turn has
+less room than its angle would give it, by this factor at least. A turn of `U(1)` has no axis.
+
+For real `a` put
+
+    w_a(φ) = ( φ / sin φ ) · e^{−aφ²}        (`colourWeight`)
+
+for colour, and take `e^{−aφ²}` for light (`lightWeight`). These are the leading terms, near the
+unit, of the heat kernels of `SU(2)` and of `U(1)`. The number `a` is the **stiffness**; Wilson's
+weight of `SU(2)` at a high setting `β` has, to the leading order, the stiffness `β`.
+
+**Proven** (`colour_sheets_spread`, `light_sheets_only_stiffen`). For `0 < φ < π`, every real `a`
+and every `n ≥ 0`,
+
+    w_{(n+1)a − n/6}(φ)  ≤  w_a(φ)^{n+1} ;
+
+and for all real `a`, `φ` and every `n ≥ 0`, `( e^{−aφ²} )^n = e^{−naφ²}`.
+
+`n` sheets of light are one sheet, `n` times as stiff. `n + 1` sheets of colour are nowhere
+narrower than one sheet of the stiffness `(n + 1)a − n/6`: every sheet after the first gives a
+sixth away.
+
+To this order the zoom has a rule. `p` sheets laid on each other, and then `q` squares joined,
+take the stiffness `a` to
+
+    ( p·a − (p − 1)/6 ) / q    for colour (`colourZoom`),        p·a / q    for light (`lightZoom`).
+
+**Proven** (`colour_falls_in_four`, `light_stays_in_four`, `light_never_moves`,
+`colour_comes_under_every_floor`, `colour_rises_in_five`).
+(i) In four dimensions `p = q = b²`, and for every `b ≥ 1` and real `a` the rule takes `a` to
+`a − (1 − 1/b²)/6` for colour, and leaves it at `a` for light, after one zoom and after any number.
+(ii) For `b ≥ 2`, every start `a` and every number `a₀`, some number of zooms in four dimensions
+brings colour to `a₀` or below it.
+(iii) In five dimensions `p = b³` and `q = b²`, and for `b ≥ 2` the rule takes colour from every
+`a > (1 + 1/b + 1/b²)/6` to a larger stiffness.
+
+By this rule colour loses `1/8` at every zoom with `b = 2`, whatever its stiffness was. The first
+term of the step of 6.1, for one doubling of the scale, is `c₁ · log 2`, which for `SU(2)` is
+`11 · log 2 / (6π²) = 0.1288`. The two differ by three parts in a hundred. For a larger factor
+they part: by (i) the rule takes `(8/9)/6 = 0.1481` at a zoom with `b = 3` and `(15/16)/6 = 0.1563`
+with `b = 4`, and less than `1/6` with every `b`, while the first term of the step grows with the
+logarithm of the factor, `c₁ · log 3 = 0.2041` and `c₁ · log 4 = 0.2575`; the two are equal near
+`b = 1.93`, and below it the rule takes the more.
+
+*What is taken here, and not proved.* The weights are the leading terms near the unit. That
+joining `q` squares divides the stiffness by `q` is the law by which heat spreads, and it is put
+into the rule. And of the sheets of colour it is proved that they are at least as wide as the rule
+says, not that they are no wider. For the full weights in four dimensions, that the recursion
+carries the wave to the setting zero from every start is due to Ito [12] and to Müller and
+Schiemann [13, 14].
+
+The numbers. A numerical record of 2026-12-23 (not a statement of the library) runs the recursion
+itself for `SU(2)` with `b = 2`, from Wilson's weight, and reads after each zoom the setting at
+which Wilson's weight has the same level of the spin `1/2`. From the setting `64` the fourth to
+the tenth zoom take off `0.1250` to `0.1251` each, from `8` `0.1256` to `0.1257`, and from `4`
+`0.1267` to `0.1278`. The fall grows as the setting comes down, and from `4` the setting is under
+`241/2000`, the end of the window of 2.9, at the thirtieth zoom. For `U(1)`, read in the same way
+by its first coefficient, it stands at `1.392` ten zooms after the setting `1`, and falls from
+there by `7 · 10⁻⁵` a zoom.
+
+*A control: light.* For `U(1)` the full recursion in four dimensions ends at the setting zero too,
+only far more slowly [14, 18]. On the lattice itself it does not: there, at high settings, light
+has a phase in which the photon is massless, for the weights treated in [15, 16]. So the hierarchy
+is not the box, and what is forgotten on the one may be remembered on the other.
+
+### 9.5 What is left for the box
+
+Let `s` be a continuous class function and `β ≥ 0`. Put `s_0 = β s` and
+`s_{k+1} = log( ( e^{4 s_k} )^{⋆4} )`, the class function of the wave after `k + 1` zooms of the
+hierarchy with `b = 2` (`convLog`, 4.6). Each `s_k` is continuous and a class function
+(`continuous_convLog`, `convLog_conj`). Write `A_k(N) = A[s_k](N)`, so that `A_0(N) = A(β; N)`.
+The bound of 4.6 (`swapDefect4D_le_convLog_of_le_moveCurv`), taken at the setting one for the
+class function `s_k`, says for `N ≥ 1` that
+
+    A_k(2N)  ≤  A_{k+1}(N) + w/2
+
+for every `w` such that the curvature along the move is at least `−w` on `(0, 1)`. The box of
+twice the side remembers no more than the hierarchy does after one more zoom, and half of what its
+blocks tell each other sideways, past the squares of the coarse planes.
+
+**Proven** (`grid_from_hierarchy`). Let real numbers `A_k(N)` and `w_k` satisfy
+`A_k(2N) ≤ A_{k+1}(N) + w_k / 2` for all `k`, `N ≥ 0`. Then for all `n`, `N ≥ 0`
+
+    A_0(2ⁿ N)  ≤  A_n(N) + ½ · Σ_{k<n} w_k .
+
+(For the boxes one puts `A_k(0) = 0` and takes `w_k ≥ 0`.) So the setting `β` has a cold box as
+soon as the right side is at most `1/10` (10.4) at one `n` and one `N ≥ 1`. Where the recursion
+carries the wave to the setting zero [12–14], the first term goes to zero as `n` grows.
+
+**Proven** (`swapDefect4D_le_convLog_div_cos_of_rel_moveCurv`,
+`swapDefect4D_le_exp_mul_convLog_of_rel_moveShift`). The loss of a move may be counted in parts of
+the comparison itself. For a continuous class function `s`, a setting `β ≥ 0`, a side `N ≥ 1` and
+the comparison `D_M` along the move of 4.6: if `D_M″ ≥ −w² · D_M` on `(0, 1)` for a `w` with
+`0 < w < π/2`, then
+
+    A(β; 2N)  ≤  A[ s_{4β,0} ](N) / cos w ;
+
+and if `D_M′ ≥ −κ · D_M` on `(0, 1)` for a real `κ`, then
+
+    A(β; 2N)  ≤  e^{κ} · A[ s_{4β,0} ](N) .
+
+Since `D_M′(0) = 0`, a curvature that is nowhere negative gives a slope that is nowhere negative;
+with `κ = 0` the box of twice the side remembers no more than the hierarchy does after one more
+zoom.
+
+**Proven** (`ColdFactorChainAt`, `unboundedCold_of_coldFactorChains`, `unboundedCold_of_coldChains`,
+`swapDefect4D_le_levelDefect_of_monotone_moves`, `coldChainAt_of_cold_box`). Call a setting `β`
+*chained* if for some number of zooms `n ≥ 0`, some side `N ≥ 1` and some numbers
+`c_0, …, c_{n−1} ≥ 0` and `δ ≥ 0`
+
+    A_k(2 · 2^{n−1−k} N)  ≤  c_k · A_{k+1}(2^{n−1−k} N)    for every k < n,
+    A_n(N)  ≤  δ ,        c_0 ⋯ c_{n−1} · δ  ≤  1/80 .
+
+A chained setting has the cold box of the side `2ⁿN`, and if the chained settings are unbounded,
+cold boxes exist beyond every bound of the dial. The number of zooms is free at each setting, and
+the bounds are asked on the `n` boxes of one chain, not on every box. By the bounds above, a move
+whose slope is at least `−κ_k · D_M` may take `c_k = e^{κ_k}`; and if for a continuous class
+function `s` and `β ≥ 0` the slope is nowhere negative on the moves of a chain, then
+`A(β; 2ⁿN) ≤ A_n(N)`. A setting with one cold box is chained with `n = 0`: so this hypothesis is
+as strong as its conclusion and no weaker, and what a chain adds is the place where a proof would
+stand, one move at a time.
+
+**Proven** (`abs_conv4_sub_one_le`, `abs_levelDefect_succ_le`, `zoomSq_levelFun_succ_le_pow`,
+`zoomSq_levelFun_add_le`, `abs_levelDefect_add_succ_le`, `levelDefect_add_three_le_of_zoomSq_le`).
+The end of a chain needs no hypothesis on the weight. For a continuous `W` on the group with the
+mean one, `| W^{⋆4}(x) − 1 | ≤ ( ∫ (W − 1)² )²` at every `x`. For a continuous `s` let `E_k` be the
+mean over the group of the square of `e^{4 s_k}`, divided by its mean, less one (`zoomSq`). If
+`E_k < 1`, then for every side `L ≥ 1`
+
+    | A_{k+1}(L) |  ≤  192 · L⁴ · log( 1 / (1 − E_k²) ) ;
+
+and if `E_k ≤ 1/8`, then `E_{k+1} ≤ 87 · E_k⁴`, `E_{k+j} ≤ (1/8) · (1/5)^j`,
+
+    | A_{k+j+1}(L) |  ≤  6 · L⁴ · (1/25)^j    for every j ≥ 0 and every side L ≥ 1,
+
+and `A_{k+3}(1) ≤ 1/80`. From the first zoom at which the wave on a square differs from its mean
+by at most `1/8` in the square mean, the hierarchy is cold on every side.
+
+*A count, not a statement of the library.* At the leading order of strong coupling, with `u` the
+level of the spin `1/2` of a weight, the fine box of the side `2N′` reads about `192 N′³ u^{8N′}`
+and the box after one more zoom about `(256 u⁴)^{4N′}`: for `N′ ≥ 2` a move costs more than one
+when `u < 1/16`. So a chain ends where its last move stands on the coarse side one, and its other
+moves stand at `u` above `1/16`.
+
+**The open step.** *No bound of the numbers `w_k` is proved, and none of the numbers `c_k` at a
+setting where no cold box is known.* It would be enough that at every
+setting of the dial the right side comes to `1/80` or below it. Then every setting would have a
+cold box, and cold boxes would exist beyond every bound of the dial (`UnboundedCold`, 4.3).
+Sections 4, 6 and 8 reach that statement from hypotheses that they name; this section adds one
+more road to it, with one more hypothesis, and does not prove it.
+
+Two controls say what a proof must use. *Light.* A setting with a cold box has a gap (2.7), and in
+the massless phase of `U(1)` there is none [16]. So no box is cold there, and for light the right
+side stays above `1/80` at every `n` and every `N ≥ 1`. An argument that never uses that two turns
+of the group need not commute would prove too much. *Five dimensions.* There the rule of the zoom
+itself turns round (9.4, (iii)).
+
+To compare the lattice with the hierarchy is the road that Tomboulis took [17]; Ito and Seiler
+showed what is missing there [18].
+
+### 9.6 What Section 9 establishes
+
+*With no hypothesis.* The comparison of the truncated wave lies between the entropy of its slice
+at the length of the full box and the entropy at the length of the half box (9.1). A list of
+levels whose costs fall as the box grows keeps its memory at every size, and a list with a gap
+loses it as the time knob grows (9.1). The turns of `SU(2)` by one angle have less room for their
+axis than flat turns would, by the factor `e^{−φ²/6}` at least; so sheets of colour are wider than
+their stiffness makes them, and sheets of light are not (9.4). By the rule of the zoom, which 9.4
+states with what it takes, colour's stiffness falls in four dimensions by `(1 − 1/b²)/6` at every
+zoom, from every start; light's stays; and in five dimensions colour's rises from every start above
+a fixed value (9.4). From the first zoom at which the wave on a square differs from its mean by at
+most `1/8` in the square mean, the hierarchy is cold on every side: after `j + 1` further zooms the
+comparison on the side `L` is at most `6 L⁴ (1/25)^j` (9.5).
+
+*Where there is a gap on every rung.* What is closed still draws, by no more than the square of a
+stir over the gap, and what is won on one rung is kept on all above it (9.3).
+
+*Not proved.* That over all zooms the blocks of a box tell each other little enough sideways for
+the bound of 9.5 to pass the bar. With that, every setting of the dial would have a cold box.
+
+### 9.7 Where each name stands
+
+| Names | Module of `LEAN/aperanton/Aperanton/` |
+|---|---|
+| `ways`, `often`, `left`, `hidden`, `wrong_odds`, `log_often`, `memory_is_hidden`, `light_never_runs_out`, `light_keeps_some`, `with_a_gap_it_runs_out`; `forth_meets_back`, `meets`, `it_is_somewhere`, `meeting_is_a_square`, `forth_look_and_back`, `forth_and_back_is_nothing`, `one_flow_shows_nothing`, `forth_times_back_shows`; `closed_does_not_show`, `trip_is_a_square`, `no_trip_counts_against`, `stir_dies`, `pull_is_all_the_trips`, `still_it_pulls`, `no_more_than_the_square_over_the_gap`, `lowest`, `one_rung`, `food_chain`, `weight_wins_in_the_end`; `sphere_has_less_room`, `colourWeight`, `lightWeight`, `colour_sheets_spread`, `light_sheets_only_stiffen`, `colourZoom`, `lightZoom`, `colour_falls_in_four`, `light_stays_in_four`, `light_never_moves`, `colour_comes_under_every_floor`, `colour_rises_in_five`, `grid_from_hierarchy` | `TimeFollowsFromSpace4D` |
+| `convLog`, `continuous_convLog`, `convLog_conj` | `FineSquaresOfTheCoarsePlanesUnderTheBlockFieldAndTheCoarseWeightTheyCarry4D` |
+| `swapDefect4D_le_convLog_of_le_moveCurv` | `QuarterOfTheSlopeOnTheSquaresOfTheCoarsePlanesAndTheMoveOfTheSettingOntoThem4D` |
+| `UnboundedCold` | `UnboundedColdCouplings4D` |
+| `swapDefect4D_le_convLog_div_cos_of_rel_moveCurv` | `ComparisonOfTheTwoEndsOfTheMoveFromACurvatureBoundRelativeToTheDefect4D` |
+| `levelSet`, `levelFun`, `levelDefect`, `ColdChainAt`, `coldChainAt_of_cold_box`, `unboundedCold_of_coldChains` | `ColdBoxesAtUnboundedCouplingsFromTheHierarchyWithAFreeNumberOfZooms4D` |
+| `swapDefect4D_le_exp_mul_convLog_of_rel_moveShift`, `ColdFactorChainAt`, `unboundedCold_of_coldFactorChains`, `swapDefect4D_le_levelDefect_of_monotone_moves` | `ChainsOfTheHierarchyByFactorsAndTheBridgeOfOneMoveFromItsShift4D` |
+| `zoomSq`, `abs_conv4_sub_one_le`, `abs_levelDefect_succ_le` | `OneZoomOfTheHierarchyInTheSquareMeanAndTheColdEndOfAChainOnEverySide4D` |
+| `zoomSq_levelFun_succ_le_pow`, `zoomSq_levelFun_add_le`, `abs_levelDefect_add_succ_le`, `levelDefect_add_three_le_of_zoomSq_le` | `EndOfTheHierarchyFromALevelOfSquareMeanAtMostOneEighth4D` |
+
+## 10. The fifteen doubles of a box
+
+Section 2 doubles a box along its four sides. A box of four dimensions has fifteen doubles, and
+the four are those that cross one wall. The other eleven cross several walls at once. With such
+crossed boxes taken in, the law of 2.6 holds from the bar `1/10` in the place of `1/80` (10.3), and
+a box of any size keeps nothing in the end, or more than a tenth (10.4). Multiplied together, the
+fifteen obey a law that holds for every free wave and has no mass in it (10.5).
+What an interacting world leaves over in that law is one number, the **crossing number**. It goes
+to `1` wherever a box is cold, and for light it is `2^(11/2)`; these two are derived by hand (10.6).
+Every statement printed with a Lean name is a theorem of the library: proven, and checked by the
+kernel. The names of this section stand in the namespace `Aperanton.FifteenDoubles4D`.
+
+### 10.1 Two copies of the world, crossed
+
+Take two copies of the box with the sides `N_0, …, N_3`, and a pattern `f = (f_0, f_1, f_2, f_3)`
+of zeros and ones. Whoever leaves a copy through its wall in the direction `μ` comes back into the
+same copy if `f_μ = 0`, and into the other copy if `f_μ = 1` (`crossed`). There are sixteen
+patterns. The pattern `0` leaves the two copies apart. Each of the other fifteen (`fifteen`) makes
+one box out of them, with twice as many places: a **double** of the box. Four doubles cross one
+wall, six cross two, four cross three, and one crosses all four.
+
+Said without copies: the box is the lattice `Λ` of the walks that come home, and its doubles are
+the lattices
+
+    Λ_f = { v ∈ Λ : f · v even } ,        f ≠ 0 ,
+
+`v` counted in sides. They are all the lattices of index two in `Λ`. Whatever adds up over the
+lattices of index two in a lattice of rank four is a Hecke sum at the prime `2` for `GL(4)`; the
+fifteen are the terms of that sum, and the fifteen points of the projective space of dimension
+three over the field of two elements.
+
+**Proven** (`crossed_one_wall`). For the truncated wave of every degree, two copies that are
+crossed through one wall alone have the total of the box with that one side doubled.
+
+So the comparison of 2.2, and the doubling of 2.5 and 2.6, are made of four of the fifteen. The
+eleven others are skewed: a walk along one side has to go round twice, or to go round another side
+as well, before it is home.
+
+### 10.2 The halves of a box
+
+The skewed doubles come in where a box is cut in half. Let `T` be the transfer matrix of a slice
+whose sides are even (2.3, for a truncated wave). Moving the slice by half of a side is a turn that
+is undone when it is made twice, and it leaves `T` unchanged. Choose `n` of the sides, and for `h`
+in `{0, 1}^n` let `P_h` be the turn by half of each of those that `h` names.
+
+**Proven** (`tot_eq_trace_pow`, `box_levels`). For every compact group, every continuous unitary
+representation, every `β ≥ 0` and every degree `K`, the total of the box of length `L` over the
+slice, turned by `P_h` as it closes, is the trace of `T^L · P_h`. And there is one list of levels
+`λ_j ≥ 0` of the slice, each with a pattern of signs `ε_j(h) = ±1`, such that for every `L ≥ 1` and
+every `h` this total is `Σ_j ε_j(h) · λ_j^L`.
+
+**Proven** (`halves`). For numbers `x_j ≥ 0` with such signs,
+
+    Σ_j x_j²  ≤  2^{−n} · Σ_h ( Σ_j ε_j(h) · x_j )² .
+
+The steps. Summed over `h`, the product `ε_i(h) · ε_j(h)` is `2ⁿ` when the two patterns agree and
+`0` when they do not. So the right side is `Σ x_i · x_j` over the pairs of one pattern. It contains
+every `x_j²`, and none of its other terms is negative.
+
+With `x_j = λ_j^N` this bounds the box of length `2N` by its `2ⁿ` halves: the box of length `N`,
+closed with each of the turns. Section 2 knows the one half that is not turned. The square of its
+total is a bound with no `2^{−n}` in front.
+
+**Proven** (`turned_swap`, `turned_down`). A box of length `N` over a slice with a side `4N`, turned
+by half of that side as it closes, has the total of the box of length `2N` over the slice in which
+that side is `2N`, turned by half of it as it closes. The other sides stay, and so do the half turns
+along them.
+
+The steps. In the plane of the two sides the walks that come home are spanned by `(N, 2N)` and
+`(0, 4N)`. Twice the first less the second is `(2N, 0)`, so `(2N, 0)` and `(N, 2N)` span them too.
+That is the second box, read along the other axis; and the total does not know which axis is called
+time (`total_eq_of_reach`).
+
+A half that is turned along one side is a box crossed through two walls, the wall of time and the
+one of that side. A half that is turned along more sides is a double of a box that is itself
+crossed. By the exchange a half that is turned is as long as two halves that are not, and the levels
+stand in it with their squares. That is where the gain of 10.3 comes from.
+
+### 10.3 The law with the bar one tenth
+
+**Proven** (`swapDefect4D_double_le`, `swapDefect4D_double_le_ten_sq`). For every compact group,
+every continuous unitary representation, every `β` and every `N`,
+
+    A(β; N) < 21/200   implies   A(β; 2N) ≤ (19/2) · A(β; N)² ,
+    A(β; N) ≤ 1/10     implies   A(β; 2N) ≤ 10 · A(β; N)² .
+
+Before, the bar was `1/80` with the factor `68` (2.6), and `1/45` with the factor `171/4`
+(`swapDefect4D_double_le_sq_of_le_one_fortyfifth`, 4.1). At `1/80` the first line gives
+`A(β; 2N) ≤ 19/12800`, where `68` gives `17/1600`.
+
+The steps (`one_step`, `law_of_levels`, `tot_law`). Fix a truncation. For `k = 0, 1, 2, 3` let `σ_k`
+be the slice with `k` sides `4N` and `3 − k` sides `2N`, `T_k` the `N`-th power of its transfer
+matrix, and `ℓ_k` the highest level of `T_k`. Put
+
+    R_k = Tr T_k / ℓ_k − 1 ,      q_k = Tr T_k² / ℓ_k² − 1 ,      z_k = Tr T_k⁴ / ℓ_k⁴ − 1 .
+
+(i) `e^{A(N)} = (1 + R_0)² / (1 + q_0)` and `q_0 ≤ R_0²`; and `A(2N) ≤ 2 · log(1 + q_3)`.
+
+(ii) Two sides exchanged: `Tr T_k² = Tr T_{k−1}⁴`, that is
+`ℓ_k² · (1 + q_k) = ℓ_{k−1}⁴ · (1 + z_{k−1})`. Hence `ℓ_{k−1}² ≤ ℓ_k · (1 + q_k)^{1/2}`. And
+`Tr T_k ≤ (Tr T_{k−1})²`, so that `1 + R_k ≤ (1 + q_k)^{1/2} · (1 + R_{k−1})²`.
+
+(iii) By the exchange of 10.2 each `Tr(T_k · P_h)`, `h ≠ 0`, is a sum `Σ_i ± x_i²` over the levels
+`x_i` of `T_{k−1}`. It is a total, so it is positive, and it lies within `ℓ_{k−1}² · q_{k−1}` of
+`ℓ_{k−1}²`. The highest level of `T_k` has the sign `+` in all of them. So the halves of 10.2, for
+the `k` long sides and the levels under the highest, give
+
+    q_k  ≤  2^{−k} · ( R_k² + Σ_{h ≠ 0} s_h² ) ,      s_h = Tr(T_k · P_h) / ℓ_k − 1 ,
+
+where every `s_h` is of the order of `R_0²`. Of the `2^k` halves one alone carries `R_k`.
+
+(iv) For `A(N) ≤ 21/200` one has `a = R_0 ≤ 557/10000` and `A(N) ≥ (189/100) · a`, and by (ii) and
+(iii), one side after the other,
+
+    R_1 ≤ 2.13 · a ,  q_1 ≤ 2.28 · a² ;    R_2 ≤ 4.72 · a ,  q_2 ≤ 5.62 · a² ;    q_3 ≤ 16.9 · a² .
+
+So `A(2N) ≤ 2 · 16.9 · a² ≤ 9.47 · A(N)²`. The bounds do not name the truncation, and pass to the
+wave.
+
+### 10.4 Nothing, or more than a tenth
+
+Fix a compact group and a continuous unitary representation.
+
+**Proven** (`kept_squares`, `forgets_of_le_tenth`). If `A₀ = A(β; N) ≤ 1/10`, then for every `k`
+
+    (19/2) · A(β; 2^k N)  ≤  ( (19/2) · A₀ )^(2^k) ,
+
+and the left side goes to zero.
+
+**Proven** (`nothing_or_a_tenth`, `least_kept`). At every setting `β` and every side `N`, either
+`A(β; 2^k N)` goes to zero as `k` grows, or `A(β; 2^k N) > 1/10` for every `k`. If the comparison of
+these boxes has a limit, the limit is `0` or at least `1/10`.
+
+So at a setting with no cold box every box keeps more than a tenth, eight times the bar of 2.2.
+
+**Proven** (`mass_from_one_box`). If `0 < A₀ ≤ 1/10`, a level ratio `q > 0` of the slice of the
+`k`-th doubled box, with `q^(2^k N) ≤ e^{A(β; 2^k N)} − 1`, obeys
+
+    −log q  ≥  log( 1 / (10 · A₀) ) / N .
+
+**Proven** (`cold_of_tenth`, `unboundedCold_iff_tenth`). `A(β; N) ≤ 1/10` gives
+`A(β; 64·N) ≤ 1/80`. So cold boxes exist beyond every bound of the dial (4.3) if and only if boxes
+with `A(β; N) ≤ 1/10` do.
+
+**Proven** (`chain_may_lose`, `cold_beyond_every_bound_of_chain`). Let `β_0, β_1, …` be settings
+with `A(β_0; N) ≤ 1/19`, and let for every `j`
+
+    A( β_{j+1} ; 2^{j+1} N )  ≤  A( β_j ; 2^{j+1} N ) + 1/38 .
+
+Then `A(β_j; 2^j N) ≤ 1/19` for every `j`; and if the settings pass every bound, cold boxes exist
+beyond every bound.
+
+The steps. The doubling at one setting carries `1/19` to at most `(19/2) / 19² = 1/38`, and the step
+to the next setting adds at most `1/38`. The losses need not have a finite sum. With the bar `1/80`
+and the factor `68` the same step could add `1/80 − 17/1600 = 3/1600`, fourteen times less.
+
+**The open step.** *That there is such a chain, or any box at `1/10`, at settings beyond every
+bound is not proved.* Every statement of this section takes the bound of one box, or of one step,
+and none proves such a bound at a high setting. What has changed is what is asked.
+
+### 10.5 The law of the fifteen
+
+Think of what runs round a box and meets nothing. It runs along a walk and comes home, and its
+weight, for each place, is a number `φ(v)` that knows the walk `v` only by how often it went round
+each side.
+
+**Proven** (`sum_over_doubles`, `law_of_the_fifteen`). Let `Σ_v |φ(v)|` be finite, and let
+`Z(Λ) = exp( V · Σ_{v ∈ Λ} φ(v) )` for a box `Λ` with `V` places. Then
+
+    ∏_{f ≠ 0} Z(Λ_f)  =  Z(Λ)^14 · Z(2Λ) ,
+
+where `2Λ` is the box doubled in every direction. In `n` dimensions there are `2ⁿ − 1` doubles, and
+the exponent is `2ⁿ − 2`.
+
+The steps. A walk that goes round every side an even number of times is home in all fifteen
+doubles. Any other walk is home in seven of them. Each double has twice the places. So the first
+kind is counted `30` times and the second `14` times; that is `14` times the box, and `16` times
+more what is even, which is the box `2Λ` with its `16 V` places.
+
+Said with waves in the place of walks: a wave that fits into the box doubled all round, and not into
+the box, fits into exactly one of the fifteen doubles. Along each side of the box such a wave comes
+back with its own sign or with the other one. Put `f_μ = 1` where it is the other one. Then the wave
+fits into `Λ_f`, and into no other of the fifteen.
+
+*The free wave.* For the free wave of a mass `m > 0` on the lattice, `Z(Λ) = det(m² − Δ)^{−1/2}`,
+and its logarithm is `V · Σ_{v ∈ Λ} φ(v)` with
+`φ(v) = −½ · ∫ log( m² + 4 Σ_μ sin²(k_μ/2) ) · cos(k · v) d⁴k/(2π)⁴`, by Poisson's sum. So the law
+holds for it exactly, at every size and shape of the box, and no mass is left in it. In two
+dimensions a box has three doubles; there, for the free wave without a mass on a fine lattice, the
+law comes down to Weber's identity `𝔣 · 𝔣₁ · 𝔣₂ = √2` [19].
+
+*The same law in numbers.* Take a field `K` with the group `(ℤ/2)⁴` over the rational numbers. It
+holds fifteen quadratic fields `k_1, …, k_15`, and their zeta functions obey
+
+    ζ_{k_1} · … · ζ_{k_15}  =  ζ^14 · ζ_K ,
+
+the same line with the box, its doubles and the box doubled all round in the places of `ℚ`, the
+`k_i` and `K`. Both come from one relation among the subgroups of `(ℤ/2)⁴`, of the kind that Brauer
+and Kuroda used for class numbers [29, 30]. There, what the relation leaves over is made of units,
+and carries powers of two. What the totals of a box leave over is the subject of 10.6.
+
+**Proven** (`count_stays`, `what_winds`). Let `m(U)` be what winds round exactly the ways of `U`, a
+set of patterns that is closed under addition. The sum over the fifteen doubles counts it
+`2 · (16/|U| − 1)` times:
+
+| what winds | how often the fifteen count it |
+|---|---|
+| nothing | 30 |
+| one way, as a particle does | 14 |
+| two ways, as a sheet does | 6 |
+| three ways | 2 |
+| all four ways | 0 |
+
+So the fifteen weigh a world by the dimension of what runs round it.
+
+### 10.6 The crossing number
+
+For the wave on a box `Λ` put
+
+    III(Λ)  =  ∏_{f ≠ 0} Z(Λ_f)  /  ( Z(Λ)^14 · Z(2Λ) )
+
+(`crossingNumber`, for a truncated wave).
+
+A change of the wave by a constant for each place, and by a constant for each box, drops out,
+because `15 · 2 = 14 + 16` and `15 = 14 + 1`. For whatever meets nothing the number is `1` (10.5).
+
+**Where a box is cold it goes to `1`** (derived here by hand; not yet a statement of the library).
+Let `A(β; N) ≤ 1/10`, and let `Λ` be the cube of the side `M = 2^k N`. Then `III(Λ)` goes to `1` as
+`k` grows.
+
+The steps. What 2.3 says of a slice uses only that its places are a finite set with three moves
+that commute. So it holds for a slice that is itself crossed. Fix a truncation. For a slice `Γ` let
+`S_Γ(t)` be the trace of the `t`-th power of its transfer matrix, `ℓ_Γ` its highest level, and
+`R_Γ(t) = S_Γ(t)/ℓ_Γ^t − 1`. Since `R_Γ(2t)` is at most `R_Γ(t)` and at most `R_Γ(t)²`,
+
+    S_Γ(t)²  ≥  ( 1 + R_Γ(t) ) · S_Γ(2t) .                                             (∗)
+
+Write `x ≈ y` when `x/y` goes to `1` with `k`.
+
+(i) *Straight slices.* Let `ℓ_n` be the highest level of the slice with `n` sides `2M` and `3 − n`
+sides `M`. In 10.3, taken at the side `M/2`, its `R(M)` is called `q_n`, and it goes to `0`.
+Exchange of two sides gives `ℓ_n^M ≈ ℓ_{n−1}^{2M}`, so `ℓ_n^M ≈ Z(Λ)^{2^n}`, and
+`Z(2Λ) ≈ ℓ_3^{2M} ≈ Z(Λ)^16`.
+
+(ii) *Turned boxes.* If `R_Γ(t) < 1`, the highest level is single. A turn that is undone when it is
+made twice gives it a sign. The total of the turned box is positive, so the sign is `+`, and that
+total is `≈ ℓ_Γ^t` wherever `R_Γ(t)` goes to `0`.
+
+(iii) *One wall:* the total is `S(2M)` over the cube, `≈ Z(Λ)²`. *Two walls:* it is the box of
+length `M` over the slice with the sides `2M, M, M`, turned by half of the side `2M`, so by (ii)
+`≈ ℓ_1^M ≈ Z(Λ)²`.
+
+(iv) *Crossed slices.* Let `Γ` be the slice in which two sides are crossed and the third has the
+length `u`, `M` or `2M`. Read along one of the crossed sides, `S_Γ(t)` is the total of a box of
+length `M` over the straight slice with the sides `t, 2M, u`, turned by half of `2M`. So for `u = M`
+it is `≈ Z(Λ)²` at `t = M` and `≈ Z(Λ)⁴` at `t = 2M`, and for `u = 2M` it is `≈ Z(Λ)⁴` and
+`≈ Z(Λ)⁸`. By (∗) `R_Γ(M)` goes to `0`. The box crossed through *three walls* is the box of length
+`M` over `Γ` with `u = M`, turned; by (ii) it is `≈ Z(Λ)²`.
+
+(v) In the same way the slice in which all three sides are crossed, read along one of them, has
+`S(M) ≈ Z(Λ)²` and `S(2M) ≈ Z(Λ)⁴`, so its `R(M)` goes to `0`; and the box crossed through *all
+four walls* is the box of length `M` over it, turned, `≈ Z(Λ)²`.
+
+So the fifteen together are `≈ Z(Λ)^30`, and `Z(Λ)^14 · Z(2Λ) ≈ Z(Λ)^30` too. The bounds do not name
+the truncation.
+
+So a world whose crossing number stays away from `1` along the doublings of every cube has no cold
+box. The other direction is not claimed: a number that goes to `1` is not shown to give a cold box.
+
+**Proven** (`power_among_the_doubles`, `eleven`, `light_among_the_fifteen`). If the total carries
+besides the power `V^κ` of the size of the box, the product of all the doubles of a box of `n`
+dimensions is too big by `2^((2ⁿ − 1 − n)·κ)`, whatever the size and the shape. And `2ⁿ − 1 − n` is
+the number of the doubles that cross more than one wall: `0`, `1`, `4`, `11` for one, two, three and
+four dimensions. So in four dimensions the product is too big by `2^(11·κ)`, a factor `2^κ` for each
+of the eleven that Section 2 leaves out.
+
+**Proven** (`one_direction_leaves_nothing`). *Time alone.* With one direction there is one crossing,
+and it is the box doubled all round. So the crossing number of a world of one direction is `1`,
+whatever the world is: light and mass leave the same. What tells them apart begins with a second
+direction.
+
+*Light.* Take `U(1)` on a box with `V` places, at a weak charge. Then, up to a constant for each
+place, a constant for the box, and the fluxes,
+
+    Z(Λ)  =  V^{1/2} / det′(−Δ) ,
+
+where `det′` is the product of the levels of `−Δ` on the places without the constant wave (derived
+here by hand; it is the known form of the total on a flat torus [20–22]).
+
+The steps. The field has `4 V` directions. The turns of the places move it along `V − 1` of them,
+and the volume they sweep is `det′(−Δ)^{1/2}` for the way a turn moves the links, and `V^{−1/2}` for
+the constant turn that moves nothing. The constant fields fill a cell of volume `(2π)⁴ / V`, and
+each of the four is `V^{1/2}` times as long as its value, so they give `V² / V = V`. The three waves
+that are left at every other place of the spectrum give `det′(−Δ)^{−3/2}`. Together that is
+`V^{1/2} · det′(−Δ)^{−1}`.
+
+The levels obey the law by themselves: every wave that is left out is left out fifteen times on one
+side, and `14 + 1` times on the other. The power `V^{1/2}` is what the four constant fields and the
+one constant turn leave over; it stands where the units stand in the class numbers. So for light
+
+    III(Λ)  =  2^(11/2)  =  45.2548… ,
+
+`√2` for each of the eleven, with no size, no shape and no charge in it. On a cube, at the charge
+that light has, `1/137`, the fluxes change it by less than one part in `10⁴⁰`.
+
+The numbers. A numerical record of 2026-12-24 (not a statement of the library; `fifteen-record.py`).
+*Free waves*: on boxes with the sides `3, 3, 3, 3` and `2, 3, 4, 5` and on one skew box, at
+`m² = 0.01, 1, 7`, the two sides of the law agree to `10⁻¹²` in the logarithm. *Light*: worked out
+from the links, with no formula put in, the number is `2` to the power `5.5000000000` on three
+straight boxes and a skew one. *A world with a dial*: Ising's magnet in two dimensions, where the
+number is `Z₁ Z₂ Z₃ / ( Z² · Z(2Λ) )` and can be worked out exactly:
+
+| side of the box | ordered, `K = 0.48` | at the edge | disordered, `K = 0.40` |
+|---|---|---|---|
+| 8 | 1.049011 | 1.159174 | 1.097156 |
+| 16 | 1.007410 | 1.156891 | 1.014108 |
+| 32 | 1.000100 | 1.156350 | 1.000104 |
+| 128 | 1.000000 | 1.156183 | 1.000000 |
+| endless | 1 | 1.156172111 | 1 |
+
+On both sides of the edge, where the magnet has a gap, the number goes to `1`, on the ordered side
+with its two ground states as well. At the edge, where the gap closes, it stays up. *The bar*: the
+estimates of 10.3 close at `A = 0.1076 = 1/9.30`, so `1/10` is near the end of this road; it is not
+claimed to be the best bar.
+
+### 10.7 What Section 10 establishes
+
+*With no hypothesis.* For every compact group, every continuous unitary representation, every
+setting and every side: the doubling law from the bar `1/10` with the factor `10`; nothing in the
+end, or more than a tenth; the gap from one box at `1/10`; and that the open step may be asked at
+`1/10`, or as a chain that loses `1/38` at every rung. The law of the fifteen for whatever meets
+nothing.
+
+*Derived by hand.* That the crossing number goes to `1` where a box is cold, and that for light at
+a weak charge it is `2^(11/2)`.
+
+*Not proved.* That there is a box at `1/10` at settings beyond every bound. So `UnboundedCold`, and
+the gap of the continuum field, stay open here.
+
+### 10.8 Works that stand beside this one
+
+The step of 2.5, from a length to its double by the squares of the levels, was found in several
+places in the autumn of 2026. In a proof of the gap of the spin chain of Haldane, dated 24 September
+and made public on 6 October 2026, two ratios of totals close on each other under doubling; Tasaki
+gives an account of it [23], and the ratio itself goes back to Gu and Wen [24]. Ursachi has the step
+for the `O(3)` model in two dimensions, with a bar and with the alternative of 10.4 [25]; Grover has
+it in every dimension [26]; Maloney has it for `SU(3)` in four dimensions [27]; and Bhattacharjee
+and others reduce the gap of `SU(2)` to one inequality between two boxes [28]. The modules of the
+library that carry 2.5 to 2.7 were derived independently of these and date from 12 to 14 November
+2026. In 2.6, and in the works named as far as they were read for this section, the walls of the box
+are crossed one at a time.
+
+### 10.9 Where each name stands
+
+The other definitions and lemmas of the module are, in its order: `sg`, `sg_zero`, `sg_one`,
+`zmod2_cases`, `sg_add`, `sg_eq`, `ch`, `ch_zero_right`, `ch_add_right`, `ch_add_left`, `ch_eq`,
+`ch_symm`, `abs_ch`, `sum_ch`, `small_branch`, `reach`, `reach'`, `linear_form`, `num_step`,
+`under_top`, `start`, `part`, `levels_with_signs`, `hol`, `hol_inv`, `boxWeight`, `total`,
+`continuous_boxWeight`, `total_relabel`, `turned`, `turned_zero_cons`, `turned_succ_cons`,
+`reachSite`, `turn`, `succ_ediv`, `reachSite_step`, `reachSite_eq_iff`, `reachSite_surjective`,
+`tot`, `tot_eq_of_ways`, `chains_last`, `cycles_last`, `moveLink`, `moveLink_apply`,
+`shiftSite3D_add`, `integral_move`, `halfSpat3D_move`, `moveMode`, `rawSliceFeat_move`,
+`avgSliceFeat_move`, `gramSlice_move`, `gramTurned`, `tot_eq_trace`, `moveMode_zero`,
+`moveMode_add`, `turnMat`, `turnMat_mul`, `turnMat_zero`, `turnMat_add`, `turnMat_transpose`,
+`turnMat_comm`, `gramSlice_posSemidef`, `half`, `turn_half_add`, `turn_half_zero`,
+`tot_double_le_sq`, `tot_pos`, `hs`, `hs_self`, `hs_succ_self`, `hs_succ_ne`, `swap_symm_zero`,
+`swap_symm_self`, `swap_symm_ne`, `straight_swap`, `slice_swap`, `ext`, `first`, `ch_ext`,
+`half_zero`, `tot_slice_sq`, `tot_slice_lin`, `tot_congr`, `tot_zero_eq_poly`,
+`polyAxis0Defect_law`, `swapDefect4D_eq_exact`, `kept`, `kept_nonneg`, `par`, `count_doubles`,
+`par_eq_zero_iff`, `stays`, `reachCrossed`, `crossed_snd`, `reachCrossed_step`,
+`reachCrossed_eq_iff`, `reachCrossed_surjective`, `crossedTotal`.
+
+| Names | Module of `LEAN/aperanton/Aperanton/` |
+|---|---|
+| `crossed`, `crossed_one_wall`, `crossedTotal`, `crossingNumber`, `fifteen`; `halves`, `one_step`, `law_of_levels`, `levels_with_signs`; `total`, `total_relabel`, `total_eq_of_reach`, `turned`, `tot`, `tot_eq_trace`, `tot_eq_trace_pow`, `box_levels`, `turned_swap`, `turned_down`; `tot_law`, `polyAxis0Defect_law`, `swapDefect4D_double_le`, `swapDefect4D_double_le_ten_sq`; `kept`, `kept_squares`, `forgets_of_le_tenth`, `nothing_or_a_tenth`, `least_kept`, `mass_from_one_box`, `cold_of_tenth`, `unboundedCold_iff_tenth`, `chain_may_lose`, `cold_beyond_every_bound_of_chain`; `sum_over_doubles`, `law_of_the_fifteen`, `power_among_the_doubles`, `eleven`, `light_among_the_fifteen`, `one_direction_leaves_nothing`, `count_stays`, `what_winds`; `sg`, `sg_zero`, `sg_one`, `zmod2_cases`, `sg_add`, `sg_eq`, `ch`, `ch_zero_right`, `ch_add_right`, `ch_add_left`, `ch_eq`, `ch_symm`, `abs_ch`, `sum_ch`, `small_branch`, `reach`, `reach'`, `linear_form`, `num_step`, `under_top`, `start`, `part`, `hol`, `hol_inv`, `boxWeight`, `continuous_boxWeight`, `turned_zero_cons`, `turned_succ_cons`, `reachSite`, `turn`, `succ_ediv`, `reachSite_step`, `reachSite_eq_iff`, `reachSite_surjective`, `tot_eq_of_ways`, `chains_last`, `cycles_last`, `moveLink`, `moveLink_apply`, `shiftSite3D_add`, `integral_move`, `halfSpat3D_move`, `moveMode`, `rawSliceFeat_move`, `avgSliceFeat_move`, `gramSlice_move`, `gramTurned`, `moveMode_zero`, `moveMode_add`, `turnMat`, `turnMat_mul`, `turnMat_zero`, `turnMat_add`, `turnMat_transpose`, `turnMat_comm`, `gramSlice_posSemidef`, `half`, `turn_half_add`, `turn_half_zero`, `tot_double_le_sq`, `tot_pos`, `hs`, `hs_self`, `hs_succ_self`, `hs_succ_ne`, `swap_symm_zero`, `swap_symm_self`, `swap_symm_ne`, `straight_swap`, `slice_swap`, `ext`, `first`, `ch_ext`, `half_zero`, `tot_slice_sq`, `tot_slice_lin`, `tot_congr`, `tot_zero_eq_poly`, `swapDefect4D_eq_exact`, `kept_nonneg`, `par`, `count_doubles`, `par_eq_zero_iff`, `stays`, `reachCrossed`, `crossed_snd`, `reachCrossed_step`, `reachCrossed_eq_iff`, `reachCrossed_surjective` | `FifteenDoublesOfABoxAndTheBarOneTenth4D` |
+| `swapDefect4D_double_le_sq_of_le_one_fortyfifth` | `OptimalFourDimSymBoxContraction4D` |
+| `UnboundedCold` | `UnboundedColdCouplings4D` |
+
 ---
 
 ## References
@@ -20129,5 +21065,76 @@ Mathematical Physics 31 (1973), 83–112.
 
 [6] K. Osterwalder and R. Schrader, Axioms for Euclidean Green's functions II, Communications
 in Mathematical Physics 42 (1975), 281–305.
+
+[7] E. Schrödinger, Über die Umkehrung der Naturgesetze, Sitzungsberichte der Preussischen
+Akademie der Wissenschaften, Physikalisch-mathematische Klasse (1931), 144–153.
+
+[8] F. London, Zur Theorie und Systematik der Molekularkräfte, Zeitschrift für Physik 63 (1930),
+245–279.
+
+[9] E. H. Lieb and W. E. Thirring, Universal nature of van der Waals forces for Coulomb systems,
+Physical Review A 34 (1986), 40–46.
+
+[10] A. A. Migdal, Recursion equations in gauge field theories, JETP 69 (1975), 810–822.
+
+[11] L. P. Kadanoff, Notes on Migdal's recursion formulas, Annals of Physics 100 (1976), 359–394.
+
+[12] K. R. Ito, Permanent quark confinement in four-dimensional hierarchical lattice gauge
+theories of Migdal–Kadanoff type, Physical Review Letters 55 (1985), 558–561.
+
+[13] V. F. Müller and J. Schiemann, Convergence of Migdal–Kadanoff iterations in non-abelian
+lattice gauge models, Communications in Mathematical Physics 97 (1985), 605–614.
+
+[14] V. F. Müller and J. Schiemann, Convergence of Migdal–Kadanoff iterations: a simple and
+general proof, Letters in Mathematical Physics 15 (1988), 289–295.
+
+[15] A. H. Guth, Existence proof of a nonconfining phase in four-dimensional U(1) lattice gauge
+theory, Physical Review D 21 (1980), 2291–2307.
+
+[16] J. Fröhlich and T. Spencer, Massless phases and symmetry restoration in abelian gauge
+theories and spin systems, Communications in Mathematical Physics 83 (1982), 411–454.
+
+[17] E. T. Tomboulis, Confinement for all values of the coupling in four-dimensional SU(2) gauge
+theory, arXiv:0707.2179 (2007).
+
+[18] K. R. Ito and E. Seiler, On the recent paper on quark confinement by Tomboulis,
+arXiv:0711.4930 (2007).
+
+[19] H. Weber, Elliptische Functionen und algebraische Zahlen, Vieweg, Braunschweig (1891).
+
+[20] E. Verlinde, Global aspects of electric-magnetic duality, Nuclear Physics B 455 (1995),
+211–225.
+
+[21] E. Witten, On S-duality in abelian gauge theory, Selecta Mathematica 1 (1995), 383–410.
+
+[22] L. Dolan and Y. Sun, Electric-magnetic duality of abelian gauge theory on the four-torus, from
+the fivebrane on T² × T⁴, via their partition functions, Journal of High Energy Physics 06 (2015),
+134.
+
+[23] H. Tasaki, expository note on OpenAI's proof of the Haldane gap, 18 October 2026,
+https://haltasaki.github.io/writings/AI/OpenAI_Haldane_DT.pdf.
+
+[24] Z.-C. Gu and X.-G. Wen, Tensor-entanglement-filtering renormalization approach and
+symmetry-protected topological order, Physical Review B 80 (2009), 155131.
+
+[25] A.-S. Ursachi, The two-dimensional O(3) sigma model: a volume-uniform mass-gap certificate and
+the one inequality that remains, Research Square, rs-11440706 (21 October 2026).
+
+[26] T. Grover, Extensions of the Haldane gap proof: higher dimensions, near degeneracy, fermions
+and tensor-network states, arXiv:2611.07400 (5 November 2026).
+
+[27] M. Maloney, A one-box purity criterion, with threshold 1/48, for the transfer-matrix gap of
+four-dimensional SU(3) lattice gauge theory, Zenodo (28 November 2026),
+https://doi.org/10.5281/zenodo.24628312.
+
+[28] D. Bhattacharjee, U. Bhattacharya, J. M. Lockwood, T. Romanov, I. J. Sessford and
+S. Singha Roy, Proof of the Yang–Mills mass gap from a finite-volume bound, Preprints.org
+202611.1282, version 4 (8 December 2026), https://doi.org/10.20944/preprints202611.1282.v4.
+
+[29] S. Kuroda, Über die Klassenzahlen algebraischer Zahlkörper, Nagoya Mathematical Journal 1
+(1950), 1–10.
+
+[30] R. Brauer, Beziehungen zwischen Klassenzahlen von Teilkörpern eines galoisschen Körpers,
+Mathematische Nachrichten 4 (1951), 158–174.
 
 Claude (Anthropic) was used to assist the development of this research.

@@ -1,0 +1,11 @@
+import Aperanton.MeanOverTheGaugeMembersOfAClosedChainOfCharactersOfSU2ContractedOneSiteAtATime4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.ClosedChainOfCharactersContracted4D.integral_chi_conj
+#print axioms Aperanton.ClosedChainOfCharactersContracted4D.integral_chi_inv_pair
+#print axioms Aperanton.ClosedChainOfCharactersContracted4D.continuous_chain
+#print axioms Aperanton.ClosedChainOfCharactersContracted4D.integral_contract_site
+#print axioms Aperanton.ClosedChainOfCharactersContracted4D.integral_contract_site_pair
+#print axioms Aperanton.ClosedChainOfCharactersContracted4D.integral_close_site
+#print axioms Aperanton.ClosedChainOfCharactersContracted4D.integral_four_chain

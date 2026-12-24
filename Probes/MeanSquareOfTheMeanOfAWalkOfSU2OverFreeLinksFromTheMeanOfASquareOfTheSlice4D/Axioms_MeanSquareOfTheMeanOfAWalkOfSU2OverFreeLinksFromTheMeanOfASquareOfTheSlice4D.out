@@ -1,0 +1,79 @@
+'Aperanton.MeanSquareOfTheMeanOfAWalkOverFreeLinks4D.prod_map_filter_mem_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanSquareOfTheMeanOfAWalkOverFreeLinks4D.prod_map_fst_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanSquareOfTheMeanOfAWalkOverFreeLinks4D.prod_le_inv_card_mul_sum_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanSquareOfTheMeanOfAWalkOverFreeLinks4D.integral_sq_le_of_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanSquareOfTheMeanOfAWalkOverFreeLinks4D.stapleSize' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanSquareOfTheMeanOfAWalkOverFreeLinks4D.stapleSize_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanSquareOfTheMeanOfAWalkOverFreeLinks4D.stapleSize_eq_of_polar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanSquareOfTheMeanOfAWalkOverFreeLinks4D.stapleSize_le_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanSquareOfTheMeanOfAWalkOverFreeLinks4D.continuous_stapleSize' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanSquareOfTheMeanOfAWalkOverFreeLinks4D.linkLev' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.MeanSquareOfTheMeanOfAWalkOverFreeLinks4D.linkLev_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanSquareOfTheMeanOfAWalkOverFreeLinks4D.su2_linkMean_eq_linkLev' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanSquareOfTheMeanOfAWalkOverFreeLinks4D.linkLev_eq_sqrt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanSquareOfTheMeanOfAWalkOverFreeLinks4D.continuous_linkLev' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanSquareOfTheMeanOfAWalkOverFreeLinks4D.su2_scaledUnitary_linkMean_lev' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanSquareOfTheMeanOfAWalkOverFreeLinks4D.spatW_wilsonP_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanSquareOfTheMeanOfAWalkOverFreeLinks4D.integrable_mul_spatW' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanSquareOfTheMeanOfAWalkOverFreeLinks4D.scaledUnitary_meanProd_scales' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanSquareOfTheMeanOfAWalkOverFreeLinks4D.trace_walkMat_fund' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanSquareOfTheMeanOfAWalkOverFreeLinks4D.su2_norm_integral_walk_le_levels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanSquareOfTheMeanOfAWalkOverFreeLinks4D.su2_abs_integral_walk_le_levels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanSquareOfTheMeanOfAWalkOverFreeLinks4D.condLink_stars' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanSquareOfTheMeanOfAWalkOverFreeLinks4D.integral_stars_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanSquareOfTheMeanOfAWalkOverFreeLinks4D.integral_prod_linkLev_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanSquareOfTheMeanOfAWalkOverFreeLinks4D.su2_integral_condList_walk_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanSquareOfTheMeanOfAWalkOverFreeLinks4D.su2_integral_condList_walk_sq_le_of_line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanSquareOfTheMeanOfAWalkOverFreeLinks4D.su2_integral_condList_walk_sq_le_of_square_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

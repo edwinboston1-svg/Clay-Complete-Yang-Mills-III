@@ -1,0 +1,10 @@
+'Aperanton.EndTheoremOfSU2WithTheStepsOfItsTwoPointFunctionAndTwoLimitsOfItsStressField4D.CoverSplitVarianceStepsAndTwoStressLimitsLayer2AHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndTheoremOfSU2WithTheStepsOfItsTwoPointFunctionAndTwoLimitsOfItsStressField4D.su2_coverSplitVarianceStepsAndStressLimitsLayer2AHyp_of_two_stress_limits_twoLoop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndTheoremOfSU2WithTheStepsOfItsTwoPointFunctionAndTwoLimitsOfItsStressField4D.su2_complete_of_cold_schedule_split_steps_and_two_stress_limits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

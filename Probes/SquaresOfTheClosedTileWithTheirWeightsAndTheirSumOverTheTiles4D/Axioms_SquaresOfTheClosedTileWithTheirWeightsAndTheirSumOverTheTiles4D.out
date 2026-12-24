@@ -1,0 +1,97 @@
+'Aperanton.SquaresOfTheClosedTileWithTheirWeightsAndTheirSumOverTheTiles4D.natCast_eq_iff_mod' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.SquaresOfTheClosedTileWithTheirWeightsAndTheirSumOverTheTiles4D.side_pos' depends on axioms: [propext]
+'Aperanton.SquaresOfTheClosedTileWithTheirWeightsAndTheirSumOverTheTiles4D.sum_tile_range_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaresOfTheClosedTileWithTheirWeightsAndTheirSumOverTheTiles4D.sum_zmod_val' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaresOfTheClosedTileWithTheirWeightsAndTheirSumOverTheTiles4D.sum_zmod_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaresOfTheClosedTileWithTheirWeightsAndTheirSumOverTheTiles4D.tileCoord' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.SquaresOfTheClosedTileWithTheirWeightsAndTheirSumOverTheTiles4D.axisWgt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaresOfTheClosedTileWithTheirWeightsAndTheirSumOverTheTiles4D.crossWgt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaresOfTheClosedTileWithTheirWeightsAndTheirSumOverTheTiles4D.tileCoord_axis' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.SquaresOfTheClosedTileWithTheirWeightsAndTheirSumOverTheTiles4D.tileCoord_cross' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.SquaresOfTheClosedTileWithTheirWeightsAndTheirSumOverTheTiles4D.sum_axis_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaresOfTheClosedTileWithTheirWeightsAndTheirSumOverTheTiles4D.crossWgt_reflect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaresOfTheClosedTileWithTheirWeightsAndTheirSumOverTheTiles4D.crossWgt_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaresOfTheClosedTileWithTheirWeightsAndTheirSumOverTheTiles4D.sum_cross_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaresOfTheClosedTileWithTheirWeightsAndTheirSumOverTheTiles4D.val_add_one_of_lt' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.SquaresOfTheClosedTileWithTheirWeightsAndTheirSumOverTheTiles4D.shiftSite4D_backSite_of_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaresOfTheClosedTileWithTheirWeightsAndTheirSumOverTheTiles4D.backSite_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaresOfTheClosedTileWithTheirWeightsAndTheirSumOverTheTiles4D.tileSite_shiftSite4D' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.SquaresOfTheClosedTileWithTheirWeightsAndTheirSumOverTheTiles4D.pullSite' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.SquaresOfTheClosedTileWithTheirWeightsAndTheirSumOverTheTiles4D.pullSite_even_even' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.SquaresOfTheClosedTileWithTheirWeightsAndTheirSumOverTheTiles4D.pullSite_odd_even' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.SquaresOfTheClosedTileWithTheirWeightsAndTheirSumOverTheTiles4D.pullSite_even_odd' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.SquaresOfTheClosedTileWithTheirWeightsAndTheirSumOverTheTiles4D.pullSite_odd_odd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaresOfTheClosedTileWithTheirWeightsAndTheirSumOverTheTiles4D.plaquetteHolonomy4D_mk' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.SquaresOfTheClosedTileWithTheirWeightsAndTheirSumOverTheTiles4D.tilePull_odd'' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.SquaresOfTheClosedTileWithTheirWeightsAndTheirSumOverTheTiles4D.s_word_odd_even' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaresOfTheClosedTileWithTheirWeightsAndTheirSumOverTheTiles4D.s_word_even_odd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaresOfTheClosedTileWithTheirWeightsAndTheirSumOverTheTiles4D.s_word_odd_odd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaresOfTheClosedTileWithTheirWeightsAndTheirSumOverTheTiles4D.s_holonomy_tilePull' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaresOfTheClosedTileWithTheirWeightsAndTheirSumOverTheTiles4D.tileWgt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaresOfTheClosedTileWithTheirWeightsAndTheirSumOverTheTiles4D.count_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaresOfTheClosedTileWithTheirWeightsAndTheirSumOverTheTiles4D.sum_pull_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaresOfTheClosedTileWithTheirWeightsAndTheirSumOverTheTiles4D.tileSquares' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaresOfTheClosedTileWithTheirWeightsAndTheirSumOverTheTiles4D.tileSum_tileSquares' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaresOfTheClosedTileWithTheirWeightsAndTheirSumOverTheTiles4D.continuous_tileSquares' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaresOfTheClosedTileWithTheirWeightsAndTheirSumOverTheTiles4D.le_of_tileWgt_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquaresOfTheClosedTileWithTheirWeightsAndTheirSumOverTheTiles4D.tileSquares_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

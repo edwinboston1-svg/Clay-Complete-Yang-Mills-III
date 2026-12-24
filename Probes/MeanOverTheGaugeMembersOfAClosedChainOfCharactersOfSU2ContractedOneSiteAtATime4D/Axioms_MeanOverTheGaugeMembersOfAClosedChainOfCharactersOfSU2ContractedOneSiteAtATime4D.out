@@ -1,0 +1,22 @@
+'Aperanton.ClosedChainOfCharactersContracted4D.integral_chi_conj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClosedChainOfCharactersContracted4D.integral_chi_inv_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClosedChainOfCharactersContracted4D.continuous_chain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClosedChainOfCharactersContracted4D.integral_contract_site' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClosedChainOfCharactersContracted4D.integral_contract_site_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClosedChainOfCharactersContracted4D.integral_close_site' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClosedChainOfCharactersContracted4D.integral_four_chain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,7 @@
+'Aperanton.StepsOfTheTwoPointFunctionBeyondTheReachOfItsLawFromViolationsOfScaling4D.twoPointStepsBeyondReach_of_scaling_violation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepsOfTheTwoPointFunctionBeyondTheReachOfItsLawFromViolationsOfScaling4D.su2_twoPointCarry_of_scaling_violation_steps_beyond_reach_twoLoop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

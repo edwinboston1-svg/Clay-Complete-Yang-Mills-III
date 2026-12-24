@@ -1,0 +1,33 @@
+'Aperanton.LargestVarianceOfTheCopiesOfAFunctionOfTheClosedTileUnderTheLawOfTheSlice4D.tileSite3' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.LargestVarianceOfTheCopiesOfAFunctionOfTheClosedTileUnderTheLawOfTheSlice4D.closedTileLink3' does not depend on any axioms
+'Aperanton.LargestVarianceOfTheCopiesOfAFunctionOfTheClosedTileUnderTheLawOfTheSlice4D.tilePull3' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.LargestVarianceOfTheCopiesOfAFunctionOfTheClosedTileUnderTheLawOfTheSlice4D.update_consSite4D_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LargestVarianceOfTheCopiesOfAFunctionOfTheClosedTileUnderTheLawOfTheSlice4D.tileSite_consSite4D_zero' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.LargestVarianceOfTheCopiesOfAFunctionOfTheClosedTileUnderTheLawOfTheSlice4D.sliceAt_zero_tilePull' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LargestVarianceOfTheCopiesOfAFunctionOfTheClosedTileUnderTheLawOfTheSlice4D.closedTileLink_consSite4D_zero' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.LargestVarianceOfTheCopiesOfAFunctionOfTheClosedTileUnderTheLawOfTheSlice4D.sliceLawMean_const_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LargestVarianceOfTheCopiesOfAFunctionOfTheClosedTileUnderTheLawOfTheSlice4D.sliceLawCov_const_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LargestVarianceOfTheCopiesOfAFunctionOfTheClosedTileUnderTheLawOfTheSlice4D.sliceLawCov_torus_tiles_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LargestVarianceOfTheCopiesOfAFunctionOfTheClosedTileUnderTheLawOfTheSlice4D.sum_tiles_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LargestVarianceOfTheCopiesOfAFunctionOfTheClosedTileUnderTheLawOfTheSlice4D.sliceLawCov_combination_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LargestVarianceOfTheCopiesOfAFunctionOfTheClosedTileUnderTheLawOfTheSlice4D.sliceLawCov_tile_combination_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

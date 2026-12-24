@@ -1,0 +1,21 @@
+import Aperanton.SectorsOfTheClosedWalksOfFourLinksInTheSpinExpansionOfTheLayerOfSU24D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.SectorsOfTheFourLinkWalks4D.shift_apply_self
+#print axioms Aperanton.SectorsOfTheFourLinkWalks4D.shift_apply_of_ne
+#print axioms Aperanton.SectorsOfTheFourLinkWalks4D.site_ne_of_apply_ne
+#print axioms Aperanton.SectorsOfTheFourLinkWalks4D.zmod_add_one_ne_self
+#print axioms Aperanton.SectorsOfTheFourLinkWalks4D.square_sites
+#print axioms Aperanton.SectorsOfTheFourLinkWalks4D.prod_four_of_support
+#print axioms Aperanton.SectorsOfTheFourLinkWalks4D.chi_linkArg_rev
+#print axioms Aperanton.SectorsOfTheFourLinkWalks4D.integral_square_chain
+#print axioms Aperanton.SectorsOfTheFourLinkWalks4D.sector_square
+#print axioms Aperanton.SectorsOfTheFourLinkWalks4D.sector_sqChar
+#print axioms Aperanton.SectorsOfTheFourLinkWalks4D.sum_feat_sqChar
+#print axioms Aperanton.SectorsOfTheFourLinkWalks4D.zmod_four_steps
+#print axioms Aperanton.SectorsOfTheFourLinkWalks4D.shift_four
+#print axioms Aperanton.SectorsOfTheFourLinkWalks4D.line_sites
+#print axioms Aperanton.SectorsOfTheFourLinkWalks4D.walkVal_lineWalk_four
+#print axioms Aperanton.SectorsOfTheFourLinkWalks4D.sector_line
+#print axioms Aperanton.SectorsOfTheFourLinkWalks4D.sum_feat_lineChar

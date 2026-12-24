@@ -1,0 +1,25 @@
+'Aperanton.LimitOfTheTwoPointFunctionOfSU2AlongTheRungsFromItsStepsBeyondTheReachOfItsLaw4D.tendsto_of_summable_relative_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfTheTwoPointFunctionOfSU2AlongTheRungsFromItsStepsBeyondTheReachOfItsLaw4D.abs_limit_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfTheTwoPointFunctionOfSU2AlongTheRungsFromItsStepsBeyondTheReachOfItsLaw4D.scaled_limit_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfTheTwoPointFunctionOfSU2AlongTheRungsFromItsStepsBeyondTheReachOfItsLaw4D.eventually_levels_within_reach_few' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfTheTwoPointFunctionOfSU2AlongTheRungsFromItsStepsBeyondTheReachOfItsLaw4D.eventually_exists_beyond_reach' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfTheTwoPointFunctionOfSU2AlongTheRungsFromItsStepsBeyondTheReachOfItsLaw4D.su2_twoPoint_tendsto_of_steps_beyond_reach' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfTheTwoPointFunctionOfSU2AlongTheRungsFromItsStepsBeyondTheReachOfItsLaw4D.su2_twoPoint_limit_law_of_steps_beyond_reach' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfTheTwoPointFunctionOfSU2AlongTheRungsFromItsStepsBeyondTheReachOfItsLaw4D.su2_exists_twoPoint_limit_of_steps_beyond_reach' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

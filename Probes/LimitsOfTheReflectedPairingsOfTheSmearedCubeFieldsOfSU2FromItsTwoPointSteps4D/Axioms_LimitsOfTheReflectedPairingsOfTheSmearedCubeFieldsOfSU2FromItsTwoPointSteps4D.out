@@ -1,0 +1,58 @@
+'Aperanton.LimitsOfTheReflectedPairingsOfTheSmearedCubeFieldsOfSU2FromItsTwoPointSteps4D.tendsto_integral_mul_of_bounded_on_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitsOfTheReflectedPairingsOfTheSmearedCubeFieldsOfSU2FromItsTwoPointSteps4D.reflPairFam' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitsOfTheReflectedPairingsOfTheSmearedCubeFieldsOfSU2FromItsTwoPointSteps4D.reflPairFam_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitsOfTheReflectedPairingsOfTheSmearedCubeFieldsOfSU2FromItsTwoPointSteps4D.reflPairFam_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitsOfTheReflectedPairingsOfTheSmearedCubeFieldsOfSU2FromItsTwoPointSteps4D.reflPairFam_bdd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitsOfTheReflectedPairingsOfTheSmearedCubeFieldsOfSU2FromItsTwoPointSteps4D.reflPairFam_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitsOfTheReflectedPairingsOfTheSmearedCubeFieldsOfSU2FromItsTwoPointSteps4D.reflPairTest' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitsOfTheReflectedPairingsOfTheSmearedCubeFieldsOfSU2FromItsTwoPointSteps4D.reflPairTest_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitsOfTheReflectedPairingsOfTheSmearedCubeFieldsOfSU2FromItsTwoPointSteps4D.reflPairTest_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitsOfTheReflectedPairingsOfTheSmearedCubeFieldsOfSU2FromItsTwoPointSteps4D.rungSmeared_refl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitsOfTheReflectedPairingsOfTheSmearedCubeFieldsOfSU2FromItsTwoPointSteps4D.rungPairing_eq_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitsOfTheReflectedPairingsOfTheSmearedCubeFieldsOfSU2FromItsTwoPointSteps4D.window_of_reflected_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitsOfTheReflectedPairingsOfTheSmearedCubeFieldsOfSU2FromItsTwoPointSteps4D.abs_torusPair_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitsOfTheReflectedPairingsOfTheSmearedCubeFieldsOfSU2FromItsTwoPointSteps4D.measurable_torusPair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitsOfTheReflectedPairingsOfTheSmearedCubeFieldsOfSU2FromItsTwoPointSteps4D.su2_rungPairing_tendsto_of_steps_beyond_reach' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitsOfTheReflectedPairingsOfTheSmearedCubeFieldsOfSU2FromItsTwoPointSteps4D.su2_stressThreePointLimits_of_steps_beyond_reach' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitsOfTheReflectedPairingsOfTheSmearedCubeFieldsOfSU2FromItsTwoPointSteps4D.StressTwoLimitsAtSmallSupports' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitsOfTheReflectedPairingsOfTheSmearedCubeFieldsOfSU2FromItsTwoPointSteps4D.su2_stressThreePointLimits_of_steps_and_small_supports' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitsOfTheReflectedPairingsOfTheSmearedCubeFieldsOfSU2FromItsTwoPointSteps4D.su2_stressThreePointLimits_of_steps_and_small_supports_twoLoop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

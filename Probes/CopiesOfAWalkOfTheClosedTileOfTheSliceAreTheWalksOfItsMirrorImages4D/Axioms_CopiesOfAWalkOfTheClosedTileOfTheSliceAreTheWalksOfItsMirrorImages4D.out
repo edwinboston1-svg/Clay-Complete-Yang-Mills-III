@@ -1,0 +1,11 @@
+'Aperanton.CopiesOfAWalkOfTheClosedTileOfTheSliceAreTheWalksOfItsMirrorImages4D.pullStep3' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.CopiesOfAWalkOfTheClosedTileOfTheSliceAreTheWalksOfItsMirrorImages4D.dirVal_inv' depends on axioms: [propext]
+'Aperanton.CopiesOfAWalkOfTheClosedTileOfTheSliceAreTheWalksOfItsMirrorImages4D.dirVal_tilePull3' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.CopiesOfAWalkOfTheClosedTileOfTheSliceAreTheWalksOfItsMirrorImages4D.walkVal_tilePull3' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.CopiesOfAWalkOfTheClosedTileOfTheSliceAreTheWalksOfItsMirrorImages4D.walkVal_congr' depends on axioms: [propext]
+'Aperanton.CopiesOfAWalkOfTheClosedTileOfTheSliceAreTheWalksOfItsMirrorImages4D.covW_walk_copies_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
