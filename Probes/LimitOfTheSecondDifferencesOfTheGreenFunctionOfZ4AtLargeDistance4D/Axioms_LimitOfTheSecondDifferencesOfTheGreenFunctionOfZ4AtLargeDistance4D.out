@@ -1,0 +1,142 @@
+'Aperanton.LimitOfTheSecondDifferencesOfTheGreenFunctionOfZ4AtLargeDistance4D.tendsto_normSq_cofinite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfTheSecondDifferencesOfTheGreenFunctionOfZ4AtLargeDistance4D.eventually_one_le_normSq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfTheSecondDifferencesOfTheGreenFunctionOfZ4AtLargeDistance4D.tendsto_inv_normSq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfTheSecondDifferencesOfTheGreenFunctionOfZ4AtLargeDistance4D.sq_coord_le_normSq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfTheSecondDifferencesOfTheGreenFunctionOfZ4AtLargeDistance4D.tendsto_coord_div_normSq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfTheSecondDifferencesOfTheGreenFunctionOfZ4AtLargeDistance4D.infNorm_le_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfTheSecondDifferencesOfTheGreenFunctionOfZ4AtLargeDistance4D.Small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfTheSecondDifferencesOfTheGreenFunctionOfZ4AtLargeDistance4D.Small.congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfTheSecondDifferencesOfTheGreenFunctionOfZ4AtLargeDistance4D.small_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfTheSecondDifferencesOfTheGreenFunctionOfZ4AtLargeDistance4D.small_coord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfTheSecondDifferencesOfTheGreenFunctionOfZ4AtLargeDistance4D.Small.add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfTheSecondDifferencesOfTheGreenFunctionOfZ4AtLargeDistance4D.Small.const_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfTheSecondDifferencesOfTheGreenFunctionOfZ4AtLargeDistance4D.Small.neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfTheSecondDifferencesOfTheGreenFunctionOfZ4AtLargeDistance4D.Small.sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfTheSecondDifferencesOfTheGreenFunctionOfZ4AtLargeDistance4D.rem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfTheSecondDifferencesOfTheGreenFunctionOfZ4AtLargeDistance4D.rem_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfTheSecondDifferencesOfTheGreenFunctionOfZ4AtLargeDistance4D.tendsto_rem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfTheSecondDifferencesOfTheGreenFunctionOfZ4AtLargeDistance4D.normSq_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfTheSecondDifferencesOfTheGreenFunctionOfZ4AtLargeDistance4D.normSq_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfTheSecondDifferencesOfTheGreenFunctionOfZ4AtLargeDistance4D.normSq_unshift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfTheSecondDifferencesOfTheGreenFunctionOfZ4AtLargeDistance4D.sS' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfTheSecondDifferencesOfTheGreenFunctionOfZ4AtLargeDistance4D.sA' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfTheSecondDifferencesOfTheGreenFunctionOfZ4AtLargeDistance4D.sB' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfTheSecondDifferencesOfTheGreenFunctionOfZ4AtLargeDistance4D.kr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfTheSecondDifferencesOfTheGreenFunctionOfZ4AtLargeDistance4D.s1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfTheSecondDifferencesOfTheGreenFunctionOfZ4AtLargeDistance4D.s2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfTheSecondDifferencesOfTheGreenFunctionOfZ4AtLargeDistance4D.s4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfTheSecondDifferencesOfTheGreenFunctionOfZ4AtLargeDistance4D.normSq_site3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfTheSecondDifferencesOfTheGreenFunctionOfZ4AtLargeDistance4D.normSq_site1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfTheSecondDifferencesOfTheGreenFunctionOfZ4AtLargeDistance4D.normSq_site4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfTheSecondDifferencesOfTheGreenFunctionOfZ4AtLargeDistance4D.normSq_site2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfTheSecondDifferencesOfTheGreenFunctionOfZ4AtLargeDistance4D.small_sS' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfTheSecondDifferencesOfTheGreenFunctionOfZ4AtLargeDistance4D.small_sA' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfTheSecondDifferencesOfTheGreenFunctionOfZ4AtLargeDistance4D.small_sB' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfTheSecondDifferencesOfTheGreenFunctionOfZ4AtLargeDistance4D.small_s1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfTheSecondDifferencesOfTheGreenFunctionOfZ4AtLargeDistance4D.small_s4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfTheSecondDifferencesOfTheGreenFunctionOfZ4AtLargeDistance4D.small_s2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfTheSecondDifferencesOfTheGreenFunctionOfZ4AtLargeDistance4D.sR' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfTheSecondDifferencesOfTheGreenFunctionOfZ4AtLargeDistance4D.small_sR' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfTheSecondDifferencesOfTheGreenFunctionOfZ4AtLargeDistance4D.hess' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfTheSecondDifferencesOfTheGreenFunctionOfZ4AtLargeDistance4D.hess_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfTheSecondDifferencesOfTheGreenFunctionOfZ4AtLargeDistance4D.abs_kr_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfTheSecondDifferencesOfTheGreenFunctionOfZ4AtLargeDistance4D.abs_hess_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfTheSecondDifferencesOfTheGreenFunctionOfZ4AtLargeDistance4D.phi_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfTheSecondDifferencesOfTheGreenFunctionOfZ4AtLargeDistance4D.tendsto_dd_phi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfTheSecondDifferencesOfTheGreenFunctionOfZ4AtLargeDistance4D.tendsto_scaled_diff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfTheSecondDifferencesOfTheGreenFunctionOfZ4AtLargeDistance4D.tendsto_dd_green' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

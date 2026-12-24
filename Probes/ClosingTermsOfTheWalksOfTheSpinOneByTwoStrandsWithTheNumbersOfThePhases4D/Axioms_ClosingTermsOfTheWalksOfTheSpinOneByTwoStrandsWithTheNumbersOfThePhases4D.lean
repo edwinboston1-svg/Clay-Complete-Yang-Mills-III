@@ -1,0 +1,19 @@
+import Aperanton.ClosingTermsOfTheWalksOfTheSpinOneByTwoStrandsWithTheNumbersOfThePhases4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.TwoStrandsOfTheSpinOne4D.alive
+#print axioms Aperanton.TwoStrandsOfTheSpinOne4D.alive_pos
+#print axioms Aperanton.TwoStrandsOfTheSpinOne4D.alive_update
+#print axioms Aperanton.TwoStrandsOfTheSpinOne4D.Efun
+#print axioms Aperanton.TwoStrandsOfTheSpinOne4D.startVal
+#print axioms Aperanton.TwoStrandsOfTheSpinOne4D.Kc2
+#print axioms Aperanton.TwoStrandsOfTheSpinOne4D.Kc1
+#print axioms Aperanton.TwoStrandsOfTheSpinOne4D.Efun_alive_eq
+#print axioms Aperanton.TwoStrandsOfTheSpinOne4D.map_Efun
+#print axioms Aperanton.TwoStrandsOfTheSpinOne4D.map_startVal
+#print axioms Aperanton.TwoStrandsOfTheSpinOne4D.Efun_nonneg
+#print axioms Aperanton.TwoStrandsOfTheSpinOne4D.startVal_nonneg
+#print axioms Aperanton.TwoStrandsOfTheSpinOne4D.followsW_base
+#print axioms Aperanton.TwoStrandsOfTheSpinOne4D.closing_le_second_strand_start
+#print axioms Aperanton.TwoStrandsOfTheSpinOne4D.half_sum_closSum_le_twoStrand

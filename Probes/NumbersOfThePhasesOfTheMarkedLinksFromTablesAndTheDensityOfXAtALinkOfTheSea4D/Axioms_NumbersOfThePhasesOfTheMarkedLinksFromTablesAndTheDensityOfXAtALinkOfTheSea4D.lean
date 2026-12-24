@@ -1,0 +1,20 @@
+import Aperanton.NumbersOfThePhasesOfTheMarkedLinksFromTablesAndTheDensityOfXAtALinkOfTheSea4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.NumbersOfThePhasesFromTables4D.linkPP_update_add
+#print axioms Aperanton.NumbersOfThePhasesFromTables4D.linkPP_update_smul
+#print axioms Aperanton.NumbersOfThePhasesFromTables4D.closSum_update_add
+#print axioms Aperanton.NumbersOfThePhasesFromTables4D.closSum_update_smul
+#print axioms Aperanton.NumbersOfThePhasesFromTables4D.stepLook
+#print axioms Aperanton.NumbersOfThePhasesFromTables4D.stepLook_sp
+#print axioms Aperanton.NumbersOfThePhasesFromTables4D.stepLook_nonneg
+#print axioms Aperanton.NumbersOfThePhasesFromTables4D.half_sum_flagVal_le_table
+#print axioms Aperanton.NumbersOfThePhasesFromTables4D.hE_of_tables
+#print axioms Aperanton.NumbersOfThePhasesFromTables4D.ceilOff_le_nuC_of_count
+#print axioms Aperanton.NumbersOfThePhasesFromTables4D.ceilOn_congr
+#print axioms Aperanton.NumbersOfThePhasesFromTables4D.wmean_closing_le_ceil
+#print axioms Aperanton.NumbersOfThePhasesFromTables4D.wmean_closing_le_second_strand
+#print axioms Aperanton.NumbersOfThePhasesFromTables4D.famMean_le_sea
+#print axioms Aperanton.NumbersOfThePhasesFromTables4D.seaMul_nil
+#print axioms Aperanton.NumbersOfThePhasesFromTables4D.famMean_X_le

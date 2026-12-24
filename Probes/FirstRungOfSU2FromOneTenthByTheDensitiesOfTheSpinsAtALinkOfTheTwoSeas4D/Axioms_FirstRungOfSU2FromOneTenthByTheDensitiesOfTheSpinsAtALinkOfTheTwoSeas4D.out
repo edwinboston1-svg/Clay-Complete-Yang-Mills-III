@@ -1,0 +1,54 @@
+'Aperanton.FirstRungFromTheDensitiesOfTheTwoSeas4D.seaSys_of_SeaOK' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRungFromTheDensitiesOfTheTwoSeas4D.gSys_of_GOK' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRungFromTheDensitiesOfTheTwoSeas4D.gSys_of_G2OK' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRungFromTheDensitiesOfTheTwoSeas4D.relc_target' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRungFromTheDensitiesOfTheTwoSeas4D.potsOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FirstRungFromTheDensitiesOfTheTwoSeas4D.sumAll_AD_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRungFromTheDensitiesOfTheTwoSeas4D.sumErase_AD_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRungFromTheDensitiesOfTheTwoSeas4D.start_two_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRungFromTheDensitiesOfTheTwoSeas4D.stage_num' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FirstRungFromTheDensitiesOfTheTwoSeas4D.stage_num_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRungFromTheDensitiesOfTheTwoSeas4D.potsW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FirstRungFromTheDensitiesOfTheTwoSeas4D.cert_W' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FirstRungFromTheDensitiesOfTheTwoSeas4D.dens_X_W' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FirstRungFromTheDensitiesOfTheTwoSeas4D.dens_two_W' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRungFromTheDensitiesOfTheTwoSeas4D.dens_stage_W' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRungFromTheDensitiesOfTheTwoSeas4D.densities_W' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRungFromTheDensitiesOfTheTwoSeas4D.potsH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FirstRungFromTheDensitiesOfTheTwoSeas4D.cert_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FirstRungFromTheDensitiesOfTheTwoSeas4D.dens_X_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FirstRungFromTheDensitiesOfTheTwoSeas4D.dens_two_H' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRungFromTheDensitiesOfTheTwoSeas4D.dens_stage_H' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRungFromTheDensitiesOfTheTwoSeas4D.densities_H' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRungFromTheDensitiesOfTheTwoSeas4D.su2_first_rung_from_tenth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

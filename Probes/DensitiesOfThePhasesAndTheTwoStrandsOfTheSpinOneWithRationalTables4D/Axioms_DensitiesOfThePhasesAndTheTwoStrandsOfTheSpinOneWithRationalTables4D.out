@@ -1,0 +1,18 @@
+'Aperanton.TwoStrandsWithRationalTables4D.densNum' depends on axioms: [propext, Quot.sound]
+'Aperanton.TwoStrandsWithRationalTables4D.map_densNum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoStrandsWithRationalTables4D.map_Kc2' depends on axioms: [propext, Quot.sound]
+'Aperanton.TwoStrandsWithRationalTables4D.map_Kc1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoStrandsWithRationalTables4D.Efun_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoStrandsWithRationalTables4D.startVal_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoStrandsWithRationalTables4D.Kc2_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoStrandsWithRationalTables4D.Kc1_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoStrandsWithRationalTables4D.snn_inv_h2P_sub_X' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoStrandsWithRationalTables4D.seaMul_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoStrandsWithRationalTables4D.shape_seaFam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoStrandsWithRationalTables4D.famMean_seaFam_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoStrandsWithRationalTables4D.followsW_of_src' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoStrandsWithRationalTables4D.ceilOn_weaken' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoStrandsWithRationalTables4D.half_sum_closSum_le_rat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

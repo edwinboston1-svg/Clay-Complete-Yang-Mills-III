@@ -1,0 +1,6 @@
+import Aperanton.DensityOfTheSpinOneHalfAtALinkOfASeaOfSU2ByThePotentialOfTheWalksWithTheBranch4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.DensityOfTheSpinOneHalfAtALink4D.linkPP_update_one_le
+#print axioms Aperanton.DensityOfTheSpinOneHalfAtALink4D.linkPP_X_le_of_potential

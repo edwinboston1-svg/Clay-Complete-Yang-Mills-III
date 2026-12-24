@@ -1,0 +1,46 @@
+import Aperanton.ClosingTermsOfTheWalksWithMarkedLinksByTheSeriesOfThePlainWalks4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.ClosingTermsWithMarkedLinks4D.walkSer
+#print axioms Aperanton.ClosingTermsWithMarkedLinks4D.walkSer_zero
+#print axioms Aperanton.ClosingTermsWithMarkedLinks4D.walkSer_succ
+#print axioms Aperanton.ClosingTermsWithMarkedLinks4D.walkSer_nonneg
+#print axioms Aperanton.ClosingTermsWithMarkedLinks4D.countSeries_pow_succ
+#print axioms Aperanton.ClosingTermsWithMarkedLinks4D.walkSer_succ_eq_countSeries
+#print axioms Aperanton.ClosingTermsWithMarkedLinks4D.sum_erase_atS_le_sum_follows
+#print axioms Aperanton.ClosingTermsWithMarkedLinks4D.potSum_le_phase
+#print axioms Aperanton.ClosingTermsWithMarkedLinks4D.phaseG
+#print axioms Aperanton.ClosingTermsWithMarkedLinks4D.phaseG_of_mem
+#print axioms Aperanton.ClosingTermsWithMarkedLinks4D.phaseG_of_notMem
+#print axioms Aperanton.ClosingTermsWithMarkedLinks4D.phaseG_nonneg
+#print axioms Aperanton.ClosingTermsWithMarkedLinks4D.phaseVal
+#print axioms Aperanton.ClosingTermsWithMarkedLinks4D.phaseVal_of_mem
+#print axioms Aperanton.ClosingTermsWithMarkedLinks4D.phaseVal_of_notMem
+#print axioms Aperanton.ClosingTermsWithMarkedLinks4D.phaseVal_nonneg
+#print axioms Aperanton.ClosingTermsWithMarkedLinks4D.phaseVal_le_add
+#print axioms Aperanton.ClosingTermsWithMarkedLinks4D.sum_follows_phaseVal_le
+#print axioms Aperanton.ClosingTermsWithMarkedLinks4D.phaseVal_step
+#print axioms Aperanton.ClosingTermsWithMarkedLinks4D.potSum_le_phaseVal
+#print axioms Aperanton.ClosingTermsWithMarkedLinks4D.nonSea
+#print axioms Aperanton.ClosingTermsWithMarkedLinks4D.sp_mem_nonSea
+#print axioms Aperanton.ClosingTermsWithMarkedLinks4D.flagE
+#print axioms Aperanton.ClosingTermsWithMarkedLinks4D.flagE_of_alive
+#print axioms Aperanton.ClosingTermsWithMarkedLinks4D.flagE_of_not
+#print axioms Aperanton.ClosingTermsWithMarkedLinks4D.flagE_nonneg
+#print axioms Aperanton.ClosingTermsWithMarkedLinks4D.flagVal
+#print axioms Aperanton.ClosingTermsWithMarkedLinks4D.flagVal_nonneg
+#print axioms Aperanton.ClosingTermsWithMarkedLinks4D.potSum_le_flags
+#print axioms Aperanton.ClosingTermsWithMarkedLinks4D.sum_flagE_mul
+#print axioms Aperanton.ClosingTermsWithMarkedLinks4D.corrSer
+#print axioms Aperanton.ClosingTermsWithMarkedLinks4D.corrSer_nonneg
+#print axioms Aperanton.ClosingTermsWithMarkedLinks4D.walkSer_phaseG_le
+#print axioms Aperanton.ClosingTermsWithMarkedLinks4D.half_sum_phaseVal_le
+#print axioms Aperanton.ClosingTermsWithMarkedLinks4D.half_sum_phaseVal_le_reach
+#print axioms Aperanton.ClosingTermsWithMarkedLinks4D.sum_followsW_mul_countSeries
+#print axioms Aperanton.ClosingTermsWithMarkedLinks4D.corrSer_add
+#print axioms Aperanton.ClosingTermsWithMarkedLinks4D.corrCount
+#print axioms Aperanton.ClosingTermsWithMarkedLinks4D.corrSer_eq_sum
+#print axioms Aperanton.ClosingTermsWithMarkedLinks4D.corrCount_add
+#print axioms Aperanton.ClosingTermsWithMarkedLinks4D.corrCount_le
+#print axioms Aperanton.ClosingTermsWithMarkedLinks4D.corrSer_le_head_tail

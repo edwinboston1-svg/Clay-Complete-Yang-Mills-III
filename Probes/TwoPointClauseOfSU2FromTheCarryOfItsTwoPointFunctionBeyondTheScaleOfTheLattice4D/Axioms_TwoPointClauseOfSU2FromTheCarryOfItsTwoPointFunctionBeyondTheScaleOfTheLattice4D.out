@@ -1,0 +1,113 @@
+'Aperanton.TwoPointClauseOfSU2FromTheCarryOfItsTwoPointFunctionBeyondTheScaleOfTheLattice4D.scaleBox_cube' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TwoPointClauseOfSU2FromTheCarryOfItsTwoPointFunctionBeyondTheScaleOfTheLattice4D.clause_box_eq' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TwoPointClauseOfSU2FromTheCarryOfItsTwoPointFunctionBeyondTheScaleOfTheLattice4D.two_le_half_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPointClauseOfSU2FromTheCarryOfItsTwoPointFunctionBeyondTheScaleOfTheLattice4D.siteCorr_box_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPointClauseOfSU2FromTheCarryOfItsTwoPointFunctionBeyondTheScaleOfTheLattice4D.siteCorr_two_eq_cov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPointClauseOfSU2FromTheCarryOfItsTwoPointFunctionBeyondTheScaleOfTheLattice4D.iterCoarse_eq_siteCorr_torus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPointClauseOfSU2FromTheCarryOfItsTwoPointFunctionBeyondTheScaleOfTheLattice4D.torusPair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPointClauseOfSU2FromTheCarryOfItsTwoPointFunctionBeyondTheScaleOfTheLattice4D.cellGap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPointClauseOfSU2FromTheCarryOfItsTwoPointFunctionBeyondTheScaleOfTheLattice4D.idxSite_one_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPointClauseOfSU2FromTheCarryOfItsTwoPointFunctionBeyondTheScaleOfTheLattice4D.abs_floor_sub_floor_sub_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPointClauseOfSU2FromTheCarryOfItsTwoPointFunctionBeyondTheScaleOfTheLattice4D.sq_coord_le_euclidNormSq4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPointClauseOfSU2FromTheCarryOfItsTwoPointFunctionBeyondTheScaleOfTheLattice4D.abs_coord_le_of_euclidNormSq4_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPointClauseOfSU2FromTheCarryOfItsTwoPointFunctionBeyondTheScaleOfTheLattice4D.cellGap_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPointClauseOfSU2FromTheCarryOfItsTwoPointFunctionBeyondTheScaleOfTheLattice4D.normSq_cellGap_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPointClauseOfSU2FromTheCarryOfItsTwoPointFunctionBeyondTheScaleOfTheLattice4D.ratio_normSq_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPointClauseOfSU2FromTheCarryOfItsTwoPointFunctionBeyondTheScaleOfTheLattice4D.abs_pow_four_sub_one_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPointClauseOfSU2FromTheCarryOfItsTwoPointFunctionBeyondTheScaleOfTheLattice4D.scaled_law_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPointClauseOfSU2FromTheCarryOfItsTwoPointFunctionBeyondTheScaleOfTheLattice4D.level_estimate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPointClauseOfSU2FromTheCarryOfItsTwoPointFunctionBeyondTheScaleOfTheLattice4D.clause_weight_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPointClauseOfSU2FromTheCarryOfItsTwoPointFunctionBeyondTheScaleOfTheLattice4D.weight_mul_model_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPointClauseOfSU2FromTheCarryOfItsTwoPointFunctionBeyondTheScaleOfTheLattice4D.log_le_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPointClauseOfSU2FromTheCarryOfItsTwoPointFunctionBeyondTheScaleOfTheLattice4D.log_ratio_at_distance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPointClauseOfSU2FromTheCarryOfItsTwoPointFunctionBeyondTheScaleOfTheLattice4D.log_ge_of_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPointClauseOfSU2FromTheCarryOfItsTwoPointFunctionBeyondTheScaleOfTheLattice4D.eta_two_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPointClauseOfSU2FromTheCarryOfItsTwoPointFunctionBeyondTheScaleOfTheLattice4D.level_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPointClauseOfSU2FromTheCarryOfItsTwoPointFunctionBeyondTheScaleOfTheLattice4D.carry_combine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPointClauseOfSU2FromTheCarryOfItsTwoPointFunctionBeyondTheScaleOfTheLattice4D.exists_level' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPointClauseOfSU2FromTheCarryOfItsTwoPointFunctionBeyondTheScaleOfTheLattice4D.eventually_coupling_spacing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPointClauseOfSU2FromTheCarryOfItsTwoPointFunctionBeyondTheScaleOfTheLattice4D.tendsto_const_mul_sqrt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPointClauseOfSU2FromTheCarryOfItsTwoPointFunctionBeyondTheScaleOfTheLattice4D.tendsto_window_mul_spacing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPointClauseOfSU2FromTheCarryOfItsTwoPointFunctionBeyondTheScaleOfTheLattice4D.eventually_side_of_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPointClauseOfSU2FromTheCarryOfItsTwoPointFunctionBeyondTheScaleOfTheLattice4D.su2_level_estimate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPointClauseOfSU2FromTheCarryOfItsTwoPointFunctionBeyondTheScaleOfTheLattice4D.TwoPointCarry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPointClauseOfSU2FromTheCarryOfItsTwoPointFunctionBeyondTheScaleOfTheLattice4D.su2_two_point_clause_of_carry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPointClauseOfSU2FromTheCarryOfItsTwoPointFunctionBeyondTheScaleOfTheLattice4D.CoverTwoPointCarryLayer2AHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPointClauseOfSU2FromTheCarryOfItsTwoPointFunctionBeyondTheScaleOfTheLattice4D.su2_coverSpanningCutSetLayer2AHyp_of_carry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPointClauseOfSU2FromTheCarryOfItsTwoPointFunctionBeyondTheScaleOfTheLattice4D.one_loop_relation_twoLoop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPointClauseOfSU2FromTheCarryOfItsTwoPointFunctionBeyondTheScaleOfTheLattice4D.su2_coverSpanningCutSetLayer2AHyp_of_carry_twoLoop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,11 @@
+'Aperanton.StatesOfTheMarkedLink4D.Desc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StatesOfTheMarkedLink4D.nxD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StatesOfTheMarkedLink4D.brD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StatesOfTheMarkedLink4D.polyD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StatesOfTheMarkedLink4D.validD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StatesOfTheMarkedLink4D.heightD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StatesOfTheMarkedLink4D.validD_nxD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StatesOfTheMarkedLink4D.validD_brD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StatesOfTheMarkedLink4D.heightD_nxD_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StatesOfTheMarkedLink4D.heightD_brD_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

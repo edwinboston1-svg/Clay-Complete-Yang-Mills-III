@@ -1,0 +1,22 @@
+'Aperanton.TwoPointClauseOfSU2AtTheScaleOfTheLatticeWithTheConstantOfTheClause4D.clause_form_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPointClauseOfSU2AtTheScaleOfTheLatticeWithTheConstantOfTheClause4D.scaled_radius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPointClauseOfSU2AtTheScaleOfTheLatticeWithTheConstantOfTheClause4D.clause_expression' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPointClauseOfSU2AtTheScaleOfTheLatticeWithTheConstantOfTheClause4D.ratio_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPointClauseOfSU2AtTheScaleOfTheLatticeWithTheConstantOfTheClause4D.tail_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPointClauseOfSU2AtTheScaleOfTheLatticeWithTheConstantOfTheClause4D.window_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoPointClauseOfSU2AtTheScaleOfTheLatticeWithTheConstantOfTheClause4D.su2_clause_form_at_the_lattice_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

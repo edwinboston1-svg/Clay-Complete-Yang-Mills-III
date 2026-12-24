@@ -1,0 +1,35 @@
+import Aperanton.ClassesOfThePairsOfSquaresOfTheSliceOfSideFourAndTheSharperSumOverThePairs4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.ClassesOfPairsOfSquares4D.trL_neg_trL
+#print axioms Aperanton.ClassesOfPairsOfSquares4D.trL_injective
+#print axioms Aperanton.ClassesOfPairsOfSquares4D.trL_snd
+#print axioms Aperanton.ClassesOfPairsOfSquares4D.farC
+#print axioms Aperanton.ClassesOfPairsOfSquares4D.farC_trP
+#print axioms Aperanton.ClassesOfPairsOfSquares4D.noCommon
+#print axioms Aperanton.ClassesOfPairsOfSquares4D.noCommon_trP
+#print axioms Aperanton.ClassesOfPairsOfSquares4D.bridgeP
+#print axioms Aperanton.ClassesOfPairsOfSquares4D.bridgeP_trP
+#print axioms Aperanton.ClassesOfPairsOfSquares4D.farSomeC
+#print axioms Aperanton.ClassesOfPairsOfSquares4D.farSomeC_trP
+#print axioms Aperanton.ClassesOfPairsOfSquares4D.apartP
+#print axioms Aperanton.ClassesOfPairsOfSquares4D.apartP_trP
+#print axioms Aperanton.ClassesOfPairsOfSquares4D.oneFreeP
+#print axioms Aperanton.ClassesOfPairsOfSquares4D.oneFreeP_trP
+#print axioms Aperanton.ClassesOfPairsOfSquares4D.wgt
+#print axioms Aperanton.ClassesOfPairsOfSquares4D.wgt_trP
+#print axioms Aperanton.ClassesOfPairsOfSquares4D.sum_wgt_trP
+#print axioms Aperanton.ClassesOfPairsOfSquares4D.farLink_of_farC
+#print axioms Aperanton.ClassesOfPairsOfSquares4D.farFromSome_of_farSomeC
+#print axioms Aperanton.ClassesOfPairsOfSquares4D.sq_le_of_abs_le
+#print axioms Aperanton.ClassesOfPairsOfSquares4D.covW_sq_le_wgt
+#print axioms Aperanton.ClassesOfPairsOfSquares4D.sum_wgt_base
+#print axioms Aperanton.ClassesOfPairsOfSquares4D.sum_wgt_side_four
+#print axioms Aperanton.ClassesOfPairsOfSquares4D.card_cand2_side_four
+#print axioms Aperanton.ClassesOfPairsOfSquares4D.sum_covW_square_row_le_of_sums
+#print axioms Aperanton.ClassesOfPairsOfSquares4D.sum_covW_square_row_le_classes
+#print axioms Aperanton.ClassesOfPairsOfSquares4D.sum_pairs_four_link_walks_le_classes
+#print axioms Aperanton.ClassesOfPairsOfSquares4D.su2_second_rung_from_tenth_of_rest_classes
+#print axioms Aperanton.ClassesOfPairsOfSquares4D.sqrt_add_sqrt_sq_lt_classes
+#print axioms Aperanton.ClassesOfPairsOfSquares4D.su2_second_rung_from_tenth_of_rest_classes_at

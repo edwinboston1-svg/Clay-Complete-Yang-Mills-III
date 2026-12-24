@@ -1,0 +1,52 @@
+'Aperanton.ShortDistanceLawOfATwoPointFunctionFromItsLatticeScaleLawAndItsCarry4D.clause_form_bound_gen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShortDistanceLawOfATwoPointFunctionFromItsLatticeScaleLawAndItsCarry4D.clause_expression_gen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShortDistanceLawOfATwoPointFunctionFromItsLatticeScaleLawAndItsCarry4D.level_estimate_gen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShortDistanceLawOfATwoPointFunctionFromItsLatticeScaleLawAndItsCarry4D.level_total_gen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShortDistanceLawOfATwoPointFunctionFromItsLatticeScaleLawAndItsCarry4D.window_geometry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShortDistanceLawOfATwoPointFunctionFromItsLatticeScaleLawAndItsCarry4D.eventually_coupling_spacing_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShortDistanceLawOfATwoPointFunctionFromItsLatticeScaleLawAndItsCarry4D.shortDistance_of_law_and_carry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShortDistanceLawOfATwoPointFunctionFromItsLatticeScaleLawAndItsCarry4D.cAFCube_pos_of_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShortDistanceLawOfATwoPointFunctionFromItsLatticeScaleLawAndItsCarry4D.cAFCube_mul_scale_mul_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShortDistanceLawOfATwoPointFunctionFromItsLatticeScaleLawAndItsCarry4D.TwoPointLawAndCarry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShortDistanceLawOfATwoPointFunctionFromItsLatticeScaleLawAndItsCarry4D.two_point_clause_of_law_and_carry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShortDistanceLawOfATwoPointFunctionFromItsLatticeScaleLawAndItsCarry4D.CoverTwoPointLawAndCarryLayer2AHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShortDistanceLawOfATwoPointFunctionFromItsLatticeScaleLawAndItsCarry4D.coverSpanningCutSetLayer2AHyp_of_law_and_carry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShortDistanceLawOfATwoPointFunctionFromItsLatticeScaleLawAndItsCarry4D.coverSpanningCutSetLayer2AHyp_of_law_and_carry_twoLoop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShortDistanceLawOfATwoPointFunctionFromItsLatticeScaleLawAndItsCarry4D.scale_cancel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShortDistanceLawOfATwoPointFunctionFromItsLatticeScaleLawAndItsCarry4D.su2_twoPointLawAndCarry_of_carry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ShortDistanceLawOfATwoPointFunctionFromItsLatticeScaleLawAndItsCarry4D.su2_twoPointLawAndCarry_at_group_constant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

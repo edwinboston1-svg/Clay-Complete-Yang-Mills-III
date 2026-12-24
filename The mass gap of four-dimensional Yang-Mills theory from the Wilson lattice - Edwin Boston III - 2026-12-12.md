@@ -17864,6 +17864,32 @@ relation of one loop the carry gives `TwoPointLawAndCarry` with the constant `1/
 on two statements: the law of the pair at the lattice scale, with the constant
 `N_g / (12 π⁴ d²)`, and the carry.
 
+**Proven** (`complete_of_cold_schedule_law_and_carry`,
+`complete_of_cold_schedule_annulus_orders_law_and_carry`,
+`CoverAnnulusOrdersLawAndCarryLayer2AHyp`, `coverAnnulusOrdersLayer2AHyp_of_law_and_carry`,
+`coverAnnulusOrdersLayer2AHyp_of_law_and_carry_twoLoop`). *The complete theory for every group,
+with the law of the pair and the carry in the place of the third statement.* Let the group be
+a simply connected compact simple Lie group, with a datum `L` whose representation is
+injective, so that its carrier `F` is faithful. From one cold schedule `ColdSchedule F M b e`,
+the bundle `CoverTwoPointLawAndCarryLayer2AHyp` along the schedule of two loops of that cold
+schedule, and the tower statement
+`FreeBaseTowerClassLayer3BAtScheduleLimitHyp`, on the tori of any `K` with `m ≤ K m`, the three
+structures `GroundedYangMills4D`, `ClayCompleteYangMills4D` and `ClayCompleteFaithfulYangMills4D`
+are inhabited (`complete_of_cold_schedule_law_and_carry`). The cold schedule gives the three
+facts on `b` and `e` that the bundle takes, the bundle gives `CoverSpanningCutSetLayer2AHyp`, and
+the rest is `complete_of_cold_schedule_and_spanning_cut_set`.
+
+The form with moment bounds reads the same. `CoverAnnulusOrdersLawAndCarryLayer2AHyp` is
+`CoverAnnulusOrdersLayer2AHyp` with the law and the carry `TwoPointLawAndCarry`, at the constant
+of the group, in the place of its third statement. It gives `CoverAnnulusOrdersLayer2AHyp` along
+settings with the relation of one loop (`coverAnnulusOrdersLayer2AHyp_of_law_and_carry`) and
+along every faithful schedule of two loops whose correction tends to zero
+(`coverAnnulusOrdersLayer2AHyp_of_law_and_carry_twoLoop`); with the cold schedule and the tower
+statement it gives the three structures
+(`complete_of_cold_schedule_annulus_orders_law_and_carry`). The three inputs are hypotheses of
+both statements. For SU(2) the law of the pair is a theorem, and the second input asks, in the
+place of its third statement, the carry alone.
+
 **Proven** (`hasDerivAt_expect_mul_exp`, `hasDerivAt_expect_exp`, `dialMean`, `dialCov`,
 `dialMean_zero`, `hasDerivAt_dialMean_zero`, `hasDerivAt_dialCov_zero`, `readsUpperHalf_mul_exp`,
 `expect_reflected_dial_nonneg`, `dialMean_reflected_nonneg`,
@@ -18547,6 +18573,172 @@ chart field of the five faces against itself, and what is left carries one more 
 number `fourthBound` is about `213.6`; `curlCost` is `21233664` at `R = 0` and `46650359808` at
 `R = 1`.
 
+**Proven** (`abs_mul_sub_mul_le`, `prod_four_near`, `proj_faces`, `quadKernel_eq`, `ax`, `ax_zero`,
+`ax_of_ne`, `ax_sub`, `ax_cast`, `normSq_ax`, `infNorm_ax`, `tt0`, `tt_ax`, `pn0`, `pnum_ax`,
+`pim_ax`, `plane_cases`, `pn0_off`, `pn0_diag`, `abs_pn0_le`, `pn0_diag_four`, `sum_pn0_four`,
+`entry_near_pim`, `fe`, `axis_entry`, `sum_cubeFace4`, `cycle_diag1`, `cycle_diag2`, `cycle_diag3`,
+`main_cycle1`, `main_cycle2`, `main_cycle3`, `sum_sub_const4`, `sum4_lower`, `cycle1_lower`,
+`cycle2_lower`, `cycle3_lower`, `cyc1`, `cyc2`, `cyc3`, `sum_fe1`, `sum_fe2`, `sum_fe3`,
+`quadKernel_axis`, `axisFloor`, `axisFloor_pos`, `axis_kernel_floor`, `torusQuad`, `torusQuadAt`,
+`torusQuad_of_cells`, `cellCentre`, `cellBound`, `cellBound_nonneg`, `abs_le_cellBound`,
+`cellQuadruple`, `cellQuadruple_props`, `fourPointFloor_of_level_and_carry`, `axisCells`,
+`axisCells_zero`, `axisCells_one`, `axisCells_two`, `axisCells_three`, `axisCells_ne`,
+`axisCells_infNorm_le`, `axis_window`, `idxSite_eq_atSite`, `su2_axis_fourPoint`,
+`FourPointAxisCarry`, `cellGap4`, `FourPointCarry`, `fourPointAxisCarry_of_carry`,
+`su2_fourPointFloor_of_axisCarry`, `su2_fourPointFloor_of_carry`, `su2_hUrs_of_carry`,
+`CoverTwoAndFourPointCarryLayer2AHyp`, `su2_coverSpanningCutSetLayer2AHyp_of_two_carries`,
+`su2_coverSpanningCutSetLayer2AHyp_of_two_carries_twoLoop`). *The four-point floor of the cube field
+from one rung and its carry, for every group; four cubes of SU(2) on a lattice axis; the four-point
+conjunct and the second input of SU(2) from the two carries.* FOUR FACTORS. For real numbers with
+`|a − b| ≤ η`, `|c − d| ≤ δ`, `|b| ≤ B` and `|d| ≤ D`: `|ac − bd| ≤ η (D + δ) + B δ`
+(`abs_mul_sub_mul_le`). So a product of four factors, each within `η ≤ 1` of a number of size at
+most 4, is within `369 η` of the product of the four numbers (`prod_four_near`); 369 is `5⁴ − 4⁴`.
+
+THE KERNEL THROUGH THE ENTRIES. The value of the lattice projection between a face of the cube
+displaced by `x` and a face of the cube displaced by `y` is the entry `entry` of the two faces at
+the displacement `y − x` (`proj_faces`). So the kernel `quadKernel` of four cubes at four sites
+`x₀`, `x₁`, `x₂`, `x₃` is `48⁻⁴` times the sum over four faces `q`, `p`, `u`, `w` of
+
+    3 · ( E₀₁(q,p) E₁₂(p,u) E₂₃(u,w) E₀₃(q,w) + E₀₁(q,p) E₁₃(p,w) E₂₃(u,w) E₀₂(q,u)
+          + E₀₂(q,u) E₁₂(p,u) E₁₃(p,w) E₀₃(q,w) )        (`quadKernel_eq`),
+
+where the entry written with the two indices `i`, `k` is taken at the displacement from the site `i`
+to the site `k`: three cycles of four entries.
+
+THE LATTICE AXIS. Write `ax` for the site `(n, 0, 0, 0)` of the axis of the knob 0: its coordinate
+at the knob 0 is `n` and its other coordinates are zero (`ax_zero`, `ax_of_ne`), the difference of
+two such sites is the site of the difference (`ax_sub`), its coordinate at `μ` is `n` times the
+Kronecker symbol of 0 and `μ` (`ax_cast`), its squared length is `n²` (`normSq_ax`) and its sup norm
+is `|n|` (`infNorm_ax`). Let `tt0` be `8 δ₀ᵢ δ₀ⱼ − 2 δᵢⱼ` at two knobs `i`, `j`, and let `pn0` of
+two planes be the combination of four values of `tt0` that the limit numerator `pnum` of the entries
+is of the numerators of the second derivatives of the continuum kernel. On the axis the limit
+numerators are exact: the numerator of the second derivative at `(n, 0, 0, 0)` is `n²` times `tt0`
+(`tt_ax`), `pnum` there is `n²` times `pn0` (`pnum_ax`), and for `n ≠ 0` the limit of `|x|⁴` times
+an entry between two planes is there `pn0` of the two planes over `4π²` (`pim_ax`). A plane is one
+of the six planes of two knobs (`plane_cases`). Between two different planes `pn0` is zero
+(`pn0_off`), and on the diagonal its square is 16 (`pn0_diag`): it is `−4` on the three planes
+through the axis and `4` on the three others. So its absolute value is at most 4 (`abs_pn0_le`), its
+fourth power on the diagonal is 256 (`pn0_diag_four`), and the sum of these fourth powers over the
+six planes is 1536 (`sum_pn0_four`).
+
+THE ENTRIES ON THE AXIS. The limit `tendsto_entry` of an entry at large distance holds for each pair
+of faces, and there are finitely many pairs. So for every `ε > 0` there is `R` such that at every
+site of sup norm at least `R`, for every two faces, `|x|⁴` times the entry is within `ε` of its
+limit (`entry_near_pim`). Write `fe` for `4π² n⁴` times the entry at the site `(n, 0, 0, 0)`. For
+every `η > 0` there is `R` such that at every `n ≥ R` every `fe` is within `η` of `pn0` of the
+planes of its two faces (`axis_entry`).
+
+THE THREE CYCLES. Each plane carries four faces of a cube, so a sum over four faces of a function of
+their four planes is 256 times the sum over four planes (`sum_cubeFace4`). For a kernel `n` on the
+planes that vanishes off the diagonal and a plane `a`, the sum over three planes of each of the
+three cycles through `a` is `n(a, a)⁴` (`cycle_diag1`, `cycle_diag2`, `cycle_diag3`). So each of the
+three sums over four faces of the products of four numerators `pn0` along a cycle is
+`393216 = 256 · 1536` (`main_cycle1`, `main_cycle2`, `main_cycle3`). A sum over four faces of a
+function less a constant is the sum of the function less `331776 = 24⁴` times the constant
+(`sum_sub_const4`). So a sum over four faces whose terms are within `369 η` of the terms of a sum
+equal to 393216 is at least `393216 − 331776 · 369 η` (`sum4_lower`), and each of the three cycle
+sums of four kernels on the faces, each within `η ≤ 1` of `pn0` of the planes, is at least that
+number (`cycle1_lower`, `cycle2_lower`, `cycle3_lower`).
+
+THE KERNEL OF FOUR CUBES ON THE AXIS. Write `cyc1`, `cyc2`, `cyc3` for the three cycle sums over
+four faces of the entries at four sites of the axis. The cycle sums of `fe` at the positions `a`,
+`b`, `c`, `e` are `(4π²)⁴ (abce)⁴` times those of the entries (`sum_fe1`, `sum_fe2`, `sum_fe3`), and
+the kernel at the sites `0`, `t`, `2t`, `3t` of the axis is
+
+    48⁻⁴ · 3 · ( cyc1(t, t, t, 3t) + cyc2(t, 2t, t, 2t) + cyc3(2t, t, 2t, 3t) )        (`quadKernel_axis`).
+
+Let `axisFloor` be `48⁻⁴ · 3 · 200000 / (81 (4π²)⁴)`, a positive number, about `5.7·10⁻¹⁰`
+(`axisFloor_pos`). There is `R` such that for every `t ≥ R`
+
+    axisFloor / t¹⁶ ≤ quadKernel( the sites 0, t, 2t, 3t of the axis )        (`axis_kernel_floor`).
+
+No hypothesis is asked. With `η = 1/1000` each cycle sum of `fe` is at least
+`393216 − 331776 · 369/1000`, above 200000; the first cycle carries the distances `t`, `t`, `t`,
+`3t`, whose fourth powers multiply to `81 t¹⁶`, and the two other cycles are not negative. At four
+equal sites the kernel is held from below by another road (`quadKernel_same`); here it is held at
+four separated sites.
+
+THE FOUR-POINT FUNCTION ON THE BOXES OF THE RUNGS. For a faithful carrier of a compact group and a
+schedule of boxes and settings, write `torusQuad` for the fourth power of the scale
+`canonicalCubeScale` of the rung `m` times the connected four-point function `connSiteCumulant4` of
+the cube field, under Wilson's wave on the box of the rung at the setting of the rung, at the cells
+of four points at the spacing of the rung, and `torusQuadAt` for the same at four given cells; the
+two agree when the cells of the four points are the given cells (`torusQuad_of_cells`).
+
+FOUR BUMPS IN FOUR CELLS. The centre of the cell `k` at the spacing `a` is the point with the
+coordinates `(k + 1/2) a` (`cellCentre`). The sum of the absolute values of the sixteen coordinates
+of four cells is not negative and bounds each of them (`cellBound`, `cellBound_nonneg`,
+`abs_le_cellBound`). For four different cells and `a > 0`, the four bumps `cubeBump4D` of the radius
+`a/4` at the centres of the cells are a separated quadruple of test functions with the separation
+`a/2` (`cellQuadruple`): every point of the support of each bump lies in its cell, the four
+functions are real and not negative, and the product of their integrals is positive
+(`cellQuadruple_props`).
+
+THE FLOOR FROM ONE RUNG AND ITS CARRY. For every compact group, every faithful carrier and every
+schedule with a positive length of the box: let `j₀` be a rung, `n` four different cells and
+`θ < 1`. If `torusQuadAt` at the rung `j₀` at the cells `n` is positive, and at all but finitely
+many rungs `m`, for every four points `x` whose cells at the rung `j₀` are `n`,
+
+    | torusQuad(m; x) − torusQuad(j₀; x) | ≤ θ · | torusQuad(j₀; x) |,
+
+then the floor `CubeFieldFourPointFloorHyp` of the four-point function of the cube field holds
+(`fourPointFloor_of_level_and_carry`): its test functions are the four bumps in the four cells at
+the spacing of the rung `j₀`, and its floor is `1 − θ` times the value at the rung `j₀`.
+
+FOUR CUBES ON AN AXIS UNDER WILSON'S WAVE. Write `axisCells` for the four cells `0`, `t`, `2t`, `3t`
+of the axis (`axisCells_zero`, `axisCells_one`, `axisCells_two`, `axisCells_three`). For `t ≥ 1`
+they are different (`axisCells_ne`), each of sup norm at most `3t` (`axisCells_infNorm_le`), and
+every two of them are between `t` and `8t − 1` apart (`axis_window`). The site of a cell is the site
+of the cell 0 displaced by the cell (`idxSite_eq_atSite`). For SU(2), `t ≥ 2`, a box of even side
+`M = 2m ≥ 16 (t³⁴)³⁶`, `m ≥ 2`, `β ≥ (t³⁴)³⁰⁰`, the kernel at the sites `0`, `t`, `2t`, `3t` of the
+axis at least `axisFloor / t¹⁶`, and `4 quadPrice ≤ t · axisFloor²`:
+
+    axisFloor / (2 t¹⁶) ≤ β⁴ · connSiteCumulant4( cube field at the cells 0, t, 2t, 3t of the axis )
+        (`su2_axis_fourPoint`).
+
+It is the law `all_quads` of four cubes at the window `T = t³⁴`: there the error is at most the
+square root of `quadPrice / T`, which is at most half of `axisFloor / t¹⁶` under the last condition.
+The four-point function of four cubes at the distance `t` on an axis is positive, of the size
+`β⁻⁴ t⁻¹⁶`.
+
+THE CARRIES. `FourPointAxisCarry` of a carrier along a schedule: there are window sizes `tⱼ`,
+unbounded, with `tⱼ¹⁰²⁰⁰ ≤ βⱼ` from a rung on, and one `θ < 1`, such that at infinitely many rungs
+`j`: at all but finitely many rungs `m`, for every four points `x` whose cells at the rung `j` are
+the cells `0`, `tⱼ`, `2tⱼ`, `3tⱼ` of the axis,
+`|torusQuad(m; x) − torusQuad(j; x)| ≤ θ |torusQuad(j; x)|`. Write `cellGap4` for the displacement
+of the cells of two of four points. `FourPointCarry`, in the words of the carry `TwoPointCarry` of
+the two-point function: there are window sizes `tⱼ`, monotone and unbounded, with `tⱼ¹⁰²⁰⁰ ≤ βⱼ`
+from a rung on, and errors `ηⱼ → 0`, such that from a rung on: for every four points whose cells are
+pairwise between `tⱼ` and `8tⱼ − 1` apart at the rung `j`, at all but finitely many rungs `m`,
+`|torusQuad(m; x) − torusQuad(j; x)| ≤ ηⱼ |torusQuad(j; x)|`. The second gives the first with
+`θ = 1/2` (`fourPointAxisCarry_of_carry`).
+
+THE FLOOR, THE CONJUNCT AND THE SECOND INPUT OF SU(2). For SU(2) with the plaquette function of the
+fundamental representation and any faithful carrier, along settings with `log(1/aₘ) / βₘ → 1/c`,
+`c > 0`, where `aₘ` is the spacing of the rung `m`: `FourPointAxisCarry` gives
+`CubeFieldFourPointFloorHyp` (`su2_fourPointFloor_of_axisCarry`). So `FourPointCarry` gives it
+(`su2_fourPointFloor_of_carry`), and with it the four-point conjunct of
+`CoverSpanningCutSetLayer2AHyp`: one separated quadruple of test functions and one positive number
+below the absolute value of the fourth Ursell function of the rescaled cube field at every large
+rung (`su2_hUrs_of_carry`). Let `CoverTwoAndFourPointCarryLayer2AHyp` be the bundle of the second
+input with `TwoPointCarry` and `FourPointCarry` in the places of its two-point clause and of its
+four-point conjunct, its two other clauses unchanged. For SU(2) in the fundamental representation,
+with the Killing ratio 4 and the dimension 3, along settings with the one-loop relation
+`log(1/aₘ) / βₘ → 1 / (4 · 11/(24π²))`, that bundle gives `CoverSpanningCutSetLayer2AHyp`
+(`su2_coverSpanningCutSetLayer2AHyp_of_two_carries`). Along every faithful two-loop schedule whose
+correction tends to zero the one-loop relation is a theorem, and the bundle gives
+`CoverSpanningCutSetLayer2AHyp` there (`su2_coverSpanningCutSetLayer2AHyp_of_two_carries_twoLoop`).
+
+The rung `j₀` of the proof is one past four thresholds: the window `t` of the rung is at least the
+`R` of the kernel floor, at least 2, has `4 quadPrice ≤ t · axisFloor²`, and the side of the box of
+the rung is at least `16 (t³⁴)³⁶`, which holds from a rung on by the one-loop relation. The floor of
+the conjunct is `1 − θ` times a positive number that carries the fourth power of the reciprocal of
+the setting of the rung `j₀` and the sixteenth power of the reciprocal of the distance of the four
+cells; the conjunct asks one quadruple and one floor. The statement that this passage takes is the
+carry: that the four-point function at four points a fixed small distance apart, read on the finer
+boxes of the later rungs, keeps within a fixed fraction of its value on the box of the rung where
+that distance is `t` spacings.
+
 ### 7.5 Osterwalder–Schrader reconstruction to Wightman quantum field theory
 
 From any off-diagonal Euclidean Schwinger limit obeying `OffDiagLimitLaws` (linear growth,
@@ -18748,6 +18940,7 @@ consistency (7.5).
 | `plaq_deriv`, `sd_monomial`, `sd_mean`, `sd_force_sq`, `sd_staple_force_sq`, `sd_force_fourth`, `stapleMean`, `stapleSquare`, `stapleVariance`, `forceSquare`, `forceFourth`, `forceCumulant4`, `force_mean`, `force_sq`, `staple_force_sq`, `force_fourth_moment`, `force_fourth_cumulant`, `staple_axis`, `momentOne`, `momentTwo`, `momentOne_nn`, `momentTwo_nn`, `plaq_moment_one`, `plaq_moment_two`, `deficit_mean_le`, `deficit_sq_le`, `stapleMean_le`, `stapleVariance_nn`, `forceConstant`, `forceConstant_nn`, `force_fourth_cumulant_bounds`, `abs_force_cumulant_add_le`, `card_plaquette`, `sum_force_sq`, `mean_force_sq_coefficient` | `FourthCumulantOfTheLinkForceOfSU2AndItsCoefficientInTheInverseCoupling4D` |
 | `mn_const`, `mn_smul`, `mn_sub`, `mn_sum`, `mn_full`, `mark_fixed`, `triple_fixed`, `sum_mark`, `forceCentred`, `forceCentred_cont`, `forceCentred_mean`, `forceCum4`, `beta_mul_forceCum4`, `linkPlane`, `starFace`, `shift_back`, `starFace_mem`, `back_ne`, `starFace_lift_injective`, `star_eq_image`, `star_sum`, `star_box`, `star_quad`, `star_quad_window` | `LinkForceInTheFourPointFunctionWithThreePlaquetteEnergiesAtAFixedDistance4D` |
 | `fin3`, `abs_sub_le_sum`, `chi_entry`, `coord_entry`, `entry01`, `entry11`, `mul00`, `mul10`, `table`, `chi_one`, `quat`, `quat_mul`, `quat_one`, `normSq_quat`, `norm_quat`, `quat_sub_re`, `norm_sub_one_sq`, `imv`, `cr`, `cr_at0`, `cr_at1`, `cr_at2`, `imv_zero`, `imv_add`, `imv_sub`, `imv_mul`, `abs_imv_le`, `cr_half`, `abs_cr_le`, `cr_cont`, `quat_sub_im`, `abs_coord_le`, `linPart`, `quadPart`, `wordSize`, `wordSize_nonneg`, `norm_prod_le_one`, `norm_prod_sub_one_le`, `norm_prod_sub_lin_le`, `norm_prod_sub_quad_le`, `cvec`, `linV`, `defSum`, `quadV`, `cubV`, `quat_prod`, `norm_le_of_mem_map`, `defSum_nonneg`, `lin_re`, `lin_im`, `quad_im`, `abs_linV_le`, `defSum_le`, `abs_cubV_le`, `coord_prod_first`, `coord_prod_second`, `wordSize_sq_le`, `chartLink`, `chartField`, `chartPotential`, `cubeWord`, `curlQuad`, `shifted_eq`, `cubeWord_prod`, `cubeWord_lin`, `cubeWord_quad`, `curl_abs`, `curl_sq`, `chartLink_cont`, `cycleDiff_cont`, `curlQuad_cont`, `curl_diff_cont`, `wsum`, `wsum_cont`, `wsum_nonneg`, `Weighted`, `Weighted.add`, `Weighted.of_face`, `Weighted.of_area`, `Weighted.congr`, `Weighted.mono`, `chartLink_weighted`, `cube_weighted`, `fourthBound`, `fourthBound_nn`, `fourth_moment`, `mixed_fourth`, `weighted_step`, `weighted_cube`, `curlCost`, `curlCost_nn`, `curl_second_order`, `conditional_curl` | `CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D` |
+| `abs_mul_sub_mul_le`, `prod_four_near`, `proj_faces`, `quadKernel_eq`, `ax`, `ax_zero`, `ax_of_ne`, `ax_sub`, `ax_cast`, `normSq_ax`, `infNorm_ax`, `tt0`, `tt_ax`, `pn0`, `pnum_ax`, `pim_ax`, `plane_cases`, `pn0_off`, `pn0_diag`, `abs_pn0_le`, `pn0_diag_four`, `sum_pn0_four`, `entry_near_pim`, `fe`, `axis_entry`, `sum_cubeFace4`, `cycle_diag1`, `cycle_diag2`, `cycle_diag3`, `main_cycle1`, `main_cycle2`, `main_cycle3`, `sum_sub_const4`, `sum4_lower`, `cycle1_lower`, `cycle2_lower`, `cycle3_lower`, `cyc1`, `cyc2`, `cyc3`, `sum_fe1`, `sum_fe2`, `sum_fe3`, `quadKernel_axis`, `axisFloor`, `axisFloor_pos`, `axis_kernel_floor`, `torusQuad`, `torusQuadAt`, `torusQuad_of_cells`, `cellCentre`, `cellBound`, `cellBound_nonneg`, `abs_le_cellBound`, `cellQuadruple`, `cellQuadruple_props`, `fourPointFloor_of_level_and_carry`, `axisCells`, `axisCells_zero`, `axisCells_one`, `axisCells_two`, `axisCells_three`, `axisCells_ne`, `axisCells_infNorm_le`, `axis_window`, `idxSite_eq_atSite`, `su2_axis_fourPoint`, `FourPointAxisCarry`, `cellGap4`, `FourPointCarry`, `fourPointAxisCarry_of_carry`, `su2_fourPointFloor_of_axisCarry`, `su2_fourPointFloor_of_carry`, `su2_hUrs_of_carry`, `CoverTwoAndFourPointCarryLayer2AHyp`, `su2_coverSpanningCutSetLayer2AHyp_of_two_carries`, `su2_coverSpanningCutSetLayer2AHyp_of_two_carries_twoLoop` | `FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D` |
 | `WilsonPlanarSquareBox`, `WilsonTwoLoopTwoPointMatch`, `named_statements_of_wilson_statements_along_cold_twoLoop` | `FourthAndSixthStatementsFromWilsonsOwnCorrelators4D` |
 | `box`, `slope`, `slope_pos`, `rate`, `cutoff`, `retained`, `cost`, `cost_summable`, `diagonal_escape`, `Z`, `scaled_cost`, `weighted_summable`, `scaled_cost_zero`, `fullTwo`, `sparseTwo`, `fullFour`, `sparseFour`, `diagonal_excision`, `schedule_floor`, `testFloor`, `cube_floor_iff`, `pairTest`, `sparsePair`, `pair_match_iff`, `wilson_match_iff`, `sourceRate`, `sourceError`, `sparseMoment`, `fullMoment`, `sourceError_nonneg`, `sourceError_summable`, `moment_excision`, `midpointTest`, `midpoint_iff`, `seats`, `witness_powerset`, `escape_powerset`, `ballCap`, `weighted_escape`, `annulusIntegrand`, `annulus_integrand_bound`, `annulusWeight`, `annulus_excision` | `SparseWilsonCubeCorrelators4D` |
 | `hmatch_uvWindow_cAFCube_of_spanningCutSet_logSubgrid`, `uvWindow_goodEvent_and_coverSpanningCutSet_of_named_statements`, `ymExpect4D_totalPlaqDeficit_tail_and_cell_pinch`, `fastCoolSchedule`, `fastCoolSchedule_tendsto_S5_holds_and_refutes_S4_and_S6` | `UVScoreboardSeamFastCoolAndTwoLoopRung4D` |
@@ -18768,6 +18961,7 @@ consistency (7.5).
 | `projected_orders`, `restricted_abs_le_sqrt`, `weighted_transport_at_order_two`, `weighted_transport_at_order_one`, `ordersInUnit`, `rowFloor`, `absoluteOrderTransport_of_ordersInUnit`, `weightedOrderTransport_of_ordersInUnit_and_floor`, `orders_below_of_absolute_transport`, `ordersInUnit_of_weighted`, `su2_weightedOrderTransport_of_ordersInUnit_and_floor`, `su2_largeOrders_of_ordersInUnit`, `su2_spanning_estimate_of_ordersInUnit` | `TransportInTheUnitsOfTheRowFromTheOrdersAtOneRadiusAndAFloor4D` |
 | `scaleBox_cube`, `clause_box_eq`, `two_le_half_side`, `siteCorr_box_congr`, `siteCorr_two_eq_cov`, `iterCoarse_eq_siteCorr_torus`, `torusPair`, `cellGap`, `idxSite_one_eq`, `abs_floor_sub_floor_sub_lt`, `sq_coord_le_euclidNormSq4`, `abs_coord_le_of_euclidNormSq4_le`, `cellGap_window`, `normSq_cellGap_near`, `ratio_normSq_near`, `abs_pow_four_sub_one_le`, `scaled_law_bound`, `level_estimate`, `clause_weight_le`, `weight_mul_model_le`, `log_le_half`, `log_ratio_at_distance`, `log_ge_of_ratio`, `eta_two_le`, `level_total`, `carry_combine`, `exists_level`, `eventually_coupling_spacing`, `tendsto_const_mul_sqrt`, `tendsto_window_mul_spacing`, `eventually_side_of_window`, `su2_level_estimate`, `TwoPointCarry`, `su2_two_point_clause_of_carry`, `CoverTwoPointCarryLayer2AHyp`, `su2_coverSpanningCutSetLayer2AHyp_of_carry`, `one_loop_relation_twoLoop`, `su2_coverSpanningCutSetLayer2AHyp_of_carry_twoLoop` | `TwoPointClauseOfSU2FromTheCarryOfItsTwoPointFunctionBeyondTheScaleOfTheLattice4D` |
 | `clause_form_bound_gen`, `clause_expression_gen`, `level_estimate_gen`, `level_total_gen`, `window_geometry`, `eventually_coupling_spacing_pow`, `shortDistance_of_law_and_carry`, `cAFCube_pos_of_pos`, `cAFCube_mul_scale_mul_slope`, `TwoPointLawAndCarry`, `two_point_clause_of_law_and_carry`, `CoverTwoPointLawAndCarryLayer2AHyp`, `coverSpanningCutSetLayer2AHyp_of_law_and_carry`, `coverSpanningCutSetLayer2AHyp_of_law_and_carry_twoLoop`, `scale_cancel`, `su2_twoPointLawAndCarry_of_carry`, `su2_twoPointLawAndCarry_at_group_constant` | `ShortDistanceLawOfATwoPointFunctionFromItsLatticeScaleLawAndItsCarry4D` |
+| `CoverAnnulusOrdersLawAndCarryLayer2AHyp`, `coverAnnulusOrdersLayer2AHyp_of_law_and_carry`, `coverAnnulusOrdersLayer2AHyp_of_law_and_carry_twoLoop`, `complete_of_cold_schedule_law_and_carry`, `complete_of_cold_schedule_annulus_orders_law_and_carry` | `EndTheoremsOfEveryGroupWithTheLawOfThePairAndTheCarryForTheTwoPointClause4D` |
 
 ---
 

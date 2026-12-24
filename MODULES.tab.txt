@@ -2193,6 +2193,13 @@
 2411	cited, not imported by the main module	FirstDifferenceOfTheChangeOfTheWilsonActionOfTheChartBetweenTwoBackgrounds4D	root 2411
 2412	cited, not imported by the main module	RegionalPartitionIntegralUnchangedByAGaugeChangeOfTheCoarseFieldInside4D	root 2412
 2413	cited, not imported by the main module	LinearPartOfTheOuterDifferenceOfAProductOfTriplesOfUnitaryMatrices4D	root 2413
+2414	cited, not imported by the main module	MidpointInequalityOfABoxMarginalFromItsSecondVariationWithTheFibreVariance4D	root 2414
+2415	cited, not imported by the main module	FirstDifferenceInTheChartOfTheWilsonActionOverThreeBackgrounds4D	root 2415
+2416	cited, not imported by the main module	FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D	root 2416
+2417	cited, not imported by the main module	SecondDifferenceOfTheRegionalFreeEnergyFromBelowByTheSplitValueAtAnyLift4D	root 2417
+2418	cited, not imported by the main module	EndTheoremsOfEveryGroupWithTheLawOfThePairAndTheCarryForTheTwoPointClause4D	root 2418
+2419	cited, not imported by the main module	HalfDifferenceOfTheMeansOfThePathsOfACoarseLinkAgainstItsLinearForm4D	root 2419
+2420	cited, not imported by the main module	TwoLayersOverAHaarMiddleSliceAreTheLayerOfTheConvolvedWeights4D	root 2420
 -	cited, not imported by the main module	AffineNodeDeterminant	
 -	cited, not imported by the main module	AffineNodeEdgeForm	
 -	imported by the main module	BlockedWitnessTransport	

@@ -1,0 +1,47 @@
+'Aperanton.FirstRungFromTheSpinsAboveOne4D.c1_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FirstRungFromTheSpinsAboveOne4D.c1x2_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FirstRungFromTheSpinsAboveOne4D.cJ_two_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FirstRungFromTheSpinsAboveOne4D.c22_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FirstRungFromTheSpinsAboveOne4D.tau_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FirstRungFromTheSpinsAboveOne4D.coef_max_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FirstRungFromTheSpinsAboveOne4D.pair_le_FB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FirstRungFromTheSpinsAboveOne4D.derivative_h2P_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRungFromTheSpinsAboveOne4D.closSum_derivative_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRungFromTheSpinsAboveOne4D.wmean_closSum_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRungFromTheSpinsAboveOne4D.link_far_ne_link_base' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRungFromTheSpinsAboveOne4D.stB_far_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FirstRungFromTheSpinsAboveOne4D.stB_base_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FirstRungFromTheSpinsAboveOne4D.moveOf_far_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FirstRungFromTheSpinsAboveOne4D.moveOf_base_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FirstRungFromTheSpinsAboveOne4D.mem_atS_far_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FirstRungFromTheSpinsAboveOne4D.mem_atS_base_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FirstRungFromTheSpinsAboveOne4D.moveOf_stepB_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FirstRungFromTheSpinsAboveOne4D.sum_links_le_sum_moves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRungFromTheSpinsAboveOne4D.wmean_closSum_B_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRungFromTheSpinsAboveOne4D.sum_closSum_le_FI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FirstRungFromTheSpinsAboveOne4D.sum_sum_closSum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRungFromTheSpinsAboveOne4D.integral_spin_one_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRungFromTheSpinsAboveOne4D.mean_sea_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FirstRungFromTheSpinsAboveOne4D.closing_sums_le_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FirstRungFromTheSpinsAboveOne4D.su2_first_rung_from_tenth_of_spins_above_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

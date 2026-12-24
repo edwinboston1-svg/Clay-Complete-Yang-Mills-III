@@ -1,0 +1,34 @@
+import Aperanton.NumbersOfTheWalksBetweenTwoStepsOfTheTorusOfSideFourByClass4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.NumbersOfTheWalksByClass4D.hbit
+#print axioms Aperanton.NumbersOfTheWalksByClass4D.loSet
+#print axioms Aperanton.NumbersOfTheWalksByClass4D.hiSet
+#print axioms Aperanton.NumbersOfTheWalksByClass4D.sel
+#print axioms Aperanton.NumbersOfTheWalksByClass4D.clsIdx
+#print axioms Aperanton.NumbersOfTheWalksByClass4D.tabLL
+#print axioms Aperanton.NumbersOfTheWalksByClass4D.tabL
+#print axioms Aperanton.NumbersOfTheWalksByClass4D.tabF
+#print axioms Aperanton.NumbersOfTheWalksByClass4D.tabF_init
+#print axioms Aperanton.NumbersOfTheWalksByClass4D.tabF_step
+#print axioms Aperanton.NumbersOfTheWalksByClass4D.runT_eq_tab
+#print axioms Aperanton.NumbersOfTheWalksByClass4D.nbCount_eq_tabF
+#print axioms Aperanton.NumbersOfTheWalksByClass4D.nbCount_stepAt
+#print axioms Aperanton.NumbersOfTheWalksByClass4D.revStep_eq_stepAt
+#print axioms Aperanton.NumbersOfTheWalksByClass4D.stepDst_sub_stepSrc
+#print axioms Aperanton.NumbersOfTheWalksByClass4D.moveOf_ne_opp_of_follows
+#print axioms Aperanton.NumbersOfTheWalksByClass4D.cls_self
+#print axioms Aperanton.NumbersOfTheWalksByClass4D.nbCount_self
+#print axioms Aperanton.NumbersOfTheWalksByClass4D.cls_rev
+#print axioms Aperanton.NumbersOfTheWalksByClass4D.nbCount_rev
+#print axioms Aperanton.NumbersOfTheWalksByClass4D.cls_turn
+#print axioms Aperanton.NumbersOfTheWalksByClass4D.nbCount_of_follows
+#print axioms Aperanton.NumbersOfTheWalksByClass4D.cls_in_in
+#print axioms Aperanton.NumbersOfTheWalksByClass4D.nbCount_in_in
+#print axioms Aperanton.NumbersOfTheWalksByClass4D.cls_out_out
+#print axioms Aperanton.NumbersOfTheWalksByClass4D.nbCount_out_out
+#print axioms Aperanton.NumbersOfTheWalksByClass4D.cls_out_in
+#print axioms Aperanton.NumbersOfTheWalksByClass4D.nbCount_of_follows_rev
+#print axioms Aperanton.NumbersOfTheWalksByClass4D.walkTo
+#print axioms Aperanton.NumbersOfTheWalksByClass4D.coord_walkTo

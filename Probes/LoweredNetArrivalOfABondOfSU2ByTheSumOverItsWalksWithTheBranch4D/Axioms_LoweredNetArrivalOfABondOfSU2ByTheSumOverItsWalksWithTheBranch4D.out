@@ -1,0 +1,31 @@
+'Aperanton.SumOverTheWalksWithTheBranch4D.Chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SumOverTheWalksWithTheBranch4D.fam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SumOverTheWalksWithTheBranch4D.stepSt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SumOverTheWalksWithTheBranch4D.brSt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SumOverTheWalksWithTheBranch4D.fam_update' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SumOverTheWalksWithTheBranch4D.fam_stepSt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SumOverTheWalksWithTheBranch4D.fam_brSt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SumOverTheWalksWithTheBranch4D.adm_upd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SumOverTheWalksWithTheBranch4D.adm_stepSt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SumOverTheWalksWithTheBranch4D.adm_brSt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SumOverTheWalksWithTheBranch4D.stRk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SumOverTheWalksWithTheBranch4D.stRk_update_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SumOverTheWalksWithTheBranch4D.stRk_stepSt_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SumOverTheWalksWithTheBranch4D.stRk_brSt_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SumOverTheWalksWithTheBranch4D.brSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SumOverTheWalksWithTheBranch4D.brSum_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SumOverTheWalksWithTheBranch4D.linkLow_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SumOverTheWalksWithTheBranch4D.linkLow_eq_zero_of_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SumOverTheWalksWithTheBranch4D.le_inv_mul_of_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SumOverTheWalksWithTheBranch4D.linkLow_le_brSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SumOverTheWalksWithTheBranch4D.linkTP_le_brSum_open' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SumOverTheWalksWithTheBranch4D.linkTP_le_brSum_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

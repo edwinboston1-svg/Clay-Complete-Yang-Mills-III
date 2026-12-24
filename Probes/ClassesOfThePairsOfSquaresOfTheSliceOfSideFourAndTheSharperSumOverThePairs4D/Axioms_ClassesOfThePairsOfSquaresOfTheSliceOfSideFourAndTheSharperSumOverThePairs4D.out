@@ -1,0 +1,44 @@
+'Aperanton.ClassesOfPairsOfSquares4D.trL_neg_trL' depends on axioms: [propext, Quot.sound]
+'Aperanton.ClassesOfPairsOfSquares4D.trL_injective' depends on axioms: [propext, Quot.sound]
+'Aperanton.ClassesOfPairsOfSquares4D.trL_snd' depends on axioms: [propext, Quot.sound]
+'Aperanton.ClassesOfPairsOfSquares4D.farC' depends on axioms: [propext, Quot.sound]
+'Aperanton.ClassesOfPairsOfSquares4D.farC_trP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClassesOfPairsOfSquares4D.noCommon' depends on axioms: [propext, Quot.sound]
+'Aperanton.ClassesOfPairsOfSquares4D.noCommon_trP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClassesOfPairsOfSquares4D.bridgeP' depends on axioms: [propext, Quot.sound]
+'Aperanton.ClassesOfPairsOfSquares4D.bridgeP_trP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClassesOfPairsOfSquares4D.farSomeC' depends on axioms: [propext, Quot.sound]
+'Aperanton.ClassesOfPairsOfSquares4D.farSomeC_trP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClassesOfPairsOfSquares4D.apartP' depends on axioms: [propext, Quot.sound]
+'Aperanton.ClassesOfPairsOfSquares4D.apartP_trP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClassesOfPairsOfSquares4D.oneFreeP' depends on axioms: [propext, Quot.sound]
+'Aperanton.ClassesOfPairsOfSquares4D.oneFreeP_trP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClassesOfPairsOfSquares4D.wgt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClassesOfPairsOfSquares4D.wgt_trP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClassesOfPairsOfSquares4D.sum_wgt_trP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClassesOfPairsOfSquares4D.farLink_of_farC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClassesOfPairsOfSquares4D.farFromSome_of_farSomeC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClassesOfPairsOfSquares4D.sq_le_of_abs_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClassesOfPairsOfSquares4D.covW_sq_le_wgt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClassesOfPairsOfSquares4D.sum_wgt_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClassesOfPairsOfSquares4D.sum_wgt_side_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClassesOfPairsOfSquares4D.card_cand2_side_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClassesOfPairsOfSquares4D.sum_covW_square_row_le_of_sums' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClassesOfPairsOfSquares4D.sum_covW_square_row_le_classes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClassesOfPairsOfSquares4D.sum_pairs_four_link_walks_le_classes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClassesOfPairsOfSquares4D.su2_second_rung_from_tenth_of_rest_classes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClassesOfPairsOfSquares4D.sqrt_add_sqrt_sq_lt_classes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClassesOfPairsOfSquares4D.su2_second_rung_from_tenth_of_rest_classes_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

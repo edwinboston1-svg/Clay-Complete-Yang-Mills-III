@@ -1,0 +1,7 @@
+'Aperanton.DensitiesFromTheStartsAndThePotentials4D.dens_spin_one_of_start' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.DensitiesFromTheStartsAndThePotentials4D.dens_spin_of_start' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

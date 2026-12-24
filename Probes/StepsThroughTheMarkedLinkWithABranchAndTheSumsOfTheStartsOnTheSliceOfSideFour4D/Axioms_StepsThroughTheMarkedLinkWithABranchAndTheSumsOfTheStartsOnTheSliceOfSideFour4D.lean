@@ -1,0 +1,15 @@
+import Aperanton.StepsThroughTheMarkedLinkWithABranchAndTheSumsOfTheStartsOnTheSliceOfSideFour4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.StepsThroughTheMarkedLinkWithABranch4D.sum_two_le
+#print axioms Aperanton.StepsThroughTheMarkedLinkWithABranch4D.div_unit_le
+#print axioms Aperanton.StepsThroughTheMarkedLinkWithABranch4D.g2_real_core
+#print axioms Aperanton.StepsThroughTheMarkedLinkWithABranch4D.g2_real
+#print axioms Aperanton.StepsThroughTheMarkedLinkWithABranch4D.g2_system_at
+#print axioms Aperanton.StepsThroughTheMarkedLinkWithABranch4D.g2_system
+#print axioms Aperanton.StepsThroughTheMarkedLinkWithABranch4D.mcode_far_ne
+#print axioms Aperanton.StepsThroughTheMarkedLinkWithABranch4D.sum_far_le
+#print axioms Aperanton.StepsThroughTheMarkedLinkWithABranch4D.sum_targets_all_le
+#print axioms Aperanton.StepsThroughTheMarkedLinkWithABranch4D.sum_targets_erase_le
+#print axioms Aperanton.StepsThroughTheMarkedLinkWithABranch4D.startOK_real

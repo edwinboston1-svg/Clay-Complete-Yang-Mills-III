@@ -1,0 +1,27 @@
+'Aperanton.NumbersOfThePhasesFromTables4D.linkPP_update_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NumbersOfThePhasesFromTables4D.linkPP_update_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NumbersOfThePhasesFromTables4D.closSum_update_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NumbersOfThePhasesFromTables4D.closSum_update_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumbersOfThePhasesFromTables4D.stepLook' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NumbersOfThePhasesFromTables4D.stepLook_sp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NumbersOfThePhasesFromTables4D.stepLook_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NumbersOfThePhasesFromTables4D.half_sum_flagVal_le_table' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumbersOfThePhasesFromTables4D.hE_of_tables' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NumbersOfThePhasesFromTables4D.ceilOff_le_nuC_of_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumbersOfThePhasesFromTables4D.ceilOn_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NumbersOfThePhasesFromTables4D.wmean_closing_le_ceil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumbersOfThePhasesFromTables4D.wmean_closing_le_second_strand' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumbersOfThePhasesFromTables4D.famMean_le_sea' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NumbersOfThePhasesFromTables4D.seaMul_nil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NumbersOfThePhasesFromTables4D.famMean_X_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

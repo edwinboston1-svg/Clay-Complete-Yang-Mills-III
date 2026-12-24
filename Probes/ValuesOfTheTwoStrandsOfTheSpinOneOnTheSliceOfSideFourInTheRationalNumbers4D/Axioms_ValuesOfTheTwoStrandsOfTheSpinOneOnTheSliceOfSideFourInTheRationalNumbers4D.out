@@ -1,0 +1,97 @@
+'Aperanton.ValuesOfTheTwoStrandsOnTheSliceOfSideFour4D.nuQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ValuesOfTheTwoStrandsOnTheSliceOfSideFour4D.c1loQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ValuesOfTheTwoStrandsOnTheSliceOfSideFour4D.LamQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ValuesOfTheTwoStrandsOnTheSliceOfSideFour4D.nuC_one_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ValuesOfTheTwoStrandsOnTheSliceOfSideFour4D.half_b' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ValuesOfTheTwoStrandsOnTheSliceOfSideFour4D.hbH_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ValuesOfTheTwoStrandsOnTheSliceOfSideFour4D.c1lo_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ValuesOfTheTwoStrandsOnTheSliceOfSideFour4D.loop_series_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ValuesOfTheTwoStrandsOnTheSliceOfSideFour4D.arrQ' depends on axioms: [propext, Quot.sound]
+'Aperanton.ValuesOfTheTwoStrandsOnTheSliceOfSideFour4D.rclQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ValuesOfTheTwoStrandsOnTheSliceOfSideFour4D.arrQ_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ValuesOfTheTwoStrandsOnTheSliceOfSideFour4D.harr_of_desc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ValuesOfTheTwoStrandsOnTheSliceOfSideFour4D.hrho_of_desc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ValuesOfTheTwoStrandsOnTheSliceOfSideFour4D.hrcl_of_desc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ValuesOfTheTwoStrandsOnTheSliceOfSideFour4D.evQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ValuesOfTheTwoStrandsOnTheSliceOfSideFour4D.half_sum_closSum_le_evQ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ValuesOfTheTwoStrandsOnTheSliceOfSideFour4D.mgOf' does not depend on any axioms
+'Aperanton.ValuesOfTheTwoStrandsOnTheSliceOfSideFour4D.miOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ValuesOfTheTwoStrandsOnTheSliceOfSideFour4D.mjOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ValuesOfTheTwoStrandsOnTheSliceOfSideFour4D.far_eq_walkTo' depends on axioms: [propext, Quot.sound]
+'Aperanton.ValuesOfTheTwoStrandsOnTheSliceOfSideFour4D.oth_far_eq_walkTo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ValuesOfTheTwoStrandsOnTheSliceOfSideFour4D.hdesc_g' depends on axioms: [propext, Quot.sound]
+'Aperanton.ValuesOfTheTwoStrandsOnTheSliceOfSideFour4D.hdesc_i' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ValuesOfTheTwoStrandsOnTheSliceOfSideFour4D.hdesc_j' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ValuesOfTheTwoStrandsOnTheSliceOfSideFour4D.sp2' depends on axioms: [propext]
+'Aperanton.ValuesOfTheTwoStrandsOnTheSliceOfSideFour4D.sp3' depends on axioms: [propext]
+'Aperanton.ValuesOfTheTwoStrandsOnTheSliceOfSideFour4D.descA' depends on axioms: [propext]
+'Aperanton.ValuesOfTheTwoStrandsOnTheSliceOfSideFour4D.descB' depends on axioms: [propext]
+'Aperanton.ValuesOfTheTwoStrandsOnTheSliceOfSideFour4D.sp2_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ValuesOfTheTwoStrandsOnTheSliceOfSideFour4D.sp3_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ValuesOfTheTwoStrandsOnTheSliceOfSideFour4D.hdescA' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ValuesOfTheTwoStrandsOnTheSliceOfSideFour4D.hdescB' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ValuesOfTheTwoStrandsOnTheSliceOfSideFour4D.farWalk_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ValuesOfTheTwoStrandsOnTheSliceOfSideFour4D.flagP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ValuesOfTheTwoStrandsOnTheSliceOfSideFour4D.flagP_true' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ValuesOfTheTwoStrandsOnTheSliceOfSideFour4D.flagP_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ValuesOfTheTwoStrandsOnTheSliceOfSideFour4D.sgA' depends on axioms: [propext]
+'Aperanton.ValuesOfTheTwoStrandsOnTheSliceOfSideFour4D.sgBC' depends on axioms: [propext]
+'Aperanton.ValuesOfTheTwoStrandsOnTheSliceOfSideFour4D.shape_of_pointwise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ValuesOfTheTwoStrandsOnTheSliceOfSideFour4D.evA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ValuesOfTheTwoStrandsOnTheSliceOfSideFour4D.evBC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ValuesOfTheTwoStrandsOnTheSliceOfSideFour4D.evBX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ValuesOfTheTwoStrandsOnTheSliceOfSideFour4D.half_sum_closSum_A' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ValuesOfTheTwoStrandsOnTheSliceOfSideFour4D.path_mem_sp3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ValuesOfTheTwoStrandsOnTheSliceOfSideFour4D.half_sum_closSum_BC' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ValuesOfTheTwoStrandsOnTheSliceOfSideFour4D.half_sum_closSum_BX' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

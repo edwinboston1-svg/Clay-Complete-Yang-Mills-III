@@ -1,0 +1,26 @@
+'Aperanton.BranchSumByAPotentialOfNumbers4D.chi_sq_le_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BranchSumByAPotentialOfNumbers4D.linkPP_eq_zero_of_member' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BranchSumByAPotentialOfNumbers4D.linkPP_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BranchSumByAPotentialOfNumbers4D.linkPP_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BranchSumByAPotentialOfNumbers4D.Dead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BranchSumByAPotentialOfNumbers4D.brSum_eq_zero_of_dead' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BranchSumByAPotentialOfNumbers4D.brSum_eq_zero_of_flat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.BranchSumByAPotentialOfNumbers4D.seaWt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BranchSumByAPotentialOfNumbers4D.seaWtOff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BranchSumByAPotentialOfNumbers4D.seaWt_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BranchSumByAPotentialOfNumbers4D.seaWt_update_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BranchSumByAPotentialOfNumbers4D.seaWt_update_g' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BranchSumByAPotentialOfNumbers4D.seaWtOff_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BranchSumByAPotentialOfNumbers4D.seaWt_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BranchSumByAPotentialOfNumbers4D.seaWt_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BranchSumByAPotentialOfNumbers4D.linkPP_fam_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.BranchSumByAPotentialOfNumbers4D.brSum_le_potential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

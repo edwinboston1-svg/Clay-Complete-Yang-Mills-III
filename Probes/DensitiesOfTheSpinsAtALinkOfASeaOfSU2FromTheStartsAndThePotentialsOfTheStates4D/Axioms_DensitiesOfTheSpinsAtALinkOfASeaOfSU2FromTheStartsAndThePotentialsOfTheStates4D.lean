@@ -1,0 +1,6 @@
+import Aperanton.DensitiesOfTheSpinsAtALinkOfASeaOfSU2FromTheStartsAndThePotentialsOfTheStates4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.DensitiesFromTheStartsAndThePotentials4D.dens_spin_one_of_start
+#print axioms Aperanton.DensitiesFromTheStartsAndThePotentials4D.dens_spin_of_start

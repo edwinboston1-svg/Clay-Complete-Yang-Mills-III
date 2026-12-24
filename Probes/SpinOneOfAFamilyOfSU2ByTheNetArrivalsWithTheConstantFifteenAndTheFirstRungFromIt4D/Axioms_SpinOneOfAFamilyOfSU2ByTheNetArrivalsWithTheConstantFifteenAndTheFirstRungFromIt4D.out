@@ -1,0 +1,35 @@
+'Aperanton.SpinOneWithTheConstantFifteen4D.integral_spinOne_mul_half_translate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneWithTheConstantFifteen4D.PP_eq_zero_of_spinOne_and_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneWithTheConstantFifteen4D.two_PP_le_const_add_sum_parts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneWithTheConstantFifteen4D.two_PP_spinOne_le_sum_far' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneWithTheConstantFifteen4D.fifteen_PP_spinOne_le_sum_netArrX' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneWithTheConstantFifteen4D.linkPP_spin_one_le_sum_arrX_fifteen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneWithTheConstantFifteen4D.linkPP_spin_one_le_sum_closSum_fifteen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneWithTheConstantFifteen4D.wmean_linkPP_spin_one_le_sum_closSum_fifteen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneWithTheConstantFifteen4D.x_derivative_h2P' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SpinOneWithTheConstantFifteen4D.wmean_spin_one_sea_le_sum_closSum_fifteen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneWithTheConstantFifteen4D.integral_spin_one_sea_le_fifteen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneWithTheConstantFifteen4D.su2_first_rung_from_tenth_of_closing_sums_fifteen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

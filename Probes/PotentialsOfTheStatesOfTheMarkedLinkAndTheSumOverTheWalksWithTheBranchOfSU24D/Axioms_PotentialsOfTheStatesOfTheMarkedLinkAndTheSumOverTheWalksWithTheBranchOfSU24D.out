@@ -1,0 +1,49 @@
+'Aperanton.PotentialsOfTheStatesOfTheMarkedLink4D.Dens' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PotentialsOfTheStatesOfTheMarkedLink4D.Dens.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PotentialsOfTheStatesOfTheMarkedLink4D.Dens.smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PotentialsOfTheStatesOfTheMarkedLink4D.Dens.of_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PotentialsOfTheStatesOfTheMarkedLink4D.dens_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PotentialsOfTheStatesOfTheMarkedLink4D.smulA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PotentialsOfTheStatesOfTheMarkedLink4D.addA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PotentialsOfTheStatesOfTheMarkedLink4D.addA_smulA_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PotentialsOfTheStatesOfTheMarkedLink4D.addA_one_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PotentialsOfTheStatesOfTheMarkedLink4D.SeaSys' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PotentialsOfTheStatesOfTheMarkedLink4D.GSys' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PotentialsOfTheStatesOfTheMarkedLink4D.SeaSys.smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PotentialsOfTheStatesOfTheMarkedLink4D.SeaSys.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PotentialsOfTheStatesOfTheMarkedLink4D.SeaSys.congr_R' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PotentialsOfTheStatesOfTheMarkedLink4D.GSys.smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PotentialsOfTheStatesOfTheMarkedLink4D.GSys.congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PotentialsOfTheStatesOfTheMarkedLink4D.GSys.mono_A' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PotentialsOfTheStatesOfTheMarkedLink4D.GSys.of_noBranch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PotentialsOfTheStatesOfTheMarkedLink4D.Pots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PotentialsOfTheStatesOfTheMarkedLink4D.AD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PotentialsOfTheStatesOfTheMarkedLink4D.RD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PotentialsOfTheStatesOfTheMarkedLink4D.Cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PotentialsOfTheStatesOfTheMarkedLink4D.RD_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PotentialsOfTheStatesOfTheMarkedLink4D.AD_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PotentialsOfTheStatesOfTheMarkedLink4D.dens_polyD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PotentialsOfTheStatesOfTheMarkedLink4D.seaSys_AD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PotentialsOfTheStatesOfTheMarkedLink4D.gSys_AD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PotentialsOfTheStatesOfTheMarkedLink4D.brSum_le_AD' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PotentialsOfTheStatesOfTheMarkedLink4D.seaWt_start' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PotentialsOfTheStatesOfTheMarkedLink4D.stage_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

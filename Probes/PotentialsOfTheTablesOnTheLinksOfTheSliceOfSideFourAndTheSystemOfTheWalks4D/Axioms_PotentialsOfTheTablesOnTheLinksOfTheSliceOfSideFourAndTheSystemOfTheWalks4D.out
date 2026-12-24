@@ -1,0 +1,44 @@
+'Aperanton.PotentialsOfTheTablesOnTheLinks4D.relc' depends on axioms: [propext, Quot.sound]
+'Aperanton.PotentialsOfTheTablesOnTheLinks4D.mcode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PotentialsOfTheTablesOnTheLinks4D.pot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PotentialsOfTheTablesOnTheLinks4D.pot_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PotentialsOfTheTablesOnTheLinks4D.relc_lt' depends on axioms: [propext, Quot.sound]
+'Aperanton.PotentialsOfTheTablesOnTheLinks4D.mcode_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PotentialsOfTheTablesOnTheLinks4D.relc_base' depends on axioms: [propext, Quot.sound]
+'Aperanton.PotentialsOfTheTablesOnTheLinks4D.mv_fwd_un' depends on axioms: [propext, Quot.sound]
+'Aperanton.PotentialsOfTheTablesOnTheLinks4D.code_fwd' depends on axioms: [propext]
+'Aperanton.PotentialsOfTheTablesOnTheLinks4D.code_bwd' depends on axioms: [propext]
+'Aperanton.PotentialsOfTheTablesOnTheLinks4D.relc_far' depends on axioms: [propext, Quot.sound]
+'Aperanton.PotentialsOfTheTablesOnTheLinks4D.relc_oth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PotentialsOfTheTablesOnTheLinks4D.stB_oth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PotentialsOfTheTablesOnTheLinks4D.mcode_oth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PotentialsOfTheTablesOnTheLinks4D.mem_atS_oth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PotentialsOfTheTablesOnTheLinks4D.site_eq_iff_relc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PotentialsOfTheTablesOnTheLinks4D.offCode' does not depend on any axioms
+'Aperanton.PotentialsOfTheTablesOnTheLinks4D.sum_erase_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PotentialsOfTheTablesOnTheLinks4D.sum_pot_erase_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PotentialsOfTheTablesOnTheLinks4D.sum_pot_next_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PotentialsOfTheTablesOnTheLinks4D.isGA_eq_true_iff' depends on axioms: [propext, Quot.sound]
+'Aperanton.PotentialsOfTheTablesOnTheLinks4D.isGA_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PotentialsOfTheTablesOnTheLinks4D.ite_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PotentialsOfTheTablesOnTheLinks4D.ite_cast_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PotentialsOfTheTablesOnTheLinks4D.cast_div_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PotentialsOfTheTablesOnTheLinks4D.div_unit_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PotentialsOfTheTablesOnTheLinks4D.sea_real_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PotentialsOfTheTablesOnTheLinks4D.sea_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PotentialsOfTheTablesOnTheLinks4D.g_real_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PotentialsOfTheTablesOnTheLinks4D.g_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PotentialsOfTheTablesOnTheLinks4D.sea_system' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PotentialsOfTheTablesOnTheLinks4D.g_system_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PotentialsOfTheTablesOnTheLinks4D.g_system' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PotentialsOfTheTablesOnTheLinks4D.sum_links_le_sum_all' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PotentialsOfTheTablesOnTheLinks4D.sum_pot_all_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PotentialsOfTheTablesOnTheLinks4D.start_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.PotentialsOfTheTablesOnTheLinks4D.start_X' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

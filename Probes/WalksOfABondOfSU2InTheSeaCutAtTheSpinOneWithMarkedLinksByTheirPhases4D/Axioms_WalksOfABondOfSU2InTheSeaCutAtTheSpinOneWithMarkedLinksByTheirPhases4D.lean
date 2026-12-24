@@ -1,0 +1,31 @@
+import Aperanton.WalksOfABondOfSU2InTheSeaCutAtTheSpinOneWithMarkedLinksByTheirPhases4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.WalksInTheSeaWithMarkedLinks4D.seaMul
+#print axioms Aperanton.WalksInTheSeaWithMarkedLinks4D.seaMul_nonneg
+#print axioms Aperanton.WalksInTheSeaWithMarkedLinks4D.count_append_step
+#print axioms Aperanton.WalksInTheSeaWithMarkedLinks4D.seaMul_append_of_mem
+#print axioms Aperanton.WalksInTheSeaWithMarkedLinks4D.seaMul_append_of_notMem
+#print axioms Aperanton.WalksInTheSeaWithMarkedLinks4D.Shape
+#print axioms Aperanton.WalksInTheSeaWithMarkedLinks4D.Shape.snn
+#print axioms Aperanton.WalksInTheSeaWithMarkedLinks4D.shape_sea
+#print axioms Aperanton.WalksInTheSeaWithMarkedLinks4D.shape_exit
+#print axioms Aperanton.WalksInTheSeaWithMarkedLinks4D.Killed
+#print axioms Aperanton.WalksInTheSeaWithMarkedLinks4D.killed_step
+#print axioms Aperanton.WalksInTheSeaWithMarkedLinks4D.killed_of_dead_step
+#print axioms Aperanton.WalksInTheSeaWithMarkedLinks4D.linkPP_eq_zero_of_killed
+#print axioms Aperanton.WalksInTheSeaWithMarkedLinks4D.flagsOf
+#print axioms Aperanton.WalksInTheSeaWithMarkedLinks4D.seaPot
+#print axioms Aperanton.WalksInTheSeaWithMarkedLinks4D.one_ne_X
+#print axioms Aperanton.WalksInTheSeaWithMarkedLinks4D.flagsOf_of_shape
+#print axioms Aperanton.WalksInTheSeaWithMarkedLinks4D.not_killed_of_shape
+#print axioms Aperanton.WalksInTheSeaWithMarkedLinks4D.seaPot_of_shape
+#print axioms Aperanton.WalksInTheSeaWithMarkedLinks4D.seaPot_of_killed
+#print axioms Aperanton.WalksInTheSeaWithMarkedLinks4D.potSum_killed
+#print axioms Aperanton.WalksInTheSeaWithMarkedLinks4D.potSum_dead
+#print axioms Aperanton.WalksInTheSeaWithMarkedLinks4D.wmean_closSum_le_flagVal
+#print axioms Aperanton.WalksInTheSeaWithMarkedLinks4D.seaFam
+#print axioms Aperanton.WalksInTheSeaWithMarkedLinks4D.snn_seaFam
+#print axioms Aperanton.WalksInTheSeaWithMarkedLinks4D.famMean_le_seaMul_mul
+#print axioms Aperanton.WalksInTheSeaWithMarkedLinks4D.wmean_linkPP_le_ceil_of_shape

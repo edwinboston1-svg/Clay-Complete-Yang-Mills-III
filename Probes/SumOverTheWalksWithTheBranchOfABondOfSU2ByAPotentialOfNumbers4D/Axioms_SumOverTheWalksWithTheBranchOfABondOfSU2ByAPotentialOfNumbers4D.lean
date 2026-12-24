@@ -1,0 +1,21 @@
+import Aperanton.SumOverTheWalksWithTheBranchOfABondOfSU2ByAPotentialOfNumbers4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.BranchSumByAPotentialOfNumbers4D.chi_sq_le_four
+#print axioms Aperanton.BranchSumByAPotentialOfNumbers4D.linkPP_eq_zero_of_member
+#print axioms Aperanton.BranchSumByAPotentialOfNumbers4D.linkPP_scale
+#print axioms Aperanton.BranchSumByAPotentialOfNumbers4D.linkPP_mono
+#print axioms Aperanton.BranchSumByAPotentialOfNumbers4D.Dead
+#print axioms Aperanton.BranchSumByAPotentialOfNumbers4D.brSum_eq_zero_of_dead
+#print axioms Aperanton.BranchSumByAPotentialOfNumbers4D.brSum_eq_zero_of_flat
+#print axioms Aperanton.BranchSumByAPotentialOfNumbers4D.seaWt
+#print axioms Aperanton.BranchSumByAPotentialOfNumbers4D.seaWtOff
+#print axioms Aperanton.BranchSumByAPotentialOfNumbers4D.seaWt_eq
+#print axioms Aperanton.BranchSumByAPotentialOfNumbers4D.seaWt_update_ne
+#print axioms Aperanton.BranchSumByAPotentialOfNumbers4D.seaWt_update_g
+#print axioms Aperanton.BranchSumByAPotentialOfNumbers4D.seaWtOff_nonneg
+#print axioms Aperanton.BranchSumByAPotentialOfNumbers4D.seaWt_nonneg
+#print axioms Aperanton.BranchSumByAPotentialOfNumbers4D.seaWt_const
+#print axioms Aperanton.BranchSumByAPotentialOfNumbers4D.linkPP_fam_le
+#print axioms Aperanton.BranchSumByAPotentialOfNumbers4D.brSum_le_potential

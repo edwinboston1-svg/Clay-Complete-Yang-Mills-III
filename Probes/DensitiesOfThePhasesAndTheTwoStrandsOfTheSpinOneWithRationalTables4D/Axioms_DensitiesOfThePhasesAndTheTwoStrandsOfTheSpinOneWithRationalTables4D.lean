@@ -1,0 +1,19 @@
+import Aperanton.DensitiesOfThePhasesAndTheTwoStrandsOfTheSpinOneWithRationalTables4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.TwoStrandsWithRationalTables4D.densNum
+#print axioms Aperanton.TwoStrandsWithRationalTables4D.map_densNum
+#print axioms Aperanton.TwoStrandsWithRationalTables4D.map_Kc2
+#print axioms Aperanton.TwoStrandsWithRationalTables4D.map_Kc1
+#print axioms Aperanton.TwoStrandsWithRationalTables4D.Efun_smul
+#print axioms Aperanton.TwoStrandsWithRationalTables4D.startVal_smul
+#print axioms Aperanton.TwoStrandsWithRationalTables4D.Kc2_smul
+#print axioms Aperanton.TwoStrandsWithRationalTables4D.Kc1_smul
+#print axioms Aperanton.TwoStrandsWithRationalTables4D.snn_inv_h2P_sub_X
+#print axioms Aperanton.TwoStrandsWithRationalTables4D.seaMul_eq_one
+#print axioms Aperanton.TwoStrandsWithRationalTables4D.shape_seaFam
+#print axioms Aperanton.TwoStrandsWithRationalTables4D.famMean_seaFam_le
+#print axioms Aperanton.TwoStrandsWithRationalTables4D.followsW_of_src
+#print axioms Aperanton.TwoStrandsWithRationalTables4D.ceilOn_weaken
+#print axioms Aperanton.TwoStrandsWithRationalTables4D.half_sum_closSum_le_rat

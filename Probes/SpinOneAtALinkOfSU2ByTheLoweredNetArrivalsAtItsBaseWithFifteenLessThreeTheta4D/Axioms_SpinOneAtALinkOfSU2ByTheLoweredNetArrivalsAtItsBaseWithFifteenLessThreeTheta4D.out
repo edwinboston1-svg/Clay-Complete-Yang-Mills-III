@@ -1,0 +1,14 @@
+'Aperanton.SpinOneByTheLoweredNetArrivals4D.sum_mul_TP_X_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SpinOneByTheLoweredNetArrivals4D.five_sub_bond_at_base_le_sum_lowArr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneByTheLoweredNetArrivals4D.five_sub_farT_le_sum_lowArr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneByTheLoweredNetArrivals4D.fifteen_sub_PP_spinOne_le_sum_lowArr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinOneByTheLoweredNetArrivals4D.linkPP_spin_one_le_sum_low_fifteen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

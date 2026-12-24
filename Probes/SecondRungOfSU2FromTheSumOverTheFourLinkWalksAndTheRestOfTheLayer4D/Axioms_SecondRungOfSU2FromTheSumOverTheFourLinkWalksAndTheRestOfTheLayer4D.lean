@@ -1,0 +1,7 @@
+import Aperanton.SecondRungOfSU2FromTheSumOverTheFourLinkWalksAndTheRestOfTheLayer4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.SecondRungFromFourLinkWalksAndTheRest4D.restKernel
+#print axioms Aperanton.SecondRungFromFourLinkWalksAndTheRest4D.centred_lt_of_finite_part_and_rest
+#print axioms Aperanton.SecondRungFromFourLinkWalksAndTheRest4D.su2_second_rung_from_tenth_of_walks_and_rest

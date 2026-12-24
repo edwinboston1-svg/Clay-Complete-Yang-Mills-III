@@ -1,6 +1,6 @@
 # The dated records of the library
 
-Library commit: `d086d735b06d0105e6292c0f7fd2c15e71b4c5a1`, 2026-12-24T01:11:29-05:00.
+Library commit: `6127df8f5631f26a7c194f15b65c817a9dbd257d`, 2026-12-24T02:29:34-05:00.
 
 The tables of this folder are read from the history of the library's repository at that commit. They
 cover its two folders `LEAN/aperanton` (the Lean library: the modules, the axiom probes, the package
@@ -17,7 +17,7 @@ the texts before entry). No row carries the time at which the tables were writte
 * *entered*, of a root: the author time of the commit that added the import line of the module to
   the root file `Aperanton.lean` of the library. The number of a root is its line in that file.
 * A commit is named by the first 12 digits of its id. `COMMITS.tsv` gives the 40 digits, the author
-  time and the committer time of each. The two times differ in 5 of the 6,515 commits.
+  time and the committer time of each. The two times differ in 5 of the 6,534 commits.
 * The two times of a commit are written by the machine that makes the commit. The id of a commit is
   a digest of its content, of its two times and of the ids of its parents.
 * A time carries the offset from UTC that its source holds.
@@ -26,35 +26,37 @@ the texts before entry). No row carries the time at which the tables were writte
 
 | file | rows | a row |
 |---|---|---|
-| `ROOTS.tsv` | 2,413 | a root: its line, its module, the commit and the time of its entry, the creation and the last change of its file, the bytes and the SHA-256 of the file at the commit above, its place in this repository |
-| `LEAN_aperanton.tsv` | 10,363 | a file of `LEAN/aperanton` at the commit above |
-| `STDLIB_build_aperanton.tsv` | 79,000 | a file of `STDLIB/build/aperanton` at the commit above |
-| `COMMITS.tsv` | 6,515 | a commit that changed a file of the two folders: its id, its two times, the files of the two folders it created and changed, the roots it entered |
+| `ROOTS.tsv` | 2,420 | a root: its line, its module, the commit and the time of its entry, the creation and the last change of its file, the bytes and the SHA-256 of the file at the commit above, its place in this repository |
+| `LEAN_aperanton.tsv` | 10,450 | a file of `LEAN/aperanton` at the commit above |
+| `STDLIB_build_aperanton.tsv` | 79,525 | a file of `STDLIB/build/aperanton` at the commit above |
+| `COMMITS.tsv` | 6,534 | a commit that changed a file of the two folders: its id, its two times, the files of the two folders it created and changed, the roots it entered |
 | `DAYS.tsv` | 59 | a day: the roots entered, the files of each folder created |
 
 The two tables of files have the columns *created*, *created in commit*, *last changed*, *last changed
 in commit*, *created on disk*, *bytes*, *sha256*, *path in this repository*, *path in the library*, and
 are sorted by *created*, then by path. *bytes* and *sha256* are of the content at the commit above.
 
-* The first root was entered at 2026-10-27T06:03:42-04:00 and root 2413 at
-  2026-12-24T01:10:15-05:00. 2,194 of the 2,413 roots have their module in this repository.
-* The 10,363 files of `LEAN/aperanton` hold 130,049,554 bytes; the first was created at
-  2026-10-27T06:03:42-04:00. 5,230 of them are in this repository, byte for byte, at the path
+* The first root was entered at 2026-10-27T06:03:42-04:00 and root 2420 at
+  2026-12-24T02:29:34-05:00. 2,201 of the 2,420 roots have their module in this repository.
+* The 10,450 files of `LEAN/aperanton` hold 130,567,070 bytes; the first was created at
+  2026-10-27T06:03:42-04:00. 5,317 of them are in this repository, byte for byte, at the path
   of the column *path in this repository*; for these, `sha256sum` of the file gives the row's digest.
-* The 79,000 files of `STDLIB/build/aperanton` hold 9,237,298,293 bytes; the first was
-  created at 2026-10-27T06:03:42-04:00. 18 of them are in this repository as copies:
+* The 79,525 files of `STDLIB/build/aperanton` hold 9,240,899,302 bytes; the first was
+  created at 2026-10-27T06:03:42-04:00. 19 of them are in this repository as copies:
   10 of the 15 files of `records/`, and
-  `build_set1222mv.verdict.txt` and `build_set1223kg.verdict.txt` and `build_set1222ke.verdict.txt` and `build_set1222yp.verdict.txt` and `build_set1222yo.verdict.txt` and `build_set1222wb.verdict.txt` and `build_set1222vg.verdict.txt` and `build_set1221dw.verdict.txt` of this folder.
+  `build_set1224ma.verdict.txt` and `build_set1222mv.verdict.txt` and `build_set1223kg.verdict.txt` and `build_set1222ke.verdict.txt` and `build_set1222yp.verdict.txt` and `build_set1222yo.verdict.txt` and `build_set1222wb.verdict.txt` and `build_set1222vg.verdict.txt` and `build_set1221dw.verdict.txt` of this folder.
   For the others a row fixes the content of its file by the digest.
 * 56 rows give, in place of the path, the first 32 digits of the SHA-256 of the path: the name
   of the file holds the name of a program or of a person.
-* *created on disk* is earlier than *created* in 86,757 rows and not earlier in 2,606.
+* *created on disk* is earlier than *created* in 87,368 rows and not earlier in 2,607.
 * In the archive `clay_master_assembly_4d.zip` of this repository, a file that has a row in the two
   tables of files carries its *created* time as its time of modification.
 
-`build_set1222mv.verdict.txt` is the record of the entry of root 2413, the last entry at the commit
+`build_set1224ma.verdict.txt` is the record of the entry of root 2420, the last entry at the commit
 above, as the library holds it at
-`STDLIB/build/aperanton/exothen2/unify/hand_20261210b/build_set1222mv.verdict.txt`.
+`STDLIB/build/aperanton/exothen2/unify/hand_20261210b/build_set1224ma.verdict.txt`.
+`build_set1222mv.verdict.txt` is the record of an earlier entry, kept from an earlier state of this folder;
+the library holds it in the same place.
 `build_set1223kg.verdict.txt` is the record of an earlier entry, kept from an earlier state of this folder;
 the library holds it in the same place.
 `build_set1222ke.verdict.txt` is the record of an earlier entry, kept from an earlier state of this folder;

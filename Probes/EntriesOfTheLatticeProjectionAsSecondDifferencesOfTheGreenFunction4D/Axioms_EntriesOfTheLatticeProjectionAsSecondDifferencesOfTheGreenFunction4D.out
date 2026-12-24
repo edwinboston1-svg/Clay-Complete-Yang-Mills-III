@@ -1,0 +1,108 @@
+'Aperanton.EntriesOfTheLatticeProjectionAsSecondDifferencesOfTheGreenFunction4D.lapZ4_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EntriesOfTheLatticeProjectionAsSecondDifferencesOfTheGreenFunction4D.lapZ4_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EntriesOfTheLatticeProjectionAsSecondDifferencesOfTheGreenFunction4D.lapZ4_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EntriesOfTheLatticeProjectionAsSecondDifferencesOfTheGreenFunction4D.lapZ4_const_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EntriesOfTheLatticeProjectionAsSecondDifferencesOfTheGreenFunction4D.lapZ4_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EntriesOfTheLatticeProjectionAsSecondDifferencesOfTheGreenFunction4D.lapZ4_comp_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EntriesOfTheLatticeProjectionAsSecondDifferencesOfTheGreenFunction4D.lapZ4_comp_unshift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EntriesOfTheLatticeProjectionAsSecondDifferencesOfTheGreenFunction4D.shiftZ4_sub' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.EntriesOfTheLatticeProjectionAsSecondDifferencesOfTheGreenFunction4D.unshiftZ4_sub' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.EntriesOfTheLatticeProjectionAsSecondDifferencesOfTheGreenFunction4D.lapZ4_comp_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EntriesOfTheLatticeProjectionAsSecondDifferencesOfTheGreenFunction4D.le_zero_of_lapZ4_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EntriesOfTheLatticeProjectionAsSecondDifferencesOfTheGreenFunction4D.eq_zero_of_lapZ4_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EntriesOfTheLatticeProjectionAsSecondDifferencesOfTheGreenFunction4D.dd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EntriesOfTheLatticeProjectionAsSecondDifferencesOfTheGreenFunction4D.dd_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EntriesOfTheLatticeProjectionAsSecondDifferencesOfTheGreenFunction4D.dd_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EntriesOfTheLatticeProjectionAsSecondDifferencesOfTheGreenFunction4D.lapZ4_dd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EntriesOfTheLatticeProjectionAsSecondDifferencesOfTheGreenFunction4D.lop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EntriesOfTheLatticeProjectionAsSecondDifferencesOfTheGreenFunction4D.lapZ4_lop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EntriesOfTheLatticeProjectionAsSecondDifferencesOfTheGreenFunction4D.lop_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EntriesOfTheLatticeProjectionAsSecondDifferencesOfTheGreenFunction4D.shiftZ4_injective' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.EntriesOfTheLatticeProjectionAsSecondDifferencesOfTheGreenFunction4D.unshiftZ4_injective' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.EntriesOfTheLatticeProjectionAsSecondDifferencesOfTheGreenFunction4D.tendsto_dd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EntriesOfTheLatticeProjectionAsSecondDifferencesOfTheGreenFunction4D.tendsto_lop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EntriesOfTheLatticeProjectionAsSecondDifferencesOfTheGreenFunction4D.tendsto_forms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EntriesOfTheLatticeProjectionAsSecondDifferencesOfTheGreenFunction4D.tendsto_val' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EntriesOfTheLatticeProjectionAsSecondDifferencesOfTheGreenFunction4D.tendsto_green_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EntriesOfTheLatticeProjectionAsSecondDifferencesOfTheGreenFunction4D.cst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EntriesOfTheLatticeProjectionAsSecondDifferencesOfTheGreenFunction4D.delta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EntriesOfTheLatticeProjectionAsSecondDifferencesOfTheGreenFunction4D.val_basis_of_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EntriesOfTheLatticeProjectionAsSecondDifferencesOfTheGreenFunction4D.val_basis_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EntriesOfTheLatticeProjectionAsSecondDifferencesOfTheGreenFunction4D.cst_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EntriesOfTheLatticeProjectionAsSecondDifferencesOfTheGreenFunction4D.source_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EntriesOfTheLatticeProjectionAsSecondDifferencesOfTheGreenFunction4D.wcand' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EntriesOfTheLatticeProjectionAsSecondDifferencesOfTheGreenFunction4D.lapZ4_green_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EntriesOfTheLatticeProjectionAsSecondDifferencesOfTheGreenFunction4D.val_globalProj_basis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EntriesOfTheLatticeProjectionAsSecondDifferencesOfTheGreenFunction4D.globalProj_basis_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EntriesOfTheLatticeProjectionAsSecondDifferencesOfTheGreenFunction4D.wcand_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

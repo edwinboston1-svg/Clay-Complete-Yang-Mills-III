@@ -1,0 +1,59 @@
+'Aperanton.ClosingTermsWithMarkedLinks4D.walkSer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosingTermsWithMarkedLinks4D.walkSer_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosingTermsWithMarkedLinks4D.walkSer_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosingTermsWithMarkedLinks4D.walkSer_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosingTermsWithMarkedLinks4D.countSeries_pow_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClosingTermsWithMarkedLinks4D.walkSer_succ_eq_countSeries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClosingTermsWithMarkedLinks4D.sum_erase_atS_le_sum_follows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClosingTermsWithMarkedLinks4D.potSum_le_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosingTermsWithMarkedLinks4D.phaseG' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosingTermsWithMarkedLinks4D.phaseG_of_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosingTermsWithMarkedLinks4D.phaseG_of_notMem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosingTermsWithMarkedLinks4D.phaseG_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosingTermsWithMarkedLinks4D.phaseVal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosingTermsWithMarkedLinks4D.phaseVal_of_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosingTermsWithMarkedLinks4D.phaseVal_of_notMem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosingTermsWithMarkedLinks4D.phaseVal_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosingTermsWithMarkedLinks4D.phaseVal_le_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosingTermsWithMarkedLinks4D.sum_follows_phaseVal_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClosingTermsWithMarkedLinks4D.phaseVal_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosingTermsWithMarkedLinks4D.potSum_le_phaseVal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosingTermsWithMarkedLinks4D.nonSea' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosingTermsWithMarkedLinks4D.sp_mem_nonSea' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosingTermsWithMarkedLinks4D.flagE' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosingTermsWithMarkedLinks4D.flagE_of_alive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosingTermsWithMarkedLinks4D.flagE_of_not' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosingTermsWithMarkedLinks4D.flagE_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosingTermsWithMarkedLinks4D.flagVal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosingTermsWithMarkedLinks4D.flagVal_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosingTermsWithMarkedLinks4D.potSum_le_flags' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosingTermsWithMarkedLinks4D.sum_flagE_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosingTermsWithMarkedLinks4D.corrSer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosingTermsWithMarkedLinks4D.corrSer_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosingTermsWithMarkedLinks4D.walkSer_phaseG_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosingTermsWithMarkedLinks4D.half_sum_phaseVal_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClosingTermsWithMarkedLinks4D.half_sum_phaseVal_le_reach' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClosingTermsWithMarkedLinks4D.sum_followsW_mul_countSeries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClosingTermsWithMarkedLinks4D.corrSer_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosingTermsWithMarkedLinks4D.corrCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosingTermsWithMarkedLinks4D.corrSer_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosingTermsWithMarkedLinks4D.corrCount_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosingTermsWithMarkedLinks4D.corrCount_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosingTermsWithMarkedLinks4D.corrSer_le_head_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

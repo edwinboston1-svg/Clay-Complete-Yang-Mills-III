@@ -1,0 +1,106 @@
+'Aperanton.LimitOfThePairKernelOfTwoCubeFieldsAtLargeDistance4D.dd_comp_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfThePairKernelOfTwoCubeFieldsAtLargeDistance4D.ite_eq_kr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfThePairKernelOfTwoCubeFieldsAtLargeDistance4D.wcand_plane' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfThePairKernelOfTwoCubeFieldsAtLargeDistance4D.entry_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfThePairKernelOfTwoCubeFieldsAtLargeDistance4D.tt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfThePairKernelOfTwoCubeFieldsAtLargeDistance4D.hess_eq_tt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfThePairKernelOfTwoCubeFieldsAtLargeDistance4D.pnum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfThePairKernelOfTwoCubeFieldsAtLargeDistance4D.pim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfThePairKernelOfTwoCubeFieldsAtLargeDistance4D.pim_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfThePairKernelOfTwoCubeFieldsAtLargeDistance4D.abs_pim_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfThePairKernelOfTwoCubeFieldsAtLargeDistance4D.tendsto_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfThePairKernelOfTwoCubeFieldsAtLargeDistance4D.tendsto_entry_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfThePairKernelOfTwoCubeFieldsAtLargeDistance4D.p01' depends on axioms: [propext]
+'Aperanton.LimitOfThePairKernelOfTwoCubeFieldsAtLargeDistance4D.p02' depends on axioms: [propext]
+'Aperanton.LimitOfThePairKernelOfTwoCubeFieldsAtLargeDistance4D.p03' depends on axioms: [propext]
+'Aperanton.LimitOfThePairKernelOfTwoCubeFieldsAtLargeDistance4D.p12' depends on axioms: [propext]
+'Aperanton.LimitOfThePairKernelOfTwoCubeFieldsAtLargeDistance4D.p13' depends on axioms: [propext]
+'Aperanton.LimitOfThePairKernelOfTwoCubeFieldsAtLargeDistance4D.p23' depends on axioms: [propext]
+'Aperanton.LimitOfThePairKernelOfTwoCubeFieldsAtLargeDistance4D.univ_plane' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfThePairKernelOfTwoCubeFieldsAtLargeDistance4D.sum_plane' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfThePairKernelOfTwoCubeFieldsAtLargeDistance4D.card_fiber_plane' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfThePairKernelOfTwoCubeFieldsAtLargeDistance4D.sum_cubeFace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfThePairKernelOfTwoCubeFieldsAtLargeDistance4D.kr_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfThePairKernelOfTwoCubeFieldsAtLargeDistance4D.kr_of_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfThePairKernelOfTwoCubeFieldsAtLargeDistance4D.kr_01' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfThePairKernelOfTwoCubeFieldsAtLargeDistance4D.kr_02' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfThePairKernelOfTwoCubeFieldsAtLargeDistance4D.kr_03' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfThePairKernelOfTwoCubeFieldsAtLargeDistance4D.kr_10' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfThePairKernelOfTwoCubeFieldsAtLargeDistance4D.kr_12' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfThePairKernelOfTwoCubeFieldsAtLargeDistance4D.kr_13' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfThePairKernelOfTwoCubeFieldsAtLargeDistance4D.kr_20' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfThePairKernelOfTwoCubeFieldsAtLargeDistance4D.kr_21' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfThePairKernelOfTwoCubeFieldsAtLargeDistance4D.kr_23' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfThePairKernelOfTwoCubeFieldsAtLargeDistance4D.kr_30' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfThePairKernelOfTwoCubeFieldsAtLargeDistance4D.kr_31' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfThePairKernelOfTwoCubeFieldsAtLargeDistance4D.kr_32' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfThePairKernelOfTwoCubeFieldsAtLargeDistance4D.sum_pnum_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfThePairKernelOfTwoCubeFieldsAtLargeDistance4D.sum_pim_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LimitOfThePairKernelOfTwoCubeFieldsAtLargeDistance4D.tendsto_pairKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

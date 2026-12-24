@@ -1,0 +1,44 @@
+'Aperanton.WalksInTheSeaWithMarkedLinks4D.seaMul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WalksInTheSeaWithMarkedLinks4D.seaMul_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WalksInTheSeaWithMarkedLinks4D.count_append_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WalksInTheSeaWithMarkedLinks4D.seaMul_append_of_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalksInTheSeaWithMarkedLinks4D.seaMul_append_of_notMem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalksInTheSeaWithMarkedLinks4D.Shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WalksInTheSeaWithMarkedLinks4D.Shape.snn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WalksInTheSeaWithMarkedLinks4D.shape_sea' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WalksInTheSeaWithMarkedLinks4D.shape_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WalksInTheSeaWithMarkedLinks4D.Killed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WalksInTheSeaWithMarkedLinks4D.killed_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WalksInTheSeaWithMarkedLinks4D.killed_of_dead_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalksInTheSeaWithMarkedLinks4D.linkPP_eq_zero_of_killed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalksInTheSeaWithMarkedLinks4D.flagsOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WalksInTheSeaWithMarkedLinks4D.seaPot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WalksInTheSeaWithMarkedLinks4D.one_ne_X' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WalksInTheSeaWithMarkedLinks4D.flagsOf_of_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WalksInTheSeaWithMarkedLinks4D.not_killed_of_shape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalksInTheSeaWithMarkedLinks4D.seaPot_of_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WalksInTheSeaWithMarkedLinks4D.seaPot_of_killed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WalksInTheSeaWithMarkedLinks4D.potSum_killed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WalksInTheSeaWithMarkedLinks4D.potSum_dead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WalksInTheSeaWithMarkedLinks4D.wmean_closSum_le_flagVal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalksInTheSeaWithMarkedLinks4D.seaFam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WalksInTheSeaWithMarkedLinks4D.snn_seaFam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WalksInTheSeaWithMarkedLinks4D.famMean_le_seaMul_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WalksInTheSeaWithMarkedLinks4D.wmean_linkPP_le_ceil_of_shape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

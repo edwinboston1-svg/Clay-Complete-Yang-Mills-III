@@ -1,0 +1,214 @@
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.abs_mul_sub_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.prod_four_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.proj_faces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.quadKernel_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.ax' depends on axioms: [propext]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.ax_zero' depends on axioms: [propext]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.ax_of_ne' depends on axioms: [propext]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.ax_sub' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.ax_cast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.normSq_ax' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.infNorm_ax' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.tt0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.tt_ax' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.pn0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.pnum_ax' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.pim_ax' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.plane_cases' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.pn0_off' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.pn0_diag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.abs_pn0_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.pn0_diag_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.sum_pn0_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.entry_near_pim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.fe' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.axis_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.sum_cubeFace4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.cycle_diag1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.cycle_diag2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.cycle_diag3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.main_cycle1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.main_cycle2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.main_cycle3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.sum_sub_const4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.sum4_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.cycle1_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.cycle2_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.cycle3_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.cyc1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.cyc2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.cyc3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.sum_fe1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.sum_fe2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.sum_fe3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.quadKernel_axis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.axisFloor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.axisFloor_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.axis_kernel_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.torusQuad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.torusQuadAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.torusQuad_of_cells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.cellCentre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.cellBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.cellBound_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.abs_le_cellBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.cellQuadruple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.cellQuadruple_props' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.fourPointFloor_of_level_and_carry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.axisCells' depends on axioms: [propext]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.axisCells_zero' depends on axioms: [propext]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.axisCells_one' depends on axioms: [propext]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.axisCells_two' depends on axioms: [propext]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.axisCells_three' depends on axioms: [propext]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.axisCells_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.axisCells_infNorm_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.axis_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.idxSite_eq_atSite' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.su2_axis_fourPoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.FourPointAxisCarry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.cellGap4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.FourPointCarry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.fourPointAxisCarry_of_carry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.su2_fourPointFloor_of_axisCarry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.su2_fourPointFloor_of_carry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.su2_hUrs_of_carry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.CoverTwoAndFourPointCarryLayer2AHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.su2_coverSpanningCutSetLayer2AHyp_of_two_carries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D.su2_coverSpanningCutSetLayer2AHyp_of_two_carries_twoLoop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

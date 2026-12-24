@@ -1,0 +1,15 @@
+import Aperanton.ClosingTermsOfTheWalksOfSU2ByOneSplitMemberAndTheMultipliersOfTheFamily4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.ClosingTermsByOneSplitMember4D.linkPP_smul_fam
+#print axioms Aperanton.ClosingTermsByOneSplitMember4D.famMean_smul_fam
+#print axioms Aperanton.ClosingTermsByOneSplitMember4D.famMean_le_prod_mul
+#print axioms Aperanton.ClosingTermsByOneSplitMember4D.dom_derivative
+#print axioms Aperanton.ClosingTermsByOneSplitMember4D.dom_h2P_derivative
+#print axioms Aperanton.ClosingTermsByOneSplitMember4D.nuC_zero
+#print axioms Aperanton.ClosingTermsByOneSplitMember4D.ceilOff_le_four
+#print axioms Aperanton.ClosingTermsByOneSplitMember4D.ceilOff_compl_singleton_le
+#print axioms Aperanton.ClosingTermsByOneSplitMember4D.ceilOn_ceilOff
+#print axioms Aperanton.ClosingTermsByOneSplitMember4D.wmean_sq_linkPP_le_one_split
+#print axioms Aperanton.ClosingTermsByOneSplitMember4D.wmean_two_sq_linkPP_le_one_split

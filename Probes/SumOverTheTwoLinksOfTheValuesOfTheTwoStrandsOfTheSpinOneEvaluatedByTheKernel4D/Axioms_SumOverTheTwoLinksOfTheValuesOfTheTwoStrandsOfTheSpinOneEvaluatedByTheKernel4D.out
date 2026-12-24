@@ -1,0 +1,16 @@
+'Aperanton.SumOverTheTwoLinksEvaluatedByTheKernel4D.c1hiQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SumOverTheTwoLinksEvaluatedByTheKernel4D.c1x2Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SumOverTheTwoLinksEvaluatedByTheKernel4D.c22hiQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SumOverTheTwoLinksEvaluatedByTheKernel4D.tauQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SumOverTheTwoLinksEvaluatedByTheKernel4D.FB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SumOverTheTwoLinksEvaluatedByTheKernel4D.FI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SumOverTheTwoLinksEvaluatedByTheKernel4D.FB_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SumOverTheTwoLinksEvaluatedByTheKernel4D.FI_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SumOverTheTwoLinksEvaluatedByTheKernel4D.FB_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SumOverTheTwoLinksEvaluatedByTheKernel4D.FI_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SumOverTheTwoLinksEvaluatedByTheKernel4D.total_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

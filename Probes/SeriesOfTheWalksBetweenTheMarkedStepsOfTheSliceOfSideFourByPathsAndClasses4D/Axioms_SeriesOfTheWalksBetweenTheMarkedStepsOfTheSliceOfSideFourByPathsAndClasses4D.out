@@ -1,0 +1,46 @@
+'Aperanton.SeriesBetweenTheMarkedSteps4D.disp_opp' depends on axioms: [propext, Quot.sound]
+'Aperanton.SeriesBetweenTheMarkedSteps4D.walkTo_cons' depends on axioms: [propext, Quot.sound]
+'Aperanton.SeriesBetweenTheMarkedSteps4D.walkTo_eq_add' depends on axioms: [propext, Quot.sound]
+'Aperanton.SeriesBetweenTheMarkedSteps4D.walkTo_append' depends on axioms: [propext, Quot.sound]
+'Aperanton.SeriesBetweenTheMarkedSteps4D.walkTo_snoc' depends on axioms: [propext, Quot.sound]
+'Aperanton.SeriesBetweenTheMarkedSteps4D.walkTo_map_opp' depends on axioms: [propext, Quot.sound]
+'Aperanton.SeriesBetweenTheMarkedSteps4D.walkTo_sub' depends on axioms: [propext, Quot.sound]
+'Aperanton.SeriesBetweenTheMarkedSteps4D.rcI' does not depend on any axioms
+'Aperanton.SeriesBetweenTheMarkedSteps4D.coord_walkTo_zero0' depends on axioms: [propext, Quot.sound]
+'Aperanton.SeriesBetweenTheMarkedSteps4D.coord_walkTo_zero1' depends on axioms: [propext, Quot.sound]
+'Aperanton.SeriesBetweenTheMarkedSteps4D.coord_walkTo_zero2' depends on axioms: [propext, Quot.sound]
+'Aperanton.SeriesBetweenTheMarkedSteps4D.site_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SeriesBetweenTheMarkedSteps4D.rcZero' does not depend on any axioms
+'Aperanton.SeriesBetweenTheMarkedSteps4D.walkTo_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SeriesBetweenTheMarkedSteps4D.nbCount_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SeriesBetweenTheMarkedSteps4D.folB' does not depend on any axioms
+'Aperanton.SeriesBetweenTheMarkedSteps4D.followsW_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SeriesBetweenTheMarkedSteps4D.rcZero_of_stepDst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SeriesBetweenTheMarkedSteps4D.sPath' does not depend on any axioms
+'Aperanton.SeriesBetweenTheMarkedSteps4D.sMove' does not depend on any axioms
+'Aperanton.SeriesBetweenTheMarkedSteps4D.step_eq_of_desc' depends on axioms: [propext, Quot.sound]
+'Aperanton.SeriesBetweenTheMarkedSteps4D.clsD' does not depend on any axioms
+'Aperanton.SeriesBetweenTheMarkedSteps4D.nbCount_desc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SeriesBetweenTheMarkedSteps4D.folD' does not depend on any axioms
+'Aperanton.SeriesBetweenTheMarkedSteps4D.followsW_desc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SeriesBetweenTheMarkedSteps4D.arrD' does not depend on any axioms
+'Aperanton.SeriesBetweenTheMarkedSteps4D.arrD_of_stepDst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SeriesBetweenTheMarkedSteps4D.hsum' does not depend on any axioms
+'Aperanton.SeriesBetweenTheMarkedSteps4D.hsum_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SeriesBetweenTheMarkedSteps4D.headN' depends on axioms: [propext]
+'Aperanton.SeriesBetweenTheMarkedSteps4D.head_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SeriesBetweenTheMarkedSteps4D.S1N' does not depend on any axioms
+'Aperanton.SeriesBetweenTheMarkedSteps4D.S0N' does not depend on any axioms
+'Aperanton.SeriesBetweenTheMarkedSteps4D.headN_bounds' depends on axioms: [propext]
+'Aperanton.SeriesBetweenTheMarkedSteps4D.hbit_le' depends on axioms: [propext, Quot.sound]
+'Aperanton.SeriesBetweenTheMarkedSteps4D.clsIdx_lt' depends on axioms: [propext, Quot.sound]
+'Aperanton.SeriesBetweenTheMarkedSteps4D.S1Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SeriesBetweenTheMarkedSteps4D.S0Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SeriesBetweenTheMarkedSteps4D.S1_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SeriesBetweenTheMarkedSteps4D.S0_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SeriesBetweenTheMarkedSteps4D.tailQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SeriesBetweenTheMarkedSteps4D.tail_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SeriesBetweenTheMarkedSteps4D.rhoQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SeriesBetweenTheMarkedSteps4D.sum_fol_nbCount_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SeriesBetweenTheMarkedSteps4D.corrSer_le_rhoQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

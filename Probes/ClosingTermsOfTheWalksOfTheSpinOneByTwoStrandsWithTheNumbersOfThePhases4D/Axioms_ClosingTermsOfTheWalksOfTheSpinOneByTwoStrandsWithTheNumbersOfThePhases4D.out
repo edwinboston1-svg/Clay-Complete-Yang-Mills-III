@@ -1,0 +1,20 @@
+'Aperanton.TwoStrandsOfTheSpinOne4D.alive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoStrandsOfTheSpinOne4D.alive_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoStrandsOfTheSpinOne4D.alive_update' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoStrandsOfTheSpinOne4D.Efun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoStrandsOfTheSpinOne4D.startVal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoStrandsOfTheSpinOne4D.Kc2' depends on axioms: [propext, Quot.sound]
+'Aperanton.TwoStrandsOfTheSpinOne4D.Kc1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoStrandsOfTheSpinOne4D.Efun_alive_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoStrandsOfTheSpinOne4D.map_Efun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoStrandsOfTheSpinOne4D.map_startVal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoStrandsOfTheSpinOne4D.Efun_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoStrandsOfTheSpinOne4D.startVal_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoStrandsOfTheSpinOne4D.followsW_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.TwoStrandsOfTheSpinOne4D.closing_le_second_strand_start' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoStrandsOfTheSpinOne4D.half_sum_closSum_le_twoStrand' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

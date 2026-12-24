@@ -1,0 +1,26 @@
+'Aperanton.StepsThroughTheMarkedLinkWithABranch4D.sum_two_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StepsThroughTheMarkedLinkWithABranch4D.div_unit_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepsThroughTheMarkedLinkWithABranch4D.g2_real_core' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepsThroughTheMarkedLinkWithABranch4D.g2_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StepsThroughTheMarkedLinkWithABranch4D.g2_system_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepsThroughTheMarkedLinkWithABranch4D.g2_system' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StepsThroughTheMarkedLinkWithABranch4D.mcode_far_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepsThroughTheMarkedLinkWithABranch4D.sum_far_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StepsThroughTheMarkedLinkWithABranch4D.sum_targets_all_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepsThroughTheMarkedLinkWithABranch4D.sum_targets_erase_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StepsThroughTheMarkedLinkWithABranch4D.startOK_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

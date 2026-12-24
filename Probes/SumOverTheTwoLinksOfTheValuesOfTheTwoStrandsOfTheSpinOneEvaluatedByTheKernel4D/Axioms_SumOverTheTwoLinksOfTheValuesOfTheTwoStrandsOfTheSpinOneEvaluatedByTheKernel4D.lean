@@ -1,0 +1,15 @@
+import Aperanton.SumOverTheTwoLinksOfTheValuesOfTheTwoStrandsOfTheSpinOneEvaluatedByTheKernel4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.SumOverTheTwoLinksEvaluatedByTheKernel4D.c1hiQ
+#print axioms Aperanton.SumOverTheTwoLinksEvaluatedByTheKernel4D.c1x2Q
+#print axioms Aperanton.SumOverTheTwoLinksEvaluatedByTheKernel4D.c22hiQ
+#print axioms Aperanton.SumOverTheTwoLinksEvaluatedByTheKernel4D.tauQ
+#print axioms Aperanton.SumOverTheTwoLinksEvaluatedByTheKernel4D.FB
+#print axioms Aperanton.SumOverTheTwoLinksEvaluatedByTheKernel4D.FI
+#print axioms Aperanton.SumOverTheTwoLinksEvaluatedByTheKernel4D.FB_nonneg
+#print axioms Aperanton.SumOverTheTwoLinksEvaluatedByTheKernel4D.FI_nonneg
+#print axioms Aperanton.SumOverTheTwoLinksEvaluatedByTheKernel4D.FB_cast
+#print axioms Aperanton.SumOverTheTwoLinksEvaluatedByTheKernel4D.FI_cast
+#print axioms Aperanton.SumOverTheTwoLinksEvaluatedByTheKernel4D.total_le

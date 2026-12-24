@@ -1,0 +1,10 @@
+'Aperanton.SecondRungFromFourLinkWalksAndTheRest4D.restKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondRungFromFourLinkWalksAndTheRest4D.centred_lt_of_finite_part_and_rest' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondRungFromFourLinkWalksAndTheRest4D.su2_second_rung_from_tenth_of_walks_and_rest' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

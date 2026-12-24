@@ -1,0 +1,7 @@
+import Aperanton.DensityOfTheSpinOneHalfAtALinkOfTheSliceOfSideFourFromTheTablesOfThePotentials4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.DensityOfTheSpinOneHalfOnTheSideFour4D.linkPP_X_le_of_table
+#print axioms Aperanton.DensityOfTheSpinOneHalfOnTheSideFour4D.linkPP_X_le_full
+#print axioms Aperanton.DensityOfTheSpinOneHalfOnTheSideFour4D.linkPP_X_le_cut

@@ -1,0 +1,34 @@
+import Aperanton.PotentialsOfTheStatesOfTheMarkedLinkAndTheSumOverTheWalksWithTheBranchOfSU24D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.PotentialsOfTheStatesOfTheMarkedLink4D.Dens
+#print axioms Aperanton.PotentialsOfTheStatesOfTheMarkedLink4D.Dens.add
+#print axioms Aperanton.PotentialsOfTheStatesOfTheMarkedLink4D.Dens.smul
+#print axioms Aperanton.PotentialsOfTheStatesOfTheMarkedLink4D.Dens.of_eq
+#print axioms Aperanton.PotentialsOfTheStatesOfTheMarkedLink4D.dens_const
+#print axioms Aperanton.PotentialsOfTheStatesOfTheMarkedLink4D.smulA
+#print axioms Aperanton.PotentialsOfTheStatesOfTheMarkedLink4D.addA
+#print axioms Aperanton.PotentialsOfTheStatesOfTheMarkedLink4D.addA_smulA_zero
+#print axioms Aperanton.PotentialsOfTheStatesOfTheMarkedLink4D.addA_one_zero
+#print axioms Aperanton.PotentialsOfTheStatesOfTheMarkedLink4D.SeaSys
+#print axioms Aperanton.PotentialsOfTheStatesOfTheMarkedLink4D.GSys
+#print axioms Aperanton.PotentialsOfTheStatesOfTheMarkedLink4D.SeaSys.smul
+#print axioms Aperanton.PotentialsOfTheStatesOfTheMarkedLink4D.SeaSys.add
+#print axioms Aperanton.PotentialsOfTheStatesOfTheMarkedLink4D.SeaSys.congr_R
+#print axioms Aperanton.PotentialsOfTheStatesOfTheMarkedLink4D.GSys.smul
+#print axioms Aperanton.PotentialsOfTheStatesOfTheMarkedLink4D.GSys.congr
+#print axioms Aperanton.PotentialsOfTheStatesOfTheMarkedLink4D.GSys.mono_A
+#print axioms Aperanton.PotentialsOfTheStatesOfTheMarkedLink4D.GSys.of_noBranch
+#print axioms Aperanton.PotentialsOfTheStatesOfTheMarkedLink4D.Pots
+#print axioms Aperanton.PotentialsOfTheStatesOfTheMarkedLink4D.AD
+#print axioms Aperanton.PotentialsOfTheStatesOfTheMarkedLink4D.RD
+#print axioms Aperanton.PotentialsOfTheStatesOfTheMarkedLink4D.Cert
+#print axioms Aperanton.PotentialsOfTheStatesOfTheMarkedLink4D.RD_nonneg
+#print axioms Aperanton.PotentialsOfTheStatesOfTheMarkedLink4D.AD_nonneg
+#print axioms Aperanton.PotentialsOfTheStatesOfTheMarkedLink4D.dens_polyD
+#print axioms Aperanton.PotentialsOfTheStatesOfTheMarkedLink4D.seaSys_AD
+#print axioms Aperanton.PotentialsOfTheStatesOfTheMarkedLink4D.gSys_AD
+#print axioms Aperanton.PotentialsOfTheStatesOfTheMarkedLink4D.brSum_le_AD
+#print axioms Aperanton.PotentialsOfTheStatesOfTheMarkedLink4D.seaWt_start
+#print axioms Aperanton.PotentialsOfTheStatesOfTheMarkedLink4D.stage_bounds

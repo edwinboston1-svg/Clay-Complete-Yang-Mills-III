@@ -1,0 +1,14 @@
+import Aperanton.DescriptorsOfTheStatesOfTheMarkedLinkUnderTheLoweredStepOfABondOfSU24D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.StatesOfTheMarkedLink4D.Desc
+#print axioms Aperanton.StatesOfTheMarkedLink4D.nxD
+#print axioms Aperanton.StatesOfTheMarkedLink4D.brD
+#print axioms Aperanton.StatesOfTheMarkedLink4D.polyD
+#print axioms Aperanton.StatesOfTheMarkedLink4D.validD
+#print axioms Aperanton.StatesOfTheMarkedLink4D.heightD
+#print axioms Aperanton.StatesOfTheMarkedLink4D.validD_nxD
+#print axioms Aperanton.StatesOfTheMarkedLink4D.validD_brD
+#print axioms Aperanton.StatesOfTheMarkedLink4D.heightD_nxD_le
+#print axioms Aperanton.StatesOfTheMarkedLink4D.heightD_brD_le

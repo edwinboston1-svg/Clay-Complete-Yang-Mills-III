@@ -1,0 +1,41 @@
+import Aperanton.PotentialsOfTheTablesOnTheLinksOfTheSliceOfSideFourAndTheSystemOfTheWalks4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.PotentialsOfTheTablesOnTheLinks4D.relc
+#print axioms Aperanton.PotentialsOfTheTablesOnTheLinks4D.mcode
+#print axioms Aperanton.PotentialsOfTheTablesOnTheLinks4D.pot
+#print axioms Aperanton.PotentialsOfTheTablesOnTheLinks4D.pot_nonneg
+#print axioms Aperanton.PotentialsOfTheTablesOnTheLinks4D.relc_lt
+#print axioms Aperanton.PotentialsOfTheTablesOnTheLinks4D.mcode_lt
+#print axioms Aperanton.PotentialsOfTheTablesOnTheLinks4D.relc_base
+#print axioms Aperanton.PotentialsOfTheTablesOnTheLinks4D.mv_fwd_un
+#print axioms Aperanton.PotentialsOfTheTablesOnTheLinks4D.code_fwd
+#print axioms Aperanton.PotentialsOfTheTablesOnTheLinks4D.code_bwd
+#print axioms Aperanton.PotentialsOfTheTablesOnTheLinks4D.relc_far
+#print axioms Aperanton.PotentialsOfTheTablesOnTheLinks4D.relc_oth
+#print axioms Aperanton.PotentialsOfTheTablesOnTheLinks4D.stB_oth
+#print axioms Aperanton.PotentialsOfTheTablesOnTheLinks4D.mcode_oth
+#print axioms Aperanton.PotentialsOfTheTablesOnTheLinks4D.mem_atS_oth
+#print axioms Aperanton.PotentialsOfTheTablesOnTheLinks4D.site_eq_iff_relc
+#print axioms Aperanton.PotentialsOfTheTablesOnTheLinks4D.offCode
+#print axioms Aperanton.PotentialsOfTheTablesOnTheLinks4D.sum_erase_code
+#print axioms Aperanton.PotentialsOfTheTablesOnTheLinks4D.sum_pot_erase_le
+#print axioms Aperanton.PotentialsOfTheTablesOnTheLinks4D.sum_pot_next_le
+#print axioms Aperanton.PotentialsOfTheTablesOnTheLinks4D.isGA_eq_true_iff
+#print axioms Aperanton.PotentialsOfTheTablesOnTheLinks4D.isGA_false
+#print axioms Aperanton.PotentialsOfTheTablesOnTheLinks4D.ite_iff
+#print axioms Aperanton.PotentialsOfTheTablesOnTheLinks4D.ite_cast_eq
+#print axioms Aperanton.PotentialsOfTheTablesOnTheLinks4D.cast_div_mul
+#print axioms Aperanton.PotentialsOfTheTablesOnTheLinks4D.div_unit_mul
+#print axioms Aperanton.PotentialsOfTheTablesOnTheLinks4D.sea_real_core
+#print axioms Aperanton.PotentialsOfTheTablesOnTheLinks4D.sea_real
+#print axioms Aperanton.PotentialsOfTheTablesOnTheLinks4D.g_real_core
+#print axioms Aperanton.PotentialsOfTheTablesOnTheLinks4D.g_real
+#print axioms Aperanton.PotentialsOfTheTablesOnTheLinks4D.sea_system
+#print axioms Aperanton.PotentialsOfTheTablesOnTheLinks4D.g_system_at
+#print axioms Aperanton.PotentialsOfTheTablesOnTheLinks4D.g_system
+#print axioms Aperanton.PotentialsOfTheTablesOnTheLinks4D.sum_links_le_sum_all
+#print axioms Aperanton.PotentialsOfTheTablesOnTheLinks4D.sum_pot_all_le
+#print axioms Aperanton.PotentialsOfTheTablesOnTheLinks4D.start_real
+#print axioms Aperanton.PotentialsOfTheTablesOnTheLinks4D.start_X

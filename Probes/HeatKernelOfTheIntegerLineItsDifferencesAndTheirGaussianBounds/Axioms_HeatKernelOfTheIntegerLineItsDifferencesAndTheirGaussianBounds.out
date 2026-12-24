@@ -1,0 +1,270 @@
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.lam' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.continuous_lam' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.lam_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.lam_le_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.lam_le_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.lam_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.sq_sub_lam_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.q' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.continuous_integrand' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.cos_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.integral_lam_cos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.hasDerivAt_q' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.q_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.Lam' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.Lam_ofReal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.ker' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.differentiable_ker' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.continuous_ker' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.integral_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.ker_periodic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.ker_tilt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.re_cos_add_mul_I' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.norm_ker_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.Q' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.abs_Q_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.re_integral_ker' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.mZ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.mF' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.mB' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.mS' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.differentiable_mZ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.differentiable_mF' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.differentiable_mB' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.differentiable_mS' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.mZ_periodic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.mF_periodic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.mB_periodic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.mS_periodic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.norm_mF_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.norm_mB_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.ker_mF' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.ker_mB' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.ker_mS' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.Kind.ord' does not depend on any axioms
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.Kind.sym' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.Kind.ord_le_two' does not depend on any axioms
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.Kind.differentiable_sym' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.Kind.sym_periodic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.Kind.norm_sym_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.lk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.ker_mZ_re' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.continuous_mZ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.q_eq_Q' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.lk_eq_Q' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.hasDerivAt_lk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.abs_lk_le_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.continuous_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.integral_weight_le_crude' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.integral_gauss_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.weight_pointwise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.integral_weight_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.cE' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.cK' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.cE_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.cK_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.abs_lk_le_crude' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.abs_lk_le_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.cosh_one_sub_one_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.abs_lk_le_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.abs_lk_le_tilt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.abs_lk_le_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.abs_lk_le_gauss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.gam' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.gam_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.gam_eq_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.gk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.abs_integral_sub_integral_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.exp_sub_exp_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.pow_four_mul_exp_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.pow_six_mul_exp_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.abs_weighted_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.cQ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.cS' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.cQ_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.cS_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.abs_q_sub_gam_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.abs_snd_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.cG' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.cG_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.abs_lk_sub_gk_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds.abs_gk_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,34 @@
+'Aperanton.WindingLinesAtTheSecondWindow4D.one_ne_zero_zmod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WindingLinesAtTheSecondWindow4D.lineLinks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WindingLinesAtTheSecondWindow4D.fst_mem_lineWalk' depends on axioms: [propext, Quot.sound]
+'Aperanton.WindingLinesAtTheSecondWindow4D.length_lineWalk' depends on axioms: [propext, Quot.sound]
+'Aperanton.WindingLinesAtTheSecondWindow4D.mutuallyFree_lineLinks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WindingLinesAtTheSecondWindow4D.lineLinks_disjoint_of_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WindingLinesAtTheSecondWindow4D.nodup_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WindingLinesAtTheSecondWindow4D.nodup_lineWalk_side_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WindingLinesAtTheSecondWindow4D.wint_abs_le_of_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.WindingLinesAtTheSecondWindow4D.su2_integral_line_sq_le_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WindingLinesAtTheSecondWindow4D.su2_line_variance_le_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WindingLinesAtTheSecondWindow4D.su2_abs_integral_line_mul_line_le_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WindingLinesAtTheSecondWindow4D.su2_abs_cov_parallel_lines_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WindingLinesAtTheSecondWindow4D.su2_line_variance_side_four_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.WindingLinesAtTheSecondWindow4D.su2_abs_cov_parallel_lines_side_four_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

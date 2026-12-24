@@ -1,0 +1,20 @@
+'Aperanton.ClosingTermsByOneSplitMember4D.linkPP_smul_fam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosingTermsByOneSplitMember4D.famMean_smul_fam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosingTermsByOneSplitMember4D.famMean_le_prod_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClosingTermsByOneSplitMember4D.dom_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosingTermsByOneSplitMember4D.dom_h2P_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosingTermsByOneSplitMember4D.nuC_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosingTermsByOneSplitMember4D.ceilOff_le_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosingTermsByOneSplitMember4D.ceilOff_compl_singleton_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClosingTermsByOneSplitMember4D.ceilOn_ceilOff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ClosingTermsByOneSplitMember4D.wmean_sq_linkPP_le_one_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ClosingTermsByOneSplitMember4D.wmean_two_sq_linkPP_le_one_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

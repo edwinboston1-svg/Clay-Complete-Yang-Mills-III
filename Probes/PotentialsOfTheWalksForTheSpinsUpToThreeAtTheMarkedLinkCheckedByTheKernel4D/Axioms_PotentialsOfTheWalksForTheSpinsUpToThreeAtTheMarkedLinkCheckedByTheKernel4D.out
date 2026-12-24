@@ -1,0 +1,114 @@
+'Aperanton.PotentialsForTheSpinsUpToThree4D.g2L' depends on axioms: [propext]
+'Aperanton.PotentialsForTheSpinsUpToThree4D.G2OK' depends on axioms: [propext]
+'Aperanton.PotentialsForTheSpinsUpToThree4D.Level3OK' depends on axioms: [propext]
+'Aperanton.PotentialsForTheSpinsUpToThree4D.Level4OK' depends on axioms: [propext]
+'Aperanton.PotentialsForTheSpinsUpToThree4D.Level5OK' depends on axioms: [propext]
+'Aperanton.PotentialsForTheSpinsUpToThree4D.pairsAll' depends on axioms: [propext]
+'Aperanton.PotentialsForTheSpinsUpToThree4D.StartOK' depends on axioms: [propext]
+'Aperanton.PotentialsForTheSpinsUpToThree4D.fG3' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.fG4' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.fG5' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.fG6' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.fP30' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.fP32' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.fP33' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.fP34' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.fP35' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.fP3' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.fQ40' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.fQ42' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.fQ43' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.fQ44' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.fQ45' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.fQ4' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.fP40' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.fP42' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.fP43' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.fP44' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.fP45' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.fP4' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.fQ5b0' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.fQ5b2' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.fQ5b3' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.fQ5b4' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.fQ5b5' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.fQ5b' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.fQ5c0' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.fQ5c2' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.fQ5c3' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.fQ5c4' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.fQ5c5' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.fQ5c' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.fQ5a0' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.fQ5a2' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.fQ5a3' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.fQ5a4' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.fQ5a5' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.fQ5a' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.fP50' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.fP52' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.fP53' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.fP54' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.fP55' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.fP5' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.full_start3' depends on axioms: [propext]
+'Aperanton.PotentialsForTheSpinsUpToThree4D.full_three' depends on axioms: [propext]
+'Aperanton.PotentialsForTheSpinsUpToThree4D.full_start4' depends on axioms: [propext]
+'Aperanton.PotentialsForTheSpinsUpToThree4D.full_four' depends on axioms: [propext]
+'Aperanton.PotentialsForTheSpinsUpToThree4D.full_start5' depends on axioms: [propext]
+'Aperanton.PotentialsForTheSpinsUpToThree4D.full_five' depends on axioms: [propext]
+'Aperanton.PotentialsForTheSpinsUpToThree4D.full_start6' depends on axioms: [propext]
+'Aperanton.PotentialsForTheSpinsUpToThree4D.cG3' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.cG4' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.cG5' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.cG6' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.cP30' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.cP32' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.cP33' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.cP34' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.cP35' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.cP3' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.cQ40' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.cQ42' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.cQ43' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.cQ44' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.cQ45' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.cQ4' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.cP40' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.cP42' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.cP43' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.cP44' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.cP45' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.cP4' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.cQ5b0' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.cQ5b2' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.cQ5b3' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.cQ5b4' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.cQ5b5' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.cQ5b' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.cQ5c0' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.cQ5c2' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.cQ5c3' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.cQ5c4' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.cQ5c5' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.cQ5c' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.cQ5a0' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.cQ5a2' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.cQ5a3' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.cQ5a4' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.cQ5a5' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.cQ5a' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.cP50' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.cP52' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.cP53' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.cP54' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.cP55' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.cP5' does not depend on any axioms
+'Aperanton.PotentialsForTheSpinsUpToThree4D.cut_start3' depends on axioms: [propext]
+'Aperanton.PotentialsForTheSpinsUpToThree4D.cut_three' depends on axioms: [propext]
+'Aperanton.PotentialsForTheSpinsUpToThree4D.cut_start4' depends on axioms: [propext]
+'Aperanton.PotentialsForTheSpinsUpToThree4D.cut_four' depends on axioms: [propext]
+'Aperanton.PotentialsForTheSpinsUpToThree4D.cut_start5' depends on axioms: [propext]
+'Aperanton.PotentialsForTheSpinsUpToThree4D.cut_five' depends on axioms: [propext]
+'Aperanton.PotentialsForTheSpinsUpToThree4D.cut_start6' depends on axioms: [propext]
+LEAN_RC=0

@@ -1,0 +1,26 @@
+import Aperanton.LoweredNetArrivalOfABondOfSU2ByTheSumOverItsWalksWithTheBranch4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.SumOverTheWalksWithTheBranch4D.Chain
+#print axioms Aperanton.SumOverTheWalksWithTheBranch4D.fam
+#print axioms Aperanton.SumOverTheWalksWithTheBranch4D.stepSt
+#print axioms Aperanton.SumOverTheWalksWithTheBranch4D.brSt
+#print axioms Aperanton.SumOverTheWalksWithTheBranch4D.fam_update
+#print axioms Aperanton.SumOverTheWalksWithTheBranch4D.fam_stepSt
+#print axioms Aperanton.SumOverTheWalksWithTheBranch4D.fam_brSt
+#print axioms Aperanton.SumOverTheWalksWithTheBranch4D.adm_upd
+#print axioms Aperanton.SumOverTheWalksWithTheBranch4D.adm_stepSt
+#print axioms Aperanton.SumOverTheWalksWithTheBranch4D.adm_brSt
+#print axioms Aperanton.SumOverTheWalksWithTheBranch4D.stRk
+#print axioms Aperanton.SumOverTheWalksWithTheBranch4D.stRk_update_lt
+#print axioms Aperanton.SumOverTheWalksWithTheBranch4D.stRk_stepSt_lt
+#print axioms Aperanton.SumOverTheWalksWithTheBranch4D.stRk_brSt_lt
+#print axioms Aperanton.SumOverTheWalksWithTheBranch4D.brSum
+#print axioms Aperanton.SumOverTheWalksWithTheBranch4D.brSum_nonneg
+#print axioms Aperanton.SumOverTheWalksWithTheBranch4D.linkLow_congr
+#print axioms Aperanton.SumOverTheWalksWithTheBranch4D.linkLow_eq_zero_of_const
+#print axioms Aperanton.SumOverTheWalksWithTheBranch4D.le_inv_mul_of_mul_le
+#print axioms Aperanton.SumOverTheWalksWithTheBranch4D.linkLow_le_brSum
+#print axioms Aperanton.SumOverTheWalksWithTheBranch4D.linkTP_le_brSum_open
+#print axioms Aperanton.SumOverTheWalksWithTheBranch4D.linkTP_le_brSum_closed

@@ -1,0 +1,31 @@
+'Aperanton.SpinsAboveOneFromTheDensitiesOfTheTwoSeas4D.linkPP_update_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinsAboveOneFromTheDensitiesOfTheTwoSeas4D.sum_Icc_three_six' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinsAboveOneFromTheDensitiesOfTheTwoSeas4D.sum_links_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinsAboveOneFromTheDensitiesOfTheTwoSeas4D.wmean_source_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinsAboveOneFromTheDensitiesOfTheTwoSeas4D.wmean_le_of_pointwise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinsAboveOneFromTheDensitiesOfTheTwoSeas4D.coef_density_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinsAboveOneFromTheDensitiesOfTheTwoSeas4D.source_le_of_densities' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinsAboveOneFromTheDensitiesOfTheTwoSeas4D.two_mul_famMean_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinsAboveOneFromTheDensitiesOfTheTwoSeas4D.spins_above_one_le_of_densities' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinsAboveOneFromTheDensitiesOfTheTwoSeas4D.su2_first_rung_from_tenth_of_densities' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

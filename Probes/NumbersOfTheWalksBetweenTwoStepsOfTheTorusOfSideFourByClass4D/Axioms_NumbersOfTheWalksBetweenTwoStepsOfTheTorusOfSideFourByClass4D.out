@@ -1,0 +1,33 @@
+'Aperanton.NumbersOfTheWalksByClass4D.hbit' does not depend on any axioms
+'Aperanton.NumbersOfTheWalksByClass4D.loSet' does not depend on any axioms
+'Aperanton.NumbersOfTheWalksByClass4D.hiSet' does not depend on any axioms
+'Aperanton.NumbersOfTheWalksByClass4D.sel' does not depend on any axioms
+'Aperanton.NumbersOfTheWalksByClass4D.clsIdx' does not depend on any axioms
+'Aperanton.NumbersOfTheWalksByClass4D.tabLL' does not depend on any axioms
+'Aperanton.NumbersOfTheWalksByClass4D.tabL' depends on axioms: [propext]
+'Aperanton.NumbersOfTheWalksByClass4D.tabF' depends on axioms: [propext]
+'Aperanton.NumbersOfTheWalksByClass4D.tabF_init' depends on axioms: [propext]
+'Aperanton.NumbersOfTheWalksByClass4D.tabF_step' depends on axioms: [propext]
+'Aperanton.NumbersOfTheWalksByClass4D.runT_eq_tab' depends on axioms: [propext]
+'Aperanton.NumbersOfTheWalksByClass4D.nbCount_eq_tabF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NumbersOfTheWalksByClass4D.nbCount_stepAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NumbersOfTheWalksByClass4D.revStep_eq_stepAt' depends on axioms: [propext, Quot.sound]
+'Aperanton.NumbersOfTheWalksByClass4D.stepDst_sub_stepSrc' depends on axioms: [propext, Quot.sound]
+'Aperanton.NumbersOfTheWalksByClass4D.moveOf_ne_opp_of_follows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.NumbersOfTheWalksByClass4D.cls_self' does not depend on any axioms
+'Aperanton.NumbersOfTheWalksByClass4D.nbCount_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NumbersOfTheWalksByClass4D.cls_rev' does not depend on any axioms
+'Aperanton.NumbersOfTheWalksByClass4D.nbCount_rev' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NumbersOfTheWalksByClass4D.cls_turn' does not depend on any axioms
+'Aperanton.NumbersOfTheWalksByClass4D.nbCount_of_follows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NumbersOfTheWalksByClass4D.cls_in_in' does not depend on any axioms
+'Aperanton.NumbersOfTheWalksByClass4D.nbCount_in_in' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NumbersOfTheWalksByClass4D.cls_out_out' does not depend on any axioms
+'Aperanton.NumbersOfTheWalksByClass4D.nbCount_out_out' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NumbersOfTheWalksByClass4D.cls_out_in' does not depend on any axioms
+'Aperanton.NumbersOfTheWalksByClass4D.nbCount_of_follows_rev' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.NumbersOfTheWalksByClass4D.walkTo' depends on axioms: [propext, Quot.sound]
+'Aperanton.NumbersOfTheWalksByClass4D.coord_walkTo' depends on axioms: [propext, Quot.sound]
+LEAN_RC=0
