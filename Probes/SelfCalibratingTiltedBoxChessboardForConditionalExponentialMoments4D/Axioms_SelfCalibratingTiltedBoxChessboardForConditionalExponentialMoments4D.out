@@ -1,0 +1,55 @@
+'Aperanton.SelfCalibratingTiltedBoxChessboardForConditionalExponentialMoments4D.regionCondExpect_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SelfCalibratingTiltedBoxChessboardForConditionalExponentialMoments4D.ymExpect4D_mul_prod_regionCondExpect_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SelfCalibratingTiltedBoxChessboardForConditionalExponentialMoments4D.ymExpect4D_reflAtConf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SelfCalibratingTiltedBoxChessboardForConditionalExponentialMoments4D.exists_mirror_to_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SelfCalibratingTiltedBoxChessboardForConditionalExponentialMoments4D.ymExpect4D_tilePull' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SelfCalibratingTiltedBoxChessboardForConditionalExponentialMoments4D.condLogMoment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SelfCalibratingTiltedBoxChessboardForConditionalExponentialMoments4D.tileSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SelfCalibratingTiltedBoxChessboardForConditionalExponentialMoments4D.tileLogMoment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SelfCalibratingTiltedBoxChessboardForConditionalExponentialMoments4D.continuous_exp_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SelfCalibratingTiltedBoxChessboardForConditionalExponentialMoments4D.continuous_tileSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SelfCalibratingTiltedBoxChessboardForConditionalExponentialMoments4D.exp_tileLogMoment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SelfCalibratingTiltedBoxChessboardForConditionalExponentialMoments4D.exp_condLogMoment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SelfCalibratingTiltedBoxChessboardForConditionalExponentialMoments4D.ymExpect4D_exp_le_exp_tileLogMoment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SelfCalibratingTiltedBoxChessboardForConditionalExponentialMoments4D.self_calibrating_tile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SelfCalibratingTiltedBoxChessboardForConditionalExponentialMoments4D.self_calibrating_tiles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SelfCalibratingTiltedBoxChessboardForConditionalExponentialMoments4D.one_le_ymExpect4D_exp_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SelfCalibratingTiltedBoxChessboardForConditionalExponentialMoments4D.mul_ymExpect4D_le_tileLogMoment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SelfCalibratingTiltedBoxChessboardForConditionalExponentialMoments4D.one_le_linear_counterterm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

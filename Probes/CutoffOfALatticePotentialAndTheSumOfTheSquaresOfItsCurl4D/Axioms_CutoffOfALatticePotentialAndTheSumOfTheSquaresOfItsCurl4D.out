@@ -1,0 +1,54 @@
+'Aperanton.CutoffOfALatticePotentialAndTheSumOfTheSquaresOfItsCurl4D.cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CutoffOfALatticePotentialAndTheSumOfTheSquaresOfItsCurl4D.cut_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CutoffOfALatticePotentialAndTheSumOfTheSquaresOfItsCurl4D.cut_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CutoffOfALatticePotentialAndTheSumOfTheSquaresOfItsCurl4D.cut_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CutoffOfALatticePotentialAndTheSumOfTheSquaresOfItsCurl4D.cut_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CutoffOfALatticePotentialAndTheSumOfTheSquaresOfItsCurl4D.abs_cut_shift_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CutoffOfALatticePotentialAndTheSumOfTheSquaresOfItsCurl4D.cutPot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CutoffOfALatticePotentialAndTheSumOfTheSquaresOfItsCurl4D.cutPot_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CutoffOfALatticePotentialAndTheSumOfTheSquaresOfItsCurl4D.cutPot_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CutoffOfALatticePotentialAndTheSumOfTheSquaresOfItsCurl4D.fieldStrength_cutPot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CutoffOfALatticePotentialAndTheSumOfTheSquaresOfItsCurl4D.fieldStrength_cutPot_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CutoffOfALatticePotentialAndTheSumOfTheSquaresOfItsCurl4D.fieldStrength_cutPot_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CutoffOfALatticePotentialAndTheSumOfTheSquaresOfItsCurl4D.sq_fieldStrength_cutPot_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CutoffOfALatticePotentialAndTheSumOfTheSquaresOfItsCurl4D.shift_mem_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CutoffOfALatticePotentialAndTheSumOfTheSquaresOfItsCurl4D.le_infNorm_of_coord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CutoffOfALatticePotentialAndTheSumOfTheSquaresOfItsCurl4D.sum_shift_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CutoffOfALatticePotentialAndTheSumOfTheSquaresOfItsCurl4D.sum_sq_curl_cutPot_plane_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CutoffOfALatticePotentialAndTheSumOfTheSquaresOfItsCurl4D.sum_sq_curl_cutPot_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

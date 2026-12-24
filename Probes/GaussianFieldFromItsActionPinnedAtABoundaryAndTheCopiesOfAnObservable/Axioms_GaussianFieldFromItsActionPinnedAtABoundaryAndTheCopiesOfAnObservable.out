@@ -1,0 +1,126 @@
+'Aperanton.GaussianFieldFromItsActionPinnedAtABoundaryAndTheCopiesOfAnObservable.proj_isHermitian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianFieldFromItsActionPinnedAtABoundaryAndTheCopiesOfAnObservable.proj_mul_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianFieldFromItsActionPinnedAtABoundaryAndTheCopiesOfAnObservable.proj_posSemidef' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianFieldFromItsActionPinnedAtABoundaryAndTheCopiesOfAnObservable.proj_mul_of_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianFieldFromItsActionPinnedAtABoundaryAndTheCopiesOfAnObservable.cutAction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianFieldFromItsActionPinnedAtABoundaryAndTheCopiesOfAnObservable.pinnedCov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianFieldFromItsActionPinnedAtABoundaryAndTheCopiesOfAnObservable.harmonicExt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianFieldFromItsActionPinnedAtABoundaryAndTheCopiesOfAnObservable.pinnedCov_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianFieldFromItsActionPinnedAtABoundaryAndTheCopiesOfAnObservable.cutAction_posDef' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianFieldFromItsActionPinnedAtABoundaryAndTheCopiesOfAnObservable.isUnit_det_of_posDef' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianFieldFromItsActionPinnedAtABoundaryAndTheCopiesOfAnObservable.proj_mul_cutAction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianFieldFromItsActionPinnedAtABoundaryAndTheCopiesOfAnObservable.cutAction_mul_proj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianFieldFromItsActionPinnedAtABoundaryAndTheCopiesOfAnObservable.inv_cutAction_mul_proj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianFieldFromItsActionPinnedAtABoundaryAndTheCopiesOfAnObservable.pinnedCov_mul_mul_proj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianFieldFromItsActionPinnedAtABoundaryAndTheCopiesOfAnObservable.proj_mul_pinnedCov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianFieldFromItsActionPinnedAtABoundaryAndTheCopiesOfAnObservable.pinnedCov_mul_proj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianFieldFromItsActionPinnedAtABoundaryAndTheCopiesOfAnObservable.pinnedCov_isHermitian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianFieldFromItsActionPinnedAtABoundaryAndTheCopiesOfAnObservable.proj_mul_mul_pinnedCov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianFieldFromItsActionPinnedAtABoundaryAndTheCopiesOfAnObservable.pinnedCov_mul_mul_pinnedCov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianFieldFromItsActionPinnedAtABoundaryAndTheCopiesOfAnObservable.pinnedCov_mul_mul_pinnedCov'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianFieldFromItsActionPinnedAtABoundaryAndTheCopiesOfAnObservable.pinnedCov_mul_mul_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianFieldFromItsActionPinnedAtABoundaryAndTheCopiesOfAnObservable.pinnedCov_posSemidef' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianFieldFromItsActionPinnedAtABoundaryAndTheCopiesOfAnObservable.sub_mul_mul_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianFieldFromItsActionPinnedAtABoundaryAndTheCopiesOfAnObservable.pinnedCov_sub_posSemidef' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianFieldFromItsActionPinnedAtABoundaryAndTheCopiesOfAnObservable.mul_mul_transpose_eq_pinnedCov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianFieldFromItsActionPinnedAtABoundaryAndTheCopiesOfAnObservable.inv_smul_sub_mul_mul_posSemidef' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianFieldFromItsActionPinnedAtABoundaryAndTheCopiesOfAnObservable.harmonicExt_mul_proj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianFieldFromItsActionPinnedAtABoundaryAndTheCopiesOfAnObservable.one_sub_proj_mul_pinnedCov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianFieldFromItsActionPinnedAtABoundaryAndTheCopiesOfAnObservable.one_sub_proj_mul_harmonicExt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianFieldFromItsActionPinnedAtABoundaryAndTheCopiesOfAnObservable.proj_mul_action_mul_harmonicExt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianFieldFromItsActionPinnedAtABoundaryAndTheCopiesOfAnObservable.harmonicExt_mul_pinnedCov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianFieldFromItsActionPinnedAtABoundaryAndTheCopiesOfAnObservable.harmonicExt_mul_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianFieldFromItsActionPinnedAtABoundaryAndTheCopiesOfAnObservable.ae_mulVec_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianFieldFromItsActionPinnedAtABoundaryAndTheCopiesOfAnObservable.integral_mul_eq_integral_pinned' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianFieldFromItsActionPinnedAtABoundaryAndTheCopiesOfAnObservable.covariance_quadObs_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianFieldFromItsActionPinnedAtABoundaryAndTheCopiesOfAnObservable.inv_card_mul_variance_sum_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianFieldFromItsActionPinnedAtABoundaryAndTheCopiesOfAnObservable.neg_le_variance_pinned_sub_variance_tile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianFieldFromItsActionPinnedAtABoundaryAndTheCopiesOfAnObservable.sum_covariance_le_casimirShift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianFieldFromItsActionPinnedAtABoundaryAndTheCopiesOfAnObservable.tiltedAction_posDef' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianFieldFromItsActionPinnedAtABoundaryAndTheCopiesOfAnObservable.pinnedCov_symmetry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianFieldFromItsActionPinnedAtABoundaryAndTheCopiesOfAnObservable.neg_le_excessVariance_tilted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianFieldFromItsActionPinnedAtABoundaryAndTheCopiesOfAnObservable.neg_casimirShift_le_excessVariance_tilted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

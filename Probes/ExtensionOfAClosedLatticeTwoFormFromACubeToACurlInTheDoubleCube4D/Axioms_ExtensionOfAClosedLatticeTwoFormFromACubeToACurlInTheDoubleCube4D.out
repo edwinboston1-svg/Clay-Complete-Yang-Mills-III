@@ -1,0 +1,105 @@
+'Aperanton.ExtensionOfAClosedLatticeTwoFormFromACubeToACurlInTheDoubleCube4D.foldZ' does not depend on any axioms
+'Aperanton.ExtensionOfAClosedLatticeTwoFormFromACubeToACurlInTheDoubleCube4D.lowZ' does not depend on any axioms
+'Aperanton.ExtensionOfAClosedLatticeTwoFormFromACubeToACurlInTheDoubleCube4D.sgnZ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExtensionOfAClosedLatticeTwoFormFromACubeToACurlInTheDoubleCube4D.labZ' depends on axioms: [propext]
+'Aperanton.ExtensionOfAClosedLatticeTwoFormFromACubeToACurlInTheDoubleCube4D.sgnZ_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExtensionOfAClosedLatticeTwoFormFromACubeToACurlInTheDoubleCube4D.sgnZ_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExtensionOfAClosedLatticeTwoFormFromACubeToACurlInTheDoubleCube4D.sgnZ_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExtensionOfAClosedLatticeTwoFormFromACubeToACurlInTheDoubleCube4D.foldZ_lowZ_pos' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ExtensionOfAClosedLatticeTwoFormFromACubeToACurlInTheDoubleCube4D.foldZ_lowZ_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExtensionOfAClosedLatticeTwoFormFromACubeToACurlInTheDoubleCube4D.foldZ_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExtensionOfAClosedLatticeTwoFormFromACubeToACurlInTheDoubleCube4D.lowZ_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExtensionOfAClosedLatticeTwoFormFromACubeToACurlInTheDoubleCube4D.foldZ_eq' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ExtensionOfAClosedLatticeTwoFormFromACubeToACurlInTheDoubleCube4D.lowZ_eq' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ExtensionOfAClosedLatticeTwoFormFromACubeToACurlInTheDoubleCube4D.foldZ_inj' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ExtensionOfAClosedLatticeTwoFormFromACubeToACurlInTheDoubleCube4D.lowZ_inj' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ExtensionOfAClosedLatticeTwoFormFromACubeToACurlInTheDoubleCube4D.card_labels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExtensionOfAClosedLatticeTwoFormFromACubeToACurlInTheDoubleCube4D.linkBase' does not depend on any axioms
+'Aperanton.ExtensionOfAClosedLatticeTwoFormFromACubeToACurlInTheDoubleCube4D.faceBase' does not depend on any axioms
+'Aperanton.ExtensionOfAClosedLatticeTwoFormFromACubeToACurlInTheDoubleCube4D.reflPot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExtensionOfAClosedLatticeTwoFormFromACubeToACurlInTheDoubleCube4D.linkBase_apply' does not depend on any axioms
+'Aperanton.ExtensionOfAClosedLatticeTwoFormFromACubeToACurlInTheDoubleCube4D.faceBase_apply' does not depend on any axioms
+'Aperanton.ExtensionOfAClosedLatticeTwoFormFromACubeToACurlInTheDoubleCube4D.faceBase_comm' depends on axioms: [Quot.sound]
+'Aperanton.ExtensionOfAClosedLatticeTwoFormFromACubeToACurlInTheDoubleCube4D.linkBase_shift_pos' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ExtensionOfAClosedLatticeTwoFormFromACubeToACurlInTheDoubleCube4D.linkBase_shift_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExtensionOfAClosedLatticeTwoFormFromACubeToACurlInTheDoubleCube4D.fwdDiff_reflPot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExtensionOfAClosedLatticeTwoFormFromACubeToACurlInTheDoubleCube4D.fieldStrength_reflPot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExtensionOfAClosedLatticeTwoFormFromACubeToACurlInTheDoubleCube4D.linkBase_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExtensionOfAClosedLatticeTwoFormFromACubeToACurlInTheDoubleCube4D.faceBase_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExtensionOfAClosedLatticeTwoFormFromACubeToACurlInTheDoubleCube4D.reflPot_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExtensionOfAClosedLatticeTwoFormFromACubeToACurlInTheDoubleCube4D.fieldStrength_reflPot_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExtensionOfAClosedLatticeTwoFormFromACubeToACurlInTheDoubleCube4D.sum_comp_le_card_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExtensionOfAClosedLatticeTwoFormFromACubeToACurlInTheDoubleCube4D.linkBase_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExtensionOfAClosedLatticeTwoFormFromACubeToACurlInTheDoubleCube4D.faceBase_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExtensionOfAClosedLatticeTwoFormFromACubeToACurlInTheDoubleCube4D.linkBase_inj' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ExtensionOfAClosedLatticeTwoFormFromACubeToACurlInTheDoubleCube4D.faceBase_inj' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ExtensionOfAClosedLatticeTwoFormFromACubeToACurlInTheDoubleCube4D.sum_sq_reflPot_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExtensionOfAClosedLatticeTwoFormFromACubeToACurlInTheDoubleCube4D.sum_sq_curl_reflPot_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExtensionOfAClosedLatticeTwoFormFromACubeToACurlInTheDoubleCube4D.inBox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExtensionOfAClosedLatticeTwoFormFromACubeToACurlInTheDoubleCube4D.inBox_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExtensionOfAClosedLatticeTwoFormFromACubeToACurlInTheDoubleCube4D.inBox_skew' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExtensionOfAClosedLatticeTwoFormFromACubeToACurlInTheDoubleCube4D.bianchi_of_skew_of_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExtensionOfAClosedLatticeTwoFormFromACubeToACurlInTheDoubleCube4D.inBox_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExtensionOfAClosedLatticeTwoFormFromACubeToACurlInTheDoubleCube4D.exists_extension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

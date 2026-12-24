@@ -1,0 +1,21 @@
+'Aperanton.CasimirShiftOfATiltedFieldFromTheTraceOfTheHarmonicPartOnTheCore.tilt_sub_posSemidef' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CasimirShiftOfATiltedFieldFromTheTraceOfTheHarmonicPartOnTheCore.tilt_posDef' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CasimirShiftOfATiltedFieldFromTheTraceOfTheHarmonicPartOnTheCore.proj_mul_mul_isStarProjection_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CasimirShiftOfATiltedFieldFromTheTraceOfTheHarmonicPartOnTheCore.tilt_mul_mul_sub_posSemidef' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CasimirShiftOfATiltedFieldFromTheTraceOfTheHarmonicPartOnTheCore.trace_mul_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CasimirShiftOfATiltedFieldFromTheTraceOfTheHarmonicPartOnTheCore.isStarProjection_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CasimirShiftOfATiltedFieldFromTheTraceOfTheHarmonicPartOnTheCore.neg_trace_le_excessVariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

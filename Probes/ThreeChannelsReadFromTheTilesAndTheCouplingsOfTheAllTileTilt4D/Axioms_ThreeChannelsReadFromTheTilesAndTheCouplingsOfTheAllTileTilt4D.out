@@ -1,0 +1,77 @@
+'Aperanton.ThreeChannelsReadFromTheTilesAndTheCouplingsOfTheAllTileTilt4D.IsCellChannel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeChannelsReadFromTheTilesAndTheCouplingsOfTheAllTileTilt4D.IsCellChannel.reflAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeChannelsReadFromTheTilesAndTheCouplingsOfTheAllTileTilt4D.tileCell' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ThreeChannelsReadFromTheTilesAndTheCouplingsOfTheAllTileTilt4D.tileCell_odd' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ThreeChannelsReadFromTheTilesAndTheCouplingsOfTheAllTileTilt4D.tileCell_even' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ThreeChannelsReadFromTheTilesAndTheCouplingsOfTheAllTileTilt4D.tileCell_mirrorTile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeChannelsReadFromTheTilesAndTheCouplingsOfTheAllTileTilt4D.tileCell_zero' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ThreeChannelsReadFromTheTilesAndTheCouplingsOfTheAllTileTilt4D.tileSign' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeChannelsReadFromTheTilesAndTheCouplingsOfTheAllTileTilt4D.tileSign_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeChannelsReadFromTheTilesAndTheCouplingsOfTheAllTileTilt4D.tileSign_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeChannelsReadFromTheTilesAndTheCouplingsOfTheAllTileTilt4D.tileSign_mirrorTile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeChannelsReadFromTheTilesAndTheCouplingsOfTheAllTileTilt4D.abs_tileSign' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeChannelsReadFromTheTilesAndTheCouplingsOfTheAllTileTilt4D.IsCellChannel.tilePull_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeChannelsReadFromTheTilesAndTheCouplingsOfTheAllTileTilt4D.isCellChannel_plaqCubeCellField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeChannelsReadFromTheTilesAndTheCouplingsOfTheAllTileTilt4D.isCellChannel_plaqDualPseudoscalarField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeChannelsReadFromTheTilesAndTheCouplingsOfTheAllTileTilt4D.isCellChannel_plaqStressTensorField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeChannelsReadFromTheTilesAndTheCouplingsOfTheAllTileTilt4D.cellFieldSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeChannelsReadFromTheTilesAndTheCouplingsOfTheAllTileTilt4D.copyCoeff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeChannelsReadFromTheTilesAndTheCouplingsOfTheAllTileTilt4D.allTileCoeff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeChannelsReadFromTheTilesAndTheCouplingsOfTheAllTileTilt4D.cellFieldSum_tilePull' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeChannelsReadFromTheTilesAndTheCouplingsOfTheAllTileTilt4D.tileSum_cellFieldSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeChannelsReadFromTheTilesAndTheCouplingsOfTheAllTileTilt4D.tileCell_injective' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ThreeChannelsReadFromTheTilesAndTheCouplingsOfTheAllTileTilt4D.tile_eq_of_tileCell_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeChannelsReadFromTheTilesAndTheCouplingsOfTheAllTileTilt4D.abs_copyCoeff_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeChannelsReadFromTheTilesAndTheCouplingsOfTheAllTileTilt4D.abs_allTileCoeff_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeChannelsReadFromTheTilesAndTheCouplingsOfTheAllTileTilt4D.excessCondVar_cellSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThreeChannelsReadFromTheTilesAndTheCouplingsOfTheAllTileTilt4D.abs_tiltedCoupling_copies_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

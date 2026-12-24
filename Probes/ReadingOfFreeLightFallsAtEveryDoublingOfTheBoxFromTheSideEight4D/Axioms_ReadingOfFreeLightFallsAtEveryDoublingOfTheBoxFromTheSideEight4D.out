@@ -1,0 +1,39 @@
+'Aperanton.FreeLightFallsAtEveryDoubling4D.logCoth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FreeLightFallsAtEveryDoubling4D.logCoth_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FreeLightFallsAtEveryDoubling4D.logCoth_anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FreeLightFallsAtEveryDoubling4D.gain_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FreeLightFallsAtEveryDoubling4D.sinh_sub_sinh_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FreeLightFallsAtEveryDoubling4D.sinSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FreeLightFallsAtEveryDoubling4D.sinSum_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FreeLightFallsAtEveryDoubling4D.halfEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FreeLightFallsAtEveryDoubling4D.sinh_halfEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FreeLightFallsAtEveryDoubling4D.halfEnergy_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FreeLightFallsAtEveryDoubling4D.sinh_halfEnergy_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeLightFallsAtEveryDoubling4D.halfEnergy_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FreeLightFallsAtEveryDoubling4D.modes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FreeLightFallsAtEveryDoubling4D.reading_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FreeLightFallsAtEveryDoubling4D.liftMode' depends on axioms: [propext, Quot.sound]
+'Aperanton.FreeLightFallsAtEveryDoubling4D.liftMode_injective' depends on axioms: [propext, Quot.sound]
+'Aperanton.FreeLightFallsAtEveryDoubling4D.four_mul_sin_sq_liftMode' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeLightFallsAtEveryDoubling4D.half_le_sin_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FreeLightFallsAtEveryDoubling4D.coarse_half_le_fine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeLightFallsAtEveryDoubling4D.fine_rest_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FreeLightFallsAtEveryDoubling4D.lowMode' depends on axioms: [propext, Quot.sound]
+'Aperanton.FreeLightFallsAtEveryDoubling4D.lowest_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FreeLightFallsAtEveryDoubling4D.pow_five_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FreeLightFallsAtEveryDoubling4D.over_or_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.FreeLightFallsAtEveryDoubling4D.u1CompactTorusOSDefect4D_double_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeLightFallsAtEveryDoubling4D.u1CompactTorusOSDefect4D_doublings_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FreeLightFallsAtEveryDoubling4D.u1CompactTorusOSDefect4D_falls_and_never_cold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

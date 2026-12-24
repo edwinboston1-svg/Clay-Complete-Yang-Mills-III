@@ -1,0 +1,61 @@
+'Aperanton.MomentClauseOfTheAnnulusMeanFromTheExcessConditionalVarianceOfOneBox4D.boxLogMoment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentClauseOfTheAnnulusMeanFromTheExcessConditionalVarianceOfOneBox4D.boxExcessVar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentClauseOfTheAnnulusMeanFromTheExcessConditionalVarianceOfOneBox4D.boxLogMoment_eq_cgf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentClauseOfTheAnnulusMeanFromTheExcessConditionalVarianceOfOneBox4D.ymExpect4D_exp_condLogMoment_sub_boxLogMoment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentClauseOfTheAnnulusMeanFromTheExcessConditionalVarianceOfOneBox4D.mul_condMean_sub_mean_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentClauseOfTheAnnulusMeanFromTheExcessConditionalVarianceOfOneBox4D.exists_continuous_majorant_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentClauseOfTheAnnulusMeanFromTheExcessConditionalVarianceOfOneBox4D.ymExpect4D_indicator_exp_abs_condMean_sub_mean_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentClauseOfTheAnnulusMeanFromTheExcessConditionalVarianceOfOneBox4D.regionCondExpect_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentClauseOfTheAnnulusMeanFromTheExcessConditionalVarianceOfOneBox4D.coreSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentClauseOfTheAnnulusMeanFromTheExcessConditionalVarianceOfOneBox4D.coreOsc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentClauseOfTheAnnulusMeanFromTheExcessConditionalVarianceOfOneBox4D.continuous_coreOsc_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentClauseOfTheAnnulusMeanFromTheExcessConditionalVarianceOfOneBox4D.card_mul_annulusCondCentred' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentClauseOfTheAnnulusMeanFromTheExcessConditionalVarianceOfOneBox4D.ymExpect4D_indicator_exp_annulusCondCentred_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentClauseOfTheAnnulusMeanFromTheExcessConditionalVarianceOfOneBox4D.coreBox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentClauseOfTheAnnulusMeanFromTheExcessConditionalVarianceOfOneBox4D.card_coreBox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentClauseOfTheAnnulusMeanFromTheExcessConditionalVarianceOfOneBox4D.pow_four_le_card_coreBox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentClauseOfTheAnnulusMeanFromTheExcessConditionalVarianceOfOneBox4D.eventually_window_lt_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentClauseOfTheAnnulusMeanFromTheExcessConditionalVarianceOfOneBox4D.momentClause_of_boxExcessVar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentClauseOfTheAnnulusMeanFromTheExcessConditionalVarianceOfOneBox4D.CoverExcessVarianceLayer2AHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentClauseOfTheAnnulusMeanFromTheExcessConditionalVarianceOfOneBox4D.coverSpanningCutSetLayer2AHyp_of_excessVariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

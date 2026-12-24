@@ -1,0 +1,135 @@
+'Aperanton.ExcessVarianceOfTheFreeLatticeFieldIsBoundedBelowAtEverySideOfTheBox4D.projMat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessVarianceOfTheFreeLatticeFieldIsBoundedBelowAtEverySideOfTheBox4D.projMat_isStarProjection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessVarianceOfTheFreeLatticeFieldIsBoundedBelowAtEverySideOfTheBox4D.projMat_mul_of_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessVarianceOfTheFreeLatticeFieldIsBoundedBelowAtEverySideOfTheBox4D.projMat_mulVec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessVarianceOfTheFreeLatticeFieldIsBoundedBelowAtEverySideOfTheBox4D.projMat_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessVarianceOfTheFreeLatticeFieldIsBoundedBelowAtEverySideOfTheBox4D.permMatrix_mul_projMat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessVarianceOfTheFreeLatticeFieldIsBoundedBelowAtEverySideOfTheBox4D.setProj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessVarianceOfTheFreeLatticeFieldIsBoundedBelowAtEverySideOfTheBox4D.setProj_isStarProjection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessVarianceOfTheFreeLatticeFieldIsBoundedBelowAtEverySideOfTheBox4D.setProj_mul_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessVarianceOfTheFreeLatticeFieldIsBoundedBelowAtEverySideOfTheBox4D.trace_setProj_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessVarianceOfTheFreeLatticeFieldIsBoundedBelowAtEverySideOfTheBox4D.projMat_mul_setProj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessVarianceOfTheFreeLatticeFieldIsBoundedBelowAtEverySideOfTheBox4D.permMatrix_conj_setProj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessVarianceOfTheFreeLatticeFieldIsBoundedBelowAtEverySideOfTheBox4D.TSite' does not depend on any axioms
+'Aperanton.ExcessVarianceOfTheFreeLatticeFieldIsBoundedBelowAtEverySideOfTheBox4D.TFace' does not depend on any axioms
+'Aperanton.ExcessVarianceOfTheFreeLatticeFieldIsBoundedBelowAtEverySideOfTheBox4D.red' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ExcessVarianceOfTheFreeLatticeFieldIsBoundedBelowAtEverySideOfTheBox4D.red_add' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ExcessVarianceOfTheFreeLatticeFieldIsBoundedBelowAtEverySideOfTheBox4D.red_shift' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ExcessVarianceOfTheFreeLatticeFieldIsBoundedBelowAtEverySideOfTheBox4D.red_unshift' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ExcessVarianceOfTheFreeLatticeFieldIsBoundedBelowAtEverySideOfTheBox4D.red_inj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessVarianceOfTheFreeLatticeFieldIsBoundedBelowAtEverySideOfTheBox4D.curlLin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessVarianceOfTheFreeLatticeFieldIsBoundedBelowAtEverySideOfTheBox4D.curlLin_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessVarianceOfTheFreeLatticeFieldIsBoundedBelowAtEverySideOfTheBox4D.skewComp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessVarianceOfTheFreeLatticeFieldIsBoundedBelowAtEverySideOfTheBox4D.skewComp_plane' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessVarianceOfTheFreeLatticeFieldIsBoundedBelowAtEverySideOfTheBox4D.skewComp_skew' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessVarianceOfTheFreeLatticeFieldIsBoundedBelowAtEverySideOfTheBox4D.skewComp_curlLin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessVarianceOfTheFreeLatticeFieldIsBoundedBelowAtEverySideOfTheBox4D.sum_plane_skew' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessVarianceOfTheFreeLatticeFieldIsBoundedBelowAtEverySideOfTheBox4D.inner_curlLin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessVarianceOfTheFreeLatticeFieldIsBoundedBelowAtEverySideOfTheBox4D.innerPot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessVarianceOfTheFreeLatticeFieldIsBoundedBelowAtEverySideOfTheBox4D.allCurls' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessVarianceOfTheFreeLatticeFieldIsBoundedBelowAtEverySideOfTheBox4D.innerCurls' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessVarianceOfTheFreeLatticeFieldIsBoundedBelowAtEverySideOfTheBox4D.innerCurls_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessVarianceOfTheFreeLatticeFieldIsBoundedBelowAtEverySideOfTheBox4D.coDeriv_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessVarianceOfTheFreeLatticeFieldIsBoundedBelowAtEverySideOfTheBox4D.lap_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessVarianceOfTheFreeLatticeFieldIsBoundedBelowAtEverySideOfTheBox4D.value_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessVarianceOfTheFreeLatticeFieldIsBoundedBelowAtEverySideOfTheBox4D.harmonicPart_diag_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessVarianceOfTheFreeLatticeFieldIsBoundedBelowAtEverySideOfTheBox4D.coreAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessVarianceOfTheFreeLatticeFieldIsBoundedBelowAtEverySideOfTheBox4D.centre' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ExcessVarianceOfTheFreeLatticeFieldIsBoundedBelowAtEverySideOfTheBox4D.translate' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ExcessVarianceOfTheFreeLatticeFieldIsBoundedBelowAtEverySideOfTheBox4D.centre_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessVarianceOfTheFreeLatticeFieldIsBoundedBelowAtEverySideOfTheBox4D.centre_zero' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ExcessVarianceOfTheFreeLatticeFieldIsBoundedBelowAtEverySideOfTheBox4D.centre_eq_zero_of_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessVarianceOfTheFreeLatticeFieldIsBoundedBelowAtEverySideOfTheBox4D.coreAt_centre_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessVarianceOfTheFreeLatticeFieldIsBoundedBelowAtEverySideOfTheBox4D.sum_coreAt_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessVarianceOfTheFreeLatticeFieldIsBoundedBelowAtEverySideOfTheBox4D.translate_curl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessVarianceOfTheFreeLatticeFieldIsBoundedBelowAtEverySideOfTheBox4D.translate_symm' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ExcessVarianceOfTheFreeLatticeFieldIsBoundedBelowAtEverySideOfTheBox4D.coreForm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessVarianceOfTheFreeLatticeFieldIsBoundedBelowAtEverySideOfTheBox4D.trace_core_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessVarianceOfTheFreeLatticeFieldIsBoundedBelowAtEverySideOfTheBox4D.excessVariance_free_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessVarianceOfTheFreeLatticeFieldIsBoundedBelowAtEverySideOfTheBox4D.excessVariance_free_ge_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

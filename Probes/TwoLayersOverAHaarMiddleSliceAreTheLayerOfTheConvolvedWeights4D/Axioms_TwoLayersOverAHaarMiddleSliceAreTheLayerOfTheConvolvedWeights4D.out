@@ -1,0 +1,34 @@
+'Aperanton.TwoLayersOverAHaarMiddleSliceAreTheLayerOfTheConvolvedWeights4D.integral_link_mul_eq_hconv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLayersOverAHaarMiddleSliceAreTheLayerOfTheConvolvedWeights4D.integral_hconv_eq_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLayersOverAHaarMiddleSliceAreTheLayerOfTheConvolvedWeights4D.integral_tempW_mul_tempW_middle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLayersOverAHaarMiddleSliceAreTheLayerOfTheConvolvedWeights4D.integral_layerOf_mul_layerOf_middle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLayersOverAHaarMiddleSliceAreTheLayerOfTheConvolvedWeights4D.vacLevel_hconv_eq_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLayersOverAHaarMiddleSliceAreTheLayerOfTheConvolvedWeights4D.tempW_inv_swap_of_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLayersOverAHaarMiddleSliceAreTheLayerOfTheConvolvedWeights4D.layerOf_swap_of_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLayersOverAHaarMiddleSliceAreTheLayerOfTheConvolvedWeights4D.layerOf_hconv_self_eq_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLayersOverAHaarMiddleSliceAreTheLayerOfTheConvolvedWeights4D.integral_layerOf_sq_eq_diag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLayersOverAHaarMiddleSliceAreTheLayerOfTheConvolvedWeights4D.layerOf_hconv_self_diag_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoLayersOverAHaarMiddleSliceAreTheLayerOfTheConvolvedWeights4D.layerOf_hconv_self_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

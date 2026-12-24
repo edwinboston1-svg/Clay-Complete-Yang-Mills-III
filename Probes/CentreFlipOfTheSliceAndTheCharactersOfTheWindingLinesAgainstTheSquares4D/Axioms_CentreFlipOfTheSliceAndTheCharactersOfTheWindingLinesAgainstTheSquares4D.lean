@@ -1,0 +1,29 @@
+import Aperanton.CentreFlipOfTheSliceAndTheCharactersOfTheWindingLinesAgainstTheSquares4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.CentreFlipOfTheSlice4D.flipAt
+#print axioms Aperanton.CentreFlipOfTheSlice4D.continuous_flipAt
+#print axioms Aperanton.CentreFlipOfTheSlice4D.flipOn
+#print axioms Aperanton.CentreFlipOfTheSlice4D.continuous_flipOn
+#print axioms Aperanton.CentreFlipOfTheSlice4D.flipOn_empty
+#print axioms Aperanton.CentreFlipOfTheSlice4D.flipOn_insert
+#print axioms Aperanton.CentreFlipOfTheSlice4D.conj_of_mem_center
+#print axioms Aperanton.CentreFlipOfTheSlice4D.walkVal_mul_central
+#print axioms Aperanton.CentreFlipOfTheSlice4D.hol_mul_central
+#print axioms Aperanton.CentreFlipOfTheSlice4D.cutSign
+#print axioms Aperanton.CentreFlipOfTheSlice4D.cutSign_mem_center
+#print axioms Aperanton.CentreFlipOfTheSlice4D.cutSign_square
+#print axioms Aperanton.CentreFlipOfTheSlice4D.lineWalk
+#print axioms Aperanton.CentreFlipOfTheSlice4D.cutCount
+#print axioms Aperanton.CentreFlipOfTheSlice4D.walkVal_lineWalk_cutSign
+#print axioms Aperanton.CentreFlipOfTheSlice4D.walkVal_lineWalk_cutSign_of_ne
+#print axioms Aperanton.CentreFlipOfTheSlice4D.cutCount_side_four
+#print axioms Aperanton.CentreFlipOfTheSlice4D.integral_flipAt
+#print axioms Aperanton.CentreFlipOfTheSlice4D.integral_flipOn
+#print axioms Aperanton.CentreFlipOfTheSlice4D.integral_odd_mul_even_eq_zero
+#print axioms Aperanton.CentreFlipOfTheSlice4D.integral_line_mul_even_eq_zero
+#print axioms Aperanton.CentreFlipOfTheSlice4D.integral_line_eq_zero
+#print axioms Aperanton.CentreFlipOfTheSlice4D.integral_line_mul_square_eq_zero
+#print axioms Aperanton.CentreFlipOfTheSlice4D.cov_line_square_eq_zero
+#print axioms Aperanton.CentreFlipOfTheSlice4D.integral_line_mul_line_eq_zero

@@ -1,0 +1,19 @@
+'Aperanton.ComparisonOfTheTwoEndsOfTheMoveFromACurvatureBoundRelativeToTheDefect4D.mul_cos_le_of_rel_second_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComparisonOfTheTwoEndsOfTheMoveFromACurvatureBoundRelativeToTheDefect4D.le_exp_mul_of_rel_log_curv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComparisonOfTheTwoEndsOfTheMoveFromACurvatureBoundRelativeToTheDefect4D.grid_from_hierarchy_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComparisonOfTheTwoEndsOfTheMoveFromACurvatureBoundRelativeToTheDefect4D.swapDefect4D_mul_cos_le_convLog_of_rel_moveCurv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComparisonOfTheTwoEndsOfTheMoveFromACurvatureBoundRelativeToTheDefect4D.swapDefect4D_le_convLog_div_cos_of_rel_moveCurv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ComparisonOfTheTwoEndsOfTheMoveFromACurvatureBoundRelativeToTheDefect4D.swapDefect4D_le_exp_mul_convLog_of_rel_log_moveCurv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

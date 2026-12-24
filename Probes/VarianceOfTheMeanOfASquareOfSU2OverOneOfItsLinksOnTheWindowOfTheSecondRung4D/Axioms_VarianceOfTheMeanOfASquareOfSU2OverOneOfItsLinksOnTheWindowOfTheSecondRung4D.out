@@ -1,0 +1,36 @@
+'Aperanton.OneLinkMeanOfASquareAtTheSecondWindow4D.level_ge_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLinkMeanOfASquareAtTheSecondWindow4D.seg_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OneLinkMeanOfASquareAtTheSecondWindow4D.seg_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OneLinkMeanOfASquareAtTheSecondWindow4D.seg_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OneLinkMeanOfASquareAtTheSecondWindow4D.seg_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OneLinkMeanOfASquareAtTheSecondWindow4D.seg_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OneLinkMeanOfASquareAtTheSecondWindow4D.seg_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OneLinkMeanOfASquareAtTheSecondWindow4D.seg_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OneLinkMeanOfASquareAtTheSecondWindow4D.seg_8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OneLinkMeanOfASquareAtTheSecondWindow4D.seg_9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OneLinkMeanOfASquareAtTheSecondWindow4D.seg_10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OneLinkMeanOfASquareAtTheSecondWindow4D.seg_11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.OneLinkMeanOfASquareAtTheSecondWindow4D.tilt_variance_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLinkMeanOfASquareAtTheSecondWindow4D.su2_one_link_spin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLinkMeanOfASquareAtTheSecondWindow4D.su2_one_link_condList_spin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLinkMeanOfASquareAtTheSecondWindow4D.su2_one_link_moments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLinkMeanOfASquareAtTheSecondWindow4D.su2_one_link_variance_ge_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLinkMeanOfASquareAtTheSecondWindow4D.su2_one_link_mean_variance_le_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.OneLinkMeanOfASquareAtTheSecondWindow4D.su2_abs_cov_squares_one_free_link_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

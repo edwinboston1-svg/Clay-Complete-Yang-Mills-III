@@ -1,0 +1,43 @@
+'Aperanton.CompactTorusU1DefectAndExitTubeScopedWeld4D.periodicRingGaussianKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompactTorusU1DefectAndExitTubeScopedWeld4D.periodicRingGaussianKernel_closedForm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompactTorusU1DefectAndExitTubeScopedWeld4D.u1ZeroModePartition1D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompactTorusU1DefectAndExitTubeScopedWeld4D.u1ZeroMode_os_defect_exact_4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompactTorusU1DefectAndExitTubeScopedWeld4D.u1LatticePhotonDispersion3D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompactTorusU1DefectAndExitTubeScopedWeld4D.u1OscillatorDefect1Mode' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompactTorusU1DefectAndExitTubeScopedWeld4D.u1OscillatorDefect1Mode_eq_logCoth_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompactTorusU1DefectAndExitTubeScopedWeld4D.u1CompactTorusOSDefect4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompactTorusU1DefectAndExitTubeScopedWeld4D.u1CompactTorusOSDefect4D_decomposition_and_unbounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompactTorusU1DefectAndExitTubeScopedWeld4D.generalRangeExit_first_crossing_in_corridor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompactTorusU1DefectAndExitTubeScopedWeld4D.exitTube_scoped_unboundedCold_of_firstCrossing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompactTorusU1DefectAndExitTubeScopedWeld4D.singleSiteAdjointPatch4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompactTorusU1DefectAndExitTubeScopedWeld4D.bcStar_in_ball_and_corridor_strictly_weaker_4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CompactTorusU1DefectAndExitTubeScopedWeld4D.ctew_candor_fence_4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

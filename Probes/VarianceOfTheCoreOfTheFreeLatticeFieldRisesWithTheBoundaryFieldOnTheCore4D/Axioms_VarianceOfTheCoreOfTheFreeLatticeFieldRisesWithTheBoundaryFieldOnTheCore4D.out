@@ -1,0 +1,36 @@
+'Aperanton.VarianceOfTheCoreOfTheFreeLatticeFieldRisesWithTheBoundaryFieldOnTheCore4D.norm_sq_le_mul_norm_sq_starProjection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VarianceOfTheCoreOfTheFreeLatticeFieldRisesWithTheBoundaryFieldOnTheCore4D.smul_pinnedCov_sub_proj_posSemidef' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VarianceOfTheCoreOfTheFreeLatticeFieldRisesWithTheBoundaryFieldOnTheCore4D.inv_mul_dotProduct_proj_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VarianceOfTheCoreOfTheFreeLatticeFieldRisesWithTheBoundaryFieldOnTheCore4D.tilt_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VarianceOfTheCoreOfTheFreeLatticeFieldRisesWithTheBoundaryFieldOnTheCore4D.coreProj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VarianceOfTheCoreOfTheFreeLatticeFieldRisesWithTheBoundaryFieldOnTheCore4D.coreProj_isStarProjection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VarianceOfTheCoreOfTheFreeLatticeFieldRisesWithTheBoundaryFieldOnTheCore4D.coreProj_mulVec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VarianceOfTheCoreOfTheFreeLatticeFieldRisesWithTheBoundaryFieldOnTheCore4D.floor_core' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VarianceOfTheCoreOfTheFreeLatticeFieldRisesWithTheBoundaryFieldOnTheCore4D.variance_pinned_ge_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VarianceOfTheCoreOfTheFreeLatticeFieldRisesWithTheBoundaryFieldOnTheCore4D.coreForm_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VarianceOfTheCoreOfTheFreeLatticeFieldRisesWithTheBoundaryFieldOnTheCore4D.sum_coreForm_isStarProjection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VarianceOfTheCoreOfTheFreeLatticeFieldRisesWithTheBoundaryFieldOnTheCore4D.excessVariance_free_ge_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

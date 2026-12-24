@@ -1,0 +1,158 @@
+'Aperanton.FourColouringOfTheLinksOfTheEvenTorusAndTheMeanOverOneLinkUnderASquareWeight4D.plaqLinks4D' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheEvenTorusAndTheMeanOverOneLinkUnderASquareWeight4D.plaquetteHolonomy4D_eq_plaqLinks4D' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheEvenTorusAndTheMeanOverOneLinkUnderASquareWeight4D.sitePar4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheEvenTorusAndTheMeanOverOneLinkUnderASquareWeight4D.bump4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheEvenTorusAndTheMeanOverOneLinkUnderASquareWeight4D.sitePar4_shiftSite4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheEvenTorusAndTheMeanOverOneLinkUnderASquareWeight4D.colour4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheEvenTorusAndTheMeanOverOneLinkUnderASquareWeight4D.colour4_proper_vec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheEvenTorusAndTheMeanOverOneLinkUnderASquareWeight4D.colour4_proper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheEvenTorusAndTheMeanOverOneLinkUnderASquareWeight4D.linkColour4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheEvenTorusAndTheMeanOverOneLinkUnderASquareWeight4D.linkColour4_injective_on_plaquette' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheEvenTorusAndTheMeanOverOneLinkUnderASquareWeight4D.linkColour4_bijective_on_plaquette' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheEvenTorusAndTheMeanOverOneLinkUnderASquareWeight4D.existsUnique_link_of_colour' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheEvenTorusAndTheMeanOverOneLinkUnderASquareWeight4D.MutuallyFree4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheEvenTorusAndTheMeanOverOneLinkUnderASquareWeight4D.MutuallyFree4.mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheEvenTorusAndTheMeanOverOneLinkUnderASquareWeight4D.mutuallyFree4_colour_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheEvenTorusAndTheMeanOverOneLinkUnderASquareWeight4D.exists_mutuallyFree4_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheEvenTorusAndTheMeanOverOneLinkUnderASquareWeight4D.mutuallyFree4_singleton' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheEvenTorusAndTheMeanOverOneLinkUnderASquareWeight4D.plaquetteHolonomy4D_update_of_forall_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheEvenTorusAndTheMeanOverOneLinkUnderASquareWeight4D.plaquetteHolonomy4D_update_two_of_mutuallyFree4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheEvenTorusAndTheMeanOverOneLinkUnderASquareWeight4D.starSet4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheEvenTorusAndTheMeanOverOneLinkUnderASquareWeight4D.restSet4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheEvenTorusAndTheMeanOverOneLinkUnderASquareWeight4D.mem_starSet4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheEvenTorusAndTheMeanOverOneLinkUnderASquareWeight4D.mem_restSet4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheEvenTorusAndTheMeanOverOneLinkUnderASquareWeight4D.starSet4_pairwiseDisjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheEvenTorusAndTheMeanOverOneLinkUnderASquareWeight4D.prod_eq_rest_mul_stars4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheEvenTorusAndTheMeanOverOneLinkUnderASquareWeight4D.plaqW4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheEvenTorusAndTheMeanOverOneLinkUnderASquareWeight4D.starW4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheEvenTorusAndTheMeanOverOneLinkUnderASquareWeight4D.restW4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheEvenTorusAndTheMeanOverOneLinkUnderASquareWeight4D.wilsonBoltzmann4D_eq_plaqW4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheEvenTorusAndTheMeanOverOneLinkUnderASquareWeight4D.starW4_update_of_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheEvenTorusAndTheMeanOverOneLinkUnderASquareWeight4D.restW4_update_of_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheEvenTorusAndTheMeanOverOneLinkUnderASquareWeight4D.plaqW4_eq_restW4_mul_prod_starW4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheEvenTorusAndTheMeanOverOneLinkUnderASquareWeight4D.plaqW4_update_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheEvenTorusAndTheMeanOverOneLinkUnderASquareWeight4D.continuous_update_pair4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheEvenTorusAndTheMeanOverOneLinkUnderASquareWeight4D.integral_link_resample4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheEvenTorusAndTheMeanOverOneLinkUnderASquareWeight4D.linkTotal4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheEvenTorusAndTheMeanOverOneLinkUnderASquareWeight4D.condLink4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheEvenTorusAndTheMeanOverOneLinkUnderASquareWeight4D.linkTotal4_update_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheEvenTorusAndTheMeanOverOneLinkUnderASquareWeight4D.condLink4_update_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheEvenTorusAndTheMeanOverOneLinkUnderASquareWeight4D.continuous_plaqW4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheEvenTorusAndTheMeanOverOneLinkUnderASquareWeight4D.continuous_starW4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheEvenTorusAndTheMeanOverOneLinkUnderASquareWeight4D.continuous_starW4_update' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheEvenTorusAndTheMeanOverOneLinkUnderASquareWeight4D.linkTotal4_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheEvenTorusAndTheMeanOverOneLinkUnderASquareWeight4D.continuous_linkTotal4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheEvenTorusAndTheMeanOverOneLinkUnderASquareWeight4D.continuous_condLink4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheEvenTorusAndTheMeanOverOneLinkUnderASquareWeight4D.condLink4_indep_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheEvenTorusAndTheMeanOverOneLinkUnderASquareWeight4D.condLink4_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheEvenTorusAndTheMeanOverOneLinkUnderASquareWeight4D.condLink4_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheEvenTorusAndTheMeanOverOneLinkUnderASquareWeight4D.condLink4_of_indep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheEvenTorusAndTheMeanOverOneLinkUnderASquareWeight4D.integral_mul_plaqW4_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheEvenTorusAndTheMeanOverOneLinkUnderASquareWeight4D.integral_condLink4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheEvenTorusAndTheMeanOverOneLinkUnderASquareWeight4D.linkTotal4_update_of_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourColouringOfTheLinksOfTheEvenTorusAndTheMeanOverOneLinkUnderASquareWeight4D.condLink4_update_of_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

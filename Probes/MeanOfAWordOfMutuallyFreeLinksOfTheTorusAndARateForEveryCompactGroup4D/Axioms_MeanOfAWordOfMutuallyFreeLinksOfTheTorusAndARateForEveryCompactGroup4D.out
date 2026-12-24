@@ -1,0 +1,123 @@
+'Aperanton.MeanOfAWordOfMutuallyFreeLinksOfTheTorusAndARateForEveryCompactGroup4D.MatCont4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanOfAWordOfMutuallyFreeLinksOfTheTorusAndARateForEveryCompactGroup4D.MatFree4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanOfAWordOfMutuallyFreeLinksOfTheTorusAndARateForEveryCompactGroup4D.matCont4_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanOfAWordOfMutuallyFreeLinksOfTheTorusAndARateForEveryCompactGroup4D.matCont4_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanOfAWordOfMutuallyFreeLinksOfTheTorusAndARateForEveryCompactGroup4D.matCont4_link' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanOfAWordOfMutuallyFreeLinksOfTheTorusAndARateForEveryCompactGroup4D.matCont4_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanOfAWordOfMutuallyFreeLinksOfTheTorusAndARateForEveryCompactGroup4D.norm_trace_le_card_mul_opNorm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanOfAWordOfMutuallyFreeLinksOfTheTorusAndARateForEveryCompactGroup4D.opNorm_le_one_of_mul_conjTranspose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanOfAWordOfMutuallyFreeLinksOfTheTorusAndARateForEveryCompactGroup4D.norm_sum_conj_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanOfAWordOfMutuallyFreeLinksOfTheTorusAndARateForEveryCompactGroup4D.opNorm_rho_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanOfAWordOfMutuallyFreeLinksOfTheTorusAndARateForEveryCompactGroup4D.sum_normSq_rho_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanOfAWordOfMutuallyFreeLinksOfTheTorusAndARateForEveryCompactGroup4D.sum_normSq_integral_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanOfAWordOfMutuallyFreeLinksOfTheTorusAndARateForEveryCompactGroup4D.avgMat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanOfAWordOfMutuallyFreeLinksOfTheTorusAndARateForEveryCompactGroup4D.opNorm_avgMat_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanOfAWordOfMutuallyFreeLinksOfTheTorusAndARateForEveryCompactGroup4D.tiltMat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanOfAWordOfMutuallyFreeLinksOfTheTorusAndARateForEveryCompactGroup4D.opNorm_tiltMat_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanOfAWordOfMutuallyFreeLinksOfTheTorusAndARateForEveryCompactGroup4D.integral_rho_eq_zero_of_irreducible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanOfAWordOfMutuallyFreeLinksOfTheTorusAndARateForEveryCompactGroup4D.linkMean4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanOfAWordOfMutuallyFreeLinksOfTheTorusAndARateForEveryCompactGroup4D.matCont4_linkMean4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanOfAWordOfMutuallyFreeLinksOfTheTorusAndARateForEveryCompactGroup4D.matFree4_linkMean4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanOfAWordOfMutuallyFreeLinksOfTheTorusAndARateForEveryCompactGroup4D.condLink4_trace_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanOfAWordOfMutuallyFreeLinksOfTheTorusAndARateForEveryCompactGroup4D.wordProd4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanOfAWordOfMutuallyFreeLinksOfTheTorusAndARateForEveryCompactGroup4D.meanProd4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanOfAWordOfMutuallyFreeLinksOfTheTorusAndARateForEveryCompactGroup4D.SlotsOver4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanOfAWordOfMutuallyFreeLinksOfTheTorusAndARateForEveryCompactGroup4D.wordProd4_update_of_not_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanOfAWordOfMutuallyFreeLinksOfTheTorusAndARateForEveryCompactGroup4D.matCont4_wordProd4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanOfAWordOfMutuallyFreeLinksOfTheTorusAndARateForEveryCompactGroup4D.matCont4_meanProd4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanOfAWordOfMutuallyFreeLinksOfTheTorusAndARateForEveryCompactGroup4D.matFree4_meanProd4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanOfAWordOfMutuallyFreeLinksOfTheTorusAndARateForEveryCompactGroup4D.integral_wordProd4_eq_integral_meanProd4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanOfAWordOfMutuallyFreeLinksOfTheTorusAndARateForEveryCompactGroup4D.norm_integral_mul_le_of_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanOfAWordOfMutuallyFreeLinksOfTheTorusAndARateForEveryCompactGroup4D.norm_integral_wordProd4_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanOfAWordOfMutuallyFreeLinksOfTheTorusAndARateForEveryCompactGroup4D.opNorm_meanProd4_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanOfAWordOfMutuallyFreeLinksOfTheTorusAndARateForEveryCompactGroup4D.linkMean4_eq_tiltMat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanOfAWordOfMutuallyFreeLinksOfTheTorusAndARateForEveryCompactGroup4D.opNorm_linkMean4_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanOfAWordOfMutuallyFreeLinksOfTheTorusAndARateForEveryCompactGroup4D.opNorm_linkMean4_wilson_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanOfAWordOfMutuallyFreeLinksOfTheTorusAndARateForEveryCompactGroup4D.norm_integral_wordProd4_le_prod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanOfAWordOfMutuallyFreeLinksOfTheTorusAndARateForEveryCompactGroup4D.integral_two_wordProd4_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanOfAWordOfMutuallyFreeLinksOfTheTorusAndARateForEveryCompactGroup4D.norm_integral_two_wordProd4_le_prod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanOfAWordOfMutuallyFreeLinksOfTheTorusAndARateForEveryCompactGroup4D.shiftSite4D_injective' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.MeanOfAWordOfMutuallyFreeLinksOfTheTorusAndARateForEveryCompactGroup4D.card_starSet4_le_six' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MeanOfAWordOfMutuallyFreeLinksOfTheTorusAndARateForEveryCompactGroup4D.opNorm_linkMean4_wilson_le_six' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

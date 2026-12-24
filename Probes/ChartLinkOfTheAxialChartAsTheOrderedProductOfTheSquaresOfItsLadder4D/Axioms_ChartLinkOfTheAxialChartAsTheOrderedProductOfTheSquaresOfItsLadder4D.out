@@ -1,0 +1,28 @@
+'Aperanton.ChartLinkOfTheAxialChartAsTheOrderedProductOfTheSquaresOfItsLadder4D.chartLink_eq_link' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChartLinkOfTheAxialChartAsTheOrderedProductOfTheSquaresOfItsLadder4D.square_eq_links' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChartLinkOfTheAxialChartAsTheOrderedProductOfTheSquaresOfItsLadder4D.linV_map' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChartLinkOfTheAxialChartAsTheOrderedProductOfTheSquaresOfItsLadder4D.chartLink_tree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChartLinkOfTheAxialChartAsTheOrderedProductOfTheSquaresOfItsLadder4D.chartLink_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChartLinkOfTheAxialChartAsTheOrderedProductOfTheSquaresOfItsLadder4D.ladder_exists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChartLinkOfTheAxialChartAsTheOrderedProductOfTheSquaresOfItsLadder4D.chartLink_ladder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChartLinkOfTheAxialChartAsTheOrderedProductOfTheSquaresOfItsLadder4D.ladder_weighted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChartLinkOfTheAxialChartAsTheOrderedProductOfTheSquaresOfItsLadder4D.chartPotential_ladder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

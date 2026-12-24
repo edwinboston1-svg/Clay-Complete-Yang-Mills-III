@@ -1,0 +1,147 @@
+'Aperanton.PotentialOfAClosedLatticeTwoFormOnACubeWithNormOfTheOrderOfTheSide4D.shift_apply' does not depend on any axioms
+'Aperanton.PotentialOfAClosedLatticeTwoFormOnACubeWithNormOfTheOrderOfTheSide4D.shift_same' does not depend on any axioms
+'Aperanton.PotentialOfAClosedLatticeTwoFormOnACubeWithNormOfTheOrderOfTheSide4D.shift_ne' depends on axioms: [propext]
+'Aperanton.PotentialOfAClosedLatticeTwoFormOnACubeWithNormOfTheOrderOfTheSide4D.update_shift_same' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.PotentialOfAClosedLatticeTwoFormOnACubeWithNormOfTheOrderOfTheSide4D.update_shift_ne' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.PotentialOfAClosedLatticeTwoFormOnACubeWithNormOfTheOrderOfTheSide4D.shift_update' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.PotentialOfAClosedLatticeTwoFormOnACubeWithNormOfTheOrderOfTheSide4D.fwdDiff_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PotentialOfAClosedLatticeTwoFormOnACubeWithNormOfTheOrderOfTheSide4D.fwdDiff_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PotentialOfAClosedLatticeTwoFormOnACubeWithNormOfTheOrderOfTheSide4D.lineSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PotentialOfAClosedLatticeTwoFormOnACubeWithNormOfTheOrderOfTheSide4D.lineAvg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PotentialOfAClosedLatticeTwoFormOnACubeWithNormOfTheOrderOfTheSide4D.prim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PotentialOfAClosedLatticeTwoFormOnACubeWithNormOfTheOrderOfTheSide4D.spanLength_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PotentialOfAClosedLatticeTwoFormOnACubeWithNormOfTheOrderOfTheSide4D.card_interval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PotentialOfAClosedLatticeTwoFormOnACubeWithNormOfTheOrderOfTheSide4D.fwdDiff_lineSum_same' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PotentialOfAClosedLatticeTwoFormOnACubeWithNormOfTheOrderOfTheSide4D.fwdDiff_lineSum_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PotentialOfAClosedLatticeTwoFormOnACubeWithNormOfTheOrderOfTheSide4D.throughLine_shift_same' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PotentialOfAClosedLatticeTwoFormOnACubeWithNormOfTheOrderOfTheSide4D.fwdDiff_lineAvg_same' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PotentialOfAClosedLatticeTwoFormOnACubeWithNormOfTheOrderOfTheSide4D.fwdDiff_lineAvg_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PotentialOfAClosedLatticeTwoFormOnACubeWithNormOfTheOrderOfTheSide4D.fwdDiff_prim_same' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PotentialOfAClosedLatticeTwoFormOnACubeWithNormOfTheOrderOfTheSide4D.fwdDiff_prim_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PotentialOfAClosedLatticeTwoFormOnACubeWithNormOfTheOrderOfTheSide4D.sum_Ico_fwd_nat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PotentialOfAClosedLatticeTwoFormOnACubeWithNormOfTheOrderOfTheSide4D.sum_Ico_fwd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PotentialOfAClosedLatticeTwoFormOnACubeWithNormOfTheOrderOfTheSide4D.lineSum_fwdDiff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PotentialOfAClosedLatticeTwoFormOnACubeWithNormOfTheOrderOfTheSide4D.prim_fwdDiff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PotentialOfAClosedLatticeTwoFormOnACubeWithNormOfTheOrderOfTheSide4D.lineSum_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PotentialOfAClosedLatticeTwoFormOnACubeWithNormOfTheOrderOfTheSide4D.lineAvg_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PotentialOfAClosedLatticeTwoFormOnACubeWithNormOfTheOrderOfTheSide4D.prim_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PotentialOfAClosedLatticeTwoFormOnACubeWithNormOfTheOrderOfTheSide4D.lineSum_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PotentialOfAClosedLatticeTwoFormOnACubeWithNormOfTheOrderOfTheSide4D.lineAvg_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PotentialOfAClosedLatticeTwoFormOnACubeWithNormOfTheOrderOfTheSide4D.prim_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PotentialOfAClosedLatticeTwoFormOnACubeWithNormOfTheOrderOfTheSide4D.sq_lineSum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PotentialOfAClosedLatticeTwoFormOnACubeWithNormOfTheOrderOfTheSide4D.sum_sq_lineSum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PotentialOfAClosedLatticeTwoFormOnACubeWithNormOfTheOrderOfTheSide4D.sq_lineAvg_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PotentialOfAClosedLatticeTwoFormOnACubeWithNormOfTheOrderOfTheSide4D.sum_sq_lineAvg_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PotentialOfAClosedLatticeTwoFormOnACubeWithNormOfTheOrderOfTheSide4D.sum_sq_prim_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PotentialOfAClosedLatticeTwoFormOnACubeWithNormOfTheOrderOfTheSide4D.pot1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PotentialOfAClosedLatticeTwoFormOnACubeWithNormOfTheOrderOfTheSide4D.pot2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PotentialOfAClosedLatticeTwoFormOnACubeWithNormOfTheOrderOfTheSide4D.pot3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PotentialOfAClosedLatticeTwoFormOnACubeWithNormOfTheOrderOfTheSide4D.pot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PotentialOfAClosedLatticeTwoFormOnACubeWithNormOfTheOrderOfTheSide4D.curl01' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PotentialOfAClosedLatticeTwoFormOnACubeWithNormOfTheOrderOfTheSide4D.curl02' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PotentialOfAClosedLatticeTwoFormOnACubeWithNormOfTheOrderOfTheSide4D.curl03' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PotentialOfAClosedLatticeTwoFormOnACubeWithNormOfTheOrderOfTheSide4D.fwdDiff_skew' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PotentialOfAClosedLatticeTwoFormOnACubeWithNormOfTheOrderOfTheSide4D.closed_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PotentialOfAClosedLatticeTwoFormOnACubeWithNormOfTheOrderOfTheSide4D.prim_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PotentialOfAClosedLatticeTwoFormOnACubeWithNormOfTheOrderOfTheSide4D.lineAvg_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PotentialOfAClosedLatticeTwoFormOnACubeWithNormOfTheOrderOfTheSide4D.curl12' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PotentialOfAClosedLatticeTwoFormOnACubeWithNormOfTheOrderOfTheSide4D.curl13' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PotentialOfAClosedLatticeTwoFormOnACubeWithNormOfTheOrderOfTheSide4D.curl23' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PotentialOfAClosedLatticeTwoFormOnACubeWithNormOfTheOrderOfTheSide4D.fieldStrength_pot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PotentialOfAClosedLatticeTwoFormOnACubeWithNormOfTheOrderOfTheSide4D.sum_plane' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PotentialOfAClosedLatticeTwoFormOnACubeWithNormOfTheOrderOfTheSide4D.sum_sq_pot_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,122 @@
+'Aperanton.ChessboardOfClosedTilesForSeveralFunctionsOnTheFourTorusAtEveryCoupling4D.mirrorTile' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ChessboardOfClosedTilesForSeveralFunctionsOnTheFourTorusAtEveryCoupling4D.mirrorTile_same' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ChessboardOfClosedTilesForSeveralFunctionsOnTheFourTorusAtEveryCoupling4D.mirrorTile_of_ne' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ChessboardOfClosedTilesForSeveralFunctionsOnTheFourTorusAtEveryCoupling4D.mirrorTile_involutive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChessboardOfClosedTilesForSeveralFunctionsOnTheFourTorusAtEveryCoupling4D.mirrorTile_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChessboardOfClosedTilesForSeveralFunctionsOnTheFourTorusAtEveryCoupling4D.keepTile' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ChessboardOfClosedTilesForSeveralFunctionsOnTheFourTorusAtEveryCoupling4D.otherTile' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ChessboardOfClosedTilesForSeveralFunctionsOnTheFourTorusAtEveryCoupling4D.keepTile_axis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChessboardOfClosedTilesForSeveralFunctionsOnTheFourTorusAtEveryCoupling4D.otherTile_axis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChessboardOfClosedTilesForSeveralFunctionsOnTheFourTorusAtEveryCoupling4D.tile_arrangement_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChessboardOfClosedTilesForSeveralFunctionsOnTheFourTorusAtEveryCoupling4D.tile_arrangement_le_prod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChessboardOfClosedTilesForSeveralFunctionsOnTheFourTorusAtEveryCoupling4D.prod_mirror_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChessboardOfClosedTilesForSeveralFunctionsOnTheFourTorusAtEveryCoupling4D.mirror_inequality' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChessboardOfClosedTilesForSeveralFunctionsOnTheFourTorusAtEveryCoupling4D.axisSite' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ChessboardOfClosedTilesForSeveralFunctionsOnTheFourTorusAtEveryCoupling4D.update_sub_axisSite' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ChessboardOfClosedTilesForSeveralFunctionsOnTheFourTorusAtEveryCoupling4D.sub_axisSite_apply' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ChessboardOfClosedTilesForSeveralFunctionsOnTheFourTorusAtEveryCoupling4D.isNegHalfLinkAt' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ChessboardOfClosedTilesForSeveralFunctionsOnTheFourTorusAtEveryCoupling4D.shiftConfig_eq_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChessboardOfClosedTilesForSeveralFunctionsOnTheFourTorusAtEveryCoupling4D.continuous_shiftConfig_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChessboardOfClosedTilesForSeveralFunctionsOnTheFourTorusAtEveryCoupling4D.reflAtConf' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ChessboardOfClosedTilesForSeveralFunctionsOnTheFourTorusAtEveryCoupling4D.reflAtConf_same' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ChessboardOfClosedTilesForSeveralFunctionsOnTheFourTorusAtEveryCoupling4D.reflAtConf_of_ne' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ChessboardOfClosedTilesForSeveralFunctionsOnTheFourTorusAtEveryCoupling4D.reflAtConf_shiftConfig' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChessboardOfClosedTilesForSeveralFunctionsOnTheFourTorusAtEveryCoupling4D.ymExpect4D_axis_refl_schwarz' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChessboardOfClosedTilesForSeveralFunctionsOnTheFourTorusAtEveryCoupling4D.ymExpect4D_cut_schwarz' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChessboardOfClosedTilesForSeveralFunctionsOnTheFourTorusAtEveryCoupling4D.tileOff' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ChessboardOfClosedTilesForSeveralFunctionsOnTheFourTorusAtEveryCoupling4D.val_mirror_modEq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChessboardOfClosedTilesForSeveralFunctionsOnTheFourTorusAtEveryCoupling4D.tileOff_mirror' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChessboardOfClosedTilesForSeveralFunctionsOnTheFourTorusAtEveryCoupling4D.tileOff_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChessboardOfClosedTilesForSeveralFunctionsOnTheFourTorusAtEveryCoupling4D.val_mirror_odd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChessboardOfClosedTilesForSeveralFunctionsOnTheFourTorusAtEveryCoupling4D.tileOff_add_val' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChessboardOfClosedTilesForSeveralFunctionsOnTheFourTorusAtEveryCoupling4D.tileSite' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ChessboardOfClosedTilesForSeveralFunctionsOnTheFourTorusAtEveryCoupling4D.tileSite_odd' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ChessboardOfClosedTilesForSeveralFunctionsOnTheFourTorusAtEveryCoupling4D.tileSite_even' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ChessboardOfClosedTilesForSeveralFunctionsOnTheFourTorusAtEveryCoupling4D.tileSite_mirrorTile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChessboardOfClosedTilesForSeveralFunctionsOnTheFourTorusAtEveryCoupling4D.closedTileLink' does not depend on any axioms
+'Aperanton.ChessboardOfClosedTilesForSeveralFunctionsOnTheFourTorusAtEveryCoupling4D.tileSite_eq_off_add' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ChessboardOfClosedTilesForSeveralFunctionsOnTheFourTorusAtEveryCoupling4D.tilePull' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ChessboardOfClosedTilesForSeveralFunctionsOnTheFourTorusAtEveryCoupling4D.tilePull_odd' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ChessboardOfClosedTilesForSeveralFunctionsOnTheFourTorusAtEveryCoupling4D.tilePull_even' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ChessboardOfClosedTilesForSeveralFunctionsOnTheFourTorusAtEveryCoupling4D.tilePull_reflAtConf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChessboardOfClosedTilesForSeveralFunctionsOnTheFourTorusAtEveryCoupling4D.tilePull_agree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChessboardOfClosedTilesForSeveralFunctionsOnTheFourTorusAtEveryCoupling4D.continuous_tilePull' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChessboardOfClosedTilesForSeveralFunctionsOnTheFourTorusAtEveryCoupling4D.tilePull_zero' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.ChessboardOfClosedTilesForSeveralFunctionsOnTheFourTorusAtEveryCoupling4D.ymExpect4D_tile_arrangement_le_prod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChessboardOfClosedTilesForSeveralFunctionsOnTheFourTorusAtEveryCoupling4D.ymExpect4D_closed_tile_chessboard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChessboardOfClosedTilesForSeveralFunctionsOnTheFourTorusAtEveryCoupling4D.ymExpect4D_closed_tile_chessboard_finset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChessboardOfClosedTilesForSeveralFunctionsOnTheFourTorusAtEveryCoupling4D.ymExpect4D_closed_tile_le_rpow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

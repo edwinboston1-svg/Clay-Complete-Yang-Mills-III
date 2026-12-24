@@ -564,6 +564,7 @@
 674	imported by the main module	TwoLoopScheduleColdnessAndSlopeBridge4D	
 675	cited, not imported by the main module	PinnedVortexStiffnessCramerRaoAndTwoWallFlux4D	
 676	imported by the main module	NestedBallMartingaleMGFAndShellVariance4D	
+677	cited, not imported by the main module	CompactTorusU1DefectAndExitTubeScopedWeld4D	
 678	imported by the main module	ReflectionPlaneGaussianDominationAndBianchi4D	
 680	imported by the main module	OptimalFourDimSymBoxContraction4D	root 680
 681	imported by the main module	NonlinearL3KLineLinkHaarBlockStep4D	
@@ -2200,6 +2201,25 @@
 2418	cited, not imported by the main module	EndTheoremsOfEveryGroupWithTheLawOfThePairAndTheCarryForTheTwoPointClause4D	root 2418
 2419	cited, not imported by the main module	HalfDifferenceOfTheMeansOfThePathsOfACoarseLinkAgainstItsLinearForm4D	root 2419
 2420	cited, not imported by the main module	TwoLayersOverAHaarMiddleSliceAreTheLayerOfTheConvolvedWeights4D	root 2420
+2421	cited, not imported by the main module	ComparisonOfTheTwoEndsOfTheMoveFromACurvatureBoundRelativeToTheDefect4D	root 2421
+2422	cited, not imported by the main module	ReadingOfFreeLightFallsAtEveryDoublingOfTheBoxFromTheSideEight4D	root 2422
+2423	cited, not imported by the main module	FirstDifferencesOnTheChartOfARegionOfTheWilsonActionAtTwoAndThreeBackgrounds4D	root 2423
+2424	cited, not imported by the main module	ShiftAndCurvatureOfTheRegionalChartFreeEnergyAlongARightMoveOfTheCoarseField4D	root 2424
+2425	cited, not imported by the main module	ChartLinkOfTheAxialChartAsTheOrderedProductOfTheSquaresOfItsLadder4D	root 2425
+2426	cited, not imported by the main module	CheckerboardCurvatureOfZeroDyadicMeansAgainstTheCurlFormOfATwoModeField4D	root 2426
+2427	cited, not imported by the main module	FourColouringOfTheLinksOfTheEvenTorusAndTheMeanOverOneLinkUnderASquareWeight4D	root 2427
+2428	cited, not imported by the main module	MeanOfAWordOfMutuallyFreeLinksOfTheTorusAndARateForEveryCompactGroup4D	root 2428
+2429	cited, not imported by the main module	MidpointConvexityOfTheChartPotentialOfTheFirstBlockLevelAloneOnARegion4D	root 2429
+2430	cited, not imported by the main module	CentredFormOfAnExpansionFromItsNearPairsAndTheVariancesOfTheConditionalMeans4D	root 2430
+2431	cited, not imported by the main module	MidpointInequalityOfTheRegionalChartFreeEnergyAlongARightMoveFromItsStiffness4D	root 2431
+2432	cited, not imported by the main module	SecondPremiseOfSU2FromTheExcessVarianceOfOneBoxAndTheTwoCarries4D	root 2432
+2433	cited, not imported by the main module	EndTheoremOfSU2WithTheCarriesOfItsTwoPointAndFourPointFunctions4D	root 2433
+2434	cited, not imported by the main module	SharpMidpointOfTheKernelTermOfACoarseLinkByTheSlopeOfThePeak4D	root 2434
+2435	cited, not imported by the main module	CarryOfTheTwoPointFunctionFromOneRungStepsWithViolationsOfScaling4D	root 2435
+2436	cited, not imported by the main module	PairsWithNoCommonLinkOfAnExpansionOverTheSliceArePaidByTheConditionalMeans4D	root 2436
+2437	cited, not imported by the main module	DefectOfTheRegionalChartPotentialInTheSplitFormThroughTheStapledAverage4D	root 2437
+2438	cited, not imported by the main module	AlignmentOfThePathsOfARegionalChartWithACoarseValueMovedAlongASubgroup4D	root 2438
+2439	cited, not imported by the main module	CarryOfTheTwoPointFunctionOfSU2OverAnyFixedNumberOfRungsWithinTheReachOfItsLaw4D	root 2439
 -	cited, not imported by the main module	AffineNodeDeterminant	
 -	cited, not imported by the main module	AffineNodeEdgeForm	
 -	imported by the main module	BlockedWitnessTransport	

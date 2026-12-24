@@ -1,0 +1,51 @@
+'Aperanton.ReflectionPositivityOfTheTiltedLawAtTileFacesAndTheLargestVarianceOfItsCopies4D.ymExpect4D_cut_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionPositivityOfTheTiltedLawAtTileFacesAndTheLargestVarianceOfItsCopies4D.ReadsHalfFrom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionPositivityOfTheTiltedLawAtTileFacesAndTheLargestVarianceOfItsCopies4D.halfWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionPositivityOfTheTiltedLawAtTileFacesAndTheLargestVarianceOfItsCopies4D.continuous_halfWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionPositivityOfTheTiltedLawAtTileFacesAndTheLargestVarianceOfItsCopies4D.halfWeight_reads' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionPositivityOfTheTiltedLawAtTileFacesAndTheLargestVarianceOfItsCopies4D.exp_tileSum_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionPositivityOfTheTiltedLawAtTileFacesAndTheLargestVarianceOfItsCopies4D.tileSum_reflAtConf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionPositivityOfTheTiltedLawAtTileFacesAndTheLargestVarianceOfItsCopies4D.torusTiltMean_reflAtConf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionPositivityOfTheTiltedLawAtTileFacesAndTheLargestVarianceOfItsCopies4D.torusTiltMean_cut_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionPositivityOfTheTiltedLawAtTileFacesAndTheLargestVarianceOfItsCopies4D.torusTiltMean_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionPositivityOfTheTiltedLawAtTileFacesAndTheLargestVarianceOfItsCopies4D.torusTiltMean_sq_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionPositivityOfTheTiltedLawAtTileFacesAndTheLargestVarianceOfItsCopies4D.two_mul_torusTiltCov_mirror_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionPositivityOfTheTiltedLawAtTileFacesAndTheLargestVarianceOfItsCopies4D.torusTiltCov_arrangement_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionPositivityOfTheTiltedLawAtTileFacesAndTheLargestVarianceOfItsCopies4D.torusTiltCov_combination_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionPositivityOfTheTiltedLawAtTileFacesAndTheLargestVarianceOfItsCopies4D.torusTiltCov_self_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionPositivityOfTheTiltedLawAtTileFacesAndTheLargestVarianceOfItsCopies4D.excessCondVar_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ReflectionPositivityOfTheTiltedLawAtTileFacesAndTheLargestVarianceOfItsCopies4D.torusTiltMean_closed_tile_chessboard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

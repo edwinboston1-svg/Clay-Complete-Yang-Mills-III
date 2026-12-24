@@ -1,0 +1,16 @@
+'Aperanton.TwoSheetReadingOfOneSideOfACutWhoseFrameIsFreeFromTheWaysOfItsFlux.sum_sq_eigenvalues_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoSheetReadingOfOneSideOfACutWhoseFrameIsFreeFromTheWaysOfItsFlux.sum_sq_eigenvalues_le_sum_chance_div' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoSheetReadingOfOneSideOfACutWhoseFrameIsFreeFromTheWaysOfItsFlux.sum_sq_eigenvalues_le_sum_sq_chance_of_one_way' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoSheetReadingOfOneSideOfACutWhoseFrameIsFreeFromTheWaysOfItsFlux.sum_sq_eigenvalues_le_inv_of_ways_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TwoSheetReadingOfOneSideOfACutWhoseFrameIsFreeFromTheWaysOfItsFlux.log_le_neg_log_sum_sq_eigenvalues' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

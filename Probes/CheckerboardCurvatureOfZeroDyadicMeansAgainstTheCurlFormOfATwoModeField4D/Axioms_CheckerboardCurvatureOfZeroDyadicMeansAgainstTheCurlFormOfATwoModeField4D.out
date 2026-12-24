@@ -1,0 +1,43 @@
+'Aperanton.CheckerboardCurvatureOfZeroDyadicMeansAgainstTheCurlFormOfATwoModeField4D.sq_neg_one_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CheckerboardCurvatureOfZeroDyadicMeansAgainstTheCurlFormOfATwoModeField4D.neg_one_pow_succ'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CheckerboardCurvatureOfZeroDyadicMeansAgainstTheCurlFormOfATwoModeField4D.neg_one_pow_add_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CheckerboardCurvatureOfZeroDyadicMeansAgainstTheCurlFormOfATwoModeField4D.sum_Ico_checkerboard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CheckerboardCurvatureOfZeroDyadicMeansAgainstTheCurlFormOfATwoModeField4D.dirForm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CheckerboardCurvatureOfZeroDyadicMeansAgainstTheCurlFormOfATwoModeField4D.bracketForm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CheckerboardCurvatureOfZeroDyadicMeansAgainstTheCurlFormOfATwoModeField4D.stag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CheckerboardCurvatureOfZeroDyadicMeansAgainstTheCurlFormOfATwoModeField4D.dirForm_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CheckerboardCurvatureOfZeroDyadicMeansAgainstTheCurlFormOfATwoModeField4D.dirForm_stag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CheckerboardCurvatureOfZeroDyadicMeansAgainstTheCurlFormOfATwoModeField4D.bracketForm_one_stag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CheckerboardCurvatureOfZeroDyadicMeansAgainstTheCurlFormOfATwoModeField4D.twoMode_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CheckerboardCurvatureOfZeroDyadicMeansAgainstTheCurlFormOfATwoModeField4D.twoMode_energy_quarter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CheckerboardCurvatureOfZeroDyadicMeansAgainstTheCurlFormOfATwoModeField4D.twoMode_energy_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CheckerboardCurvatureOfZeroDyadicMeansAgainstTheCurlFormOfATwoModeField4D.no_bound_of_bracket_by_curl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

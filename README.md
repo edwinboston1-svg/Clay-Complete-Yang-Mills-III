@@ -1,10 +1,10 @@
 # ClayMasterAssembly4D: the verification folder
 
 Main file: `Aperanton/ClayMasterAssembly4D.lean` (Lean 4.35.0, Mathlib at the revision pinned in
-`lake-manifest.json`). Library commit: `6127df8f5631f26a7c194f15b65c817a9dbd257d`, 2026-12-24.
+`lake-manifest.json`). Library commit: `94c69fe65f7a08f00556d69a7a67e798c0431685`, 2026-12-24.
 The main file is the library's file as of commit `8fe940b75e1997b5697f10452d5dea5f543e1365`.
 
-The [index](INDEX.md) links all 2,326 Lean modules. Its first table lists the 1326 files
+The [index](INDEX.md) links all 2,346 Lean modules. Its first table lists the 1346 files
 beyond the first 1,000 shown on GitHub.
 
 The [sparse Wilson comparison](Aperanton/SparseWilson4D.lean) accompanies Sections 6.2
@@ -18,15 +18,15 @@ below).
 
 ## 1. What is in the folder
 
-* `Aperanton/`: 2,326 library modules. 914 are the main module and every library module it
-  imports, down to Mathlib. 1412 more are the modules cited beside the main file that it does not
+* `Aperanton/`: 2,346 library modules. 914 are the main module and every library module it
+  imports, down to Mathlib. 1432 more are the modules cited beside the main file that it does not
   import, with their imports; among them are the roots entered after the main file (section 4)
   and every module of the library that the preprint names.
   `MODULES.tab.txt` lists every module with its root line in the library and its place.
 * `Aperanton.lean`: the root file. It imports the main module, then the cited modules.
 * `lakefile.toml`, `lean-toolchain`, `lake-manifest.json`: the package files of the library.
 * `Probes/`: for each module that has one, the axiom probe `Axioms_<Module>.lean` and its
-  record `Axioms_<Module>.out` (2,988 files).
+  record `Axioms_<Module>.out` (3,056 files).
 * `records/`: the records of the five entries of the main module (the root builds, the probe
   runs, the compiles of the text alone before the entries).
 * `timeline/`: the dated records of the two folders of the library at the commit above. For each
@@ -48,7 +48,7 @@ files of the library at the commit above. The module list follows both `import` 
 1. Install `elan` (the Lean toolchain manager). The file `lean-toolchain` selects Lean 4.35.0.
 2. In this folder: `lake exe cache get` (the compiled files of Mathlib at the pinned revision).
 3. `lake build Aperanton.ClayMasterAssembly4D` compiles the main module and the 913 library
-   modules it imports. `lake build` compiles all 2,326.
+   modules it imports. `lake build` compiles all 2,346.
 4. The axioms: `lake env lean Probes/ClayMasterAssembly4D/Axioms_ClayMasterAssembly4D.lean`.
    Compare the output with `Probes/ClayMasterAssembly4D/Axioms_ClayMasterAssembly4D.out`:
    58 statements; 57 depend on `propext`, `Classical.choice`, `Quot.sound` and one
@@ -89,31 +89,30 @@ includes the exit code on the last line.
 A build of this folder from an empty `.lake` directory was not run before the folder was
 written. The files are the library's, and every import of a file of the folder is a file of the
 folder or of a pinned dependency (Mathlib, Batteries). The library's own records are the build of
-record. At the commit above the record of the last entry (`timeline/build_set1224ma.verdict.txt`)
-reads: the module of root 2420 built with no error line, and the root file of the commit, 2,420
+record. At the commit above the record of the last entry (`timeline/build_set1224kr.verdict.txt`)
+reads: the module of root 2439 built with no error line, and the root file of the commit, 2,439
 lines, elaborated as a file of imports with no error line.
 
 ## 4. The roots entered after the main file
 
-The library's root file has 2,420 lines at the commit above; the main file is root 1264. The 1156
-modules of the roots 1265 to 2420 are in this folder with their imports. 946 of them have their
-probe in `Probes/`; 210 have none at the commit above. Each probe record
+The library's root file has 2,439 lines at the commit above; the main file is root 1264. The 1175
+modules of the roots 1265 to 2439 are in this folder with their imports. 979 of them have their
+probe in `Probes/`; 196 have none at the commit above. Each probe record
 `Probes/<Module>/Axioms_<Module>.out` lists the axioms of every statement of its module; for the
-roots 1338 to 2420, 873 modules have a probe record (21,283 statements), and every statement of
+roots 1338 to 2439, 906 modules have a probe record (22,284 statements), and every statement of
 these records depends on `propext`, `Classical.choice` and `Quot.sound` only.
 
-The 210 modules with no probe record are those of the roots 2131 to 2180, 2182 to 2186, 2190 to
+The 196 modules with no probe record are those of the roots 2131 to 2180, 2182 to 2186, 2190 to
 2191, 2193 to 2208, 2210 to 2211, 2213 to 2218, 2220 to 2221, 2223 to 2226, 2228, 2230 to 2231,
 2233 to 2236, 2238 to 2240, 2242, 2244 to 2245, 2247, 2249 to 2251, 2253 to 2264, 2266 to 2271,
-2273 to 2277, 2279 to 2281, 2283 to 2284, 2286 to 2287, 2289 to 2290, 2292, 2294 to 2298, 2300 to
-2303, 2305 to 2307, 2309 to 2312, 2314 to 2315, 2317, 2320 to 2322, 2324 to 2326, 2330 to 2331,
-2335, 2337 to 2338, 2342, 2345 to 2347, 2349, 2352 to 2353, 2357 to 2358, 2360, 2363 to 2368, 2371
-to 2372, 2374 to 2375, 2377, 2380 to 2381, 2386 to 2387, 2389, 2392, 2401 to 2403, 2406 to 2407,
-2409 to 2415, 2417 to 2420. Each of them entered the library after `lake build` of the module
-ended with no error line and the root file, with the line of the module, elaborated as a file of
-imports with no error line: its record of entry in the library, a file
-`build_set<tag>.verdict.txt`, names the module and reads so. The run of `#print axioms` on the
-statements of these modules is owed.
+2273 to 2277, 2279 to 2281, 2283 to 2284, 2286 to 2287, 2289 to 2290, 2294, 2296 to 2297, 2300 to
+2301, 2303, 2306, 2310, 2312, 2315, 2320 to 2321, 2326, 2331, 2337, 2345, 2349, 2357 to 2358,
+2360, 2363, 2367 to 2368, 2371 to 2372, 2374 to 2375, 2377, 2380 to 2381, 2386 to 2387, 2389,
+2392, 2401 to 2403, 2406 to 2407, 2409 to 2415, 2417 to 2419, 2423 to 2424, 2429, 2431 to 2435,
+2437 to 2439. Each of them entered the library after `lake build` of the module ended with no
+error line and the root file, with the line of the module, elaborated as a file of imports with no
+error line: its record of entry in the library, a file `build_set<tag>.verdict.txt`, names the
+module and reads so. The run of `#print axioms` on the statements of these modules is owed.
 
 The roots entered on 2026-12-15:
 
@@ -771,12 +770,12 @@ interval of root 1973.
   a block at a distance between `4` and `M − 1` from `z₀`, a set that carries no hypothesis
   (`concentricBall_second_variation_of_farPlaquettes_le`).
 
-The roots entered after those, on 2026-12-22 and on 2026-12-23 and on 2026-12-24 (2020 to 2420),
-from 2026-12-22 06:05:49 to 2026-12-24 02:29:34 at the offset −05:00 from UTC. Each module's
+The roots entered after those, on 2026-12-22 and on 2026-12-23 and on 2026-12-24 (2020 to 2439),
+from 2026-12-22 06:05:49 to 2026-12-24 03:37:50 at the offset −05:00 from UTC. Each module's
 header states its statements with every hypothesis they take, and the table below lists the
 modules. For each root, `timeline/ROOTS.tsv` gives the commit of the library that entered it and
 the time of that commit; the second list below gives that time and the subject of the module for
-each of these 401 roots. The first bullets cite statements of these roots on the first rung of
+each of these 420 roots. The first bullets cite statements of these roots on the first rung of
 SU(2), in the notation of the bullets on the roots 1978 to 2019: the slice is
 `fun _ : Fin 3 ↦ 2 * 2`, the weight of the slice is `spatW SU2Group (wilsonP χ β) V`, `q` is its
 integral over the slice, and the window is `32956/100000 ≤ β ≤ 32957/100000`. The bullets after
@@ -922,6 +921,33 @@ end theorem of root 1594.
   `complete_of_cold_schedule_annulus_orders_law_and_carry` is the same with annulus moment bounds
   in the place of the exponential moment clause. The inputs are hypotheses of these statements,
   and so are the two carries.
+* 2433, 2435 and 2439, the end theorem of SU(2) on the two carries, the carry from a step over one
+  rung, and the carry over a fixed number of rungs within the reach of the law.
+  `su2_complete_of_cold_schedule_and_two_carries` (root 2433) takes one cold schedule
+  `ColdSchedule` of the carrier of SU(2), the bundle `CoverTwoAndFourPointCarryLayer2AHyp` of root
+  2416 along its two-loop schedule and the tower statement
+  `FreeBaseTowerClassLayer3BAtScheduleLimitHyp`, and concludes that the three structures
+  `GroundedYangMills4D`, `ClayCompleteYangMills4D` and `ClayCompleteFaithfulYangMills4D` are
+  inhabited for SU(2); the inputs are hypotheses of it. `twoPointCarry_of_rungSteps` (root 2435)
+  concludes `TwoPointCarry` from `TwoPointRungSteps`: at every rung above a level and at every
+  pair of points of the window of that level, `torusPair` at the next rung differs from
+  `torusPair` at the rung by at most an error times the absolute value of the latter, with errors
+  whose sums above the level tend to zero as the level grows;
+  `twoPointCarry_of_scaling_violation_steps_twoLoop` takes the errors
+  `C / (β m * sqrt (β m)) + B * (1 / 2) ^ (m - j) / (t j) ^ 2` along a two-loop schedule whose
+  first coupling is at least twice the one-loop slope and whose corrections are at least minus
+  that slope. The step is a hypothesis of these statements. `no_carry_of_law_at_every_distance`
+  (root 2435) is a control: a law of the pair with one constant at every lattice distance, at
+  couplings that tend to infinity, excludes the carry. `su2_carry_over_rungs_within_reach` (root
+  2439) takes no hypothesis on Wilson's law: for SU(2), every fixed `k` and every `ε > 0`, there
+  is a threshold such that from a level `j` on, at every pair of points whose cells at the level
+  `j` are at least the threshold apart and which is within the reach of the law of root 2354 at
+  the levels `j` and `j + k` (`PairInReach`: the 300th power of the largest coordinate of the gap
+  of the cells is at most the coupling of the level, and 16 times its 36th power is at most the
+  side of the torus), `torusPair` at the level `j + k` differs from `torusPair` at the level `j`
+  by at most `ε` times the absolute value of the latter, along couplings that are positive from a
+  level on with `β j / β (j + k)` tending to one. `TwoPointCarry` asks that comparison at all
+  later levels; at the levels beyond the reach it is a hypothesis.
 * The first rung at this commit. `su2_first_rung_from_tenth` (root 2404) takes no hypothesis. It
   states: the coupling `carrierTwoLoopStep F (1 / 10)` of the two-loop step from `1/10`, for the
   carrier `F` of SU(2), is a cold coupling (`ColdCoupling`), and there is a positive `M₁` such
@@ -930,7 +956,7 @@ end theorem of root 1594.
   `M` plus `1/700`. Its probe was run on 2026-12-23 and names the three standard axioms alone
   (propext, Classical.choice, Quot.sound); its forged claim is owed.
 
-The day and the time of entry (offset −05:00) and the subject of each root from 2020 to 2420:
+The day and the time of entry (offset −05:00) and the subject of each root from 2020 to 2439:
 
 * 2020, 2026-12-22 06:05:49: the second moment of a walk of SU(2) that may repeat the links off
   its free set.
@@ -1733,6 +1759,47 @@ The day and the time of entry (offset −05:00) and the subject of each root fro
   against its linear form.
 * 2420, 2026-12-24 02:29:34: two layers over a Haar middle slice are the layer of the convolved
   weights.
+* 2421, 2026-12-24 02:33:02: the two ends of the move compared by a factor, from the curvature
+  relative to the defect.
+* 2422, 2026-12-24 02:43:17: the reading of free light falls at every doubling of the box, from
+  the side eight on, at every coupling, and its boxes are never cold.
+* 2423, 2026-12-24 02:44:58: first differences on the chart of a region of the Wilson action at
+  two and three backgrounds.
+* 2424, 2026-12-24 02:46:44: the shift and the curvature of the chart free energy of a region
+  along a right move of the coarse field.
+* 2425, 2026-12-24 02:49:31: the chart link of the axial chart as the ordered product of the
+  squares of its ladder, and the chart potential as the sum of the chart fields of the ladder up
+  to a term of the second order.
+* 2426, 2026-12-24 02:54:15: a checkerboard curvature of zero dyadic means against the curl form
+  of a two-mode field.
+* 2427, 2026-12-24 02:57:43: the four colours of the links of the even torus in four dimensions,
+  the product form of a weight of the squares on a set of mutually free links, and the mean over
+  one link.
+* 2428, 2026-12-24 03:00:01: the mean of a word of mutually free links under Wilson's weight in
+  four dimensions, and a rate of the one-link mean for every compact group.
+* 2429, 2026-12-24 03:03:16: the midpoint convexity of the chart potential of the first block
+  level alone on a region.
+* 2430, 2026-12-24 03:05:59: the centred form of an expansion from its near pairs and the
+  variances of the conditional means.
+* 2431, 2026-12-24 03:15:51: the midpoint inequality of the chart free energy of a region along a
+  right move of the coarse field, from the floor of its stiffness.
+* 2432, 2026-12-24 03:18:50: the second premise of SU(2) from the excess variance of one box and
+  the two carries.
+* 2433, 2026-12-24 03:20:19: the end theorem of SU(2) on the carries of its two-point and
+  four-point functions.
+* 2434, 2026-12-24 03:26:33: the sharp midpoint inequality of the kernel term of a coarse link, by
+  the slope of the peak.
+* 2435, 2026-12-24 03:28:01: the carry of the two-point function from its steps over one rung with
+  violations of scaling, and a control.
+* 2436, 2026-12-24 03:31:40: the pairs with no common link of an expansion over the slice are paid
+  by the conditional means.
+* 2437, 2026-12-24 03:34:36: the defect of the regional chart potential in the split form through
+  the stapled average.
+* 2438, 2026-12-24 03:36:14: the alignment of the paths of a regional chart with a coarse value
+  moved along a subgroup, and the midpoint inequality along a right move from the hypotheses of a
+  chart.
+* 2439, 2026-12-24 03:37:50: the carry of the two-point function of SU(2) over any fixed number of
+  rungs, within the reach of its law, with no hypothesis on Wilson's law.
 
 | root | module |
 |---|---|
@@ -2892,3 +2959,22 @@ The day and the time of entry (offset −05:00) and the subject of each root fro
 | 2418 | `EndTheoremsOfEveryGroupWithTheLawOfThePairAndTheCarryForTheTwoPointClause4D` |
 | 2419 | `HalfDifferenceOfTheMeansOfThePathsOfACoarseLinkAgainstItsLinearForm4D` |
 | 2420 | `TwoLayersOverAHaarMiddleSliceAreTheLayerOfTheConvolvedWeights4D` |
+| 2421 | `ComparisonOfTheTwoEndsOfTheMoveFromACurvatureBoundRelativeToTheDefect4D` |
+| 2422 | `ReadingOfFreeLightFallsAtEveryDoublingOfTheBoxFromTheSideEight4D` |
+| 2423 | `FirstDifferencesOnTheChartOfARegionOfTheWilsonActionAtTwoAndThreeBackgrounds4D` |
+| 2424 | `ShiftAndCurvatureOfTheRegionalChartFreeEnergyAlongARightMoveOfTheCoarseField4D` |
+| 2425 | `ChartLinkOfTheAxialChartAsTheOrderedProductOfTheSquaresOfItsLadder4D` |
+| 2426 | `CheckerboardCurvatureOfZeroDyadicMeansAgainstTheCurlFormOfATwoModeField4D` |
+| 2427 | `FourColouringOfTheLinksOfTheEvenTorusAndTheMeanOverOneLinkUnderASquareWeight4D` |
+| 2428 | `MeanOfAWordOfMutuallyFreeLinksOfTheTorusAndARateForEveryCompactGroup4D` |
+| 2429 | `MidpointConvexityOfTheChartPotentialOfTheFirstBlockLevelAloneOnARegion4D` |
+| 2430 | `CentredFormOfAnExpansionFromItsNearPairsAndTheVariancesOfTheConditionalMeans4D` |
+| 2431 | `MidpointInequalityOfTheRegionalChartFreeEnergyAlongARightMoveFromItsStiffness4D` |
+| 2432 | `SecondPremiseOfSU2FromTheExcessVarianceOfOneBoxAndTheTwoCarries4D` |
+| 2433 | `EndTheoremOfSU2WithTheCarriesOfItsTwoPointAndFourPointFunctions4D` |
+| 2434 | `SharpMidpointOfTheKernelTermOfACoarseLinkByTheSlopeOfThePeak4D` |
+| 2435 | `CarryOfTheTwoPointFunctionFromOneRungStepsWithViolationsOfScaling4D` |
+| 2436 | `PairsWithNoCommonLinkOfAnExpansionOverTheSliceArePaidByTheConditionalMeans4D` |
+| 2437 | `DefectOfTheRegionalChartPotentialInTheSplitFormThroughTheStapledAverage4D` |
+| 2438 | `AlignmentOfThePathsOfARegionalChartWithACoarseValueMovedAlongASubgroup4D` |
+| 2439 | `CarryOfTheTwoPointFunctionOfSU2OverAnyFixedNumberOfRungsWithinTheReachOfItsLaw4D` |

@@ -1,0 +1,88 @@
+'Aperanton.SeveralAnnulusMeansFromTheJointExcessVarianceOfTheirBoxes4D.sourceSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeveralAnnulusMeansFromTheJointExcessVarianceOfTheirBoxes4D.jointExcessVar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeveralAnnulusMeansFromTheJointExcessVarianceOfTheirBoxes4D.continuous_sourceSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeveralAnnulusMeansFromTheJointExcessVarianceOfTheirBoxes4D.ymExpect4D_sourceSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeveralAnnulusMeansFromTheJointExcessVarianceOfTheirBoxes4D.continuous_condLogMoment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeveralAnnulusMeansFromTheJointExcessVarianceOfTheirBoxes4D.ymExpect4D_exp_sum_condLogMoment_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeveralAnnulusMeansFromTheJointExcessVarianceOfTheirBoxes4D.sum_mul_condMean_sub_mean_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeveralAnnulusMeansFromTheJointExcessVarianceOfTheirBoxes4D.exists_continuous_majorant_joint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeveralAnnulusMeansFromTheJointExcessVarianceOfTheirBoxes4D.ymExpect4D_indicator_exp_sum_abs_condMean_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeveralAnnulusMeansFromTheJointExcessVarianceOfTheirBoxes4D.torusTiltMean_const_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeveralAnnulusMeansFromTheJointExcessVarianceOfTheirBoxes4D.torusTiltCov_sourceSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeveralAnnulusMeansFromTheJointExcessVarianceOfTheirBoxes4D.torusTiltVar_sourceSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeveralAnnulusMeansFromTheJointExcessVarianceOfTheirBoxes4D.jointExcessVar_eq_sum_sub_cov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeveralAnnulusMeansFromTheJointExcessVarianceOfTheirBoxes4D.neg_sum_le_jointExcessVar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeveralAnnulusMeansFromTheJointExcessVarianceOfTheirBoxes4D.plaqInside_ball_of_reads' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeveralAnnulusMeansFromTheJointExcessVarianceOfTheirBoxes4D.coreBoxAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeveralAnnulusMeansFromTheJointExcessVarianceOfTheirBoxes4D.torusInfDist_le_of_mem_coreBoxAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeveralAnnulusMeansFromTheJointExcessVarianceOfTheirBoxes4D.coreSum_coreBoxAt_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeveralAnnulusMeansFromTheJointExcessVarianceOfTheirBoxes4D.continuous_coreOsc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeveralAnnulusMeansFromTheJointExcessVarianceOfTheirBoxes4D.mul_abs_annulusCondCentred_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeveralAnnulusMeansFromTheJointExcessVarianceOfTheirBoxes4D.ymExpect4D_indicator_exp_sum_annulusCondCentred_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeveralAnnulusMeansFromTheJointExcessVarianceOfTheirBoxes4D.boxTilt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeveralAnnulusMeansFromTheJointExcessVarianceOfTheirBoxes4D.boxTilt_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeveralAnnulusMeansFromTheJointExcessVarianceOfTheirBoxes4D.two_mul_le_boxTilt_mul_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeveralAnnulusMeansFromTheJointExcessVarianceOfTheirBoxes4D.eventually_uvAnnulusRadius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeveralAnnulusMeansFromTheJointExcessVarianceOfTheirBoxes4D.JointExcessVarianceHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeveralAnnulusMeansFromTheJointExcessVarianceOfTheirBoxes4D.one_le_jointConstant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeveralAnnulusMeansFromTheJointExcessVarianceOfTheirBoxes4D.jointMomentClause_of_jointExcessVariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeveralAnnulusMeansFromTheJointExcessVarianceOfTheirBoxes4D.idc_jointMomentClause_of_jointExcessVariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

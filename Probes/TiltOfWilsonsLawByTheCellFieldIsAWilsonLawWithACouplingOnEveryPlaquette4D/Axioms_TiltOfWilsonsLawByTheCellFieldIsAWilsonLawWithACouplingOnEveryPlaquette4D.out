@@ -1,0 +1,69 @@
+'Aperanton.TiltOfWilsonsLawByTheCellFieldIsAWilsonLawWithACouplingOnEveryPlaquette4D.couplingAction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltOfWilsonsLawByTheCellFieldIsAWilsonLawWithACouplingOnEveryPlaquette4D.couplingAction_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltOfWilsonsLawByTheCellFieldIsAWilsonLawWithACouplingOnEveryPlaquette4D.couplingAction_add_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltOfWilsonsLawByTheCellFieldIsAWilsonLawWithACouplingOnEveryPlaquette4D.faceBase' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TiltOfWilsonsLawByTheCellFieldIsAWilsonLawWithACouplingOnEveryPlaquette4D.faceBase_cubeShiftSite' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TiltOfWilsonsLawByTheCellFieldIsAWilsonLawWithACouplingOnEveryPlaquette4D.cubeShiftSite_faceBase' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TiltOfWilsonsLawByTheCellFieldIsAWilsonLawWithACouplingOnEveryPlaquette4D.faceEquiv' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TiltOfWilsonsLawByTheCellFieldIsAWilsonLawWithACouplingOnEveryPlaquette4D.cellCoupling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltOfWilsonsLawByTheCellFieldIsAWilsonLawWithACouplingOnEveryPlaquette4D.abs_cellCoupling_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltOfWilsonsLawByTheCellFieldIsAWilsonLawWithACouplingOnEveryPlaquette4D.cellCoupling_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltOfWilsonsLawByTheCellFieldIsAWilsonLawWithACouplingOnEveryPlaquette4D.cellSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltOfWilsonsLawByTheCellFieldIsAWilsonLawWithACouplingOnEveryPlaquette4D.cellSum_eq_couplingAction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltOfWilsonsLawByTheCellFieldIsAWilsonLawWithACouplingOnEveryPlaquette4D.tiltedCoupling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltOfWilsonsLawByTheCellFieldIsAWilsonLawWithACouplingOnEveryPlaquette4D.wilsonAction4D_add_mul_cellSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltOfWilsonsLawByTheCellFieldIsAWilsonLawWithACouplingOnEveryPlaquette4D.abs_tiltedCoupling_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltOfWilsonsLawByTheCellFieldIsAWilsonLawWithACouplingOnEveryPlaquette4D.couplingCondExpect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltOfWilsonsLawByTheCellFieldIsAWilsonLawWithACouplingOnEveryPlaquette4D.couplingCondExpect_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltOfWilsonsLawByTheCellFieldIsAWilsonLawWithACouplingOnEveryPlaquette4D.couplingCondVar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltOfWilsonsLawByTheCellFieldIsAWilsonLawWithACouplingOnEveryPlaquette4D.couplingVar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltOfWilsonsLawByTheCellFieldIsAWilsonLawWithACouplingOnEveryPlaquette4D.condTiltMean_eq_couplingCondExpect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltOfWilsonsLawByTheCellFieldIsAWilsonLawWithACouplingOnEveryPlaquette4D.torusTiltMean_eq_expMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltOfWilsonsLawByTheCellFieldIsAWilsonLawWithACouplingOnEveryPlaquette4D.boxExcessVar_cellSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltOfWilsonsLawByTheCellFieldIsAWilsonLawWithACouplingOnEveryPlaquette4D.coreSum_eq_cellSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TiltOfWilsonsLawByTheCellFieldIsAWilsonLawWithACouplingOnEveryPlaquette4D.neg_le_boxExcessVar_of_couplings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,31 @@
+import Aperanton.ReadingOfFreeLightFallsAtEveryDoublingOfTheBoxFromTheSideEight4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.FreeLightFallsAtEveryDoubling4D.logCoth
+#print axioms Aperanton.FreeLightFallsAtEveryDoubling4D.logCoth_le
+#print axioms Aperanton.FreeLightFallsAtEveryDoubling4D.logCoth_anti
+#print axioms Aperanton.FreeLightFallsAtEveryDoubling4D.gain_le
+#print axioms Aperanton.FreeLightFallsAtEveryDoubling4D.sinh_sub_sinh_le
+#print axioms Aperanton.FreeLightFallsAtEveryDoubling4D.sinSum
+#print axioms Aperanton.FreeLightFallsAtEveryDoubling4D.sinSum_nonneg
+#print axioms Aperanton.FreeLightFallsAtEveryDoubling4D.halfEnergy
+#print axioms Aperanton.FreeLightFallsAtEveryDoubling4D.sinh_halfEnergy
+#print axioms Aperanton.FreeLightFallsAtEveryDoubling4D.halfEnergy_nonneg
+#print axioms Aperanton.FreeLightFallsAtEveryDoubling4D.sinh_halfEnergy_sq
+#print axioms Aperanton.FreeLightFallsAtEveryDoubling4D.halfEnergy_pos
+#print axioms Aperanton.FreeLightFallsAtEveryDoubling4D.modes
+#print axioms Aperanton.FreeLightFallsAtEveryDoubling4D.reading_eq
+#print axioms Aperanton.FreeLightFallsAtEveryDoubling4D.liftMode
+#print axioms Aperanton.FreeLightFallsAtEveryDoubling4D.liftMode_injective
+#print axioms Aperanton.FreeLightFallsAtEveryDoubling4D.four_mul_sin_sq_liftMode
+#print axioms Aperanton.FreeLightFallsAtEveryDoubling4D.half_le_sin_sq
+#print axioms Aperanton.FreeLightFallsAtEveryDoubling4D.coarse_half_le_fine
+#print axioms Aperanton.FreeLightFallsAtEveryDoubling4D.fine_rest_le
+#print axioms Aperanton.FreeLightFallsAtEveryDoubling4D.lowMode
+#print axioms Aperanton.FreeLightFallsAtEveryDoubling4D.lowest_gain
+#print axioms Aperanton.FreeLightFallsAtEveryDoubling4D.pow_five_lt
+#print axioms Aperanton.FreeLightFallsAtEveryDoubling4D.over_or_half
+#print axioms Aperanton.FreeLightFallsAtEveryDoubling4D.u1CompactTorusOSDefect4D_double_lt
+#print axioms Aperanton.FreeLightFallsAtEveryDoubling4D.u1CompactTorusOSDefect4D_doublings_le
+#print axioms Aperanton.FreeLightFallsAtEveryDoubling4D.u1CompactTorusOSDefect4D_falls_and_never_cold

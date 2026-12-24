@@ -1,0 +1,115 @@
+'Aperanton.ExcessConditionalVarianceBoundsTheCentredConditionalMeanOfABox4D.mem_interior_integrableExpSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessConditionalVarianceBoundsTheCentredConditionalMeanOfABox4D.hasDerivAt_cgf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessConditionalVarianceBoundsTheCentredConditionalMeanOfABox4D.hasDerivAt_deriv_cgf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessConditionalVarianceBoundsTheCentredConditionalMeanOfABox4D.continuous_iteratedDeriv_two_cgf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessConditionalVarianceBoundsTheCentredConditionalMeanOfABox4D.eq_add_integral_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessConditionalVarianceBoundsTheCentredConditionalMeanOfABox4D.condTiltMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessConditionalVarianceBoundsTheCentredConditionalMeanOfABox4D.condTiltVar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessConditionalVarianceBoundsTheCentredConditionalMeanOfABox4D.torusTiltMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessConditionalVarianceBoundsTheCentredConditionalMeanOfABox4D.torusTiltVar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessConditionalVarianceBoundsTheCentredConditionalMeanOfABox4D.excessCondVar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessConditionalVarianceBoundsTheCentredConditionalMeanOfABox4D.centredCondMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessConditionalVarianceBoundsTheCentredConditionalMeanOfABox4D.calibratedLogMoment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessConditionalVarianceBoundsTheCentredConditionalMeanOfABox4D.condLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessConditionalVarianceBoundsTheCentredConditionalMeanOfABox4D.wilsonLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessConditionalVarianceBoundsTheCentredConditionalMeanOfABox4D.integral_condLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessConditionalVarianceBoundsTheCentredConditionalMeanOfABox4D.integral_wilsonLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessConditionalVarianceBoundsTheCentredConditionalMeanOfABox4D.isProbabilityMeasure_condLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessConditionalVarianceBoundsTheCentredConditionalMeanOfABox4D.isProbabilityMeasure_wilsonLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessConditionalVarianceBoundsTheCentredConditionalMeanOfABox4D.condLogMoment_eq_cgf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessConditionalVarianceBoundsTheCentredConditionalMeanOfABox4D.tileLogMoment_eq_cgf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessConditionalVarianceBoundsTheCentredConditionalMeanOfABox4D.condTiltVar_eq_iteratedDeriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessConditionalVarianceBoundsTheCentredConditionalMeanOfABox4D.torusTiltVar_eq_iteratedDeriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessConditionalVarianceBoundsTheCentredConditionalMeanOfABox4D.condTiltVar_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessConditionalVarianceBoundsTheCentredConditionalMeanOfABox4D.ymExpect4D_tileSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessConditionalVarianceBoundsTheCentredConditionalMeanOfABox4D.calibratedLogMoment_derivatives' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessConditionalVarianceBoundsTheCentredConditionalMeanOfABox4D.calibratedLogMoment_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessConditionalVarianceBoundsTheCentredConditionalMeanOfABox4D.mul_centredCondMean_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessConditionalVarianceBoundsTheCentredConditionalMeanOfABox4D.ymExpect4D_le_of_le_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessConditionalVarianceBoundsTheCentredConditionalMeanOfABox4D.continuous_exp_calibratedLogMoment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessConditionalVarianceBoundsTheCentredConditionalMeanOfABox4D.exp_mul_abs_centredCondMean_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessConditionalVarianceBoundsTheCentredConditionalMeanOfABox4D.ymExpect4D_indicator_exp_abs_centredCondMean_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessConditionalVarianceBoundsTheCentredConditionalMeanOfABox4D.exists_continuous_majorant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessConditionalVarianceBoundsTheCentredConditionalMeanOfABox4D.ymExpect4D_indicator_exp_sum_abs_centredCondMean_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessConditionalVarianceBoundsTheCentredConditionalMeanOfABox4D.pow_le_div_exp_pow_mul_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessConditionalVarianceBoundsTheCentredConditionalMeanOfABox4D.ymExpect4D_indicator_prod_abs_channel_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessConditionalVarianceBoundsTheCentredConditionalMeanOfABox4D.ymExpect4D_indicator_prod_abs_centredCondMean_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessConditionalVarianceBoundsTheCentredConditionalMeanOfABox4D.ymExpect4D_indicator_prod_abs_centredCondMean_le_sqrt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessConditionalVarianceBoundsTheCentredConditionalMeanOfABox4D.neg_torusTiltVar_le_excessCondVar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

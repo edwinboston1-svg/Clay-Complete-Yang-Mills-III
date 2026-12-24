@@ -1,0 +1,126 @@
+'Aperanton.TileInteriorsTranslatesAndTheSusceptibilityFormOfTheCalibratedChessboard4D.val_add_one_cases' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TileInteriorsTranslatesAndTheSusceptibilityFormOfTheCalibratedChessboard4D.side_lt' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TileInteriorsTranslatesAndTheSusceptibilityFormOfTheCalibratedChessboard4D.val_sub_tileOff_mod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TileInteriorsTranslatesAndTheSusceptibilityFormOfTheCalibratedChessboard4D.eq_of_sub_tileOff_eq' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TileInteriorsTranslatesAndTheSusceptibilityFormOfTheCalibratedChessboard4D.val_add_one_odd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TileInteriorsTranslatesAndTheSusceptibilityFormOfTheCalibratedChessboard4D.tileOff_add_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TileInteriorsTranslatesAndTheSusceptibilityFormOfTheCalibratedChessboard4D.tileCoord' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TileInteriorsTranslatesAndTheSusceptibilityFormOfTheCalibratedChessboard4D.tileCoord_shift_of_ne' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TileInteriorsTranslatesAndTheSusceptibilityFormOfTheCalibratedChessboard4D.tileCoord_shift_same' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TileInteriorsTranslatesAndTheSusceptibilityFormOfTheCalibratedChessboard4D.closedTileLinkAt' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TileInteriorsTranslatesAndTheSusceptibilityFormOfTheCalibratedChessboard4D.innerTileLinkAt' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TileInteriorsTranslatesAndTheSusceptibilityFormOfTheCalibratedChessboard4D.instDecidablePredInnerTileLinkAt' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TileInteriorsTranslatesAndTheSusceptibilityFormOfTheCalibratedChessboard4D.plaqReads_mono' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TileInteriorsTranslatesAndTheSusceptibilityFormOfTheCalibratedChessboard4D.plaqInside_closed_of_reads_inner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TileInteriorsTranslatesAndTheSusceptibilityFormOfTheCalibratedChessboard4D.not_inner_of_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TileInteriorsTranslatesAndTheSusceptibilityFormOfTheCalibratedChessboard4D.tilePull_congr_closed' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TileInteriorsTranslatesAndTheSusceptibilityFormOfTheCalibratedChessboard4D.flipSite' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TileInteriorsTranslatesAndTheSusceptibilityFormOfTheCalibratedChessboard4D.flipSite_odd' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TileInteriorsTranslatesAndTheSusceptibilityFormOfTheCalibratedChessboard4D.flipSite_even' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TileInteriorsTranslatesAndTheSusceptibilityFormOfTheCalibratedChessboard4D.oddPart' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TileInteriorsTranslatesAndTheSusceptibilityFormOfTheCalibratedChessboard4D.oddSite' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TileInteriorsTranslatesAndTheSusceptibilityFormOfTheCalibratedChessboard4D.tileSite_oddPart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TileInteriorsTranslatesAndTheSusceptibilityFormOfTheCalibratedChessboard4D.parityFlip' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TileInteriorsTranslatesAndTheSusceptibilityFormOfTheCalibratedChessboard4D.parityFlip_odd' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TileInteriorsTranslatesAndTheSusceptibilityFormOfTheCalibratedChessboard4D.parityFlip_even' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TileInteriorsTranslatesAndTheSusceptibilityFormOfTheCalibratedChessboard4D.tileShift' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TileInteriorsTranslatesAndTheSusceptibilityFormOfTheCalibratedChessboard4D.parityFlip_tilePull_self' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TileInteriorsTranslatesAndTheSusceptibilityFormOfTheCalibratedChessboard4D.parityFlip_tilePull' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TileInteriorsTranslatesAndTheSusceptibilityFormOfTheCalibratedChessboard4D.parityFlip_congr_closed' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TileInteriorsTranslatesAndTheSusceptibilityFormOfTheCalibratedChessboard4D.continuous_parityFlip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TileInteriorsTranslatesAndTheSusceptibilityFormOfTheCalibratedChessboard4D.tileSum_comp_parityFlip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TileInteriorsTranslatesAndTheSusceptibilityFormOfTheCalibratedChessboard4D.tileShift_eq_shiftConfig' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TileInteriorsTranslatesAndTheSusceptibilityFormOfTheCalibratedChessboard4D.self_calibrating_tile_interiors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TileInteriorsTranslatesAndTheSusceptibilityFormOfTheCalibratedChessboard4D.tileLogMoment_comp_parityFlip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TileInteriorsTranslatesAndTheSusceptibilityFormOfTheCalibratedChessboard4D.self_calibrating_translates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TileInteriorsTranslatesAndTheSusceptibilityFormOfTheCalibratedChessboard4D.centredTranslateMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TileInteriorsTranslatesAndTheSusceptibilityFormOfTheCalibratedChessboard4D.excessTranslateVar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TileInteriorsTranslatesAndTheSusceptibilityFormOfTheCalibratedChessboard4D.torusTiltVar_comp_parityFlip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TileInteriorsTranslatesAndTheSusceptibilityFormOfTheCalibratedChessboard4D.centredCondMean_parityFlip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TileInteriorsTranslatesAndTheSusceptibilityFormOfTheCalibratedChessboard4D.excessCondVar_parityFlip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TileInteriorsTranslatesAndTheSusceptibilityFormOfTheCalibratedChessboard4D.ymExpect4D_indicator_exp_sum_abs_translate_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TileInteriorsTranslatesAndTheSusceptibilityFormOfTheCalibratedChessboard4D.ymExpect4D_indicator_prod_abs_translate_channel_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TileInteriorsTranslatesAndTheSusceptibilityFormOfTheCalibratedChessboard4D.tile_induction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TileInteriorsTranslatesAndTheSusceptibilityFormOfTheCalibratedChessboard4D.tileSum_tilePull' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TileInteriorsTranslatesAndTheSusceptibilityFormOfTheCalibratedChessboard4D.torusTiltMean_tilePull' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TileInteriorsTranslatesAndTheSusceptibilityFormOfTheCalibratedChessboard4D.torusTiltMean_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TileInteriorsTranslatesAndTheSusceptibilityFormOfTheCalibratedChessboard4D.torusTiltCov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TileInteriorsTranslatesAndTheSusceptibilityFormOfTheCalibratedChessboard4D.torusTiltVar_tileSum_eq_sum_cov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TileInteriorsTranslatesAndTheSusceptibilityFormOfTheCalibratedChessboard4D.excessCondVar_eq_sub_sum_cov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

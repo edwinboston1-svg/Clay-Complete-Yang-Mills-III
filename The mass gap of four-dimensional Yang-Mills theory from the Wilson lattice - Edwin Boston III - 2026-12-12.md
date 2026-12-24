@@ -17807,8 +17807,9 @@ and the relation of one loop (`eventually_coupling_spacing`, `tendsto_const_mul_
 
 Hence the bundle `CoverTwoPointCarryLayer2AHyp`, which is `CoverSpanningCutSetLayer2AHyp` with the
 carry in the place of its third statement, gives `CoverSpanningCutSetLayer2AHyp` for SU(2)
-(`su2_coverSpanningCutSetLayer2AHyp_of_carry`); along every faithful schedule of two loops whose
-correction tends to zero the relation of one loop is a theorem (`one_loop_relation_twoLoop`), and
+(`su2_coverSpanningCutSetLayer2AHyp_of_carry`); along every faithful schedule of two loops with
+the first setting `β₀ ≥ 2 c₁` and corrections `δ_m ≥ −c₁` that tend to zero, `c₁` the slope of
+one loop, the relation of one loop is a theorem (`one_loop_relation_twoLoop`), and
 the same holds there with no hypothesis on the relation
 (`su2_coverSpanningCutSetLayer2AHyp_of_carry_twoLoop`). The carry holds no constant of the model,
 no logarithm and no coefficient of the step: the constant `9/7744` and the squared logarithm of
@@ -17855,7 +17856,8 @@ free data of that statement (`two_point_clause_of_law_and_carry`). The bundle
 `CoverTwoPointLawAndCarryLayer2AHyp`, which is `CoverSpanningCutSetLayer2AHyp` with the law and
 the carry in the place of its third statement, gives `CoverSpanningCutSetLayer2AHyp`
 (`coverSpanningCutSetLayer2AHyp_of_law_and_carry`); along every faithful schedule of two loops
-whose correction tends to zero it does so with no hypothesis on the relation of one loop
+with the first setting `β₀ ≥ 2 c₁` and corrections `δ_m ≥ −c₁` that tend to zero it does so with
+no hypothesis on the relation of one loop
 (`coverSpanningCutSetLayer2AHyp_of_law_and_carry_twoLoop`). For SU(2) the law is the theorem
 `su2_cube_pair_law`, with `(c a⁴)² · (c⁻¹ a⁻⁴)² = 1` (`scale_cancel`): along settings with the
 relation of one loop the carry gives `TwoPointLawAndCarry` with the constant `1/(16π⁴)`
@@ -17883,12 +17885,113 @@ The form with moment bounds reads the same. `CoverAnnulusOrdersLawAndCarryLayer2
 `CoverAnnulusOrdersLayer2AHyp` with the law and the carry `TwoPointLawAndCarry`, at the constant
 of the group, in the place of its third statement. It gives `CoverAnnulusOrdersLayer2AHyp` along
 settings with the relation of one loop (`coverAnnulusOrdersLayer2AHyp_of_law_and_carry`) and
-along every faithful schedule of two loops whose correction tends to zero
-(`coverAnnulusOrdersLayer2AHyp_of_law_and_carry_twoLoop`); with the cold schedule and the tower
+along every faithful schedule of two loops with the first setting `β₀ ≥ 2 c₁` and corrections
+`δ_m ≥ −c₁` that tend to zero (`coverAnnulusOrdersLayer2AHyp_of_law_and_carry_twoLoop`); with
+the cold schedule and the tower
 statement it gives the three structures
 (`complete_of_cold_schedule_annulus_orders_law_and_carry`). The three inputs are hypotheses of
 both statements. For SU(2) the law of the pair is a theorem, and the second input asks, in the
 place of its third statement, the carry alone.
+
+**Proven** (`su2_complete_of_cold_schedule_and_two_carries`,
+`su2_least_positive_energy_is_the_greatest_gap_of_two_carries`, `su2_h2A_of_two_carries`,
+`simpleLieDim_su2`, `su2_carrier_wilsonPlaq`, `su2_carrier_cR`). *The complete theory of SU(2) on
+the two carries.* Let the representation of the datum of SU(2) be injective, and let `F` be its
+carrier. The three equalities that the clauses ask of the data are theorems: the plaquette
+function of `F` is the character of the fundamental representation (`su2_carrier_wilsonPlaq`),
+its constant is `4` (`su2_carrier_cR`), and its Lie algebra has the dimension `3`
+(`simpleLieDim_su2`). At a cold schedule `ColdSchedule F M b e` the
+bundle `CoverTwoAndFourPointCarryLayer2AHyp`, along the schedule of two loops of that cold
+schedule, gives `CoverSpanningCutSetLayer2AHyp` (`su2_h2A_of_two_carries`). So from one cold
+schedule, that bundle and the tower statement `FreeBaseTowerClassLayer3BAtScheduleLimitHyp`, on
+the tori of any `K` with `m ≤ K m`, the three structures `GroundedYangMills4D`,
+`ClayCompleteYangMills4D` and `ClayCompleteFaithfulYangMills4D` of SU(2) are inhabited
+(`su2_complete_of_cold_schedule_and_two_carries`), and the least positive point of the energy
+spectrum is the greatest gap (`su2_least_positive_energy_is_the_greatest_gap_of_two_carries`).
+The second input then reads: its first and second statements as they stand, the carry of the
+reading of a pair (`TwoPointCarry`) and the carry of the reading of four points
+(`FourPointCarry`). The three inputs are hypotheses of both statements.
+
+**Proven** (`twoPointCarry_of_rungSteps`, `TwoPointRungSteps`,
+`twoPointRungSteps_of_scaling_violation`, `twoPointCarry_of_scaling_violation_steps_twoLoop`,
+`no_carry_of_law_at_every_distance`). *The carry from the step over one rung, and a control.*
+The carry compares a rung with all later rungs. It follows from the step over one rung.
+`TwoPointRungSteps` says: there are windows `t_j`, monotone and unbounded, with `t_j³⁰⁰ ≤ b_j`
+from a rung on, errors `e_{j,m} ≥ 0` and bounds `σ_j → 0`, such that from a rung `j` on every
+partial sum of the errors over `m ≥ j` is at most `σ_j`, and at every rung `m ≥ j` and every
+pair whose cells are in the window of the rung `j`,
+
+    | S_{m+1} − S_m |  ≤  e_{j,m} · | S_m |,
+
+where `S_m` is `torusPair` at the rung `m`: the spacing is halved and the setting moves one step
+of the schedule. The steps give the carry `TwoPointCarry` with the errors `exp(σ_j) − 1`
+(`twoPointCarry_of_rungSteps`): a sequence whose step is at most `e_m` times its size moves from
+its value at `j` by at most `exp(∑ e) − 1` times the size of that value (`gronwall_steps`,
+`carry_of_steps`, `tendsto_exp_sub_one`).
+
+When the settings have a linear floor `b₀ + γ m ≤ b_m` with `b₀ > 0` and `γ > 0`, steps with
+the error
+
+    e_{j,m}  =  C / ( b_m √b_m )  +  B · (1/2)^(m − j) / t_j²
+
+give `TwoPointRungSteps` (`twoPointRungSteps_of_scaling_violation`), with the bounds
+`σ_j = C ( 1/(y √y) + 2/(γ √y) ) + 2B / t_j²` at `y = b₀ + γ j` (`sum_inv_three_halves_Ico_le`,
+`sum_half_pow_Ico_le`, `tendsto_violation_bound`). Along every faithful schedule of two loops
+with the first setting `β₀ ≥ 2 c₁` and corrections `δ_m ≥ −c₁` they give the carry
+(`twoPointCarry_of_scaling_violation_steps_twoLoop`). The first term is a
+violation of scaling of the power three halves of the setting, the power of the step of the
+cold sequence (`coldSequence_of_threeHalvesScalingViolation`); the second admits an error of
+the lattice of the inverse square of the distance of the cells, which at the rung `m` is about
+`2^(m − j) t_j`. So the third statement and the cold sequence ask one kind of statement: a step
+over one rung with summable violations of scaling. An error `C / b_m` at every rung is not
+taken: its partial sums grow like the logarithm of the number of rungs, so the step of the
+setting has to hold the first order of the step of the reading. The step is a hypothesis.
+
+The control. Take readings of a pair of points, spacings that halve, positive settings that
+tend to infinity and unbounded windows `t_j ≥ 1`. If the law of the pair holds with one constant
+`Lc > 0` at every lattice distance from a threshold on, at every rung, the carry fails
+(`no_carry_of_law_at_every_distance`). At the pair of the origin and `(t_j a_j, 0, 0, 0)`
+(`axisPair`) the cells at the rung `j + p` are `(t_j 2^p, 0, 0, 0)` apart (`axisVec`,
+`infNormZ4_axisVec`, `normSq_axisVec`, `cellGap_axisPair`), the law reads `K b² S` within `Lc/2`
+of `Lc` at both rungs with one `K`, and the carry at the fraction `1/2` at a rung with
+`b_{j+p} ≥ 3 b_j` gives `(9/4) Lc ≤ (3/2) Lc`. Beyond the window the pair of a theory with the
+carry reads above the law of its own rung, by the square of the ratio of the settings of the
+two rungs.
+
+**Proven** (`su2_carry_over_rungs_within_reach`,
+`su2_carry_over_rungs_within_reach_of_one_loop`, `carry_over_rungs_of_law`, `PairInReach`,
+`su2_law_within_reach`). *The carry of SU(2) over any fixed number of rungs, within the reach of
+the law.* The carry compares the reading of a pair at a rung `j` with its reading at all later
+rungs. Its comparison with the rung `k` rungs later is a theorem, for every fixed `k`, at the
+pairs that the law of the lattice scale reaches at both rungs. Call a pair within the reach at
+a rung (`PairInReach`) when its cells there are `n` apart with `|n|³⁰⁰` at most the setting of
+the rung and `16 |n|³⁶` at most the side of its torus, `|n|` the largest coordinate of `n`. For
+SU(2) in the fundamental representation, along settings that are positive from a rung on with
+`b_j / b_{j+k} → 1`: for every `ε > 0` there is a threshold `T₁` such that from a rung `j` on,
+at every pair whose cells at the rung `j` are at least `T₁` apart and which is within the reach
+at the rungs `j` and `j + k`,
+
+    | S_{j+k} − S_j |  ≤  ε · | S_j |
+
+(`su2_carry_over_rungs_within_reach`). No hypothesis is asked of Wilson's weight. Along settings
+with the relation of one loop the settings are positive from a rung on and the ratio tends to
+one (`eventually_coupling_pos`, `tendsto_coupling_ratio`, from `tendsto_log_inv_spacing`,
+`spacing_add`, `log_inv_spacing_add`), so the statement holds with no other hypothesis on the
+settings (`su2_carry_over_rungs_within_reach_of_one_loop`).
+
+The proof names no group but for its law (`carry_over_rungs_of_law`). At every pair within the
+reach whose cells are far apart the law holds, at the window `t = |n|` (`su2_law_within_reach`,
+from `su2_cube_pair_law`). When the spacing is halved the gap of the cells doubles up to one in
+each coordinate and its largest coordinate does not fall (`floor_two_mul_bounds`,
+`cellIdx_half_bounds`, `cellGap_half_bounds`, `infNormZ4_cellGap_half_ge`,
+`infNormZ4_cellGap_mono`), so the cells are far apart at the later rung too. At each rung the
+squared norm of the gap is the squared distance `D` of the pair, in spacings, up to a ratio
+within `θ` of one (`gap_ratio_near`), and the law then reads `D⁴ c² b² S` against its constant
+with no spacing left (`scaled_identity`). Two rungs with that reading against one constant
+differ by the ratio of the squares of their settings (`two_levels_close`). The pairs of the
+window of a rung stay within the reach for a number of rungs that grows without bound with the
+rung, when the windows grow slowly. The hypothesis of the carry asks the comparison at the
+rungs beyond that reach.
 
 **Proven** (`hasDerivAt_expect_mul_exp`, `hasDerivAt_expect_exp`, `dialMean`, `dialCov`,
 `dialMean_zero`, `hasDerivAt_dialMean_zero`, `hasDerivAt_dialCov_zero`, `readsUpperHalf_mul_exp`,
@@ -18739,6 +18842,250 @@ carry: that the four-point function at four points a fixed small distance apart,
 boxes of the later rungs, keeps within a fixed fraction of its value on the box of the rung where
 that distance is `t` spacings.
 
+**Proven** (`chartLink_eq_link`, `square_eq_links`, `linV_map`, `chartLink_tree`, `chartLink_step`,
+`ladder_exists`, `chartLink_ladder`, `ladder_weighted`, `chartPotential_ladder`). *The chart link as
+the ordered product of the squares of its ladder; the chart potential as the sum of the chart fields
+of the ladder up to a term of the second order.* THE CHART LINK. In the chart with the origin `v`,
+the chart link `chartLink` of the link at the position `x` in the knob `i` is the link of the axial
+gauge of the shifted configuration (`chartLink_eq_link`). It is the unit when the coordinates of
+`x + v` below `i` vanish and its coordinate `i` is below `M − 1` (`chartLink_tree`). A square in the
+frame of its position is the product of its four chart links (`square_eq_links`).
+
+THE STEP. For two knobs `j < i` and a position `x` whose chart coordinates below `j` vanish, with
+the coordinate `j` of `x + v` below `M − 1`, at every configuration
+
+    chartLink(x + e_j, i) = square(x; j, i) · chartLink(x, i)        (`chartLink_step`).
+
+THE LADDER. For every position `x` with the coordinate `i` of `x + v` below `M − 1` there is a list
+of pairs `(y, j)` of a position and a knob, at most the height of `x + v` of them (the sum of its
+coordinates), such that at every configuration the chart link at `(x, i)` is the ordered product of
+the squares of the pairs of the list in the knobs `j`, `i` (`chartLink_ladder`; by induction on the
+height, `ladder_exists`). Every pair of the list has `j < i`, the chart coordinates of `y` below `j`
+vanish, its coordinate `j` is below that of `x`, and its coordinates above `j` are those of `x`.
+
+THE POTENTIAL TO FIRST ORDER. The linear part of a product of images is the sum of the linear parts
+of the images (`linV_map`). For the list of the ladder, at every configuration and every coordinate
+`c`,
+
+    | chartPotential(x, i)_c − Σ over the list of chartField(y; j, i)_c | ≤ n · D        (`chartPotential_ladder`),
+
+with `n` the length of the list and `D` the sum `defSum` of the deficits of its squares; `D` lies
+below plaquette defects with weights that are not negative and of total at most `n`
+(`ladder_weighted`). Here `chartPotential` and `chartField` are the coordinates of the chart link
+and of the square. The step and the ladder are identities of the group at every configuration: no
+size of the field is asked and no wave. The quadratic source of the curl equation of the chart field
+carries the chart potentials of three links; with the ladder each of them is a sum of chart fields
+up to a term of the second order.
+
+**Proven** (`sq_neg_one_pow`, `neg_one_pow_succ'`, `neg_one_pow_add_succ`, `sum_Ico_checkerboard`,
+`dirForm`, `bracketForm`, `stag`, `dirForm_one`, `dirForm_stag`, `bracketForm_one_stag`,
+`twoMode_energy`, `twoMode_energy_quarter`, `twoMode_energy_neg`, `no_bound_of_bracket_by_curl`). *A
+checkerboard curvature of zero dyadic means against the curl form of a field of two modes: a control
+on the set of the curvatures with small means over cubes.* THE CHECKERBOARD. The square of a sign is
+one (`sq_neg_one_pow`) and the sign of the next position is the opposite (`neg_one_pow_succ'`), so
+the checkerboard `(−1)^k` has the sum zero over two neighbours (`neg_one_pow_add_succ`) and over
+every interval of even length (`sum_Ico_checkerboard`): a curvature `r (−1)^k` along one coordinate
+has the mean zero over every cube of even side, and the size `r`.
+
+THE TWO FORMS. On the box `1, …, L` of one coordinate, with the value zero outside it, let `dirForm`
+of a sequence be the sum of the squares of its differences, its two end terms included, and let
+`bracketForm` of two sequences `u`, `v` against the checkerboard of the size `r` be `2 r` times the
+sum of `(−1)^k u_k v_k`. They are the curl form and the bracket term of the second difference of
+Wilson's wave along a field of two modes, `u` times the first generator in one knob and `v` times
+the second generator in another, at a curvature `r (−1)^k` times the third generator in the square
+of the two knobs. Let `stag` be the staggered field `ε (−1)^k`. For `L ≥ 1`: the plateau `u = 1` has
+the curl form 2 (`dirForm_one`), the staggered field has the curl form `2 ε² + 4 ε² (L − 1)`
+(`dirForm_stag`), and the bracket term of the two is `2 r ε L` (`bracketForm_one_stag`).
+
+THE ENERGY OF THE TWO MODES. The curl form of the plateau and of the staggered field less their
+bracket term is
+
+    2 + 2 ε² + 4 ε² (L − 1) − 2 r ε L        (`twoMode_energy`);
+
+at `ε = r / 4` it is `2 − r² / 8 − (r² / 4) L` (`twoMode_energy_quarter`), which is at most
+`−r² / 8` when `8 ≤ r² L` (`twoMode_energy_neg`).
+
+NO BOUND BY THE CURL FORM. For every `κ ≥ 0` and every `r > 0` there are `L ≥ 1` and `ε > 0` such
+that the bracket term of the two modes is above `κ` times their curl form
+(`no_bound_of_bracket_by_curl`).
+
+The checkerboard lies in the set of the curvatures whose means over the cubes of every even side
+vanish. On that set the second difference of the wave has a direction of the value `−(r² / 4) L` up
+to a constant at every length `L` of the plateau, so its size for each unit of the squared length of
+the field does not fall with the wavelength, and no constant bounds the bracket term by the curl
+form. A midpoint inequality on that set has to use more of the curvature than its means over cubes.
+The checkerboard in one square alone is not the curvature of a field of small curvature: its Bianchi
+identity asks the two other components to grow; the statement is on the set, which holds no Bianchi
+condition.
+
+**Proven** (`plaqLinks4D`, `plaquetteHolonomy4D_eq_plaqLinks4D`, `sitePar4`, `bump4`,
+`sitePar4_shiftSite4D`, `colour4`, `colour4_proper_vec`, `colour4_proper`, `linkColour4`,
+`linkColour4_injective_on_plaquette`, `linkColour4_bijective_on_plaquette`,
+`existsUnique_link_of_colour`, `MutuallyFree4`, `MutuallyFree4.mono`, `mutuallyFree4_colour_class`,
+`exists_mutuallyFree4_subset`, `mutuallyFree4_singleton`, `plaquetteHolonomy4D_update_of_forall_ne`,
+`plaquetteHolonomy4D_update_two_of_mutuallyFree4`, `starSet4`, `restSet4`, `mem_starSet4`,
+`mem_restSet4`, `starSet4_pairwiseDisjoint`, `prod_eq_rest_mul_stars4`, `plaqW4`, `starW4`,
+`restW4`, `wilsonBoltzmann4D_eq_plaqW4`, `starW4_update_of_ne`, `restW4_update_of_mem`,
+`plaqW4_eq_restW4_mul_prod_starW4`, `plaqW4_update_eq`, `continuous_update_pair4`,
+`integral_link_resample4`, `linkTotal4`, `condLink4`, `linkTotal4_update_self`,
+`condLink4_update_self`, `continuous_plaqW4`, `continuous_starW4`, `continuous_starW4_update`,
+`linkTotal4_pos`, `continuous_linkTotal4`, `continuous_condLink4`, `condLink4_indep_mul`,
+`condLink4_add`, `condLink4_sum`, `condLink4_of_indep`, `integral_mul_plaqW4_eq`,
+`integral_condLink4`, `linkTotal4_update_of_ne`, `condLink4_update_of_ne`). *Four colours of the
+links of the even torus in four dimensions, the product form of a weight of the squares on a set of
+links of which no square holds two, and the mean over one link.* THE FOUR COLOURS. A square has four
+links (`plaqLinks4D`) and its holonomy is their product in order
+(`plaquetteHolonomy4D_eq_plaqLinks4D`). On a torus of four even sides let `sitePar4` be the four
+parities of a position; a step in a knob changes the parity of that knob and no other (`bump4`,
+`sitePar4_shiftSite4D`). The colour `colour4` of a link is a pair of parities, a linear function of
+the parities `(x₀, x₁, x₂, x₃)` of its position that depends on its knob:
+
+    knob 0: (x₁ + x₃, x₂ + x₃);   knob 1: (x₀ + x₂, 1 + x₂ + x₃);   knob 2: (1 + x₁ + x₃, 1 + x₀ + x₁);   knob 3: (1 + x₀ + x₂, x₀ + x₁).
+
+For two knobs `a < b` the four links of the square of `a`, `b` at a position have four different
+colours (`colour4_proper_vec`, a finite check of the sixteen parities and the six pairs of knobs;
+`colour4_proper`). So with `linkColour4` the colour of a link of the torus: on the four links of
+every square the colour is one to one (`linkColour4_injective_on_plaquette`) and onto the four
+colours (`linkColour4_bijective_on_plaquette`), and every square holds exactly one link of each
+colour (`existsUnique_link_of_colour`).
+
+MUTUALLY FREE LINKS. A set of links is `MutuallyFree4` when no square holds two of its links. A part
+of such a set is one (`MutuallyFree4.mono`), one link is one (`mutuallyFree4_singleton`), and the
+links of one colour in any set are one (`mutuallyFree4_colour_class`). Every finite set `S` of links
+holds a mutually free set `T` with `|S| ≤ 4 |T|` (`exists_mutuallyFree4_subset`). The holonomy of a
+square does not see a link that is none of its four (`plaquetteHolonomy4D_update_of_forall_ne`), and
+it sees at most one link of a mutually free set (`plaquetteHolonomy4D_update_two_of_mutuallyFree4`).
+
+THE PRODUCT FORM. Let `starSet4` of a link be the squares that hold it and `restSet4` of a set `T`
+the squares that hold no link of `T` (`mem_starSet4`, `mem_restSet4`). For a mutually free `T` the
+stars of its links are pairwise disjoint (`starSet4_pairwiseDisjoint`), so a product over all the
+squares is the product over the rest times the products over the stars (`prod_eq_rest_mul_stars4`).
+For a weight `w` of a square let `plaqW4` be the product of the weights of all the squares, `starW4`
+the product over the star of a link and `restW4` the product over the rest. Then
+
+    plaqW4 = restW4(T) · Π over the links e of T of starW4(e)        (`plaqW4_eq_restW4_mul_prod_starW4`),
+
+the factor of a link of `T` does not see the other links of `T` (`starW4_update_of_ne`), the rest
+does not see the links of `T` (`restW4_update_of_mem`), and as a function of one link the product of
+the weights is the rest of that link times its star factor (`plaqW4_update_eq`). Wilson's weight is
+`plaqW4` at the weight `exp (β s)` of a square (`wilsonBoltzmann4D_eq_plaqW4`).
+
+THE MEAN OVER ONE LINK. The integral over all the links is unchanged when one link is drawn again
+from the Haar measure (`integral_link_resample4`, with `continuous_update_pair4`). For a continuous
+positive weight let `linkTotal4` be the integral of the star factor of a link `e` over that link,
+the other links given, and `condLink4` of a function `X` its mean over the link `e`, the other links
+given: the integral of `X` times the star factor over that link, divided by `linkTotal4`. Neither
+sees the link `e` itself (`linkTotal4_update_self`, `condLink4_update_self`). The weights and the
+means are continuous (`continuous_plaqW4`, `continuous_starW4`, `continuous_starW4_update`,
+`continuous_linkTotal4`, `continuous_condLink4`) and `linkTotal4` is positive (`linkTotal4_pos`).
+The mean is additive and takes out a factor free of the link (`condLink4_indep_mul`,
+`condLink4_add`, `condLink4_sum`, `condLink4_of_indep`). For continuous `X` and `Φ`, with `Φ` free
+of the link `e`,
+
+    ∫ X Φ plaqW4 = ∫ condLink4(X) Φ plaqW4        (`integral_condLink4`, from `integral_mul_plaqW4_eq`),
+
+both integrals against the product of the Haar measures of the links. For a link `e` of a mutually
+free set, the total and the mean over `e` do not see the other links of the set when `X` does not
+(`linkTotal4_update_of_ne`, `condLink4_update_of_ne`).
+
+The colouring asks the four sides of the torus even; the statements on holonomies and on the product
+form hold for every group and every weight, those on the mean for every compact group with a second
+countable Hausdorff topology and every continuous positive weight of a square, at every coupling.
+With the four colours, of any finite set of links at least a quarter can be integrated one at a
+time, each against its own star, with the others of the quarter held.
+
+**Proven** (`MatCont4`, `MatFree4`, `matCont4_mul`, `matCont4_trace`, `matCont4_link`,
+`matCont4_one`, `norm_trace_le_card_mul_opNorm`, `opNorm_le_one_of_mul_conjTranspose`,
+`norm_sum_conj_mul_le`, `opNorm_rho_le_one`, `sum_normSq_rho_mul`, `sum_normSq_integral_le`,
+`avgMat`, `opNorm_avgMat_le`, `tiltMat`, `opNorm_tiltMat_le`, `integral_rho_eq_zero_of_irreducible`,
+`linkMean4`, `matCont4_linkMean4`, `matFree4_linkMean4`, `condLink4_trace_sandwich`, `Slot4`,
+`wordProd4`, `meanProd4`, `SlotsOver4`, `wordProd4_update_of_not_mem`, `matCont4_wordProd4`,
+`matCont4_meanProd4`, `matFree4_meanProd4`, `integral_wordProd4_eq_integral_meanProd4`,
+`norm_integral_mul_le_of_bound`, `norm_integral_wordProd4_le`, `opNorm_meanProd4_le`,
+`linkMean4_eq_tiltMat`, `opNorm_linkMean4_le`, `opNorm_linkMean4_wilson_le`,
+`norm_integral_wordProd4_le_prod`, `integral_two_wordProd4_eq`,
+`norm_integral_two_wordProd4_le_prod`, `shiftSite4D_injective`, `card_starSet4_le_six`,
+`opNorm_linkMean4_wilson_le_six`). *The mean of a word of mutually free links under Wilson's weight
+in four dimensions, in the operator norm, and a rate of the one-link mean for every compact group.*
+THE WORD AND THE WORD OF MEANS. A matrix function of the configuration is `MatCont4` when its
+entries are continuous and `MatFree4` of a set `T` of links when it does not see the links of `T`
+(`matCont4_mul`, `matCont4_trace`, `matCont4_link`, `matCont4_one`). Let `linkMean4` be the mean
+over one link `e` of the matrix `ρ` of that link, the other links given (the mean `condLink4` of
+each entry; `matCont4_linkMean4`); for a link of a mutually free set it does not see the links of
+the set (`matFree4_linkMean4`), and the mean over the link of the trace of `A ρ(V e) B` is the trace
+of `A` times the mean of the matrix times `B` when `A`, `B` do not see the link
+(`condLink4_trace_sandwich`). A word is a list of slots (`Slot4`: a link, the matrix function of the
+link, and the matrix that follows); `wordProd4` is the product along the list and `meanProd4` the
+same product with the matrix of every link replaced by its mean over the link. The slots lie over
+`T` (`SlotsOver4`) when every link is in `T` and every matrix that follows is continuous and free of
+`T`; then the word does not see a link of `T` that is none of its own
+(`wordProd4_update_of_not_mem`), the word and the word of means are continuous
+(`matCont4_wordProd4`, `matCont4_meanProd4`), and the word of means is free of `T`
+(`matFree4_meanProd4`). For different links of a mutually free set `T` (`MutuallyFree4`) of a torus
+of four even sides, and continuous `A` and `Φ` free of `T`:
+
+    ∫ tr(A · word) Φ plaqW4 = ∫ tr(A · word of means) Φ plaqW4        (`integral_wordProd4_eq_integral_meanProd4`),
+
+for every continuous positive weight of a square, `plaqW4` the product of the weights of the
+squares. So a bound `C` of the trace of `A` times the word of means at every configuration bounds
+the integral by `C` times the integral of `|Φ|` against the weight (`norm_integral_mul_le_of_bound`,
+`norm_integral_wordProd4_le`).
+
+THE OPERATOR NORM. A trace is at most the dimension `d` times the operator norm
+(`norm_trace_le_card_mul_opNorm`); a matrix `U` with `U U* = 1` has the operator norm at most one
+(`opNorm_le_one_of_mul_conjTranspose`), so the matrix of an element of the group in a unitary
+representation has (`opNorm_rho_le_one`). If the one-link mean at the link of every slot has the
+operator norm at most `lam` of the link, and every matrix between the links at most one, the word of
+means has the operator norm at most the product of the `lam` (`opNorm_meanProd4_le`). Hence, with
+`A` of the operator norm at most one:
+
+    | ∫ tr(A · word) Φ plaqW4 | ≤ d · (Π over the links of the word of lam) · ∫ |Φ| plaqW4        (`norm_integral_wordProd4_le_prod`).
+
+No shape of the mean is asked: the bound holds for every compact group and every representation.
+
+AN AVERAGE OF UNITARY MATRICES. A unitary representation keeps the squared length of a vector
+(`sum_normSq_rho_mul`). For two vectors and `t > 0` the product of the one with the other is at most
+half of `t` times the squared length of the one plus the squared length of the other over `t`
+(`norm_sum_conj_mul_le`); so for vectors of one squared length and a continuous `h ≥ 0`, the squared
+length of the vector of their integrals against `h` is at most the square of the integral of `h`
+times that squared length (`sum_normSq_integral_le`). Let `avgMat` be the matrix of the integrals of
+the entries of `ρ` against `h`: its operator norm is at most the integral of `h`
+(`opNorm_avgMat_le`).
+
+THE RATE OF EVERY COMPACT GROUP. Let `tiltMat` be the mean of the matrices of `ρ` under a weight `σ`
+on the group. If the Haar integral of every entry of `ρ` is zero and the continuous weight `σ` is at
+least `m > 0`:
+
+    ‖tiltMat‖ ≤ 1 − m / ∫ σ        (`opNorm_tiltMat_le`),
+
+the constant `m` being taken out of the weight by the Haar integral of `ρ`, and the rest an average
+against `σ − m ≥ 0`. The Haar integral of every entry vanishes for a representation of dimension at
+least two with no invariant subspace (`integral_rho_eq_zero_of_irreducible`). The one-link mean of a
+representation is its mean under the star factor of the link (`linkMean4_eq_tiltMat`). So for a
+weight of a square between `a > 0` and `b`, the one-link mean at a link has the operator norm at
+most `1 − (a / b)^n`, `n` the number of the squares at the link (`opNorm_linkMean4_le`, with
+`starSet4` the set of those squares); under Wilson's weight `exp (β s)` with `|s| ≤ S` and `β ≥ 0`
+at most `1 − exp(−2 β S)^n` (`opNorm_linkMean4_wilson_le`). A step of the torus is one to one
+(`shiftSite4D_injective`), at most six squares hold a given link (`card_starSet4_le_six`), and so
+
+    ‖linkMean4‖ ≤ 1 − exp(−12 β S)        (`opNorm_linkMean4_wilson_le_six`)
+
+at every link, every configuration of the other links and every coupling `β ≥ 0`.
+
+TWO WORDS. For two words whose links are different links of `T`, the integral of the product of the
+two traces times `Φ` is the integral with both words replaced by their words of means
+(`integral_two_wordProd4_eq`), and with the operator norms as above
+
+    | ∫ tr(A₁ · word₁) tr(A₂ · word₂) Φ plaqW4 | ≤ d² · (Π over the links of the two words of lam) · ∫ |Φ| plaqW4        (`norm_integral_two_wordProd4_le_prod`).
+
+The rate `1 − exp(−12 β S)` is below one at every coupling and for every compact group; it is not
+the rate of a given group. For SU(2) with the trace of the fundamental representation (`S = 2`) it
+is `1 − exp(−2.4) = 0.909` at `β = 1/10` and below one by `3.8 · 10⁻¹¹` at `β = 1`, where the
+one-link mean of six aligned squares, a ratio of two Bessel functions, is near `0.87`. With the four
+colours a mutually free set holds at least a quarter of any finite set of links, so the mean of a
+product of two traces of words falls by one factor for each link of a mutually free set that stands
+in exactly one of the two words.
+
 ### 7.5 Osterwalder–Schrader reconstruction to Wightman quantum field theory
 
 From any off-diagonal Euclidean Schwinger limit obeying `OffDiagLimitLaws` (linear growth,
@@ -18941,6 +19288,10 @@ consistency (7.5).
 | `mn_const`, `mn_smul`, `mn_sub`, `mn_sum`, `mn_full`, `mark_fixed`, `triple_fixed`, `sum_mark`, `forceCentred`, `forceCentred_cont`, `forceCentred_mean`, `forceCum4`, `beta_mul_forceCum4`, `linkPlane`, `starFace`, `shift_back`, `starFace_mem`, `back_ne`, `starFace_lift_injective`, `star_eq_image`, `star_sum`, `star_box`, `star_quad`, `star_quad_window` | `LinkForceInTheFourPointFunctionWithThreePlaquetteEnergiesAtAFixedDistance4D` |
 | `fin3`, `abs_sub_le_sum`, `chi_entry`, `coord_entry`, `entry01`, `entry11`, `mul00`, `mul10`, `table`, `chi_one`, `quat`, `quat_mul`, `quat_one`, `normSq_quat`, `norm_quat`, `quat_sub_re`, `norm_sub_one_sq`, `imv`, `cr`, `cr_at0`, `cr_at1`, `cr_at2`, `imv_zero`, `imv_add`, `imv_sub`, `imv_mul`, `abs_imv_le`, `cr_half`, `abs_cr_le`, `cr_cont`, `quat_sub_im`, `abs_coord_le`, `linPart`, `quadPart`, `wordSize`, `wordSize_nonneg`, `norm_prod_le_one`, `norm_prod_sub_one_le`, `norm_prod_sub_lin_le`, `norm_prod_sub_quad_le`, `cvec`, `linV`, `defSum`, `quadV`, `cubV`, `quat_prod`, `norm_le_of_mem_map`, `defSum_nonneg`, `lin_re`, `lin_im`, `quad_im`, `abs_linV_le`, `defSum_le`, `abs_cubV_le`, `coord_prod_first`, `coord_prod_second`, `wordSize_sq_le`, `chartLink`, `chartField`, `chartPotential`, `cubeWord`, `curlQuad`, `shifted_eq`, `cubeWord_prod`, `cubeWord_lin`, `cubeWord_quad`, `curl_abs`, `curl_sq`, `chartLink_cont`, `cycleDiff_cont`, `curlQuad_cont`, `curl_diff_cont`, `wsum`, `wsum_cont`, `wsum_nonneg`, `Weighted`, `Weighted.add`, `Weighted.of_face`, `Weighted.of_area`, `Weighted.congr`, `Weighted.mono`, `chartLink_weighted`, `cube_weighted`, `fourthBound`, `fourthBound_nn`, `fourth_moment`, `mixed_fourth`, `weighted_step`, `weighted_cube`, `curlCost`, `curlCost_nn`, `curl_second_order`, `conditional_curl` | `CurlEquationOfTheWilsonChartFieldToSecondOrderWithACubicRemainder4D` |
 | `abs_mul_sub_mul_le`, `prod_four_near`, `proj_faces`, `quadKernel_eq`, `ax`, `ax_zero`, `ax_of_ne`, `ax_sub`, `ax_cast`, `normSq_ax`, `infNorm_ax`, `tt0`, `tt_ax`, `pn0`, `pnum_ax`, `pim_ax`, `plane_cases`, `pn0_off`, `pn0_diag`, `abs_pn0_le`, `pn0_diag_four`, `sum_pn0_four`, `entry_near_pim`, `fe`, `axis_entry`, `sum_cubeFace4`, `cycle_diag1`, `cycle_diag2`, `cycle_diag3`, `main_cycle1`, `main_cycle2`, `main_cycle3`, `sum_sub_const4`, `sum4_lower`, `cycle1_lower`, `cycle2_lower`, `cycle3_lower`, `cyc1`, `cyc2`, `cyc3`, `sum_fe1`, `sum_fe2`, `sum_fe3`, `quadKernel_axis`, `axisFloor`, `axisFloor_pos`, `axis_kernel_floor`, `torusQuad`, `torusQuadAt`, `torusQuad_of_cells`, `cellCentre`, `cellBound`, `cellBound_nonneg`, `abs_le_cellBound`, `cellQuadruple`, `cellQuadruple_props`, `fourPointFloor_of_level_and_carry`, `axisCells`, `axisCells_zero`, `axisCells_one`, `axisCells_two`, `axisCells_three`, `axisCells_ne`, `axisCells_infNorm_le`, `axis_window`, `idxSite_eq_atSite`, `su2_axis_fourPoint`, `FourPointAxisCarry`, `cellGap4`, `FourPointCarry`, `fourPointAxisCarry_of_carry`, `su2_fourPointFloor_of_axisCarry`, `su2_fourPointFloor_of_carry`, `su2_hUrs_of_carry`, `CoverTwoAndFourPointCarryLayer2AHyp`, `su2_coverSpanningCutSetLayer2AHyp_of_two_carries`, `su2_coverSpanningCutSetLayer2AHyp_of_two_carries_twoLoop` | `FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D` |
+| `chartLink_eq_link`, `square_eq_links`, `linV_map`, `chartLink_tree`, `chartLink_step`, `ladder_exists`, `chartLink_ladder`, `ladder_weighted`, `chartPotential_ladder` | `ChartLinkOfTheAxialChartAsTheOrderedProductOfTheSquaresOfItsLadder4D` |
+| `sq_neg_one_pow`, `neg_one_pow_succ'`, `neg_one_pow_add_succ`, `sum_Ico_checkerboard`, `dirForm`, `bracketForm`, `stag`, `dirForm_one`, `dirForm_stag`, `bracketForm_one_stag`, `twoMode_energy`, `twoMode_energy_quarter`, `twoMode_energy_neg`, `no_bound_of_bracket_by_curl` | `CheckerboardCurvatureOfZeroDyadicMeansAgainstTheCurlFormOfATwoModeField4D` |
+| `plaqLinks4D`, `plaquetteHolonomy4D_eq_plaqLinks4D`, `sitePar4`, `bump4`, `sitePar4_shiftSite4D`, `colour4`, `colour4_proper_vec`, `colour4_proper`, `linkColour4`, `linkColour4_injective_on_plaquette`, `linkColour4_bijective_on_plaquette`, `existsUnique_link_of_colour`, `MutuallyFree4`, `MutuallyFree4.mono`, `mutuallyFree4_colour_class`, `exists_mutuallyFree4_subset`, `mutuallyFree4_singleton`, `plaquetteHolonomy4D_update_of_forall_ne`, `plaquetteHolonomy4D_update_two_of_mutuallyFree4`, `starSet4`, `restSet4`, `mem_starSet4`, `mem_restSet4`, `starSet4_pairwiseDisjoint`, `prod_eq_rest_mul_stars4`, `plaqW4`, `starW4`, `restW4`, `wilsonBoltzmann4D_eq_plaqW4`, `starW4_update_of_ne`, `restW4_update_of_mem`, `plaqW4_eq_restW4_mul_prod_starW4`, `plaqW4_update_eq`, `continuous_update_pair4`, `integral_link_resample4`, `linkTotal4`, `condLink4`, `linkTotal4_update_self`, `condLink4_update_self`, `continuous_plaqW4`, `continuous_starW4`, `continuous_starW4_update`, `linkTotal4_pos`, `continuous_linkTotal4`, `continuous_condLink4`, `condLink4_indep_mul`, `condLink4_add`, `condLink4_sum`, `condLink4_of_indep`, `integral_mul_plaqW4_eq`, `integral_condLink4`, `linkTotal4_update_of_ne`, `condLink4_update_of_ne` | `FourColouringOfTheLinksOfTheEvenTorusAndTheMeanOverOneLinkUnderASquareWeight4D` |
+| `MatCont4`, `MatFree4`, `matCont4_mul`, `matCont4_trace`, `matCont4_link`, `matCont4_one`, `norm_trace_le_card_mul_opNorm`, `opNorm_le_one_of_mul_conjTranspose`, `norm_sum_conj_mul_le`, `opNorm_rho_le_one`, `sum_normSq_rho_mul`, `sum_normSq_integral_le`, `avgMat`, `opNorm_avgMat_le`, `tiltMat`, `opNorm_tiltMat_le`, `integral_rho_eq_zero_of_irreducible`, `linkMean4`, `matCont4_linkMean4`, `matFree4_linkMean4`, `condLink4_trace_sandwich`, `Slot4`, `wordProd4`, `meanProd4`, `SlotsOver4`, `wordProd4_update_of_not_mem`, `matCont4_wordProd4`, `matCont4_meanProd4`, `matFree4_meanProd4`, `integral_wordProd4_eq_integral_meanProd4`, `norm_integral_mul_le_of_bound`, `norm_integral_wordProd4_le`, `opNorm_meanProd4_le`, `linkMean4_eq_tiltMat`, `opNorm_linkMean4_le`, `opNorm_linkMean4_wilson_le`, `norm_integral_wordProd4_le_prod`, `integral_two_wordProd4_eq`, `norm_integral_two_wordProd4_le_prod`, `shiftSite4D_injective`, `card_starSet4_le_six`, `opNorm_linkMean4_wilson_le_six` | `MeanOfAWordOfMutuallyFreeLinksOfTheTorusAndARateForEveryCompactGroup4D` |
 | `WilsonPlanarSquareBox`, `WilsonTwoLoopTwoPointMatch`, `named_statements_of_wilson_statements_along_cold_twoLoop` | `FourthAndSixthStatementsFromWilsonsOwnCorrelators4D` |
 | `box`, `slope`, `slope_pos`, `rate`, `cutoff`, `retained`, `cost`, `cost_summable`, `diagonal_escape`, `Z`, `scaled_cost`, `weighted_summable`, `scaled_cost_zero`, `fullTwo`, `sparseTwo`, `fullFour`, `sparseFour`, `diagonal_excision`, `schedule_floor`, `testFloor`, `cube_floor_iff`, `pairTest`, `sparsePair`, `pair_match_iff`, `wilson_match_iff`, `sourceRate`, `sourceError`, `sparseMoment`, `fullMoment`, `sourceError_nonneg`, `sourceError_summable`, `moment_excision`, `midpointTest`, `midpoint_iff`, `seats`, `witness_powerset`, `escape_powerset`, `ballCap`, `weighted_escape`, `annulusIntegrand`, `annulus_integrand_bound`, `annulusWeight`, `annulus_excision` | `SparseWilsonCubeCorrelators4D` |
 | `hmatch_uvWindow_cAFCube_of_spanningCutSet_logSubgrid`, `uvWindow_goodEvent_and_coverSpanningCutSet_of_named_statements`, `ymExpect4D_totalPlaqDeficit_tail_and_cell_pinch`, `fastCoolSchedule`, `fastCoolSchedule_tendsto_S5_holds_and_refutes_S4_and_S6` | `UVScoreboardSeamFastCoolAndTwoLoopRung4D` |
@@ -18962,6 +19313,9 @@ consistency (7.5).
 | `scaleBox_cube`, `clause_box_eq`, `two_le_half_side`, `siteCorr_box_congr`, `siteCorr_two_eq_cov`, `iterCoarse_eq_siteCorr_torus`, `torusPair`, `cellGap`, `idxSite_one_eq`, `abs_floor_sub_floor_sub_lt`, `sq_coord_le_euclidNormSq4`, `abs_coord_le_of_euclidNormSq4_le`, `cellGap_window`, `normSq_cellGap_near`, `ratio_normSq_near`, `abs_pow_four_sub_one_le`, `scaled_law_bound`, `level_estimate`, `clause_weight_le`, `weight_mul_model_le`, `log_le_half`, `log_ratio_at_distance`, `log_ge_of_ratio`, `eta_two_le`, `level_total`, `carry_combine`, `exists_level`, `eventually_coupling_spacing`, `tendsto_const_mul_sqrt`, `tendsto_window_mul_spacing`, `eventually_side_of_window`, `su2_level_estimate`, `TwoPointCarry`, `su2_two_point_clause_of_carry`, `CoverTwoPointCarryLayer2AHyp`, `su2_coverSpanningCutSetLayer2AHyp_of_carry`, `one_loop_relation_twoLoop`, `su2_coverSpanningCutSetLayer2AHyp_of_carry_twoLoop` | `TwoPointClauseOfSU2FromTheCarryOfItsTwoPointFunctionBeyondTheScaleOfTheLattice4D` |
 | `clause_form_bound_gen`, `clause_expression_gen`, `level_estimate_gen`, `level_total_gen`, `window_geometry`, `eventually_coupling_spacing_pow`, `shortDistance_of_law_and_carry`, `cAFCube_pos_of_pos`, `cAFCube_mul_scale_mul_slope`, `TwoPointLawAndCarry`, `two_point_clause_of_law_and_carry`, `CoverTwoPointLawAndCarryLayer2AHyp`, `coverSpanningCutSetLayer2AHyp_of_law_and_carry`, `coverSpanningCutSetLayer2AHyp_of_law_and_carry_twoLoop`, `scale_cancel`, `su2_twoPointLawAndCarry_of_carry`, `su2_twoPointLawAndCarry_at_group_constant` | `ShortDistanceLawOfATwoPointFunctionFromItsLatticeScaleLawAndItsCarry4D` |
 | `CoverAnnulusOrdersLawAndCarryLayer2AHyp`, `coverAnnulusOrdersLayer2AHyp_of_law_and_carry`, `coverAnnulusOrdersLayer2AHyp_of_law_and_carry_twoLoop`, `complete_of_cold_schedule_law_and_carry`, `complete_of_cold_schedule_annulus_orders_law_and_carry` | `EndTheoremsOfEveryGroupWithTheLawOfThePairAndTheCarryForTheTwoPointClause4D` |
+| `simpleLieDim_su2`, `su2_carrier_wilsonPlaq`, `su2_carrier_cR`, `su2_h2A_of_two_carries`, `su2_complete_of_cold_schedule_and_two_carries`, `su2_least_positive_energy_is_the_greatest_gap_of_two_carries` | `EndTheoremOfSU2WithTheCarriesOfItsTwoPointAndFourPointFunctions4D` |
+| `gronwall_steps`, `carry_of_steps`, `tendsto_exp_sub_one`, `TwoPointRungSteps`, `twoPointCarry_of_rungSteps`, `sum_half_pow_Ico_le`, `sum_inv_three_halves_Ico_le`, `tendsto_violation_bound`, `twoPointRungSteps_of_scaling_violation`, `twoPointCarry_of_scaling_violation_steps_twoLoop`, `axisVec`, `infNormZ4_axisVec`, `normSq_axisVec`, `axisPair`, `cellGap_axisPair`, `no_carry_of_law_at_every_distance` | `CarryOfTheTwoPointFunctionFromOneRungStepsWithViolationsOfScaling4D` |
+| `floor_two_mul_bounds`, `cellIdx_half_bounds`, `cellGap_half_bounds`, `infNormZ4_cellGap_half_ge`, `infNormZ4_cellGap_mono`, `gap_ratio_near`, `scaled_identity`, `two_levels_close`, `carry_over_rungs_of_law`, `tendsto_log_inv_spacing`, `spacing_add`, `log_inv_spacing_add`, `eventually_coupling_pos`, `tendsto_coupling_ratio`, `PairInReach`, `su2_law_within_reach`, `su2_carry_over_rungs_within_reach`, `su2_carry_over_rungs_within_reach_of_one_loop` | `CarryOfTheTwoPointFunctionOfSU2OverAnyFixedNumberOfRungsWithinTheReachOfItsLaw4D` |
 
 ---
 

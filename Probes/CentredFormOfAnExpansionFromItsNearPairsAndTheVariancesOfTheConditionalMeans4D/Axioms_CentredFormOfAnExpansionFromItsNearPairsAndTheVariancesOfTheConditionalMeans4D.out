@@ -1,0 +1,25 @@
+'Aperanton.CentredFormFromNearPairsAndConditionalMeans4D.sum_weight_mul_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredFormFromNearPairsAndConditionalMeans4D.sum_sq_le_near_add_sqrt_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredFormFromNearPairsAndConditionalMeans4D.le_sq_of_le_add_sqrt_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredFormFromNearPairsAndConditionalMeans4D.sum_sq_le_sq_of_near_le_of_means_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredFormFromNearPairsAndConditionalMeans4D.wcov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredFormFromNearPairsAndConditionalMeans4D.cenForm_rankOne_sum_eq_wcov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredFormFromNearPairsAndConditionalMeans4D.cenForm_rankOne_sum_le_near_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredFormFromNearPairsAndConditionalMeans4D.cenForm_rankOne_sum_le_sq_of_near_le_of_means_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

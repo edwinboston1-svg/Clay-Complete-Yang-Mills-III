@@ -1,0 +1,75 @@
+'Aperanton.SeparatedProductsOfSmearedFieldsFromTheExcessVarianceOfTheirTiles4D.regionCondExpect_sub_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedProductsOfSmearedFieldsFromTheExcessVarianceOfTheirTiles4D.ymExpect4D_prod_sub_const_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedProductsOfSmearedFieldsFromTheExcessVarianceOfTheirTiles4D.abs_ymExpect4D_le_indicator_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedProductsOfSmearedFieldsFromTheExcessVarianceOfTheirTiles4D.abs_ymExpect4D_le_of_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedProductsOfSmearedFieldsFromTheExcessVarianceOfTheirTiles4D.continuous_tileShift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedProductsOfSmearedFieldsFromTheExcessVarianceOfTheirTiles4D.abs_ymExpect4D_prod_translate_sub_mean_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedProductsOfSmearedFieldsFromTheExcessVarianceOfTheirTiles4D.abs_ymExpect4D_prod_family_sub_mean_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedProductsOfSmearedFieldsFromTheExcessVarianceOfTheirTiles4D.val_lt_of_near' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.SeparatedProductsOfSmearedFieldsFromTheExcessVarianceOfTheirTiles4D.cellFieldSum_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedProductsOfSmearedFieldsFromTheExcessVarianceOfTheirTiles4D.cellFieldSum_tileShift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedProductsOfSmearedFieldsFromTheExcessVarianceOfTheirTiles4D.continuous_cellFieldSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedProductsOfSmearedFieldsFromTheExcessVarianceOfTheirTiles4D.abs_cellFieldSum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedProductsOfSmearedFieldsFromTheExcessVarianceOfTheirTiles4D.cornerDiff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedProductsOfSmearedFieldsFromTheExcessVarianceOfTheirTiles4D.sum_shift_corner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedProductsOfSmearedFieldsFromTheExcessVarianceOfTheirTiles4D.sum_cornerDiff_mul_prod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedProductsOfSmearedFieldsFromTheExcessVarianceOfTheirTiles4D.boxTest' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedProductsOfSmearedFieldsFromTheExcessVarianceOfTheirTiles4D.boxTest_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedProductsOfSmearedFieldsFromTheExcessVarianceOfTheirTiles4D.coordFn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedProductsOfSmearedFieldsFromTheExcessVarianceOfTheirTiles4D.mixedVariation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedProductsOfSmearedFieldsFromTheExcessVarianceOfTheirTiles4D.eq_sum_cornerDiff_mul_boxTest' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedProductsOfSmearedFieldsFromTheExcessVarianceOfTheirTiles4D.ymExpect4D_sum_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedProductsOfSmearedFieldsFromTheExcessVarianceOfTheirTiles4D.prod_cellFieldSum_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedProductsOfSmearedFieldsFromTheExcessVarianceOfTheirTiles4D.abs_sum_mul_ymExpect4D_prod_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedProductsOfSmearedFieldsFromTheExcessVarianceOfTheirTiles4D.sum_abs_boxTest_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SeparatedProductsOfSmearedFieldsFromTheExcessVarianceOfTheirTiles4D.threeChannels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0
