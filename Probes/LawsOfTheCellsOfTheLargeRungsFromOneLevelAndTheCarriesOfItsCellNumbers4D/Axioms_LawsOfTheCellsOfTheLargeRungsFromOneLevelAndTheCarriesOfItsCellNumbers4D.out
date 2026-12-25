@@ -1,0 +1,43 @@
+'Aperanton.LawsOfTheCellsOfTheLargeRungsFromOneLevelAndTheCarriesOfItsCellNumbers4D.carried_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawsOfTheCellsOfTheLargeRungsFromOneLevelAndTheCarriesOfItsCellNumbers4D.carried_abs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawsOfTheCellsOfTheLargeRungsFromOneLevelAndTheCarriesOfItsCellNumbers4D.carried_two_sided' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawsOfTheCellsOfTheLargeRungsFromOneLevelAndTheCarriesOfItsCellNumbers4D.carried_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawsOfTheCellsOfTheLargeRungsFromOneLevelAndTheCarriesOfItsCellNumbers4D.Over' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawsOfTheCellsOfTheLargeRungsFromOneLevelAndTheCarriesOfItsCellNumbers4D.over_of_rungCell_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawsOfTheCellsOfTheLargeRungsFromOneLevelAndTheCarriesOfItsCellNumbers4D.levelPair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawsOfTheCellsOfTheLargeRungsFromOneLevelAndTheCarriesOfItsCellNumbers4D.levelStressPair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawsOfTheCellsOfTheLargeRungsFromOneLevelAndTheCarriesOfItsCellNumbers4D.levelTriple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawsOfTheCellsOfTheLargeRungsFromOneLevelAndTheCarriesOfItsCellNumbers4D.CubePairCarried' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawsOfTheCellsOfTheLargeRungsFromOneLevelAndTheCarriesOfItsCellNumbers4D.StressPairCarried' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawsOfTheCellsOfTheLargeRungsFromOneLevelAndTheCarriesOfItsCellNumbers4D.TripleCarried' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawsOfTheCellsOfTheLargeRungsFromOneLevelAndTheCarriesOfItsCellNumbers4D.rungCellLaws_of_level_and_carries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawsOfTheCellsOfTheLargeRungsFromOneLevelAndTheCarriesOfItsCellNumbers4D.stressExcessAtLargeRungs_of_level_and_carries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

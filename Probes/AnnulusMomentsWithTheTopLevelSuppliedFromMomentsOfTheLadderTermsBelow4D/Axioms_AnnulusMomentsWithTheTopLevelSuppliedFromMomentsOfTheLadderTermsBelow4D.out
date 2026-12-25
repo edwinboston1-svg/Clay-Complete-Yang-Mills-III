@@ -1,0 +1,7 @@
+'Aperanton.AnnulusMomentsWithTheTopLevelSuppliedFromMomentsOfTheLadderTermsBelow4D.ladder_moment_of_moments_of_the_level_terms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnulusMomentsWithTheTopLevelSuppliedFromMomentsOfTheLadderTermsBelow4D.annulus_moment_with_top_level_from_moments_below' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

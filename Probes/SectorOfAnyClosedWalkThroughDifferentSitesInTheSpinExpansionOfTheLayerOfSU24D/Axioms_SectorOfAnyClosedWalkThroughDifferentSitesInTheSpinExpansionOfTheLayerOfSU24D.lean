@@ -1,0 +1,18 @@
+import Aperanton.SectorOfAnyClosedWalkThroughDifferentSitesInTheSpinExpansionOfTheLayerOfSU24D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.SectorOfAClosedWalkOfAnyLength4D.stepFac
+#print axioms Aperanton.SectorOfAClosedWalkOfAnyLength4D.walkProd
+#print axioms Aperanton.SectorOfAClosedWalkOfAnyLength4D.walkProd_nil
+#print axioms Aperanton.SectorOfAClosedWalkOfAnyLength4D.walkProd_cons
+#print axioms Aperanton.SectorOfAClosedWalkOfAnyLength4D.continuous_walkProd
+#print axioms Aperanton.SectorOfAClosedWalkOfAnyLength4D.start_ne_of_chained
+#print axioms Aperanton.SectorOfAClosedWalkOfAnyLength4D.walkProd_update
+#print axioms Aperanton.SectorOfAClosedWalkOfAnyLength4D.prod_reverse_inv_eq
+#print axioms Aperanton.SectorOfAClosedWalkOfAnyLength4D.chi_linkArg_step
+#print axioms Aperanton.SectorOfAClosedWalkOfAnyLength4D.prod_spinChar_of_walk
+#print axioms Aperanton.SectorOfAClosedWalkOfAnyLength4D.integral_chain_walk
+#print axioms Aperanton.SectorOfAClosedWalkOfAnyLength4D.integral_closed_walk
+#print axioms Aperanton.SectorOfAClosedWalkOfAnyLength4D.sector_closed_walk
+#print axioms Aperanton.SectorOfAClosedWalkOfAnyLength4D.sum_feat_closed_walk

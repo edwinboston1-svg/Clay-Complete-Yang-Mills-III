@@ -1,0 +1,103 @@
+'Aperanton.RotationInvarianceOfAManyPointFunctionFromSeparateAnalyticityInEachDirection4D.strip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionFromSeparateAnalyticityInEachDirection4D.isOpen_strip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionFromSeparateAnalyticityInEachDirection4D.ofReal_mem_strip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionFromSeparateAnalyticityInEachDirection4D.summable_exp_neg_mul_abs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionFromSeparateAnalyticityInEachDirection4D.norm_cexp_neg_I_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionFromSeparateAnalyticityInEachDirection4D.norm_cexp_neg_I_mul_ofReal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionFromSeparateAnalyticityInEachDirection4D.continuous_cexp_neg_I_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionFromSeparateAnalyticityInEachDirection4D.norm_cexp_I_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionFromSeparateAnalyticityInEachDirection4D.one_div_two_pi_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionFromSeparateAnalyticityInEachDirection4D.circleCoeff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionFromSeparateAnalyticityInEachDirection4D.circleCoeff₂' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionFromSeparateAnalyticityInEachDirection4D.norm_circleCoeff_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionFromSeparateAnalyticityInEachDirection4D.twist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionFromSeparateAnalyticityInEachDirection4D.twist_add_two_pi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionFromSeparateAnalyticityInEachDirection4D.differentiableOn_twist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionFromSeparateAnalyticityInEachDirection4D.norm_circleCoeff_le_of_strip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionFromSeparateAnalyticityInEachDirection4D.norm_circleCoeff_le_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionFromSeparateAnalyticityInEachDirection4D.intervalIntegral_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionFromSeparateAnalyticityInEachDirection4D.circleCoeff_iterate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionFromSeparateAnalyticityInEachDirection4D.circleCoeff_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionFromSeparateAnalyticityInEachDirection4D.fourier_coe_two_pi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionFromSeparateAnalyticityInEachDirection4D.hasSum_circleCoeff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionFromSeparateAnalyticityInEachDirection4D.exists_differentiableOn_strip_of_separately' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionFromSeparateAnalyticityInEachDirection4D.analyticOnNhd_of_strip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionFromSeparateAnalyticityInEachDirection4D.norm_sin_le_exp_abs_im' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionFromSeparateAnalyticityInEachDirection4D.norm_sin_le_of_mem_strip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionFromSeparateAnalyticityInEachDirection4D.sineMap_mem_strip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionFromSeparateAnalyticityInEachDirection4D.abs_re_sineMap_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionFromSeparateAnalyticityInEachDirection4D.abs_sineMap_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionFromSeparateAnalyticityInEachDirection4D.analyticAlongSines_diag_of_strip_extensions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionFromSeparateAnalyticityInEachDirection4D.strip_extension_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionFromSeparateAnalyticityInEachDirection4D.continuous_scaleCoord_exp_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionFromSeparateAnalyticityInEachDirection4D.rot_eq_of_strip_extensions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionFromSeparateAnalyticityInEachDirection4D.rot_eq_of_strip_extensions_at_all' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

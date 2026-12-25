@@ -1,0 +1,32 @@
+'Aperanton.SpinExpansionOfTheCutLayerOfSU2.ent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SpinExpansionOfTheCutLayerOfSU2.continuous_ent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SpinExpansionOfTheCutLayerOfSU2.continuous_gauge3D_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinExpansionOfTheCutLayerOfSU2.continuous_gauge3D_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinExpansionOfTheCutLayerOfSU2.feat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SpinExpansionOfTheCutLayerOfSU2.continuous_feat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SpinExpansionOfTheCutLayerOfSU2.ofReal_prod_spinChar_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinExpansionOfTheCutLayerOfSU2.spinChar_linkArg_translate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinExpansionOfTheCutLayerOfSU2.ofReal_integral_prod_spinChar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinExpansionOfTheCutLayerOfSU2.integral_prod_spinChar_eq_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SpinExpansionOfTheCutLayerOfSU2.Idx' does not depend on any axioms
+'Aperanton.SpinExpansionOfTheCutLayerOfSU2.cf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SpinExpansionOfTheCutLayerOfSU2.ft' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SpinExpansionOfTheCutLayerOfSU2.cf_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SpinExpansionOfTheCutLayerOfSU2.ft_mk_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SpinExpansionOfTheCutLayerOfSU2.ft_mk_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SpinExpansionOfTheCutLayerOfSU2.continuous_ft' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SpinExpansionOfTheCutLayerOfSU2.cutL_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SpinExpansionOfTheCutLayerOfSU2.cutL_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0

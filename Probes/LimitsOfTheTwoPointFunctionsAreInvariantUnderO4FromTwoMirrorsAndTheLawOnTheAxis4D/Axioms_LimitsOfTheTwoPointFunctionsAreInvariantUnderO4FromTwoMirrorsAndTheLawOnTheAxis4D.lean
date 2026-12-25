@@ -1,0 +1,31 @@
+import Aperanton.LimitsOfTheTwoPointFunctionsAreInvariantUnderO4FromTwoMirrorsAndTheLawOnTheAxis4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.TwoPointLimitsRound4D.exists_greatest_index
+#print axioms Aperanton.TwoPointLimitsRound4D.continuousAt_of_filterLimit
+#print axioms Aperanton.TwoPointLimitsRound4D.atTwo
+#print axioms Aperanton.TwoPointLimitsRound4D.atTwo_two
+#print axioms Aperanton.TwoPointLimitsRound4D.append_one_one
+#print axioms Aperanton.TwoPointLimitsRound4D.atTwo_append
+#print axioms Aperanton.TwoPointLimitsRound4D.sepFun
+#print axioms Aperanton.TwoPointLimitsRound4D.injective_pair
+#print axioms Aperanton.TwoPointLimitsRound4D.continuous_pair_zero
+#print axioms Aperanton.TwoPointLimitsRound4D.limit_eq_sepFun
+#print axioms Aperanton.TwoPointLimitsRound4D.sepFun_perm
+#print axioms Aperanton.TwoPointLimitsRound4D.sepFun_flip
+#print axioms Aperanton.TwoPointLimitsRound4D.sepFun_timePos
+#print axioms Aperanton.TwoPointLimitsRound4D.sepFun_diagPos
+#print axioms Aperanton.TwoPointLimitsRound4D.sepFun_continuousAt
+#print axioms Aperanton.TwoPointLimitsRound4D.abs_limit_le_of_offDiag_bound
+#print axioms Aperanton.TwoPointLimitsRound4D.abs_sepFun_le
+#print axioms Aperanton.TwoPointLimitsRound4D.near_axis
+#print axioms Aperanton.TwoPointLimitsRound4D.le_of_axis_law
+#print axioms Aperanton.TwoPointLimitsRound4D.sepFun_axis_le
+#print axioms Aperanton.TwoPointLimitsRound4D.twoMirrorPositive_sepFun
+#print axioms Aperanton.TwoPointLimitsRound4D.filterLimit_two_o4_invariant
+#print axioms Aperanton.TwoPointLimitsRound4D.invariantLimits_two
+#print axioms Aperanton.TwoPointLimitsRound4D.zpow_neg_eleven
+#print axioms Aperanton.TwoPointLimitsRound4D.inv_pow_eleven_le
+#print axioms Aperanton.TwoPointLimitsRound4D.lib_bound_two_le
+#print axioms Aperanton.TwoPointLimitsRound4D.two_point_clause_of_annulus_orders_and_coarse_law

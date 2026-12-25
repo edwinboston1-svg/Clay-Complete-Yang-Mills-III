@@ -1,0 +1,94 @@
+'Aperanton.PairOfTwoStressCubesOfSU2AtTheScaleOfTheLatticeWithItsKernel4D.signed_centre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairOfTwoStressCubesOfSU2AtTheScaleOfTheLatticeWithItsKernel4D.signed_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairOfTwoStressCubesOfSU2AtTheScaleOfTheLatticeWithItsKernel4D.signed_double_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairOfTwoStressCubesOfSU2AtTheScaleOfTheLatticeWithItsKernel4D.stress_angle_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairOfTwoStressCubesOfSU2AtTheScaleOfTheLatticeWithItsKernel4D.stress_angle_cone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairOfTwoStressCubesOfSU2AtTheScaleOfTheLatticeWithItsKernel4D.weightedCube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairOfTwoStressCubesOfSU2AtTheScaleOfTheLatticeWithItsKernel4D.continuous_weightedCube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairOfTwoStressCubesOfSU2AtTheScaleOfTheLatticeWithItsKernel4D.stress_eq_weightedCube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairOfTwoStressCubesOfSU2AtTheScaleOfTheLatticeWithItsKernel4D.weightedCube_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairOfTwoStressCubesOfSU2AtTheScaleOfTheLatticeWithItsKernel4D.weightedCube_source' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairOfTwoStressCubesOfSU2AtTheScaleOfTheLatticeWithItsKernel4D.wCov_centred' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairOfTwoStressCubesOfSU2AtTheScaleOfTheLatticeWithItsKernel4D.plane_pair_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairOfTwoStressCubesOfSU2AtTheScaleOfTheLatticeWithItsKernel4D.planePairKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairOfTwoStressCubesOfSU2AtTheScaleOfTheLatticeWithItsKernel4D.plane_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairOfTwoStressCubesOfSU2AtTheScaleOfTheLatticeWithItsKernel4D.all_plane_pairs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairOfTwoStressCubesOfSU2AtTheScaleOfTheLatticeWithItsKernel4D.abs_planePairKernel_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairOfTwoStressCubesOfSU2AtTheScaleOfTheLatticeWithItsKernel4D.planePairKernel_third' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairOfTwoStressCubesOfSU2AtTheScaleOfTheLatticeWithItsKernel4D.angSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairOfTwoStressCubesOfSU2AtTheScaleOfTheLatticeWithItsKernel4D.sum_weight_pim_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairOfTwoStressCubesOfSU2AtTheScaleOfTheLatticeWithItsKernel4D.tendsto_planePairKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairOfTwoStressCubesOfSU2AtTheScaleOfTheLatticeWithItsKernel4D.sum_sg0_pnum_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairOfTwoStressCubesOfSU2AtTheScaleOfTheLatticeWithItsKernel4D.sum_one_sg0_pnum_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairOfTwoStressCubesOfSU2AtTheScaleOfTheLatticeWithItsKernel4D.stressLimit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairOfTwoStressCubesOfSU2AtTheScaleOfTheLatticeWithItsKernel4D.tendsto_stressPairKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairOfTwoStressCubesOfSU2AtTheScaleOfTheLatticeWithItsKernel4D.stressLimit_ax' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairOfTwoStressCubesOfSU2AtTheScaleOfTheLatticeWithItsKernel4D.stressLimit_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairOfTwoStressCubesOfSU2AtTheScaleOfTheLatticeWithItsKernel4D.stressLimit_cone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairOfTwoStressCubesOfSU2AtTheScaleOfTheLatticeWithItsKernel4D.normSq_pos_of_infNorm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairOfTwoStressCubesOfSU2AtTheScaleOfTheLatticeWithItsKernel4D.su2_stress_pair_law' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairOfTwoStressCubesOfSU2AtTheScaleOfTheLatticeWithItsKernel4D.su2_stress_pair_abs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairOfTwoStressCubesOfSU2AtTheScaleOfTheLatticeWithItsKernel4D.su2_stress_pair_cone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

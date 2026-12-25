@@ -1,0 +1,49 @@
+'Aperanton.Layer3BSmallFieldFloorsWardAndEvenJetOPEDischarge4D.lfwoExcitedQuadMat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Layer3BSmallFieldFloorsWardAndEvenJetOPEDischarge4D.lfwoMagneticFoilMat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Layer3BSmallFieldFloorsWardAndEvenJetOPEDischarge4D.lfwoExcitedWickNum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Layer3BSmallFieldFloorsWardAndEvenJetOPEDischarge4D.contMaxwellExcitedWickTrace_temporal_and_foil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Layer3BSmallFieldFloorsWardAndEvenJetOPEDischarge4D.globalPlaqSmallFieldEvent_two_mul_dim_add_one_eq_univ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Layer3BSmallFieldFloorsWardAndEvenJetOPEDischarge4D.canonicalTower_threeFloors_of_fullMeasure_twoPoint_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Layer3BSmallFieldFloorsWardAndEvenJetOPEDischarge4D.tunedTower_pseudoscalar_and_betaSq_stress_floors_on_ymExpect4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Layer3BSmallFieldFloorsWardAndEvenJetOPEDischarge4D.tunedTower_isotropic_latRenormSymDivStress_decomp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Layer3BSmallFieldFloorsWardAndEvenJetOPEDischarge4D.canonicalTower_allFourWard_of_cloverStencil_moment_decay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Layer3BSmallFieldFloorsWardAndEvenJetOPEDischarge4D.freeBaseTower_clause40_ward_of_cloverStencil_moment_decay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Layer3BSmallFieldFloorsWardAndEvenJetOPEDischarge4D.canonicalTower_gball_ope_of_evenJet024_and_torusL1Grad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Layer3BSmallFieldFloorsWardAndEvenJetOPEDischarge4D.lfwoFullSiteCorrOPEDefect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Layer3BSmallFieldFloorsWardAndEvenJetOPEDischarge4D.fullMeasure_siteCorr_ope_of_evenJet024_and_torusL1Lip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Layer3BSmallFieldFloorsWardAndEvenJetOPEDischarge4D.freeBaseTower_clauses44_to_46_of_evenJet024_fullMeasure_ope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Layer3BSmallFieldFloorsWardAndEvenJetOPEDischarge4D.lfwoSU2FaithfulCarrier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.Layer3BSmallFieldFloorsWardAndEvenJetOPEDischarge4D.su2_maxwellWick_smallFieldUniv_and_evenJet_checks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

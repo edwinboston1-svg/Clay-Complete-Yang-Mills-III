@@ -1,0 +1,18 @@
+'Aperanton.EndTheoremOfSU2FromOneColdBoxAndEndpointBounds4D.one_le_uvTwoLoopEntranceThreshold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndTheoremOfSU2FromOneColdBoxAndEndpointBounds4D.su2_complete_of_coldSequence_split_steps_and_two_stress_limits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndTheoremOfSU2FromOneColdBoxAndEndpointBounds4D.su2_complete_of_oneSided_matching_split_steps_and_two_stress_limits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndTheoremOfSU2FromOneColdBoxAndEndpointBounds4D.su2_exists_coldSchedule_of_anchor_and_endpoint_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndTheoremOfSU2FromOneColdBoxAndEndpointBounds4D.su2_complete_of_anchor_endpoint_bounds_split_steps_and_two_stress_limits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndTheoremOfSU2FromOneColdBoxAndEndpointBounds4D.su2_complete_of_one_cold_box_endpoint_bounds_split_steps_and_two_stress_limits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

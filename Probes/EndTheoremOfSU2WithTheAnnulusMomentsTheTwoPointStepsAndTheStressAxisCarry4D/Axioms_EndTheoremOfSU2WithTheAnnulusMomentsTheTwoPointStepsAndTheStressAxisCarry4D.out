@@ -1,0 +1,13 @@
+'Aperanton.EndTheoremOfSU2WithTheAnnulusMomentsTheTwoPointStepsAndTheStressAxisCarry4D.CoverAnnulusOrdersStepsAndStressAxisCarryLayer2AHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndTheoremOfSU2WithTheAnnulusMomentsTheTwoPointStepsAndTheStressAxisCarry4D.su2_stressExcessBundle_of_axisCarryBundle_twoLoop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndTheoremOfSU2WithTheAnnulusMomentsTheTwoPointStepsAndTheStressAxisCarry4D.su2_coverAnnulusOrdersLayer2AHyp_of_steps_and_stress_axis_carry_twoLoop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndTheoremOfSU2WithTheAnnulusMomentsTheTwoPointStepsAndTheStressAxisCarry4D.su2_complete_of_cold_schedule_annulus_orders_steps_and_stress_axis_carry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,14 @@
+'Aperanton.LevelOfTheThreeSidesOfASquare4D.sideMember' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LevelOfTheThreeSidesOfASquare4D.chi_word4_update' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LevelOfTheThreeSidesOfASquare4D.chi_hol_update' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LevelOfTheThreeSidesOfASquare4D.continuous_sideMember' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LevelOfTheThreeSidesOfASquare4D.chi_mul_coords' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LevelOfTheThreeSidesOfASquare4D.sidesPair_eq_level_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LevelOfTheThreeSidesOfASquare4D.someE_weight_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.LevelOfTheThreeSidesOfASquare4D.su2_three_links_mean_eq_level_mul_member' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

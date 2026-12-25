@@ -1,0 +1,22 @@
+'Aperanton.SliceRulesAtTheSecondWindow4D.level_four_second_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SliceRulesAtTheSecondWindow4D.su2_abs_integral_walk_le_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SliceRulesAtTheSecondWindow4D.su2_abs_cov_walk_le_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SliceRulesAtTheSecondWindow4D.su2_integral_walk_sq_le_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SliceRulesAtTheSecondWindow4D.su2_integral_walk_sq_ge_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SliceRulesAtTheSecondWindow4D.su2_abs_cov_square_le_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SliceRulesAtTheSecondWindow4D.su2_square_variance_le_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

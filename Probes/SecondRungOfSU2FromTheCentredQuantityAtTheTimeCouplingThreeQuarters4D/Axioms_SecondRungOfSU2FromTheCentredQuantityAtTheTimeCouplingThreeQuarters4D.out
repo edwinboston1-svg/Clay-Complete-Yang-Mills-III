@@ -1,0 +1,13 @@
+'Aperanton.SecondRungOfSU2AtTheTimeCouplingThreeQuarters4D.level_one_second_window_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondRungOfSU2AtTheTimeCouplingThreeQuarters4D.level_one_three_quarters_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondRungOfSU2AtTheTimeCouplingThreeQuarters4D.level_one_ratio_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondRungOfSU2AtTheTimeCouplingThreeQuarters4D.su2_second_rung_from_tenth_of_three_quarters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

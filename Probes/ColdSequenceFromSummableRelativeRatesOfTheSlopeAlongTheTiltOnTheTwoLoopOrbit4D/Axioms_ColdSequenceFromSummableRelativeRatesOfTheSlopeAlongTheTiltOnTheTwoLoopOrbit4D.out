@@ -1,0 +1,51 @@
+'Aperanton.ColdSequenceFromSummableRelativeRatesAlongTheTilt4D.one_sub_exp_neg_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdSequenceFromSummableRelativeRatesAlongTheTilt4D.le_exp_mul_one_sub_exp_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdSequenceFromSummableRelativeRatesAlongTheTilt4D.exp_le_of_one_sub_exp_neg_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdSequenceFromSummableRelativeRatesAlongTheTilt4D.le_one_seventy_ninth_of_one_sub_exp_neg_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdSequenceFromSummableRelativeRatesAlongTheTilt4D.one_sub_exp_neg_double_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdSequenceFromSummableRelativeRatesAlongTheTilt4D.le_eightieth_of_double' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdSequenceFromSummableRelativeRatesAlongTheTilt4D.le_zero_of_forall_le_rpow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdSequenceFromSummableRelativeRatesAlongTheTilt4D.expReading' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdSequenceFromSummableRelativeRatesAlongTheTilt4D.expReading_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdSequenceFromSummableRelativeRatesAlongTheTilt4D.expReading_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdSequenceFromSummableRelativeRatesAlongTheTilt4D.swapDefect4D_le_of_expReading_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdSequenceFromSummableRelativeRatesAlongTheTilt4D.expReading_double_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdSequenceFromSummableRelativeRatesAlongTheTilt4D.expReading_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdSequenceFromSummableRelativeRatesAlongTheTilt4D.coldSequence_of_summable_relative_rates_along_the_orbit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdSequenceFromSummableRelativeRatesAlongTheTilt4D.su2_window_entry_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdSequenceFromSummableRelativeRatesAlongTheTilt4D.su2_exists_coldSchedule_of_summable_relative_rates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ColdSequenceFromSummableRelativeRatesAlongTheTilt4D.su2_complete_of_summable_relative_rates_annulus_orders_steps_and_stress_excess' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

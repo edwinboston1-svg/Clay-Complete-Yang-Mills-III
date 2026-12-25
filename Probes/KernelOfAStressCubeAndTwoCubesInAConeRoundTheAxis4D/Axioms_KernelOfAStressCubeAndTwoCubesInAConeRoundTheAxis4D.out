@@ -1,0 +1,34 @@
+'Aperanton.KernelOfAStressCubeAndTwoCubesInAConeRoundTheAxis4D.InCone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelOfAStressCubeAndTwoCubesInAConeRoundTheAxis4D.coord_prod_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelOfAStressCubeAndTwoCubesInAConeRoundTheAxis4D.tt_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelOfAStressCubeAndTwoCubesInAConeRoundTheAxis4D.pnum_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelOfAStressCubeAndTwoCubesInAConeRoundTheAxis4D.fq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelOfAStressCubeAndTwoCubesInAConeRoundTheAxis4D.four_pi_sq_mul_pim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelOfAStressCubeAndTwoCubesInAConeRoundTheAxis4D.cone_entry_abs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelOfAStressCubeAndTwoCubesInAConeRoundTheAxis4D.coneOpening' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelOfAStressCubeAndTwoCubesInAConeRoundTheAxis4D.stressKernel_scaled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelOfAStressCubeAndTwoCubesInAConeRoundTheAxis4D.stress_cone_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.KernelOfAStressCubeAndTwoCubesInAConeRoundTheAxis4D.su2_cone_stress_third' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

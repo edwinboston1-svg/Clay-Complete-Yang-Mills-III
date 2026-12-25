@@ -1,0 +1,51 @@
+'Aperanton.VanishingInTheSpinExpansionOfTheLayerOfSU2.integral_spinChar_of_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VanishingInTheSpinExpansionOfTheLayerOfSU2.integral_spinChar_mul_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VanishingInTheSpinExpansionOfTheLayerOfSU2.integral_spinChar_mul_inv_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VanishingInTheSpinExpansionOfTheLayerOfSU2.spinRep_apply_of_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VanishingInTheSpinExpansionOfTheLayerOfSU2.Pendant' depends on axioms: [propext, Quot.sound]
+'Aperanton.VanishingInTheSpinExpansionOfTheLayerOfSU2.sector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.VanishingInTheSpinExpansionOfTheLayerOfSU2.continuous_sector' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VanishingInTheSpinExpansionOfTheLayerOfSU2.linkArg_update_of_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VanishingInTheSpinExpansionOfTheLayerOfSU2.linkArg_update_source' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VanishingInTheSpinExpansionOfTheLayerOfSU2.linkArg_update_target' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VanishingInTheSpinExpansionOfTheLayerOfSU2.integral_spinChar_linkArg_update' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VanishingInTheSpinExpansionOfTheLayerOfSU2.sector_update' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VanishingInTheSpinExpansionOfTheLayerOfSU2.integral_sector_of_pendant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VanishingInTheSpinExpansionOfTheLayerOfSU2.feat_eq_zero_of_pendant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VanishingInTheSpinExpansionOfTheLayerOfSU2.ft_eq_zero_of_pendant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VanishingInTheSpinExpansionOfTheLayerOfSU2.ent_eq_of_spins_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VanishingInTheSpinExpansionOfTheLayerOfSU2.feat_eq_of_spins_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.VanishingInTheSpinExpansionOfTheLayerOfSU2.ft_const_of_spins_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

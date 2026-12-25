@@ -1,0 +1,25 @@
+'Aperanton.ExcessOverThePairsForWeightedSumsOverCells4D.weighted_excess' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessOverThePairsForWeightedSumsOverCells4D.wsum_le_wsum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessOverThePairsForWeightedSumsOverCells4D.wsum2_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessOverThePairsForWeightedSumsOverCells4D.wsum2_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessOverThePairsForWeightedSumsOverCells4D.wsum2_const_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessOverThePairsForWeightedSumsOverCells4D.wsum3_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessOverThePairsForWeightedSumsOverCells4D.wsum3_const_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessOverThePairsForWeightedSumsOverCells4D.excess_of_cell_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

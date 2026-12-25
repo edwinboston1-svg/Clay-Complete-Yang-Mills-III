@@ -1,0 +1,27 @@
+'Aperanton.LatticeStressFieldDiagonalSignChanged4D.sum_latSymDiffStressCov_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeStressFieldDiagonalSignChanged4D.continuous_shiftConfig_stressCov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeStressFieldDiagonalSignChanged4D.ymExpect4D_pseudoscalar_mul_stressCov_same_site_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeStressFieldDiagonalSignChanged4D.hasDerivAt_anisoWilsonExpect4D_cube4_stressCov00' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeStressFieldDiagonalSignChanged4D.ymExpect4D_latSymDiffStressCov_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeStressFieldDiagonalSignChanged4D.ymExpect4D_latSymDivStressCov_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeStressFieldDiagonalSignChanged4D.ymExpect4D_latSymDivStressCov_mul_shiftInv_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeStressFieldDiagonalSignChanged4D.plaqStressTensorFieldCov_su2ShearWitnessConfig' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeStressFieldDiagonalSignChanged4D.plaqStressTensorFieldCov_su2AnisoWitnessConfig' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

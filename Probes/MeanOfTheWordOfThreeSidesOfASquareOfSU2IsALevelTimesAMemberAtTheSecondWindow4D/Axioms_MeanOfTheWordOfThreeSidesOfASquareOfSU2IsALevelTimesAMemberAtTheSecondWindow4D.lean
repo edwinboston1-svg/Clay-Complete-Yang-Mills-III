@@ -1,0 +1,12 @@
+import Aperanton.MeanOfTheWordOfThreeSidesOfASquareOfSU2IsALevelTimesAMemberAtTheSecondWindow4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.LevelOfTheThreeSidesOfASquare4D.sideMember
+#print axioms Aperanton.LevelOfTheThreeSidesOfASquare4D.chi_word4_update
+#print axioms Aperanton.LevelOfTheThreeSidesOfASquare4D.chi_hol_update
+#print axioms Aperanton.LevelOfTheThreeSidesOfASquare4D.continuous_sideMember
+#print axioms Aperanton.LevelOfTheThreeSidesOfASquare4D.chi_mul_coords
+#print axioms Aperanton.LevelOfTheThreeSidesOfASquare4D.sidesPair_eq_level_mul
+#print axioms Aperanton.LevelOfTheThreeSidesOfASquare4D.someE_weight_pos
+#print axioms Aperanton.LevelOfTheThreeSidesOfASquare4D.su2_three_links_mean_eq_level_mul_member

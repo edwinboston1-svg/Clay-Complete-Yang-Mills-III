@@ -1,0 +1,11 @@
+import Aperanton.CarriesOfTheThreeTowerPairsOfSU2FromTheirStepsOverSingleRungs4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.TowerPairRungStepsOfSU2.PairRungSteps
+#print axioms Aperanton.TowerPairRungStepsOfSU2.pairCarry_of_rungSteps
+#print axioms Aperanton.TowerPairRungStepsOfSU2.su2_pseudoPair_nonpos_at_levels
+#print axioms Aperanton.TowerPairRungStepsOfSU2.su2_stressPair_nonpos_at_levels
+#print axioms Aperanton.TowerPairRungStepsOfSU2.su2_diffPair_nonpos_at_levels
+#print axioms Aperanton.TowerPairRungStepsOfSU2.su2_threeTowerCarries_of_rungSteps
+#print axioms Aperanton.TowerPairRungStepsOfSU2.su2_towerStatementAtBase_of_three_rungSteps

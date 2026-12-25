@@ -1,0 +1,22 @@
+'Aperanton.ExcessForWeightedSumsOverThreeThinTubesOfSU2AtTheLatticeScale4D.tube_diff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessForWeightedSumsOverThreeThinTubesOfSU2AtTheLatticeScale4D.tube_diff_cone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessForWeightedSumsOverThreeThinTubesOfSU2AtTheLatticeScale4D.tube_diff_stress_cone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessForWeightedSumsOverThreeThinTubesOfSU2AtTheLatticeScale4D.tube_cube_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessForWeightedSumsOverThreeThinTubesOfSU2AtTheLatticeScale4D.tube_stress_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessForWeightedSumsOverThreeThinTubesOfSU2AtTheLatticeScale4D.tube_triple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessForWeightedSumsOverThreeThinTubesOfSU2AtTheLatticeScale4D.su2_tube_excess' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,13 @@
+'Aperanton.ExponentiallyCoupledLayersNonnegativePickupRatioTwoExteriors4D.expLayerForce_condMean_halving_iter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentiallyCoupledLayersNonnegativePickupRatioTwoExteriors4D.blockRatioOsc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentiallyCoupledLayersNonnegativePickupRatioTwoExteriors4D.outerBlockMarginal_nonneg_ratio_two_exteriors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExponentiallyCoupledLayersNonnegativePickupRatioTwoExteriors4D.expCoupledFlatBox_twoExteriors_nonnegPickup_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

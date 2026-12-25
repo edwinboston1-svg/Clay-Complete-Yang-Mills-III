@@ -1,0 +1,34 @@
+'Aperanton.TubesRoundTheAxisAndTheBoundsOfTheCellPairsAndTriplesOverThem4D.Tube' depends on axioms: [propext]
+'Aperanton.TubesRoundTheAxisAndTheBoundsOfTheCellPairsAndTriplesOverThem4D.Tube.sub' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.TubesRoundTheAxisAndTheBoundsOfTheCellPairsAndTriplesOverThem4D.Tube.facts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TubesRoundTheAxisAndTheBoundsOfTheCellPairsAndTriplesOverThem4D.Tube.sq_le_normSq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TubesRoundTheAxisAndTheBoundsOfTheCellPairsAndTriplesOverThem4D.Tube.normSq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TubesRoundTheAxisAndTheBoundsOfTheCellPairsAndTriplesOverThem4D.Tube.inCone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TubesRoundTheAxisAndTheBoundsOfTheCellPairsAndTriplesOverThem4D.Tube.stress_cone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TubesRoundTheAxisAndTheBoundsOfTheCellPairsAndTriplesOverThem4D.pair_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TubesRoundTheAxisAndTheBoundsOfTheCellPairsAndTriplesOverThem4D.stress_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TubesRoundTheAxisAndTheBoundsOfTheCellPairsAndTriplesOverThem4D.triple_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TubesRoundTheAxisAndTheBoundsOfTheCellPairsAndTriplesOverThem4D.excess_geometry_wide' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TubesRoundTheAxisAndTheBoundsOfTheCellPairsAndTriplesOverThem4D.tube_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

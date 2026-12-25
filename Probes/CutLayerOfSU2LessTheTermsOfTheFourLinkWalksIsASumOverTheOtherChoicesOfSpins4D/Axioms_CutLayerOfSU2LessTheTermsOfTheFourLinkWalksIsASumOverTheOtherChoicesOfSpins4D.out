@@ -1,0 +1,58 @@
+'Aperanton.CutLayerLessTheFourLinkWalks4D.sqLinks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutLayerLessTheFourLinkWalks4D.lnLinks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutLayerLessTheFourLinkWalks4D.walkLinks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutLayerLessTheFourLinkWalks4D.walkLinks_inl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutLayerLessTheFourLinkWalks4D.walkLinks_inr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutLayerLessTheFourLinkWalks4D.mem_sqLinks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutLayerLessTheFourLinkWalks4D.mem_lnLinks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutLayerLessTheFourLinkWalks4D.snd_of_mem_lnLinks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutLayerLessTheFourLinkWalks4D.fst_apply_of_mem_lnLinks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CutLayerLessTheFourLinkWalks4D.fin3_add_one_ne' depends on axioms: [propext]
+'Aperanton.CutLayerLessTheFourLinkWalks4D.fin3_add_two_ne' depends on axioms: [propext]
+'Aperanton.CutLayerLessTheFourLinkWalks4D.fin3_add_two_ne_add_one' depends on axioms: [propext]
+'Aperanton.CutLayerLessTheFourLinkWalks4D.lineSite_add_one' depends on axioms: [propext, Quot.sound]
+'Aperanton.CutLayerLessTheFourLinkWalks4D.lineSite_add_two' depends on axioms: [propext, Quot.sound]
+'Aperanton.CutLayerLessTheFourLinkWalks4D.sqLinks_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutLayerLessTheFourLinkWalks4D.sq_ne_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutLayerLessTheFourLinkWalks4D.lnLinks_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutLayerLessTheFourLinkWalks4D.walkLinks_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CutLayerLessTheFourLinkWalks4D.walkJ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutLayerLessTheFourLinkWalks4D.walkJ_val_of_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutLayerLessTheFourLinkWalks4D.walkJ_val_of_not_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CutLayerLessTheFourLinkWalks4D.mem_walkLinks_iff_of_walkJ_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CutLayerLessTheFourLinkWalks4D.walkJ_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutLayerLessTheFourLinkWalks4D.sq_links_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutLayerLessTheFourLinkWalks4D.ln_links_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutLayerLessTheFourLinkWalks4D.sq_walkJ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutLayerLessTheFourLinkWalks4D.ln_walkJ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutLayerLessTheFourLinkWalks4D.prod_cutCoef_of_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CutLayerLessTheFourLinkWalks4D.blockOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutLayerLessTheFourLinkWalks4D.blockOf_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutLayerLessTheFourLinkWalks4D.blockOf_walk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutLayerLessTheFourLinkWalks4D.restCoef' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutLayerLessTheFourLinkWalks4D.restCoef_of_walk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutLayerLessTheFourLinkWalks4D.restCoef_of_not_walk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CutLayerLessTheFourLinkWalks4D.restCoef_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutLayerLessTheFourLinkWalks4D.restBlockOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CutLayerLessTheFourLinkWalks4D.restBlockOf_of_walk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CutLayerLessTheFourLinkWalks4D.restBlockOf_of_not_walk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CutLayerLessTheFourLinkWalks4D.cutL_eq_walks_add_rest' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

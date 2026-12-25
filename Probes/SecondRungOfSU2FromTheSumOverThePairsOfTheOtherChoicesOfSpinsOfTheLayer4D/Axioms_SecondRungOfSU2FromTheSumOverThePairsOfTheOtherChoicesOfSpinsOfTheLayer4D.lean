@@ -1,0 +1,9 @@
+import Aperanton.SecondRungOfSU2FromTheSumOverThePairsOfTheOtherChoicesOfSpinsOfTheLayer4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.SecondRungFromTheOtherChoices4D.cenForm_le_sq_of_approx
+#print axioms Aperanton.SecondRungFromTheOtherChoices4D.cenForm_le_of_rankOne_approx
+#print axioms Aperanton.SecondRungFromTheOtherChoices4D.restKernel_sub_eq
+#print axioms Aperanton.SecondRungFromTheOtherChoices4D.cenForm_restKernel_le_of_other_choices
+#print axioms Aperanton.SecondRungFromTheOtherChoices4D.su2_second_rung_from_tenth_of_other_choices

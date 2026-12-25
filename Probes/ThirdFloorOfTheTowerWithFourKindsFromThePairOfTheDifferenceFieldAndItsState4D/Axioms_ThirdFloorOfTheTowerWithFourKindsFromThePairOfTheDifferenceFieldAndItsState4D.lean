@@ -1,0 +1,6 @@
+import Aperanton.ThirdFloorOfTheTowerWithFourKindsFromThePairOfTheDifferenceFieldAndItsState4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.ThirdFloorOfTheFourKindTower4D.fourKindTower_curvDiff_floor_on_ymExpect4D
+#print axioms Aperanton.ThirdFloorOfTheFourKindTower4D.fourKindTower_weyl_excited_of_curvDiff_pair

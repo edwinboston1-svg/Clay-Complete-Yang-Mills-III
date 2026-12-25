@@ -1,0 +1,19 @@
+'Aperanton.ThirdCumulantThroughALadderOfRungs4D.cum3Of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ThirdCumulantThroughALadderOfRungs4D.wCum3_eq_cum3Of' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThirdCumulantThroughALadderOfRungs4D.tripleDefect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ThirdCumulantThroughALadderOfRungs4D.cum3Of_fine_sub_cum3Of_pinnedBlock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThirdCumulantThroughALadderOfRungs4D.condCov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ThirdCumulantThroughALadderOfRungs4D.condCum3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ThirdCumulantThroughALadderOfRungs4D.condCum3_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ThirdCumulantThroughALadderOfRungs4D.ladderCov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ThirdCumulantThroughALadderOfRungs4D.wCum3_through_ladder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ThirdCumulantThroughALadderOfRungs4D.reflCumulant3_through_ladder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

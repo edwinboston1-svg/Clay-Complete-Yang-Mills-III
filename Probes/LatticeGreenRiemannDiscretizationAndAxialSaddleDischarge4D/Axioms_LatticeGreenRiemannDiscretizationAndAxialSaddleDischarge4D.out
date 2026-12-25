@@ -1,0 +1,78 @@
+'Aperanton.LatticeGreenRiemannDiscretizationAndAxialSaddleDischarge4D.lgasBrillouinCoord' does not depend on any axioms
+'Aperanton.LatticeGreenRiemannDiscretizationAndAxialSaddleDischarge4D.lgasTorusWavevec4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeGreenRiemannDiscretizationAndAxialSaddleDischarge4D.lgasCurvSymDiffVec4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeGreenRiemannDiscretizationAndAxialSaddleDischarge4D.lgasCurvPlanePolAmp4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeGreenRiemannDiscretizationAndAxialSaddleDischarge4D.lgasContCurvModeMat4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeGreenRiemannDiscretizationAndAxialSaddleDischarge4D.lgasLatCurvModeMat4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeGreenRiemannDiscretizationAndAxialSaddleDischarge4D.lgasTransverseCurvCovMat4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeGreenRiemannDiscretizationAndAxialSaddleDischarge4D.lgasCellDisp4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeGreenRiemannDiscretizationAndAxialSaddleDischarge4D.intCube4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeGreenRiemannDiscretizationAndAxialSaddleDischarge4D.intCube2D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeGreenRiemannDiscretizationAndAxialSaddleDischarge4D.punctured_brillouin_fourDim_ir_ball_and_lipschitz_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeGreenRiemannDiscretizationAndAxialSaddleDischarge4D.lgasCellDisp4D_lattice_halfPeriod_and_invEighth_diff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeGreenRiemannDiscretizationAndAxialSaddleDischarge4D.riemann_ir_annulus_oscillatory_cutoff_to_hprop_uv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeGreenRiemannDiscretizationAndAxialSaddleDischarge4D.IsBoxCombTreeZero' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.LatticeGreenRiemannDiscretizationAndAxialSaddleDischarge4D.ymExpect4D_and_smallField_axialGauge_ball_enclosure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeGreenRiemannDiscretizationAndAxialSaddleDischarge4D.treeFixed_linPlaqCurl_coercive_and_zero_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeGreenRiemannDiscretizationAndAxialSaddleDischarge4D.axialGauge_even_saddle_ratio_to_hquartic_pinch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeGreenRiemannDiscretizationAndAxialSaddleDischarge4D.lgasPaddedOctaveSide' depends on axioms: [propext]
+'Aperanton.LatticeGreenRiemannDiscretizationAndAxialSaddleDischarge4D.instNeZeroLgasPaddedOctaveSide' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeGreenRiemannDiscretizationAndAxialSaddleDischarge4D.lgasPaddedIrSteps' does not depend on any axioms
+'Aperanton.LatticeGreenRiemannDiscretizationAndAxialSaddleDischarge4D.lgasIrVolumeOctaveCorr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeGreenRiemannDiscretizationAndAxialSaddleDischarge4D.lgasRgStepOctaveCorr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeGreenRiemannDiscretizationAndAxialSaddleDischarge4D.lgasPaddedOctave_truncation_and_ir_telescoping' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeGreenRiemannDiscretizationAndAxialSaddleDischarge4D.lgas_paddedOctave_master_hLat_af_sc_and_hv_floor_weld' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeGreenRiemannDiscretizationAndAxialSaddleDischarge4D.lgasSu2NegOne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeGreenRiemannDiscretizationAndAxialSaddleDischarge4D.lgasToronZeroMode' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeGreenRiemannDiscretizationAndAxialSaddleDischarge4D.lgas_su2_and_su3_axialGauge_hessian_checks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeGreenRiemannDiscretizationAndAxialSaddleDischarge4D.fourDim_vs_twoDim_ir_foil_and_forged_countermodels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,24 @@
+'Aperanton.SquareMeanOfSU2AtTheSecondWindow4D.level_le_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SquareMeanOfSU2AtTheSecondWindow4D.ballot_tab_high' does not depend on any axioms
+'Aperanton.SquareMeanOfSU2AtTheSecondWindow4D.level_second_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquareMeanOfSU2AtTheSecondWindow4D.shiftPoly_upper_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquareMeanOfSU2AtTheSecondWindow4D.shiftPoly_lower_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquareMeanOfSU2AtTheSecondWindow4D.square_core_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquareMeanOfSU2AtTheSecondWindow4D.su2_square_mean_bounds_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquareMeanOfSU2AtTheSecondWindow4D.su2_integral_square_sub_le_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SquareMeanOfSU2AtTheSecondWindow4D.su2_integral_square_moments_le_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

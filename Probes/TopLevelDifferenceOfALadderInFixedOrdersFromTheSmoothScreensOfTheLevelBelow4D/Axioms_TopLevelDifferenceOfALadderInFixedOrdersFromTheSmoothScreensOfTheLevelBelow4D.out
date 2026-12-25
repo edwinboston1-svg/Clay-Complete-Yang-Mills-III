@@ -1,0 +1,49 @@
+'Aperanton.TopLevelDifferenceOfALadderInFixedOrdersFromTheSmoothScreensOfTheLevelBelow4D.abs_pow_trajCondExpect_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TopLevelDifferenceOfALadderInFixedOrdersFromTheSmoothScreensOfTheLevelBelow4D.abs_pow_pyrMeanOfPair_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TopLevelDifferenceOfALadderInFixedOrdersFromTheSmoothScreensOfTheLevelBelow4D.iterTowerExpect4D_abs_pow_pyrMeanOfPair_le_slice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TopLevelDifferenceOfALadderInFixedOrdersFromTheSmoothScreensOfTheLevelBelow4D.trajCondExpect_sub_of_patch_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TopLevelDifferenceOfALadderInFixedOrdersFromTheSmoothScreensOfTheLevelBelow4D.levelBlock_patchTraj_of_level' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TopLevelDifferenceOfALadderInFixedOrdersFromTheSmoothScreensOfTheLevelBelow4D.levelDiffOfPair_top_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TopLevelDifferenceOfALadderInFixedOrdersFromTheSmoothScreensOfTheLevelBelow4D.trajCondExpect_ladderFinestSet_levelDiff_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TopLevelDifferenceOfALadderInFixedOrdersFromTheSmoothScreensOfTheLevelBelow4D.topStepDiff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TopLevelDifferenceOfALadderInFixedOrdersFromTheSmoothScreensOfTheLevelBelow4D.continuous_topStepDiff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TopLevelDifferenceOfALadderInFixedOrdersFromTheSmoothScreensOfTheLevelBelow4D.trajCondExpect_ladderFinestSet_levelDiff_eq_topStepDiff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TopLevelDifferenceOfALadderInFixedOrdersFromTheSmoothScreensOfTheLevelBelow4D.towerMeanOfPair_levelDiffOfPair_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TopLevelDifferenceOfALadderInFixedOrdersFromTheSmoothScreensOfTheLevelBelow4D.abs_stepSetCondExpect_sub_stepSetCondExpect_le_of_screens' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TopLevelDifferenceOfALadderInFixedOrdersFromTheSmoothScreensOfTheLevelBelow4D.div_le_const_add_mul_div' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TopLevelDifferenceOfALadderInFixedOrdersFromTheSmoothScreensOfTheLevelBelow4D.oneRung_le_const_add_mul_indicator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TopLevelDifferenceOfALadderInFixedOrdersFromTheSmoothScreensOfTheLevelBelow4D.oneRung_le_const_add_mul_indicator_fst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.TopLevelDifferenceOfALadderInFixedOrdersFromTheSmoothScreensOfTheLevelBelow4D.topLevelDiff_moment_of_screens' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

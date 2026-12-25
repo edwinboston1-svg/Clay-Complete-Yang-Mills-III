@@ -1,0 +1,31 @@
+'Aperanton.LawsOfTheCellsOfTheLargeRungsFromOneLevelWithTheStressCarriesUpToAFactor4D.two_sided_under_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawsOfTheCellsOfTheLargeRungsFromOneLevelWithTheStressCarriesUpToAFactor4D.floor_under_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawsOfTheCellsOfTheLargeRungsFromOneLevelWithTheStressCarriesUpToAFactor4D.comparison_under_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawsOfTheCellsOfTheLargeRungsFromOneLevelWithTheStressCarriesUpToAFactor4D.StressPairCarriedUpTo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawsOfTheCellsOfTheLargeRungsFromOneLevelWithTheStressCarriesUpToAFactor4D.TripleCarriedUpTo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawsOfTheCellsOfTheLargeRungsFromOneLevelWithTheStressCarriesUpToAFactor4D.stressPairCarriedUpTo_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawsOfTheCellsOfTheLargeRungsFromOneLevelWithTheStressCarriesUpToAFactor4D.tripleCarriedUpTo_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawsOfTheCellsOfTheLargeRungsFromOneLevelWithTheStressCarriesUpToAFactor4D.stressPairCarried_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawsOfTheCellsOfTheLargeRungsFromOneLevelWithTheStressCarriesUpToAFactor4D.rungCellLaws_of_level_and_scaled_carries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawsOfTheCellsOfTheLargeRungsFromOneLevelWithTheStressCarriesUpToAFactor4D.stressExcessAtLargeRungs_of_level_and_scaled_carries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

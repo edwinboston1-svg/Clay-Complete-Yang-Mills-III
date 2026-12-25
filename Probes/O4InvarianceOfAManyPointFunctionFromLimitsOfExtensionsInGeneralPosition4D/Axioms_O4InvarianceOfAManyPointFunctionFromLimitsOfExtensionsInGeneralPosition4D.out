@@ -1,0 +1,76 @@
+'Aperanton.O4InvarianceOfAManyPointFunctionFromLimitsOfExtensionsInGeneralPosition4D.readByWords_bounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionFromLimitsOfExtensionsInGeneralPosition4D.norm_cexp_I_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionFromLimitsOfExtensionsInGeneralPosition4D.exists_periodic_extension_of_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionFromLimitsOfExtensionsInGeneralPosition4D.window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionFromLimitsOfExtensionsInGeneralPosition4D.ofReal_mem_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionFromLimitsOfExtensionsInGeneralPosition4D.sineMap_mem_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionFromLimitsOfExtensionsInGeneralPosition4D.exists_sine_extension_of_limits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionFromLimitsOfExtensionsInGeneralPosition4D.analyticAlongSines_of_limits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionFromLimitsOfExtensionsInGeneralPosition4D.analyticAlongSines_diag_of_limits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionFromLimitsOfExtensionsInGeneralPosition4D.GenPos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionFromLimitsOfExtensionsInGeneralPosition4D.injective_of_coord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionFromLimitsOfExtensionsInGeneralPosition4D.coord_scaleCoord_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionFromLimitsOfExtensionsInGeneralPosition4D.coord_rotPlane_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionFromLimitsOfExtensionsInGeneralPosition4D.rot_eq_of_small_outside_genPos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionFromLimitsOfExtensionsInGeneralPosition4D.rot_eq_of_general_position' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionFromLimitsOfExtensionsInGeneralPosition4D.eventually_add_mul_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionFromLimitsOfExtensionsInGeneralPosition4D.nudge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionFromLimitsOfExtensionsInGeneralPosition4D.nudge_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionFromLimitsOfExtensionsInGeneralPosition4D.tendsto_nudge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionFromLimitsOfExtensionsInGeneralPosition4D.index_sub_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionFromLimitsOfExtensionsInGeneralPosition4D.eventually_genPos_of_pairs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionFromLimitsOfExtensionsInGeneralPosition4D.eventually_genPos_nudge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionFromLimitsOfExtensionsInGeneralPosition4D.eventually_genPos_rot_nudge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionFromLimitsOfExtensionsInGeneralPosition4D.mem_closure_genPos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionFromLimitsOfExtensionsInGeneralPosition4D.o4_invariant_of_limits_in_one_direction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

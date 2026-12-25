@@ -1,0 +1,44 @@
+'Aperanton.CentredQuantityAtARaisedTimeCoupling4D.cutCoef_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredQuantityAtARaisedTimeCoupling4D.cf_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentredQuantityAtARaisedTimeCoupling4D.cf_le_of_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredQuantityAtARaisedTimeCoupling4D.cenForm_layer_le_of_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredQuantityAtARaisedTimeCoupling4D.planeCoupling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredQuantityAtARaisedTimeCoupling4D.planeCoupling_temp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredQuantityAtARaisedTimeCoupling4D.planeCoupling_spat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredQuantityAtARaisedTimeCoupling4D.mixP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentredQuantityAtARaisedTimeCoupling4D.continuous_mixP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredQuantityAtARaisedTimeCoupling4D.mixP_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentredQuantityAtARaisedTimeCoupling4D.layerOf_mixP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredQuantityAtARaisedTimeCoupling4D.spatW_mixP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.CentredQuantityAtARaisedTimeCoupling4D.vacLevel_mixP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredQuantityAtARaisedTimeCoupling4D.halfTotal_mixP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredQuantityAtARaisedTimeCoupling4D.centred_mul_le_of_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredQuantityAtARaisedTimeCoupling4D.centred_lt_of_raised_time_coupling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CentredQuantityAtARaisedTimeCoupling4D.centred_lt_of_raised_of_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

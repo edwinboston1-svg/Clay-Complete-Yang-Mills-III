@@ -1,0 +1,40 @@
+'Aperanton.O4InvarianceOfAManyPointFunctionAtEverySeparationFromOneTurnAtShortSeparations4D.o4EquivN_one_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionAtEverySeparationFromOneTurnAtShortSeparations4D.o4EquivN_mul_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionAtEverySeparationFromOneTurnAtShortSeparations4D.injective_o4EquivN' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionAtEverySeparationFromOneTurnAtShortSeparations4D.injective_of_injective_o4EquivN' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionAtEverySeparationFromOneTurnAtShortSeparations4D.continuous_o4EquivN_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionAtEverySeparationFromOneTurnAtShortSeparations4D.o4EquivN_rot01Orthogonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionAtEverySeparationFromOneTurnAtShortSeparations4D.symmetrySubmonoid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionAtEverySeparationFromOneTurnAtShortSeparations4D.mem_symmetrySubmonoid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionAtEverySeparationFromOneTurnAtShortSeparations4D.isClosed_symmetrySubmonoid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionAtEverySeparationFromOneTurnAtShortSeparations4D.o4_invariant_of_one_turn_at_short_separations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionAtEverySeparationFromOneTurnAtShortSeparations4D.zeroOnCoincidences' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionAtEverySeparationFromOneTurnAtShortSeparations4D.zeroOnCoincidences_o4EquivN' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionAtEverySeparationFromOneTurnAtShortSeparations4D.zeroOnCoincidences_o4_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

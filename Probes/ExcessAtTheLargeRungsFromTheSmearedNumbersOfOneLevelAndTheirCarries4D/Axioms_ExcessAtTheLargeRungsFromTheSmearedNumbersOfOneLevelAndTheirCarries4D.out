@@ -1,0 +1,70 @@
+'Aperanton.ExcessAtTheLargeRungsFromTheSmearedNumbersOfOneLevelAndTheirCarries4D.wsum3_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessAtTheLargeRungsFromTheSmearedNumbersOfOneLevelAndTheirCarries4D.wsum2_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessAtTheLargeRungsFromTheSmearedNumbersOfOneLevelAndTheirCarries4D.wsum3_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessAtTheLargeRungsFromTheSmearedNumbersOfOneLevelAndTheirCarries4D.carried_excess' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessAtTheLargeRungsFromTheSmearedNumbersOfOneLevelAndTheirCarries4D.PairingCarried' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessAtTheLargeRungsFromTheSmearedNumbersOfOneLevelAndTheirCarries4D.StressPairingCarriedUpTo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessAtTheLargeRungsFromTheSmearedNumbersOfOneLevelAndTheirCarries4D.StressThirdCarriedUpTo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessAtTheLargeRungsFromTheSmearedNumbersOfOneLevelAndTheirCarries4D.rung_excess_of_level_numbers_and_carries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessAtTheLargeRungsFromTheSmearedNumbersOfOneLevelAndTheirCarries4D.stressExcessAtLargeRungs_of_level_numbers_and_carries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessAtTheLargeRungsFromTheSmearedNumbersOfOneLevelAndTheirCarries4D.wsum2_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessAtTheLargeRungsFromTheSmearedNumbersOfOneLevelAndTheirCarries4D.wsum3_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessAtTheLargeRungsFromTheSmearedNumbersOfOneLevelAndTheirCarries4D.near_of_weights2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessAtTheLargeRungsFromTheSmearedNumbersOfOneLevelAndTheirCarries4D.near_of_weights3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessAtTheLargeRungsFromTheSmearedNumbersOfOneLevelAndTheirCarries4D.eq_idxSite_of_over' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessAtTheLargeRungsFromTheSmearedNumbersOfOneLevelAndTheirCarries4D.sum_rungCell_eq_symInt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessAtTheLargeRungsFromTheSmearedNumbersOfOneLevelAndTheirCarries4D.symInt_nonneg_of_re' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessAtTheLargeRungsFromTheSmearedNumbersOfOneLevelAndTheirCarries4D.rungPairing_level' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessAtTheLargeRungsFromTheSmearedNumbersOfOneLevelAndTheirCarries4D.rungStressPairing_level' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessAtTheLargeRungsFromTheSmearedNumbersOfOneLevelAndTheirCarries4D.rungStressThird_level' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessAtTheLargeRungsFromTheSmearedNumbersOfOneLevelAndTheirCarries4D.pairingCarried_of_cubePairCarried' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessAtTheLargeRungsFromTheSmearedNumbersOfOneLevelAndTheirCarries4D.stressPairingCarriedUpTo_of_cells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessAtTheLargeRungsFromTheSmearedNumbersOfOneLevelAndTheirCarries4D.stressThirdCarriedUpTo_of_cells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ExcessAtTheLargeRungsFromTheSmearedNumbersOfOneLevelAndTheirCarries4D.stressExcessAtLargeRungs_of_level_and_smeared_carries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

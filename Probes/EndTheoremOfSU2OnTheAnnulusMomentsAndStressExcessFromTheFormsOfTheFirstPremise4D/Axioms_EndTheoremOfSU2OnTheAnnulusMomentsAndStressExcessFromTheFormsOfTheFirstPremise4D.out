@@ -1,0 +1,24 @@
+'Aperanton.EndTheoremOfSU2OnAnnulusMomentsFromFormsOfFirstPremise4D.su2_exists_coldSchedule_of_coldSequence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndTheoremOfSU2OnAnnulusMomentsFromFormsOfFirstPremise4D.su2_exists_coldSchedule_of_oneSided_matching' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndTheoremOfSU2OnAnnulusMomentsFromFormsOfFirstPremise4D.su2_exists_coldSchedule_of_one_cold_box_and_endpoint_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndTheoremOfSU2OnAnnulusMomentsFromFormsOfFirstPremise4D.su2_complete_of_exists_coldSchedule_annulus_orders_steps_and_stress_excess' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndTheoremOfSU2OnAnnulusMomentsFromFormsOfFirstPremise4D.su2_complete_of_coldSequence_annulus_orders_steps_and_stress_excess' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndTheoremOfSU2OnAnnulusMomentsFromFormsOfFirstPremise4D.su2_complete_of_oneSided_matching_annulus_orders_steps_and_stress_excess' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndTheoremOfSU2OnAnnulusMomentsFromFormsOfFirstPremise4D.su2_complete_of_anchor_endpoint_bounds_annulus_orders_steps_and_stress_excess' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndTheoremOfSU2OnAnnulusMomentsFromFormsOfFirstPremise4D.su2_complete_of_one_cold_box_endpoint_bounds_annulus_orders_steps_and_stress_excess' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

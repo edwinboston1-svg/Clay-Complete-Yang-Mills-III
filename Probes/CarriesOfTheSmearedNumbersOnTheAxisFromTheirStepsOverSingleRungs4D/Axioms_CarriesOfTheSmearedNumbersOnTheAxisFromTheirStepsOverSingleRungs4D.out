@@ -1,0 +1,37 @@
+'Aperanton.CarriesOfTheSmearedNumbersOnTheAxisFromTheirStepsOverSingleRungs4D.gronwall_steps_up_to_factors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CarriesOfTheSmearedNumbersOnTheAxisFromTheirStepsOverSingleRungs4D.pairingCarried_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CarriesOfTheSmearedNumbersOnTheAxisFromTheirStepsOverSingleRungs4D.stressPairingCarriedUpTo_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CarriesOfTheSmearedNumbersOnTheAxisFromTheirStepsOverSingleRungs4D.stressThirdCarriedUpTo_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CarriesOfTheSmearedNumbersOnTheAxisFromTheirStepsOverSingleRungs4D.pairingCarried_of_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CarriesOfTheSmearedNumbersOnTheAxisFromTheirStepsOverSingleRungs4D.stressPairingCarriedUpTo_of_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CarriesOfTheSmearedNumbersOnTheAxisFromTheirStepsOverSingleRungs4D.stressThirdCarriedUpTo_of_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CarriesOfTheSmearedNumbersOnTheAxisFromTheirStepsOverSingleRungs4D.smeared_carries_of_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CarriesOfTheSmearedNumbersOnTheAxisFromTheirStepsOverSingleRungs4D.StressExcessSmearedAxisSteps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CarriesOfTheSmearedNumbersOnTheAxisFromTheirStepsOverSingleRungs4D.stressExcessSmearedAxisCarry_of_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CarriesOfTheSmearedNumbersOnTheAxisFromTheirStepsOverSingleRungs4D.CoverAnnulusOrdersStepsAndStressSmearedAxisStepsLayer2AHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.CarriesOfTheSmearedNumbersOnTheAxisFromTheirStepsOverSingleRungs4D.smearedAxisCarryBundle_of_smearedAxisStepsBundle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

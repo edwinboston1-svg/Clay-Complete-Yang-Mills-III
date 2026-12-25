@@ -1,0 +1,33 @@
+'Aperanton.StapledBlockKernelUnderThePermutationsOfTheAxes4D.pushSite' depends on axioms: [propext, Quot.sound]
+'Aperanton.StapledBlockKernelUnderThePermutationsOfTheAxes4D.pushSite_apply' depends on axioms: [propext, Quot.sound]
+'Aperanton.StapledBlockKernelUnderThePermutationsOfTheAxes4D.pushSite_shift' depends on axioms: [propext, Quot.sound]
+'Aperanton.StapledBlockKernelUnderThePermutationsOfTheAxes4D.pushSite_dbl' depends on axioms: [propext, Quot.sound]
+'Aperanton.StapledBlockKernelUnderThePermutationsOfTheAxes4D.pushSite_block' depends on axioms: [propext, Quot.sound]
+'Aperanton.StapledBlockKernelUnderThePermutationsOfTheAxes4D.actConfIso_ofPerm_push' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockKernelUnderThePermutationsOfTheAxes4D.condStepHol_push' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockKernelUnderThePermutationsOfTheAxes4D.condStepSite_push' depends on axioms: [propext, Quot.sound]
+'Aperanton.StapledBlockKernelUnderThePermutationsOfTheAxes4D.fwdTransPath_push' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockKernelUnderThePermutationsOfTheAxes4D.longTwoStep_push' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockKernelUnderThePermutationsOfTheAxes4D.stapledPathHolonomy_push' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockKernelUnderThePermutationsOfTheAxes4D.stapledLinkAct_push' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockKernelUnderThePermutationsOfTheAxes4D.stapledLinkKer_push' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockKernelUnderThePermutationsOfTheAxes4D.stapledBlockKer_perm_covariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StapledBlockKernelUnderThePermutationsOfTheAxes4D.stepStapledWeight_perm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

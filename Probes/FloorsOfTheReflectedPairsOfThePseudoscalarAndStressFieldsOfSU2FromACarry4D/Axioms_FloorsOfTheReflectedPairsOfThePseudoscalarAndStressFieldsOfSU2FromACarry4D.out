@@ -1,0 +1,60 @@
+'Aperanton.FloorsOfTheReflectedPairsOfSU2FromACarry4D.PairCarry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FloorsOfTheReflectedPairsOfSU2FromACarry4D.pairCarry_of_levels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FloorsOfTheReflectedPairsOfSU2FromACarry4D.floor_of_level_and_carry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FloorsOfTheReflectedPairsOfSU2FromACarry4D.OnSupport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FloorsOfTheReflectedPairsOfSU2FromACarry4D.axisCentre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FloorsOfTheReflectedPairsOfSU2FromACarry4D.axisBump' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FloorsOfTheReflectedPairsOfSU2FromACarry4D.axisBump_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FloorsOfTheReflectedPairsOfSU2FromACarry4D.abs_div_sub_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FloorsOfTheReflectedPairsOfSU2FromACarry4D.abs_div_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FloorsOfTheReflectedPairsOfSU2FromACarry4D.cellGap_axis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FloorsOfTheReflectedPairsOfSU2FromACarry4D.floor_on_axisBump' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FloorsOfTheReflectedPairsOfSU2FromACarry4D.pair_level_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FloorsOfTheReflectedPairsOfSU2FromACarry4D.su2_means_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FloorsOfTheReflectedPairsOfSU2FromACarry4D.su2_pseudoscalar_level' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FloorsOfTheReflectedPairsOfSU2FromACarry4D.su2_offdiag_level' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FloorsOfTheReflectedPairsOfSU2FromACarry4D.pseudoPair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FloorsOfTheReflectedPairsOfSU2FromACarry4D.stressPair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FloorsOfTheReflectedPairsOfSU2FromACarry4D.su2_pseudoscalar_floor_of_carry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FloorsOfTheReflectedPairsOfSU2FromACarry4D.su2_offdiag_floor_of_carry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FloorsOfTheReflectedPairsOfSU2FromACarry4D.su2_tunedTower_floors_of_carries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

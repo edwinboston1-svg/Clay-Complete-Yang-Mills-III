@@ -1,0 +1,96 @@
+'Aperanton.LawOfTheDifferenceOfTwoCurvatureComponents4D.curvQuadRaw_eq_bilinear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfTheDifferenceOfTwoCurvatureComponents4D.corner_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfTheDifferenceOfTwoCurvatureComponents4D.diff_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfTheDifferenceOfTwoCurvatureComponents4D.cornerWordField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfTheDifferenceOfTwoCurvatureComponents4D.continuous_cornerWordField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfTheDifferenceOfTwoCurvatureComponents4D.cornerWordKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfTheDifferenceOfTwoCurvatureComponents4D.letterSize' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfTheDifferenceOfTwoCurvatureComponents4D.letterSize_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfTheDifferenceOfTwoCurvatureComponents4D.cornerWord_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfTheDifferenceOfTwoCurvatureComponents4D.all_cornerWord_pairs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfTheDifferenceOfTwoCurvatureComponents4D.diffWord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfTheDifferenceOfTwoCurvatureComponents4D.diff_field' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfTheDifferenceOfTwoCurvatureComponents4D.continuous_diff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfTheDifferenceOfTwoCurvatureComponents4D.diff_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfTheDifferenceOfTwoCurvatureComponents4D.sq_wCov_fields' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfTheDifferenceOfTwoCurvatureComponents4D.diff_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfTheDifferenceOfTwoCurvatureComponents4D.all_diff_pairs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfTheDifferenceOfTwoCurvatureComponents4D.sum_letters_pairPim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfTheDifferenceOfTwoCurvatureComponents4D.tendsto_cornerWordKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfTheDifferenceOfTwoCurvatureComponents4D.diff_fst_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfTheDifferenceOfTwoCurvatureComponents4D.diff_fst_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfTheDifferenceOfTwoCurvatureComponents4D.diff_snd_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfTheDifferenceOfTwoCurvatureComponents4D.diff_snd_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfTheDifferenceOfTwoCurvatureComponents4D.diff_wt_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfTheDifferenceOfTwoCurvatureComponents4D.diff_wt_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfTheDifferenceOfTwoCurvatureComponents4D.angWord_diff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfTheDifferenceOfTwoCurvatureComponents4D.diffLimit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfTheDifferenceOfTwoCurvatureComponents4D.tendsto_diffKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfTheDifferenceOfTwoCurvatureComponents4D.diff_angle_cone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfTheDifferenceOfTwoCurvatureComponents4D.diffLimit_cone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfTheDifferenceOfTwoCurvatureComponents4D.su2_curvDiff_pair_law' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LawOfTheDifferenceOfTwoCurvatureComponents4D.su2_curvDiff_pair_cone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

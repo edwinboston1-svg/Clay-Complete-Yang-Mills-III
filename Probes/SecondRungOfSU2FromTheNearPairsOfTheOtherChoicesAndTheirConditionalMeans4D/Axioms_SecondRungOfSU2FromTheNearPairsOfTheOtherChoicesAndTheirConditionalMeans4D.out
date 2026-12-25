@@ -1,0 +1,24 @@
+'Aperanton.SecondRungFromNearPairsAndMeans4D.ent_update_of_spin_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondRungFromNearPairsAndMeans4D.gauge3D_update' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SecondRungFromNearPairsAndMeans4D.feat_update_of_spin_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondRungFromNearPairsAndMeans4D.ft_update_of_spin_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondRungFromNearPairsAndMeans4D.farIdx' does not depend on any axioms
+'Aperanton.SecondRungFromNearPairsAndMeans4D.suppList' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SecondRungFromNearPairsAndMeans4D.spin_ne_zero_of_mem_suppList' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondRungFromNearPairsAndMeans4D.other_choices_le_near_add_means' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondRungFromNearPairsAndMeans4D.scale_cond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SecondRungFromNearPairsAndMeans4D.scale_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SecondRungFromNearPairsAndMeans4D.su2_second_rung_from_tenth_of_near_and_means' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

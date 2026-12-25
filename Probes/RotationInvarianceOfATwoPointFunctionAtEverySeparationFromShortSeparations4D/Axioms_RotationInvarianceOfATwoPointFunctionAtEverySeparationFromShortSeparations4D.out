@@ -1,0 +1,67 @@
+'Aperanton.RotationInvarianceOfATwoPointFunctionAtEverySeparationFromShortSeparations4D.posRoot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfATwoPointFunctionAtEverySeparationFromShortSeparations4D.posRoot_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfATwoPointFunctionAtEverySeparationFromShortSeparations4D.posRoot_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfATwoPointFunctionAtEverySeparationFromShortSeparations4D.analyticAt_posRoot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfATwoPointFunctionAtEverySeparationFromShortSeparations4D.eq_of_analytic_off_zero_of_eq_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfATwoPointFunctionAtEverySeparationFromShortSeparations4D.sqNorm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfATwoPointFunctionAtEverySeparationFromShortSeparations4D.axisPoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfATwoPointFunctionAtEverySeparationFromShortSeparations4D.sqNorm_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfATwoPointFunctionAtEverySeparationFromShortSeparations4D.sqNorm_update' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfATwoPointFunctionAtEverySeparationFromShortSeparations4D.sqNorm_eq_sq_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfATwoPointFunctionAtEverySeparationFromShortSeparations4D.sqNorm_axisPoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfATwoPointFunctionAtEverySeparationFromShortSeparations4D.axisPoint_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfATwoPointFunctionAtEverySeparationFromShortSeparations4D.continuous_sqNorm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfATwoPointFunctionAtEverySeparationFromShortSeparations4D.continuous_axisPoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfATwoPointFunctionAtEverySeparationFromShortSeparations4D.eq_axisPoint_of_coords_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfATwoPointFunctionAtEverySeparationFromShortSeparations4D.eq_axisPoint_of_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfATwoPointFunctionAtEverySeparationFromShortSeparations4D.eq_of_sqNorm_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfATwoPointFunctionAtEverySeparationFromShortSeparations4D.eq_of_sqNorm_eq_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfATwoPointFunctionAtEverySeparationFromShortSeparations4D.controlFn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfATwoPointFunctionAtEverySeparationFromShortSeparations4D.continuous_controlFn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfATwoPointFunctionAtEverySeparationFromShortSeparations4D.controlFn_eq_zero_of_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfATwoPointFunctionAtEverySeparationFromShortSeparations4D.analyticity_cannot_be_dropped' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

@@ -1,0 +1,66 @@
+'Aperanton.FourPairingsOfTheStressExcessOnTheAxisFromTheCarryOfTheTwoPointFunction4D.spacing_eq_two_pow_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPairingsOfTheStressExcessOnTheAxisFromTheCarryOfTheTwoPointFunction4D.floor_mirror' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPairingsOfTheStressExcessOnTheAxisFromTheCarryOfTheTwoPointFunction4D.floor_mirror_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPairingsOfTheStressExcessOnTheAxisFromTheCarryOfTheTwoPointFunction4D.cellRefl0_idxSite_of' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.FourPairingsOfTheStressExcessOnTheAxisFromTheCarryOfTheTwoPointFunction4D.cubePairCarried_of_torusPair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPairingsOfTheStressExcessOnTheAxisFromTheCarryOfTheTwoPointFunction4D.infNormZ4_gap_ax' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPairingsOfTheStressExcessOnTheAxisFromTheCarryOfTheTwoPointFunction4D.pairingCarried_axis_of_torusPair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPairingsOfTheStressExcessOnTheAxisFromTheCarryOfTheTwoPointFunction4D.TwoPointCarryWithStressAxisCarry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPairingsOfTheStressExcessOnTheAxisFromTheCarryOfTheTwoPointFunction4D.twoPointCarry_of_carryWithStress' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPairingsOfTheStressExcessOnTheAxisFromTheCarryOfTheTwoPointFunction4D.stressExcessSmearedAxisCarry_of_carryWithStress' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPairingsOfTheStressExcessOnTheAxisFromTheCarryOfTheTwoPointFunction4D.eight_window_pow_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPairingsOfTheStressExcessOnTheAxisFromTheCarryOfTheTwoPointFunction4D.TwoPointStepsWithStressAxisSteps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPairingsOfTheStressExcessOnTheAxisFromTheCarryOfTheTwoPointFunction4D.twoPointStepsBeyondReach_of_stepsWithStress' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPairingsOfTheStressExcessOnTheAxisFromTheCarryOfTheTwoPointFunction4D.su2_twoPointCarryWithStressAxisCarry_of_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPairingsOfTheStressExcessOnTheAxisFromTheCarryOfTheTwoPointFunction4D.CoverAnnulusOrdersTwoPointCarryWithStressAxisCarryLayer2AHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPairingsOfTheStressExcessOnTheAxisFromTheCarryOfTheTwoPointFunction4D.CoverAnnulusOrdersTwoPointStepsWithStressAxisStepsLayer2AHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPairingsOfTheStressExcessOnTheAxisFromTheCarryOfTheTwoPointFunction4D.su2_coverAnnulusOrdersLayer2AHyp_of_twoPointCarry_with_stress_axis_carry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPairingsOfTheStressExcessOnTheAxisFromTheCarryOfTheTwoPointFunction4D.su2_coverAnnulusOrdersLayer2AHyp_of_twoPointCarry_with_stress_axis_carry_twoLoop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPairingsOfTheStressExcessOnTheAxisFromTheCarryOfTheTwoPointFunction4D.su2_twoPointCarryWithStressBundle_of_stepsBundle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPairingsOfTheStressExcessOnTheAxisFromTheCarryOfTheTwoPointFunction4D.su2_smearedAxisCarryBundle_of_twoPointStepsWithStressBundle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPairingsOfTheStressExcessOnTheAxisFromTheCarryOfTheTwoPointFunction4D.su2_smearedAxisCarryBundle_of_twoPointStepsWithStressBundle_twoLoop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FourPairingsOfTheStressExcessOnTheAxisFromTheCarryOfTheTwoPointFunction4D.su2_coverAnnulusOrdersLayer2AHyp_of_twoPointSteps_with_stress_axis_steps_twoLoop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

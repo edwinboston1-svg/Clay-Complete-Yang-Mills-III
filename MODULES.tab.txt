@@ -629,6 +629,7 @@
 758	imported by the main module	IdentityCoverNonPrimaryReflAsympAnd18ChannelWeld4D	
 759	imported by the main module	IdentityCoverVarianceFloorsAndContinuumSO4Discharge4D	
 760	imported by the main module	IdentityCoverContinuumSO4AndSpectralGapMasterWeld4D	
+761	cited, not imported by the main module	LatticeGreenRiemannDiscretizationAndAxialSaddleDischarge4D	
 763	imported by the main module	IdentityCoverCloverCommutatorAndEvenMidpointTaylor4D	
 764	imported by the main module	SinglePlaqQuarticVarAndInterpolatedBadTailDischarge4D	
 765	imported by the main module	CollarOnlyGoodEventDuhamelAndSpin4kSheetBridge4D	
@@ -795,6 +796,7 @@
 943	imported by the main module	CompactCrossoverColdCarryingAndAllCoverUNB4D	
 944	imported by the main module	TouchSplitPocketWeightByRemovalInequality4D	
 945	imported by the main module	CompactWindowFreeLandingColdGainAndTwoStageWeld4D	
+946	cited, not imported by the main module	Layer3BSmallFieldFloorsWardAndEvenJetOPEDischarge4D	
 948	imported by the main module	OneRungConnectedBadPocketSumFromClosedPocketWeights4D	
 949	imported by the main module	GoodRemainderPocketWeightAndConnectedBadPocketBound4D	
 950	imported by the main module	PocketGoodRemainderFromMeanOfLeastGluingCost4D	
@@ -2253,6 +2255,120 @@
 2470	cited, not imported by the main module	PairingOfTheMeanOfTheWordOfThreeSidesOfASquareOfSU2WithEveryMemberAtTheSecondWindow4D	root 2470
 2471	cited, not imported by the main module	LimitsOfTheReflectedPairingsOfTheSmearedCubeFieldsOfSU2FromItsTwoPointSteps4D	root 2471
 2472	cited, not imported by the main module	EndTheoremOfSU2WithTheStepsOfItsTwoPointFunctionAndTwoLimitsOfItsStressField4D	root 2472
+2473	cited, not imported by the main module	CutLayerOfSU2LessTheTermsOfTheFourLinkWalksIsASumOverTheOtherChoicesOfSpins4D	root 2473
+2474	cited, not imported by the main module	TwoHypothesesOfTheLadderStepForTheSixteenOffsetReadingsAtEveryLevel4D	root 2474
+2475	cited, not imported by the main module	SecondRungOfSU2FromTheSumOverThePairsOfTheOtherChoicesOfSpinsOfTheLayer4D	root 2475
+2476	cited, not imported by the main module	SecondRungOfSU2FromTheNearPairsOfTheOtherChoicesAndTheirConditionalMeans4D	root 2476
+2477	cited, not imported by the main module	CurlBoundOfTheIteratedStapledAverageFromItsContractionModuloGradients4D	root 2477
+2478	cited, not imported by the main module	MeanOfTheWordOfThreeSidesOfASquareOfSU2IsALevelTimesAMemberAtTheSecondWindow4D	root 2478
+2479	cited, not imported by the main module	LawOfTheFifteenForTheWavesOfABoxAndTheCrossingNumberOfLight4D	root 2479
+2480	cited, not imported by the main module	PinOfALadderLevelFromTwoSidedRatiosAcrossCleanScreensInTheLaddersOwnLetters4D	root 2480
+2481	cited, not imported by the main module	MeanOverSixLinksOfTheWalkRoundTwoSquaresOfSU2WithFarSidesAtTheSecondWindow4D	root 2481
+2482	cited, not imported by the main module	StapledAverageOfTheBlockStepIsTheStapledReadingAndContractsOnEuclideanFields4D	root 2482
+2483	cited, not imported by the main module	AnnulusMomentsInFixedOrdersFromBoundsOfTheLadderTermsOutsideEvents4D	root 2483
+2484	cited, not imported by the main module	GaussianPartOfALadderFromBelowByTheParallelFormOfItsTopLevelInStapledReadings4D	root 2484
+2485	cited, not imported by the main module	SecondMirrorOfTheCrossedBoxAndTheEndlessWorld4D	root 2485
+2486	cited, not imported by the main module	IteratedBlockSchurFormFromBelowByTheParallelFormOfItsLevelAtEveryDepth4D	root 2486
+2487	cited, not imported by the main module	EndOfTheHierarchyOfEveryCompactConnectedGroupIsTheConstantWeight4D	root 2487
+2488	cited, not imported by the main module	AnnulusMomentsWithTheTopLevelSuppliedFromMomentsOfTheLadderTermsBelow4D	root 2488
+2489	cited, not imported by the main module	EndTheoremsOfSU2WithTheAnnulusMomentsTheTwoPointStepsAndEachFourPointForm4D	root 2489
+2490	cited, not imported by the main module	EndTheoremOfSU2FromOneColdBoxAboveAThresholdAndTheEndpointBoundsOfTheDoubledBox4D	root 2490
+2491	cited, not imported by the main module	SectorOfAnyClosedWalkThroughDifferentSitesInTheSpinExpansionOfTheLayerOfSU24D	root 2491
+2492	cited, not imported by the main module	EndTheoremOfSU2OnTheAnnulusMomentsAndStressExcessFromTheFormsOfTheFirstPremise4D	root 2492
+2493	cited, not imported by the main module	MidpointClauseIsInvarianceOfTheCorrelatorsAtALogarithmicResolution4D	root 2493
+2494	cited, not imported by the main module	BilinearCurvatureOfSU2AsTheDotProductOfThePauliReadingsOfItsTwoPlaquettes4D	root 2494
+2495	cited, not imported by the main module	EndTheoremOfEveryGroupWithTheAnnulusMomentsTheLawAndCarryAndTheStressExcess4D	root 2495
+2496	cited, not imported by the main module	PairOfTwoStressCubesOfSU2AtTheScaleOfTheLatticeWithItsKernel4D	root 2496
+2497	cited, not imported by the main module	SecondMirrorOfTheCubeOfAColdBoxAndAlongAColdSchedule4D	root 2497
+2498	cited, not imported by the main module	ThirdCumulantThroughALadderOfRungs4D	root 2498
+2499	cited, not imported by the main module	PotentialOfACurrentUnderTheFormOfJBlockStepsWithTheSumOfTheCompliances4D	root 2499
+2500	cited, not imported by the main module	O4CovarianceOfAFiniteFamilyOfManyPointFunctionsFromOneTurnAtShortSeparations4D	root 2500
+2501	cited, not imported by the main module	WickEstimateForFourSignedWilsonCurrentsOfTwoColoursInAnAxialChart4D	root 2501
+2502	cited, not imported by the main module	ColdSequenceFromSummableRelativeRatesOfTheSlopeAlongTheTiltOnTheTwoLoopOrbit4D	root 2502
+2503	cited, not imported by the main module	PairingOfACurrentWithThePotentialOfAnotherAndItsLocalTermsAtASeparation4D	root 2503
+2504	cited, not imported by the main module	CornerBilinearsOfTheUnitCubeOfSU2AsPairsOfSignedCurrentsInTheAxialChart4D	root 2504
+2505	cited, not imported by the main module	JointWeightOfTheBadCellsOfAStepFromAnyFineWeight4D	root 2505
+2506	cited, not imported by the main module	KernelOfAStressCubeAndTwoCubesInAConeRoundTheAxis4D	root 2506
+2507	cited, not imported by the main module	MidpointClauseIsTheInvarianceOfTheLimitsOfTheCorrelators4D	root 2507
+2508	cited, not imported by the main module	EachZoomOfTheBoxStandsAlone4D	root 2508
+2509	cited, not imported by the main module	TheOpenStepOneZoomAtATime4D	root 2509
+2510	cited, not imported by the main module	EndTheoremOfEveryGroupAndColdScheduleOfSU2FromEachZoomOfTheHierarchyAlone4D	root 2510
+2511	cited, not imported by the main module	MomentsOfTheAnnulusMeanFromWeightedPairingsOfTheFieldWithFunctionsOfTheOutside4D	root 2511
+2512	cited, not imported by the main module	TurnsOfThePlaneFromTwoMirrorsAndFewerThanFourPowersForEachInsertion4D	root 2512
+2513	cited, not imported by the main module	EvolutionsAlongTheTwoLightRaysOfADatumWithItsSpectrumInTheCone4D	root 2513
+2514	cited, not imported by the main module	ConeOfTheSpectrumOfAVectorThatASecondMirrorReads4D	root 2514
+2515	cited, not imported by the main module	TurnsOfAFunctionOfLabelledPlacesOfThePlaneWithTwoMirrors4D	root 2515
+2516	cited, not imported by the main module	FormOfJBlockStepsSatisfiesTheParallelogramLawAndTheEquationOfAPotential4D	root 2516
+2517	cited, not imported by the main module	PairOfTwoCornerBilinearsOfSU2InOneChartAndTheLatticeProjection4D	root 2517
+2518	cited, not imported by the main module	ExcessOfTheThirdCumulantWithAStressCubeOverThePairsOfSU2AtTheLatticeScale4D	root 2518
+2519	cited, not imported by the main module	RungNumbersOfTheExcessWithTheStressFieldAsSumsOverTheCells4D	root 2519
+2520	cited, not imported by the main module	ExponentiallyCoupledLayersNonnegativePickupRatioTwoExteriors4D	root 2520
+2521	cited, not imported by the main module	PairOfTwoWordsOfCornerBilinearsOfSU2InOneChartWithItsKernel4D	root 2521
+2522	cited, not imported by the main module	ScaleOfThePairOfTwoWordsOfCornerBilinearsOfSU2OnThePowerWindow4D	root 2522
+2523	cited, not imported by the main module	LawsOfThePseudoscalarFieldAndOfAStressComponentOfSU2AtTheScaleOfTheLattice4D	root 2523
+2524	cited, not imported by the main module	FormOfJBlockStepsFromBelowByTheCurlFormWithTheCoefficientOneAtEveryDepth4D	root 2524
+2525	cited, not imported by the main module	ExcessOverThePairsForWeightedSumsOverCells4D	root 2525
+2526	cited, not imported by the main module	TubesRoundTheAxisAndTheBoundsOfTheCellPairsAndTriplesOverThem4D	root 2526
+2527	cited, not imported by the main module	ChainOfSmearedInsertionsGainsHalfTheTransverseDimensionForEach4D	root 2527
+2528	cited, not imported by the main module	ChartFormOfARegionalConditionalMeanForAnyPositiveFineWeight4D	root 2528
+2529	cited, not imported by the main module	LevelsOfAFunctionOfTimeAndLengthFromItsPositivityInTheMirrorOfTheTime4D	root 2529
+2530	cited, not imported by the main module	FloorsOfTheReflectedPairsOfThePseudoscalarAndStressFieldsOfSU2FromACarry4D	root 2530
+2531	cited, not imported by the main module	FormOfJBlockStepsOnAProfileOfOneCoordinateFromBelowByItsSquaredIncrements4D	root 2531
+2532	cited, not imported by the main module	ExcessAtTheLargeRungsWithTheStressFieldFromTheLawsOfTheCellsOfTheRungs4D	root 2532
+2533	cited, not imported by the main module	ExcessForWeightedSumsOverThreeThinTubesOfSU2AtTheLatticeScale4D	root 2533
+2534	cited, not imported by the main module	CovarianceOfTheStapledBlockKernelUnderThePermutationsOfTheAxes4D	root 2534
+2535	cited, not imported by the main module	PositiveSumsOfAKernelSummedAlongPathsAgainstAWeight4D	root 2535
+2536	cited, not imported by the main module	AnnulusChartMeanRatioAtTwoExteriorsForAnyPositiveFineWeight4D	root 2536
+2537	cited, not imported by the main module	StapledAverageOfAProfileOfOneCoordinateIsTheProfileOfItsPairSumsPlusAGradient4D	root 2537
+2538	cited, not imported by the main module	O4InvarianceOfAFunctionOfOneSeparationFromItsPositivityInTwoMirrors4D	root 2538
+2539	cited, not imported by the main module	LimitsOfTheCorrelatorsHaveTwoMirrorsAndTheSymmetriesOfTheLattice4D	root 2539
+2540	cited, not imported by the main module	LawsOfTheCellsOfTheLargeRungsFromOneLevelAndTheCarriesOfItsCellNumbers4D	root 2540
+2541	cited, not imported by the main module	BoundsOfTheSixNumbersOfSingleCellsOfSU2OnTheAxisAndTheComparisonUnderCarries4D	root 2541
+2542	cited, not imported by the main module	LawOfTheDifferenceOfTwoCurvatureComponentsOfSU2AtTheScaleOfTheLattice4D	root 2542
+2543	cited, not imported by the main module	FormOfJBlockStepsOnAProfileOfOneCoordinateFromAboveByItsIncrementsAtEveryDepth4D	root 2543
+2544	cited, not imported by the main module	ReflectionAsymptoticsFromShiftDifferencesWithGrowingCoefficients4D	root 2544
+2545	cited, not imported by the main module	FormOfJBlockStepsIsUnchangedByTheShiftsOfTheLatticeAndSoIsItsPolar4D	root 2545
+2546	cited, not imported by the main module	SumRulesOfTheTwoRegularityPredicatesOfExponentiallyCoupledLayers4D	root 2546
+2547	cited, not imported by the main module	FormOfJBlockStepsOnAProfileFromBelowByTheChainOfPotentialsOfItsMaxwellCurrent4D	root 2547
+2548	cited, not imported by the main module	FreeBaseTowerReductionAtTheClassLawWithGrowingCurvatureMultipliers4D	root 2548
+2549	cited, not imported by the main module	LawsOfTheCellsOfTheLargeRungsFromOneLevelWithTheStressCarriesUpToAFactor4D	root 2549
+2550	cited, not imported by the main module	TowerStatementAtTheClassLawWithGrowingCurvatureMultipliers4D	root 2550
+2551	cited, not imported by the main module	ExcessAtTheLargeRungsOfSU2FromTheCarriesOfItsThreeCellNumbersOnTheAxis4D	root 2551
+2552	cited, not imported by the main module	EndTheoremOfSU2WithTheAnnulusMomentsTheTwoPointStepsAndTheStressAxisCarry4D	root 2552
+2553	cited, not imported by the main module	TowerWithTheFourKindsOfCurvatureRowsAndItsLawsAtTheClassWithGrowth4D	root 2553
+2554	cited, not imported by the main module	RowsOfTheTowerWithFourKindsAtTheTwoTagsOfTheDifferenceOfCurvatureComponents4D	root 2554
+2555	cited, not imported by the main module	EndTheoremsOfTheLibraryAtTheTowerStatementWithGrowingCurvatureMultipliers4D	root 2555
+2556	cited, not imported by the main module	ThirdFloorOfTheTowerWithFourKindsFromThePairOfTheDifferenceFieldAndItsState4D	root 2556
+2557	cited, not imported by the main module	FirstMemberOfConjunct43ForTheFourKindTowerOfSU2FromTheCarryOfTheDifferencePair4D	root 2557
+2558	cited, not imported by the main module	ExcessAtTheLargeRungsFromTheSmearedNumbersOfOneLevelAndTheirCarries4D	root 2558
+2559	cited, not imported by the main module	ExcessAtTheLargeRungsOfSU2FromTheCarriesOfTheSmearedNumbersOnTheAxis4D	root 2559
+2560	cited, not imported by the main module	FreeBaseTowerReductionWithGrowingCurvatureMultipliersAtABaseExponent4D	root 2560
+2561	cited, not imported by the main module	TowerStatementWithGrowingCurvatureMultipliersAtABaseExponent4D	root 2561
+2562	cited, not imported by the main module	EndTheoremsOfTheLibraryAtTheTowerStatementWithGrowthAtABaseExponent4D	root 2562
+2563	cited, not imported by the main module	ManyPointFunctionsWithTwoMirrorsAndTheLatticeSymmetriesAreInvariantUnderRotations4D	root 2563
+2564	cited, not imported by the main module	LawsOfTheTowerWithFourKindsAtTheClassWithGrowthAtABaseExponent4D	root 2564
+2565	cited, not imported by the main module	CarriesOfTheSmearedNumbersOnTheAxisFromTheirStepsOverSingleRungs4D	root 2565
+2566	cited, not imported by the main module	ConjunctsFortyOneAndFortyTwoForTheFourKindTowerOfSU2FromTheTwoCarries4D	root 2566
+2567	cited, not imported by the main module	TowerStatementAtABaseExponentForSU2FromThreeCarriesAndItsOtherConjuncts4D	root 2567
+2568	cited, not imported by the main module	MidpointClauseFromTheProductBoundAndTheModulusAlongAColdSchedule4D	root 2568
+2569	cited, not imported by the main module	EndTheoremOfSU2WithThreeTowerCarriesAndTheRemainingConjunctsOfTheNamedTower4D	root 2569
+2570	cited, not imported by the main module	CarriesOfTheThreeTowerPairsOfSU2FromTheirStepsOverSingleRungs4D	root 2570
+2571	cited, not imported by the main module	FiveStatementsInThePlaceOfTheRemainingConjunctsOfTheTowerStatement4D	root 2571
+2572	cited, not imported by the main module	EndTheoremOfSU2WithStepsOverSingleRungsAndTheFiveStatementsOfTheTower4D	root 2572
+2573	cited, not imported by the main module	PairOfACentredFieldFromTheBoundOfItsAnnulusConditionalOnAnEvent4D	root 2573
+2574	cited, not imported by the main module	CarriesOfTheThreeTowerPairsOfSU2FromStepsAtInfinitelyManyLevels4D	root 2574
+2575	cited, not imported by the main module	PairOfARawChannelOfATowerFromTheBoundOfItsAnnulusConditionals4D	root 2575
+2576	cited, not imported by the main module	EndTheoremOfSU2OnEveryBaseTowerOfTheClassWithTheTwoRowsTheCarriesRead4D	root 2576
+2577	cited, not imported by the main module	LatticeStressFieldWithTheSignOfItsDiagonalComponentsChanged4D	root 2577
+2578	cited, not imported by the main module	FloorsOfTheReflectedPairsOnEveryBaseTowerWithAFreeOffDiagonalStressFactor4D	root 2578
+2579	cited, not imported by the main module	LatticeStressFieldOfSU2OnConstantFieldsOfOneColourAndTheTensorLawAtSecondOrder4D	root 2579
+2580	cited, not imported by the main module	NoPairOfPositiveMultipliersMakesTheSecondOrderOfTheStressRowTurnAsATensor4D	root 2580
+2581	cited, not imported by the main module	LimitsOfTheTwoPointFunctionsAreInvariantUnderO4FromTwoMirrorsAndTheLawOnTheAxis4D	root 2581
+2582	cited, not imported by the main module	FurtherLawsOfTheLatticeStressFieldWithTheSignOfItsDiagonalChanged4D	root 2582
+2583	cited, not imported by the main module	QuotientOfTwoPickupsOfTheInnerBlockOfExponentiallyCoupledLayers4D	root 2583
+2584	cited, not imported by the main module	MidpointClauseFromTheProductBoundFromThreePointsOnAlongAColdSchedule4D	root 2584
+2585	cited, not imported by the main module	FourPairingsOfTheStressExcessOnTheAxisFromTheCarryOfTheTwoPointFunction4D	root 2585
+2586	cited, not imported by the main module	QuotientOfTwoPickupsOfAnAnnulusAtTwoExteriorsAndTwoCoarseFields4D	root 2586
 -	cited, not imported by the main module	AffineNodeDeterminant	
 -	cited, not imported by the main module	AffineNodeEdgeForm	
 -	imported by the main module	BlockedWitnessTransport	

@@ -1,0 +1,6 @@
+import Aperanton.PairOfARawChannelOfATowerFromTheBoundOfItsAnnulusConditionals4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.PairOfARawChannelOfATower4D.tendsto_level_mul_twoLoopSpacing
+#print axioms Aperanton.PairOfARawChannelOfATower4D.tower_rawChannel_pair_le_of_annulusBound

@@ -1,0 +1,25 @@
+'Aperanton.MomentsOfTheAnnulusMeanFromWeightedPairingsOfTheFieldWithFunctionsOfTheOutside4D.mul_abs_pow_mul_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromWeightedPairingsOfTheFieldWithFunctionsOfTheOutside4D.abs_mul_abs_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromWeightedPairingsOfTheFieldWithFunctionsOfTheOutside4D.mul_pow_le_young' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromWeightedPairingsOfTheFieldWithFunctionsOfTheOutside4D.ymExpect4D_comp_mul_field_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromWeightedPairingsOfTheFieldWithFunctionsOfTheOutside4D.ymExpect4D_abs_pow_ballCondExpect_sub_le_of_weighted_pairings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromWeightedPairingsOfTheFieldWithFunctionsOfTheOutside4D.ymExpect4D_abs_ballCondExpect_sub_le_of_weighted_pairings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromWeightedPairingsOfTheFieldWithFunctionsOfTheOutside4D.ymExpect4D_abs_pow_ballCondExpect_sub_le_of_pairings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.MomentsOfTheAnnulusMeanFromWeightedPairingsOfTheFieldWithFunctionsOfTheOutside4D.ymExpect4D_abs_pow_annulusCondCentred_le_of_weighted_pairings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

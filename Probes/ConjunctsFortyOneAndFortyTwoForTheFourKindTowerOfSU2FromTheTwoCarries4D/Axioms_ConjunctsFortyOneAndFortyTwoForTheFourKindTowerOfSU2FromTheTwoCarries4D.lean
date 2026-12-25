@@ -1,0 +1,6 @@
+import Aperanton.ConjunctsFortyOneAndFortyTwoForTheFourKindTowerOfSU2FromTheTwoCarries4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.FourKindTowerPseudoscalarAndStressFloors4D.idcRawField_withCurvatureRows
+#print axioms Aperanton.FourKindTowerPseudoscalarAndStressFloors4D.su2_fourKindTower_floors_of_carries

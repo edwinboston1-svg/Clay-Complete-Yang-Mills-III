@@ -1,0 +1,37 @@
+'Aperanton.RungNumbersOfTheExcessWithTheStressFieldAsSumsOverTheCells4D.wCov_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RungNumbersOfTheExcessWithTheStressFieldAsSumsOverTheCells4D.wCov_wsum_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RungNumbersOfTheExcessWithTheStressFieldAsSumsOverTheCells4D.wCum3_wsum_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RungNumbersOfTheExcessWithTheStressFieldAsSumsOverTheCells4D.expect_smeared_mul_smeared' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RungNumbersOfTheExcessWithTheStressFieldAsSumsOverTheCells4D.wCov_smeared' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RungNumbersOfTheExcessWithTheStressFieldAsSumsOverTheCells4D.wCum3_smeared' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RungNumbersOfTheExcessWithTheStressFieldAsSumsOverTheCells4D.stress_cellRefl0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RungNumbersOfTheExcessWithTheStressFieldAsSumsOverTheCells4D.rungSmeared_refl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RungNumbersOfTheExcessWithTheStressFieldAsSumsOverTheCells4D.rungStress_refl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RungNumbersOfTheExcessWithTheStressFieldAsSumsOverTheCells4D.rungPairing_eq_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RungNumbersOfTheExcessWithTheStressFieldAsSumsOverTheCells4D.rungStressPairing_eq_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RungNumbersOfTheExcessWithTheStressFieldAsSumsOverTheCells4D.rungStressThird_eq_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

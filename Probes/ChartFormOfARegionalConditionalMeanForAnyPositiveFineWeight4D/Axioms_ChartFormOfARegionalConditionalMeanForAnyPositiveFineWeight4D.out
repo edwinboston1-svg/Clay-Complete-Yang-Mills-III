@@ -1,0 +1,10 @@
+'Aperanton.ChartFormOfARegionalConditionalMeanForAnyPositiveFineWeight4D.boxProbExpect_mul_eq_mul_boxProbExpect_sub_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChartFormOfARegionalConditionalMeanForAnyPositiveFineWeight4D.nonTreeIn_regInChartSet_weighted_integral_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ChartFormOfARegionalConditionalMeanForAnyPositiveFineWeight4D.nonTreeIn_regInChartSet_weighted_ratio_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

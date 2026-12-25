@@ -1,0 +1,100 @@
+'Aperanton.RatioOfTheLevelsOfTwoSpinsOfSU2DoesNotFallWhenTheCouplingRises4D.expSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RatioOfTheLevelsOfTwoSpinsOfSU2DoesNotFallWhenTheCouplingRises4D.continuous_expSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RatioOfTheLevelsOfTwoSpinsOfSU2DoesNotFallWhenTheCouplingRises4D.tendsto_expSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RatioOfTheLevelsOfTwoSpinsOfSU2DoesNotFallWhenTheCouplingRises4D.abs_expSum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RatioOfTheLevelsOfTwoSpinsOfSU2DoesNotFallWhenTheCouplingRises4D.integral_spinChar_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RatioOfTheLevelsOfTwoSpinsOfSU2DoesNotFallWhenTheCouplingRises4D.integral_spinChar_of_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RatioOfTheLevelsOfTwoSpinsOfSU2DoesNotFallWhenTheCouplingRises4D.integral_spinChar_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RatioOfTheLevelsOfTwoSpinsOfSU2DoesNotFallWhenTheCouplingRises4D.integrable_pow_mul_spinChar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RatioOfTheLevelsOfTwoSpinsOfSU2DoesNotFallWhenTheCouplingRises4D.integral_pow_mul_spinChar_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RatioOfTheLevelsOfTwoSpinsOfSU2DoesNotFallWhenTheCouplingRises4D.continuous_char_fst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RatioOfTheLevelsOfTwoSpinsOfSU2DoesNotFallWhenTheCouplingRises4D.continuous_char_snd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RatioOfTheLevelsOfTwoSpinsOfSU2DoesNotFallWhenTheCouplingRises4D.continuous_spinChar_fst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RatioOfTheLevelsOfTwoSpinsOfSU2DoesNotFallWhenTheCouplingRises4D.continuous_spinChar_snd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RatioOfTheLevelsOfTwoSpinsOfSU2DoesNotFallWhenTheCouplingRises4D.integrable_of_continuous_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RatioOfTheLevelsOfTwoSpinsOfSU2DoesNotFallWhenTheCouplingRises4D.wedge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RatioOfTheLevelsOfTwoSpinsOfSU2DoesNotFallWhenTheCouplingRises4D.wedge_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RatioOfTheLevelsOfTwoSpinsOfSU2DoesNotFallWhenTheCouplingRises4D.continuous_wedge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RatioOfTheLevelsOfTwoSpinsOfSU2DoesNotFallWhenTheCouplingRises4D.add_mul_wedge_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RatioOfTheLevelsOfTwoSpinsOfSU2DoesNotFallWhenTheCouplingRises4D.add_mul_wedge_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RatioOfTheLevelsOfTwoSpinsOfSU2DoesNotFallWhenTheCouplingRises4D.kern' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RatioOfTheLevelsOfTwoSpinsOfSU2DoesNotFallWhenTheCouplingRises4D.continuous_kern' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RatioOfTheLevelsOfTwoSpinsOfSU2DoesNotFallWhenTheCouplingRises4D.integrable_kern' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RatioOfTheLevelsOfTwoSpinsOfSU2DoesNotFallWhenTheCouplingRises4D.integral_kern_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RatioOfTheLevelsOfTwoSpinsOfSU2DoesNotFallWhenTheCouplingRises4D.integral_exp_mul_wedge_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RatioOfTheLevelsOfTwoSpinsOfSU2DoesNotFallWhenTheCouplingRises4D.tiltChar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RatioOfTheLevelsOfTwoSpinsOfSU2DoesNotFallWhenTheCouplingRises4D.integral_exp_mul_wedge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RatioOfTheLevelsOfTwoSpinsOfSU2DoesNotFallWhenTheCouplingRises4D.tiltChar_mul_le_of_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RatioOfTheLevelsOfTwoSpinsOfSU2DoesNotFallWhenTheCouplingRises4D.spinLevel_eq_tiltChar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RatioOfTheLevelsOfTwoSpinsOfSU2DoesNotFallWhenTheCouplingRises4D.spinLevel_mul_le_of_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RatioOfTheLevelsOfTwoSpinsOfSU2DoesNotFallWhenTheCouplingRises4D.spinLevel_ratio_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RatioOfTheLevelsOfTwoSpinsOfSU2DoesNotFallWhenTheCouplingRises4D.spinLevel_le_ratio_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RatioOfTheLevelsOfTwoSpinsOfSU2DoesNotFallWhenTheCouplingRises4D.spinLevel_zero_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RatioOfTheLevelsOfTwoSpinsOfSU2DoesNotFallWhenTheCouplingRises4D.spinLevel_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

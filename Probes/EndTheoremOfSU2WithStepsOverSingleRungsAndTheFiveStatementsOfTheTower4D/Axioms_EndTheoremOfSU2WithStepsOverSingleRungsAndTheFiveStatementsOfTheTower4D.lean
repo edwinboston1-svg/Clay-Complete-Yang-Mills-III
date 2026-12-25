@@ -1,0 +1,6 @@
+import Aperanton.EndTheoremOfSU2WithStepsOverSingleRungsAndTheFiveStatementsOfTheTower4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.EndTheoremOfSU2WithStepsAndFiveStatements4D.su2ColdFourKindTower
+#print axioms Aperanton.EndTheoremOfSU2WithStepsAndFiveStatements4D.su2_complete_of_cold_schedule_steps_and_five_statements

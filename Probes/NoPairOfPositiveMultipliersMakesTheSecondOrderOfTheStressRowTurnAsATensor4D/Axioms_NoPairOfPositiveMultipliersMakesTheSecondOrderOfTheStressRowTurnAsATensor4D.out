@@ -1,0 +1,49 @@
+'Aperanton.StressRowMultipliersAtSecondOrder4D.rowOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StressRowMultipliersAtSecondOrder4D.rowOf_apply_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressRowMultipliersAtSecondOrder4D.rowOf_apply_of_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressRowMultipliersAtSecondOrder4D.rowOf_of_diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressRowMultipliersAtSecondOrder4D.rowSecondOrder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressRowMultipliersAtSecondOrder4D.rowSecondOrder_turned_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressRowMultipliersAtSecondOrder4D.secondOrderAsDefined_pot13_of_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressRowMultipliersAtSecondOrder4D.rowSecondOrder_pot13' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressRowMultipliersAtSecondOrder4D.turned_rowSecondOrder_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressRowMultipliersAtSecondOrder4D.rowSecondOrder_turn_entry_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressRowMultipliersAtSecondOrder4D.rowSecondOrder_turn_ne_of_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressRowMultipliersAtSecondOrder4D.exists_turn_rowSecondOrder_ne_of_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressRowMultipliersAtSecondOrder4D.neg_of_rowSecondOrder_turns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressRowMultipliersAtSecondOrder4D.rowSecondOrder_neg_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressRowMultipliersAtSecondOrder4D.signChanged_row_turns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressRowMultipliersAtSecondOrder4D.rowSecondOrder_neg_turns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressRowMultipliersAtSecondOrder4D.tendsto_stressRow_linConf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

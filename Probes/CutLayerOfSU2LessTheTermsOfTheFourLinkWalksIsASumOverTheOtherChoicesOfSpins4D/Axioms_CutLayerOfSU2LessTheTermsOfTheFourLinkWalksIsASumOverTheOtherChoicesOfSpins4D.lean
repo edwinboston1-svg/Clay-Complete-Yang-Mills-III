@@ -1,0 +1,43 @@
+import Aperanton.CutLayerOfSU2LessTheTermsOfTheFourLinkWalksIsASumOverTheOtherChoicesOfSpins4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.CutLayerLessTheFourLinkWalks4D.sqLinks
+#print axioms Aperanton.CutLayerLessTheFourLinkWalks4D.lnLinks
+#print axioms Aperanton.CutLayerLessTheFourLinkWalks4D.walkLinks
+#print axioms Aperanton.CutLayerLessTheFourLinkWalks4D.walkLinks_inl
+#print axioms Aperanton.CutLayerLessTheFourLinkWalks4D.walkLinks_inr
+#print axioms Aperanton.CutLayerLessTheFourLinkWalks4D.mem_sqLinks
+#print axioms Aperanton.CutLayerLessTheFourLinkWalks4D.mem_lnLinks
+#print axioms Aperanton.CutLayerLessTheFourLinkWalks4D.snd_of_mem_lnLinks
+#print axioms Aperanton.CutLayerLessTheFourLinkWalks4D.fst_apply_of_mem_lnLinks
+#print axioms Aperanton.CutLayerLessTheFourLinkWalks4D.fin3_add_one_ne
+#print axioms Aperanton.CutLayerLessTheFourLinkWalks4D.fin3_add_two_ne
+#print axioms Aperanton.CutLayerLessTheFourLinkWalks4D.fin3_add_two_ne_add_one
+#print axioms Aperanton.CutLayerLessTheFourLinkWalks4D.lineSite_add_one
+#print axioms Aperanton.CutLayerLessTheFourLinkWalks4D.lineSite_add_two
+#print axioms Aperanton.CutLayerLessTheFourLinkWalks4D.sqLinks_injective
+#print axioms Aperanton.CutLayerLessTheFourLinkWalks4D.sq_ne_line
+#print axioms Aperanton.CutLayerLessTheFourLinkWalks4D.lnLinks_injective
+#print axioms Aperanton.CutLayerLessTheFourLinkWalks4D.walkLinks_injective
+#print axioms Aperanton.CutLayerLessTheFourLinkWalks4D.walkJ
+#print axioms Aperanton.CutLayerLessTheFourLinkWalks4D.walkJ_val_of_mem
+#print axioms Aperanton.CutLayerLessTheFourLinkWalks4D.walkJ_val_of_not_mem
+#print axioms Aperanton.CutLayerLessTheFourLinkWalks4D.mem_walkLinks_iff_of_walkJ_eq
+#print axioms Aperanton.CutLayerLessTheFourLinkWalks4D.walkJ_injective
+#print axioms Aperanton.CutLayerLessTheFourLinkWalks4D.sq_links_ne
+#print axioms Aperanton.CutLayerLessTheFourLinkWalks4D.ln_links_ne
+#print axioms Aperanton.CutLayerLessTheFourLinkWalks4D.sq_walkJ
+#print axioms Aperanton.CutLayerLessTheFourLinkWalks4D.ln_walkJ
+#print axioms Aperanton.CutLayerLessTheFourLinkWalks4D.prod_cutCoef_of_four
+#print axioms Aperanton.CutLayerLessTheFourLinkWalks4D.blockOf
+#print axioms Aperanton.CutLayerLessTheFourLinkWalks4D.blockOf_eq
+#print axioms Aperanton.CutLayerLessTheFourLinkWalks4D.blockOf_walk
+#print axioms Aperanton.CutLayerLessTheFourLinkWalks4D.restCoef
+#print axioms Aperanton.CutLayerLessTheFourLinkWalks4D.restCoef_of_walk
+#print axioms Aperanton.CutLayerLessTheFourLinkWalks4D.restCoef_of_not_walk
+#print axioms Aperanton.CutLayerLessTheFourLinkWalks4D.restCoef_nonneg
+#print axioms Aperanton.CutLayerLessTheFourLinkWalks4D.restBlockOf
+#print axioms Aperanton.CutLayerLessTheFourLinkWalks4D.restBlockOf_of_walk
+#print axioms Aperanton.CutLayerLessTheFourLinkWalks4D.restBlockOf_of_not_walk
+#print axioms Aperanton.CutLayerLessTheFourLinkWalks4D.cutL_eq_walks_add_rest

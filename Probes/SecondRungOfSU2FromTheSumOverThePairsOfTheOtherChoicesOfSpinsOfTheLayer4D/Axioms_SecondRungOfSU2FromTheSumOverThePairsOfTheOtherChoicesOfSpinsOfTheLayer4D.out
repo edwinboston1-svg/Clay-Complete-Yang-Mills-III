@@ -1,0 +1,14 @@
+'Aperanton.SecondRungFromTheOtherChoices4D.cenForm_le_sq_of_approx' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondRungFromTheOtherChoices4D.cenForm_le_of_rankOne_approx' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondRungFromTheOtherChoices4D.restKernel_sub_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SecondRungFromTheOtherChoices4D.cenForm_restKernel_le_of_other_choices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondRungFromTheOtherChoices4D.su2_second_rung_from_tenth_of_other_choices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

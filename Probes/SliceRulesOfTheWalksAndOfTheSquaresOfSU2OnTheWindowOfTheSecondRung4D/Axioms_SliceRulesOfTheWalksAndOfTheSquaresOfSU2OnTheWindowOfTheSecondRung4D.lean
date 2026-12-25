@@ -1,0 +1,11 @@
+import Aperanton.SliceRulesOfTheWalksAndOfTheSquaresOfSU2OnTheWindowOfTheSecondRung4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.SliceRulesAtTheSecondWindow4D.level_four_second_le
+#print axioms Aperanton.SliceRulesAtTheSecondWindow4D.su2_abs_integral_walk_le_second
+#print axioms Aperanton.SliceRulesAtTheSecondWindow4D.su2_abs_cov_walk_le_second
+#print axioms Aperanton.SliceRulesAtTheSecondWindow4D.su2_integral_walk_sq_le_second
+#print axioms Aperanton.SliceRulesAtTheSecondWindow4D.su2_integral_walk_sq_ge_second
+#print axioms Aperanton.SliceRulesAtTheSecondWindow4D.su2_abs_cov_square_le_second
+#print axioms Aperanton.SliceRulesAtTheSecondWindow4D.su2_square_variance_le_second

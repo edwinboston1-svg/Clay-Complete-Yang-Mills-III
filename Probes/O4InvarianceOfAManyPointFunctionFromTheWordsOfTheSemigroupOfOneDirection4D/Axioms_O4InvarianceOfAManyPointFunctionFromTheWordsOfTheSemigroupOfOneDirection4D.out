@@ -1,0 +1,91 @@
+'Aperanton.O4InvarianceOfAManyPointFunctionFromTheWordsOfTheSemigroupOfOneDirection4D.cos_pos_of_abs_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionFromTheWordsOfTheSemigroupOfOneDirection4D.cos_le_cos_of_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionFromTheWordsOfTheSemigroupOfOneDirection4D.one_lt_half_pi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionFromTheWordsOfTheSemigroupOfOneDirection4D.semigroupBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionFromTheWordsOfTheSemigroupOfOneDirection4D.cE_core_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionFromTheWordsOfTheSemigroupOfOneDirection4D.cE_le_semigroupBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionFromTheWordsOfTheSemigroupOfOneDirection4D.strip_extension_of_semigroup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionFromTheWordsOfTheSemigroupOfOneDirection4D.expGaps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionFromTheWordsOfTheSemigroupOfOneDirection4D.expGaps_re' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionFromTheWordsOfTheSemigroupOfOneDirection4D.norm_expGaps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionFromTheWordsOfTheSemigroupOfOneDirection4D.expGaps_mem_halfN' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionFromTheWordsOfTheSemigroupOfOneDirection4D.differentiable_expGaps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionFromTheWordsOfTheSemigroupOfOneDirection4D.expGaps_ofReal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionFromTheWordsOfTheSemigroupOfOneDirection4D.wordStrip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionFromTheWordsOfTheSemigroupOfOneDirection4D.differentiableOn_wordStrip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionFromTheWordsOfTheSemigroupOfOneDirection4D.wordStrip_ofReal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionFromTheWordsOfTheSemigroupOfOneDirection4D.wordBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionFromTheWordsOfTheSemigroupOfOneDirection4D.wordBound_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionFromTheWordsOfTheSemigroupOfOneDirection4D.norm_wordStrip_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionFromTheWordsOfTheSemigroupOfOneDirection4D.ReadByWords' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionFromTheWordsOfTheSemigroupOfOneDirection4D.strip_extension_of_readByWords' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionFromTheWordsOfTheSemigroupOfOneDirection4D.permConf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionFromTheWordsOfTheSemigroupOfOneDirection4D.o4EquivN_ofPerm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionFromTheWordsOfTheSemigroupOfOneDirection4D.injective_permConf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionFromTheWordsOfTheSemigroupOfOneDirection4D.permConf_scaleCoord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionFromTheWordsOfTheSemigroupOfOneDirection4D.scaleCoord_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionFromTheWordsOfTheSemigroupOfOneDirection4D.scale_exchange' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionFromTheWordsOfTheSemigroupOfOneDirection4D.o4_invariant_of_one_direction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionFromTheWordsOfTheSemigroupOfOneDirection4D.o4_invariant_of_words_of_one_direction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.O4InvarianceOfAManyPointFunctionFromTheWordsOfTheSemigroupOfOneDirection4D.zeroOnCoincidences_o4_invariant_of_words' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

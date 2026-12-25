@@ -1,0 +1,52 @@
+'Aperanton.SecondRungOfSU2FromARaisedTimeCoupling4D.one_ne_zero_zmod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondRungOfSU2FromARaisedTimeCoupling4D.two_ne_zero_zmod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondRungOfSU2FromARaisedTimeCoupling4D.zmod2_ne_add_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondRungOfSU2FromARaisedTimeCoupling4D.zmod2_triangle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondRungOfSU2FromARaisedTimeCoupling4D.Touches' depends on axioms: [propext, Quot.sound]
+'Aperanton.SecondRungOfSU2FromARaisedTimeCoupling4D.shiftSite3D_ne_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondRungOfSU2FromARaisedTimeCoupling4D.link_eq_of_same_ends' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondRungOfSU2FromARaisedTimeCoupling4D.shift_shift_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondRungOfSU2FromARaisedTimeCoupling4D.ends_of_touches' depends on axioms: [propext, Quot.sound]
+'Aperanton.SecondRungOfSU2FromARaisedTimeCoupling4D.link_eq_of_touches' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondRungOfSU2FromARaisedTimeCoupling4D.par' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SecondRungOfSU2FromARaisedTimeCoupling4D.par_shift_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondRungOfSU2FromARaisedTimeCoupling4D.par_shift_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondRungOfSU2FromARaisedTimeCoupling4D.par_shift_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondRungOfSU2FromARaisedTimeCoupling4D.par_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondRungOfSU2FromARaisedTimeCoupling4D.par_ne_of_touches' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondRungOfSU2FromARaisedTimeCoupling4D.exists_other_link' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondRungOfSU2FromARaisedTimeCoupling4D.four_le_card_of_not_pendant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondRungOfSU2FromARaisedTimeCoupling4D.su2_second_rung_from_tenth_of_raised' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

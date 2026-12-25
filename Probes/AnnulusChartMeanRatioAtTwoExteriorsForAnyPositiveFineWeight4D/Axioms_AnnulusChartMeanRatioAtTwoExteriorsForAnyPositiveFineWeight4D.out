@@ -1,0 +1,7 @@
+'Aperanton.AnnulusChartMeanRatioAtTwoExteriorsForAnyPositiveFineWeight4D.annulusBox_nonnegPickup_ratio_of_flat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnulusChartMeanRatioAtTwoExteriorsForAnyPositiveFineWeight4D.annulus_weighted_chartMean_ratio_two_exteriors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

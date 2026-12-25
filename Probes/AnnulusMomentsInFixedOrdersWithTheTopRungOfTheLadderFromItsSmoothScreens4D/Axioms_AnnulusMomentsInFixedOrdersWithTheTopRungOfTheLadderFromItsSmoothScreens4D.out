@@ -1,0 +1,20 @@
+'Aperanton.AnnulusMomentsInFixedOrdersWithTheTopRungOfTheLadderFromItsSmoothScreens4D.two_pow_mul_siteInfDist_coarseProjSite_add_one_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnulusMomentsInFixedOrdersWithTheTopRungOfTheLadderFromItsSmoothScreens4D.finestLinkSet_pyrLinkPred_of_regNonTreeLinkSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnulusMomentsInFixedOrdersWithTheTopRungOfTheLadderFromItsSmoothScreens4D.fineBlock4D_castSite' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.AnnulusMomentsInFixedOrdersWithTheTopRungOfTheLadderFromItsSmoothScreens4D.readsTreeGaugeOn_comp_castCfg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnulusMomentsInFixedOrdersWithTheTopRungOfTheLadderFromItsSmoothScreens4D.fineBlock4D_cube_zero_of_cast' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.AnnulusMomentsInFixedOrdersWithTheTopRungOfTheLadderFromItsSmoothScreens4D.readsTreeGaugeOn_cellZero_castCfg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.AnnulusMomentsInFixedOrdersWithTheTopRungOfTheLadderFromItsSmoothScreens4D.annulus_moment_of_rung_contractions_lower_level_differences_and_screens' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

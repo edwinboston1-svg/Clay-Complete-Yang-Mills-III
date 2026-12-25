@@ -20,7 +20,7 @@ the commit and the time of every root.
 | 2026-12-20 00:05:13 | 1594 | **The complete theory from one cold schedule.** `complete_of_cold_schedule_and_spanning_cut_set`: for every compact connected simple Lie group with a faithful carrier, the same three structures from one cold schedule (`ColdSchedule`), the statement on the spanning cut set (`CoverSpanningCutSetLayer2AHyp`) and the tower statement (`FreeBaseTowerClassLayer3BAtScheduleLimitHyp`). The three are hypotheses. | `4065f47`, 2026-12-21 23:45:15 | probe 3 of 3; forged claim refused |
 | 2026-12-23 17:52:56 | 2354 | **The two-point function of SU(2) at the scale of the lattice.** `su2_cube_pair_law`: for every `ε > 0` and all large `t`: for cells `t` to `8 t − 1` apart, on a torus of even side at least `16 t³⁶`, at a coupling `β ≥ t³⁰⁰`, the eighth power of the distance times `β²` times the covariance of two cube fields is within `ε` of `1/(16 π⁴)`. No hypothesis. | `f8ceb36`, 2026-12-23 18:07:05 | probe 5 of 5; forged claim refused |
 | 2026-12-23 22:28:08 | 2391 | **The two-point clause of SU(2) from the carry.** `su2_two_point_clause_of_carry`: along couplings with the relation of one loop, the two-point clause of `CoverSpanningCutSetLayer2AHyp`, with its weight `r⁸ log²(1/r)`, from the carry of the two-point function between the rungs (`TwoPointCarry`). The carry is a hypothesis. | `07bed88`, 2026-12-24 01:28:01 | probe 38 of 38; forged claim refused |
-| 2026-12-23 23:13:06 | 2404 | **The first rung of SU(2).** `su2_first_rung_from_tenth`: the coupling of the two-loop step from `1/10` is a cold coupling, and for all large sides `M` the comparison of the boxes at `1/10` is at most `1/700` and that at the step, on the side `2 M`, exceeds it by at most `1/700`. No hypothesis. | `07bed88`, 2026-12-24 01:28:01 | probe 23 of 23; forged claim owed |
+| 2026-12-23 23:13:06 | 2404 | **The first rung of SU(2).** `su2_first_rung_from_tenth`: the coupling of the two-loop step from `1/10` is a cold coupling, and for all large sides `M` the comparison of the boxes at `1/10` is at most `1/700` and that at the step, on the side `2 M`, exceeds it by at most `1/700`. No hypothesis. | `07bed88`, 2026-12-24 01:28:01 | probe 23 of 23; forged claim refused |
 | 2026-12-24 03:37:50 | 2439 | **The carry of SU(2) within the reach of its law.** `su2_carry_over_rungs_within_reach`: for every fixed number `k` of rungs, along couplings whose ratio `k` rungs apart tends to one, at pairs of distant cells within the reach of the law at the levels `j` and `j + k`, the two-point function at the level `j + k` is within `ε` times its size at the level `j` of its value there. No hypothesis on Wilson's law. | `4f46767`, 2026-12-24 03:47:42 | probe 18 of 18; forged claim refused |
 | 2026-12-24 03:58:48 and 04:37:00 | 2443, 2454 | **Cold boxes beyond every bound from chains of the hierarchy.** `unboundedCold_of_coldChains`, `unboundedCold_of_coldFactorChains`: `UnboundedCold` of the comparison of the boxes from cold chains at couplings beyond every bound (`ColdChainAt`, `ColdFactorChainAt`). The chains, with their bound of the curvature or of the shift along the move, are hypotheses. | `84df38e`, 2026-12-24 05:05:23 | probes 22 of 22 and 9 of 9; forged claims refused |
 | 2026-12-24 04:01:10 | 2444 | **The three theories of SU(2) from cold chains.** `su2_complete_of_coldChains_sandwich_excess_variance_and_two_carries`: the three structures for SU(2) from cold chains of the hierarchy at couplings beyond every bound, the sandwich above a threshold, the bundle of the second premise in the form of root 2432 and the tower statement. All four are hypotheses. | `84df38e`, 2026-12-24 05:05:23 | probe 4 of 4; forged claim refused |
@@ -47,10 +47,10 @@ hierarchy and the sandwich in the place of the cold schedule. No statement of th
 concludes these hypotheses. The record is of what is proved, by date.
 
 Main file: `Aperanton/ClayMasterAssembly4D.lean` (Lean 4.35.0, Mathlib at the revision pinned in
-`lake-manifest.json`). Library commit: `347f5260eb35ff58bc5585475c3757191e2b1e97`, 2026-12-24.
+`lake-manifest.json`). Library commit: `4013aa9964c156f91eeec92ee7a03fc25cf3a4b4`, 2026-12-25.
 The main file is the library's file as of commit `8fe940b75e1997b5697f10452d5dea5f543e1365`.
 
-The [index](INDEX.md) links all 2,379 Lean modules. Its first table lists the 1379 files
+The [index](INDEX.md) links all 2,495 Lean modules. Its first table lists the 1495 files
 beyond the first 1,000 shown on GitHub.
 
 The [sparse Wilson comparison](Aperanton/SparseWilson4D.lean) accompanies Sections 6.2
@@ -64,15 +64,15 @@ below).
 
 ## 1. What is in the folder
 
-* `Aperanton/`: 2,379 library modules. 914 are the main module and every library module it
-  imports, down to Mathlib. 1465 more are the modules cited beside the main file that it does not
+* `Aperanton/`: 2,495 library modules. 914 are the main module and every library module it
+  imports, down to Mathlib. 1581 more are the modules cited beside the main file that it does not
   import, with their imports; among them are the roots entered after the main file (section 4)
   and every module of the library that the preprint names.
   `MODULES.tab.txt` lists every module with its root line in the library and its place.
 * `Aperanton.lean`: the root file. It imports the main module, then the cited modules.
 * `lakefile.toml`, `lean-toolchain`, `lake-manifest.json`: the package files of the library.
 * `Probes/`: for each module that has one, the axiom probe `Axioms_<Module>.lean` and its
-  record `Axioms_<Module>.out` (3,120 files).
+  record `Axioms_<Module>.out` (3,308 files).
 * `records/`: the records of the five entries of the main module (the root builds, the probe
   runs, the compiles of the text alone before the entries).
 * `timeline/`: the dated records of the two folders of the library at the commit above. For each
@@ -94,7 +94,7 @@ files of the library at the commit above. The module list follows both `import` 
 1. Install `elan` (the Lean toolchain manager). The file `lean-toolchain` selects Lean 4.35.0.
 2. In this folder: `lake exe cache get` (the compiled files of Mathlib at the pinned revision).
 3. `lake build Aperanton.ClayMasterAssembly4D` compiles the main module and the 913 library
-   modules it imports. `lake build` compiles all 2,379.
+   modules it imports. `lake build` compiles all 2,495.
 4. The axioms: `lake env lean Probes/ClayMasterAssembly4D/Axioms_ClayMasterAssembly4D.lean`.
    Compare the output with `Probes/ClayMasterAssembly4D/Axioms_ClayMasterAssembly4D.out`:
    58 statements; 57 depend on `propext`, `Classical.choice`, `Quot.sound` and one
@@ -135,30 +135,33 @@ includes the exit code on the last line.
 A build of this folder from an empty `.lake` directory was not run before the folder was
 written. The files are the library's, and every import of a file of the folder is a file of the
 folder or of a pinned dependency (Mathlib, Batteries). The library's own records are the build of
-record. At the commit above the record of the last entry (`timeline/build_set1224kx.verdict.txt`)
-reads: the module of root 2472 built with no error line, and the root file of the commit, 2,472
+record. At the commit above the record of the last entry (`timeline/build_set1224xu.verdict.txt`)
+reads: the module of root 2586 built with no error line, and the root file of the commit, 2,586
 lines, elaborated as a file of imports with no error line.
 
 ## 4. The roots entered after the main file
 
-The library's root file has 2,472 lines at the commit above; the main file is root 1264. The 1208
-modules of the roots 1265 to 2472 are in this folder with their imports. 1011 of them have their
-probe in `Probes/`; 197 have none at the commit above. Each probe record
+The library's root file has 2,586 lines at the commit above; the main file is root 1264. The 1322
+modules of the roots 1265 to 2586 are in this folder with their imports. 1093 of them have their
+probe in `Probes/`; 229 have none at the commit above. Each probe record
 `Probes/<Module>/Axioms_<Module>.out` lists the axioms of every statement of its module; for the
-roots 1338 to 2472, 938 modules have a probe record (22,813 statements), and every statement of
+roots 1338 to 2586, 1020 modules have a probe record (24,498 statements), and every statement of
 these records depends on `propext`, `Classical.choice` and `Quot.sound` only.
 
-The 197 modules with no probe record are those of the roots 2131 to 2180, 2182 to 2186, 2190 to
-2191, 2193 to 2208, 2210 to 2211, 2213 to 2218, 2220 to 2221, 2223 to 2226, 2228, 2230 to 2231,
-2233 to 2236, 2238 to 2240, 2242, 2244 to 2245, 2247, 2249 to 2251, 2253 to 2264, 2266 to 2271,
-2273 to 2277, 2279 to 2281, 2283 to 2284, 2286, 2289 to 2290, 2294, 2296, 2300 to 2301, 2306,
-2310, 2315, 2320 to 2321, 2326, 2331, 2337, 2345, 2349, 2357 to 2358, 2360, 2363, 2367 to 2368,
-2371 to 2372, 2374 to 2375, 2377, 2380 to 2381, 2386 to 2387, 2389, 2392, 2401 to 2403, 2406 to
-2407, 2409 to 2415, 2417, 2419, 2423 to 2424, 2429, 2431, 2434, 2437 to 2438, 2445, 2449 to 2450,
-2455, 2465 to 2470. Each of them entered the library after `lake build` of the module ended with
-no error line and the root file, with the line of the module, elaborated as a file of imports with
-no error line: its record of entry in the library, a file `build_set<tag>.verdict.txt`, names the
-module and reads so. The run of `#print axioms` on the statements of these modules is owed.
+The 229 modules with no probe record are those of the roots 2131 to 2180, 2182 to 2186, 2190 to
+2191, 2193 to 2206, 2208, 2211, 2213 to 2216, 2218, 2221, 2223, 2225 to 2226, 2228, 2230 to 2231,
+2234 to 2236, 2239 to 2240, 2244 to 2245, 2247, 2249, 2251, 2253 to 2256, 2258, 2260, 2262 to
+2264, 2267 to 2268, 2270, 2273, 2275 to 2277, 2279, 2281, 2284, 2286, 2289 to 2290, 2294, 2296,
+2300 to 2301, 2306, 2310, 2315, 2320 to 2321, 2326, 2331, 2337, 2345, 2349, 2357 to 2358, 2360,
+2363, 2367 to 2368, 2371 to 2372, 2374 to 2375, 2377, 2380 to 2381, 2386 to 2387, 2389, 2392, 2401
+to 2403, 2406 to 2407, 2409 to 2415, 2417, 2419, 2423 to 2424, 2429, 2431, 2437 to 2438, 2445,
+2449 to 2450, 2466, 2469, 2474, 2477, 2482, 2484, 2486 to 2487, 2493 to 2494, 2499 to 2501, 2503
+to 2504, 2507, 2512 to 2517, 2521 to 2524, 2527, 2531, 2537, 2539, 2543, 2545 to 2547, 2550, 2553
+to 2557, 2560 to 2564, 2566 to 2576, 2583, 2586. Each of them entered the library after
+`lake build` of the module ended with no error line and the root file, with the line of the
+module, elaborated as a file of imports with no error line: its record of entry in the library, a
+file `build_set<tag>.verdict.txt`, names the module and reads so. The run of `#print axioms` on
+the statements of these modules is owed.
 
 The roots entered on 2026-12-15:
 
@@ -816,13 +819,13 @@ interval of root 1973.
   a block at a distance between `4` and `M − 1` from `z₀`, a set that carries no hypothesis
   (`concentricBall_second_variation_of_farPlaquettes_le`).
 
-The roots entered after those, on 2026-12-22 and on 2026-12-23 and on 2026-12-24 (2020 to 2472),
-from 2026-12-22 06:05:49 to 2026-12-24 06:44:50 at the offset −05:00 from UTC. Each module's
-header states its statements with every hypothesis they take, and the table below lists the
-modules. For each root, `timeline/ROOTS.tsv` gives the commit of the library that entered it and
-the time of that commit; the second list below gives that time and the subject of the module for
-each of these 453 roots. The first bullets cite statements of these roots on the first rung of
-SU(2), in the notation of the bullets on the roots 1978 to 2019: the slice is
+The roots entered after those, on 2026-12-22 and on 2026-12-23 and on 2026-12-24 and on 2026-12-25
+(2020 to 2586), from 2026-12-22 06:05:49 to 2026-12-25 09:49:55 at the offset −05:00 from UTC.
+Each module's header states its statements with every hypothesis they take, and the table below
+lists the modules. For each root, `timeline/ROOTS.tsv` gives the commit of the library that
+entered it and the time of that commit; the second list below gives that time and the subject of
+the module for each of these 567 roots. The first bullets cite statements of these roots on the
+first rung of SU(2), in the notation of the bullets on the roots 1978 to 2019: the slice is
 `fun _ : Fin 3 ↦ 2 * 2`, the weight of the slice is `spatW SU2Group (wilsonP χ β) V`, `q` is its
 integral over the slice, and the window is `32956/100000 ≤ β ≤ 32957/100000`. The bullets after
 them cite statements of later roots on the link force of SU(2) in four dimensions: there `N` is a
@@ -1061,9 +1064,10 @@ end theorem of root 1594.
   that for every `M ≥ M₁` the swap defect at `1/10` on the side `M` is at most `1/700` and the
   swap defect at that step on the side `2 * M` is at most the swap defect at `1/10` on the side
   `M` plus `1/700`. Its probe was run on 2026-12-23 and names the three standard axioms alone
-  (propext, Classical.choice, Quot.sound); its forged claim is owed.
+  (propext, Classical.choice, Quot.sound); its forged claim was refused by the kernel on
+  2026-12-24.
 
-The day and the time of entry (offset −05:00) and the subject of each root from 2020 to 2472:
+The day and the time of entry (offset −05:00) and the subject of each root from 2020 to 2586:
 
 * 2020, 2026-12-22 06:05:49: the second moment of a walk of SU(2) that may repeat the links off
   its free set.
@@ -1977,6 +1981,249 @@ The day and the time of entry (offset −05:00) and the subject of each root fro
   SU(2) from the steps of its two-point function beyond the reach of its law.
 * 2472, 2026-12-24 06:44:50: the end theorem of SU(2) with the steps of its two-point function and
   two limits of its stress field.
+* 2473, 2026-12-24 06:48:26: the layer of SU(2) cut at a spin, less the terms of the closed walks
+  of four links, is the sum over the other choices of spins.
+* 2474, 2026-12-24 07:01:38: the two hypotheses of the ladder step of root 2284 for the
+  sixteen-offset readings at every level.
+* 2475, 2026-12-24 07:14:32: the second rung of SU(2) from the sum over the pairs of the other
+  choices of spins of the layer.
+* 2476, 2026-12-24 07:16:49: the second rung of SU(2) from the near pairs of the other choices of
+  spins and their conditional means.
+* 2477, 2026-12-24 07:22:33: the two hypotheses of the ladder step of root 2284 for the stapled
+  readings at every level, from the contraction of the stapled average modulo gradients.
+* 2478, 2026-12-24 07:42:09: the mean over three sides of a square of SU(2) of its character with
+  a member at the fourth side is a level at most 0.38 times the character at a member, on the
+  window of the second rung.
+* 2479, 2026-12-24 07:53:33: the law of the fifteen for the waves of a box, and the crossing
+  number of light.
+* 2480, 2026-12-24 08:14:04: the pin of a ladder level from two-sided ratios across clean screens,
+  in the ladder's own letters.
+* 2481, 2026-12-24 08:24:31: the mean over six links of the walk round two squares of SU(2) with
+  far sides has a size at most 0.2888 at every outside field, on the window of the second rung,
+  over any list with no repetition that holds the six links.
+* 2482, 2026-12-24 08:28:09: the stapled average of the block step (root 485) is the stapled
+  reading of root 1516; its contraction 17/36 modulo gradients on real and on Euclidean link
+  fields; the two hypotheses of the ladder of root 2284 for the stapled readings at every level
+  with no hypothesis on the reading.
+* 2483, 2026-12-24 08:29:50: the moments of the annulus mean, in fixed orders, from bounds of the
+  ladder's terms outside events.
+* 2484, 2026-12-24 08:32:02: the Gaussian part of the exponent of a ladder from below by the
+  parallel form of its top level, in the stapled readings of the kernel, with the coefficient of
+  the curl form kept up to one additive term and no number of levels in the constants.
+* 2485, 2026-12-24 09:02:54: the second mirror of the crossed box, and the endless world of one
+  cold box.
+* 2486, 2026-12-24 09:44:12: the form of j block steps of root 872 from below by the parallel form
+  of its level, and by one multiple of the curl form, at every depth j, with no number of steps in
+  the constants.
+* 2487, 2026-12-24 09:46:48: the end of the hierarchy of every compact connected group is the
+  constant weight, and its boxes of every side are cold there, from every setting, with no
+  hypothesis on the law.
+* 2488, 2026-12-24 09:48:32: the moments of the annulus mean with the top level supplied, from the
+  moments of the ladder's terms below it.
+* 2489, 2026-12-24 09:51:04: the end theorems of SU(2) with the moment bounds of the annulus mean,
+  the steps of the two-point function and each four-point form.
+* 2490, 2026-12-24 10:02:17: the end theorem of SU(2) on the bundle of root 2472 from the entered
+  forms of the first premise that ask less than a cold schedule.
+* 2491, 2026-12-24 10:12:11: the sector of a closed walk of any length through different sites in
+  the spin expansion of the layer of SU(2).
+* 2492, 2026-12-24 10:16:06: a cold two-loop schedule of SU(2) from each entered form of the first
+  premise that asks less, as a statement of its own, and the end theorem of SU(2) on the bundle of
+  root 2489 from those forms.
+* 2493, 2026-12-24 10:23:21: the midpoint clause is the invariance of the correlators at a
+  logarithmic resolution, at every number of points by itself.
+* 2494, 2026-12-24 10:26:37: the bilinear curvature of SU(2) as the dot product of the Pauli
+  readings of its two plaquettes.
+* 2495, 2026-12-24 10:29:14: the end statement of every simply connected group with the moment
+  bounds of the annulus mean, the law and the carry of the two-point function and the excess at
+  the large rungs.
+* 2496, 2026-12-24 10:32:56: the pair of two stress cubes of SU(2) at the scale of the lattice,
+  with its kernel, its sign and its constant.
+* 2497, 2026-12-24 10:38:05: the second mirror of the cube of a cold box, and along a cold
+  schedule.
+* 2498, 2026-12-24 10:42:48: the third cumulant through a ladder of rungs, an exact identity.
+* 2499, 2026-12-24 10:48:12: the dual of the form of j block steps is exact at every depth.
+* 2500, 2026-12-24 10:55:40: o(4) covariance of a finite family of many-point functions from one
+  turn at short separations, with the matrices of any continuous representation.
+* 2501, 2026-12-24 10:59:53: the Wick estimate for four signed Wilson currents of two colours in
+  an axial chart.
+* 2502, 2026-12-24 11:07:52: the cold sequence with summable two-loop steps from summable relative
+  rates of the slope along the stapled tilt at the rungs of the two-loop orbit, and a cold
+  two-loop schedule and the end theorem of SU(2) from them.
+* 2503, 2026-12-24 11:10:12: the pairing of a current with the potential of another under the form
+  of j block steps (kappa times the covariance of two observables of the Gaussian part of a level)
+  is the pairing of the curls of the two finest potentials plus one local term for each step, and
+  at a separation free of the depth the local terms vanish.
+* 2504, 2026-12-24 11:12:33: the corner bilinears of the unit cube of SU(2) as pairs of signed
+  currents in the axial chart.
+* 2505, 2026-12-24 11:14:23: the joint weight of the bad cells of a block step from any fine
+  weight.
+* 2506, 2026-12-24 11:18:17: the kernel of a stress cube and two cubes in a cone round the axis,
+  and the third cumulant of two cube fields and a stress cube of SU(2) there.
+* 2507, 2026-12-24 11:20:17: the midpoint clause at one number of points is the invariance of the
+  limits of the correlators under o(4).
+* 2508, 2026-12-24 11:22:26: each zoom of the box stands alone.
+* 2509, 2026-12-24 11:32:24: the open step, one zoom at a time.
+* 2510, 2026-12-24 11:37:04: the end theorem of every simply connected group and a cold two-loop
+  schedule of SU(2), from each zoom of the hierarchy alone.
+* 2511, 2026-12-24 11:45:42: the moments of the annulus mean from weighted pairings of the field
+  with functions of the outside.
+* 2512, 2026-12-24 12:02:03: the turns of the plane from two mirrors, for functions of any number
+  of points, when each insertion costs fewer than four powers of its spread.
+* 2513, 2026-12-24 12:04:05: the evolutions along the two light rays of a datum whose spectrum
+  lies in the cone.
+* 2514, 2026-12-24 12:19:40: the cone of the spectrum of a vector that a second mirror reads.
+* 2515, 2026-12-24 12:21:11: a function of labelled places of the plane with two mirrors turns by
+  every angle.
+* 2516, 2026-12-24 14:03:20: the form of j block steps satisfies the parallelogram law at every
+  depth, and a potential solves the equation of the form.
+* 2517, 2026-12-24 14:09:24: the pair of two corner bilinears of SU(2) in one chart and the
+  lattice projection.
+* 2518, 2026-12-24 14:14:03: the excess of the third cumulant of two cubes and a stress cube of
+  SU(2) over its pairs, at the scale of the lattice, with no hypothesis.
+* 2519, 2026-12-24 14:25:09: the rung numbers of the excess with the stress field as sums over the
+  cells, and the component t00 of the stress field under the reflection of the time.
+* 2520, 2026-12-24 14:27:08: the two-sided ratio of the means of a nonnegative pickup at two
+  exteriors for layers with exponentially decaying couplings.
+* 2521, 2026-12-24 14:30:57: the pair of two words of corner bilinears of SU(2) in one chart, with
+  its kernel; the pseudoscalar field and the component (0, 1) of the stress field as words.
+* 2522, 2026-12-24 14:33:21: the scale of the pair of two words of corner bilinears of SU(2) on
+  the power window.
+* 2523, 2026-12-24 14:40:34: the laws of the pseudoscalar field and of the component (0, 1) of the
+  stress field of SU(2) at the scale of the lattice, with their constants and their signs.
+* 2524, 2026-12-24 14:43:54: the form of j block steps is at least the curl form with the
+  coefficient one, less terms in the squared norm of the maxwell current, at every depth.
+* 2525, 2026-12-24 14:48:22: the excess of a third cumulant over its pairs for weighted sums over
+  cells.
+* 2526, 2026-12-24 14:51:46: tubes round the axis and the bounds of the cell pairs and triples
+  over them.
+* 2527, 2026-12-24 14:53:52: a chain of smeared insertions gains half the transverse dimension for
+  each.
+* 2528, 2026-12-24 15:01:10: the chart form of a conditional mean over a region for any positive
+  fine weight.
+* 2529, 2026-12-24 15:12:01: the levels of a function of a time and a length from its positivity
+  in the mirror of the time, and the round function from two positivities.
+* 2530, 2026-12-24 15:14:36: the floors of the reflected pairs of the pseudoscalar and stress
+  fields of SU(2) from a carry.
+* 2531, 2026-12-24 15:17:42: the form of j block steps on a profile of one coordinate is at least
+  its squared increments with the coefficient one, less a multiple of its squared second
+  increments that is free of the depth.
+* 2532, 2026-12-24 15:21:45: the excess at the large rungs with the stress field from the laws of
+  the cells of the rungs.
+* 2533, 2026-12-24 15:25:21: the excess for weighted sums over three thin tubes of SU(2), at the
+  scale of the lattice, with no hypothesis.
+* 2534, 2026-12-24 15:27:24: the covariance of the stapled block kernel under the permutations of
+  the axes.
+* 2535, 2026-12-24 15:30:23: positive sums of a kernel summed along paths against a weight.
+* 2536, 2026-12-24 15:33:29: the ratio of the chart means of an annulus at two exteriors for any
+  positive fine weight.
+* 2537, 2026-12-24 15:36:32: the stapled average of a profile of one coordinate is the profile of
+  its pair sums plus a gradient, and the form of j + 1 block steps on the profile of the pair sums
+  is at most the form of j block steps on the profile.
+* 2538, 2026-12-24 15:41:47: the invariance under o(4) of a function of one separation from its
+  positivity in two mirrors.
+* 2539, 2026-12-24 15:45:16: the limits of the correlators of the cube field have two mirrors and
+  the symmetries of the lattice, for words of any length.
+* 2540, 2026-12-24 15:56:26: the laws of the cells of the large rungs from one level and the
+  carries of its cell numbers.
+* 2541, 2026-12-24 16:06:55: the bounds of the six numbers of single cells of SU(2) on the axis,
+  and the comparison under carries.
+* 2542, 2026-12-24 16:13:33: the law of the difference of two curvature components of SU(2) at the
+  scale of the lattice.
+* 2543, 2026-12-24 16:18:50: the form of j block steps on a real profile of one coordinate is at
+  most its squared increments plus a sixth of its squared second and third increments, at every
+  depth; with the lower side the classical stiffness of the tower on profiles is one from both
+  sides.
+* 2544, 2026-12-24 16:21:57: the reflection asymptotics from shift differences, with coefficients
+  that may grow.
+* 2545, 2026-12-24 16:33:42: the form of j block steps is unchanged by the shifts of the lattice,
+  and so is its polar on single links.
+* 2546, 2026-12-24 16:35:19: sum rules of the two regularity predicates of exponentially coupled
+  layers.
+* 2547, 2026-12-24 16:37:39: the form of j block steps on a real profile of one coordinate is at
+  least its squared increments with the coefficient one plus a coefficient times its squared
+  second increments, at every depth, by the chain of the potentials of its maxwell current in
+  closed form.
+* 2548, 2026-12-25 01:52:00: the reduction of the free base tower at the class law with growing
+  curvature multipliers.
+* 2549, 2026-12-25 02:01:36: the laws of the cells of the large rungs from one level with the
+  carries of the pair of the stress field and of the triple up to a factor of the stress field of
+  the rung.
+* 2550, 2026-12-25 02:16:43: the tower statement at the class law with growing curvature
+  multipliers, and its two welds.
+* 2551, 2026-12-25 02:23:09: the excess at the large rungs of SU(2) from the carries of its three
+  cell numbers on the axis.
+* 2552, 2026-12-25 02:27:36: the end theorem of SU(2) with the annulus moments, the two-point
+  steps and the carries of the stress excess on the axis.
+* 2553, 2026-12-25 02:31:51: the tower with the four kinds of curvature rows, and its laws at the
+  class with growth.
+* 2554, 2026-12-25 02:34:43: the rows of the tower with four kinds at the two tags of the
+  difference of curvature components.
+* 2555, 2026-12-25 02:44:13: the end theorems of the library at the tower statement with growing
+  curvature multipliers.
+* 2556, 2026-12-25 03:01:50: the third floor of the tower with four kinds from the pair of the
+  difference field, and its state.
+* 2557, 2026-12-25 03:08:22: the first member of conjunct 43 for the four-kind tower of SU(2) from
+  the carry of the pair of the difference field.
+* 2558, 2026-12-25 03:16:41: the excess at the large rungs from the smeared numbers of one level
+  and their carries.
+* 2559, 2026-12-25 03:22:34: the excess at the large rungs of SU(2) from the carries of the
+  smeared numbers on the axis, and the end theorem of SU(2) with them.
+* 2560, 2026-12-25 03:25:01: the reduction of the free base tower with growing curvature
+  multipliers at a base exponent.
+* 2561, 2026-12-25 03:30:14: the tower statement with growing curvature multipliers at a base
+  exponent.
+* 2562, 2026-12-25 03:35:14: the end theorems of the library at the tower statement with growth at
+  a base exponent.
+* 2563, 2026-12-25 03:37:00: a family of many-point functions of the four-space with two mirrors
+  and the symmetries of the lattice is invariant under o(4), at every number of points.
+* 2564, 2026-12-25 03:39:21: the laws of the tower with four kinds at the class with growth at a
+  base exponent.
+* 2565, 2026-12-25 03:43:19: the carries of the smeared numbers on the axis from their steps over
+  single rungs.
+* 2566, 2026-12-25 03:45:32: conjuncts 41 and 42 for the four-kind tower of SU(2) from the two
+  carries.
+* 2567, 2026-12-25 03:48:48: the tower statement at a base exponent for SU(2) from three carries
+  and its other conjuncts.
+* 2568, 2026-12-25 04:04:11: the midpoint clause of the second premise at every number of points
+  from a product bound and a common modulus of the correlators, along a cold schedule, and the end
+  theorem in that form.
+* 2569, 2026-12-25 04:09:07: the end theorem of SU(2) with three tower carries and the remaining
+  conjuncts of the named tower in the place of the tower statement.
+* 2570, 2026-12-25 04:11:14: the carries of the three tower pairs of SU(2) from their steps over
+  single rungs.
+* 2571, 2026-12-25 04:18:47: five statements in the place of the remaining conjuncts of the tower
+  statement.
+* 2572, 2026-12-25 04:22:19: the end theorem of SU(2) with steps over single rungs and the five
+  statements of the tower.
+* 2573, 2026-12-25 04:41:58: the pair of a centred field from the bound of its annulus conditional
+  on an event.
+* 2574, 2026-12-25 04:44:08: the carries of the three tower pairs of SU(2) from steps at
+  infinitely many levels, and the end theorem with them.
+* 2575, 2026-12-25 04:49:24: the pair of a raw channel of a tower from the bound of its annulus
+  conditionals.
+* 2576, 2026-12-25 05:43:40: the end theorem of SU(2) on every base tower of the class with the
+  two rows the carries read.
+* 2577, 2026-12-25 06:49:51: the lattice stress field with the sign of its diagonal components
+  changed.
+* 2578, 2026-12-25 06:55:12: floors of the reflected pairs on every base tower with a free
+  off-diagonal stress factor.
+* 2579, 2026-12-25 08:06:39: the lattice stress field of SU(2) on constant fields of one colour,
+  and the law of a tensor at the second order.
+* 2580, 2026-12-25 08:23:48: no pair of positive multipliers makes the second order of the stress
+  row turn as a tensor.
+* 2581, 2026-12-25 09:03:52: every limit of the two-point functions of the rungs is invariant
+  under o(4), from the two mirrors, the moment bounds of the annulus and the coarse law at short
+  distances.
+* 2582, 2026-12-25 09:11:34: further laws of the lattice stress field with the sign of its
+  diagonal changed.
+* 2583, 2026-12-25 09:20:28: the quotient of two pickups of the inner block of exponentially
+  coupled layers.
+* 2584, 2026-12-25 09:32:42: the midpoint clause from the product bound from three points on,
+  along a cold schedule, and the end theorem in that form.
+* 2585, 2026-12-25 09:43:10: the four pairings of the stress excess on the axis from the carry of
+  the two-point function.
+* 2586, 2026-12-25 09:49:55: the quotient of two pickups of an annulus at two exteriors and two
+  coarse fields, with pickups that read every shell.
 
 | root | module |
 |---|---|
@@ -3188,3 +3435,117 @@ The day and the time of entry (offset −05:00) and the subject of each root fro
 | 2470 | `PairingOfTheMeanOfTheWordOfThreeSidesOfASquareOfSU2WithEveryMemberAtTheSecondWindow4D` |
 | 2471 | `LimitsOfTheReflectedPairingsOfTheSmearedCubeFieldsOfSU2FromItsTwoPointSteps4D` |
 | 2472 | `EndTheoremOfSU2WithTheStepsOfItsTwoPointFunctionAndTwoLimitsOfItsStressField4D` |
+| 2473 | `CutLayerOfSU2LessTheTermsOfTheFourLinkWalksIsASumOverTheOtherChoicesOfSpins4D` |
+| 2474 | `TwoHypothesesOfTheLadderStepForTheSixteenOffsetReadingsAtEveryLevel4D` |
+| 2475 | `SecondRungOfSU2FromTheSumOverThePairsOfTheOtherChoicesOfSpinsOfTheLayer4D` |
+| 2476 | `SecondRungOfSU2FromTheNearPairsOfTheOtherChoicesAndTheirConditionalMeans4D` |
+| 2477 | `CurlBoundOfTheIteratedStapledAverageFromItsContractionModuloGradients4D` |
+| 2478 | `MeanOfTheWordOfThreeSidesOfASquareOfSU2IsALevelTimesAMemberAtTheSecondWindow4D` |
+| 2479 | `LawOfTheFifteenForTheWavesOfABoxAndTheCrossingNumberOfLight4D` |
+| 2480 | `PinOfALadderLevelFromTwoSidedRatiosAcrossCleanScreensInTheLaddersOwnLetters4D` |
+| 2481 | `MeanOverSixLinksOfTheWalkRoundTwoSquaresOfSU2WithFarSidesAtTheSecondWindow4D` |
+| 2482 | `StapledAverageOfTheBlockStepIsTheStapledReadingAndContractsOnEuclideanFields4D` |
+| 2483 | `AnnulusMomentsInFixedOrdersFromBoundsOfTheLadderTermsOutsideEvents4D` |
+| 2484 | `GaussianPartOfALadderFromBelowByTheParallelFormOfItsTopLevelInStapledReadings4D` |
+| 2485 | `SecondMirrorOfTheCrossedBoxAndTheEndlessWorld4D` |
+| 2486 | `IteratedBlockSchurFormFromBelowByTheParallelFormOfItsLevelAtEveryDepth4D` |
+| 2487 | `EndOfTheHierarchyOfEveryCompactConnectedGroupIsTheConstantWeight4D` |
+| 2488 | `AnnulusMomentsWithTheTopLevelSuppliedFromMomentsOfTheLadderTermsBelow4D` |
+| 2489 | `EndTheoremsOfSU2WithTheAnnulusMomentsTheTwoPointStepsAndEachFourPointForm4D` |
+| 2490 | `EndTheoremOfSU2FromOneColdBoxAboveAThresholdAndTheEndpointBoundsOfTheDoubledBox4D` |
+| 2491 | `SectorOfAnyClosedWalkThroughDifferentSitesInTheSpinExpansionOfTheLayerOfSU24D` |
+| 2492 | `EndTheoremOfSU2OnTheAnnulusMomentsAndStressExcessFromTheFormsOfTheFirstPremise4D` |
+| 2493 | `MidpointClauseIsInvarianceOfTheCorrelatorsAtALogarithmicResolution4D` |
+| 2494 | `BilinearCurvatureOfSU2AsTheDotProductOfThePauliReadingsOfItsTwoPlaquettes4D` |
+| 2495 | `EndTheoremOfEveryGroupWithTheAnnulusMomentsTheLawAndCarryAndTheStressExcess4D` |
+| 2496 | `PairOfTwoStressCubesOfSU2AtTheScaleOfTheLatticeWithItsKernel4D` |
+| 2497 | `SecondMirrorOfTheCubeOfAColdBoxAndAlongAColdSchedule4D` |
+| 2498 | `ThirdCumulantThroughALadderOfRungs4D` |
+| 2499 | `PotentialOfACurrentUnderTheFormOfJBlockStepsWithTheSumOfTheCompliances4D` |
+| 2500 | `O4CovarianceOfAFiniteFamilyOfManyPointFunctionsFromOneTurnAtShortSeparations4D` |
+| 2501 | `WickEstimateForFourSignedWilsonCurrentsOfTwoColoursInAnAxialChart4D` |
+| 2502 | `ColdSequenceFromSummableRelativeRatesOfTheSlopeAlongTheTiltOnTheTwoLoopOrbit4D` |
+| 2503 | `PairingOfACurrentWithThePotentialOfAnotherAndItsLocalTermsAtASeparation4D` |
+| 2504 | `CornerBilinearsOfTheUnitCubeOfSU2AsPairsOfSignedCurrentsInTheAxialChart4D` |
+| 2505 | `JointWeightOfTheBadCellsOfAStepFromAnyFineWeight4D` |
+| 2506 | `KernelOfAStressCubeAndTwoCubesInAConeRoundTheAxis4D` |
+| 2507 | `MidpointClauseIsTheInvarianceOfTheLimitsOfTheCorrelators4D` |
+| 2508 | `EachZoomOfTheBoxStandsAlone4D` |
+| 2509 | `TheOpenStepOneZoomAtATime4D` |
+| 2510 | `EndTheoremOfEveryGroupAndColdScheduleOfSU2FromEachZoomOfTheHierarchyAlone4D` |
+| 2511 | `MomentsOfTheAnnulusMeanFromWeightedPairingsOfTheFieldWithFunctionsOfTheOutside4D` |
+| 2512 | `TurnsOfThePlaneFromTwoMirrorsAndFewerThanFourPowersForEachInsertion4D` |
+| 2513 | `EvolutionsAlongTheTwoLightRaysOfADatumWithItsSpectrumInTheCone4D` |
+| 2514 | `ConeOfTheSpectrumOfAVectorThatASecondMirrorReads4D` |
+| 2515 | `TurnsOfAFunctionOfLabelledPlacesOfThePlaneWithTwoMirrors4D` |
+| 2516 | `FormOfJBlockStepsSatisfiesTheParallelogramLawAndTheEquationOfAPotential4D` |
+| 2517 | `PairOfTwoCornerBilinearsOfSU2InOneChartAndTheLatticeProjection4D` |
+| 2518 | `ExcessOfTheThirdCumulantWithAStressCubeOverThePairsOfSU2AtTheLatticeScale4D` |
+| 2519 | `RungNumbersOfTheExcessWithTheStressFieldAsSumsOverTheCells4D` |
+| 2520 | `ExponentiallyCoupledLayersNonnegativePickupRatioTwoExteriors4D` |
+| 2521 | `PairOfTwoWordsOfCornerBilinearsOfSU2InOneChartWithItsKernel4D` |
+| 2522 | `ScaleOfThePairOfTwoWordsOfCornerBilinearsOfSU2OnThePowerWindow4D` |
+| 2523 | `LawsOfThePseudoscalarFieldAndOfAStressComponentOfSU2AtTheScaleOfTheLattice4D` |
+| 2524 | `FormOfJBlockStepsFromBelowByTheCurlFormWithTheCoefficientOneAtEveryDepth4D` |
+| 2525 | `ExcessOverThePairsForWeightedSumsOverCells4D` |
+| 2526 | `TubesRoundTheAxisAndTheBoundsOfTheCellPairsAndTriplesOverThem4D` |
+| 2527 | `ChainOfSmearedInsertionsGainsHalfTheTransverseDimensionForEach4D` |
+| 2528 | `ChartFormOfARegionalConditionalMeanForAnyPositiveFineWeight4D` |
+| 2529 | `LevelsOfAFunctionOfTimeAndLengthFromItsPositivityInTheMirrorOfTheTime4D` |
+| 2530 | `FloorsOfTheReflectedPairsOfThePseudoscalarAndStressFieldsOfSU2FromACarry4D` |
+| 2531 | `FormOfJBlockStepsOnAProfileOfOneCoordinateFromBelowByItsSquaredIncrements4D` |
+| 2532 | `ExcessAtTheLargeRungsWithTheStressFieldFromTheLawsOfTheCellsOfTheRungs4D` |
+| 2533 | `ExcessForWeightedSumsOverThreeThinTubesOfSU2AtTheLatticeScale4D` |
+| 2534 | `CovarianceOfTheStapledBlockKernelUnderThePermutationsOfTheAxes4D` |
+| 2535 | `PositiveSumsOfAKernelSummedAlongPathsAgainstAWeight4D` |
+| 2536 | `AnnulusChartMeanRatioAtTwoExteriorsForAnyPositiveFineWeight4D` |
+| 2537 | `StapledAverageOfAProfileOfOneCoordinateIsTheProfileOfItsPairSumsPlusAGradient4D` |
+| 2538 | `O4InvarianceOfAFunctionOfOneSeparationFromItsPositivityInTwoMirrors4D` |
+| 2539 | `LimitsOfTheCorrelatorsHaveTwoMirrorsAndTheSymmetriesOfTheLattice4D` |
+| 2540 | `LawsOfTheCellsOfTheLargeRungsFromOneLevelAndTheCarriesOfItsCellNumbers4D` |
+| 2541 | `BoundsOfTheSixNumbersOfSingleCellsOfSU2OnTheAxisAndTheComparisonUnderCarries4D` |
+| 2542 | `LawOfTheDifferenceOfTwoCurvatureComponentsOfSU2AtTheScaleOfTheLattice4D` |
+| 2543 | `FormOfJBlockStepsOnAProfileOfOneCoordinateFromAboveByItsIncrementsAtEveryDepth4D` |
+| 2544 | `ReflectionAsymptoticsFromShiftDifferencesWithGrowingCoefficients4D` |
+| 2545 | `FormOfJBlockStepsIsUnchangedByTheShiftsOfTheLatticeAndSoIsItsPolar4D` |
+| 2546 | `SumRulesOfTheTwoRegularityPredicatesOfExponentiallyCoupledLayers4D` |
+| 2547 | `FormOfJBlockStepsOnAProfileFromBelowByTheChainOfPotentialsOfItsMaxwellCurrent4D` |
+| 2548 | `FreeBaseTowerReductionAtTheClassLawWithGrowingCurvatureMultipliers4D` |
+| 2549 | `LawsOfTheCellsOfTheLargeRungsFromOneLevelWithTheStressCarriesUpToAFactor4D` |
+| 2550 | `TowerStatementAtTheClassLawWithGrowingCurvatureMultipliers4D` |
+| 2551 | `ExcessAtTheLargeRungsOfSU2FromTheCarriesOfItsThreeCellNumbersOnTheAxis4D` |
+| 2552 | `EndTheoremOfSU2WithTheAnnulusMomentsTheTwoPointStepsAndTheStressAxisCarry4D` |
+| 2553 | `TowerWithTheFourKindsOfCurvatureRowsAndItsLawsAtTheClassWithGrowth4D` |
+| 2554 | `RowsOfTheTowerWithFourKindsAtTheTwoTagsOfTheDifferenceOfCurvatureComponents4D` |
+| 2555 | `EndTheoremsOfTheLibraryAtTheTowerStatementWithGrowingCurvatureMultipliers4D` |
+| 2556 | `ThirdFloorOfTheTowerWithFourKindsFromThePairOfTheDifferenceFieldAndItsState4D` |
+| 2557 | `FirstMemberOfConjunct43ForTheFourKindTowerOfSU2FromTheCarryOfTheDifferencePair4D` |
+| 2558 | `ExcessAtTheLargeRungsFromTheSmearedNumbersOfOneLevelAndTheirCarries4D` |
+| 2559 | `ExcessAtTheLargeRungsOfSU2FromTheCarriesOfTheSmearedNumbersOnTheAxis4D` |
+| 2560 | `FreeBaseTowerReductionWithGrowingCurvatureMultipliersAtABaseExponent4D` |
+| 2561 | `TowerStatementWithGrowingCurvatureMultipliersAtABaseExponent4D` |
+| 2562 | `EndTheoremsOfTheLibraryAtTheTowerStatementWithGrowthAtABaseExponent4D` |
+| 2563 | `ManyPointFunctionsWithTwoMirrorsAndTheLatticeSymmetriesAreInvariantUnderRotations4D` |
+| 2564 | `LawsOfTheTowerWithFourKindsAtTheClassWithGrowthAtABaseExponent4D` |
+| 2565 | `CarriesOfTheSmearedNumbersOnTheAxisFromTheirStepsOverSingleRungs4D` |
+| 2566 | `ConjunctsFortyOneAndFortyTwoForTheFourKindTowerOfSU2FromTheTwoCarries4D` |
+| 2567 | `TowerStatementAtABaseExponentForSU2FromThreeCarriesAndItsOtherConjuncts4D` |
+| 2568 | `MidpointClauseFromTheProductBoundAndTheModulusAlongAColdSchedule4D` |
+| 2569 | `EndTheoremOfSU2WithThreeTowerCarriesAndTheRemainingConjunctsOfTheNamedTower4D` |
+| 2570 | `CarriesOfTheThreeTowerPairsOfSU2FromTheirStepsOverSingleRungs4D` |
+| 2571 | `FiveStatementsInThePlaceOfTheRemainingConjunctsOfTheTowerStatement4D` |
+| 2572 | `EndTheoremOfSU2WithStepsOverSingleRungsAndTheFiveStatementsOfTheTower4D` |
+| 2573 | `PairOfACentredFieldFromTheBoundOfItsAnnulusConditionalOnAnEvent4D` |
+| 2574 | `CarriesOfTheThreeTowerPairsOfSU2FromStepsAtInfinitelyManyLevels4D` |
+| 2575 | `PairOfARawChannelOfATowerFromTheBoundOfItsAnnulusConditionals4D` |
+| 2576 | `EndTheoremOfSU2OnEveryBaseTowerOfTheClassWithTheTwoRowsTheCarriesRead4D` |
+| 2577 | `LatticeStressFieldWithTheSignOfItsDiagonalComponentsChanged4D` |
+| 2578 | `FloorsOfTheReflectedPairsOnEveryBaseTowerWithAFreeOffDiagonalStressFactor4D` |
+| 2579 | `LatticeStressFieldOfSU2OnConstantFieldsOfOneColourAndTheTensorLawAtSecondOrder4D` |
+| 2580 | `NoPairOfPositiveMultipliersMakesTheSecondOrderOfTheStressRowTurnAsATensor4D` |
+| 2581 | `LimitsOfTheTwoPointFunctionsAreInvariantUnderO4FromTwoMirrorsAndTheLawOnTheAxis4D` |
+| 2582 | `FurtherLawsOfTheLatticeStressFieldWithTheSignOfItsDiagonalChanged4D` |
+| 2583 | `QuotientOfTwoPickupsOfTheInnerBlockOfExponentiallyCoupledLayers4D` |
+| 2584 | `MidpointClauseFromTheProductBoundFromThreePointsOnAlongAColdSchedule4D` |
+| 2585 | `FourPairingsOfTheStressExcessOnTheAxisFromTheCarryOfTheTwoPointFunction4D` |
+| 2586 | `QuotientOfTwoPickupsOfAnAnnulusAtTwoExteriorsAndTwoCoarseFields4D` |

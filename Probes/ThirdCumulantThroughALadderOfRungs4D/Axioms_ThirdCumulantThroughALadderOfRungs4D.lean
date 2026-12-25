@@ -1,0 +1,14 @@
+import Aperanton.ThirdCumulantThroughALadderOfRungs4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.ThirdCumulantThroughALadderOfRungs4D.cum3Of
+#print axioms Aperanton.ThirdCumulantThroughALadderOfRungs4D.wCum3_eq_cum3Of
+#print axioms Aperanton.ThirdCumulantThroughALadderOfRungs4D.tripleDefect
+#print axioms Aperanton.ThirdCumulantThroughALadderOfRungs4D.cum3Of_fine_sub_cum3Of_pinnedBlock
+#print axioms Aperanton.ThirdCumulantThroughALadderOfRungs4D.condCov
+#print axioms Aperanton.ThirdCumulantThroughALadderOfRungs4D.condCum3
+#print axioms Aperanton.ThirdCumulantThroughALadderOfRungs4D.condCum3_eq
+#print axioms Aperanton.ThirdCumulantThroughALadderOfRungs4D.ladderCov
+#print axioms Aperanton.ThirdCumulantThroughALadderOfRungs4D.wCum3_through_ladder
+#print axioms Aperanton.ThirdCumulantThroughALadderOfRungs4D.reflCumulant3_through_ladder

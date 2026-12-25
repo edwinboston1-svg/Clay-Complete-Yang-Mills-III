@@ -1,0 +1,106 @@
+'Aperanton.RotationInvarianceOfAManyPointFunctionAtEverySeparationFromShortSeparations4D.eq_on_Ioi_of_eq_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionAtEverySeparationFromShortSeparations4D.AnalyticAlongSines' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionAtEverySeparationFromShortSeparations4D.analyticAlongSines_of_analytic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionAtEverySeparationFromShortSeparations4D.eq_of_analyticAlongSines_of_eq_below' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionAtEverySeparationFromShortSeparations4D.scalePt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionAtEverySeparationFromShortSeparations4D.rotPt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionAtEverySeparationFromShortSeparations4D.scalePt_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionAtEverySeparationFromShortSeparations4D.scalePt_of_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionAtEverySeparationFromShortSeparations4D.scalePt_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionAtEverySeparationFromShortSeparations4D.scalePt_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionAtEverySeparationFromShortSeparations4D.rotPt_fst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionAtEverySeparationFromShortSeparations4D.rotPt_snd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionAtEverySeparationFromShortSeparations4D.rotPt_of_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionAtEverySeparationFromShortSeparations4D.rotPt_neg_rotPt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionAtEverySeparationFromShortSeparations4D.rotPt_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionAtEverySeparationFromShortSeparations4D.rotPt_scalePt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionAtEverySeparationFromShortSeparations4D.rotPt_scalePt_scalePt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionAtEverySeparationFromShortSeparations4D.scaleCoord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionAtEverySeparationFromShortSeparations4D.rotPlane' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionAtEverySeparationFromShortSeparations4D.scaleCoord_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionAtEverySeparationFromShortSeparations4D.scaleCoord_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionAtEverySeparationFromShortSeparations4D.rotPlane_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionAtEverySeparationFromShortSeparations4D.rotPlane_scaleCoord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionAtEverySeparationFromShortSeparations4D.rotPlane_scalePlane' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionAtEverySeparationFromShortSeparations4D.continuous_rotPlane' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionAtEverySeparationFromShortSeparations4D.isOpen_setOf_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionAtEverySeparationFromShortSeparations4D.rot_eq_of_small_outside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionAtEverySeparationFromShortSeparations4D.rot_eq_of_planar_analyticAlongSines' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionAtEverySeparationFromShortSeparations4D.controlFn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionAtEverySeparationFromShortSeparations4D.controlPt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionAtEverySeparationFromShortSeparations4D.continuous_controlFn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionAtEverySeparationFromShortSeparations4D.controlFn_eq_zero_of_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionAtEverySeparationFromShortSeparations4D.rotPlane_quarter_fst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionAtEverySeparationFromShortSeparations4D.rotPlane_quarter_snd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.RotationInvarianceOfAManyPointFunctionAtEverySeparationFromShortSeparations4D.rot_eq_cannot_drop_planar_analyticity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

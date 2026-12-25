@@ -1,0 +1,149 @@
+'Aperanton.StressFieldOnConstantFieldsOfOneColour4D.normSq_exp_mul_I_add_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldOnConstantFieldsOfOneColour4D.dgl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StressFieldOnConstantFieldsOfOneColour4D.dgl_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StressFieldOnConstantFieldsOfOneColour4D.dgl_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StressFieldOnConstantFieldsOfOneColour4D.dgl_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StressFieldOnConstantFieldsOfOneColour4D.dgl_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StressFieldOnConstantFieldsOfOneColour4D.dgl_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StressFieldOnConstantFieldsOfOneColour4D.wilsonPlaq_dgl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldOnConstantFieldsOfOneColour4D.wilsonPlaq_one_eq_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldOnConstantFieldsOfOneColour4D.curvBilinear_dgl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldOnConstantFieldsOfOneColour4D.fld' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StressFieldOnConstantFieldsOfOneColour4D.fld_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StressFieldOnConstantFieldsOfOneColour4D.fld_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StressFieldOnConstantFieldsOfOneColour4D.linAngle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StressFieldOnConstantFieldsOfOneColour4D.linConf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StressFieldOnConstantFieldsOfOneColour4D.one_ne_zero_zmod_cube4' depends on axioms: [propext, Quot.sound]
+'Aperanton.StressFieldOnConstantFieldsOfOneColour4D.cubeShiftSite_zero_apply_of_false' depends on axioms: [propext,
+ Quot.sound]
+'Aperanton.StressFieldOnConstantFieldsOfOneColour4D.linAngle_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldOnConstantFieldsOfOneColour4D.plaquetteHolonomy4D_linConf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldOnConstantFieldsOfOneColour4D.orientedCornerPlaq_linConf_of_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldOnConstantFieldsOfOneColour4D.orientedCornerPlaq_linConf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldOnConstantFieldsOfOneColour4D.card_corners' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldOnConstantFieldsOfOneColour4D.cubePlanePlaqAvg_linConf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldOnConstantFieldsOfOneColour4D.plaqStressTensorField_linConf_of_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldOnConstantFieldsOfOneColour4D.plaqStressTensorField_linConf_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldOnConstantFieldsOfOneColour4D.cos_eq_one_sub_two_sin_half_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldOnConstantFieldsOfOneColour4D.sum_ite_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldOnConstantFieldsOfOneColour4D.sum_sum_ite_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldOnConstantFieldsOfOneColour4D.plaqStressTensorField_linConf_self_sin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldOnConstantFieldsOfOneColour4D.tendsto_sin_mul_div' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldOnConstantFieldsOfOneColour4D.tendsto_sin_mul_sin_div_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldOnConstantFieldsOfOneColour4D.tendsto_sin_half_sq_div_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldOnConstantFieldsOfOneColour4D.tendsto_plaqStressTensorField_linConf_of_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldOnConstantFieldsOfOneColour4D.tendsto_plaqStressTensorField_linConf_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldOnConstantFieldsOfOneColour4D.stressOfField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldOnConstantFieldsOfOneColour4D.tendsto_plaqStressTensorField_linConf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldOnConstantFieldsOfOneColour4D.tendsto_plaqStressTensorFieldCov_linConf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldOnConstantFieldsOfOneColour4D.stressMat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldOnConstantFieldsOfOneColour4D.stressMat_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldOnConstantFieldsOfOneColour4D.stressMat_conj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldOnConstantFieldsOfOneColour4D.fldMat_conj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldOnConstantFieldsOfOneColour4D.fld_matrix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldOnConstantFieldsOfOneColour4D.secondOrderSignChanged' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldOnConstantFieldsOfOneColour4D.secondOrderAsDefined' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldOnConstantFieldsOfOneColour4D.tendsto_plaqStressTensorFieldCov_matrix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldOnConstantFieldsOfOneColour4D.tendsto_plaqStressTensorField_matrix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldOnConstantFieldsOfOneColour4D.secondOrderSignChanged_conj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldOnConstantFieldsOfOneColour4D.tendsto_plaqStressTensorFieldCov_turned' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldOnConstantFieldsOfOneColour4D.turn34' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StressFieldOnConstantFieldsOfOneColour4D.pot13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StressFieldOnConstantFieldsOfOneColour4D.turn34_transpose_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldOnConstantFieldsOfOneColour4D.turn34_mul_transpose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldOnConstantFieldsOfOneColour4D.stressMat_pot13' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldOnConstantFieldsOfOneColour4D.secondOrderAsDefined_pot13' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldOnConstantFieldsOfOneColour4D.secondOrderAsDefined_turned_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldOnConstantFieldsOfOneColour4D.turned_secondOrderAsDefined_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldOnConstantFieldsOfOneColour4D.secondOrderAsDefined_turn_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldOnConstantFieldsOfOneColour4D.exists_turn_secondOrderAsDefined_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.StressFieldOnConstantFieldsOfOneColour4D.shearPot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.StressFieldOnConstantFieldsOfOneColour4D.plaqStressTensorField_linConf_shearPot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

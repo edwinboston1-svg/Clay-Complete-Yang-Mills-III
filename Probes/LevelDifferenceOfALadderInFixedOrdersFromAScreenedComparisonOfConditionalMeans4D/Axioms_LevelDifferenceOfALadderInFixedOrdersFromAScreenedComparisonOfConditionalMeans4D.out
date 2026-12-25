@@ -1,0 +1,25 @@
+'Aperanton.LevelDifferenceOfALadderInFixedOrdersFromAScreenedComparisonOfConditionalMeans4D.pyrAbovePred' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LevelDifferenceOfALadderInFixedOrdersFromAScreenedComparisonOfConditionalMeans4D.instDecidablePredPyrAbovePred' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LevelDifferenceOfALadderInFixedOrdersFromAScreenedComparisonOfConditionalMeans4D.iterTowerExpect4D_le_const_add_mul_indicator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LevelDifferenceOfALadderInFixedOrdersFromAScreenedComparisonOfConditionalMeans4D.iterTowerExpect4D_abs_div_pow_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LevelDifferenceOfALadderInFixedOrdersFromAScreenedComparisonOfConditionalMeans4D.towerMeanOfPair_levelDiffOfPair_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LevelDifferenceOfALadderInFixedOrdersFromAScreenedComparisonOfConditionalMeans4D.trajCondExpect_pyrAbovePred_levelDiff_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LevelDifferenceOfALadderInFixedOrdersFromAScreenedComparisonOfConditionalMeans4D.levelDiff_moment_of_screened_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LevelDifferenceOfALadderInFixedOrdersFromAScreenedComparisonOfConditionalMeans4D.levelDiff_scaled_moment_of_screened_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

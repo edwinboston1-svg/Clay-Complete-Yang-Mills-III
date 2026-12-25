@@ -1,0 +1,22 @@
+'Aperanton.EndTheoremOfEveryGroupWithTheAnnulusMomentsTheLawAndCarryAndTheStressExcess4D.coverAnnulusOrdersLawAndCarryLayer2AHyp_of_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndTheoremOfEveryGroupWithTheAnnulusMomentsTheLawAndCarryAndTheStressExcess4D.CoverAnnulusOrdersLawCarryAndStressExcessLayer2AHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndTheoremOfEveryGroupWithTheAnnulusMomentsTheLawAndCarryAndTheStressExcess4D.CoverAnnulusOrdersLawCarryAndStressLimitsLayer2AHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndTheoremOfEveryGroupWithTheAnnulusMomentsTheLawAndCarryAndTheStressExcess4D.coverAnnulusOrdersLawAndCarryLayer2AHyp_of_stress_excess' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndTheoremOfEveryGroupWithTheAnnulusMomentsTheLawAndCarryAndTheStressExcess4D.coverAnnulusOrdersLawAndCarryLayer2AHyp_of_stress_limits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndTheoremOfEveryGroupWithTheAnnulusMomentsTheLawAndCarryAndTheStressExcess4D.complete_of_cold_schedule_annulus_orders_law_carry_and_stress_excess' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndTheoremOfEveryGroupWithTheAnnulusMomentsTheLawAndCarryAndTheStressExcess4D.complete_of_cold_schedule_annulus_orders_law_carry_and_stress_limits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

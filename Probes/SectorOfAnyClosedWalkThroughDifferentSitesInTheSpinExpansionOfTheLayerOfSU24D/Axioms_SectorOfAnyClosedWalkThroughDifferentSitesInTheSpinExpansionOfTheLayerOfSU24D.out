@@ -1,0 +1,29 @@
+'Aperanton.SectorOfAClosedWalkOfAnyLength4D.stepFac' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SectorOfAClosedWalkOfAnyLength4D.walkProd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SectorOfAClosedWalkOfAnyLength4D.walkProd_nil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SectorOfAClosedWalkOfAnyLength4D.walkProd_cons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SectorOfAClosedWalkOfAnyLength4D.continuous_walkProd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SectorOfAClosedWalkOfAnyLength4D.start_ne_of_chained' depends on axioms: [propext, Quot.sound]
+'Aperanton.SectorOfAClosedWalkOfAnyLength4D.walkProd_update' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SectorOfAClosedWalkOfAnyLength4D.prod_reverse_inv_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SectorOfAClosedWalkOfAnyLength4D.chi_linkArg_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SectorOfAClosedWalkOfAnyLength4D.prod_spinChar_of_walk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SectorOfAClosedWalkOfAnyLength4D.integral_chain_walk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SectorOfAClosedWalkOfAnyLength4D.integral_closed_walk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SectorOfAClosedWalkOfAnyLength4D.sector_closed_walk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SectorOfAClosedWalkOfAnyLength4D.sum_feat_closed_walk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

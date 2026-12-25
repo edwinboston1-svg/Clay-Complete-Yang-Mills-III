@@ -1,0 +1,5 @@
+import Aperanton.ReflectionAsymptoticsFromShiftDifferencesWithGrowingCoefficients4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.ReflectionAsymptoticsWithGrowingCoefficients4D.hrefl_sc_asymp_of_shiftDiff_and_damped_decomp_with_growth

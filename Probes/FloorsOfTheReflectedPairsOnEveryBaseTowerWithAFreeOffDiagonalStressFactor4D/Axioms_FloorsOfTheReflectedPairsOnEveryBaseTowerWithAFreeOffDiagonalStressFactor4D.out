@@ -1,0 +1,9 @@
+'Aperanton.FloorsOnEveryBaseTowerWithAFreeOffDiagonalFactor4D.su2_tunedTower_floors_of_carries_offDiag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FloorsOnEveryBaseTowerWithAFreeOffDiagonalFactor4D.offDiagTunedTower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.FloorsOnEveryBaseTowerWithAFreeOffDiagonalFactor4D.su2_fourKindRows_floors_of_carries_on_base_offDiag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

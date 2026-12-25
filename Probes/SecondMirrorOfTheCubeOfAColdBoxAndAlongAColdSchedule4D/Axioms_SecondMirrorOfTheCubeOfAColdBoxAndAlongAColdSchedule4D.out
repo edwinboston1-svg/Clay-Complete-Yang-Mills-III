@@ -1,0 +1,34 @@
+'Aperanton.SecondMirrorAlongAColdSchedule4D.withImage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SecondMirrorAlongAColdSchedule4D.withImage_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMirrorAlongAColdSchedule4D.withImage_within' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SecondMirrorAlongAColdSchedule4D.withImage_abs_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SecondMirrorAlongAColdSchedule4D.boxMean_eq_ymExpect4D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMirrorAlongAColdSchedule4D.seamBound_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SecondMirrorAlongAColdSchedule4D.onTheWay_zero' depends on axioms: [propext, Quot.sound]
+'Aperanton.SecondMirrorAlongAColdSchedule4D.second_mirror_of_cold_straight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMirrorAlongAColdSchedule4D.second_mirror_of_cold_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMirrorAlongAColdSchedule4D.second_mirror_of_cold_cube_expect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMirrorAlongAColdSchedule4D.schedule_coupling_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMirrorAlongAColdSchedule4D.kept_schedule_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SecondMirrorAlongAColdSchedule4D.second_mirror_along_cold_schedule' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMirrorAlongAColdSchedule4D.eventually_mul_le_two_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondMirrorAlongAColdSchedule4D.tendsto_schedule_loss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

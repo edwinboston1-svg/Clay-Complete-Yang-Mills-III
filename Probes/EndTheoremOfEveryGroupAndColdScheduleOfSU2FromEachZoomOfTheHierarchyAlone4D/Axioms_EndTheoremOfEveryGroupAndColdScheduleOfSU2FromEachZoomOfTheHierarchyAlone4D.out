@@ -1,0 +1,6 @@
+'Aperanton.EndTheoremsFromEachZoomOfTheHierarchyAlone4D.completeTheory_of_each_zoom_and_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.EndTheoremsFromEachZoomOfTheHierarchyAlone4D.su2_exists_coldSchedule_of_each_zoom_and_endpoint_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

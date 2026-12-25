@@ -1,0 +1,12 @@
+import Aperanton.ExcessOverThePairsForWeightedSumsOverCells4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.ExcessOverThePairsForWeightedSumsOverCells4D.weighted_excess
+#print axioms Aperanton.ExcessOverThePairsForWeightedSumsOverCells4D.wsum_le_wsum
+#print axioms Aperanton.ExcessOverThePairsForWeightedSumsOverCells4D.wsum2_le
+#print axioms Aperanton.ExcessOverThePairsForWeightedSumsOverCells4D.wsum2_ge
+#print axioms Aperanton.ExcessOverThePairsForWeightedSumsOverCells4D.wsum2_const_mul
+#print axioms Aperanton.ExcessOverThePairsForWeightedSumsOverCells4D.wsum3_ge
+#print axioms Aperanton.ExcessOverThePairsForWeightedSumsOverCells4D.wsum3_const_mul
+#print axioms Aperanton.ExcessOverThePairsForWeightedSumsOverCells4D.excess_of_cell_bounds

@@ -1,0 +1,93 @@
+'Aperanton.LatticeStressFieldDiagonalSignChanged4D.stressDiagSign' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeStressFieldDiagonalSignChanged4D.stressDiagSign_of_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeStressFieldDiagonalSignChanged4D.stressDiagSign_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeStressFieldDiagonalSignChanged4D.stressDiagSign_mul_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeStressFieldDiagonalSignChanged4D.abs_stressDiagSign' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeStressFieldDiagonalSignChanged4D.stressDiagSign_perm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeStressFieldDiagonalSignChanged4D.plaqStressTensorFieldCov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeStressFieldDiagonalSignChanged4D.plaqStressTensorFieldCov_diag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeStressFieldDiagonalSignChanged4D.plaqStressTensorFieldCov_of_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeStressFieldDiagonalSignChanged4D.plaqStressTensorField_self_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeStressFieldDiagonalSignChanged4D.plaqStressTensorFieldCov_self_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeStressFieldDiagonalSignChanged4D.abs_plaqStressTensorFieldCov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeStressFieldDiagonalSignChanged4D.plaqStressTensorFieldCov_mul_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeStressFieldDiagonalSignChanged4D.latSymDiffStressCov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeStressFieldDiagonalSignChanged4D.latSymDiffStressCov_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeStressFieldDiagonalSignChanged4D.latSymDivStressCov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeStressFieldDiagonalSignChanged4D.latSymDivStressCov_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeStressFieldDiagonalSignChanged4D.sum_latSymDivStressCov_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeStressFieldDiagonalSignChanged4D.continuous_plaqStressTensorFieldCov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeStressFieldDiagonalSignChanged4D.plaqStressTensorFieldCov_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeStressFieldDiagonalSignChanged4D.plaqStressTensorFieldCov_gaugeTransform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeStressFieldDiagonalSignChanged4D.plaqStressTensorFieldCov_gauge_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeStressFieldDiagonalSignChanged4D.plaqStressTensorFieldCov_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeStressFieldDiagonalSignChanged4D.plaqStressTensorFieldCov_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeStressFieldDiagonalSignChanged4D.sum_diag_plaqStressTensorFieldCov_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeStressFieldDiagonalSignChanged4D.plaqStressTensorFieldCov_actConf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeStressFieldDiagonalSignChanged4D.plaqStressTensorFieldCov_actConfIso' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeStressFieldDiagonalSignChanged4D.ymExpect4D_stressCov_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeStressFieldDiagonalSignChanged4D.ymExpect4D_scalar_mul_stressCov_same_site_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeStressFieldDiagonalSignChanged4D.sum_torus_plaqStressCov00' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.LatticeStressFieldDiagonalSignChanged4D.hasDerivAt_log_anisoWilsonPartition4D_stressCov00' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,23 @@
+import Aperanton.LayerOfSU2CutAtASpinAsASumOverTheSpinsOfTheLinksOfProductsOfFunctionsOfOneSlice4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.SpinExpansionOfTheCutLayerOfSU2.ent
+#print axioms Aperanton.SpinExpansionOfTheCutLayerOfSU2.continuous_ent
+#print axioms Aperanton.SpinExpansionOfTheCutLayerOfSU2.continuous_gauge3D_pair
+#print axioms Aperanton.SpinExpansionOfTheCutLayerOfSU2.continuous_gauge3D_left
+#print axioms Aperanton.SpinExpansionOfTheCutLayerOfSU2.feat
+#print axioms Aperanton.SpinExpansionOfTheCutLayerOfSU2.continuous_feat
+#print axioms Aperanton.SpinExpansionOfTheCutLayerOfSU2.ofReal_prod_spinChar_eq
+#print axioms Aperanton.SpinExpansionOfTheCutLayerOfSU2.spinChar_linkArg_translate
+#print axioms Aperanton.SpinExpansionOfTheCutLayerOfSU2.ofReal_integral_prod_spinChar
+#print axioms Aperanton.SpinExpansionOfTheCutLayerOfSU2.integral_prod_spinChar_eq_sum
+#print axioms Aperanton.SpinExpansionOfTheCutLayerOfSU2.Idx
+#print axioms Aperanton.SpinExpansionOfTheCutLayerOfSU2.cf
+#print axioms Aperanton.SpinExpansionOfTheCutLayerOfSU2.ft
+#print axioms Aperanton.SpinExpansionOfTheCutLayerOfSU2.cf_mk
+#print axioms Aperanton.SpinExpansionOfTheCutLayerOfSU2.ft_mk_true
+#print axioms Aperanton.SpinExpansionOfTheCutLayerOfSU2.ft_mk_false
+#print axioms Aperanton.SpinExpansionOfTheCutLayerOfSU2.continuous_ft
+#print axioms Aperanton.SpinExpansionOfTheCutLayerOfSU2.cutL_eq_sum
+#print axioms Aperanton.SpinExpansionOfTheCutLayerOfSU2.cutL_comm

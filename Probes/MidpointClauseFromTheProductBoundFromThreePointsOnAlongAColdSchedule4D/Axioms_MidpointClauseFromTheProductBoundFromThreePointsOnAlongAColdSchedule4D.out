@@ -1,0 +1,35 @@
+'Aperanton.ProductBoundFromThreePointsOn4D.norm_sq_le_sum_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.ProductBoundFromThreePointsOn4D.inv_pow_four_le_rpow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ProductBoundFromThreePointsOn4D.one_add_inv_pow_eight_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ProductBoundFromThreePointsOn4D.two_point_product_form' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ProductBoundFromThreePointsOn4D.mirrorFamily_of_limits_from_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ProductBoundFromThreePointsOn4D.invariantLimits_from_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ProductBoundFromThreePointsOn4D.testFreeOffDiagMidpoint_from_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ProductBoundFromThreePointsOn4D.uniform_shell_bound_of_offDiag_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ProductBoundFromThreePointsOn4D.uniform_shell_bound_of_annulus_orders' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ProductBoundFromThreePointsOn4D.CoverProductBoundFromThreeLayer2AHyp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ProductBoundFromThreePointsOn4D.coverAnnulusOrdersLayer2AHyp_of_productBound_from_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.ProductBoundFromThreePointsOn4D.complete_of_cold_schedule_and_productBound_from_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

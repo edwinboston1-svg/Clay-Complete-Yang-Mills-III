@@ -1,0 +1,13 @@
+'Aperanton.SecondRungOfSU2FromTheDoublyCentredLayerOnAnIntervalOfCouplings4D.su2_coldCoupling_of_centred' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondRungOfSU2FromTheDoublyCentredLayerOnAnIntervalOfCouplings4D.su2_carrierTwoLoopStep_twice_tenth_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondRungOfSU2FromTheDoublyCentredLayerOnAnIntervalOfCouplings4D.su2_second_rung_from_tenth_of_centred' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SecondRungOfSU2FromTheDoublyCentredLayerOnAnIntervalOfCouplings4D.su2_rungs_to_two_of_coldCoupling_and_centred' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

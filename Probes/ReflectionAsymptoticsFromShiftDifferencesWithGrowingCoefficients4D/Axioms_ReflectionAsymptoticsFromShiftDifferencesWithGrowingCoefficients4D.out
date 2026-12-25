@@ -1,0 +1,3 @@
+'Aperanton.ReflectionAsymptoticsWithGrowingCoefficients4D.hrefl_sc_asymp_of_shiftDiff_and_damped_decomp_with_growth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

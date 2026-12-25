@@ -1,0 +1,31 @@
+import Aperanton.MeanOverSixLinksOfTheWalkRoundTwoSquaresOfSU2WithFarSidesAtTheSecondWindow4D
+
+set_option autoImplicit false
+
+#print axioms Aperanton.SixLinksRoundTwoSquares4D.listInt_append
+#print axioms Aperanton.SixLinksRoundTwoSquares4D.listInt_swap
+#print axioms Aperanton.SixLinksRoundTwoSquares4D.listInt_perm
+#print axioms Aperanton.SixLinksRoundTwoSquares4D.condList_perm
+#print axioms Aperanton.SixLinksRoundTwoSquares4D.eq_of_free_of_eqOff
+#print axioms Aperanton.SixLinksRoundTwoSquares4D.hol_update_of_not_link
+#print axioms Aperanton.SixLinksRoundTwoSquares4D.someOuter_update_of_far
+#print axioms Aperanton.SixLinksRoundTwoSquares4D.sidesWeight_update_of_far
+#print axioms Aperanton.SixLinksRoundTwoSquares4D.sidesPair_update_of_far
+#print axioms Aperanton.SixLinksRoundTwoSquares4D.condList_updPairing_update_of_far
+#print axioms Aperanton.SixLinksRoundTwoSquares4D.spatW_pos
+#print axioms Aperanton.SixLinksRoundTwoSquares4D.sidesRatio
+#print axioms Aperanton.SixLinksRoundTwoSquares4D.sidesRatio_pos
+#print axioms Aperanton.SixLinksRoundTwoSquares4D.sidesRatio_update_of_far
+#print axioms Aperanton.SixLinksRoundTwoSquares4D.listInt_spatW_eq_ratio
+#print axioms Aperanton.SixLinksRoundTwoSquares4D.sideMember_congr
+#print axioms Aperanton.SixLinksRoundTwoSquares4D.sideWalk
+#print axioms Aperanton.SixLinksRoundTwoSquares4D.walkVal_sideWalk
+#print axioms Aperanton.SixLinksRoundTwoSquares4D.sixWalk
+#print axioms Aperanton.SixLinksRoundTwoSquares4D.walkVal_sixWalk
+#print axioms Aperanton.SixLinksRoundTwoSquares4D.nodup_someLinks
+#print axioms Aperanton.SixLinksRoundTwoSquares4D.perm_six_of_nodup
+#print axioms Aperanton.SixLinksRoundTwoSquares4D.su2_six_links_mean_eq
+#print axioms Aperanton.SixLinksRoundTwoSquares4D.su2_six_links_mean_abs_le
+#print axioms Aperanton.SixLinksRoundTwoSquares4D.su2_six_links_mean_abs_le_of_perm
+#print axioms Aperanton.SixLinksRoundTwoSquares4D.su2_six_links_walk_abs_le
+#print axioms Aperanton.SixLinksRoundTwoSquares4D.su2_six_links_sixWalk_abs_le

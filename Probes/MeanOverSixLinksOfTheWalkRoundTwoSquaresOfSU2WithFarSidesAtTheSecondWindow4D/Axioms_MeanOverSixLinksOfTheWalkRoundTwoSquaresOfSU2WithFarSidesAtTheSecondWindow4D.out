@@ -1,0 +1,41 @@
+'Aperanton.SixLinksRoundTwoSquares4D.listInt_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SixLinksRoundTwoSquares4D.listInt_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SixLinksRoundTwoSquares4D.listInt_perm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SixLinksRoundTwoSquares4D.condList_perm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SixLinksRoundTwoSquares4D.eq_of_free_of_eqOff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SixLinksRoundTwoSquares4D.hol_update_of_not_link' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SixLinksRoundTwoSquares4D.someOuter_update_of_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SixLinksRoundTwoSquares4D.sidesWeight_update_of_far' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SixLinksRoundTwoSquares4D.sidesPair_update_of_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SixLinksRoundTwoSquares4D.condList_updPairing_update_of_far' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SixLinksRoundTwoSquares4D.spatW_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SixLinksRoundTwoSquares4D.sidesRatio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SixLinksRoundTwoSquares4D.sidesRatio_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SixLinksRoundTwoSquares4D.sidesRatio_update_of_far' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SixLinksRoundTwoSquares4D.listInt_spatW_eq_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SixLinksRoundTwoSquares4D.sideMember_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SixLinksRoundTwoSquares4D.sideWalk' depends on axioms: [propext, Quot.sound]
+'Aperanton.SixLinksRoundTwoSquares4D.walkVal_sideWalk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SixLinksRoundTwoSquares4D.sixWalk' depends on axioms: [propext, Quot.sound]
+'Aperanton.SixLinksRoundTwoSquares4D.walkVal_sixWalk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SixLinksRoundTwoSquares4D.nodup_someLinks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SixLinksRoundTwoSquares4D.perm_six_of_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SixLinksRoundTwoSquares4D.su2_six_links_mean_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aperanton.SixLinksRoundTwoSquares4D.su2_six_links_mean_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SixLinksRoundTwoSquares4D.su2_six_links_mean_abs_le_of_perm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SixLinksRoundTwoSquares4D.su2_six_links_walk_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SixLinksRoundTwoSquares4D.su2_six_links_sixWalk_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
