@@ -1,0 +1,25 @@
+'Aperanton.QuotientOfTwoPickupsOfTheInnerBlockOfExponentiallyCoupledLayers4D.flatInnerBlock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuotientOfTwoPickupsOfTheInnerBlockOfExponentiallyCoupledLayers4D.continuous_flatInnerBlock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuotientOfTwoPickupsOfTheInnerBlockOfExponentiallyCoupledLayers4D.flatInnerBlock_mem_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuotientOfTwoPickupsOfTheInnerBlockOfExponentiallyCoupledLayers4D.flatInnerBlock_append' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuotientOfTwoPickupsOfTheInnerBlockOfExponentiallyCoupledLayers4D.boxProbExpect_innerBlock_eq_outerBlockMarginal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuotientOfTwoPickupsOfTheInnerBlockOfExponentiallyCoupledLayers4D.expCoupledFlatBox_twoExteriors_nonnegBlockPickup_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuotientOfTwoPickupsOfTheInnerBlockOfExponentiallyCoupledLayers4D.div_le_of_two_ratios' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuotientOfTwoPickupsOfTheInnerBlockOfExponentiallyCoupledLayers4D.expCoupledFlatBox_twoData_blockPickup_quotient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

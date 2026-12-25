@@ -1,0 +1,7 @@
+'Aperanton.QuotientOfTwoPickupsOfAnAnnulusAtTwoExteriorsAndTwoCoarseFields4D.annulusBox_blockPickup_quotient_of_flat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.QuotientOfTwoPickupsOfAnAnnulusAtTwoExteriorsAndTwoCoarseFields4D.annulus_weighted_chartSet_quotient_two_data' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

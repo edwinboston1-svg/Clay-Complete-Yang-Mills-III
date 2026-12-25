@@ -1,0 +1,73 @@
+'Aperanton.GaussianBoundOfALipschitzPickupOnTheChartSetOfARegionForAnyPositiveFineWeight4D.boxMean_exp_centred_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianBoundOfALipschitzPickupOnTheChartSetOfARegionForAnyPositiveFineWeight4D.boxMean_exp_mul_exp_neg_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianBoundOfALipschitzPickupOnTheChartSetOfARegionForAnyPositiveFineWeight4D.boxMean_cosh_centred_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianBoundOfALipschitzPickupOnTheChartSetOfARegionForAnyPositiveFineWeight4D.boxMean_centred_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianBoundOfALipschitzPickupOnTheChartSetOfARegionForAnyPositiveFineWeight4D.regChartNumW' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianBoundOfALipschitzPickupOnTheChartSetOfARegionForAnyPositiveFineWeight4D.regChartDenW' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianBoundOfALipschitzPickupOnTheChartSetOfARegionForAnyPositiveFineWeight4D.regChartNumW_div_regChartDenW_eq_boxProbExpect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianBoundOfALipschitzPickupOnTheChartSetOfARegionForAnyPositiveFineWeight4D.regChart_continuity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianBoundOfALipschitzPickupOnTheChartSetOfARegionForAnyPositiveFineWeight4D.regChart_centred_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianBoundOfALipschitzPickupOnTheChartSetOfARegionForAnyPositiveFineWeight4D.regChart_exp_centred_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianBoundOfALipschitzPickupOnTheChartSetOfARegionForAnyPositiveFineWeight4D.regChart_exp_mul_exp_neg_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianBoundOfALipschitzPickupOnTheChartSetOfARegionForAnyPositiveFineWeight4D.regChart_cosh_centred_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianBoundOfALipschitzPickupOnTheChartSetOfARegionForAnyPositiveFineWeight4D.regChart_centred_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianBoundOfALipschitzPickupOnTheChartSetOfARegionForAnyPositiveFineWeight4D.regChart_exp_centred_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianBoundOfALipschitzPickupOnTheChartSetOfARegionForAnyPositiveFineWeight4D.regChart_plaqDipole_lipschitz' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianBoundOfALipschitzPickupOnTheChartSetOfARegionForAnyPositiveFineWeight4D.regChart_plaqDipole_pickup_lipschitz' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianBoundOfALipschitzPickupOnTheChartSetOfARegionForAnyPositiveFineWeight4D.regChart_plaqDipole_exp_centred_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianBoundOfALipschitzPickupOnTheChartSetOfARegionForAnyPositiveFineWeight4D.regChart_plaqDipole_cosh_centred_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianBoundOfALipschitzPickupOnTheChartSetOfARegionForAnyPositiveFineWeight4D.regChart_plaqDipole_exp_centred_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianBoundOfALipschitzPickupOnTheChartSetOfARegionForAnyPositiveFineWeight4D.wilson_regChartPot_midConvexOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianBoundOfALipschitzPickupOnTheChartSetOfARegionForAnyPositiveFineWeight4D.wilson_regChart_plaqDipole_cosh_centred_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianBoundOfALipschitzPickupOnTheChartSetOfARegionForAnyPositiveFineWeight4D.midConvexOn_of_stepChartPot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianBoundOfALipschitzPickupOnTheChartSetOfARegionForAnyPositiveFineWeight4D.stepChartPot_plaqDipole_cosh_centred_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.GaussianBoundOfALipschitzPickupOnTheChartSetOfARegionForAnyPositiveFineWeight4D.ladderLevel_regChart_plaqDipole_cosh_centred_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

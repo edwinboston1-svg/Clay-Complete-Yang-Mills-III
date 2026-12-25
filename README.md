@@ -30,6 +30,11 @@ the commit and the time of every root.
 | 2026-12-24 05:47:48, 05:56:26 and 06:03:29 | 2460, 2462, 2464 | **The carry of SU(2) from one step of its two-point function.** `su2_twoPointCarry_of_steps_beyond_reach_twoLoop`: `TwoPointCarry` from the step over one rung asked at the rungs beyond the reach of the law alone (`TwoPointStepsBeyondReach`). `su2_twoPoint_tendsto_of_steps_beyond_reach`: under the steps the two-point function has a limit over all the rungs. `su2_twoPointCarry_of_scaling_violation_steps_beyond_reach_twoLoop`: the carry from one inequality with two constants. The step is a hypothesis. | `396a721`, 2026-12-24 06:55:30 | probes 16 of 16, 8 of 8 and 2 of 2; forged claims refused |
 | 2026-12-24 06:41:34 | 2471 | **The limits of the reflected pairings of SU(2).** `su2_rungPairing_tendsto_of_steps_beyond_reach`: under the steps, the reflected pairing of the smeared cube fields of two symbols of small support at positive times has a limit along the rungs; `StressThreePointLimits` then follows from `StressTwoLimitsAtSmallSupports`. The steps and the two limits of the stress field are hypotheses. | `396a721`, 2026-12-24 06:55:30 | probe 19 of 19; forged claim refused |
 | 2026-12-24 05:59:54 and 06:44:50 | 2463, 2472 | **The end theorems of SU(2) with the steps.** `su2_complete_of_cold_schedule_split_steps_and_stress_limits`, `su2_complete_of_cold_schedule_split_steps_and_two_stress_limits`: the three structures for SU(2) from one cold schedule, a bundle of the second premise with the steps as its member on the two-point function, and the tower statement. The three are hypotheses. | `396a721`, 2026-12-24 06:55:30 | probes 6 of 6 and 3 of 3; forged claims refused |
+| 2026-12-24 09:02:54 | 2485 | **The second mirror, and the endless world of one cold box.** `second_mirror`: for every compact group, every continuous unitary representation, every `β ≥ 0` and all sides, in the box crossed through time and length the mean of `F(θU) · F(U)` is not negative for every continuous `F` that looks only at the side where the time is ahead of the length. `endless_world`, `no_direction_is_time`, `endless_second_mirror`: with `β ≥ 0` and one box whose comparison is at most `1/10`, the means of a bounded continuous function of the links of a cube have a limit along the boxes doubled again and again, the same along the crossed boxes and after every exchange of the four directions, and in the limit the second mirror holds with nothing taken off. No hypothesis beyond the one box. | `8e9c23b`, 2026-12-25 10:10:16 | probe 229 of 229; forged claim refused |
+| 2026-12-24 15:41:47 and 2026-12-25 09:03:52 | 2538, 2581 | **Rotation invariance at two points from two mirrors.** `o4_invariant_of_two_mirrors`: a real function of one separation of the four-dimensional space that is continuous away from the origin, unchanged by the permutations and the changes of sign of the axes, positive in the mirror of the time and in the mirror that exchanges the time and the first length, and at most `C (1 + ‖v‖⁻⁸)`, is unchanged by every element of `O(4)`; no hypothesis on Wilson's law. `two_point_clause_of_annulus_orders_and_coarse_law`: along a cold schedule with `m ≤ K m`, from the moment bounds of the annulus and the law of the two-point functions near the axis, every limit of the two-point functions of the rungs along a subsequence is unchanged by `O(4)`. The cold schedule and the two clauses are hypotheses. | `8e9c23b`, 2026-12-25 10:10:16 | probes 94 of 94 and 27 of 27; forged claims refused |
+| 2026-12-24 16:13:33 | 2542 | **The law of the difference of two curvature components of SU(2) at the scale of the lattice.** `su2_curvDiff_pair_law`, `su2_curvDiff_pair_cone`: for Wilson's weight of SU(2) with the character of the fundamental representation on a cubic torus of the even side `M = 2m`, `m ≥ 2`: for every `ε > 0` there is `T₀` such that for `t ≥ T₀`, `16 t³⁶ ≤ M`, `t³⁰⁰ ≤ β`, every site and every displacement whose largest coordinate in size is at least `t` and at most `8t − 1`, the fourth power of the sum of the squares of the coordinates of the displacement, times `β²` times the covariance of the differences `ivfsWeylCurvDiff` of the curvature components `(0 1 2 3)` and `(0 2 3 1)` at the site and at the displaced site, is within `ε` of `diffLimit` of the displacement; and with a `T₀` of its own, in the cone where `15` times that sum of squares is at most `16` times the square of the coordinate of time, it is at most `−48/π⁴`. No hypothesis. | `8e9c23b`, 2026-12-25 10:10:16 | probe 32 of 32; forged claim refused |
+| 2026-12-25 08:23:48 | 2580 | **No pair of positive multipliers makes the second order of the stress row turn as a tensor.** `rowSecondOrder_turn_entry_iff`, `exists_turn_rowSecondOrder_ne_of_pos`, `rowSecondOrder_neg_turns`: for a real multiplier on the diagonal, a real multiplier off it and every real function of a matrix added on the diagonal, the entry `(1, 2)` of the row `rowSecondOrder` at the turned potential `turn34 * pot13 * turn34ᵀ` equals that of the turned row if and only if the multiplier off the diagonal is minus the one on it; for two positive multipliers there are an orthogonal matrix and a potential at which the row at the turned potential is not the turned row; with the two multipliers opposite and the added function unchanged by the turns, the row at the turned potential is the turned row for every orthogonal matrix and every potential. No hypothesis. | `8e9c23b`, 2026-12-25 10:10:16 | probe 17 of 17; forged claim refused |
+| 2026-12-25 09:32:42 | 2584 | **The end theorem with the product bound from three points on.** `complete_of_cold_schedule_and_productBound_from_three`: for a simply connected group with a faithful defining representation, the three structures from one cold schedule with `m ≤ K m`, the bundle `CoverProductBoundFromThreeLayer2AHyp` and the tower statement `FreeBaseTowerClassWithGrowthAtBaseAtScheduleLimitHyp`. The three are hypotheses. | `8e9c23b`, 2026-12-25 10:10:16 | probe 12 of 12; forged claim refused |
 
 **What the end theorem of SU(2) takes.** `su2_complete_of_cold_schedule_split_steps_and_two_stress_limits`
 (root 2472) concludes that `GroundedYangMills4D`, `ClayCompleteYangMills4D` and
@@ -47,10 +52,10 @@ hierarchy and the sandwich in the place of the cold schedule. No statement of th
 concludes these hypotheses. The record is of what is proved, by date.
 
 Main file: `Aperanton/ClayMasterAssembly4D.lean` (Lean 4.35.0, Mathlib at the revision pinned in
-`lake-manifest.json`). Library commit: `4013aa9964c156f91eeec92ee7a03fc25cf3a4b4`, 2026-12-25.
+`lake-manifest.json`). Library commit: `23f87e388628df8688e743a762ccf5f2503b5f40`, 2026-12-25.
 The main file is the library's file as of commit `8fe940b75e1997b5697f10452d5dea5f543e1365`.
 
-The [index](INDEX.md) links all 2,495 Lean modules. Its first table lists the 1495 files
+The [index](INDEX.md) links all 2,502 Lean modules. Its first table lists the 1502 files
 beyond the first 1,000 shown on GitHub.
 
 The [sparse Wilson comparison](Aperanton/SparseWilson4D.lean) accompanies Sections 6.2
@@ -64,22 +69,22 @@ below).
 
 ## 1. What is in the folder
 
-* `Aperanton/`: 2,495 library modules. 914 are the main module and every library module it
-  imports, down to Mathlib. 1581 more are the modules cited beside the main file that it does not
+* `Aperanton/`: 2,502 library modules. 914 are the main module and every library module it
+  imports, down to Mathlib. 1588 more are the modules cited beside the main file that it does not
   import, with their imports; among them are the roots entered after the main file (section 4)
   and every module of the library that the preprint names.
   `MODULES.tab.txt` lists every module with its root line in the library and its place.
 * `Aperanton.lean`: the root file. It imports the main module, then the cited modules.
 * `lakefile.toml`, `lean-toolchain`, `lake-manifest.json`: the package files of the library.
 * `Probes/`: for each module that has one, the axiom probe `Axioms_<Module>.lean` and its
-  record `Axioms_<Module>.out` (3,308 files).
+  record `Axioms_<Module>.out` (3,318 files).
 * `records/`: the records of the five entries of the main module (the root builds, the probe
   runs, the compiles of the text alone before the entries).
 * `timeline/`: the dated records of the two folders of the library at the commit above. For each
   root, the commit that entered it and the time of that commit; for each file, the commit that
   created it, the time of that commit, and the SHA-256 of its content (`timeline/README.md`).
 * `The mass gap of four-dimensional Yang-Mills theory from the Wilson lattice - Edwin Boston III - 2026-12-12.md`:
-  the preprint, as its text stood on 2026-12-24. Each statement it marks **Proven** names the
+  the preprint, as its text stood on 2026-12-25. Each statement it marks **Proven** names the
   Lean declarations that state it.
 * `MANIFEST.sha256.txt`: every file with its SHA-256, its size and, for a library file, its git
   blob at the library commit above. `SHA256SUMS`: the same digests in the form `sha256sum -c`
@@ -94,7 +99,7 @@ files of the library at the commit above. The module list follows both `import` 
 1. Install `elan` (the Lean toolchain manager). The file `lean-toolchain` selects Lean 4.35.0.
 2. In this folder: `lake exe cache get` (the compiled files of Mathlib at the pinned revision).
 3. `lake build Aperanton.ClayMasterAssembly4D` compiles the main module and the 913 library
-   modules it imports. `lake build` compiles all 2,495.
+   modules it imports. `lake build` compiles all 2,502.
 4. The axioms: `lake env lean Probes/ClayMasterAssembly4D/Axioms_ClayMasterAssembly4D.lean`.
    Compare the output with `Probes/ClayMasterAssembly4D/Axioms_ClayMasterAssembly4D.out`:
    58 statements; 57 depend on `propext`, `Classical.choice`, `Quot.sound` and one
@@ -135,20 +140,20 @@ includes the exit code on the last line.
 A build of this folder from an empty `.lake` directory was not run before the folder was
 written. The files are the library's, and every import of a file of the folder is a file of the
 folder or of a pinned dependency (Mathlib, Batteries). The library's own records are the build of
-record. At the commit above the record of the last entry (`timeline/build_set1224xu.verdict.txt`)
-reads: the module of root 2586 built with no error line, and the root file of the commit, 2,586
+record. At the commit above the record of the last entry (`timeline/build_set1224fz.verdict.txt`)
+reads: the module of root 2593 built with no error line, and the root file of the commit, 2,593
 lines, elaborated as a file of imports with no error line.
 
 ## 4. The roots entered after the main file
 
-The library's root file has 2,586 lines at the commit above; the main file is root 1264. The 1322
-modules of the roots 1265 to 2586 are in this folder with their imports. 1093 of them have their
-probe in `Probes/`; 229 have none at the commit above. Each probe record
+The library's root file has 2,593 lines at the commit above; the main file is root 1264. The 1329
+modules of the roots 1265 to 2593 are in this folder with their imports. 1098 of them have their
+probe in `Probes/`; 231 have none at the commit above. Each probe record
 `Probes/<Module>/Axioms_<Module>.out` lists the axioms of every statement of its module; for the
-roots 1338 to 2586, 1020 modules have a probe record (24,498 statements), and every statement of
+roots 1338 to 2593, 1025 modules have a probe record (24,560 statements), and every statement of
 these records depends on `propext`, `Classical.choice` and `Quot.sound` only.
 
-The 229 modules with no probe record are those of the roots 2131 to 2180, 2182 to 2186, 2190 to
+The 231 modules with no probe record are those of the roots 2131 to 2180, 2182 to 2186, 2190 to
 2191, 2193 to 2206, 2208, 2211, 2213 to 2216, 2218, 2221, 2223, 2225 to 2226, 2228, 2230 to 2231,
 2234 to 2236, 2239 to 2240, 2244 to 2245, 2247, 2249, 2251, 2253 to 2256, 2258, 2260, 2262 to
 2264, 2267 to 2268, 2270, 2273, 2275 to 2277, 2279, 2281, 2284, 2286, 2289 to 2290, 2294, 2296,
@@ -156,8 +161,8 @@ The 229 modules with no probe record are those of the roots 2131 to 2180, 2182 t
 2363, 2367 to 2368, 2371 to 2372, 2374 to 2375, 2377, 2380 to 2381, 2386 to 2387, 2389, 2392, 2401
 to 2403, 2406 to 2407, 2409 to 2415, 2417, 2419, 2423 to 2424, 2429, 2431, 2437 to 2438, 2445,
 2449 to 2450, 2466, 2469, 2474, 2477, 2482, 2484, 2486 to 2487, 2493 to 2494, 2499 to 2501, 2503
-to 2504, 2507, 2512 to 2517, 2521 to 2524, 2527, 2531, 2537, 2539, 2543, 2545 to 2547, 2550, 2553
-to 2557, 2560 to 2564, 2566 to 2576, 2583, 2586. Each of them entered the library after
+to 2504, 2507, 2512 to 2517, 2521 to 2524, 2527, 2531, 2537, 2539, 2543, 2545, 2547, 2550, 2553 to
+2557, 2560 to 2564, 2566 to 2576, 2588 to 2592. Each of them entered the library after
 `lake build` of the module ended with no error line and the root file, with the line of the
 module, elaborated as a file of imports with no error line: its record of entry in the library, a
 file `build_set<tag>.verdict.txt`, names the module and reads so. The run of `#print axioms` on
@@ -820,11 +825,11 @@ interval of root 1973.
   (`concentricBall_second_variation_of_farPlaquettes_le`).
 
 The roots entered after those, on 2026-12-22 and on 2026-12-23 and on 2026-12-24 and on 2026-12-25
-(2020 to 2586), from 2026-12-22 06:05:49 to 2026-12-25 09:49:55 at the offset −05:00 from UTC.
+(2020 to 2593), from 2026-12-22 06:05:49 to 2026-12-25 11:43:32 at the offset −05:00 from UTC.
 Each module's header states its statements with every hypothesis they take, and the table below
 lists the modules. For each root, `timeline/ROOTS.tsv` gives the commit of the library that
 entered it and the time of that commit; the second list below gives that time and the subject of
-the module for each of these 567 roots. The first bullets cite statements of these roots on the
+the module for each of these 574 roots. The first bullets cite statements of these roots on the
 first rung of SU(2), in the notation of the bullets on the roots 1978 to 2019: the slice is
 `fun _ : Fin 3 ↦ 2 * 2`, the weight of the slice is `spatW SU2Group (wilsonP χ β) V`, `q` is its
 integral over the slice, and the window is `32956/100000 ≤ β ≤ 32957/100000`. The bullets after
@@ -1058,6 +1063,126 @@ end theorem of root 1594.
   the two-point function, and the tower statement. The steps, the other members of the bundles,
   the cold schedule and the tower statement are hypotheses: no statement of the folder concludes
   them.
+* 2485, 2497, 2529, 2535, 2538, 2581 and 2584, the second mirror and the rotation invariance at
+  two points. `second_mirror` (root 2485): for every compact group, every continuous unitary
+  representation, every `β ≥ 0` and all sides, in the box crossed through time and length the mean
+  of `F(θU) · F(U)` is not negative for every continuous `F` that looks only at the side where the
+  time is ahead of the length (`θ` exchanges time and length). `endless_world`,
+  `no_direction_is_time`, `endless_second_mirror` (root 2485): with `β ≥ 0` and one box whose
+  comparison `A(β; 2n)` is at most `1/10`, the means of every bounded continuous function of the
+  links of a cube have a limit along the boxes doubled again and again, the same limit along the
+  crossed boxes and after every exchange of the four directions, and the limit of the means of
+  `Φ(θW) · Φ(W)` is not negative for `Φ` on the side where the time is ahead.
+  `second_mirror_along_cold_schedule`, `tendsto_schedule_loss` (root 2497): along a cold schedule
+  (`ColdSchedule`), at a rung `m ≥ 1` whose torus is `K(m) ≥ m` doublings larger than its cold
+  box, the mean of `F(θU) · F(U)` is at least `−(18/5) B² √((2/19) (19/160)^(2^K(m)))` for
+  continuous `F` of size at most `B` on that side in a corner below a quarter of the side, and
+  that loss times the `m`-th power of any number tends to zero. `levels_of_mirrorPositive` (root
+  2529): a real function of a time and a length that is positive in the mirror of the time, even
+  in the length, continuous at positive times and bounded on the axis away from the time zero is
+  the integral of `e^{−ωt + iqx}` against an s-finite measure on energies `ω ≥ 0` and momenta `q`.
+  `o4_invariant_of_two_mirrors` (root 2538): a real function of one separation of the
+  four-dimensional space that is continuous away from the origin, unchanged by the permutations
+  and the changes of sign of the axes, positive in the mirror of the time and in the mirror that
+  exchanges the time and the first length, and at most `C (1 + |v|⁻⁸)` (`TwoMirrorPositive`), is
+  unchanged by every element of `O(4)`. `two_point_clause_of_annulus_orders_and_coarse_law` (root
+  2581): along a cold schedule with `m ≤ K m`, from the moment bounds of the annulus and the law
+  of the two-point functions near the axis (the first and the third clause of
+  `CoverAnnulusOrdersLayer2AHyp`), every limit of the two-point functions of the rungs along a
+  subsequence is unchanged by `O(4)` (`InvariantLimits` at two points), and with the common
+  modulus of the two-point functions on the shells (`ShellModulus`) the kernel clause of the
+  midpoint statement holds at two points. `complete_of_cold_schedule_and_productBound_from_three`
+  (root 2584): for a simply connected group with a faithful defining representation,
+  `GroundedYangMills4D`, `ClayCompleteYangMills4D` and `ClayCompleteFaithfulYangMills4D` are
+  inhabited from one cold schedule with `m ≤ K m`, the bundle
+  `CoverProductBoundFromThreeLayer2AHyp` (the moment bounds, the law of the two-point function,
+  the lower bound of the four-point function, the product bound of the correlators from three
+  points on with one exponent `4 ≤ s < 5`, the common modulus from two points on) and the tower
+  statement `FreeBaseTowerClassWithGrowthAtBaseAtScheduleLimitHyp`. The cold schedule, the bundle
+  and the tower statement are hypotheses.
+* 2496, 2498, 2506, 2518, 2519, 2525, 2526, 2532, 2533, 2540, 2541, 2549, 2551, 2552, 2558, 2559,
+  2565 and 2585, the four-point conjunct of SU(2) from the scale of the lattice to the rungs.
+  `su2_lattice_excess` (root 2518): for Wilson's weight of SU(2) in the fundamental representation
+  there is `T₀` such that for `t ≥ T₀` and `T ≥ t`, on an even side `2m` with `m ≥ 2` that is at
+  least `16 T³⁶`, at `β ≥ T³⁰⁰`, with
+  `3 tripleCost 1 6 1 1 ((2t − 1) t (3t − 1))⁴ ≤ 4 stressFloor T³`, at every site: `β²` times the
+  covariance of the stress cubes at the positions `1 − t` and `t` of the axis of time is positive,
+  and that number times (`cubePairConst² / (3t − 1)¹⁶` plus the two products of `β²` times the
+  covariances of the cube fields at the positions `1 − t`, `t`, `1 − 2t`, `2t`) is at most the
+  square of `β³` times the third cumulant of the cube fields at `1 − t`, `1 − 2t` with the stress
+  cube at `t`: the inequality of the conjunct at a fixed number of lattice steps.
+  `wCum3_through_ladder` (root 2498): for every compact group, every continuous plaquette
+  function, every coupling, every ladder of block steps and three continuous functions of the
+  finest field, the third cumulant under Wilson's mean is the third cumulant of the three pinned
+  blocks under the coarsest weight plus the coarsest mean of the conditional third cumulant plus
+  three covariances of a conditional covariance with a pinned block.
+  `su2_coverAnnulusOrdersLayer2AHyp_of_twoPointSteps_with_stress_axis_steps_twoLoop` (root 2585):
+  for SU(2) in the fundamental representation (`c_R = 4`, dimension 3) along a faithful schedule
+  of two loops with first coupling at least twice the slope of one loop and corrections at least
+  minus that slope that tend to zero, the moment bounds of the annulus mean, the midpoint clause
+  and `TwoPointStepsWithStressAxisSteps` give the second premise `CoverAnnulusOrdersLayer2AHyp`;
+  `TwoPointStepsWithStressAxisSteps` asks window sizes `t j`, monotone and unbounded, with
+  `(t j)¹⁵⁰⁰ ≤ β j` from a level on, errors `e j m ≥ 0` with partial sums at most `σ j → 0`, from
+  a level on the step of the two-point function `torusPair` over one rung at the pairs of the
+  window that are beyond the reach of its law, and at infinitely many levels the steps over one
+  rung, up to factors `λ j m > 0`, of the pairing of the smeared stress field of the cell of the
+  axis at the time `t j − 1` and of the third cumulant of the reflected pair at the times
+  `t j − 1`, `2 t j − 1` with it; the four pairings of the cube field of roots 2559 and 2565
+  follow from the two-point function (`pairingCarried_axis_of_torusPair`,
+  `stressExcessSmearedAxisCarry_of_carryWithStress`).
+* 2494, 2501, 2504, 2517, 2521, 2522, 2523, 2530, 2542, 2577, 2580 and 2582, the laws of three
+  composite fields of SU(2) at the scale of the lattice, and the tensor law of the stress row at
+  the second order. For Wilson's weight of SU(2) with the character of the fundamental
+  representation on a cubic torus of the even side `M = 2m` with `m ≥ 2`: for every `ε > 0` there
+  is `T₀` such that for every `t ≥ T₀` with `16 t³⁶ ≤ M` and `t³⁰⁰ ≤ β`, every site `z` and every
+  displacement `x` with `t ≤ |x|_∞ ≤ 8t − 1`, the number `|x|⁸ β²` times the covariance of the
+  fields at `z` and `z + x` is within `ε` of `−1/(4π⁴)` for the pseudoscalar field
+  `plaqDualPseudoscalarField` (`su2_pseudoscalar_pair_law`, root 2523), within `ε` of
+  `offLimit x = 3 (|x|⁴ − 2 |x|² (x₀² + x₁²) + 8 x₀² x₁²) / (8π⁴ |x|⁴)` for the component `(0, 1)`
+  of the stress field `plaqStressTensorField` (`su2_offdiag_pair_law`, root 2523), and within `ε`
+  of `diffLimit x = 3 (256 (x₀² x₃² + x₁² x₂²) − 32 ((x₀² + x₃²)² + (x₁² + x₂²)²)) / (π⁴ |x|⁴)`
+  for the difference `ivfsWeylCurvDiff` of the curvature components `(0 1 2 3)` and `(0 2 3 1)`
+  (`su2_curvDiff_pair_law`, root 2542). Under the same conditions on `M`, `m`, `t`, `β`, `z` and
+  `x`, each with a `T₀` of its own, that number is at most `−1/(8π⁴)` for the pseudoscalar field
+  (`su2_pseudoscalar_pair_neg`, root 2523), and for `x` in the cone `15 |x|² ≤ 16 x₀²` it is at
+  most `−3/(32π⁴)` for the stress component (`su2_offdiag_pair_cone`, root 2523) and at most
+  `−48/π⁴` for the difference (`su2_curvDiff_pair_cone`, root 2542). Roots 2494, 2501, 2504, 2517,
+  2521 and 2522 hold the chain behind the three laws: the bilinear curvature of SU(2) as the dot
+  product of the Pauli readings of its two plaquettes, the Wick estimate for four signed currents
+  of two colours in an axial chart, the corner bilinears of the unit cube as pairs of signed
+  currents, the pair of two corner bilinears in one chart with the lattice projection, the pair of
+  two words of corner bilinears with its kernel, and its scale on the power window.
+  `su2_pseudoscalar_floor_of_carry` and `su2_offdiag_floor_of_carry` (root 2530): for a group
+  datum of SU(2) and a faithful carrier of it whose two plaquette functions are the character of
+  the fundamental representation, along the spacings and the sides of a two-loop schedule of a
+  positive length with any couplings, if the pair of the field at the rungs has the carry
+  `PairCarry` with a factor `θ > 0` (for the stress pair at the gaps in the cone
+  `15 |n|² ≤ 16 n₀²`), there are a time-positive test function and a number `c > 0` such that at
+  all large rungs `m` the number `c` is at most minus the pair of the rung `m` at every pair of
+  points of the support of the reflected pair of the test function. `plaqStressTensorFieldCov`
+  (root 2577) is `stressDiagSign μ ν` times `plaqStressTensorField`, the lattice stress field with
+  the sign of its four diagonal components changed; root 2582 holds, for a carrier of the gauge
+  group on a cubic torus of a positive side and a continuous observable `O`, that raising the
+  weight of the planes through the axis `0` and lowering that of the others moves the expectation
+  of `O` by minus `2 s 1` times the expectation of the sum over the torus of the component `0 0`
+  of that field times `O`, `s` the plaquette function of the carrier
+  (`hasDerivAt_anisoWilsonExpect4D_cube4_stressCov00`). `rowSecondOrder_turn_entry_iff` (root
+  2580): for all real `z_d`, `z_o` and every real function `q` of a matrix, with
+  `rowSecondOrder z_d z_o q A` the matrix whose diagonal entries are `z_d` times those of
+  `secondOrderAsDefined A` plus `q A` and whose other entries are `z_o` times those of
+  `secondOrderAsDefined A` (the limit over `t²` of `plaqStressTensorField` of SU(2) at the
+  constant fields of one colour with the potential `t A` as `t` tends to zero, on a torus of a
+  side at least `2`: `tendsto_plaqStressTensorField_matrix`, root 2579), the entry `(1, 2)` of
+  `rowSecondOrder z_d z_o q (turn34 * pot13 * turn34ᵀ)` equals the entry `(1, 2)` of
+  `turn34 * rowSecondOrder z_d z_o q pot13 * turn34ᵀ` if and only if `z_o = −z_d`, where `turn34`
+  is the rotation by the angle with the cosine `3/5` in the plane of the axes `1` and `2` and
+  `pot13` the matrix with the one entry `1` at `(1, 3)`. `exists_turn_rowSecondOrder_ne_of_pos`
+  (root 2580): for `0 < z_d`, `0 < z_o` and every `q` there are matrices `R` and `A` with
+  `Rᵀ * R = 1`, `R * Rᵀ = 1` and
+  `rowSecondOrder z_d z_o q (R * A * Rᵀ) ≠ R * rowSecondOrder z_d z_o q A * Rᵀ`.
+  `rowSecondOrder_neg_turns` (root 2580): for every real `z`, every `q` with
+  `q (R * A * Rᵀ) = q A` at all `A` and all `R` with `Rᵀ * R = 1` and `R * Rᵀ = 1`, and every such
+  `R` and every `A`, `rowSecondOrder (−z) z q (R * A * Rᵀ) = R * rowSecondOrder (−z) z q A * Rᵀ`.
 * The first rung at this commit. `su2_first_rung_from_tenth` (root 2404) takes no hypothesis. It
   states: the coupling `carrierTwoLoopStep F (1 / 10)` of the two-loop step from `1/10`, for the
   carrier `F` of SU(2), is a cold coupling (`ColdCoupling`), and there is a positive `M₁` such
@@ -1067,7 +1192,7 @@ end theorem of root 1594.
   (propext, Classical.choice, Quot.sound); its forged claim was refused by the kernel on
   2026-12-24.
 
-The day and the time of entry (offset −05:00) and the subject of each root from 2020 to 2586:
+The day and the time of entry (offset −05:00) and the subject of each root from 2020 to 2593:
 
 * 2020, 2026-12-22 06:05:49: the second moment of a walk of SU(2) that may repeat the links off
   its free set.
@@ -2224,6 +2349,19 @@ The day and the time of entry (offset −05:00) and the subject of each root fro
   the two-point function.
 * 2586, 2026-12-25 09:49:55: the quotient of two pickups of an annulus at two exteriors and two
   coarse fields, with pickups that read every shell.
+* 2587, 2026-12-25 10:10:27: the pairing of a field with a function of the outside splits through
+  the levels of a ladder.
+* 2588, 2026-12-25 10:18:15: the exact law of the pull through j levels of a real current that
+  annihilates the closed fields.
+* 2589, 2026-12-25 10:45:34: the pairing of two functions of the finest field as covariances of
+  one block step at the weight of each level.
+* 2590, 2026-12-25 10:48:16: the crossing lift.
+* 2591, 2026-12-25 10:50:17: the regional chart potential and the mean over a set of links of a
+  step at any fine weight, each defined through the object on file, and the clean collar of a
+  region.
+* 2592, 2026-12-25 10:53:38: the covariance of the top level of a pairing across selected annuli.
+* 2593, 2026-12-25 11:43:32: the Gaussian bounds of a Lipschitz pickup on the chart set of a
+  region for any positive fine weight.
 
 | root | module |
 |---|---|
@@ -3549,3 +3687,10 @@ The day and the time of entry (offset −05:00) and the subject of each root fro
 | 2584 | `MidpointClauseFromTheProductBoundFromThreePointsOnAlongAColdSchedule4D` |
 | 2585 | `FourPairingsOfTheStressExcessOnTheAxisFromTheCarryOfTheTwoPointFunction4D` |
 | 2586 | `QuotientOfTwoPickupsOfAnAnnulusAtTwoExteriorsAndTwoCoarseFields4D` |
+| 2587 | `PairingWithAnOutsideFunctionSplitsThroughTheLevelsOfALadder4D` |
+| 2588 | `ExactLawOfTheIteratedPullOfACurrentThatAnnihilatesTheClosedFields4D` |
+| 2589 | `PairingAsCovariancesOfOneBlockStepAtTheWeightOfEachLevel4D` |
+| 2590 | `CrossingLiftIsAnExactRightInverseOfTheStapledAverageWithFourTimesTheCurlForm4D` |
+| 2591 | `RegionalChartPotentialAndTheMeanOverASetOfLinksOfAStepAtAnyFineWeight4D` |
+| 2592 | `CovarianceOfTheTopLevelOfAPairingAcrossSelectedAnnuli4D` |
+| 2593 | `GaussianBoundOfALipschitzPickupOnTheChartSetOfARegionForAnyPositiveFineWeight4D` |

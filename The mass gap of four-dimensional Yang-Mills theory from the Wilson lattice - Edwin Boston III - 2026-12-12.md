@@ -366,6 +366,9 @@ reversal, and for every real `β`,
 This holds for each of the four knobs. No knob is time until one is chosen, and whichever is
 chosen, the positivity is there.
 
+There is a second kind of mirror, the exchange of two knobs. The straight box does not have it; two
+copies crossed through both knobs do (11.2).
+
 ### 1.16 Everything is finite, and every statement is exact
 
 The space of configurations is compact and the wave is continuous. So every continuous pickup
@@ -578,6 +581,41 @@ with `B♯(x) = 2 · log( 1 + ψ(e^x − 1)² )` and `ψ(y) = y / (1 + √(1 −
 The law holds for every truncation by 2.3 and 2.4 (`polyAxis0Defect_bounds`), and it passes to
 the wave as `K` grows.
 
+**Proven** (`twoLevel`, `exp_swapDefect_twoLevel`, `psi_twoLevel`, `B_sharp_twoLevel`,
+`swapDefect_twoLevel_doubling`, `levelRatio`, `levelRatio_twoLevel`, `levelRatio_doubling`,
+`ratio_eq_psi_iff_two_level`, `one_sub_sq_pos`, `boson`, `one_add_ratio`,
+`exp_swapDefect_boson`, `swapDefect_boson_doubling`, `oscCoord`, `oscCoord_eq_tanh`,
+`oscCoord_boson`, `oscCoord_doubling`, `one_add_div_one_sub_oscCoord`, `log_cosh_le_B_sharp`,
+`bose`, `exp_sub_one_ne_zero`, `one_add_inv_bose`, `bose_add`, `bose_neg`, `bose_two_mul`,
+`bose_eq_ratio`, `finitePlace_w`, `finitePlace_w_add_of_bose`, `tree4_hidden_zero`,
+`classDefect`, `classDefect_mixed`, `sum_classDefect`, `classOf`, `classOf_single`,
+`index_ker_classOf`, `card_nonzero_classes`). *The doubling of the comparison as squaring in a
+coordinate, and the Bose law of the channel weight.* TWO LEVELS: for the data `r`, `r²`, `r⁴` of
+two levels (`twoLevel`), `ψ(2r/(1 + r²)) = r` (`psi_twoLevel`, `exp_swapDefect_twoLevel`,
+`B_sharp_twoLevel`). In the coordinate `levelRatio D = ψ(e^D − 1)` the comparison of two levels
+is `r` and its doubling is the square (`levelRatio_twoLevel`, `levelRatio_doubling`), and
+`D(2t) = B♯(D(t)) − log(1 + r⁴)` (`swapDefect_twoLevel_doubling`). For every data with
+`D(t) < log 2`, the first inequality of the doubling bound, `r_t ≤ ψ(e^{D(t)} − 1)`, is an
+equality exactly when `r_{2t} = r_t²` (`ratio_eq_psi_iff_two_level`, `one_sub_sq_pos`). ONE
+OSCILLATOR: for the data `x/(1 − x)`, `x²/(1 − x²)`, `x⁴/(1 − x⁴)` (`boson`, `one_add_ratio`),
+`e^{D(t)} = (1 + x)/(1 − x)` and `D(2t) = log cosh D(t)` (`exp_swapDefect_boson`,
+`swapDefect_boson_doubling`); in the coordinate `oscCoord D = tanh(D/2)` the comparison is `x`
+and its doubling is the square (`oscCoord_eq_tanh`, `oscCoord_boson`, `oscCoord_doubling`,
+`one_add_div_one_sub_oscCoord`), and `log cosh D ≤ B♯(D)` on `[0, log 2)`
+(`log_cosh_le_B_sharp`). THE BOSE NUMBER `bose w = 1/(e^w − 1)`: `1 + 1/bose w = e^w`, the
+addition law `bose(a + b) (1 + bose a + bose b) = bose a · bose b`, `bose(−w) = −1 − bose w`,
+and the level sum `x/(1 − x)` of the oscillator at `x = e^{−w}` is `bose w`
+(`exp_sub_one_ne_zero`, `one_add_inv_bose`, `bose_add`, `bose_neg`, `bose_two_mul`,
+`bose_eq_ratio`). THE CHANNEL WEIGHT: the weight of a finite place is `(q − 1)` times the Bose
+number at `x log q` (`finitePlace_w`), its law of the composite channel follows from the
+addition law (`finitePlace_w_add_of_bose`), and the sum over the four strata at the exponents
+`a`, `−a`, `1` is zero (`tree4_hidden_zero`). THE CLASSES OF INDEX TWO: for a function of the
+subgroups of a group and two homomorphisms to `ℤ/2` the mixed identity holds for the pair
+(`classDefect`, `classDefect_mixed`, `sum_classDefect`); a vector of `(ℤ/2)^d` that is not
+zero cuts a sublattice of index two of `ℤ^d`, and there are `2^d − 1` of them (`classOf`,
+`classOf_single`, `index_ker_classOf`, `card_nonzero_classes`). No hypothesis is taken; the
+statements are identities and inequalities of numbers and name no group.
+
 ### 2.6 The total does not know which knob is time
 
 By 1.14 the logarithm of the total is unchanged when the numbers of stops are permuted among the
@@ -609,7 +647,8 @@ box, with `q^(2^k N) ≤ r_t`, obeys
 because `log(80/68) ≥ 13/80` (`rate_const_real`). The levels beneath the top one lie at least
 `(13/80)/N` below it, counted per click, however large the box has grown. The bound is set by
 the side of the one cold box. From a box with `A₀ ≤ 1/10` these levels lie at least
-`log( 1 / (10 · A₀) ) / N` below the top one (10.4).
+`log( 1 / (10 · A₀) ) / N` below the top one (10.4). One box at `1/10` also settles the endless
+world at its setting, and that world has the second kind of mirror and no first direction (11.5).
 
 ### 2.8 The box sets its own dial
 
@@ -1245,6 +1284,8 @@ trivial (`sl5_center_trivial`).
 | Names | Module of `LEAN/aperanton/Aperanton/` |
 |---|---|
 | `OSData`, `OSHilbert`, `osVacuum`, `osSemigroup` | `OSWightmanHilbert` |
+| `twoLevel`, `exp_swapDefect_twoLevel`, `psi_twoLevel`, `B_sharp_twoLevel`, `swapDefect_twoLevel_doubling`, `levelRatio`, `levelRatio_twoLevel`, `levelRatio_doubling`, `ratio_eq_psi_iff_two_level`, `one_sub_sq_pos`, `boson`, `one_add_ratio`, `exp_swapDefect_boson`, `swapDefect_boson_doubling`, `oscCoord`, `oscCoord_eq_tanh`, `oscCoord_boson`, `oscCoord_doubling`, `one_add_div_one_sub_oscCoord`, `log_cosh_le_B_sharp`, `bose`, `exp_sub_one_ne_zero`, `one_add_inv_bose`, `bose_add`, `bose_neg`, `bose_two_mul`, `bose_eq_ratio`, `finitePlace_w`, `finitePlace_w_add_of_bose`, `tree4_hidden_zero`, `classDefect`, `classDefect_mixed`, `sum_classDefect`, `classOf`, `classOf_single`, `index_ker_classOf`, `card_nonzero_classes` | `DoublingOfTheSwapDefectAsSquaringInACoordinateAndTheBoseLawOfTheChannelWeight` |
+| `B_sharp_zero`, `B_sharp_scale`, `B_sharp_le_scale`, `exists_scale`, `cap_of_rat`, `lt_log_two_of_le`, `exp_sub_one_le_quartic`, `two_log_one_add_le_pade`, `B_sharp_le_wide`, `chain_2d`, `chain_3d`, `chain_4d`, `chain_2d_at_floor`, `F_2d_sharp_lt_self`, `chain_3d_at_floor`, `F_3d_sharp_lt_self`, `chain_4d_at_floor`, `F_4d_sharp_lt_self`, `F_4d_sharp_le_cap`, `q0_4d_le_of_le_floor`, `fixed_point_floor_2d`, `fixed_point_floor_3d`, `fixed_point_floor_4d`, `scale_invariant_reading_floor_4d` | `FixedPointOfTheSharpDoublingMapIsZeroOrAboveAFloorInTwoThreeAndFourDimensions` |
 | `OSHasMassGap` | `W4RetypedWeld` |
 | `boxHalf4D`, `boxFull4D`, `swapDefect4D`, `swapDefect4D_of_nonneg`, `swapDefect4D_beta_zero`; `shiftedChar_bounds`, `wPoly`, `polyBoltzmann4D`, `gramSlice`, `gramSlice_isHermitian`, `gramSlice_eigenvalues_nonneg`, `polyPartition4D_eq_trace_pow`, `tendsto_polyPartition4D`, `polyAxis0Defect_bounds`, `exactAxis0Defect`, `exactAxis0Defect_bounds`; `symBox_log_wilsonPartition4D`, `interfaceICrit_swapDefect4D_char` | `LatticeGaugeModel4D` |
 | `trace_pow_eq_sum_eigenvalues_pow` | `Transfer` |
@@ -6314,6 +6355,345 @@ of the first rung from the cut layer, and the first rung follows
 the window, the layers with one link at a spin from
 three halves and the terms of the pairs are together at most `0.0191` of the whole cut layer.
 
+**Proven** (`LinkEnds`, `AtEnds`, `atEnds_empty`, `thruConfig_empty`, `bond_not_at`,
+`thruConfig_step`, `atEnds_step`, `card_atS_far_lt`, `card_atS_base_lt`, `card_atS_erase_le`,
+`insert_inr_disjSum`, `legOf`, `thetaS`, `peelable_slice`, `spinS`, `spinS_eq`, `spinS_zero`,
+`continuous_spinS`, `spinS_step`, `sum_powerset_two_ends`, `SP`, `QS`, `QS_zero`, `QS_succ`,
+`SP_step`, `SP_le_QS`, `abs_bondF_le_two`, `sum_PX_le`, `QS_zero_le`, `QS_le_crude`). *The spin
+of a link of SU(2), summed over the sets of the other links, by the bonds through it.* On a
+slice, take a link `e` and a set `U` of other links. `LinkEnds` says that no link of the slice
+joins a site to itself, no link other than `e` joins the two ends of `e`, and the other ends of
+a link at the far end of `e` and of a link at its base differ. `spinS` is the integral over the
+gauge members of the character of the spin `k/2` of the bond of `e`, times `2t` times the bond
+of every link of a set `A`, times the bonds through `e` of the pairs of a set `X` (`spinS_eq`,
+`spinS_zero`, `continuous_spinS`, with `AtEnds`, `atEnds_empty`, `thruConfig_empty`,
+`bond_not_at`, `thruConfig_step`, `atEnds_step`, `card_atS_far_lt`, `card_atS_base_lt`,
+`card_atS_erase_le`, `insert_inr_disjSum`, `legOf`, `thetaS`, `peelable_slice`). THE STEP:
+`(m + 2)²` times `spinS` at the spin `(m + 1)/2` is at most four times the sum, over a link `f`
+of `A` at the far end of `e` and a link `f'` of `A` at its base, of `t²` times `spinS` at the
+spin `m/2`, at `A` less `f` and `f'` and at `X` with the pair `(f, f')` (`spinS_step`,
+`sum_powerset_two_ends`). `SP` is the sum over the subsets `A` of `U` of the mean of `spinS`
+against the weight of the slice, and `QS` the sum over `k` successive choices of a link at the
+far end of `e` and a link at its base, among the links left, of `t²` for each choice times the
+sum over the subsets of the links left of the mean at the pairs chosen (`QS_zero`, `QS_succ`,
+`SP_step`). THE STATEMENT:
+
+    SP at the spin k/2  ≤  ( 2^k / (k + 1)! )² · QS at k choices        (`SP_le_QS`).
+
+With `4t ≤ 1`, the sums over the subsets of the means at most `E` times the total of the
+weight, and at most `n` links of `U` at each end of `e`, the number `QS` at `k` choices is at
+most `(n (n − 1) ⋯ (n − k + 1))² t^{2k} 2^{|X| + k} E` times the total (`QS_le_crude`, with
+`abs_bondF_le_two`, `sum_PX_le`, `QS_zero_le`). The hypotheses: `t ≥ 0` in `peelable_slice`,
+`spinS_step`, `SP_step`, `SP_le_QS`, `sum_PX_le`, `QS_zero_le` and `QS_le_crude`; the conditions
+`LinkEnds` at `e` in the first four, with the link `e` outside `U`, the links of the pairs of
+`X` outside `U`, other than `e` and all different (`ThruConfig`), the first link of each pair
+at the far end of `e` and its second at the base (`AtEnds`), and `A ⊆ U` in the first two; in
+the statements on means (`SP_step`, `SP_le_QS`, `QS_zero_le`, `QS_le_crude`) the weights of the
+planes are continuous and not negative on the group; in `QS_le_crude` the bound of the sums
+over the subsets is asked at every subset of a set that holds `U`, with `E ≥ 0`.
+
+**Proven** (`sum_step`, `sum_block_swap`, `sum_const_through`, `atS_mono`, `sum_two_le`, `cTT`,
+`cFT`, `cTF`, `cFF`, `G1`, `G2`, `A1`, `R1`, `S6`, `G1_eq`, `A1_eq`, `R1_eq`,
+`sum_gTwoS_inner`, `G2_eq`, `S6_eq`, `hSix`, `hSix_nonneg`, `sum_hSix`, `Standing`,
+`QS_zero_le_GX`, `QS_succ_le`, `QS_zero_three_le`, `QS_one_three_le`, `QS_two_three_le`,
+`QS_three_le`, `SP_three_le`). *Three bonds through a link of SU(2), by the series of the walks
+summed over the links at its ends.* On a slice, take a link `e`, a set `U` of other links, and
+the series of the walks with no backtracking between two steps. `cTT`, `cFT`, `cTF`, `cFF` are
+the sums over the links at the two ends of `e` of the four series between the steps of the legs
+of a bond through `e`; `G1`, `G2` are the sums over the legs of one and of two further bonds of
+the bounds of those bonds, and `A1`, `R1`, `S6` their sums over the legs of the first bond
+(`G1_eq`, `G2_eq`, `sum_gTwoS_inner`, with the rules of sums `sum_step`, `sum_block_swap`,
+`sum_const_through`, `atS_mono`, `sum_two_le`). THE CLOSED FORMS, with `ν` the ceiling of the
+second moments of the walks:
+
+    A1 = (ν/2)² cTT² + (ν/4)(cTT² + cFT·cTF),    R1 = (ν/2)² cTT·cTF + (ν/4)(cTT·cTF + cFF·cTF),
+    S6 = (ν/2) A1·cTT + (A1·cTT + cFT·R1)/2
+
+(`A1_eq`, `R1_eq`, `S6_eq`, with `hSix`, `hSix_nonneg`, `sum_hSix`). `Standing` collects the
+standing hypotheses: the conditions on the slice, `t ≥ 0`, a continuous weight that is not
+negative, ceilings of the second moments of the walks (at most `ν` at the walks that meet every
+link off `e` at most once), the sums over the subsets of the means at most `E` times the total
+of the weight, and a number at least the number of the links of `U`. Under them the numbers
+`QS` are bounded choice by choice (`QS_zero_le_GX`, `QS_succ_le`, `QS_zero_three_le`,
+`QS_one_three_le`, `QS_two_three_le`). THE STATEMENT: `QS` at three choices and no pair is at
+most `t⁶ · 2 S6 · E` times the total of the weight (`QS_three_le`), and the sum over the subsets
+`A` of `U` of the mean of the integral with the character of the spin three halves at `e` and
+the links of `A` is at most `(2³/4!)² t⁶ · 2 S6 · E` times the total of the weight
+(`SP_three_le`). The standing hypotheses `Standing` are hypotheses of both statements.
+Two modules whose rows stand beside this one hold forms of the first rung of SU(2) with a
+hypothesis: `FirstRungOfSU2FromTheSumOverThePairsOfLinksInTheCutLayer4D` and
+`FirstRungOfSU2FromTheCutPartAtOneLinkWithTheWholeCutWeightAtTheOtherLinks4D`.
+
+**Proven** (`linkArrX`, `netArrX_link`, `continuous_linkArrX`, `linkTP_open_le_arrX`,
+`linkTP_closed_le_arrX`, `linkArrX_le_open`, `linkArrX_le_closed`, `wmean_le_half_sum_add`,
+`wmean_le_add_half_sum_add`, `wmean_linkTP_open_le_arrX`, `wmean_linkTP_closed_le_arrX`,
+`wmean_linkArrX_le_open`, `wmean_linkArrX_le_closed`). *The net arrival of a bond through the
+links of a slice of SU(2), against the weight of the slice.* The links of the slice carry sums
+`P(e)` of the polynomials of the spins with coefficients that are not negative. `linkArrX` is
+the net arrival, with the whole term of `X`, of the bond through a link `i` from a site: twice
+the integral over the gauge members with the derivative of `P(i)` at `i` and the walk gone on
+along `i`, less the integral with `X · P(i)' − (P(i) − s(i))` at `i` and the walk itself
+(`netArrX_link`, `continuous_linkArrX`). The rule of a bond at a site, and the net arrival by
+the next step, hold at every field of the slice (`linkTP_open_le_arrX`,
+`linkTP_closed_le_arrX`, `linkArrX_le_open`, `linkArrX_le_closed`), and the four rules hold
+under the mean over the slice with the weight of the squares and a factor that is continuous
+and not negative (`wmean_linkTP_open_le_arrX`, `wmean_linkTP_closed_le_arrX`,
+`wmean_linkArrX_le_open`, `wmean_linkArrX_le_closed`, with `wmean_le_half_sum_add`,
+`wmean_le_add_half_sum_add`). No hypothesis is taken beyond the signs of the coefficients.
+
+**Proven** (`CeilOn`, `ceilOn_mono`, `ceilOn_of_momentCeilingOff`, `ceilOn_mul`, `famMean`,
+`famMean_nonneg`, `famMean_mono`, `teleSum`, `SplitOK`, `linkPP_split`,
+`wmean_linkPP_le_teleSum`). *The mean of a family of SU(2) against a ceiling, with its members
+split along a list of links.* The links of the slice carry sums `F(e)` of the polynomials of
+the spins with coefficients that are not negative. `CeilOn` says that a number `m` is a ceiling
+of a factor `Θ` against the functions that are continuous, not negative and free of the links
+of a set `S`: the mean of `Θ Ψ` is at most `m` times the mean of `Ψ`; a larger set of links
+keeps the ceiling (`ceilOn_mono`). A ceiling of the second moment of a walk off a set of links
+is a ceiling of the square of the character of the walk on every set that holds the links of
+the walk off that set (`ceilOn_of_momentCeilingOff`), and if `Θ₁` is free of the links of
+`S₂`, the product `Θ₁ Θ₂` has the ceiling `m₂ m₁` on `S₁ ∪ S₂` (`ceilOn_mul`). `famMean` is the
+mean of the integral over the gauge members of the product of the members of a family
+(`famMean_nonneg`, `famMean_mono`); `teleSum` is, for a list of links each with a constant `a`
+and a rest `B`, the ceiling of the set times the mean of the family with `B` at the first
+link, plus `a` times the same sum for the family with one at that link, the set with that link
+and the rest of the list. `SplitOK` says that every link of the list is off the set and off
+the links before it, and the member at it is `a + B` with `a ≥ 0` and `B` in the cone
+(`linkPP_split`). THE STATEMENT: if the ceilings hold on every set, the family is in the cone
+and is constant on the set, and the list splits the members, then the mean of `Θ` times the
+integral of the family is at most `teleSum` (`wmean_linkPP_le_teleSum`). The hypotheses of the
+statement: the ceilings, the weights of the planes continuous on the group, and `Θ`
+continuous. `famMean_nonneg` takes weights that are not negative and a family in the cone;
+`famMean_mono` takes weights that are continuous and not negative, two families in the cone
+and their difference in the cone at every link; `ceilOn_mul` takes `Θ₁` continuous and not
+negative and `m₂ ≥ 0`. The module
+`FirstRungOfSU2FromTheSpinOneAtOneLinkInTheSeaCutAtTheSpinOne4D`, whose row stands beside this
+one, holds a form of the first rung of SU(2) with a hypothesis.
+
+**Proven** (`potSum`, `wmean_closSum_le_potSum`, `potSum_le_of_superSolution`,
+`linkPP_X_le_quarter_sum_closSum`, `wmean_linkPP_X_le_quarter_sum_closSum`,
+`wmean_mul_factor`). *The closing terms of the walks of a bond of SU(2) under the mean, by a
+potential of numbers.* The sum of the closing terms of the walks of a bond that leaves a site
+through a link holds, at every arrival at the first site, the square of the character of the
+closed walk times the integral of the family with the derivatives taken along the walk, one
+half for every step after the first. `potSum` is THE POTENTIAL OF NUMBERS: the same sum with a
+number `κ` of the family and the closed walk in the place of every closing term. THE CLOSING
+TERMS UNDER THE MEAN: for a property of the family, the end of the walk and the walk that every
+step keeps, and numbers `κ` that bound the mean of each closing term at every state with the
+property whose walk ends at the first site, the mean of the sum of the closing terms is at most
+`potSum` (`wmean_closSum_le_potSum`). THE COMPARISON: if a function `G` of the state is not
+negative and, at every state with the property, is at least the closing number of the step
+through a link plus one half of the sum of its values after that step over the other links,
+then `potSum` is at most `G` at every depth (`potSum_le_of_superSolution`). THE SECOND STRAND: a
+family with the single character `X` at a link `g` is a bond along `g` in the family with one
+at `g`, and four times its integral is at most the sum over the links at the far site of `g` of
+the closing terms of the walks of that bond, at every field and under the mean with a factor
+(`linkPP_X_le_quarter_sum_closSum`, `wmean_linkPP_X_le_quarter_sum_closSum`); a factor of the
+function under the mean is a factor of the weight (`wmean_mul_factor`). The numbers `κ` and the
+function `G` are hypotheses of the two statements that take them. The further hypotheses: in
+`wmean_closSum_le_potSum` the weights of the planes and the factor of the mean are continuous;
+in the second strand no link of the slice joins a site to itself, every member of the family
+with one at `g` is a member with no term of the step straight back (`Good`), and the depth of
+the sums is at least the measure `famDeg` of that family; under the mean the weights of the
+planes and the factor are continuous and not negative. The module
+`FirstRungOfSU2FromTheClosingTermsOfTheWalksOfTheSpinOneInTheSeaCutAtTheSpinOne4D`, whose row
+stands beside this one, holds a form of the first rung of SU(2) with a hypothesis.
+
+**Proven** (`linkPP_update_sum`, `sum_Icc_three_six`, `sum_links_le`, `wmean_source_eq`,
+`wmean_le_of_pointwise`, `coef_density_le`, `source_le_of_densities`,
+`two_mul_famMean_sub_le`, `spins_above_one_le_of_densities`,
+`su2_first_rung_from_tenth_of_densities`). *The spins above one of SU(2) from the densities of
+the spins at a link of the two seas, and the first rung.* The first rung of SU(2) from the
+start `1/10` stands on one statement: on the window `0.32956 ≤ β ≤ 0.32957`, the integral
+against the weight of the slice `4³` of the weight cut at the spin three less the weight cut at
+the spin one is at most `53/10000` times the total of the weight. Here that statement is
+reduced to eight numbers: the densities of the spins three halves, two, five halves and three
+at one link of the full sea, and at one link of the sea cut at the spin one, each against the
+mean of its own sea. The integral of a family is additive in the member at a link
+(`linkPP_update_sum`, with `sum_Icc_three_six`, `sum_links_le`); the mean with the spins from
+three halves at a link of a sea is the sum over the four spins of the coefficient times the
+mean with the spin at the link (`wmean_source_eq`, `wmean_le_of_pointwise`), and it is bounded
+from the four densities with the ceilings of the coefficients on the window
+(`coef_density_le`, `source_le_of_densities`). THE HALF SUM: twice the mean of the full sea
+less the mean of the sea cut at the spin one is at most the sum over the links of the means
+with the spins from three halves at the link in the full sea, plus the same sum in the sea cut
+at the spin one (`two_mul_famMean_sub_le`). THE STATEMENT: with `Δ_F` and `Δ_K` ceilings of
+`192 (c₃ D₃ + c₄ D₄ + c₅ D₅ + c₆ D₆)` at the densities of the full sea and of the sea cut at the
+spin one, if `Δ_F < 2` and `(13486/10000)(Δ_F + Δ_K) ≤ (53/10000)(2 − Δ_F)`, then the integral
+of the weight cut at the spin three less the weight cut at the spin one is at most `53/10000`
+times the total of the weight (`spins_above_one_le_of_densities`), and the first rung of SU(2)
+follows from the eight densities (`su2_first_rung_from_tenth_of_densities`). In these two
+statements the eight densities are hypotheses; they are proved in the passages that follow.
+
+**Proven** (`sum_mul_TP_X_le`, `five_sub_bond_at_base_le_sum_lowArr`,
+`five_sub_farT_le_sum_lowArr`, `fifteen_sub_PP_spinOne_le_sum_lowArr`,
+`linkPP_spin_one_le_sum_low_fifteen`). *The spin one at a link of SU(2), by the lowered net
+arrivals at its base, with the constant fifteen less three theta.* A family of bonds carries at
+every index a member of the cone of the sums of the polynomials of the spins; an index `g` has
+a base and a far site. The lowered net arrival through an index `j` is the net arrival less
+`μ(j)` times the bond before the step with the single character `X` at `j`. If
+`θ (H(j) − s(j)) − μ(j) X` is in the cone at the indices of a set, the sum over the set of
+`μ(j)` times the bond with `X` at `j` is at most `θ` times the sum of the bonds with
+`H(j) − s(j)` at `j` (`sum_mul_TP_X_le`). For a family with `X` at `g`, a bond to the base of
+`g` and `θ ≤ 1`, `(5 − θ)` times the bond is at most `(5 − θ)/2` times the bond with one at `g`
+gone on to the far site, plus the sum over the other indices at the base of the lowered net
+arrivals (`five_sub_bond_at_base_le_sum_lowArr`, `five_sub_farT_le_sum_lowArr`). THE STATEMENT:
+`(15 − 3θ)` times the integral with the spin one at `g` is at most the sum, over the indices
+`i ≠ g` at the far site of `g` and `j ≠ g` at its base, of the lowered net arrivals through `j`
+of the bond from the other site of `i` to the base of `g`, with `X` at `g` and the derivative of
+the member at `i` (`fifteen_sub_PP_spinOne_le_sum_lowArr`); the same holds for the links of the
+slice at every field (`linkPP_spin_one_le_sum_low_fifteen`). The hypotheses are on the members
+of the family: at the far site every member is a constant plus a multiple of `X` plus a rest in
+the cone, with a second membership of the cone; at the base two memberships of the cone.
+
+**Proven** (`sum_two_le`, `div_unit_le`, `g2_real_core`, `g2_real`, `g2_system_at`,
+`g2_system`, `mcode_far_ne`, `sum_far_le`, `sum_targets_all_le`, `sum_targets_erase_le`,
+`startOK_real`). *Steps through the marked link with a branch, and the sums of the starts, on
+the slice `4³`.* The tables of the potentials for the spins up to three hold, on natural
+numbers, the inequality at the marked link `g` with two tables on each side and the numbers of
+the starts. Here they are read on the links of the slice `4³` with real coefficients. The
+inequality at the marked link holds over the real numbers (`g2_real`, `g2_real_core`, with
+`sum_two_le`, `div_unit_le`). THE SYSTEM OF THE STEPS THROUGH THE MARKED LINK WITH A BRANCH: for
+tables with the inequality at a target, at the two sites of `g`, the term of the state that
+goes on, one half of the sum over the other links at the far site of the two potentials of that
+state, the term of the state of the branch, and a multiple of the sum over the links at the
+site of the two potentials of the branch are together at most the potential at the site and
+`g` (`g2_system_at`, `g2_system`). The links at the far site of `g` other than `g` have codes
+other than the code back along `g`, and a sum over them of a function of the code is at most
+the sum over the five other codes (`mcode_far_ne`, `sum_far_le`). THE SUMS OF THE STARTS: over
+the links `i` at the far site other than `g`, with the table of the target of the code of `i`,
+the sum over all the links at the base of `g` of the potential, and the sum over the links at
+the base other than `g`, are at most two numbers of the tables over `10¹²`
+(`sum_targets_all_le`, `sum_targets_erase_le`), and the number of a start holds over the real
+numbers (`startOK_real`). The inequalities of the tables are hypotheses here; they are checked
+by the kernel in the passage on the potentials of the tables.
+
+**Proven** (`Dens`, `Dens.add`, `Dens.smul`, `Dens.of_eq`, `dens_const`, `smulA`, `addA`,
+`addA_smulA_zero`, `addA_one_zero`, `SeaSys`, `GSys`, `SeaSys.smul`, `SeaSys.add`,
+`SeaSys.congr_R`, `GSys.smul`, `GSys.congr`, `GSys.mono_A`, `GSys.of_noBranch`, `Pots`, `AD`,
+`RD`, `Cert`, `RD_nonneg`, `AD_nonneg`, `dens_polyD`, `seaSys_AD`, `gSys_AD`, `brSum_le_AD`,
+`seaWt_start`, `stage_bounds`). *The potentials of the states of the marked link, and the sum
+over the walks with the branch.* A bond of SU(2) walks through a sea in which one link `g` is
+marked; the member of `g` runs through ten kinds of state, each a kind with its scales. `Dens`
+says that the integral of the family of the sea with a polynomial `Q` at `g` is at most `r`
+times the integral of the family of the sea, at every field; it is kept by sums, by multiples
+that are not negative, and holds for constants (`Dens.add`, `Dens.smul`, `Dens.of_eq`,
+`dens_const`). `smulA` and `addA` are a multiple and a sum of potentials (`addA_smulA_zero`,
+`addA_one_zero`). `SeaSys` is the system of the steps of the sea for a potential with a density
+and a target, and `GSys` the system of the two steps through `g`, with the density and the
+potential of the state that goes on and of the state of the branch (`SeaSys.smul`,
+`SeaSys.add`, `SeaSys.congr_R`, `GSys.smul`, `GSys.congr`, `GSys.mono_A`, `GSys.of_noBranch`).
+`Pots` holds ten potentials, `AD` and `RD` the potential and the density of a state
+(`RD_nonneg`, `AD_nonneg`), and `Cert` the nineteen inequalities of the ten potentials, ten of
+the sea and nine at `g`. The density of the polynomial of a state follows from the densities of
+the spins up to its height (`dens_polyD`), and the systems of every state from the nineteen
+inequalities (`seaSys_AD`, `gSys_AD`). THE STATEMENT: for a chain whose members at `g` are
+given by the descriptors, a state whose member at `g` has scales that are not negative and a
+height at most `k`, and the densities of the spins up to `k/2`, the sum over the walks with the
+branch is at most the weight of the sea at the state times `AD` times the integral of the
+family of the sea (`brSum_le_AD`). For the state of a start, the bond at a site other than its
+first site, and the lowered net arrival through a link, are bounded by the potential times the
+integral of the family of the sea (`seaWt_start`, `stage_bounds`). The nineteen inequalities
+`Cert` and the densities of the lower spins are hypotheses of the statement.
+
+**Proven** (`dens_spin_one_of_start`, `dens_spin_of_start`). *The densities of the spins at a
+link of a sea of SU(2), from the starts and the potentials of the states.* The density of a
+spin at a link `g` of a sea is the least `D` such that the integral with the spin at `g` is at
+most `D` times the integral of the family of the sea, at every field. A start bounds the
+integral with the spin `(n + 2)/2` at `g` by the bonds and the lowered net arrivals of the
+bonds that leave the far site of `g` along a link, pass `g` with the spin `(n + 1)/2` on it and
+stand at the base of `g`; the sum over the walks with the branch bounds these by the
+potentials of the states of `g`. THE SPIN ONE: with the density of `X`, ten potentials for the
+target of each link other than `g` at the far site of `g` that satisfy the nineteen
+inequalities, and a number that bounds the sum of the potential with `X` at `g` over those
+links and over the links other than `g` at the base, with that number times the multiplier at
+most `(15 − 3θ) D`, the spin one at `g` has the density `D` (`dens_spin_one_of_start`). THE
+SPINS FROM THREE HALVES: for `n ≥ 1`, with the densities of the spins up to `(n + 1)/2`, a state
+of `g` whose polynomial is the spin `(n + 1)/2`, and the inequality of the start with the
+constant `(n + 2)(n + 5) D`, the spin `(n + 2)/2` at `g` has the density `D`
+(`dens_spin_of_start`). The nineteen inequalities of the potentials and the inequality of the
+start are hypotheses of the two statements; on the slice `4³` they are the inequalities that
+the kernel checks on the tables of the passage after this one.
+
+**Proven** (`g2L`, `G2OK`, `Level3OK`, `Level4OK`, `Level5OK`, `pairsAll`, `StartOK`, `fG3`,
+`fG4`, `fG5`, `fG6`, `fP30`, `fP32`, `fP33`, `fP34`, `fP35`, `fP3`, `fQ40`, `fQ42`, `fQ43`,
+`fQ44`, `fQ45`, `fQ4`, `fP40`, `fP42`, `fP43`, `fP44`, `fP45`, `fP4`, `fQ5b0`, `fQ5b2`, `fQ5b3`,
+`fQ5b4`, `fQ5b5`, `fQ5b`, `fQ5c0`, `fQ5c2`, `fQ5c3`, `fQ5c4`, `fQ5c5`, `fQ5c`, `fQ5a0`, `fQ5a2`,
+`fQ5a3`, `fQ5a4`, `fQ5a5`, `fQ5a`, `fP50`, `fP52`, `fP53`, `fP54`, `fP55`, `fP5`, `full_start3`,
+`full_three`, `full_start4`, `full_four`, `full_start5`, `full_five`, `full_start6`, `cG3`, `cG4`,
+`cG5`, `cG6`, `cP30`, `cP32`, `cP33`, `cP34`, `cP35`, `cP3`, `cQ40`, `cQ42`, `cQ43`, `cQ44`,
+`cQ45`, `cQ4`, `cP40`, `cP42`, `cP43`, `cP44`, `cP45`, `cP4`, `cQ5b0`, `cQ5b2`, `cQ5b3`, `cQ5b4`,
+`cQ5b5`, `cQ5b`, `cQ5c0`, `cQ5c2`, `cQ5c3`, `cQ5c4`, `cQ5c5`, `cQ5c`, `cQ5a0`, `cQ5a2`, `cQ5a3`,
+`cQ5a4`, `cQ5a5`, `cQ5a`, `cP50`, `cP52`, `cP53`, `cP54`, `cP55`, `cP5`, `cut_start3`,
+`cut_three`, `cut_start4`, `cut_four`, `cut_start5`, `cut_five`, `cut_start6`).
+*The potentials of the walks of a bond on the slice `4³`, checked by the kernel.* A bond that
+walks through the links of the slice `4³`, in a sea whose members come back to the sea with a
+multiplier `b` after a passage and with a branch of a constant at every step, with a marked
+link `g` whose member falls one level at each passage, is bounded by numbers on the states (a
+site and a move) that satisfy a system of inequalities for each target site: one inequality at
+a step of the sea and one at a step through `g`. The numbers are tables of natural numbers in
+the unit `10⁻¹²`; every inequality is stated over the natural numbers, multiplied by its common
+denominator, and the kernel checks all of them for the three axes.
+
+THE FIRST TABLES. The system on the states and its tables, for the full sea (`b = 3297/10000`,
+`θ = 1/25`, the constant `192/100000` of the branch) and for the sea cut at the spin one, are
+`Tab`, `U`, `tv`, `sel`, `rotc`, `tvA`, `un`, `isGA`, `sumOther`, `sumAll`, `seaL`, `seaR`, `gL`,
+`SeaOK`, `GOK`, `tg`, `TargetOK`, `sOne`, `sfSum`, `pairs`, `StartsOK`, `fD1`, `fD2`, `fD3`,
+`fD3t`, `fA1`, `fP00`, `fP02`, `fP03`, `fP04`, `fP05`, `fP0`, `fP10`, `fP12`, `fP13`, `fP14`,
+`fP15`, `fP1`, `fP20`, `fP22`, `fP23`, `fP24`, `fP25`, `fP2`, `full_ok`, `full_starts`, `cD1`,
+`cD2`, `cD3`, `cD3t`, `cA1`, `cP00`, `cP02`, `cP03`, `cP04`, `cP05`, `cP0`, `cP10`, `cP12`,
+`cP13`, `cP14`, `cP15`, `cP1`, `cP20`, `cP22`, `cP23`, `cP24`, `cP25`, `cP2`, `cut_ok`,
+`cut_starts`.
+With them the starts give, for the full sea, the density of `X` at a link at most `0.10731236`,
+the density of the spin one at most `0.012751227`, and the density of the spin three halves at
+most `0.002759664`, or `0.002069748` with the constant of the start with three lines at the far
+site.
+
+THE TABLES FOR THE SPINS UP TO THREE. When the marked link carries the spin three halves, two or
+five halves, its member runs through states with a member that goes on and a member of the
+branch, and the inequality at `g` has two tables on each side (`g2L`, `G2OK`). Seven states
+have a table of their own for each target; `Level3OK`, `Level4OK`, `Level5OK` are the
+inequalities of the tables of a target, and `pairsAll`, `StartOK` hold the number of the start
+of a spin. The kernel checks them for the full sea and for the sea cut at the spin one
+(`full_three`, `full_four`, `full_five`, `cut_three`, `cut_four`, `cut_five`, with the starts
+`full_start3`, `full_start4`, `full_start5`, `full_start6`, `cut_start3`, `cut_start4`,
+`cut_start5`, `cut_start6`). No hypothesis is taken: the statements are inequalities of natural
+numbers that the kernel evaluates.
+
+**Proven** (`chainV`, `chainV_flat_nxt`, `chainV_flat_brn`, `chainW`, `seaW`, `seaW_adm`,
+`seaW_nxt`, `seaW_brn`, `seaW_brn_flat`, `seaW_ml_nonneg`, `seaW_dom`, `seaW_ml_nxt`,
+`seaW_ml_brn`, `seaW_start`, `chainW_poly_start`, `seaW_der`, `chainW_poly_der`, `seaW_one`,
+`chainW_poly_one`, `chainW_flat_one`, `chainW_adm_one`, `snn_wP_window`, `snn_wP_sub_one`,
+`snn_wP_sub_one'`, `snn_far_wP`, `snn_low_wP`, `chainH`, `seaH`, `seaH_adm`, `seaH_nxt`,
+`seaH_brn`, `seaH_brn_flat`, `seaH_ml_nonneg`, `seaH_dom`, `seaH_ml_nxt`, `seaH_ml_brn`,
+`seaH_start`, `chainH_poly_start`, `seaH_der`, `chainH_poly_der`, `seaH_one`, `chainH_poly_one`,
+`chainH_flat_one`, `chainH_adm_one`, `snn_h2P_window`, `snn_h2P_sub_one`, `snn_h2P_sub_one'`,
+`snn_far_h2P`, `snn_low_h2P`).
+*The chain of the vectors with multipliers, and the two seas on the window of the first rung.*
+The sum over the walks of a bond with the branch is written for a chain: members with their
+polynomials, the member that goes on, the member of the branch, the constants of the lowered
+step and the statements of the step. Here the members are pairs of a vector of seven
+coefficients and a multiplier. `chainV` is that chain for `0 ≤ θ ≤ 1`: a pair is admitted when
+its vector is not negative, it goes on with the multiplier `b` and its branch carries the
+multiplier of the branch; a flat member goes on to a flat member and has a flat branch
+(`chainV_flat_nxt`, `chainV_flat_brn`). `chainW` is the chain at `θ = 1/25` with
+`b = 3297/10000` and the constant `192/100000` of the branch, and `chainH` the chain at
+`θ = 0` with `b = 3267/10000` and no branch. `seaW` and `seaH` are the pairs of the sea of the
+weight cut at the spin three and of the sea cut at the spin one, with their multipliers. On
+the window `0.32956 ≤ β ≤ 0.32957` each sea has the statements that a start asks: its pairs
+are admitted, go on and branch within the sea, their multipliers are not negative and
+dominate, and the pairs of the weight, of its derivative and of the constant one are members
+with their polynomials, flat and admitted where a start asks it. For the first sea these are
+`seaW_adm`, `seaW_nxt`, `seaW_brn`, `seaW_brn_flat`, `seaW_ml_nonneg`, `seaW_dom`, `seaW_ml_nxt`,
+`seaW_ml_brn`, `seaW_start`, `chainW_poly_start`, `seaW_der`, `chainW_poly_der`, `seaW_one`,
+`chainW_poly_one`, `chainW_flat_one`, `chainW_adm_one`, `snn_wP_window`, `snn_wP_sub_one`,
+`snn_wP_sub_one'`, `snn_far_wP`, `snn_low_wP`;
+for the second
+`seaH_adm`, `seaH_nxt`, `seaH_brn`, `seaH_brn_flat`, `seaH_ml_nonneg`, `seaH_dom`, `seaH_ml_nxt`,
+`seaH_ml_brn`, `seaH_start`, `chainH_poly_start`, `seaH_der`, `chainH_poly_der`, `seaH_one`,
+`chainH_poly_one`, `chainH_flat_one`, `chainH_adm_one`, `snn_h2P_window`, `snn_h2P_sub_one`,
+`snn_h2P_sub_one'`, `snn_far_h2P`, `snn_low_h2P`.
+No hypothesis is taken beyond the window.
+
 **Proven** (`seaSys_of_SeaOK`, `gSys_of_GOK`, `gSys_of_G2OK`, `relc_target`, `potsOf`,
 `sumAll_AD_le`, `sumErase_AD_le`, `start_two_real`, `stage_num`, `stage_num_one`, `potsW`,
 `cert_W`, `dens_X_W`, `dens_two_W`, `dens_stage_W`, `densities_W`, `potsH`, `cert_H`, `dens_X_H`,
@@ -6408,6 +6788,894 @@ the starts that the kernel has checked (`full_starts`, `full_start3`, `full_star
 the real numbers (`start_two_real`, `stage_num_one`, `stage_num`). The density of `S₂` follows
 from the density of `X`, and the density of `S_{n+2}` from the densities of the spins below it
 (`dens_spin_one_of_start`, `dens_spin_of_start`, `dens_stage_W`, `dens_stage_H`).
+
+**Proven** (`su2_coldCoupling_of_centred`, `su2_carrierTwoLoopStep_twice_tenth_bounds`,
+`su2_second_rung_from_tenth_of_centred`, `su2_rungs_to_two_of_coldCoupling_and_centred`). *The
+second rung of SU(2) from the centred condition on a window of settings.* Keep `q`, `Z₁`, `Z₂`,
+`Z₃` and `c` of the passages on the first rung, for Wilson's weight on the slice `4³`. At every
+setting `β ≥ 0` and every bar `0 < ε ≤ 49/2000`: if
+
+    Z₂ q² − 2 Z₃ q + Z₁²  <  ε · ( c q² )² ,
+
+the setting `β` has a cold box (`su2_coldCoupling_of_centred`). The two-loop step applied twice to
+the start `1/10` lies in a window of the length `2 · 10⁻⁵`:
+
+    0.48890  ≤  T₂(T₂(1/10))  ≤  0.48892        (`su2_carrierTwoLoopStep_twice_tenth_bounds`).
+
+So if the condition holds, at one bar `ε ≤ 49/2000`, at every setting of that window, the second
+point `x₂ = T₂(T₂(1/10))` of the orbit of `1/10` has a cold box
+(`su2_second_rung_from_tenth_of_centred`). If the first point `x₁ = T₂(1/10)` has a cold box as
+well, there is a base side `M₁` such that for every `M ≥ M₁` and every `k ≤ 2` the box of the side
+`2^k M` reads at most `1/700` at the `k`-th point of the orbit
+(`su2_rungs_to_two_of_coldCoupling_and_centred`). The condition on the window is the hypothesis
+of the second rung in this form.
+
+**Proven** (`expSum`, `continuous_expSum`, `tendsto_expSum`, `abs_expSum_le`,
+`integral_spinChar_zero`, `integral_spinChar_of_ne`, `integral_spinChar_nonneg`,
+`integrable_pow_mul_spinChar`, `integral_pow_mul_spinChar_nonneg`, `continuous_char_fst`,
+`continuous_char_snd`, `continuous_spinChar_fst`, `continuous_spinChar_snd`,
+`integrable_of_continuous_two`, `wedge`, `wedge_self`, `continuous_wedge`, `add_mul_wedge_zero`,
+`add_mul_wedge_succ`, `kern`, `continuous_kern`, `integrable_kern`, `integral_kern_nonneg`,
+`integral_exp_mul_wedge_nonneg`, `tiltChar`, `integral_exp_mul_wedge`, `tiltChar_mul_le_of_le`,
+`spinLevel_eq_tiltChar`, `spinLevel_mul_le_of_le`, `spinLevel_ratio_le`,
+`spinLevel_le_ratio_mul`, `spinLevel_zero_eq_one`, `spinLevel_mono`). *The ratio of the levels of
+two spins of SU(2) does not fall when the setting rises.* `tiltChar m κ` is the Haar integral of
+`e^{κ χ} χ_m`, with `χ_m` the character of the spin `m/2`, and the level `spinLevel m κ` is
+`tiltChar m κ` over `m + 1` times the total of `e^{κ χ}` (`spinLevel_eq_tiltChar`; the level of
+the spin zero is one, `spinLevel_zero_eq_one`). For spins `a ≤ b` and settings `0 ≤ x ≤ y`,
+
+    tiltChar b x · tiltChar a y  ≤  tiltChar a x · tiltChar b y           (`tiltChar_mul_le_of_le`),
+    spinLevel b x · spinLevel a y  ≤  spinLevel a x · spinLevel b y        (`spinLevel_mul_le_of_le`).
+
+With `a = 1`: for `m ≥ 1`, `spinLevel m x · spinLevel 1 y ≤ spinLevel 1 x · spinLevel m y`
+(`spinLevel_ratio_le`), and where `spinLevel 1 y > 0` the level `spinLevel m x` is at most
+`spinLevel 1 x / spinLevel 1 y` times `spinLevel m y` (`spinLevel_le_ratio_mul`). With `a = 0`:
+every level is nondecreasing in the setting on `κ ≥ 0` (`spinLevel_mono`). No hypothesis is
+taken.
+
+The proof. On two copies of the group let `wedge a b` at `(g, h)` be
+`χ_a(g) χ_b(h) − χ_b(g) χ_a(h)`; it vanishes at `a = b` (`wedge_self`, `continuous_wedge`). The
+product of `χ(g) + χ(h)` with `wedge a b` is the sum of the wedges with one of the two spins
+moved by one step, with no term of a negative spin (`add_mul_wedge_zero`, `add_mul_wedge_succ`),
+so for `a ≤ b` it is a sum of wedges of two spins in the same order. The Haar integral of the
+character of a spin is one at the spin zero and zero at every other spin
+(`integral_spinChar_zero`, `integral_spinChar_of_ne`, `integral_spinChar_nonneg`), and the
+integral of a power of `χ` times the character of a spin is not negative
+(`integrable_pow_mul_spinChar`, `integral_pow_mul_spinChar_nonneg`). So for `a ≤ b` and all `n`,
+`p` the integral of `kern`, which is `(χ(g) + χ(h))^n χ(h)^p` times `wedge a b`, is not negative
+(`integral_kern_nonneg`, with `continuous_kern`, `integrable_kern`, `continuous_char_fst`,
+`continuous_char_snd`, `continuous_spinChar_fst`, `continuous_spinChar_snd`,
+`integrable_of_continuous_two`). The exponentials are limits of the partial sums `expSum` of
+their series, whose coefficients are not negative (`continuous_expSum`, `tendsto_expSum`,
+`abs_expSum_le`). So for `x ≥ 0` and `δ ≥ 0` the integral of
+`e^{x (χ(g) + χ(h))} e^{δ χ(h)}` times `wedge a b` is not negative
+(`integral_exp_mul_wedge_nonneg`), and it is
+
+    tiltChar a x · tiltChar b (x + δ)  −  tiltChar b x · tiltChar a (x + δ)        (`integral_exp_mul_wedge`).
+
+No Bessel function is used.
+
+**Proven** (`cenForm_rankOne_sum_le`, `cenForm_self_le_of_abs_le`, `sqrt_cenForm_add_le`,
+`sqrt_cenForm_le_of_abs_le`, `cenForm_le_of_approx`). *The centred forms of two expansions over
+the same functions, with their coefficients compared.* On a compact space with a finite measure
+and a continuous weight `ρ ≥ 0` of the total `q`, take the centred form `cenForm` of a kernel,
+the left side of the condition of the first rung with the kernel in the place of the layer. For
+two kernels `Σ a_i F_i(x) F_i(z)` and `Σ b_i F_i(x) F_i(z)` over the same continuous functions,
+with `a_i ≥ 0` and, for every `i`, `a_i ≤ c b_i` or the function of the index `i` constant, the
+centred form of the first is at most `c²` times the centred form of the second
+(`cenForm_rankOne_sum_le`): the centred form of such a kernel is a sum of squares with the
+coefficients outside, and no order of operators is used. A continuous kernel of size at most `δ`
+has a centred form of at most `(q² δ)²`, and the root of its centred form is at most `q² |δ|`
+(`cenForm_self_le_of_abs_le`, `sqrt_cenForm_le_of_abs_le`). The root of the centred form is
+subadditive on continuous symmetric kernels (`sqrt_cenForm_add_le`). If a kernel `ℓ` is the
+uniform limit of kernels `k(N)` and a kernel `ℓ′` the uniform limit of kernels `k′(N)`, all
+continuous and symmetric, and the centred form of `k(N)` is at most `c²` times that of `k′(N)`
+for every `N`, with `c ≥ 0`, then the centred form of `ℓ` is at most `c²` times that of `ℓ′`
+(`cenForm_le_of_approx`).
+
+**Proven** (`cutCoef`, `cutCoef_zero`, `cutCoef_eq`, `cutW`, `continuous_cutW`, `cutW_eq`,
+`cutErr`, `cutErr_nonneg`, `abs_exp_sub_sum_tiltB_le`, `tendsto_cutErr`, `abs_cutW_sub_le`,
+`abs_weight_div_le`, `abs_prod_sub_prod_le`, `linkArg`, `continuous_linkArg`,
+`continuous_linkArg_gauge`, `layerOf_div_vacLevel`, `cutL`, `continuous_cutL`,
+`abs_layer_sub_cutL_le`, `tendsto_layerErr`, `eventually_cut`). *The layer of SU(2) with its
+weight cut at a spin, and its distance from the layer.* `linkArg` is the member of the group on
+the square in time over a link `e` between two slices `V` and `W`, under gauge members `τ` of the
+sites (`continuous_linkArg`, `continuous_linkArg_gauge`). The layer over its level is the mean
+over the gauge members of the product over the links of the weight over its mean
+(`layerOf_div_vacLevel`). `cutCoef m κ` is `m + 1` times the level `spinLevel m κ`: the
+coefficient of the character of the spin `m/2` in Wilson's weight over its mean (`cutCoef_eq`;
+it is one at the spin zero, `cutCoef_zero`). `cutW N κ` is that weight cut at the spin `N/2`, the
+sum over `m ≤ N` of `cutCoef m κ` times the character of the spin `m/2` (`cutW_eq`,
+`continuous_cutW`), and `cutL N κ` is the mean over the gauge members of the product over the
+links of the cut weight (`continuous_cutL`).
+
+THE DISTANCE. For `2 |κ| ≤ (K + 1)/2` and every member `g` of the group, `e^{κ χ(g)}` is within
+`cutErr K κ = 2 (2 |κ|)^K / K! · (1 + K²)` of the sum of its first `K` terms in the characters of
+the spins (`abs_exp_sub_sum_tiltB_le`, `cutErr_nonneg`), and `cutErr K κ` tends to zero as `K`
+grows (`tendsto_cutErr`); so the cut weight is within `cutErr (N + 1) κ` of the weight over its
+mean (`abs_cutW_sub_le`). The weight over its mean is at most `e^{2 |κ|}` (`abs_weight_div_le`),
+and two products over a finite set whose factors are within `η`, the second with factors of size
+at most `B`, are within `(B + η)^n − B^n` of each other (`abs_prod_sub_prod_le`). So for
+`2 |κ| ≤ (N + 2)/2`, which holds from some `N` on (`eventually_cut`), and for all slices `V`, `W`,
+with `n` the number of the links of the slice,
+
+    | layer / level − cutL N κ V W |  ≤  ( e^{2 |κ|} + cutErr (N + 1) κ )^n − ( e^{2 |κ|} )^n
+
+(`abs_layer_sub_cutL_le`), and the right side tends to zero as `N` grows (`tendsto_layerErr`).
+
+**Proven** (`ent`, `continuous_ent`, `continuous_gauge3D_pair`, `continuous_gauge3D_left`, `feat`,
+`continuous_feat`, `ofReal_prod_spinChar_eq`, `spinChar_linkArg_translate`,
+`ofReal_integral_prod_spinChar`, `integral_prod_spinChar_eq_sum`, `Idx`, `cf`, `ft`, `cf_mk`,
+`ft_mk_true`, `ft_mk_false`, `continuous_ft`, `cutL_eq_sum`, `cutL_comm`). *The layer cut at a
+spin is a finite sum, over the choices of a spin on every link, of products of two functions of
+one slice each.* For a spin `J(e)/2` and an entry `p(e)` of its representation on every link `e`,
+`ent` is the product over the links of those entries at the members of a slice, and `feat` is its
+mean over the gauge members of the sites, a function of one slice (`continuous_ent`,
+`continuous_feat`, `continuous_gauge3D_pair`, `continuous_gauge3D_left`). The product over the
+links of the characters of `A(e) B(e)⁻¹` is the sum over the entries of `ent` at `A` times the
+conjugate of `ent` at `B` (`ofReal_prod_spinChar_eq`).
+
+THE SECTOR OF A CHOICE OF SPINS. The mean over the gauge members of the product over the links of
+the characters of the spins at the members `linkArg` of the links is the sum over the entries of
+`feat` at `W` times the conjugate of `feat` at `V`; in real form it is the sum over the entries
+of the product of the two real parts plus the product of the two imaginary parts
+(`ofReal_integral_prod_spinChar`, `integral_prod_spinChar_eq_sum`; the character at the gauge
+members `σ⁻¹ τ`: `spinChar_linkArg_translate`).
+
+THE EXPANSION. `Idx` is the finite set of the choices of a spin at most `N/2` on every link, an
+entry on every link, and the real or the imaginary part. `cf` of a choice is the product over the
+links of the coefficients `cutCoef` of its spins (`cf_mk`), and `ft` of a choice is its function
+of one slice, the real or the imaginary part of `feat` (`ft_mk_true`, `ft_mk_false`,
+`continuous_ft`). Then
+
+    cutL N κ V W  =  Σ_i  cf κ i · ft i V · ft i W        (`cutL_eq_sum`),
+
+symmetric in the two slices (`cutL_comm`). The coefficients hold the whole dependence on the
+setting, and the functions do not depend on it. No hypothesis is taken.
+
+**Proven** (`integral_spinChar_of_ne_zero`, `integral_spinChar_mul_mul`,
+`integral_spinChar_mul_inv_mul`, `spinRep_apply_of_eq_zero`, `Pendant`, `sector`,
+`continuous_sector`, `linkArg_update_of_ne`, `linkArg_update_source`, `linkArg_update_target`,
+`integral_spinChar_linkArg_update`, `sector_update`, `integral_sector_of_pendant`,
+`feat_eq_zero_of_pendant`, `ft_eq_zero_of_pendant`, `ent_eq_of_spins_zero`,
+`feat_eq_of_spins_zero`, `ft_const_of_spins_zero`). *The functions of a choice of spins vanish
+where a site has exactly one link of a spin above zero.* A choice of spins on the links is
+`Pendant` when there are a site `s` and a link of a spin above zero with exactly one end at `s`,
+while no other link of a spin above zero has an end at `s`. `sector` is the product over the
+links of the characters of the spins at the members of the links (`continuous_sector`). For a
+spin above zero the Haar integral of its character is zero (`integral_spinChar_of_ne_zero`), and
+so are the Haar integrals over `u` of its character at `a u b` and at `a u⁻¹ b`
+(`integral_spinChar_mul_mul`, `integral_spinChar_mul_inv_mul`). So the sector of a choice of
+spins with a pendant site has the mean zero over the gauge members, for all slices `V`, `W`
+(`integral_sector_of_pendant`). The gauge member at the pendant site is integrated first: the
+member of a link with no end there does not hold it (`linkArg_update_of_ne`), the member of its
+one link of a spin above zero holds it once (`linkArg_update_source`, `linkArg_update_target`,
+`integral_spinChar_linkArg_update`), and the other factors are unchanged (`sector_update`). The
+functions of one slice of such a choice are zero (`feat_eq_zero_of_pendant`,
+`ft_eq_zero_of_pendant`): the sector at `W = V` is the sum of the squares of their sizes. The
+entry of the representation of the spin zero is one (`spinRep_apply_of_eq_zero`), so the
+functions of the choice of the spin zero on every link are constant (`ent_eq_of_spins_zero`,
+`feat_eq_of_spins_zero`, `ft_const_of_spins_zero`). No hypothesis is taken.
+
+**Proven** (`cutCoef_nonneg`, `cf_nonneg`, `cf_le_of_support`, `cenForm_layer_le_of_support`,
+`planeCoupling`, `planeCoupling_temp`, `planeCoupling_spat`, `mixP`, `continuous_mixP`,
+`mixP_pos`, `layerOf_mixP`, `spatW_mixP`, `vacLevel_mixP`, `halfTotal_mixP`,
+`centred_mul_le_of_support`, `centred_lt_of_raised_time_coupling`,
+`centred_lt_of_raised_of_half`). *The centred condition at one setting of the squares in time
+from the centred quantity at a raised one.* Let `x`, `y ≥ 0` be two settings, `0 ≤ r ≤ 1` a
+number with `spinLevel m x ≤ r · spinLevel m y` for every spin above zero, and `k` a number such
+that every choice of spins on the links of the slice with a spin above zero somewhere and no
+pendant site has at least `k` links of a spin above zero. The coefficients of the expansion are
+not negative (`cutCoef_nonneg`, `cf_nonneg`), and the coefficient of such a choice at `x` is at
+most `r^k` times its coefficient at `y` (`cf_le_of_support`). So, under every continuous weight
+`ρ ≥ 0` of the slice, the centred form of the layer over its level at the setting `x` is at most
+`r^{2k}` times that at the setting `y` (`cenForm_layer_le_of_support`): a choice with a pendant
+site has functions zero, the choice of the spin zero everywhere has constant functions, and the
+cut layers converge to the layers uniformly.
+
+`mixP x y` is Wilson's weight with the setting `y` on the squares in time and `x` on the squares
+of the slice (`planeCoupling`, `planeCoupling_temp`, `planeCoupling_spat`, `continuous_mixP`,
+`mixP_pos`). Its layer and its level are those of Wilson's weight at `y`, and its weight of the
+slice and its half total those of Wilson's weight at `x` (`layerOf_mixP`, `vacLevel_mixP`,
+`spatW_mixP`, `halfTotal_mixP`). Write `C(w)` for the left side `Z₂ q² − 2 Z₃ q + Z₁²` of the
+centred condition of a weight `w`, and `c(w)` for its level. Then
+
+    C(Wilson at x) · c(mixP x y)²  ≤  r^{2k} · C(mixP x y) · c(Wilson at x)²        (`centred_mul_le_of_support`).
+
+If `C(mixP x y) ≤ ν · ( c(mixP x y) q² )²` and `r^{2k} ν < ε`, the centred condition holds for
+Wilson's weight at `x` at the bar `ε` (`centred_lt_of_raised_time_coupling`). The hypothesis on
+the levels of all spins follows from `0 ≤ x ≤ y`, `spinLevel 1 y > 0` and
+`spinLevel 1 x ≤ r · spinLevel 1 y`, by the ratio inequality of the levels
+(`centred_lt_of_raised_of_half`). The bound `ν` at the raised setting is the hypothesis.
+
+**Proven** (`one_ne_zero_zmod`, `two_ne_zero_zmod`, `zmod2_ne_add_one`, `zmod2_triangle`,
+`Touches`, `shiftSite3D_ne_self`, `link_eq_of_same_ends`, `shift_shift_ne`, `ends_of_touches`,
+`link_eq_of_touches`, `par`, `par_shift_zero`, `par_shift_one`, `par_shift_two`, `par_shift`,
+`par_ne_of_touches`, `exists_other_link`, `four_le_card_of_not_pendant`,
+`su2_second_rung_from_tenth_of_raised`). *Four links of a spin above zero on the slice of side
+four, and the second rung from the centred quantity at a raised setting of the squares in time.*
+On a slice with every side even and at least three, a link `Touches` a site when the site is one
+of its two ends. A link has two different ends (`shiftSite3D_ne_self`, with `one_ne_zero_zmod`,
+`two_ne_zero_zmod`), no link goes back along a link (`shift_shift_ne`), and two links with the
+same two ends are one link (`link_eq_of_same_ends`, `ends_of_touches`, `link_eq_of_touches`).
+The parity `par` of a site changes along every link (`par_shift_zero`, `par_shift_one`,
+`par_shift_two`, `par_shift`, `par_ne_of_touches`, `zmod2_ne_add_one`), so no three links close
+a triangle (`zmod2_triangle`).
+
+THE COUNT. On such a slice every choice of a spin on every link that is not zero everywhere and
+has no pendant site has at least four links of a spin above zero
+(`four_le_card_of_not_pendant`). A link of a spin above zero has a second such link at each of
+its two ends (`exists_other_link`); the one at the far end has a further one at its other end,
+and that one is none of the three: it would have the ends of a link already counted, or close a
+triangle.
+
+THE SECOND RUNG. Let `y ≥ 0.48892` be a setting with `spinLevel 1 y > 0`, `r ≤ 1` a number with
+`spinLevel 1 β ≤ r · spinLevel 1 y` at every `β` of the window `0.48890 ≤ β ≤ 0.48892`, and `ν`
+a number such that at every `β` of the window, for the weight `mixP β y` on the slice `4³`,
+`C ≤ ν · ( c q² )²` in the letters of the passage before this one. If `(r⁴)² ν < ε ≤ 49/2000`,
+the second point of the orbit of `1/10` under the two-loop step has a cold box
+(`su2_second_rung_from_tenth_of_raised`). The bound `ν` on the window is the hypothesis.
+
+**Proven** (`level_one_second_window_le`, `level_one_three_quarters_ge`, `level_one_ratio_le`,
+`su2_second_rung_from_tenth_of_three_quarters`). *The second rung of SU(2) from one inequality at
+the setting three quarters of the squares in time.* On `0 ≤ κ ≤ 0.48892` the level of the spin
+one half, `spinLevel 1 κ`, is at most `0.23528` (`level_one_second_window_le`); at the setting
+`3/4` it is at least `0.34414` (`level_one_three_quarters_ge`); so for `0 ≤ β ≤ 0.48892` it is at
+most `0.6837` times its value at `3/4` (`level_one_ratio_le`). Hence: if at every setting `β` of
+the window `0.48890 ≤ β ≤ 0.48892`, for the weight with the setting `3/4` on the squares in time
+and `β` on the squares of the slice, on the slice `4³`, `C ≤ ν · ( c q² )²` with `ν ≤ 51/100`,
+then the second point of the orbit of `1/10` under the two-loop step has a cold box
+(`su2_second_rung_from_tenth_of_three_quarters`); here `0.6837⁸ · 51/100 < 49/2000`. The bound on
+the window, at the raised setting, is the hypothesis.
+
+**Proven** (`level_le_at`, `ballot_tab_high`, `level_second_le`, `shiftPoly_upper_second`,
+`shiftPoly_lower_second`, `square_core_second`, `su2_square_mean_bounds_second`,
+`su2_integral_square_sub_le_second`, `su2_integral_square_moments_le_second`). *The mean of the
+character of a square of the slice on the window of the second rung.* For SU(2) at Wilson's
+weight with `0.48890 ≤ β ≤ 0.48892`, on a slice of even sides at least three, for every square
+`p` and every field: the mean of the character `χ_p` of the square over its four links, the
+links off it given, lies in `[0.2716, 0.6353]`, and the mean of its square lies in
+`[1.0062, 1.2011]` (`su2_square_mean_bounds_second`). So for a continuous `Φ` that does not
+depend on the four links of `p`, the integral of `(χ_p − 0.45345) Φ` against the weight of the
+slice is at most `0.18185` times the integral of `|Φ|` (`su2_integral_square_sub_le_second`); and
+for such a `Φ ≥ 0`, with `I` its integral against the weight, the integral of `χ_p Φ` lies in
+`[0.2716 I, 0.6353 I]` and that of `χ_p² Φ` in `[1.0062 I, 1.2011 I]`
+(`su2_integral_square_moments_le_second`). The window of the settings and the sides of the slice
+are the only hypotheses.
+
+The steps. A ceiling of the level of a spin on `0 ≤ κ ≤ κ′` follows from the Taylor polynomials
+at `κ′`, since the level of a spin does not fall when the setting rises (`level_le_at`). On
+`0 ≤ κ ≤ 1.46676`, three times the right end of the window, it gives ceilings of the levels of
+the spins one half to nine halves, `0.56058` for the spin one half (`level_second_le`). With
+four more rows of the ballot triangle (`ballot_tab_high`) the coefficients of the mean of a
+square are bounded on the window from both sides (`shiftPoly_upper_second`,
+`shiftPoly_lower_second`), and the two ratios follow (`square_core_second`).
+
+**Proven** (`level_four_second_le`, `su2_abs_integral_walk_le_second`,
+`su2_abs_cov_walk_le_second`, `su2_integral_walk_sq_le_second`,
+`su2_integral_walk_sq_ge_second`, `su2_abs_cov_square_le_second`,
+`su2_square_variance_le_second`). *The slice rules of the walks and of the squares on the window
+of the second rung.* For SU(2) at Wilson's weight with `0.48890 ≤ β ≤ 0.48892` on a slice of even
+sides, write `q` for the total of the weight of the slice and `⟨f⟩` for the integral of `f`
+against it. On `0 ≤ κ ≤ 1.95568`, four times the right end of the window, the level of the spin
+one half is at most `0.6526` and that of the spin one at most `0.3345` (`level_four_second_le`).
+Let `g` be a walk and `T` a mutually free set of its links, each met once. The integral of the
+character `χ_g` of the walk times a continuous function free of `T`, against the weight, is at
+most `2 · 0.6526^{|T|}` times the integral of the absolute value of the function
+(`su2_abs_integral_walk_le_second`); for continuous `F`, `H` free of `T`,
+
+    | q ⟨χ_g F H⟩ − ⟨χ_g F⟩ ⟨H⟩ |  ≤  2 · 0.6526^{|T|} · ⟨ |F (q H − ⟨H⟩)| ⟩        (`su2_abs_cov_walk_le_second`);
+
+and for a continuous `Φ ≥ 0` free of `T` the integral of `χ_g² Φ` lies between
+`1 − 3 · 0.3345^{|T|}` and `1 + 3 · 0.3345^{|T|}` times `⟨Φ⟩` (`su2_integral_walk_sq_ge_second`,
+`su2_integral_walk_sq_le_second`). For a square `p`, on sides at least three, and continuous
+`F`, `H` free of its four links,
+
+    | q ⟨χ_p F H⟩ − ⟨χ_p F⟩ ⟨H⟩ |  ≤  0.18185 · ⟨ |F (q H − ⟨H⟩)| ⟩  +  0.45345 · | q ⟨F H⟩ − ⟨F⟩ ⟨H⟩ |
+
+(`su2_abs_cov_square_le_second`), and `q ⟨χ_p²⟩ − ⟨χ_p⟩² ≤ 1.1274 q²`
+(`su2_square_variance_le_second`). The window of the settings and the sides of the slice are the
+only hypotheses.
+
+**Proven** (`FarLink`, `FarLink.ne_link`, `listInt_update_of_free`, `sqE_update_of_far`,
+`condList_sq_update_of_far`, `abs_wint_le`, `wint_sub_const`, `wint_sub_mul_sub`, `cov_alg`,
+`abs_cov_far_squares`, `su2_abs_cov_far_squares_second`). *The covariance of two far squares of
+the slice from the ranges of their conditional means.* On a slice with sides at least three, for
+SU(2) with a weight of the planes that is continuous and positive, a link `e` is far from a
+square `p` (`FarLink`) when no square that holds a link of `p` holds `e`; such a link is no link
+of `p` (`FarLink.ne_link`). The integral over a list of links of a function free of a link is
+free of that link (`listInt_update_of_free`), so the mean of a function of a square, the links
+off it given, does not read a far link (`sqE_update_of_far`, `condList_sq_update_of_far`).
+
+THE COVARIANCE OF TWO FAR SQUARES. Let the mean of `ψ` of the holonomy of `p`, the links off `p`
+given, stay within `ω` of a number `c` at every field, let the same hold for `ψ′`, `p′`, `ω′`,
+`c′`, and let every link of `p′` be far from `p`. Then, with `q` the total of the weight of the
+slice and `⟨f⟩` the integral of `f` against it,
+
+    | q ⟨ψ(p) ψ′(p′)⟩ − ⟨ψ(p)⟩ ⟨ψ′(p′)⟩ |  ≤  2 ω ω′ q²        (`abs_cov_far_squares`),
+
+by the rules of the integral against a weight (`abs_wint_le`, `wint_sub_const`,
+`wint_sub_mul_sub`, `cov_alg`). At Wilson's weight with `0.48890 ≤ β ≤ 0.48892` on a slice of
+even sides at least three, for the characters of two squares of which one is far from the other,
+the same difference is at most `2 · 0.18185² · q²` in size (`su2_abs_cov_far_squares_second`).
+
+**Proven** (`three_core_second`, `su2_three_links_mean_bounds_second`,
+`su2_integral_three_links_sub_le_second`, `su2_integral_three_links_moments_le_second`,
+`su2_integral_square_sub_le_of_free_off_one_second`, `su2_abs_cov_square_one_link_le_second`,
+`wint_pos`, `wint_abs_centred_le`, `su2_abs_cov_squares_sharing_a_link_second`). *The covariance
+of two squares that share a link, on the window of the second rung.* For SU(2) at Wilson's
+weight with `0.48890 ≤ β ≤ 0.48892` on a slice of even sides at least three, with `q` and `⟨f⟩`
+as above. The mean of the character of a square `p` over three of its links, all other links
+given, lies in `[0.071, 0.7539]`, and the mean of its square in `[0.8741, 1.2821]`
+(`three_core_second`, `su2_three_links_mean_bounds_second`). So for a continuous `Φ` that does
+not depend on three of the links of `p`, the integral of `(χ_p − 0.41245) Φ` against the weight
+is at most `0.34145` times the integral of `|Φ|` (`su2_integral_three_links_sub_le_second`; the
+same for a `Φ` that depends on at most one link of `p`,
+`su2_integral_square_sub_le_of_free_off_one_second`), and for such a `Φ ≥ 0` with the integral
+`I` the integral of `χ_p Φ` lies in `[0.071 I, 0.7539 I]` and that of `χ_p² Φ` in
+`[0.8741 I, 1.2821 I]` (`su2_integral_three_links_moments_le_second`). For continuous `F`, `H`
+that may hold one link of `p`,
+
+    | q ⟨χ_p F H⟩ − ⟨χ_p F⟩ ⟨H⟩ |  ≤  0.34145 · ⟨ |F (q H − ⟨H⟩)| ⟩  +  0.41245 · | q ⟨F H⟩ − ⟨F⟩ ⟨H⟩ |
+
+(`su2_abs_cov_square_one_link_le_second`). The integral of a positive weight is positive
+(`wint_pos`), and for a function `X` with `q ⟨X²⟩ − ⟨X⟩² ≤ v q²` and `v ≤ σ²` the integral of
+`|q X − ⟨X⟩|` is at most `σ q²` (`wint_abs_centred_le`).
+
+THE PAIRS THAT SHARE A LINK. For two different squares `p`, `p′` with a common link,
+
+    | q ⟨χ_p χ_p′⟩ − ⟨χ_p⟩ ⟨χ_p′⟩ |  ≤  0.34145 · 1.0618 · q²        (`su2_abs_cov_squares_sharing_a_link_second`).
+
+The window of the settings and the sides of the slice are the only hypotheses.
+
+**Proven** (`FarFromSome`, `farFromSome_of_farLink`, `someE_update_of_far`,
+`condList_some_update_of_far`, `abs_cov_le_of_ranges`, `abs_cov_two_squares_of_some`,
+`someLinks_all`, `su2_four_links_range_second`, `su2_three_links_range_second`,
+`su2_abs_cov_far_squares_sharp_second`, `su2_abs_cov_squares_sharing_a_link_apart_second`,
+`su2_abs_cov_squares_one_bridge_second`). *A sharper covariance of two squares, from the ranges
+of their means over some of their links.* On a slice with sides at least three, for SU(2) with a
+weight of the planes that is continuous and positive, with `q` and `⟨f⟩` as above. A link `e` is
+`FarFromSome` of a square `p` and a list of places of its links when `e` is no link of `p` and no
+other square around a link of `p` at a place of the list holds `e`; a far link is so for every
+list (`farFromSome_of_farLink`), and the links at all four places are the links of the square
+(`someLinks_all`). The mean of a function of the holonomy of `p` over its links at the places of
+the list does not read such a link (`someE_update_of_far`, `condList_some_update_of_far`). For
+continuous `a`, `b` with `|a − c| ≤ ω` and `|b − c′| ≤ ω′` at every field,
+
+    | q ⟨a b⟩ − ⟨a⟩ ⟨b⟩ |  ≤  ω ω′ q²        (`abs_cov_le_of_ranges`),
+
+with no factor two. THE COVARIANCE OF TWO SQUARES, EACH INTEGRATED OVER SOME OF ITS LINKS. If the
+links of `p` at the places of its list are no links of `p′`, the mean of `p` over them does not
+read the links of `p′` at the places of the list of `p′`, and the two means stay within `ω` of
+`c` and within `ω′` of `c′`, then the covariance of the two functions of the squares is at most
+`ω ω′ q²` in size (`abs_cov_two_squares_of_some`).
+
+On the window `0.48890 ≤ β ≤ 0.48892`, on even sides at least three, the mean of the character
+of a square over its four links stays within `0.18185` of `0.45345`, and its mean over three of
+its links within `0.34145` of `0.41245` (`su2_four_links_range_second`,
+`su2_three_links_range_second`). So `q ⟨χ_p χ_p′⟩ − ⟨χ_p⟩ ⟨χ_p′⟩` is at most `0.18185² q²` in
+size for two far squares (`su2_abs_cov_far_squares_sharp_second`); at most `0.34145² q²` for two
+squares with a common link, where the mean of `p` over its three other links does not read the
+three other links of `p′` (`su2_abs_cov_squares_sharing_a_link_apart_second`); and at most
+`0.18185 · 0.34145 q²` for two squares with no common link, where the mean of `p` over its four
+links reads at most one link of `p′` (`su2_abs_cov_squares_one_bridge_second`).
+
+**Proven** (`div_le_affine`, `square_var_core_second`, `su2_square_second_moment_le_second`,
+`su2_integral_square_sq_le_second`, `su2_square_variance_le_sharp_second`,
+`su2_abs_cov_squares_sharing_a_link_sharp_second`,
+`su2_abs_cov_squares_no_common_link_second`). *The variance of the character of a square on the
+window of the second rung.* For SU(2) at Wilson's weight with `0.48890 ≤ β ≤ 0.48892` on a slice
+of even sides at least three, with `q` and `⟨f⟩` as above. For every square `p` and every field,
+the mean of `χ_p²` over the four links of `p`, the links off `p` given, is at most `0.562` times
+the mean of `χ_p` plus `0.8717` (`su2_square_second_moment_le_second`, from
+`square_var_core_second` and the rule `div_le_affine` of two ratios). So
+`⟨χ_p²⟩ ≤ 0.562 ⟨χ_p⟩ + 0.8717 q` (`su2_integral_square_sq_le_second`), and
+
+    q ⟨χ_p²⟩ − ⟨χ_p⟩²  ≤  0.95067 q²        (`su2_square_variance_le_sharp_second`).
+
+With it, `q ⟨χ_p χ_p′⟩ − ⟨χ_p⟩ ⟨χ_p′⟩` is at most `0.34145 · 0.9751 q²` in size for two different
+squares with a common link (`su2_abs_cov_squares_sharing_a_link_sharp_second`), and at most
+`0.18185 · 0.9751 q²` for two squares with no common link
+(`su2_abs_cov_squares_no_common_link_second`). The window of the settings and the sides of the
+slice are the only hypotheses.
+
+**Proven** (`level_ge_at`, `seg_1`, `seg_2`, `seg_3`, `seg_4`, `seg_5`, `seg_6`, `seg_7`,
+`seg_8`, `seg_9`, `seg_10`, `seg_11`, `tilt_variance_floor`, `su2_one_link_spin`,
+`su2_one_link_condList_spin`, `su2_one_link_moments`, `su2_one_link_variance_ge_second`,
+`su2_one_link_mean_variance_le_second`, `su2_abs_cov_squares_one_free_link_second`). *The
+variance of the mean of a square over one of its links, and the pairs of squares at a right
+angle.* THE MEAN OVER ONE LINK IS EXACT. Write `ℓ₁`, `ℓ₂` for the levels of the spins one half
+and one. For SU(2) at Wilson's weight, for every square `p`, every link of it and every field
+there are `r` in `[0, 4]` and `c` in `[−2, 2]` such that the mean of `χ_p` over that link, the
+other links given, is `ℓ₁(β r) · c`, and the mean of `χ_p²` is `1 + ℓ₂(β r) · (c² − 1)`
+(`su2_one_link_spin`, `su2_one_link_condList_spin`, `su2_one_link_moments`). For
+`0 ≤ κ ≤ 1.95568`,
+
+    0.29  ≤  1 + 3 ℓ₂(κ) − 4 ℓ₁(κ)²        (`tilt_variance_floor`),
+
+from a floor of the level of a spin by the Taylor polynomials (`level_ge_at`) on eleven segments
+of that interval (`seg_1`, `seg_2`, `seg_3`, `seg_4`, `seg_5`, `seg_6`, `seg_7`, `seg_8`,
+`seg_9`, `seg_10`, `seg_11`).
+
+So on the window `0.48890 ≤ β ≤ 0.48892`, on a slice of even sides at least three, the variance
+of `χ_p` over one link, the other links given, is at least `0.29` at every field
+(`su2_one_link_variance_ge_second`), and the variance, under the weight of the slice, of the mean
+of `χ_p` over one link is at most `0.66067 q²` (`su2_one_link_mean_variance_le_second`), where
+the variance of `χ_p` itself is at most `0.95067 q²`. For two squares `p`, `p′`, a link of `p`,
+and a link of `p′` that is no link of `p` and such that no square at it holds one of the three
+other links of `p`,
+
+    | q ⟨χ_p χ_p′⟩ − ⟨χ_p⟩ ⟨χ_p′⟩ |  ≤  0.34145 · 0.8129 · q²        (`su2_abs_cov_squares_one_free_link_second`).
+
+Two squares with a common link in two planes at a right angle are of this kind, with the link of
+`p′` opposite the common link. The window of the settings and the sides of the slice are the only
+hypotheses.
+
+**Proven** (`flipAt`, `continuous_flipAt`, `flipOn`, `continuous_flipOn`, `flipOn_empty`,
+`flipOn_insert`, `conj_of_mem_center`, `walkVal_mul_central`, `hol_mul_central`, `cutSign`,
+`cutSign_mem_center`, `cutSign_square`, `lineWalk`, `cutCount`, `walkVal_lineWalk_cutSign`,
+`walkVal_lineWalk_cutSign_of_ne`, `cutCount_side_four`, `integral_flipAt`, `integral_flipOn`,
+`integral_odd_mul_even_eq_zero`, `integral_line_mul_even_eq_zero`, `integral_line_eq_zero`,
+`integral_line_mul_square_eq_zero`, `cov_line_square_eq_zero`,
+`integral_line_mul_line_eq_zero`). *The centre flip of the slice: the characters of the lines
+that wind around it, against the squares.* The Haar integral over the fields of the slice does
+not change when the value of every link of a finite set is multiplied on the right by a fixed
+member of the group (`flipAt`, `flipOn`, with `continuous_flipAt`, `continuous_flipOn`,
+`flipOn_empty`, `flipOn_insert`, `integral_flipAt`, `integral_flipOn`). For a field `z` of
+central members, the value of a walk at the field `V z` is its value at `V` times its value at
+`z` (`walkVal_mul_central`, `conj_of_mem_center`), and the holonomy of a square whose two pairs
+of parallel links carry equal values of `z` does not change (`hol_mul_central`).
+
+THE CENTRE FLIP. For such a field `z` with equal values on the two pairs of parallel links of
+every square, a continuous function `A` that changes its sign under `V ↦ V z` and a continuous
+function `F` that does not, the integral of `A F` against the weight of the slice is zero, at
+every setting (`integral_odd_mul_even_eq_zero`).
+
+`cutSign` is the field `−1` at the links of one direction that start at one plane and `1` at the
+other links; its values are central, and equal on the two pairs of parallel links of every square
+(`cutSign_mem_center`, `cutSign_square`). A straight walk `lineWalk` in the direction of the cut
+takes at `cutSign` the value `−1` to the power `cutCount`, the number of its steps that start at
+the plane, and a straight walk in another direction takes the value `1`
+(`walkVal_lineWalk_cutSign`, `walkVal_lineWalk_cutSign_of_ne`). On the side four a straight walk
+of four steps has exactly one step at every plane (`cutCount_side_four`). So for a straight walk
+with exactly one step at the plane, a line that winds once around the slice, the character has
+the integral zero against the weight of the slice times any continuous function that the flip
+does not change (`integral_line_mul_even_eq_zero`): its mean is zero (`integral_line_eq_zero`),
+its mean against the character of every square is zero and so is its covariance with it
+(`integral_line_mul_square_eq_zero`, `cov_line_square_eq_zero`), and its mean against the
+character of every straight walk in another direction is zero
+(`integral_line_mul_line_eq_zero`). No hypothesis is taken on the setting, and the slice has any
+sides.
+
+**Proven** (`one_ne_zero_zmod`, `lineLinks`, `fst_mem_lineWalk`, `length_lineWalk`,
+`mutuallyFree_lineLinks`, `lineLinks_disjoint_of_ne`, `nodup_four`, `nodup_lineWalk_side_four`,
+`wint_abs_le_of_sq`, `su2_integral_line_sq_le_second`, `su2_line_variance_le_second`,
+`su2_abs_integral_line_mul_line_le_second`, `su2_abs_cov_parallel_lines_second`,
+`su2_line_variance_side_four_second`, `su2_abs_cov_parallel_lines_side_four_second`). *The
+variance of the character of a line that winds once, and pairs of parallel lines, on the window
+of the second rung.* The links `lineLinks` of a straight walk have its direction and its
+coordinates across the direction (`fst_mem_lineWalk`, `length_lineWalk`). On sides at least two
+no square holds two of them (`mutuallyFree_lineLinks`), and two straight walks of one direction
+through different points across it have no common link (`lineLinks_disjoint_of_ne`). On the side
+four the four links of a straight walk of four steps are different (`nodup_lineWalk_side_four`,
+with `nodup_four`, `one_ne_zero_zmod`). For a continuous weight `W ≥ 0`, a continuous function
+`X` and `σ > 0` with the integral of `X²` at most `σ²` times the total of `W`, the integral of
+`|X|` is at most `σ` times the total (`wint_abs_le_of_sq`).
+
+For SU(2) at Wilson's weight with `0.48890 ≤ β ≤ 0.48892` on a slice of even sides, with `q` and
+`⟨f⟩` as above, write `χ_λ` for the character of a straight walk `λ`. The second moment of the
+character of a straight walk of `n` different links is at most `(1 + 3 · 0.3345^n) q`
+(`su2_integral_line_sq_le_second`), and for a line that winds once
+
+    q ⟨χ_λ²⟩ − ⟨χ_λ⟩²  ≤  ( 1 + 3 · 0.3345^n ) q²        (`su2_line_variance_le_second`).
+
+For two straight walks with no common link, of `n` and `n′` links, and every `σ > 0` with
+`1 + 3 · 0.3345^{n′} ≤ σ²`, the integral of the product of their characters is at most
+`2 · 0.6526^n σ q` in size (`su2_abs_integral_line_mul_line_le_second`); if the first winds once,
+their covariance is at most `2 · 0.6526^n σ q²` in size (`su2_abs_cov_parallel_lines_second`). On
+the side four the variance of a line is at most `1.0376 q²`
+(`su2_line_variance_side_four_second`), and the covariance of two lines of one direction through
+different points across it is at most `0.36955 q²` in size
+(`su2_abs_cov_parallel_lines_side_four_second`).
+
+**Proven** (`restKernel`, `centred_lt_of_finite_part_and_rest`,
+`su2_second_rung_from_tenth_of_walks_and_rest`). *The second rung from the sum over a finite
+family of functions of one slice and the rest of the layer.* For a finite family of continuous
+functions `F(i)` of one slice with coefficients `a(i)`, `restKernel` is the layer of the slice at
+the setting `β` less its level times the sum over `i` of `a(i) F(i)(V) F(i)(W)`. On a slice of
+any sides, at any setting: if the sum over the pairs `i`, `j` of `a(i) a(j)` times the square of
+the covariance of `F(i)`, `F(j)` under the weight of the slice is at most `A q⁴`, and the centred
+form of the rest is at most `C · ( c q² )²`, with `(√A + √C)² < ε`, then the centred condition
+holds at the bar `ε` (`centred_lt_of_finite_part_and_rest`). So the second rung of SU(2) from the
+start `1/10` follows from those two bounds on the slice of side four at every setting of the
+window `0.48890 ≤ β ≤ 0.48892`, with `(√A + √C)² < 49/2000`
+(`su2_second_rung_from_tenth_of_walks_and_rest`). No setting other than `β` enters. The two
+bounds are the hypotheses: the one on the finite family and the one on the rest of the layer.
+
+**Proven** (`nearSet`, `mem_nearSet`, `self_mem_nearSet`, `card_nearSet_le`, `secondSet`,
+`mem_secondSet`, `nearSet_subset_secondSet`, `card_secondSet_le`, `farLink_of_not_mem_secondSet`,
+`no_common_link_of_not_mem_nearSet`, `sum_sq_le_of_classes`, `covW`, `wint_eq_integral`,
+`wint_cov_eq`, `covW_comm`, `covW_eq_zero_of`, `covW_self_nonneg`, `sqChar`, `continuous_sqChar`,
+`covW_sqChar_self_le`, `sum_covW_square_row_le`, `lineSite`, `lineSite_separate`, `lineChar`,
+`continuous_lineChar`, `covW_line_square`, `covW_lines_of_ne`, `abs_covW_parallel_lines`,
+`covW_lineChar_self_le`, `card_same_direction`, `sum_covW_line_row_le`, `level_one_le_window`,
+`WalkIdx`, `walkFam`, `walkCoef`, `continuous_walkFam`, `card_plaquettes_side_four`,
+`card_lines_side_four`, `sum_covW_walkFam_le`, `sum_pairs_four_link_walks_le`,
+`su2_second_rung_from_tenth_of_rest`, `sqrt_add_sqrt_sq_lt`,
+`su2_second_rung_from_tenth_of_rest_at`). *The sum over the pairs of the closed walks of four
+links of the slice of side four, and the second rung from the rest of the layer alone.* THE
+SQUARES NEAR A SQUARE. On every slice, `nearSet` of a square `p` holds the squares round the
+links of `p`, with `p` among them, at most 13 (`mem_nearSet`, `self_mem_nearSet`,
+`card_nearSet_le`), and `secondSet` holds the squares round the links of those, at most 121
+(`mem_secondSet`, `nearSet_subset_secondSet`, `card_secondSet_le`). A square outside the second
+set has its four links far from `p` (`farLink_of_not_mem_secondSet`), and a square outside the
+first set has no common link with `p` (`no_common_link_of_not_mem_nearSet`).
+
+THE ROWS. `covW` of two functions `f`, `g` is `q ⟨f g⟩ − ⟨f⟩ ⟨g⟩` under the weight of the slice:
+the term of the sum of squares of the centred form (`wint_eq_integral`, `wint_cov_eq`,
+`covW_comm`, `covW_eq_zero_of`, `covW_self_nonneg`). Let `0.48890 ≤ β ≤ 0.48892`. On a slice of
+even sides at least three, with `sqChar` the character of a square (`continuous_sqChar`,
+`covW_sqChar_self_le`), for every square `p` the sum over the squares `p′` of the squares of the
+covariances of the characters of `p`, `p′` is at most
+
+    ( n · 0.03307² + 121 (0.17732² − 0.03307²) + 13 (0.33295² − 0.17732²) + (0.95067² − 0.33295²) ) q⁴
+
+(`sum_covW_square_row_le`), `n` the number of the squares: a sum of squares of numbers in four
+nested classes (`sum_sq_le_of_classes`). On the slice of side four, with `lineChar` the character
+of the line of four steps in a direction through the point `lineSite` of the plane across it
+(`lineSite_separate`, `continuous_lineChar`): a line and a square have the covariance zero
+(`covW_line_square`), and so have two lines of different directions (`covW_lines_of_ne`); two
+lines of one direction through different points have a covariance of at most `0.36955 q²` in
+size (`abs_covW_parallel_lines`); a line has a variance of at most `1.0376 q²`
+(`covW_lineChar_self_le`); and sixteen lines have a given direction (`card_same_direction`). So
+the sum over the 48 lines of the squares of their covariances with one line is at most
+`(1.0376² + 15 · 0.36955²) q⁴` (`sum_covW_line_row_le`).
+
+THE SUM OVER THE PAIRS. On the window the level `t` of the spin one half is at most `0.23527`
+(`level_one_le_window`). `WalkIdx` is the index of the closed walks of four links of the slice
+of side four, the 192 squares and the 48 lines (`card_plaquettes_side_four`,
+`card_lines_side_four`); `walkFam` is the family of their characters (`continuous_walkFam`) and
+`walkCoef` the coefficient `t⁴` of each in the layer. The sum over the pairs of walks of the
+product of the two coefficients times the square of the covariance of the two characters is at
+most `117/10000 · q⁴` (`sum_pairs_four_link_walks_le`, from `sum_covW_walkFam_le`).
+
+THE SECOND RUNG FROM THE REST ALONE. If at every setting of the window the centred form of the
+layer less its level times `t⁴` times the sum over the 240 walks of `χ(V) χ(W)` is at most
+`C · ( c q² )²`, with `(√(117/10000) + √C)² < 49/2000`, then the second point of the orbit of
+`1/10` under the two-loop step has a cold box (`su2_second_rung_from_tenth_of_rest`); the number
+`C = 23/10000` passes (`sqrt_add_sqrt_sq_lt`, `su2_second_rung_from_tenth_of_rest_at`). The bound
+of the rest on the window is the hypothesis.
+
+**Proven** (`trP`, `trL`, `shiftSite3D_add`, `backSite3D_add`, `plaqLinks3D_trP`,
+`candSquare_trL`, `trP_neg_trP`, `trP_trP_neg`, `trP_injective`, `cand1`, `cand2`, `mem_cand1`,
+`trP_mem_cand1`, `cand1_trP`, `cand2_trP`, `card_cand2_trP`, `nearSet_subset_cand1`,
+`secondSet_subset_cand2`, `card_cand2_base`, `card_secondSet_side_four_le`,
+`sum_covW_square_row_le_of_card`, `sum_covW_walkFam_le_of_rows`, `sum_pairs_le_of_sum`,
+`sum_pairs_four_link_walks_le_sharp`, `su2_second_rung_from_tenth_of_rest_sharp`,
+`sqrt_add_sqrt_sq_lt_sharp`, `su2_second_rung_from_tenth_of_rest_sharp_at`). *On the slice of
+side four the squares not far from a square are at most sixty-one, and the sharper sum over the
+pairs.* `trP` moves a square by a site and `trL` a link (`shiftSite3D_add`, `backSite3D_add`,
+`trP_neg_trP`, `trP_trP_neg`, `trP_injective`); the links of a square and the candidate squares
+of a link move with the square (`plaqLinks3D_trP`, `candSquare_trL`). `cand1` holds the candidate
+squares round the links of a square and `cand2` the candidate squares round the links of those
+(`mem_cand1`, `trP_mem_cand1`, `cand1_trP`, `cand2_trP`); the first set of a square lies in
+`cand1` and its second set in `cand2` (`nearSet_subset_cand1`, `secondSet_subset_cand2`), and
+`cand2` has the same number of members at a moved square (`card_cand2_trP`). On the slice of
+side four the second candidate set of a square at the origin has 61 members, in each of the three
+planes: the kernel evaluates it (`card_cand2_base`). So on that slice the second set of every
+square has at most 61 members (`card_secondSet_side_four_le`), where the count on every slice
+gives 121.
+
+On a slice of even sides at least three, for `0.48890 ≤ β ≤ 0.48892`, the row of a square holds
+with a ceiling of the number of the members of its second set in the place of `121`
+(`sum_covW_square_row_le_of_card`); the sum over the pairs of the 240 closed
+walks of four links follows from a bound of the row of a square
+(`sum_covW_walkFam_le_of_rows`), and the hypothesis of the rung from a bound of that sum
+(`sum_pairs_le_of_sum`). For `0.48890 ≤ β ≤ 0.48892` on the slice of side four the sum over the
+pairs, with the coefficient `t⁴` at each walk, is at most `85/10000 · q⁴`
+(`sum_pairs_four_link_walks_le_sharp`). So the second rung of SU(2) from the start `1/10` follows
+from a centred form of the rest of the layer of at most `C · ( c q² )²` on the window, with
+`(√(85/10000) + √C)² < 49/2000` (`su2_second_rung_from_tenth_of_rest_sharp`); the number
+`C = 41/10000` passes (`sqrt_add_sqrt_sq_lt_sharp`, `su2_second_rung_from_tenth_of_rest_sharp_at`).
+The bound of the rest on the window is the hypothesis.
+
+**Proven** (`trL_neg_trL`, `trL_injective`, `trL_snd`, `farC`, `farC_trP`, `noCommon`,
+`noCommon_trP`, `bridgeP`, `bridgeP_trP`, `farSomeC`, `farSomeC_trP`, `apartP`, `apartP_trP`,
+`oneFreeP`, `oneFreeP_trP`, `wgt`, `wgt_trP`, `sum_wgt_trP`, `farLink_of_farC`,
+`farFromSome_of_farSomeC`, `sq_le_of_abs_le`, `covW_sq_le_wgt`, `sum_wgt_base`,
+`sum_wgt_side_four`, `card_cand2_side_four`, `sum_covW_square_row_le_of_sums`,
+`sum_covW_square_row_le_classes`, `sum_pairs_four_link_walks_le_classes`,
+`su2_second_rung_from_tenth_of_rest_classes`, `sqrt_add_sqrt_sq_lt_classes`,
+`su2_second_rung_from_tenth_of_rest_classes_at`). *The classes of the pairs of squares of the
+slice of side four, and the sum over the pairs with every pair at the bound of its class.* The
+hypotheses of the rules above for a pair of squares are written through the four candidate
+squares of a link: `farC` (the second is far from the first), `noCommon` (no common link),
+`bridgeP` (no common link, and the mean of the first over its four links reads at most one link
+of the second), `farSomeC`, `apartP` (a common link with the other links apart) and `oneFreeP` (a
+common link with one free link). They give `FarLink` and `FarFromSome` (`farLink_of_farC`,
+`farFromSome_of_farSomeC`), and they move with the squares (`farC_trP`, `noCommon_trP`,
+`bridgeP_trP`, `farSomeC_trP`, `apartP_trP`, `oneFreeP_trP`, with `trL_neg_trL`, `trL_injective`,
+`trL_snd`). `wgt` of a pair of squares is the square of the bound of its class, as a natural
+number over `10²⁰`: `0.95067` for the square with itself, `0.18185 · 0.34145` for no common link
+and one bridge, `0.18185 · 0.9751` for no common link, `0.34145²` for a common link with the
+other links apart, `0.34145 · 0.8129` for a common link with one free link, and
+`0.34145 · 0.9751` for a common link; it moves with the squares (`wgt_trP`, `sum_wgt_trP`). For
+`0.48890 ≤ β ≤ 0.48892` on a slice of even sides at least three, the square of the covariance of
+the characters of two squares is at most `wgt` over `10²⁰` times `q⁴` (`covW_sq_le_wgt`,
+`sq_le_of_abs_le`).
+
+ON THE SLICE OF SIDE FOUR the sum of `wgt` of a square with the 61 squares not far from it is
+`242164759162465897500`; the kernel evaluates it at the squares of the three planes at the origin
+(`sum_wgt_base`, `sum_wgt_side_four`, `card_cand2_side_four`). Beside the square itself these are
+4 squares with a common link and the other links apart, 8 with a common link and one free link,
+24 with one bridge and 24 with no common link. So the row of a square is at most
+
+    ( 242164759162465897500 / 10²⁰  +  131 · (0.18185²)² ) q⁴ ,        below 2.5650 q⁴
+
+(`sum_covW_square_row_le_of_sums`, `sum_covW_square_row_le_classes`), and the sum over the pairs
+of the 240 closed walks of four links, with the coefficient `t⁴` at each, is at most
+`61/10000 · q⁴` (`sum_pairs_four_link_walks_le_classes`). The second rung of SU(2) from the start
+`1/10` follows from a centred form of the rest of the layer of at most `C · ( c q² )²` on the
+window, with `(√(61/10000) + √C)² < 49/2000` (`su2_second_rung_from_tenth_of_rest_classes`); the
+number `C = 61/10000` passes (`sqrt_add_sqrt_sq_lt_classes`,
+`su2_second_rung_from_tenth_of_rest_classes_at`). The bound of the rest on the window is the
+hypothesis.
+
+**Proven** (`sum_weight_mul_sq_le`, `sum_sq_le_near_add_sqrt_mul`, `le_sq_of_le_add_sqrt_mul`,
+`sum_sq_le_sq_of_near_le_of_means_le`, `wcov`, `cenForm_rankOne_sum_eq_wcov`,
+`cenForm_rankOne_sum_le_near_add`, `cenForm_rankOne_sum_le_sq_of_near_le_of_means_le`). *The
+centred form of an expansion from its near pairs and the variances of conditional means.* THE
+STATEMENT FOR NUMBERS. Let `far` be a relation on a finite set of indices, and `C(i, j)`,
+`Y(i, j)`, `n(i) ≥ 0` numbers with `C(i, j) = Y(i, j)` at every far pair and
+
+    ( Σ_j c(j) Y(i, j) )²  ≤  n(i) · Σ_{j,k} c(j) c(k) C(j, k)        for every i and all numbers c(j):
+
+the Cauchy–Schwarz inequality of a vector of the square norm `n(i)` against a family with the
+Gram matrix `C`. Then for weights `t(i) ≥ 0`, with `H` the sum over the pairs of
+`t(i) t(j) C(i, j)²`,
+
+    H  ≤  ( the sum of t(i) t(j) C(i, j)² over the pairs that are not far )  +  √H · Σ_i t(i) n(i)
+
+(`sum_sq_le_near_add_sqrt_mul`, with `sum_weight_mul_sq_le`). THE CLOSING STEP. From
+`H ≤ m + √H · s`, `0 ≤ s ≤ c` and `m + c s ≤ c²` follows `H ≤ c²` (`le_sq_of_le_add_sqrt_mul`).
+The two together, with a ceiling `m` of the near pairs and a ceiling `s` of the sum of
+`t(i) n(i)`, give `H ≤ c²` (`sum_sq_le_sq_of_near_le_of_means_le`).
+
+FOR THE CENTRED FORM. With `wcov` the covariance form of two functions under a weight, the
+centred form of the kernel `Σ a(i) F(i)(x) F(i)(z)` is the sum over the pairs of `a(i) a(j)`
+times the square of `wcov` of `F(i)` and `F(j)` (`cenForm_rankOne_sum_eq_wcov`), so the two
+statements hold for it (`cenForm_rankOne_sum_le_near_add`,
+`cenForm_rankOne_sum_le_sq_of_near_le_of_means_le`). The inequality of the display and the
+equality at the far pairs are hypotheses in these statements.
+
+**Proven** (`sq_le_mul_of_forall_nonneg`, `wcov_comm`, `wint_finset_sum`, `wcov_sum_right`,
+`wcov_sum_sum`, `wcov_self_nonneg`, `wcov_sq_le`, `sum_mul_wcov_sq_le`,
+`cenForm_rankOne_sum_le_near_add_of_means`, `wcov_condList_of_free`,
+`cenForm_slice_le_near_add_condList`). *The pairs with no common link of an expansion over the
+slice are paid by the conditional means.* The covariance `wcov` under a continuous weight
+`ρ ≥ 0` on a compact space is symmetric and linear over finite sums (`wcov_comm`,
+`wint_finset_sum`, `wcov_sum_right`, `wcov_sum_sum`), it is not negative on the diagonal
+(`wcov_self_nonneg`), and it obeys the Cauchy–Schwarz inequality: the square of `wcov` of `f`,
+`g` is at most the product of `wcov` of `f`, `f` and `wcov` of `g`, `g` (`wcov_sq_le`, by
+`sq_le_mul_of_forall_nonneg`). So
+
+    ( Σ_j c(j) wcov(y, F(j)) )²  ≤  wcov(y, y) · Σ_{j,k} c(j) c(k) wcov(F(j), F(k))        (`sum_mul_wcov_sq_le`),
+
+the inequality that the statement before this one takes as a hypothesis. For continuous
+functions `y(i)` with `wcov` of `F(i)`, `F(j)` equal to `wcov` of `y(i)`, `F(j)` at every far
+pair, the centred form of the kernel `Σ a(i) F(i)(x) F(i)(z)` is at most its sum over the pairs
+that are not far plus its square root times the sum of `a(i)` times `wcov` of `y(i)` with itself
+(`cenForm_rankOne_sum_le_near_add_of_means`).
+
+THE MEAN OVER THE LINKS OF A LIST PAYS A FUNCTION FREE OF THEM. For a weight of the planes that
+is continuous and positive, and for continuous `X` and `Φ` on the slice with `Φ` free of the
+links of a list, the covariance of `X` and `Φ` under the weight of the slice is the covariance
+of `Φ` and the mean of `X` over the links of the list, the other
+links given (`wcov_condList_of_free`). THE STATEMENT. Give every function `F(i)` a list of links,
+and let `far` be a relation such that `F(j)` is free of the links of the list of `F(i)` at every
+far pair `(i, j)`. Then the centred form of `Σ a(i) F(i)(x) F(i)(z)` under the law of the slice
+is at most
+
+    ( the sum of a(i) a(j) wcov(F(i), F(j))² over the pairs that are not far )
+        +  √( the centred form ) · Σ_i a(i) · ( wcov of the mean of F(i) over its list with itself )
+
+(`cenForm_slice_le_near_add_condList`). The hypotheses are the continuity of the `F(i)`, a
+weight of the planes that is continuous and positive, coefficients `a(i) ≥ 0`, the lists and
+the relation.
+
+**Proven** (`integral_chi_conj`, `integral_chi_inv_pair`, `continuous_chain`,
+`integral_contract_site`, `integral_contract_site_pair`, `integral_close_site`,
+`integral_four_chain`). *The mean over the gauge members of a closed chain of characters of
+SU(2), contracted one site at a time.* A link of a chain from a site `a` to a site `c` is the
+factor `χ(τ(a) A τ(c)⁻¹ B)`, with `A`, `B` free of the gauge members `τ`: the form of the
+character at the square in time over a link of the slice (`continuous_chain`). THE MEAN OVER A
+CONJUGATION. The Haar integral over `u` of `χ(u A u⁻¹ B)` is `χ(A) χ(B) / 2`
+(`integral_chi_conj`), and that of `χ(P u⁻¹ B) χ(u Q)` is `χ(B P Q) / 2`
+(`integral_chi_inv_pair`). A SITE IN THE MIDDLE OF A CHAIN. For a site `b` other than `a` and `c`
+and a continuous function `R` of the gauge members that does not read the member at `b`, the
+integral of `χ(τ(a) A τ(b)⁻¹ B) · χ(τ(b) C τ(c)⁻¹ D) · R` is one half of the integral of
+`χ(τ(a) A C τ(c)⁻¹ D B) · R`: the two links join into one link from `a` to `c`
+(`integral_contract_site`; with no further factor and `c = a`, `integral_contract_site_pair`).
+THE LAST SITE. The integral of `χ(τ(a) A τ(a)⁻¹ B)` over the gauge members is `χ(A) χ(B) / 2`
+(`integral_close_site`). So for a closed chain of four links through four different sites the
+integral of the product of its four factors is
+
+    χ(A₀ A₁ A₂ A₃) · χ(B₃ B₂ B₁ B₀) / 16        (`integral_four_chain`),
+
+one factor `1/2` for each site. No hypothesis is taken.
+
+**Proven** (`shift_apply_self`, `shift_apply_of_ne`, `site_ne_of_apply_ne`,
+`zmod_add_one_ne_self`, `square_sites`, `prod_four_of_support`, `chi_linkArg_rev`,
+`integral_square_chain`, `sector_square`, `sector_sqChar`, `sum_feat_sqChar`, `zmod_four_steps`,
+`shift_four`, `line_sites`, `walkVal_lineWalk_four`, `sector_line`, `sum_feat_lineChar`). *The
+sectors of the closed walks of four links in the expansion of the layer.* A choice of spins on
+the links is the choice of a closed walk of four links when it is the spin one half on its four
+links and the spin zero on every other link. On a slice with every side at least two the four
+sites of a square are different (`square_sites`, with `shift_apply_self`, `shift_apply_of_ne`,
+`site_ne_of_apply_ne`, `zmod_add_one_ne_self`); a product over a finite type of a function that
+is one off four different points is the product of its four values (`prod_four_of_support`); and
+the character at a link read against its direction is the character at the inverse
+(`chi_linkArg_rev`).
+
+THE SECTOR OF A SQUARE. On such a slice, for the choice of a square `p`, the mean over the gauge
+members of the product over the links of the characters of the spins at the members of the
+links is
+
+    sqChar p V · sqChar p W / 16        (`sector_square`, `sector_sqChar`, from `integral_square_chain`),
+
+and so is the sum over the entries of the product of the two real parts plus the product of the
+two imaginary parts of `feat` at the two slices (`sum_feat_sqChar`). THE SECTOR OF A LINE. On the
+slice of side four the four sites of a line of four steps are different, and the fourth step
+returns to the start (`line_sites`, `shift_four`, `zmod_four_steps`); the same two statements
+hold with the character of the line in the place of `sqChar` (`walkVal_lineWalk_four`,
+`sector_line`, `sum_feat_lineChar`). With the coefficient `(2 t)⁴` of the choice in the expansion
+of the cut layer, `t` the level of the spin one half, the term of a walk is `t⁴ χ(V) χ(W)`. No
+hypothesis is taken on the setting.
+
+**Proven** (`sqLinks`, `lnLinks`, `walkLinks`, `walkLinks_inl`, `walkLinks_inr`, `mem_sqLinks`,
+`mem_lnLinks`, `snd_of_mem_lnLinks`, `fst_apply_of_mem_lnLinks`, `fin3_add_one_ne`,
+`fin3_add_two_ne`, `fin3_add_two_ne_add_one`, `lineSite_add_one`, `lineSite_add_two`,
+`sqLinks_injective`, `sq_ne_line`, `lnLinks_injective`, `walkLinks_injective`, `walkJ`,
+`walkJ_val_of_mem`, `walkJ_val_of_not_mem`, `mem_walkLinks_iff_of_walkJ_eq`, `walkJ_injective`,
+`sq_links_ne`, `ln_links_ne`, `sq_walkJ`, `ln_walkJ`, `prod_cutCoef_of_four`, `blockOf`,
+`blockOf_eq`, `blockOf_walk`, `restCoef`, `restCoef_of_walk`, `restCoef_of_not_walk`,
+`restCoef_nonneg`, `restBlockOf`, `restBlockOf_of_walk`, `restBlockOf_of_not_walk`,
+`cutL_eq_walks_add_rest`). *The cut layer less the terms of the closed walks of four links is a
+sum over the other choices of spins.* On the slice of side four, `sqLinks`, `lnLinks` and
+`walkLinks` are the four links of a square, of a line and of a walk of the family
+(`walkLinks_inl`, `walkLinks_inr`, `mem_sqLinks`, `mem_lnLinks`, `snd_of_mem_lnLinks`,
+`fst_apply_of_mem_lnLinks`, with `fin3_add_one_ne`, `fin3_add_two_ne`,
+`fin3_add_two_ne_add_one`, `lineSite_add_one`, `lineSite_add_two`). Two walks of the family with
+the same links are one walk (`sqLinks_injective`, `sq_ne_line`, `lnLinks_injective`,
+`walkLinks_injective`). `walkJ` of a walk is its choice of spins, the spin one half on its four
+links and the spin zero on every other link (`walkJ_val_of_mem`, `walkJ_val_of_not_mem`,
+`mem_walkLinks_iff_of_walkJ_eq`, `sq_links_ne`, `ln_links_ne`, `sq_walkJ`, `ln_walkJ`), and
+different walks have different choices (`walkJ_injective`). The coefficient of such a choice is
+`(2 t)⁴` (`prod_cutCoef_of_four`).
+
+`blockOf` is the part of the expansion of one choice of spins: its coefficient times the mean
+over the gauge members of the product of the characters of its spins at the links
+(`blockOf_eq`). The part of the choice of a walk is the term of the walk, `walkCoef` times the
+product of `walkFam` at the two slices (`blockOf_walk`). `restCoef` of an index is zero at the
+choices of the 240 walks and the coefficient `cf` of the index at every other choice
+(`restCoef_of_walk`, `restCoef_of_not_walk`, `restCoef_nonneg`), and `restBlockOf` is the part
+of the rest of one choice (`restBlockOf_of_walk`, `restBlockOf_of_not_walk`). THE SPLIT:
+
+    cutL (N + 1) κ V W  =  Σ_w  walkCoef κ w · walkFam w V · walkFam w W
+                           +  Σ_i  restCoef κ N i · ft i V · ft i W        (`cutL_eq_walks_add_rest`).
+
+No hypothesis is taken on the setting.
+
+**Proven** (`cenForm_le_sq_of_approx`, `cenForm_le_of_rankOne_approx`, `restKernel_sub_eq`,
+`cenForm_restKernel_le_of_other_choices`, `su2_second_rung_from_tenth_of_other_choices`). *The
+second rung from the sum over the pairs of the other choices of spins.* On a compact space, for
+continuous symmetric kernels `k(N)` that converge uniformly to a continuous symmetric kernel
+`ℓ`: if the centred form of every `k(N)` is at most `B²`, with `B ≥ 0`, so is the centred form
+of `ℓ` (`cenForm_le_sq_of_approx`). For kernels `v · Σ a(N, i) F(N, i)(x) F(N, i)(z)` over finite
+families of continuous functions: if for every `N` the sum over the pairs of `a(N, i) a(N, j)`
+times the square of the covariance of the two functions is at most `C q⁴`, the centred form of
+the limit is at most `C · ( v q² )²` (`cenForm_le_of_rankOne_approx`). On the slice of side four
+the rest of the layer less its level times the sum over the indices with the coefficients of the
+rest is the level times the difference of the layer over its level and the cut layer
+(`restKernel_sub_eq`). So if for every cut `N` the sum over the pairs of indices `i`, `j` of
+`restCoef β N i · restCoef β N j` times the square of `wcov` of `ft i` and `ft j`, under the
+weight of the slice, is at most `C q⁴`, the centred form of the rest of the layer is at most
+`C · ( c q² )²` (`cenForm_restKernel_le_of_other_choices`). If on the window
+`0.48890 ≤ β ≤ 0.48892` those sums are at most `61/10000 · q⁴` for every cut, the second point
+of the orbit of `1/10` under the two-loop step has a cold box
+(`su2_second_rung_from_tenth_of_other_choices`). The bound of the sums on the window is the
+hypothesis.
+
+**Proven** (`ent_update_of_spin_zero`, `gauge3D_update`, `feat_update_of_spin_zero`,
+`ft_update_of_spin_zero`, `farIdx`, `suppList`, `spin_ne_zero_of_mem_suppList`,
+`other_choices_le_near_add_means`, `scale_cond`, `scale_ceiling`,
+`su2_second_rung_from_tenth_of_near_and_means`). *The second rung from the near pairs of the
+other choices and their conditional means.* A function of the expansion does not read a link
+where its spin is zero: `ft i` is unchanged when the member of such a link is changed
+(`ft_update_of_spin_zero`, from `ent_update_of_spin_zero`, `gauge3D_update`,
+`feat_update_of_spin_zero`). Two indices are `farIdx` when no link holds a spin above zero in
+both, and `suppList` of an index is the list of the links where it holds a spin above zero
+(`spin_ne_zero_of_mem_suppList`).
+
+THE STEP ON THE OTHER CHOICES. On the slice of side four, for `β ≥ 0` and every cut `N`, with `H`
+the sum over the pairs of indices `i`, `j` of `restCoef β N i · restCoef β N j` times the square
+of `wcov` of `ft i` and `ft j`:
+
+    H  ≤  ( the same sum over the pairs that are not far )
+          +  √H · Σ_i  restCoef β N i · ( wcov of the mean of ft i over its list with itself )
+
+(`other_choices_le_near_add_means`). THE SECOND RUNG FROM TWO SUMS. If on the window
+`0.48890 ≤ β ≤ 0.48892`, for every cut, the sum over the pairs that are not far is at most
+`m q⁴` and the sum of the conditional means is at most `s q²`, with `0 ≤ s ≤ 78/1000` and
+`m + 78/1000 · s ≤ (78/1000)²`, then the second point of the orbit of `1/10` under the two-loop
+step has a cold box (`su2_second_rung_from_tenth_of_near_and_means`; the units `q²` are carried by
+`scale_cond` and `scale_ceiling`). The two sums on the window are the hypotheses: the bound `m`
+of the pairs of choices with a common link of a spin above zero, and the bound `s` of the
+conditional means.
+
+**Proven** (`stepFac`, `walkProd`, `walkProd_nil`, `walkProd_cons`, `continuous_walkProd`,
+`start_ne_of_chained`, `walkProd_update`, `prod_reverse_inv_eq`, `chi_linkArg_step`,
+`prod_spinChar_of_walk`, `integral_chain_walk`, `integral_closed_walk`, `sector_closed_walk`,
+`sum_feat_closed_walk`). *The sector of every closed walk through different sites in the
+expansion of the layer.* `stepFac` of a step from a site `a` to a site `b` is the factor
+`χ(τ(a) P τ(b)⁻¹ Q)`, and `walkProd` is the product of the factors of the steps of a walk
+(`walkProd_nil`, `walkProd_cons`, `continuous_walkProd`, `walkProd_update`,
+`start_ne_of_chained`). A CHAIN ALONG A WALK. For a walk `g` from `b` to `c` whose steps start at
+different sites, none of them `a` or `c`, and a continuous function `R` of the gauge members that
+reads none of them, the integral of `χ(τ(a) A τ(b)⁻¹ B)` times `walkProd` of `g` times `R` is
+`1/2` to the power of the number of the steps of `g` times the integral of
+`χ(τ(a) A P τ(c)⁻¹ Q B) · R`, with `P` the product of the `P` of the steps and `Q` the product of
+their `Q` in the reversed order (`integral_chain_walk`, `prod_reverse_inv_eq`). For a closed walk
+of at least one step through different sites the integral of `walkProd` is `χ(P) χ(Q)` over `2`
+to the power of the number of the steps (`integral_closed_walk`). For the choice of spins that is
+the spin one half on the links of a walk with no link twice and the spin zero on every other
+link, the product over the links of the characters of the spins at the members of the links is
+the product of the factors of the steps, with the members of `W` along the steps and the
+inverses of the members of `V` (`chi_linkArg_step`, `prod_spinChar_of_walk`).
+
+THE SECTOR OF A CLOSED WALK. For a closed walk `g` of `n ≥ 1` steps through different sites with
+no link twice, the mean over the gauge members of that product is
+
+    χ( the value of g at V ) · χ( the value of g at W ) / 2^n        (`sector_closed_walk`),
+
+and the sum over the entries of the product of the two real parts plus the product of the two
+imaginary parts of `feat` at the two slices has the same value (`sum_feat_closed_walk`). At
+`n = 4` this is the `1/16` of the squares and of the lines. No hypothesis is taken on the
+setting.
+
+**Proven** (`integral_link_mul_eq_hconv`, `integral_hconv_eq_mul`,
+`integral_tempW_mul_tempW_middle`, `integral_layerOf_mul_layerOf_middle`,
+`vacLevel_hconv_eq_mul`, `tempW_inv_swap_of_class`, `layerOf_swap_of_class`,
+`layerOf_hconv_self_eq_integral`, `integral_layerOf_sq_eq_diag`,
+`layerOf_hconv_self_diag_nonneg`, `layerOf_hconv_self_sq_le`). *Two layers over a Haar middle
+slice are the layer of the convolved weights.* For a compact group, a slice, two continuous
+weights `w`, `w'` of the squares in time, the layer `L_w(V, W)` between two slices (the mean
+over the links in time of the product of the weights of the squares in time), and `f ⋆ g` the
+convolution of the group. ONE LINK OF THE MIDDLE SLICE: for a class function `f'`, the Haar
+integral over one link `g` of `f(a g b⁻¹ v⁻¹) f'(a' v' b'⁻¹ g⁻¹)` is `(f' ⋆ f)` at
+`a a' v' (b b')⁻¹ v⁻¹` (`integral_link_mul_eq_hconv`). At fixed links in time below and above
+the middle slice, the integral over the middle slice of the product of the squares in time of
+the two layers is the product of the squares in time of one layer, of the weight `w' ⋆ w`, at
+the products of the links in time (`integral_tempW_mul_tempW_middle`). THE LAYERS COMPOSE OVER
+A HAAR MIDDLE SLICE: for a class function `w'`,
+
+    ∫ L_w(V, W) L_{w'}(W, V') dW  =  L_{w' ⋆ w}(V, V')        (`integral_layerOf_mul_layerOf_middle`)
+
+at every pair of slices. The Haar mean of a convolution is the product of the Haar means, and
+the level of the constant function of the layer of `w' ⋆ w` is the product of the two levels
+(`integral_hconv_eq_mul`, `vacLevel_hconv_eq_mul`). For a class function with the same value at
+a member and at its inverse the layer is symmetric in its two slices
+(`tempW_inv_swap_of_class`, `layerOf_swap_of_class`), and THE LAYER OF A CONVOLUTION SQUARE IS A
+GRAM KERNEL: `L_{w ⋆ w}(V, V') = ∫ L_w(V, W) L_w(V', W) dW` (`layerOf_hconv_self_eq_integral`).
+So the second moment of `W ↦ L_w(V, W)` over a Haar slice is the value of `L_{w ⋆ w}` on the
+diagonal, which is not negative (`integral_layerOf_sq_eq_diag`,
+`layerOf_hconv_self_diag_nonneg`), and
+
+    L_{w ⋆ w}(V, V')²  ≤  L_{w ⋆ w}(V, V) · L_{w ⋆ w}(V', V')        (`layerOf_hconv_self_sq_le`).
+
+No hypothesis is taken beyond the class property of the weights. The middle slice here has the
+Haar law; the statement that carries a Haar middle slice to a slice with its own weight is a
+separate statement and is not made here.
 
 The numbers at the first rung (not statements of the library). For SU(2) the two-loop step is
 `T₂(y) = y + h + q/y` with `h = 0.128756` and `q = 0.010081`; it is least at `y = 0.100403`,
@@ -6677,6 +7945,53 @@ differentiable function `I` with `I(0) = 0`, `I′ > r` on `[0, 1)` and `e^{I(τ
 on `[0, 1]`, and with one rate `r ≥ 0`, `e^r < 2^{J(N)} + 1`: every rate below `log 2` at the
 ratio four of the walk (`J = 0`), and below `log 3`, `log 5`, `log 9`, `log 17`, `log 33` at the
 depths one to five. At the comparison `1/45` a slope `1/45` is `0.26` times `θ(1/45)`.
+
+**Proven** (`one_sub_exp_neg_le`, `le_exp_mul_one_sub_exp_neg`, `exp_le_of_one_sub_exp_neg_le`,
+`le_one_seventy_ninth_of_one_sub_exp_neg_le`, `one_sub_exp_neg_double_le`,
+`le_eightieth_of_double`, `le_zero_of_forall_le_rpow`, `expReading`, `expReading_nonneg`,
+`expReading_le`, `swapDefect4D_le_of_expReading_le`, `expReading_double_le`, `expReading_step`,
+`coldSequence_of_summable_relative_rates_along_the_orbit`, `su2_window_entry_box`,
+`su2_exists_coldSchedule_of_summable_relative_rates`,
+`su2_complete_of_summable_relative_rates_annulus_orders_steps_and_stress_excess`). *The hinge
+from relative rates of the slope along the tilt with a finite sum, on the orbit of the two-loop
+step.* Write `A(β; N)` for the reading of the box of the side `N` at the setting `β`, for a
+faithful carrier, and `x_j` for the `j`-th point of the orbit of a setting `x > 0` under the
+two-loop step. The tilt of the stapled step from `x_j` on the side `N` to `x_{j+1}` on the side
+`2N` has a comparison `D(t)` with `D(0) = A(x_j; N)` and `D(1) = A(x_{j+1}; 2N)`.
+`RelativeSlopeBoundAtCold` asks, at the tilts `t` of `[0, 1)` where `D(t) > 0` and
+`1 − e^{−D(t)} ≤ ū`, that the slope of the tilt be at most `κ` times
+`(e^D − 1) log (1 / (1 − e^{−D}))`; in the reading `u = 1 − e^{−D}` this is
+`u′ ≤ κ u log (1/u)`. `expReading` is that reading of a box, `1 − e^{−A}` (`expReading_nonneg`,
+`expReading_le`; a reading of at most `1/80` gives `A ≤ 1/79`,
+`swapDefect4D_le_of_expReading_le`). The doubling law holds in it with the factor `40` under
+`1/60` (`expReading_double_le`), and one rung is the step along the tilt on the orbit
+(`expReading_step`).
+
+THE HINGE FROM SUMMABLE RELATIVE RATES. Let the box of a side `M₀ > 0` be cold at a setting
+`x > 0`. Let rates `κ(j) ≥ 0` have partial sums at most `S`, let `S < S′` and
+`(1/80)^{e^{−S′}} ≤ ū`. If on every base side `2^r M₀`, at every rung `j` at which the box of the
+side `2^j · 2^r M₀` reads at most `1/79` at `x_j`, some sharpness has `RelativeSlopeBoundAtCold`
+with the rate `κ(j)` and the bar `ū` for the step from `x_j` on that side to `x_{j+1}` on the
+doubled side, then on some base side `2^r M₀` the orbit from `x` is cold and
+`ColdSequenceWithSummableTwoLoopSteps` holds
+(`coldSequence_of_summable_relative_rates_along_the_orbit`). For SU(2) one side is cold at every
+setting `0 ≤ x ≤ 241/2000` (`su2_window_entry_box`). So for SU(2), from a cold box at a setting
+`x > 0` and the bound with rates of a finite sum along the orbit of `x`, there are a base side, a
+first setting and corrections with `ColdSchedule`
+(`su2_exists_coldSchedule_of_summable_relative_rates`), and with the bundle
+`CoverAnnulusOrdersStepsAndStressExcessLayer2AHyp` and the tower statement at every cold schedule
+of two loops the complete theory of SU(2) follows in its three forms
+(`su2_complete_of_summable_relative_rates_annulus_orders_steps_and_stress_excess`). The bound of
+the slope with rates of a finite sum is the hypothesis: the first premise is asked in this form,
+and it is not proved in these statements.
+
+The rules of real numbers that the statement uses: `1 − e^{−a} ≤ a` (`one_sub_exp_neg_le`);
+`a ≤ e^a (1 − e^{−a})` (`le_exp_mul_one_sub_exp_neg`); `1 − e^{−a} ≤ c < 1` gives
+`e^a ≤ 1 / (1 − c)` (`exp_le_of_one_sub_exp_neg_le`); `1 − e^{−a} ≤ 1/80` gives `a ≤ 1/79`
+(`le_one_seventy_ninth_of_one_sub_exp_neg_le`); the doubling law `a₂ ≤ (19/2) a²` under `21/200`
+gives `1 − e^{−a₂} ≤ 40 (1 − e^{−a})²` where `1 − e^{−a} ≤ 1/60` (`one_sub_exp_neg_double_le`);
+`0 ≤ a ≤ 1/79` and `a₂ ≤ (19/2) a²` give `a₂ ≤ 1/80` (`le_eightieth_of_double`); and a number
+that is at most `w^ρ` for every `0 < w ≤ c` is at most zero (`le_zero_of_forall_le_rpow`).
 
 **Proven** (`simple_gap_along_lastCold_and_tendsto_of_relative_shift_where_cold_at_a_depth`,
 `swapDefect4D_le_of_relative_shift`, `swapDefect4D_le_of_energy_bounds_and_relative_shift`,
@@ -8247,6 +9562,63 @@ nothing else (4.5, 4.6).
 | `equalCoupling_tilt_fall_iff`, `equalCoupling_tilt_le_of_le_one_fortyfifth`, `fall_on_base_iff_coldCoupling_and_strict`, `equalCoupling_tilt_le_of_step_and_rise`, `swapDefect4D_add_le_of_defectSlope_ge`, `equalCoupling_tilt_le_of_step_and_slope`, `EqualCouplingTiltPaysTheRise`, `equalCouplingTiltPaysTheRise_iff_oneSided_matching`, `coldSequence_of_entry_and_equalCoupling_tilt_paying_the_rise`, `su2_coldSequence_of_equalCoupling_tilt_paying_the_rise` | `FallOfTheTiltAtEqualCouplingsOnColdBoxesAndTheMatchingAlongTheTwoLoopOrbit4D` |
 | `swapDefect4D_far_of_cold_side`, `swapDefect4D_far_of_side_under_one_fortyfifth`, `cold_orbit_rungs_iff_coldCouplings`, `su2_first_rung_iff_coldCoupling`, `su2_first_rung_of_side_two` | `FirstRungsOfTheColdOrbitAreColdCouplingsAndTheFirstRungOfSU2OnTheSideTwo4D` |
 | `swapDefect4D_le_of_eventually_normTrace_le_exp`, `swapDefect4D_le_two_mul_of_eventually_excited_le`, `eventually_normTrace_le_exp_of_swapDefect4D_le`, `su2_first_rung_of_normTrace` | `FirstRungOfSU2FromTheNormalisedTraceOfTheSliceAtTheTimeTwo4D` |
+| `LinkEnds`, `AtEnds`, `atEnds_empty`, `thruConfig_empty`, `bond_not_at`, `thruConfig_step`, `atEnds_step`, `card_atS_far_lt`, `card_atS_base_lt`, `card_atS_erase_le`, `insert_inr_disjSum`, `legOf`, `thetaS`, `peelable_slice`, `spinS`, `spinS_eq`, `spinS_zero`, `continuous_spinS`, `spinS_step`, `sum_powerset_two_ends`, `SP`, `QS`, `QS_zero`, `QS_succ`, `SP_step`, `SP_le_QS`, `abs_bondF_le_two`, `sum_PX_le`, `QS_zero_le`, `QS_le_crude` | `SpinOfALinkOfSU2SummedOverTheSetsOfLinksByTheBondsThroughTheLink4D` |
+| `sq_sub_four_mul_dS`, `sq_sub_four_mul_derivative_dS`, `one_end_sP`, `twoD`, `twoD_sP`, `twoD_one`, `PP_update_add`, `PP_update_smul`, `slot`, `slot_apply`, `TP_along`, `TP_one`, `TP_symm`, `TP_back`, `TP_reuse`, `PP_reverse`, `snn_at`, `othF_not_at`, `farSet`, `baseSet`, `mem_farSet`, `mem_baseSet`, `Tfar`, `Tthru`, `rule_far`, `rule_base`, `PP_twoD`, `rule_both`, `spin_far`, `spin_both`, `farSet_reuse`, `farSet_reverse`, `spin_vanish`, `spin_vanish_base`, `spin_step`, `monoP`, `polyF_monomials`, `spinF`, `spinF_zero`, `spinF_eq_PP`, `farSet_insert`, `baseSet_insert`, `Tthru_eq_spinF`, `Peelable`, `spinF_step`, `peelable_step`, `peel`, `peel_zero`, `peel_succ`, `spinF_le_peel` | `RecursionOfTheSpinCharacterOfALinkOfSU2AtBothItsEndsInAFamilyOfBonds4D` |
+| `xt`, `xsrc`, `xdst`, `xW`, `xoth`, `xwalk`, `xlinks`, `prodF_disjSum`, `disjSum_erase_inl`, `disjSum_erase_inr`, `sum_atF_disjSum`, `xt_nonneg`, `x_ne`, `holF_inr`, `walkVal_update_notMem`, `TX`, `PX`, `TX_eq`, `PX_eq`, `PX_empty`, `TX_nonneg`, `PX_nonneg`, `PX_eq_TX`, `TX_le`, `continuous_TX`, `continuous_PX`, `PX_update_field`, `LX`, `LX_eq`, `LX_nonneg`, `sum_TX_le` | `OneBondOfSU2WithFurtherBondsSummedOverTheSetsOfLinksAgainstTheWeightOfTheSlice4D` |
+| `pS`, `pS_nonneg`, `pS_zero`, `pS_succ`, `unroll`, `sum_targets`, `ind_le_followsW'`, `uS`, `vS`, `wS`, `zS`, `tbs`, `tbe`, `tbw`, `thru_eq`, `revWalk_thru`, `stepSrc_uS`, `stepDst_vS`, `stepSrc_wS`, `stepDst_zS`, `mem_map_fst_thru`, `mem_xlinks_tbw`, `onceOff_mono`, `ThruConfig`, `WalkInv`, `onceOff_thru_pair`, `legs_notMem_thru`, `walkInv_start`, `walkInv_step`, `walkInv_forward`, `walkInv_backward`, `GX`, `GX_eq`, `GX_nonneg`, `LX_le_GX`, `GX_empty`, `gOne`, `GX_singleton`, `gOne_nonneg`, `gTwoS`, `gTwoS_nonneg`, `GX_pair_le` | `OneBondWithFurtherBondsThroughALinkByTheNumbersOfTheWalksWithNoBacktracking4D` |
+| `sum_step`, `sum_block_swap`, `sum_const_through`, `atS_mono`, `sum_two_le`, `cTT`, `cFT`, `cTF`, `cFF`, `G1`, `G2`, `A1`, `R1`, `S6`, `G1_eq`, `A1_eq`, `R1_eq`, `sum_gTwoS_inner`, `G2_eq`, `S6_eq`, `hSix`, `hSix_nonneg`, `sum_hSix`, `Standing`, `QS_zero_le_GX`, `QS_succ_le`, `QS_zero_three_le`, `QS_one_three_le`, `QS_two_three_le`, `QS_three_le`, `SP_three_le` | `ThreeBondsThroughALinkOfSU2ByTheSeriesOfTheWalksSummedOverTheLinksAtItsEnds4D` |
+| `rev_rev`, `followsW_rev`, `nbCount_rev`, `countSeries2_rev`, `cTT_nonneg`, `cFT_nonneg`, `cTF_nonneg`, `cFF_nonneg`, `cTT_le`, `cFT_le`, `cTF_le`, `cFF_le`, `eval_S_two`, `rJ_sub_eq`, `oneJ_eq_sum_spins`, `wmean_oneJ_eq`, `ceilOff_le_of_off`, `momentCeilingOff_mono`, `mem_atS_univ`, `linkEnds_of`, `card_atS_others_le`, `one_le_halfLayer`, `six_number`, `three_number`, `crude_number_four`, `crude_number_five`, `link_number`, `linkEnds_side_four`, `half_sums_side_four_le`, `standing_side_four`, `series_back_side_four_le`, `S6_side_four_le`, `SP_three_side_four_le`, `SP_crude_side_four_le`, `SP_six_side_four_le`, `wmean_oneJ_side_four_window_le`, `oneJ_side_four_window_le`, `sum_oneJ_side_four_window_le`, `sum_oneJ_side_four_window_le_halfLayer` | `OneLinkAtASpinFromThreeHalvesSummedOverTheLinksOfTheSliceOfSideFourAtTheWindow4D` |
+| `integral_hiLayerJ_le_of_pairs`, `su2_first_rung_from_tenth_of_pairs` | `FirstRungOfSU2FromTheSumOverThePairsOfLinksInTheCutLayer4D` |
+| `linkPP`, `linkTP`, `continuous_polyF_joint`, `continuous_linkPP`, `continuous_linkTP`, `linkPP_nonneg`, `linkTP_nonneg`, `linkPP_update_field`, `linkStep`, `stepTerm_link`, `linkTP_open_le2`, `linkTP_closed_le2`, `linkPP_spin_one_start`, `linkPP_spin_start`, `linkPP_eq_linkTP_of_X`, `linkTP_symm`, `linkStepMean`, `continuous_sq_linkPP`, `continuous_linkStep`, `wmean_linkStep`, `wmean_linkTP_open_le`, `wmean_linkTP_closed_le`, `wmean_linkPP_spin_one_le`, `wmean_linkPP_spin_le`, `wmean_sq_linkPP_le`, `wmean_linkPP_mono`, `wmean_linkTP_mono` | `RulesOfABondThroughTheLinksOfASliceOfSU2AgainstTheWeightOfTheSlice4D` |
+| `rP`, `eval_rP`, `snn_sum`, `snn_rP`, `hP`, `eval_hP`, `snn_hP`, `wP`, `eval_wP`, `snn_wP`, `famB`, `snn_famB`, `hiTermJ_eq_linkPP`, `hiTermJ_nonneg`, `fullF`, `fullJ`, `continuous_fullF_joint`, `continuous_fullJ`, `fullF_eq_sum`, `fullJ_eq_sum`, `sum_powerset_insert`, `sum_fullJ_eq`, `sum_card_one_le`, `two_mul_hiLayerJ_le`, `hiTermJ_singleton`, `fullJ_eq_linkPP`, `cutLayer_eq_linkPP`, `integral_sum_add_three`, `two_mul_integral_hiLayerJ_le`, `integral_hiLayerJ_le_of_full`, `su2_first_rung_from_tenth_of_full` | `FirstRungOfSU2FromTheCutPartAtOneLinkWithTheWholeCutWeightAtTheOtherLinks4D` |
+| `netArr`, `four_TP_le_sum_netArr`, `four_TP_closed_le_sum_netArr`, `TP_second_derivative_split`, `netArr_le_open`, `netArr_le_closed` | `NetArrivalOfABondOfSU2AtASiteWithNoStepBackAtEveryStepOfItsWalk4D` |
+| `linkArrX`, `netArrX_link`, `continuous_linkArrX`, `linkTP_open_le_arrX`, `linkTP_closed_le_arrX`, `linkArrX_le_open`, `linkArrX_le_closed`, `wmean_le_half_sum_add`, `wmean_le_add_half_sum_add`, `wmean_linkTP_open_le_arrX`, `wmean_linkTP_closed_le_arrX`, `wmean_linkArrX_le_open`, `wmean_linkArrX_le_closed` | `NetArrivalOfABondThroughTheLinksOfASliceOfSU2AgainstTheWeightOfTheSlice4D` |
+| `X_mul_X_eq`, `PP_update_zero`, `bond_rule_at_base`, `farT`, `twoT`, `spinOne_far_end`, `spinOne_base_end`, `spinOne_two_ends`, `sum_far_nonneg`, `sum_base_nonneg`, `four_PP_spinOne_le`, `PP_spinOne_le_sum_far`, `five_PP_spinOne_le`, `farT_le`, `PP_spinOne_le_two_ends` | `SpinOneAtAnIndexOfAFamilyOfSU2ByTheBondsFromItsTwoEndsWithNoTermOfTheFirstOrder4D` |
+| `TP_update_sub`, `netArrX`, `TP_whole_term`, `four_TP_le_sum_netArrX`, `four_TP_closed_le_sum_netArrX`, `netArrX_le_open`, `netArrX_le_closed` | `NetArrivalOfABondOfSU2WithTheWholeTermOfXAtEveryStepOfItsWalk4D` |
+| `thruWalk`, `walkVal_thruWalk`, `thruTP`, `continuous_thruTP`, `twoT_link`, `linkPP_spin_one_two_ends`, `wmean_linkPP_spin_one_two_ends_le` | `SpinOneAtALinkOfTheSliceOfSU2ByTheBondsThroughItFromItsTwoEndsAgainstTheWeight4D` |
+| `bond_at_base_parts`, `five_bond_at_base_le_sum_netArrX`, `five_farT_le_sum_netArrX`, `PP_spinOne_le_sum_netArrX` | `SpinOneOfAFamilyOfSU2ByTheNetArrivalsAtItsBaseOfTheBondsFromItsFarSite4D` |
+| `CeilOn`, `ceilOn_mono`, `ceilOn_of_momentCeilingOff`, `ceilOn_mul`, `famMean`, `famMean_nonneg`, `famMean_mono`, `teleSum`, `SplitOK`, `linkPP_split`, `wmean_linkPP_le_teleSum` | `MeanOfAFamilyOfSU2AgainstACeilingWithItsMembersSplitAlongAListOfLinks4D` |
+| `s2P`, `h2P`, `r3P`, `snn_s2P`, `snn_h2P`, `snn_r3P`, `rP_eq`, `wP_eq`, `eval_sP_two`, `two_mul_sum_nonempty_le`, `sum_nonempty_le_card`, `integral_sum_add_two`, `setFam`, `snn_setFam`, `setFam_empty`, `update_const_eq_setFam`, `polyF_setFam`, `polyF_const_add_eq_sum`, `polyF_update_const_add_eq_sum`, `linkPP_const_add_eq_sum`, `linkPP_update_const_add_eq_sum`, `sum_linkPP_update_eq`, `linkPP_const_add_sub`, `two_mul_linkPP_sub_le`, `linkPP_sub_le_sum`, `halfLayer_eq_linkPP`, `linkPP_half_spin_one`, `hiLayerJ_eq_sub`, `integral_hiLayerJ_eq_add`, `two_mul_integral_spin_one_sub_le`, `integral_cut_sub_spin_one_le_sum`, `integral_hiLayerJ_le_of_spin_one_sea`, `su2_first_rung_from_tenth_of_spin_one_sea`, `su2_first_rung_from_tenth_of_spin_one_sea_sources` | `FirstRungOfSU2FromTheSpinOneAtOneLinkInTheSeaCutAtTheSpinOne4D` |
+| `Good`, `Good.snn`, `Good.nonneg`, `Good.sub_snn`, `Good.x_snn`, `Good.step_data`, `good_const`, `good_linear`, `sP_two_eq`, `good_quadratic`, `good_X`, `good_sP_two`, `degP`, `degP_of_ne`, `degP_derivative_lt`, `famDeg`, `famDeg_update_derivative_lt`, `snn_upd`, `linkTP_update_zero`, `closSum`, `closSum_nonneg`, `linkArrX_le_zero_of_derivative_eq_zero`, `linkArrX_le_closSum`, `four_linkTP_le_closSum_open`, `four_linkTP_le_closSum_closed` | `NetArrivalOfABondThroughTheLinksOfASliceOfSU2ByTheClosingTermsOfItsWalks4D` |
+| `farWalk`, `walkVal_farWalk`, `linkPP_spin_one_le_sum_arrX`, `good_derivative`, `continuous_closSum`, `linkPP_spin_one_le_sum_closSum`, `wmean_linkPP_spin_one_le_sum_closSum` | `SpinOneAtALinkOfTheSliceOfSU2ByTheClosingTermsOfTheWalksOfItsFirstStrand4D` |
+| `potSum`, `wmean_closSum_le_potSum`, `potSum_le_of_superSolution`, `linkPP_X_le_quarter_sum_closSum`, `wmean_linkPP_X_le_quarter_sum_closSum`, `wmean_mul_factor` | `ClosingTermsOfTheWalksOfABondOfSU2UnderTheMeanByAPotentialOfNumbers4D` |
+| `degP_derivative_le`, `degP_X`, `degP_le_famDeg`, `famDeg_update_le`, `famDeg_start_le`, `h2P_eq`, `good_h2P`, `seaDepth`, `wmean_spin_one_sea_le_sum_closSum`, `integral_spin_one_sea_le`, `su2_first_rung_from_tenth_of_closing_sums` | `FirstRungOfSU2FromTheClosingTermsOfTheWalksOfTheSpinOneInTheSeaCutAtTheSpinOne4D` |
+| `linkPP_update_sum`, `sum_Icc_three_six`, `sum_links_le`, `wmean_source_eq`, `wmean_le_of_pointwise`, `coef_density_le`, `source_le_of_densities`, `two_mul_famMean_sub_le`, `spins_above_one_le_of_densities`, `su2_first_rung_from_tenth_of_densities` | `SpinsAboveOneOfSU2FromTheDensitiesOfTheSpinsAtALinkOfTheTwoSeasAndTheFirstRung4D` |
+| `integral_spinOne_mul_half_translate`, `PP_eq_zero_of_spinOne_and_half`, `two_PP_le_const_add_sum_parts`, `two_PP_spinOne_le_sum_far`, `fifteen_PP_spinOne_le_sum_netArrX`, `linkPP_spin_one_le_sum_arrX_fifteen`, `linkPP_spin_one_le_sum_closSum_fifteen`, `wmean_linkPP_spin_one_le_sum_closSum_fifteen`, `x_derivative_h2P`, `wmean_spin_one_sea_le_sum_closSum_fifteen`, `integral_spin_one_sea_le_fifteen`, `su2_first_rung_from_tenth_of_closing_sums_fifteen` | `SpinOneOfAFamilyOfSU2ByTheNetArrivalsWithTheConstantFifteenAndTheFirstRungFromIt4D` |
+| `linkPP_smul_fam`, `famMean_smul_fam`, `famMean_le_prod_mul`, `dom_derivative`, `dom_h2P_derivative`, `nuC_zero`, `ceilOff_le_four`, `ceilOff_compl_singleton_le`, `ceilOn_ceilOff`, `wmean_sq_linkPP_le_one_split`, `wmean_two_sq_linkPP_le_one_split` | `ClosingTermsOfTheWalksOfSU2ByOneSplitMemberAndTheMultipliersOfTheFamily4D` |
+| `walkSer`, `walkSer_zero`, `walkSer_succ`, `walkSer_nonneg`, `countSeries_pow_succ`, `walkSer_succ_eq_countSeries`, `sum_erase_atS_le_sum_follows`, `potSum_le_phase`, `phaseG`, `phaseG_of_mem`, `phaseG_of_notMem`, `phaseG_nonneg`, `phaseVal`, `phaseVal_of_mem`, `phaseVal_of_notMem`, `phaseVal_nonneg`, `phaseVal_le_add`, `sum_follows_phaseVal_le`, `phaseVal_step`, `potSum_le_phaseVal`, `nonSea`, `sp_mem_nonSea`, `flagE`, `flagE_of_alive`, `flagE_of_not`, `flagE_nonneg`, `flagVal`, `flagVal_nonneg`, `potSum_le_flags`, `sum_flagE_mul`, `corrSer`, `corrSer_nonneg`, `walkSer_phaseG_le`, `half_sum_phaseVal_le`, `half_sum_phaseVal_le_reach`, `sum_followsW_mul_countSeries`, `corrSer_add`, `corrCount`, `corrSer_eq_sum`, `corrCount_add`, `corrCount_le`, `corrSer_le_head_tail` | `ClosingTermsOfTheWalksWithMarkedLinksByTheSeriesOfThePlainWalks4D` |
+| `hbit`, `loSet`, `hiSet`, `sel`, `clsIdx`, `tabLL`, `tabL`, `tabF`, `tabF_init`, `tabF_step`, `runT_eq_tab`, `nbCount_eq_tabF`, `nbCount_stepAt`, `revStep_eq_stepAt`, `stepDst_sub_stepSrc`, `moveOf_ne_opp_of_follows`, `cls_self`, `nbCount_self`, `cls_rev`, `nbCount_rev`, `cls_turn`, `nbCount_of_follows`, `cls_in_in`, `nbCount_in_in`, `cls_out_out`, `nbCount_out_out`, `cls_out_in`, `nbCount_of_follows_rev`, `walkTo`, `coord_walkTo` | `NumbersOfTheWalksBetweenTwoStepsOfTheTorusOfSideFourByClass4D` |
+| `seaMul`, `seaMul_nonneg`, `count_append_step`, `seaMul_append_of_mem`, `seaMul_append_of_notMem`, `Shape`, `Shape.snn`, `shape_sea`, `shape_exit`, `Killed`, `killed_step`, `killed_of_dead_step`, `linkPP_eq_zero_of_killed`, `flagsOf`, `seaPot`, `one_ne_X`, `flagsOf_of_shape`, `not_killed_of_shape`, `seaPot_of_shape`, `seaPot_of_killed`, `potSum_killed`, `potSum_dead`, `wmean_closSum_le_flagVal`, `seaFam`, `snn_seaFam`, `famMean_le_seaMul_mul`, `wmean_linkPP_le_ceil_of_shape` | `WalksOfABondOfSU2InTheSeaCutAtTheSpinOneWithMarkedLinksByTheirPhases4D` |
+| `linkPP_update_add`, `linkPP_update_smul`, `closSum_update_add`, `closSum_update_smul`, `stepLook`, `stepLook_sp`, `stepLook_nonneg`, `half_sum_flagVal_le_table`, `hE_of_tables`, `ceilOff_le_nuC_of_count`, `ceilOn_congr`, `wmean_closing_le_ceil`, `wmean_closing_le_second_strand`, `famMean_le_sea`, `seaMul_nil`, `famMean_X_le` | `NumbersOfThePhasesOfTheMarkedLinksFromTablesAndTheDensityOfXAtALinkOfTheSea4D` |
+| `sum_mul_TP_X_le`, `five_sub_bond_at_base_le_sum_lowArr`, `five_sub_farT_le_sum_lowArr`, `fifteen_sub_PP_spinOne_le_sum_lowArr`, `linkPP_spin_one_le_sum_low_fifteen` | `SpinOneAtALinkOfSU2ByTheLoweredNetArrivalsAtItsBaseWithFifteenLessThreeTheta4D` |
+| `alive`, `alive_pos`, `alive_update`, `Efun`, `startVal`, `Kc2`, `Kc1`, `Efun_alive_eq`, `map_Efun`, `map_startVal`, `Efun_nonneg`, `startVal_nonneg`, `followsW_base`, `closing_le_second_strand_start`, `half_sum_closSum_le_twoStrand` | `ClosingTermsOfTheWalksOfTheSpinOneByTwoStrandsWithTheNumbersOfThePhases4D` |
+| `disp_opp`, `walkTo_cons`, `walkTo_eq_add`, `walkTo_append`, `walkTo_snoc`, `walkTo_map_opp`, `walkTo_sub`, `rcI`, `coord_walkTo_zero0`, `coord_walkTo_zero1`, `coord_walkTo_zero2`, `site_eq_zero_iff`, `rcZero`, `walkTo_eq_iff`, `nbCount_paths`, `folB`, `followsW_paths`, `rcZero_of_stepDst`, `sPath`, `sMove`, `step_eq_of_desc`, `clsD`, `nbCount_desc`, `folD`, `followsW_desc`, `arrD`, `arrD_of_stepDst`, `hsum`, `hsum_eq`, `headN`, `head_cast`, `S1N`, `S0N`, `headN_bounds`, `hbit_le`, `clsIdx_lt`, `S1Q`, `S0Q`, `S1_le`, `S0_ge`, `tailQ`, `tail_le`, `rhoQ`, `sum_fol_nbCount_le`, `corrSer_le_rhoQ` | `SeriesOfTheWalksBetweenTheMarkedStepsOfTheSliceOfSideFourByPathsAndClasses4D` |
+| `densNum`, `map_densNum`, `map_Kc2`, `map_Kc1`, `Efun_smul`, `startVal_smul`, `Kc2_smul`, `Kc1_smul`, `snn_inv_h2P_sub_X`, `seaMul_eq_one`, `shape_seaFam`, `famMean_seaFam_le`, `followsW_of_src`, `ceilOn_weaken`, `half_sum_closSum_le_rat` | `DensitiesOfThePhasesAndTheTwoStrandsOfTheSpinOneWithRationalTables4D` |
+| `nuQ`, `c1loQ`, `LamQ`, `nuC_one_eq`, `half_b`, `hbH_window`, `c1lo_le`, `loop_series_le`, `arrQ`, `rclQ`, `arrQ_nonneg`, `harr_of_desc`, `hrho_of_desc`, `hrcl_of_desc`, `evQ`, `half_sum_closSum_le_evQ`, `mgOf`, `miOf`, `mjOf`, `far_eq_walkTo`, `oth_far_eq_walkTo`, `hdesc_g`, `hdesc_i`, `hdesc_j`, `sp2`, `sp3`, `descA`, `descB`, `sp2_injective`, `sp3_injective`, `hdescA`, `hdescB`, `farWalk_eq`, `flagP`, `flagP_true`, `flagP_false`, `sgA`, `sgBC`, `shape_of_pointwise`, `evA`, `evBC`, `evBX`, `half_sum_closSum_A`, `path_mem_sp3`, `half_sum_closSum_BC`, `half_sum_closSum_BX` | `ValuesOfTheTwoStrandsOfTheSpinOneOnTheSliceOfSideFourInTheRationalNumbers4D` |
+| `c1hiQ`, `c1x2Q`, `c22hiQ`, `tauQ`, `FB`, `FI`, `FB_nonneg`, `FI_nonneg`, `FB_cast`, `FI_cast`, `total_le` | `SumOverTheTwoLinksOfTheValuesOfTheTwoStrandsOfTheSpinOneEvaluatedByTheKernel4D` |
+| `c1_le`, `c1x2_le`, `cJ_two_le`, `c22_le`, `tau_cast`, `coef_max_le`, `pair_le_FB`, `derivative_h2P_split`, `closSum_derivative_split`, `wmean_closSum_split`, `link_far_ne_link_base`, `stB_far_self`, `stB_base_self`, `moveOf_far_self`, `moveOf_base_self`, `mem_atS_far_self`, `mem_atS_base_self`, `moveOf_stepB_inj`, `sum_links_le_sum_moves`, `wmean_closSum_B_le`, `sum_closSum_le_FI`, `sum_sum_closSum_le`, `integral_spin_one_le`, `mean_sea_le`, `closing_sums_le_weight`, `su2_first_rung_from_tenth_of_spins_above_one` | `FirstRungOfSU2FromTheSpinsAboveOneAloneByTheTwoStrandsOfTheSpinOneInItsSea4D` |
+| `sum_two_le`, `div_unit_le`, `g2_real_core`, `g2_real`, `g2_system_at`, `g2_system`, `mcode_far_ne`, `sum_far_le`, `sum_targets_all_le`, `sum_targets_erase_le`, `startOK_real` | `StepsThroughTheMarkedLinkWithABranchAndTheSumsOfTheStartsOnTheSliceOfSideFour4D` |
+| `relc`, `mcode`, `pot`, `pot_nonneg`, `relc_lt`, `mcode_lt`, `relc_base`, `mv_fwd_un`, `code_fwd`, `code_bwd`, `relc_far`, `relc_oth`, `stB_oth`, `mcode_oth`, `mem_atS_oth`, `site_eq_iff_relc`, `offCode`, `sum_erase_code`, `sum_pot_erase_le`, `sum_pot_next_le`, `isGA_eq_true_iff`, `isGA_false`, `ite_iff`, `ite_cast_eq`, `cast_div_mul`, `div_unit_mul`, `sea_real_core`, `sea_real`, `g_real_core`, `g_real`, `sea_system`, `g_system_at`, `g_system`, `sum_links_le_sum_all`, `sum_pot_all_le`, `start_real`, `start_X` | `PotentialsOfTheTablesOnTheLinksOfTheSliceOfSideFourAndTheSystemOfTheWalks4D` |
+| `Chain`, `fam`, `stepSt`, `brSt`, `fam_update`, `fam_stepSt`, `fam_brSt`, `adm_upd`, `adm_stepSt`, `adm_brSt`, `stRk`, `stRk_update_lt`, `stRk_stepSt_lt`, `stRk_brSt_lt`, `brSum`, `brSum_nonneg`, `linkLow_congr`, `linkLow_eq_zero_of_const`, `le_inv_mul_of_mul_le`, `linkLow_le_brSum`, `linkTP_le_brSum_open`, `linkTP_le_brSum_closed` | `LoweredNetArrivalOfABondOfSU2ByTheSumOverItsWalksWithTheBranch4D` |
+| `Dens`, `Dens.add`, `Dens.smul`, `Dens.of_eq`, `dens_const`, `smulA`, `addA`, `addA_smulA_zero`, `addA_one_zero`, `SeaSys`, `GSys`, `SeaSys.smul`, `SeaSys.add`, `SeaSys.congr_R`, `GSys.smul`, `GSys.congr`, `GSys.mono_A`, `GSys.of_noBranch`, `Pots`, `AD`, `RD`, `Cert`, `RD_nonneg`, `AD_nonneg`, `dens_polyD`, `seaSys_AD`, `gSys_AD`, `brSum_le_AD`, `seaWt_start`, `stage_bounds` | `PotentialsOfTheStatesOfTheMarkedLinkAndTheSumOverTheWalksWithTheBranchOfSU24D` |
+| `Desc`, `nxD`, `brD`, `polyD`, `validD`, `heightD`, `validD_nxD`, `validD_brD`, `heightD_nxD_le`, `heightD_brD_le` | `DescriptorsOfTheStatesOfTheMarkedLinkUnderTheLoweredStepOfABondOfSU24D` |
+| `chi_sq_le_four`, `linkPP_eq_zero_of_member`, `linkPP_scale`, `linkPP_mono`, `Dead`, `brSum_eq_zero_of_dead`, `brSum_eq_zero_of_flat`, `seaWt`, `seaWtOff`, `seaWt_eq`, `seaWt_update_ne`, `seaWt_update_g`, `seaWtOff_nonneg`, `seaWt_nonneg`, `seaWt_const`, `linkPP_fam_le`, `brSum_le_potential` | `SumOverTheWalksWithTheBranchOfABondOfSU2ByAPotentialOfNumbers4D` |
+| `dens_spin_one_of_start`, `dens_spin_of_start` | `DensitiesOfTheSpinsAtALinkOfASeaOfSU2FromTheStartsAndThePotentialsOfTheStates4D` |
+| `linkPP_update_one_le`, `linkPP_X_le_of_potential` | `DensityOfTheSpinOneHalfAtALinkOfASeaOfSU2ByThePotentialOfTheWalksWithTheBranch4D` |
+| `linkPP_X_le_of_table`, `linkPP_X_le_full`, `linkPP_X_le_cut` | `DensityOfTheSpinOneHalfAtALinkOfTheSliceOfSideFourFromTheTablesOfThePotentials4D` |
+| `g2L`, `G2OK`, `Level3OK`, `Level4OK`, `Level5OK`, `pairsAll`, `StartOK`, `fG3`, `fG4`, `fG5`, `fG6`, `fP30`, `fP32`, `fP33`, `fP34`, `fP35`, `fP3`, `fQ40`, `fQ42`, `fQ43`, `fQ44`, `fQ45`, `fQ4`, `fP40`, `fP42`, `fP43`, `fP44`, `fP45`, `fP4`, `fQ5b0`, `fQ5b2`, `fQ5b3`, `fQ5b4`, `fQ5b5`, `fQ5b`, `fQ5c0`, `fQ5c2`, `fQ5c3`, `fQ5c4`, `fQ5c5`, `fQ5c`, `fQ5a0`, `fQ5a2`, `fQ5a3`, `fQ5a4`, `fQ5a5`, `fQ5a`, `fP50`, `fP52`, `fP53`, `fP54`, `fP55`, `fP5`, `full_start3`, `full_three`, `full_start4`, `full_four`, `full_start5`, `full_five`, `full_start6`, `cG3`, `cG4`, `cG5`, `cG6`, `cP30`, `cP32`, `cP33`, `cP34`, `cP35`, `cP3`, `cQ40`, `cQ42`, `cQ43`, `cQ44`, `cQ45`, `cQ4`, `cP40`, `cP42`, `cP43`, `cP44`, `cP45`, `cP4`, `cQ5b0`, `cQ5b2`, `cQ5b3`, `cQ5b4`, `cQ5b5`, `cQ5b`, `cQ5c0`, `cQ5c2`, `cQ5c3`, `cQ5c4`, `cQ5c5`, `cQ5c`, `cQ5a0`, `cQ5a2`, `cQ5a3`, `cQ5a4`, `cQ5a5`, `cQ5a`, `cP50`, `cP52`, `cP53`, `cP54`, `cP55`, `cP5`, `cut_start3`, `cut_three`, `cut_start4`, `cut_four`, `cut_start5`, `cut_five`, `cut_start6` | `PotentialsOfTheWalksForTheSpinsUpToThreeAtTheMarkedLinkCheckedByTheKernel4D` |
+| `Tab`, `U`, `tv`, `sel`, `rotc`, `tvA`, `un`, `isGA`, `sumOther`, `sumAll`, `seaL`, `seaR`, `gL`, `SeaOK`, `GOK`, `tg`, `TargetOK`, `sOne`, `sfSum`, `pairs`, `StartsOK`, `fD1`, `fD2`, `fD3`, `fD3t`, `fA1`, `fP00`, `fP02`, `fP03`, `fP04`, `fP05`, `fP0`, `fP10`, `fP12`, `fP13`, `fP14`, `fP15`, `fP1`, `fP20`, `fP22`, `fP23`, `fP24`, `fP25`, `fP2`, `full_ok`, `full_starts`, `cD1`, `cD2`, `cD3`, `cD3t`, `cA1`, `cP00`, `cP02`, `cP03`, `cP04`, `cP05`, `cP0`, `cP10`, `cP12`, `cP13`, `cP14`, `cP15`, `cP1`, `cP20`, `cP22`, `cP23`, `cP24`, `cP25`, `cP2`, `cut_ok`, `cut_starts` | `PotentialsOfTheWalksOfABondWithTheBranchOnTheTorusOfSideFourCheckedByTheKernel4D` |
+| `chainV`, `chainV_flat_nxt`, `chainV_flat_brn`, `chainW`, `seaW`, `seaW_adm`, `seaW_nxt`, `seaW_brn`, `seaW_brn_flat`, `seaW_ml_nonneg`, `seaW_dom`, `seaW_ml_nxt`, `seaW_ml_brn`, `seaW_start`, `chainW_poly_start`, `seaW_der`, `chainW_poly_der`, `seaW_one`, `chainW_poly_one`, `chainW_flat_one`, `chainW_adm_one`, `snn_wP_window`, `snn_wP_sub_one`, `snn_wP_sub_one'`, `snn_far_wP`, `snn_low_wP`, `chainH`, `seaH`, `seaH_adm`, `seaH_nxt`, `seaH_brn`, `seaH_brn_flat`, `seaH_ml_nonneg`, `seaH_dom`, `seaH_ml_nxt`, `seaH_ml_brn`, `seaH_start`, `chainH_poly_start`, `seaH_der`, `chainH_poly_der`, `seaH_one`, `chainH_poly_one`, `chainH_flat_one`, `chainH_adm_one`, `snn_h2P_window`, `snn_h2P_sub_one`, `snn_h2P_sub_one'`, `snn_far_h2P`, `snn_low_h2P` | `ChainOfTheVectorsWithMultipliersAndTheTwoSeasOnTheWindowOfTheFirstRung4D` |
+| `sP_two_poly`, `derivative_sP_two`, `X_mul_derivative_sP_two`, `X_mul_sP_two`, `bondF_update_away`, `TP_eq_zero_of_alone_off`, `TP_eq_zero_of_spinOne_at_base`, `farM`, `twoM`, `threeHalves_far_end`, `half_far_end`, `threeHalves_base_end`, `threeHalves_two_ends`, `PP_threeHalves_le_sum_far`, `farM_spinOne_le_sum_base`, `nine_PP_threeHalves_le`, `thruTP3`, `continuous_thruTP3`, `twoM_link`, `linkPP_threeHalves_two_ends`, `wmean_linkPP_threeHalves_two_ends_le` | `SpinThreeHalvesAtALinkOfSU2ByTheBondsThroughItFromItsTwoEnds4D` |
+| `sum_netArrX_open_eq`, `sum_netArrX_closed_eq`, `TP_update_split`, `netArrX_update_split`, `PP_update_split`, `netArrX_one_self`, `netArrX_congr_s`, `netArrX_le_open_low`, `netArrX_le_closed_low`, `linkArrX_le_open_low`, `linkArrX_le_closed_low` | `NetArrivalOfABondOfSU2WithTheConstantOfTheSecondDerivativeTermTakenOff4D` |
+| `lowArr`, `TP_update_low`, `TP_update_const`, `lowArr_eq`, `sum_lowArr_open_eq`, `sum_lowArr_closed_eq`, `lowArr_update_split`, `lowArr_one_self`, `lowArr_congr`, `lowered_part_le`, `lowStart_open`, `lowStart_closed`, `lowArr_le_open`, `lowArr_le_closed`, `four_TP_one_le_open`, `four_TP_one_le_closed`, `linkLow`, `lowArr_link`, `continuous_linkLow`, `linkLow_start_open`, `linkLow_start_closed`, `linkLow_le_open`, `linkLow_le_closed`, `four_linkTP_one_le_open`, `four_linkTP_one_le_closed` | `NetArrivalOfABondOfSU2LoweredByTheBondWithXAtItsLink4D` |
+| `Vec`, `Vec.Nonneg`, `Vec.Le`, `polyV`, `snn_polyV`, `subV`, `smulV`, `constV`, `xmV`, `polyV_subV`, `polyV_smulV`, `polyV_constV`, `polyV_xmV`, `nonneg_constV`, `snn_polyV_sub`, `snn_smul_polyV_sub`, `Vec.Le.of_le_smulV`, `le_smulV_constV`, `dS_two`, `dS_three`, `dS_four`, `dS_five`, `dS_six`, `dV`, `derivative_polyV`, `xV`, `X_mul_polyV`, `tV`, `d0V`, `muV`, `rhoV`, `nxV`, `bkV`, `tV_nonneg`, `d0V_nonneg`, `muV_nonneg`, `muV_le_mul`, `muV_le`, `muV_le_a1`, `rhoV_le`, `rhoV_le_tV`, `four_rhoV_add_le`, `four_sub_rhoV_add_le`, `four_rhoV_le`, `snn_sub_const`, `snn_low`, `snn_up`, `snn_der`, `polyV_nxV`, `snn_d0`, `snn_bkV`, `nonneg_nxV`, `nonneg_bkV`, `flatV`, `flatV_constV`, `polyV_of_flatV`, `tV_of_flatV`, `d0V_of_flatV`, `muV_of_flatV`, `rhoV_of_flatV`, `polyV_nxV_of_flatV`, `bkV_of_flatV`, `polyV_bkV_of_flatV`, `rhoV_of_le`, `rhoV_of_lt`, `nxV_eq`, `nxV_constV`, `bkV_constV`, `bkV_eq_constV`, `topV`, `topV_le`, `topV_le_six`, `topV_le_five`, `topV_le_four`, `topV_le_three`, `topV_le_two`, `topV_le_one`, `topV_le_zero`, `seven_le_topV`, `six_le_topV`, `five_le_topV`, `four_le_topV`, `three_le_topV`, `two_le_topV`, `nxV_a6`, `nxV_a5`, `nxV_a4`, `nxV_a3`, `nxV_a2`, `nxV_a1`, `topV_nxV_lt`, `bkV_a4`, `bkV_a3`, `bkV_a2`, `bkV_a1`, `bkV_a0`, `topV_bkV_lt`, `flatV_nxV_of_flatV`, `flatV_bkV_of_flatV` | `SevenCoefficientsOfASumOfSpinCharactersOfSU2AndTheDataOfTheLoweredNetArrival4D` |
+| `sP_first_order`, `sP_second_order`, `sP_far_identity`, `sP_near_identity`, `integral_char_translate_mul_conj_char_translate`, `integral_spinChar_translates_of_ne`, `integral_half_mul_sP_translate`, `TP_eq_zero_of_spin_at_end`, `far_end_rule`, `base_end_rule`, `sum_far_add`, `sum_far_smul`, `two_ends`, `PP_le_sum_parts_far`, `PP_le_sum_far`, `farM_le_sum_parts_base`, `sum_lowArr_base_ge`, `lowered_two_ends_start`, `lowered_two_ends_start_one_line`, `linkPP_spin_two_ends_low` | `EverySpinAtALinkOfSU2ByTheBondsThroughItFromItsTwoEndsWithTheLoweredNetArrivals4D` |
+| `tiltB_window`, `tiltZ_window`, `cJ_window`, `cJ_one_window`, `cJ_two_window`, `cJ_three_window`, `cJ_four_window`, `cJ_five_window`, `cJ_six_window`, `BoxW`, `BoxH`, `boxW_cJ`, `boxH_cJ`, `thW`, `bW`, `lamW`, `thW_nonneg`, `thW_le_one`, `bW_nonneg`, `lamW_nonneg`, `v0`, `v1`, `v2`, `v3`, `v4`, `v5`, `k6`, `v0_nonneg`, `nxV_v0`, `nxV_v1`, `nxV_v2`, `nxV_v3`, `nxV_v4`, `nxV_v5`, `v1_nonneg`, `v2_nonneg`, `v3_nonneg`, `v4_nonneg`, `v5_nonneg`, `k6_nonneg`, `bkV_v0`, `bkV_v1`, `bkV_v2`, `bkV_v3`, `bkV_v4`, `bkV_v5`, `v0_le`, `v1_le`, `v2_le`, `v3_le`, `v4_le`, `v5_le`, `k6_le`, `bc0_le`, `bc1_le`, `bc2_le`, `TailEq`, `TailEq.refl`, `nxV_congr_tail`, `bkV_congr_tail`, `nonneg_of_tailEq`, `nonneg_of_flatV`, `le_smulV_of_tailEq`, `le_smulV_of_flatV`, `nxV_a0_of_flatV`, `snn_X_mul_der_sub`, `rV`, `polyV_split`, `snn_rV`, `snn_X_mul_der_sub_split`, `SeaW`, `v1_a0_le`, `v2_a0_le`, `v3_a0_le`, `v4_a0_le`, `v5_a0_le`, `t0_le`, `t0_nonneg`, `bc0_nonneg`, `bc1_nonneg`, `bc2_nonneg`, `SeaW.of_v0`, `SeaW.of_v1`, `SeaW.of_v2`, `SeaW.of_v3`, `SeaW.of_v4`, `SeaW.of_v5`, `SeaW.of_flat`, `SeaW.const`, `SeaW.of_dV_v0`, `SeaW.mult_nonneg`, `SeaW.nonneg`, `SeaW.le`, `SeaW.nxt`, `SeaW.brn`, `SeaW.brn_flat`, `bH`, `bH_nonneg`, `u0`, `u1`, `SeaH`, `u0_nonneg`, `u1_nonneg`, `nxV_u0`, `nxV_u1`, `bkV_u0`, `bkV_u1`, `u0_le`, `u1_le`, `c1_le`, `two_c2_le`, `two_c2_nonneg`, `SeaH.of_u0`, `SeaH.of_u1`, `SeaH.of_flat`, `SeaH.const`, `SeaH.of_dV_u0`, `SeaH.mult_nonneg`, `SeaH.nonneg`, `SeaH.le`, `SeaH.nxt`, `SeaH.brn`, `SeaH.brn_flat`, `w0`, `h0`, `r0`, `rP_expand`, `r3P_expand`, `wP_eq_polyV`, `h2P_eq_polyV`, `r3P_eq_polyV`, `snn_smul_wP_sub`, `snn_smul_h2P_sub` | `ChainOfTheWeightOfSU2CutAtTheSpinThreeUnderTheLoweredStepOnTheWindowOfTheFirstRung4D` |
+| `vecD`, `flatV_vecD_flat`, `nonneg_vecD`, `polyV_vecD`, `rhoV_of_le_right`, `nxV_vecD`, `bkV_vecD` | `VectorsOfTheDescriptorsOfTheStatesOfTheMarkedLinkUnderTheLoweredStep4D` |
+| `isGram_add`, `isGram_const`, `PosType`, `posType_const`, `posType_add`, `posType_mul`, `posType_smul`, `posType_prod`, `posType_spinChar_bond`, `posType_bond`, `integral_nonneg_of_posType`, `polyF`, `continuous_polyF`, `PP`, `TP`, `posType_polyF`, `PP_nonneg`, `TP_nonneg`, `polyProd_update_mem`, `polyF_update`, `prod_off_update`, `poly_site_open`, `poly_site_closed`, `inner_poly_open`, `inner_poly_closed`, `TP_open`, `TP_closed` | `PolynomialsOfTheBondsOfAFamilyOfSU2WithABondThroughTheGaugeMembersAtASite4D` |
+| `posType_eval_bond`, `TP_nonneg_snn`, `PP_nonneg_snn`, `snn_update`, `polyF_update_state`, `TP_update_add`, `TP_update_smul`, `TP_update_zero`, `TP_update_mono`, `TP_eq_zero_of_const`, `TP_le_sum_parts_aux`, `TP_le_sum_parts`, `TP_open_le`, `mem_atF_othF`, `othF_othF`, `holF_othF`, `TPX_open_le`, `TPX_closed_le`, `stepTerm`, `two_mul_TP_derivative_le`, `TP_X_derivative_ge`, `TP_open_le2`, `TP_closed_le2` | `RuleOfABondOfSU2ThroughASeaOfSumsOfSpinCharactersWithNoStepBack4D` |
+| `PP_update_add`, `PP_update_smul`, `PP_update_mono`, `polyF_congr`, `TP_congr`, `PP_congr`, `mono_fam_of_update`, `TP_mono_fam`, `PP_mono_fam`, `PP_update_X_mul`, `TP_along_eq`, `bondF_self_one`, `TP_self_one`, `TP_le_const_add_sum_parts`, `integral_sP_translate`, `PP_eq_zero_of_alone`, `TP_along_eq_zero`, `TP_along_X_eq`, `spin_one_start`, `spin_start` | `StartOfTheLinesOfALinkAtASpinOfSU2InASeaOfSumsOfSpinCharacters4D` |
 | `form_le_of_eigenvalues_le`, `mulVec_sq_le_of_eigenvalues`, `dotProduct_mulVec_self_pos`, `deflate`, `deflatedSq`, `trialBound`, `sum_sq_deflate`, `deflatedSq_nonneg`, `sum_sq_sub_sq_le_deflatedSq`, `exists_unit_eigenvector`, `trialBound_of_eigenvector`, `mulVec_sq_le_gramTopEig_mul`, `trace_mul_self_eq_sum_gramEig_sq`, `normTrace_two_sub_one_le_trialBound`, `normTrace_two_le_polyPartition4D_mul_sq`, `exists_trialBound_eq_excited_trace`, `swapDefect4D_two_le_of_eventually_trialBound_le`, `eventually_exists_trialBound_le_of_swapDefect4D_two_le`, `su2_first_rung_of_trial_vectors` | `TrialVectorBoundOfTheExcitedTraceOfTheGramSliceAtTheTimeTwo4D` |
 | `dotProduct_deflate_mulVec`, `trace_deflate`, `deflate_isHermitian`, `deflate_form_nonneg`, `sum_sq_le_top_mul_trace`, `deflatedSq_le_top_mul_trace`, `topTraceBound`, `liftWave`, `dotProduct_gramSlice_mulVec`, `gramSlice_form_nonneg`, `deflate_form_eq_integral`, `trace_gramSlice_eq_polyPartition4D`, `normTrace_two_sub_one_le_topTraceBound`, `continuous_liftWave`, `integral_mul_liftWave`, `deflate_form_le_of_layer_bound`, `zeroModeVec`, `polyModeFn_default`, `avgSliceFeat_default`, `liftWave_zeroModeVec`, `gramSlice_mulVec_zeroModeVec`, `zeroModeVec_form_pos`, `normTrace_two_sub_one_le_of_layer_bound`, `swapDefect4D_two_le_of_eventually_topTraceBound_le`, `su2_first_rung_of_top_and_trace`, `su2_first_rung_of_layer_bound` | `TopLevelTimesTraceBoundOfTheDeflatedGramSliceAtTheTimeTwo4D` |
 | `truncGap`, `truncGap_nonneg`, `tendsto_truncGap`, `polyP`, `shiftedP`, `polyP_sandwich`, `shiftedP_bounds`, `continuous_shiftedP`, `shiftedP_eq_mul_wilsonP`, `Sandwich`, `sandwich_nonneg`, `sandwich_polyP_shiftedP`, `sandwich_shiftedP_self`, `halfOf`, `layerOf`, `kernelOf`, `kernelForm`, `kernelTrace`, `halfTotal`, `exactTopTraceBound`, `LayerBound`, `halfFactor`, `layerFactor`, `kernelFactor`, `formFactor`, `kernelCeil`, `carriedTop`, `tempW_sandwich`, `spatW_sandwich`, `tempW_bounds`, `spatW_bounds`, `tempW_scale`, `spatW_scale`, `halfOf_sandwich`, `halfOf_bounds`, `halfOf_scale`, `continuous_halfOf`, `continuous_layerOf`, `continuous_kernelOf`, `continuous_kernelOf_left`, `continuous_kernelOf_diag`, `continuous_kernel_integral`, `layerOf_gauge_left`, `layerOf_sandwich`, `layerOf_bounds`, `kernelOf_bounds`, `kernelOf_sandwich`, `kernelTrace_le`, `halfTotal_le`, `halfTotal_one_le`, `kernelForm_half_one_le`, `kernelForm_half_ge`, `kernelForm_le_of_nonneg`, `kernelForm_le_add`, `inner_half_sq_le`, `sum_sq_le_of_sandwich`, `exactTopTraceBound_le_of_sandwich`, `layerOf_scale`, `kernelOf_scale`, `kernelForm_scale`, `kernelForm_smul`, `kernelTrace_scale`, `halfTotal_scale`, `layerBound_scale`, `exactTopTraceBound_scale`, `sum_avgSliceFeat_mul`, `sum_sq_avgSliceFeat_eq`, `polyPartition4D_one_eq_kernelTrace`, `zeroModeVec_form_eq_halfTotal`, `zeroModeVec_image_sq_eq_kernelForm`, `layer_bound_of_exact`, `topTraceBound_le_of_exact`, `carriedTop_nonneg`, `tendsto_carried_bound`, `eventually_layer_bound_of_shifted`, `eventually_layer_bound_of_wilson`, `kernelOf_wilsonP`, `swapDefect4D_two_le_of_exact_layer_bound`, `su2_first_rung_of_exact_layer_bound` | `ExactLayerBoundOfTheWilsonSliceCarriedToEveryLargeTruncation4D` |
@@ -8316,6 +9688,37 @@ nothing else (4.5, 4.6).
 | `tiltB_nonneg`, `spinLevel_nonneg`, `cJ_nonneg`, `ballot_tabD`, `tiltZ_window_floor`, `cJ_le_of_poly`, `cJ_two_window_le`, `cJ_three_window_le`, `cJ_four_window_le`, `cJ_five_window_le`, `cJ_six_window_le`, `prod_add_telescope`, `prod_full_eq_telescope`, `leadF`, `oneF`, `pairF`, `oneJ`, `pairJ`, `oneJ_eq`, `pairJ_eq`, `oneLayer_eq_integral_leadF`, `continuous_halfOn_site`, `continuous_cutOn_site`, `continuous_halfOn_joint`, `continuous_cutOn_joint`, `continuous_leadF_joint`, `continuous_oneF_joint`, `continuous_pairF_joint`, `continuous_leadF_site`, `continuous_oneF_site`, `continuous_pairF_site`, `integral_three_sums`, `three_sums_mul`, `cutProd_sub_halfProd_eq`, `hiLayerJ_eq_leading_add_one_add_pairs`, `continuous_oneLayer_slice`, `continuous_oneJ`, `continuous_pairJ`, `integral_hiLayerJ_split` | `LayerOfSU2CutAtTheSpinThreeSplitByTheFirstTwoLinksInARank4D` |
 | `lead_family_eq`, `integral_spatW_nonneg`, `integral_hiLayerJ_le_of_parts`, `su2_first_rung_from_tenth_of_parts`, `su2_first_rung_from_tenth_of_parts_number`, `su2_first_rung_from_tenth_of_rest` | `FirstRungOfSU2FromTheLeadingTermAndTheWeightOfTheTermsAfterItInTheCutLayer4D` |
 | `seaSys_of_SeaOK`, `gSys_of_GOK`, `gSys_of_G2OK`, `relc_target`, `potsOf`, `sumAll_AD_le`, `sumErase_AD_le`, `start_two_real`, `stage_num`, `stage_num_one`, `potsW`, `cert_W`, `dens_X_W`, `dens_two_W`, `dens_stage_W`, `densities_W`, `potsH`, `cert_H`, `dens_X_H`, `dens_two_H`, `dens_stage_H`, `densities_H`, `su2_first_rung_from_tenth` | `FirstRungOfSU2FromOneTenthByTheDensitiesOfTheSpinsAtALinkOfTheTwoSeas4D` |
+| `su2_coldCoupling_of_centred`, `su2_carrierTwoLoopStep_twice_tenth_bounds`, `su2_second_rung_from_tenth_of_centred`, `su2_rungs_to_two_of_coldCoupling_and_centred` | `SecondRungOfSU2FromTheDoublyCentredLayerOnAnIntervalOfCouplings4D` |
+| `expSum`, `continuous_expSum`, `tendsto_expSum`, `abs_expSum_le`, `integral_spinChar_zero`, `integral_spinChar_of_ne`, `integral_spinChar_nonneg`, `integrable_pow_mul_spinChar`, `integral_pow_mul_spinChar_nonneg`, `continuous_char_fst`, `continuous_char_snd`, `continuous_spinChar_fst`, `continuous_spinChar_snd`, `integrable_of_continuous_two`, `wedge`, `wedge_self`, `continuous_wedge`, `add_mul_wedge_zero`, `add_mul_wedge_succ`, `kern`, `continuous_kern`, `integrable_kern`, `integral_kern_nonneg`, `integral_exp_mul_wedge_nonneg`, `tiltChar`, `integral_exp_mul_wedge`, `tiltChar_mul_le_of_le`, `spinLevel_eq_tiltChar`, `spinLevel_mul_le_of_le`, `spinLevel_ratio_le`, `spinLevel_le_ratio_mul`, `spinLevel_zero_eq_one`, `spinLevel_mono` | `RatioOfTheLevelsOfTwoSpinsOfSU2DoesNotFallWhenTheCouplingRises4D` |
+| `cenForm_rankOne_sum_le`, `cenForm_self_le_of_abs_le`, `sqrt_cenForm_add_le`, `sqrt_cenForm_le_of_abs_le`, `cenForm_le_of_approx` | `CentredFormsOfTwoExpansionsOverTheSameFunctionsWithComparedCoefficients4D` |
+| `cutCoef`, `cutCoef_zero`, `cutCoef_eq`, `cutW`, `continuous_cutW`, `cutW_eq`, `cutErr`, `cutErr_nonneg`, `abs_exp_sub_sum_tiltB_le`, `tendsto_cutErr`, `abs_cutW_sub_le`, `abs_weight_div_le`, `abs_prod_sub_prod_le`, `linkArg`, `continuous_linkArg`, `continuous_linkArg_gauge`, `layerOf_div_vacLevel`, `cutL`, `continuous_cutL`, `abs_layer_sub_cutL_le`, `tendsto_layerErr`, `eventually_cut` | `LayerOfSU2WithItsWeightCutAtASpinAndItsDistanceFromTheLayer4D` |
+| `ent`, `continuous_ent`, `continuous_gauge3D_pair`, `continuous_gauge3D_left`, `feat`, `continuous_feat`, `ofReal_prod_spinChar_eq`, `spinChar_linkArg_translate`, `ofReal_integral_prod_spinChar`, `integral_prod_spinChar_eq_sum`, `Idx`, `cf`, `ft`, `cf_mk`, `ft_mk_true`, `ft_mk_false`, `continuous_ft`, `cutL_eq_sum`, `cutL_comm` | `LayerOfSU2CutAtASpinAsASumOverTheSpinsOfTheLinksOfProductsOfFunctionsOfOneSlice4D` |
+| `integral_spinChar_of_ne_zero`, `integral_spinChar_mul_mul`, `integral_spinChar_mul_inv_mul`, `spinRep_apply_of_eq_zero`, `Pendant`, `sector`, `continuous_sector`, `linkArg_update_of_ne`, `linkArg_update_source`, `linkArg_update_target`, `integral_spinChar_linkArg_update`, `sector_update`, `integral_sector_of_pendant`, `feat_eq_zero_of_pendant`, `ft_eq_zero_of_pendant`, `ent_eq_of_spins_zero`, `feat_eq_of_spins_zero`, `ft_const_of_spins_zero` | `FunctionsOfTheSpinExpansionOfTheLayerOfSU2VanishAtASiteWithOneLinkOfASpinAboveZero4D` |
+| `cutCoef_nonneg`, `cf_nonneg`, `cf_le_of_support`, `cenForm_layer_le_of_support`, `planeCoupling`, `planeCoupling_temp`, `planeCoupling_spat`, `mixP`, `continuous_mixP`, `mixP_pos`, `layerOf_mixP`, `spatW_mixP`, `vacLevel_mixP`, `halfTotal_mixP`, `centred_mul_le_of_support`, `centred_lt_of_raised_time_coupling`, `centred_lt_of_raised_of_half` | `CentredQuantityOfTheLayerOfSU2AtATimeCouplingFromARaisedTimeCoupling4D` |
+| `one_ne_zero_zmod`, `two_ne_zero_zmod`, `zmod2_ne_add_one`, `zmod2_triangle`, `Touches`, `shiftSite3D_ne_self`, `link_eq_of_same_ends`, `shift_shift_ne`, `ends_of_touches`, `link_eq_of_touches`, `par`, `par_shift_zero`, `par_shift_one`, `par_shift_two`, `par_shift`, `par_ne_of_touches`, `exists_other_link`, `four_le_card_of_not_pendant`, `su2_second_rung_from_tenth_of_raised` | `SecondRungOfSU2FromTheCentredQuantityAtARaisedTimeCouplingOnTheSliceOfSideFour4D` |
+| `level_one_second_window_le`, `level_one_three_quarters_ge`, `level_one_ratio_le`, `su2_second_rung_from_tenth_of_three_quarters` | `SecondRungOfSU2FromTheCentredQuantityAtTheTimeCouplingThreeQuarters4D` |
+| `level_le_at`, `ballot_tab_high`, `level_second_le`, `shiftPoly_upper_second`, `shiftPoly_lower_second`, `square_core_second`, `su2_square_mean_bounds_second`, `su2_integral_square_sub_le_second`, `su2_integral_square_moments_le_second` | `MeanOfTheCharacterOfASquareOfSU2OnTheSliceAtTheWindowOfTheSecondRung4D` |
+| `level_four_second_le`, `su2_abs_integral_walk_le_second`, `su2_abs_cov_walk_le_second`, `su2_integral_walk_sq_le_second`, `su2_integral_walk_sq_ge_second`, `su2_abs_cov_square_le_second`, `su2_square_variance_le_second` | `SliceRulesOfTheWalksAndOfTheSquaresOfSU2OnTheWindowOfTheSecondRung4D` |
+| `FarLink`, `FarLink.ne_link`, `listInt_update_of_free`, `sqE_update_of_far`, `condList_sq_update_of_far`, `abs_wint_le`, `wint_sub_const`, `wint_sub_mul_sub`, `cov_alg`, `abs_cov_far_squares`, `su2_abs_cov_far_squares_second` | `CovarianceOfTwoFarSquaresOfTheSliceFromTheRangesOfTheirConditionalMeans4D` |
+| `three_core_second`, `su2_three_links_mean_bounds_second`, `su2_integral_three_links_sub_le_second`, `su2_integral_three_links_moments_le_second`, `su2_integral_square_sub_le_of_free_off_one_second`, `su2_abs_cov_square_one_link_le_second`, `wint_pos`, `wint_abs_centred_le`, `su2_abs_cov_squares_sharing_a_link_second` | `CovarianceOfTwoSquaresOfSU2ThatShareALinkOnTheWindowOfTheSecondRung4D` |
+| `FarFromSome`, `farFromSome_of_farLink`, `someE_update_of_far`, `condList_some_update_of_far`, `abs_cov_le_of_ranges`, `abs_cov_two_squares_of_some`, `someLinks_all`, `su2_four_links_range_second`, `su2_three_links_range_second`, `su2_abs_cov_far_squares_sharp_second`, `su2_abs_cov_squares_sharing_a_link_apart_second`, `su2_abs_cov_squares_one_bridge_second` | `SharpCovarianceOfTwoSquaresFromTheRangesOfTheirMeansOverSomeOfTheirLinks4D` |
+| `div_le_affine`, `square_var_core_second`, `su2_square_second_moment_le_second`, `su2_integral_square_sq_le_second`, `su2_square_variance_le_sharp_second`, `su2_abs_cov_squares_sharing_a_link_sharp_second`, `su2_abs_cov_squares_no_common_link_second` | `VarianceOfTheCharacterOfASquareOfSU2OnTheSliceAtTheWindowOfTheSecondRung4D` |
+| `level_ge_at`, `seg_1`, `seg_2`, `seg_3`, `seg_4`, `seg_5`, `seg_6`, `seg_7`, `seg_8`, `seg_9`, `seg_10`, `seg_11`, `tilt_variance_floor`, `su2_one_link_spin`, `su2_one_link_condList_spin`, `su2_one_link_moments`, `su2_one_link_variance_ge_second`, `su2_one_link_mean_variance_le_second`, `su2_abs_cov_squares_one_free_link_second` | `VarianceOfTheMeanOfASquareOfSU2OverOneOfItsLinksOnTheWindowOfTheSecondRung4D` |
+| `flipAt`, `continuous_flipAt`, `flipOn`, `continuous_flipOn`, `flipOn_empty`, `flipOn_insert`, `conj_of_mem_center`, `walkVal_mul_central`, `hol_mul_central`, `cutSign`, `cutSign_mem_center`, `cutSign_square`, `lineWalk`, `cutCount`, `walkVal_lineWalk_cutSign`, `walkVal_lineWalk_cutSign_of_ne`, `cutCount_side_four`, `integral_flipAt`, `integral_flipOn`, `integral_odd_mul_even_eq_zero`, `integral_line_mul_even_eq_zero`, `integral_line_eq_zero`, `integral_line_mul_square_eq_zero`, `cov_line_square_eq_zero`, `integral_line_mul_line_eq_zero` | `CentreFlipOfTheSliceAndTheCharactersOfTheWindingLinesAgainstTheSquares4D` |
+| `one_ne_zero_zmod`, `lineLinks`, `fst_mem_lineWalk`, `length_lineWalk`, `mutuallyFree_lineLinks`, `lineLinks_disjoint_of_ne`, `nodup_four`, `nodup_lineWalk_side_four`, `wint_abs_le_of_sq`, `su2_integral_line_sq_le_second`, `su2_line_variance_le_second`, `su2_abs_integral_line_mul_line_le_second`, `su2_abs_cov_parallel_lines_second`, `su2_line_variance_side_four_second`, `su2_abs_cov_parallel_lines_side_four_second` | `VarianceOfTheCharacterOfAWindingLineOfSU2AndPairsOfParallelLinesAtTheSecondWindow4D` |
+| `restKernel`, `centred_lt_of_finite_part_and_rest`, `su2_second_rung_from_tenth_of_walks_and_rest` | `SecondRungOfSU2FromTheSumOverTheFourLinkWalksAndTheRestOfTheLayer4D` |
+| `nearSet`, `mem_nearSet`, `self_mem_nearSet`, `card_nearSet_le`, `secondSet`, `mem_secondSet`, `nearSet_subset_secondSet`, `card_secondSet_le`, `farLink_of_not_mem_secondSet`, `no_common_link_of_not_mem_nearSet`, `sum_sq_le_of_classes`, `covW`, `wint_eq_integral`, `wint_cov_eq`, `covW_comm`, `covW_eq_zero_of`, `covW_self_nonneg`, `sqChar`, `continuous_sqChar`, `covW_sqChar_self_le`, `sum_covW_square_row_le`, `lineSite`, `lineSite_separate`, `lineChar`, `continuous_lineChar`, `covW_line_square`, `covW_lines_of_ne`, `abs_covW_parallel_lines`, `covW_lineChar_self_le`, `card_same_direction`, `sum_covW_line_row_le`, `level_one_le_window`, `WalkIdx`, `walkFam`, `walkCoef`, `continuous_walkFam`, `card_plaquettes_side_four`, `card_lines_side_four`, `sum_covW_walkFam_le`, `sum_pairs_four_link_walks_le`, `su2_second_rung_from_tenth_of_rest`, `sqrt_add_sqrt_sq_lt`, `su2_second_rung_from_tenth_of_rest_at` | `SumOverThePairsOfTheFourLinkWalksOfTheSliceOfSideFourAtTheSecondWindow4D` |
+| `trP`, `trL`, `shiftSite3D_add`, `backSite3D_add`, `plaqLinks3D_trP`, `candSquare_trL`, `trP_neg_trP`, `trP_trP_neg`, `trP_injective`, `cand1`, `cand2`, `mem_cand1`, `trP_mem_cand1`, `cand1_trP`, `cand2_trP`, `card_cand2_trP`, `nearSet_subset_cand1`, `secondSet_subset_cand2`, `card_cand2_base`, `card_secondSet_side_four_le`, `sum_covW_square_row_le_of_card`, `sum_covW_walkFam_le_of_rows`, `sum_pairs_le_of_sum`, `sum_pairs_four_link_walks_le_sharp`, `su2_second_rung_from_tenth_of_rest_sharp`, `sqrt_add_sqrt_sq_lt_sharp`, `su2_second_rung_from_tenth_of_rest_sharp_at` | `SquaresNotFarFromASquareOfTheSliceOfSideFourAreSixtyOneAndTheSharperPairSum4D` |
+| `trL_neg_trL`, `trL_injective`, `trL_snd`, `farC`, `farC_trP`, `noCommon`, `noCommon_trP`, `bridgeP`, `bridgeP_trP`, `farSomeC`, `farSomeC_trP`, `apartP`, `apartP_trP`, `oneFreeP`, `oneFreeP_trP`, `wgt`, `wgt_trP`, `sum_wgt_trP`, `farLink_of_farC`, `farFromSome_of_farSomeC`, `sq_le_of_abs_le`, `covW_sq_le_wgt`, `sum_wgt_base`, `sum_wgt_side_four`, `card_cand2_side_four`, `sum_covW_square_row_le_of_sums`, `sum_covW_square_row_le_classes`, `sum_pairs_four_link_walks_le_classes`, `su2_second_rung_from_tenth_of_rest_classes`, `sqrt_add_sqrt_sq_lt_classes`, `su2_second_rung_from_tenth_of_rest_classes_at` | `ClassesOfThePairsOfSquaresOfTheSliceOfSideFourAndTheSharperSumOverThePairs4D` |
+| `sum_weight_mul_sq_le`, `sum_sq_le_near_add_sqrt_mul`, `le_sq_of_le_add_sqrt_mul`, `sum_sq_le_sq_of_near_le_of_means_le`, `wcov`, `cenForm_rankOne_sum_eq_wcov`, `cenForm_rankOne_sum_le_near_add`, `cenForm_rankOne_sum_le_sq_of_near_le_of_means_le` | `CentredFormOfAnExpansionFromItsNearPairsAndTheVariancesOfTheConditionalMeans4D` |
+| `sq_le_mul_of_forall_nonneg`, `wcov_comm`, `wint_finset_sum`, `wcov_sum_right`, `wcov_sum_sum`, `wcov_self_nonneg`, `wcov_sq_le`, `sum_mul_wcov_sq_le`, `cenForm_rankOne_sum_le_near_add_of_means`, `wcov_condList_of_free`, `cenForm_slice_le_near_add_condList` | `PairsWithNoCommonLinkOfAnExpansionOverTheSliceArePaidByTheConditionalMeans4D` |
+| `integral_chi_conj`, `integral_chi_inv_pair`, `continuous_chain`, `integral_contract_site`, `integral_contract_site_pair`, `integral_close_site`, `integral_four_chain` | `MeanOverTheGaugeMembersOfAClosedChainOfCharactersOfSU2ContractedOneSiteAtATime4D` |
+| `shift_apply_self`, `shift_apply_of_ne`, `site_ne_of_apply_ne`, `zmod_add_one_ne_self`, `square_sites`, `prod_four_of_support`, `chi_linkArg_rev`, `integral_square_chain`, `sector_square`, `sector_sqChar`, `sum_feat_sqChar`, `zmod_four_steps`, `shift_four`, `line_sites`, `walkVal_lineWalk_four`, `sector_line`, `sum_feat_lineChar` | `SectorsOfTheClosedWalksOfFourLinksInTheSpinExpansionOfTheLayerOfSU24D` |
+| `sqLinks`, `lnLinks`, `walkLinks`, `walkLinks_inl`, `walkLinks_inr`, `mem_sqLinks`, `mem_lnLinks`, `snd_of_mem_lnLinks`, `fst_apply_of_mem_lnLinks`, `fin3_add_one_ne`, `fin3_add_two_ne`, `fin3_add_two_ne_add_one`, `lineSite_add_one`, `lineSite_add_two`, `sqLinks_injective`, `sq_ne_line`, `lnLinks_injective`, `walkLinks_injective`, `walkJ`, `walkJ_val_of_mem`, `walkJ_val_of_not_mem`, `mem_walkLinks_iff_of_walkJ_eq`, `walkJ_injective`, `sq_links_ne`, `ln_links_ne`, `sq_walkJ`, `ln_walkJ`, `prod_cutCoef_of_four`, `blockOf`, `blockOf_eq`, `blockOf_walk`, `restCoef`, `restCoef_of_walk`, `restCoef_of_not_walk`, `restCoef_nonneg`, `restBlockOf`, `restBlockOf_of_walk`, `restBlockOf_of_not_walk`, `cutL_eq_walks_add_rest` | `CutLayerOfSU2LessTheTermsOfTheFourLinkWalksIsASumOverTheOtherChoicesOfSpins4D` |
+| `cenForm_le_sq_of_approx`, `cenForm_le_of_rankOne_approx`, `restKernel_sub_eq`, `cenForm_restKernel_le_of_other_choices`, `su2_second_rung_from_tenth_of_other_choices` | `SecondRungOfSU2FromTheSumOverThePairsOfTheOtherChoicesOfSpinsOfTheLayer4D` |
+| `ent_update_of_spin_zero`, `gauge3D_update`, `feat_update_of_spin_zero`, `ft_update_of_spin_zero`, `farIdx`, `suppList`, `spin_ne_zero_of_mem_suppList`, `other_choices_le_near_add_means`, `scale_cond`, `scale_ceiling`, `su2_second_rung_from_tenth_of_near_and_means` | `SecondRungOfSU2FromTheNearPairsOfTheOtherChoicesAndTheirConditionalMeans4D` |
+| `stepFac`, `walkProd`, `walkProd_nil`, `walkProd_cons`, `continuous_walkProd`, `start_ne_of_chained`, `walkProd_update`, `prod_reverse_inv_eq`, `chi_linkArg_step`, `prod_spinChar_of_walk`, `integral_chain_walk`, `integral_closed_walk`, `sector_closed_walk`, `sum_feat_closed_walk` | `SectorOfAnyClosedWalkThroughDifferentSitesInTheSpinExpansionOfTheLayerOfSU24D` |
+| `integral_link_mul_eq_hconv`, `integral_hconv_eq_mul`, `integral_tempW_mul_tempW_middle`, `integral_layerOf_mul_layerOf_middle`, `vacLevel_hconv_eq_mul`, `tempW_inv_swap_of_class`, `layerOf_swap_of_class`, `layerOf_hconv_self_eq_integral`, `integral_layerOf_sq_eq_diag`, `layerOf_hconv_self_diag_nonneg`, `layerOf_hconv_self_sq_le` | `TwoLayersOverAHaarMiddleSliceAreTheLayerOfTheConvolvedWeights4D` |
 | `sq_add_le_of_le`, `continuous_diag`, `wint_div_sub_one_add_sum`, `optCoef`, `optFn`, `remK`, `continuous_walkChar`, `continuous_optFn`, `vacLevel_wilsonP_pos`, `halfTotal_wilsonP_pos`, `continuous_remK`, `remK_comm`, `remK_eq`, `remK_posForm`, `layerOf_eq_optSum`, `pairs_optSum`, `wint_remK_diag`, `centred_le_of_trace_pairs_floor`, `centred_lt_of_trace_pairs_floor`, `su2_first_rung_from_tenth_of_pieces` | `CentredConditionOfTheFirstRungFromTheTraceOfOneStepThePairsAndTheFloorOfAnIndexSet4D` |
 | `stapleAt`, `stapleAt_spec`, `stapleAt_update_of_forall_ne`, `continuous_stapleAt`, `plaqLinkSet`, `mem_plaqLinkSet`, `incid`, `mem_incid`, `self_mem_plaqLinkSet`, `starSet_eq_image`, `fst_injOn_incid`, `sum_starSet_eq`, `card_incid_le`, `nbhd`, `mem_nbhd_self`, `plaqLinkSet_subset_nbhd`, `norm_trace_le_two`, `slotRho`, `slotRho_cont`, `slotRho_shape`, `matCont_conjTranspose`, `matCont_stapleRho`, `stapleFill`, `QFill`, `qFill_stapleFill`, `stapleFill_update`, `Letter`, `letterVal`, `wordVal`, `slotLinks`, `letterVal_slot`, `letterVal_fill`, `wordVal_cons`, `slotLinks_slot`, `slotLinks_fill`, `wordVal_append`, `slotLinks_append`, `mem_slotLinks`, `GoodOff`, `letterVal_q`, `wordVal_q`, `wordVal_update`, `wordVal_update_of_not_mem`, `demoteLetter`, `demote`, `demoteLetter_slot_mem`, `demoteLetter_slot_not_mem`, `demoteLetter_fill`, `letterVal_demoteLetter`, `wordVal_demote`, `slotLinks_demote_sublist`, `mem_slotLinks_demote`, `fill_mem_demote`, `good_demote`, `goodOff_replace`, `slot_cond_replace`, `trailWord`, `slotLinks_trailWord`, `wordVal_trailWord`, `goodOff_trailWord`, `wilsonP_cont`, `wilsonP_pos`, `spatW_nonneg`, `stapleSum`, `starW_wilsonP_staples`, `su2_link_tilt_staples`, `su2_linkMean_staples`, `remMat`, `linkMean_eq_staples_add_rem`, `linkMean_conj_eq_staples_add_rem`, `remMat_shape`, `matCont_stapleSum`, `matCont_remMat`, `stapleSum_update`, `linkMean_update_of_not_mem_nbhd`, `remMat_update`, `remFill`, `qFill_remFill`, `remFill_update`, `linkMean_slotRho_eq`, `WordBound`, `norm_integral_le_of_bound`, `integral_lincomb`, `wordBound_two`, `wordBound_mono`, `wordBound_of_goodOff`, `wordBound_step`, `prod_le_prod_of_subset_of_one_le_real`, `wordBound_peel`, `wordBound_ranked`, `wordBound_chain`, `norm_integral_trail_le`, `wordBound_chain_numbers` | `FactorForEveryLinkOfAWordOfSU2OneLinkAtATimeOverAnySetOfLinks4D` |
 | `ballot_row_zero`, `ballot_row_one`, `factorial_values`, `tiltPoly_fourteen_zero`, `tiltPoly_fourteen_one`, `tangent_two`, `tangent_three`, `tangent_four`, `tangent_five`, `tangent_six`, `pow_add_le_mul`, `upFlat`, `upFlat_eq`, `upFlat_ge`, `loFlat`, `loFlat_eq`, `loFlat_ge`, `taylor_remainder_le`, `spinLevel_one_between`, `su2Level_re_eq`, `su2Level_norm_eq`, `su2Level_near_line`, `su2Level_four_norm_le`, `su2_wordBound_step`, `su2_wordBound_peel`, `su2_wordBound_ranked`, `chain_squares_of_links`, `su2_wordBound_chain`, `su2_norm_integral_trail_chain_le` | `LevelOfSU2NearALineOnTheWholeIntervalAndAFactorForEveryLinkOfAChain4D` |
@@ -8344,6 +9747,7 @@ nothing else (4.5, 4.6).
 | `OffPlane`, `TwoOddLink`, `twoOddLink_firstUnread`, `twoOddLink_secondUnread`, `hol_linkMul_of_twoOdd`, `pathBlockConf_linkMul_of_twoOdd`, `coarsePlaneSum_linkMul_of_twoOdd`, `offPlaneSet`, `offPlaneCount`, `offPlaneSum`, `plaqSum_eq_coarsePlaneSum_add_offPlaneSum`, `card_plaquette4D_eq_add_offPlaneCount`, `integral_hol_mul_of_offPlane`, `integral_hol_mul_hol_mul_of_offPlane`, `integral_offPlaneSum_mul`, `integral_offPlaneSum_mul_offPlaneSum_mul`, `tiltMean_offPlaneSum_zero`, `tiltVar_offPlaneSum_zero`, `offPlaneCount_full`, `hasDerivAt_envDefect_offPlaneSum_zero`, `two_mul_tiltVar_offPlaneSum_zero_sub`, `planeDefect`, `planeShift`, `planeCurv`, `planeDefect_eq_swapDefect4D`, `hasDerivAt_planeDefect`, `hasDerivAt_planeShift`, `hasDerivAt_swapDefect4D_convLog`, `moveShift_one`, `moveCurv_one`, `swapDefect4D_le_convLog_sub_planeShift_of_moveCurv_le`, `swapDefect4D_convLog_le_add_planeShift_of_le_moveCurv`, `convLog_bracket_of_le_moveCurv`, `convLog_bracket_of_moveCurv_le` | `OffPlaneSquaresUnderTheWeightOnTheCoarsePlanesAndTheMovedEndOfTheMove4D` |
 | `ymExpect4D_hol_mul_site_const`, `ymExpect4D_coarsePlaneSum_mul`, `ymExpect4D_coarsePlaneSum_mul_plaqSum`, `tiltVar_moveEnergy_zero`, `wilsonPlaneDefect`, `wilsonPlaneShift`, `wilsonPlaneCurv`, `hasDerivAt_wilsonPlaneDefect`, `hasDerivAt_wilsonPlaneShift`, `wilsonPlaneDefect_zero`, `wilsonPlaneShift_zero`, `moveCurv_zero` | `CurvatureOfTheMoveAtWilsonsWeightAndTheCrossMomentOfTheCoarsePlaneSquares4D` |
 | `relRate`, `relRate_pos`, `barW`, `barB`, `hasDerivAt_barW_comp`, `hasDerivAt_barB_comp`, `one_sub_exp_neg_le_rpow_of_deriv_lt_rate_mul_relRate`, `one_sub_exp_neg_le_rpow_of_deriv_le_relRate`, `le_of_one_sub_exp_neg_le_one_div_46`, `RelativeSlopeRateAtCold`, `RelativeSlopeBoundAtCold`, `relativeSlopeRateAtCold_mono`, `one_sub_exp_neg_swapDefect4D_le_rpow_of_relativeSlopeRateAtCold`, `exp_neg_mul_log_le_log_of_relativeSlopeRateAtCold`, `one_sub_exp_neg_swapDefect4D_le_rpow_of_relativeSlopeBoundAtCold`, `swapDefect4D_le_of_relativeSlopeRateAtCold`, `swapDefect4D_le_of_relativeSlopeBoundAtCold`, `deepBar_succ_rpow_le`, `simple_gap_along_lastCold_and_tendsto_of_relative_rate_where_cold_at_a_depth`, `simple_gap_along_lastCold_and_tendsto_of_relative_rate_integral_where_cold_at_a_depth`, `simple_gap_along_lastCold_and_tendsto_of_relative_slope_where_cold_at_a_depth` | `RelativeSlopeAlongTheTiltOfTheStapledStepAndRatesPaidByADepth4D` |
+| `one_sub_exp_neg_le`, `le_exp_mul_one_sub_exp_neg`, `exp_le_of_one_sub_exp_neg_le`, `le_one_seventy_ninth_of_one_sub_exp_neg_le`, `one_sub_exp_neg_double_le`, `le_eightieth_of_double`, `le_zero_of_forall_le_rpow`, `expReading`, `expReading_nonneg`, `expReading_le`, `swapDefect4D_le_of_expReading_le`, `expReading_double_le`, `expReading_step`, `coldSequence_of_summable_relative_rates_along_the_orbit`, `su2_window_entry_box`, `su2_exists_coldSchedule_of_summable_relative_rates`, `su2_complete_of_summable_relative_rates_annulus_orders_steps_and_stress_excess` | `ColdSequenceFromSummableRelativeRatesOfTheSlopeAlongTheTiltOnTheTwoLoopOrbit4D` |
 | `swapDefect4D_le_taylor_of_curvature_forward`, `swapDefect4D_double_le_bar_of_slope_and_curvature`, `lastColdOf_add_le_double_of_slope_at_bar_and_curvature`, `slope_or_curvature_large_of_failed_gain`, `lastColdOf_dyadic_ge_of_slope_at_bar_and_curvature`, `lastColdOf_test_ladders_ge_of_slope_at_bar_and_curvature`, `unboundedCold_of_log_slope_at_bar_and_logSq_curvature`, `unboundedCold_of_envelope_vorticityShift`, `hasDerivAt_scaling_comparison_at_level`, `scalingModelDefect`, `scalingModelDefect_le_bar_iff`, `hasDerivAt_scalingModelDefect`, `hasDerivAt_scalingModelDefect_at_bar`, `hasDerivAt_twoLoopSpacing`, `asympFreeModel_slope_at_bar_and_on_the_band`, `unboundedCold_asympFreeModel`, `criticalModelDefect`, `criticalModelDefect_le_bar_iff`, `criticalModel_isGreatest_cold`, `not_unboundedCold_criticalModel`, `hasDerivAt_criticalModel_at_lastCold`, `criticalModel_reciprocal_slopes_le`, `le_taylor_of_hasDerivAt_of_le`, `isGreatest_lastColdOf`, `unboundedCold_of_log_slope_and_logSq_curvature_of_doubling`, `HotFrom`, `not_unboundedCold_of_hotFrom`, `exists_hotFrom_iff_not_unboundedCold`, `exists_isGreatest_cold_of_hotFrom`, `lastColdOf_lt_of_hotFrom`, `lastColdOf_add_sum_gains_lt_of_hotFrom`, `lastColdOf_test_ladders_lt_of_hotFrom`, `frequently_slope_or_curvature_gt_of_hotFrom`, `swapDefect4D_frequently_slope_or_curvature_gt_of_hotFrom`, `lastColdOf_frequently_slope_or_curvature_gt_of_hotFrom`, `frequently_band_slope_gt_envelope_of_hotFrom`, `frequently_vorticityShift_gt_envelope_of_hotFrom`, `criticalModel_hotFrom`, `criticalModel_double_of_le_seventy_five`, `criticalModel_eventually_slope_at_lastCold_gt`, `analyticControlLastCold`, `analyticControlLastCold_pos`, `analyticControlLastCold_lt_one`, `analyticControlLastCold_pow`, `analyticControl_eq_of_nonneg`, `analyticControl_isGreatest_lastCold`, `analyticControl_hotFrom_one`, `hasDerivAt_analyticControl`, `deriv_analyticControl_at_lastCold_ge`, `analyticControl_eventually_slope_at_lastCold_gt`, `analyticControl_eventually_slope_at_lastCold_gt_envelope`, `analyticControl_counterexample`, `flatBarModelDefect`, `flatBarModelSlope`, `flatBarModelCurvature`, `hasDerivAt_flatBarModelDefect`, `hasDerivAt_flatBarModelSlope`, `flatBarModel_double_of_le_seventy_five`, `flatBarModel_hotFrom`, `flatBarModel_isGreatest_cold`, `flatBarModelSlope_at_lastCold`, `flatBarModel_frequently_curvature_gt` | `MultiscaleUVRGBlockPolymerEngine4D` |
 | `exists_first_noncold_with_zeros_at_all_large_sides`, `mem_coldSet_of_zeros_away_from_every_coupling`, `eventually_le_lastColdOf_of_mem_coldSet`, `eventually_le_lastColdScheduleOf_of_mem_coldSet`, `tendsto_lastColdOf_of_zeros_away_from_every_coupling`, `tendsto_lastColdScheduleOf_of_zeros_away_from_every_coupling`; `all_sides_on_disc`, `all_sides_at_first_failure`, `every_coupling_of_arbitrary_frequent_sides`, `tendsto_lastColdOf_of_zero_free_discs_at_frequent_sides`, `tendsto_lastColdScheduleOf_of_zero_free_discs_at_frequent_sides`; the count: `survives`, `survivorCount`, `survivorCount_eq_zero_of_no_zero`, `survivors_finite`, `strip_zeros`, `logDeriv_bound`, `regularized_ratio`, `wilson_logDeriv`, `wilson_regular`, `real_sub_zero_ge`, `weight_real_ge`, `cold_of_few_survivors`, `survivors_of_not_cold`, `survivors_at_first_failure`, `every_coupling_of_sparse_survivors`, `tendsto_lastColdOf_of_sparse_survivors`, `tendsto_lastColdScheduleOf_of_sparse_survivors`; `disc_of_diameter`, `annulus_bound`, `small_on_large_disc`, `rate_of_floor`, `split_pow`, `exists_far_interval`, `exists_far_point`, `zeros_finite`, `weight_ge_of_proj`, `ratio_along_segment`, `ratio_along_path`, `norm_ratio_real`, `path_step`, `pow_le_pow_const`, `rpow_log_div`, `cold_point_of_linearly_few_survivors`, `linearly_many_survivors_of_bounded_cold`, `unboundedCold_of_linearly_sparse_survivors`, `tendsto_lastColdOf_of_linearly_sparse_survivors`, `tendsto_lastColdScheduleOf_of_linearly_sparse_survivors`; `contourMoment`, `moment_formula`, `hankel_rank`, `contour_rank`, `ratio_poles`, `wilson_poles`, `survivor_rank`; the failed doubling: `response`, `response_eq_defectSlope`, `failed_step`, `failed_step_slope` | `ZerosAtTheFirstCouplingWithNoColdBoxAndTheLastColdCouplingsOfTheLadder4D` |
 | `slopeCoeff`, `slope_coefficients`, `slopeCoeff_eq_response`, `reading`, `direction`, `surplus`, `survives_iff`, `NearestLaw`, `nearest_law`, `transform_real`, `nearest_law_at_first_failure`, `radius_ge`, `no_survivor_of_bounded_coefficients`, `bounded_coefficients_of_no_survivor`, `every_coupling_of_bounded_coefficients`, `part_conj`, `surplus_conj`, `survives_conj`, `zero_of_survives`, `im_ne_of_survives`, `tendsto_cesaro_pow_ne`, `tendsto_cesaro_pow_one`, `tendsto_cesaro_sum_pow`, `tendsto_cesaro_correlation`, `tendsto_cesaro_correlation_real`, `hasSum_of_poles`, `tendsto_nearest_poles`, `coeff_eq_of_hasSum`, `real_coeff_of_hasSum`, `analyticOrderAt_conj`, `analyticOrderNatAt_conj` | `TheDistributionLawOfTheNearestSurvivingZerosAtAFirstFailure4D` |
@@ -9794,6 +11198,30 @@ by `H(U)` is taken off, and the stapled step of a gauge-invariant weight is gaug
 in the coarse field. For SU(2) the block centre is such a map, and the identity holds with
 no hypothesis on it. The identity is for the integrated weight and for the numerator of every
 continuous gauge-invariant insertion, since an insertion times `W` is again such a weight.
+
+**Proven** (`pushSite`, `pushSite_apply`, `pushSite_shift`, `pushSite_dbl`, `pushSite_block`,
+`actConfIso_ofPerm_push`, `condStepHol_push`, `condStepSite_push`, `fwdTransPath_push`,
+`longTwoStep_push`, `stapledPathHolonomy_push`, `stapledLinkAct_push`, `stapledLinkKer_push`,
+`stapledBlockKer_perm_covariant`, `stepStapledWeight_perm`). *The stapled block kernel under
+the permutations of the axes.* On isotropic tori, the fine one of the side `L_f` and the coarse
+one of the side `L_c` in every direction: for every permutation `τ` of the four axes, every
+reading of a square, every sharpness and all configurations, the stapled block kernel is
+unchanged when `τ` acts on the fine and on the coarse configuration
+(`stapledBlockKer_perm_covariant`). So if a fine weight is unchanged by `τ` at every fine
+configuration, its stapled step `stepStapledWeight` is unchanged by `τ` at every coarse
+configuration (`stepStapledWeight_perm`). The steps: `pushSite` is the site whose coordinate
+`μ` is the coordinate `τ μ` of a site; it commutes with the shifts, with the doubling and with
+the blocks (`pushSite_apply`, `pushSite_shift`, `pushSite_dbl`, `pushSite_block`), the action
+of the permutation on a configuration is read through it (`actConfIso_ofPerm_push`), and it
+carries the parts of the kernel: the conditional steps, the transport paths, the long steps,
+the stapled paths, the link action and the link kernel (`condStepHol_push`,
+`condStepSite_push`, `fwdTransPath_push`, `longTwoStep_push`, `stapledPathHolonomy_push`,
+`stapledLinkAct_push`, `stapledLinkKer_push`). All 24 permutations are covered, and the
+relation `L_f = 2 L_c` is not used. The reflections of the axes are not covered: the eight
+wires of a coarse link start at the base corner of its block, and a reflection carries that
+corner to another corner. No hypothesis is taken beyond the isotropic tori. The weight of every
+level of a ladder is so unchanged by the permutations of the axes when Wilson's weight is; no
+clause of the tower statement is concluded in these statements.
 
 **Proven** (`ratio_bound`, `peak`, `peak_difference`, `peak_deriv`, `radial_response`,
 `ratio_over_argument_antitone`, `log_integral_sandwich`, `chi`, `pathColumn`, `pathRadius`,
@@ -13305,6 +14733,7 @@ it presses the logarithm down.
 | `walkEnd`, `walkPos`, `walkRead`, `walkEnd_fst`, `walkPos_append`, `walkEnd_append`, `walkEnd_mul_fac`, `walkEnd_one`, `walkEnd_const`, `sum_single_mul`, `sum_walkRead_mul`, `nxt0`, `prv0`, `nxt0_prv0`, `prv0_nxt0`, `inx`, `ipv`, `inx_ipv`, `ipv_inx`, `bd`, `bd_mul_bd`, `sgnFac`, `cstFac`, `hlfFac`, `jexp_c0`, `jexp_true_c1`, `jexp_false_c1`, `jexp_c2`, `jexp_false_mul_true`, `jexp_zero`, `hlf_false_mul_true`, `hlf_true_mul_false`, `hlfFac_c0`, `sgnFac_mul_self`, `cstFac_mul`, `adjFac`, `adjFac_inv_mul`, `adjFac_one_charged`, `adjFac_one_neutral`, `adjFac_zero`, `adjFac_two`, `adjFac_three`, `outList`, `backList`, `stapledWalk`, `walkEnd_sgn_fwd`, `walkEnd_sgn_bwd`, `cond_iff`, `walkEnd_sgn_out`, `walkEnd_sgn_back`, `walkEnd_sgn_stapled`, `walkEnd_const_stapled`, `wires`, `wires_card`, `avg`, `avg_congr`, `avg_const`, `avg_add_mul`, `sum_avg_mul`, `avg_c0`, `dblPos`, `endPos`, `phE`, `conj_phE_mul`, `pathRead`, `pathEnd`, `pathHalfP`, `pathHalfM`, `planeEnd`, `pathHalfP_mul_pathHalfM`, `walkEnd_c0_one`, `halfMeanP`, `halfMeanM`, `halfMeanP_mul_recip`, `halfMeanM_mul_recip`, `walkPos_stapled`, `pathEnd_eq`, `sum_pathRead_mul`, `pathWeight`, `stapledP`, `coarseStep`, `avg_pathRead_mul`, `stapledP_mul_grad`, `walkRead_two`, `pathRead_wire0`, `pathHalfP_c0`, `pathHalfM_c0`, `halfMeanP_c0`, `halfMeanM_c0`, `pathWeight_c0`, `coarseStep_c0`, `sum_logDetJet2_vecOp_stapledBlock`, `posRe_coarse_vecOp_stapledBlock` | `StapledBlockMapOnTheOneLoopInstrumentAsAMatrixOfJets4D` |
 | `fsq`, `fsq_nonneg`, `skew_entries`, `fsq_cast`, `det_eq_half_fsq`, `mul_self_of_skew_traceless`, `centreMat`, `scale_sq`, `centreMat_conjTranspose_mul`, `centreMat_det`, `centreMat_conj`, `condStepHol_gauge`, `transEnd`, `fwdTransPath_gauge`, `condStepSite_apply`, `step_cond_iff`, `transEnd_apply`, `fineLiftGauge_cell`, `fwdTransPath_blockLift`, `mat`, `mat_mul`, `mat_conjTranspose_mul`, `mat_mul_conjTranspose`, `mat_inv`, `trace_mat_conjTranspose`, `cellMean`, `cellSkew`, `cellSkew_conjTranspose`, `trace_cellMean_conjTranspose`, `cellSkew_trace`, `blockCentre`, `mat_blockCentre`, `cellMean_blockLift`, `blockCentre_blockLift`, `continuous_fsq`, `continuous_centreMat`, `continuous_mat`, `continuous_condStepHol`, `continuous_fwdTransPath`, `continuous_cellMean`, `continuous_cellSkew`, `continuous_blockCentre` | `BlockCentreOfSU2FromTheTransportsOfACell4D` |
 | `integral_gaugeTransform4D`, `integral_centred_shift`, `integral_centred_stapledBlockKer`, `integral_centred_stapledBlockKer_su2` | `HaarIdentityOfTheCentredStapledKernel4D` |
+| `pushSite`, `pushSite_apply`, `pushSite_shift`, `pushSite_dbl`, `pushSite_block`, `actConfIso_ofPerm_push`, `condStepHol_push`, `condStepSite_push`, `fwdTransPath_push`, `longTwoStep_push`, `stapledPathHolonomy_push`, `stapledLinkAct_push`, `stapledLinkKer_push`, `stapledBlockKer_perm_covariant`, `stepStapledWeight_perm` | `CovarianceOfTheStapledBlockKernelUnderThePermutationsOfTheAxes4D` |
 | `ratio_bound`, `peak`, `peak_difference`, `peak_deriv`, `radial_response`, `ratio_over_argument_antitone`, `log_integral_sandwich`, `chi`, `pathColumn`, `pathRadius`, `align`, `normalizer_eq`, `radius_le_one`, `stapled_peak_expansion`, `log_kernel_expansion`, `dispersion`, `dispersion_eq`, `radius_nonneg`, `log_kernel_dispersion` | `SU2StapledNormalizer4D` |
 | `before`, `meet`, `pathCorner_eq_meet`, `weight`, `beforeW`, `card_before`, `etaCount`, `cellCount`, `sum_paths_eq_sum_cells`, `rowB`, `rowT`, `cellCount_univ`, `cellCount_face`, `rowR`, `sum_rowR_sq`, `cellDiff`, `sum_transportTerm_eq`, `centreTransport`, `centredTransport`, `centredReading`, `centredReading_eq`, `centredTransport_eq_rows`, `frobNormSqC_sum_smul_le`, `sum_rowR_div_sq`, `stepEquiv`, `sum_block_le`, `sum_cellDiff_le`, `sum_centredTransport_dir_le`, `sum_centredTransport_le`, `flat_centred_floor`, `siteGrad`, `cornerN`, `cornerN_zero`, `cornerN_four`, `cornerN_succ`, `blockDiff`, `transportTerm_siteGrad`, `sum_transportTerm_siteGrad`, `sum_orders_siteGrad`, `sum_corners_siteGrad`, `sum_cube_split`, `sum_block_siteGrad`, `stapledReading_siteGrad`, `centreTransport_siteGrad`, `cellMean`, `centredReading_siteGrad` | `CentredStapledReadingAtTheIdentityItsRowsAndTheFloorOfItsRung4D` |
 | `sum_rowR_corner`, `sum_rowR_mul`, `rowCoef`, `sum_rowCoef_corner`, `sum_rowCoef_mul`, `sum_sq_affine`, `cell_quadratic`, `centredAdjR`, `centredAdjR_block`, `sum_fine_links_eq`, `sum_centredAdjR_sq_le`, `centredReadR`, `sum_pair_comm`, `duality_dir`, `duality_shift`, `duality_trans`, `duality_left`, `duality_right`, `centred_duality`, `sum_centredReadR_sq_le`, `sum_comm_two_two`, `centredReading_apply`, `centredReading_re`, `centredReading_im`, `sum_centredReading_le` | `GramOfTheRowsOfACellAndTheContractionOfTheCentredReading4D` |
@@ -16250,6 +17679,10 @@ dial-tilt derivative identities and telescope through any ladder of pinned block
 
 ### 7.2 Good-event excision on the spanning cut-set and depth-free sign-pure rung-moment products
 
+*The standing hypotheses of 7.2.* Where a passage of this subsection names no group, the gauge
+group is a compact connected simple Lie group of the library, read through its carrier. Where a
+passage names no plaquette function, the plaquette function of the weight is continuous.
+
 **Proven** (`brillinger_law_of_total_cumulant2_and_cumulant4`,
 `ymExpect4D_goodEvent_excision_cov2_and_cumulant4`,
 `exp_dyadic_beats_canonicalCubeScale_pow`,
@@ -17024,6 +18457,2240 @@ backgrounds that move by τ with a second difference of the order τ², σ² is 
 the form of the second difference over the three backgrounds is of the order τ², term by
 term.
 
+**Proven** (`LipOnBox`, `LipOnBox.mono`, `lipOnBox_sum`, `one_le_shellConst`,
+`sum_shell_weights_le`, `ShellTerms`, `LocalStepData`, `localStepConst`,
+`cleanSharpExterior_mono`, `movingStep_of_localStepData`,
+`abs_meanSecondDiff3_le_of_localStepData`). *The step of a curve of chart laws of a clean ring,
+from sums of local terms.* `LipOnBox` says that a function is Lipschitz with a constant on the
+box of a radius, in the Euclidean distance (`LipOnBox.mono`, `lipOnBox_sum`). Numbers that fall
+with the shell at a rate `ϑ`, with at most a power of the shell of them at each shell, have a
+sum of at most a constant `shellConst` of the shells times their bound (`one_le_shellConst`,
+`sum_shell_weights_le`). `ShellTerms` is a family of local terms of the chart of a punctured
+ring: every term is continuous and reads a window of shells, and the number of the terms at a
+shell is at most a power of the shell. `LocalStepData` is THE LOCAL DATA OF A STEP at a base
+point `s` and a step `τ` of a curve of potentials `Q` and functions `φ`: `φ(s)` is a sum of
+local terms, each Lipschitz on the box; the potentials at `s ± τ` are the potential at `s` less
+`τ` times sums of local terms that are bounded and Lipschitz with weights that fall with the
+shell, and the sum of the two families is `τ` times a family that is Lipschitz in the same
+way; the functions at `s ± τ` are `φ(s)` plus `τ` times functions that are continuous,
+Lipschitz and bounded on the box, whose sum is `τ` times a continuous bounded function.
+`localStepConst` is the constant of a step; it holds no number of the terms, no number of the
+shells and no dimension of the chart. THE DATA OF A STEP FROM SUMS OF LOCAL TERMS: for a group
+with `SharpChartConvexity`, on a punctured ring whose exterior is clean at the base point, the
+local data of a step for the chart laws of a curve of backgrounds and coarse fields give the
+statement `MovingStep` with the constant `localStepConst` (`movingStep_of_localStepData`,
+`cleanSharpExterior_mono`). THE SECOND DIFFERENCE OF THE THREE MEANS: with the exterior clean
+at every point of the curve between `−t` and `t` and the local data at every base point and
+every small step,
+
+    | second difference of the means of φ at −t, 0, t under the laws of Q at −t, 0, t |  ≤  localStepConst · t²
+
+(`abs_meanSecondDiff3_le_of_localStepData`). The clean exterior and the local data of a step
+are hypotheses.
+
+**Proven** (`su2RayDialG`, `su2RayDialU`, `su2RayDialU2`, `su2RayDialB`, `su2RayDialD`,
+`su2RayDialM`, `su2RayLawConst`, `su2RayDial_signs`, `su2RayLawConst_nonneg`,
+`su2_stepData_in_the_dial_ray`, `su2_lawInTheDial_of_frameCurve_ray`,
+`su2_lawInTheDial_of_frameCurve_ray_rate_two`, `su2_boxStiffness_in_the_dial_ray`). *The law and
+the stiffness of SU(2) in the setting, with a constant free of the first setting.* In this
+passage and in those that follow, the parameter `κ` is the setting with the sharpness `a_ker κ`
+of the kernel, and a curve of exact frames (`FrameCurve`) is a curve of backgrounds and coarse
+fields whose members are exact frames, with moves of the first order. The ray parameter of the
+terms is a number `c > 0` with `8 ≤ c √κ₀` and `c √D₀ R ≤ 1/161280`, `D₀` the number
+`blockFibreLieDim` of SU(2). The constants at the ray parameter (`su2RayDialG`, `su2RayDialU`,
+`su2RayDialU2`, `su2RayDialB`, `su2RayDialD`, `su2RayDialM`, `su2RayLawConst`, with
+`su2RayDial_signs`, `su2RayLawConst_nonneg`) hold the sharpness, `c`, the box `R`, the gauges
+of the moves, the rate of the shells and the inner radius, and no setting, the first setting
+`κ₀` included. The conditions of the law hold at one setting `κ ≥ κ₀` and one dilation
+`1 < μ ≤ 2`, with the constant of the step law at most `(μ − 1) su2RayLawConst/√κ`
+(`su2_stepData_in_the_dial_ray`). THE LAW: the second difference in `κ` of the three families
+of potentials of the region at the frames `−t`, `0`, `t` has a limit, and it is within
+`2 su2RayLawConst/√κ` of the limit at every `κ ≥ κ₀`, with the same bound between two settings
+(`su2_lawInTheDial_of_frameCurve_ray`, `su2_lawInTheDial_of_frameCurve_ray_rate_two`). THE
+STIFFNESS: the second difference of the free energies of the three chart boxes of the radius
+`R/√κ` is `κ` times the classical stiffness, less the second difference of the peaks, plus a
+number free of `κ`, up to `2 su2RayLawConst/√κ`; and less its explicit part it moves between two
+settings `κ₀ ≤ κ ≤ κ₁` by at most `su2RayLawConst (κ₁ − κ)/(κ √κ)`
+(`su2_boxStiffness_in_the_dial_ray`). The statements hold for SU(2), every pair of lattices
+with the fine sides twice the coarse sides, every punctured ring and every curve of exact
+frames with moves of the first order; the conditions of such a curve are their hypotheses.
+
+**Proven** (`neg_log_regTreeGaugePartition_eq`, `su2FibreFreeEnergy`, `su2FibreStiffness`,
+`su2_fibreStiffness_in_the_dial`). *The stiffness in the setting of the fibre integral of the
+stapled step of SU(2).* For every compact connected simple group and every region: where the
+weight of the complement of the chart event is below one, minus the logarithm of the partition
+integral of the region is the free energy of the chart box, plus the logarithm of one minus
+that weight, minus the number of the links of the region times the logarithm of the chart
+constant (`neg_log_regTreeGaugePartition_eq`). `su2FibreFreeEnergy` is minus the logarithm of
+the partition integral at the setting `κ` with the sharpness `a_ker κ`, and `su2FibreStiffness`
+its second difference over the coarse fields at `−t`, `0`, `t` of a curve; they hold no frame
+and no chart. THE STIFFNESS OF THE FIBRE INTEGRAL OF THE LATTICE: under the conditions of the
+stiffness of the chart boxes of the passage before this one, if at every setting `κ ≥ κ₀` the
+weight of the complement of the chart event of a radius `r_b` at the three frames is at most
+`ε < 1`, there is a number `G` such that at every `κ ≥ κ₀` the stiffness of the fibre integral
+is `κ` times the classical stiffness, less the second difference of the peaks, plus `G`, up to
+`2 su2RayLawConst/√κ − 2 log(1 − δ) − 2 log(1 − ε)`, `δ` the tail number of the two boxes
+(`su2_fibreStiffness_in_the_dial`). The bound `ε` of the weight of the complement of the chart
+event is the hypothesis.
+
+**Proven** (`su2_abs_fibreStiffness_sub_boxStiffness_le`,
+`su2_fibreStiffness_slope_in_the_dial`). *The slope in the setting of the fibre integral of the
+stapled step of SU(2).* At every setting `κ ≥ κ₀`, under the conditions of the passage before
+this one, the stiffness of the fibre integral and the stiffness of the chart boxes of the
+radius `R/√κ` differ by at most `−2 log(1 − δ) − 2 log(1 − ε)`
+(`su2_abs_fibreStiffness_sub_boxStiffness_le`). THE SLOPE BETWEEN TWO SETTINGS: for
+`κ₀ ≤ κ ≤ κ₁`, the stiffness of the fibre integral, less `κ` times the classical stiffness plus
+the second difference of the peaks at `κ`, moves between the two settings by at most
+`su2RayLawConst (κ₁ − κ)/(κ √κ) − 4 log(1 − δ) − 4 log(1 − ε)`
+(`su2_fibreStiffness_slope_in_the_dial`). The bound `ε` of the weight of the complement of the
+chart event is the hypothesis.
+
+**Proven** (`stapledLinkAct_eq_mul`, `continuous_stapledLinkAct_value`,
+`hasDerivAt_stapledLinkNorm`, `hasDerivAt_log_stapledLinkNorm`, `hasDerivAt_log_stapledLinkKer`,
+`hasDerivAt_log_stapledBlockKer`). *The derivative in the sharpness of the normaliser and of the
+kernel of a coarse link.* For every continuous reading of a square, every fine field and every
+coarse link of the stapled step: the link action at a sharpness `a` is `a` times the link action
+at the sharpness one (`stapledLinkAct_eq_mul`), and it is continuous in the coarse value
+(`continuous_stapledLinkAct_value`). The normaliser of the coarse link has in the sharpness the
+derivative the Haar integral of the link action at the sharpness one times the exponential of
+the link action (`hasDerivAt_stapledLinkNorm`), and its logarithm the derivative the mean of the
+link action at the sharpness one under the link kernel (`hasDerivAt_log_stapledLinkNorm`). The
+logarithm of the link kernel at a coarse value `v` has the derivative the link action at the
+sharpness one at `v` less its mean under the link kernel (`hasDerivAt_log_stapledLinkKer`), and
+the logarithm of the block kernel the derivative the sum over the coarse links of those
+differences (`hasDerivAt_log_stapledBlockKer`). The continuity of the reading is the one
+hypothesis.
+
+**Proven** (`quotient_rule`, `abs_pos_mul_le`, `ratio_integral_linear`, `kernelDial`,
+`hasDerivAt_stapledBlockKer`, `continuous_stapledLinkAct_pair`,
+`continuous_stapledLinkKer_valuePair`, `continuous_stapledLinkKerMean`, `continuous_kernelDial`,
+`abs_kernelDial_le`, `hasDerivAt_blockKer_mul_boltzmann_line`, `abs_lineObservable_le`,
+`abs_line_integrand_le`, `continuous_regFineField`, `hasDerivAt_regNumerator_line`,
+`hasDerivAt_regTreeGaugePartition_line`, `regTreeGaugePartition_pos`,
+`hasDerivAt_regTreeGaugeCondExpect_line`, `regTreeGaugeCondExpect_add_mul`,
+`hasDerivAt_neg_log_regTreeGaugePartition_line`, `hasDerivAt_neg_log_regTreeGaugePartition_ray`,
+`hasDerivAt_neg_log_regTreeGaugePartition_sharpness`,
+`hasDerivAt_neg_log_regTreeGaugePartition_coupling`, `regFreeSecondDiff`, `regMeanSecondDiff`,
+`hasDerivAt_regFreeSecondDiff_ray`, `hasDerivAt_regFreeSecondDiff_coupling`,
+`hasDerivAt_regFreeSecondDiff_sharpness`, `ray_slope_sub_coupling_slope`,
+`ray_slope_eq_coupling_slope_add_sharpness_slope`,
+`coupling_slope_le_ray_slope_of_kernel_mean_concave`). *The derivatives in the sharpness and in
+the setting of the partition integral of a region of the stapled step are conditional means.*
+On a pair of lattices with the fine sides twice the coarse sides, take a region of coarse sites,
+a coarse field and a field outside the region. The partition integral of the region
+(`regTreeGaugePartition`) is the Haar integral over the links of the region of the block kernel
+times Wilson's weight; it is positive (`regTreeGaugePartition_pos`). `kernelDial` is, at a fine
+field and a coarse field, the sum over the coarse links of the link action at the sharpness one
+at the coarse value less its mean under the link kernel; the block kernel has in the sharpness
+the derivative the kernel times `kernelDial` (`hasDerivAt_stapledBlockKer`). For a continuous
+reading of a square bounded by `b`, `kernelDial` is continuous and at most `2 b` times the
+number of the coarse links (`continuous_kernelDial`, `abs_kernelDial_le`, with
+`continuous_stapledLinkAct_pair`, `continuous_stapledLinkKer_valuePair`,
+`continuous_stapledLinkKerMean`, `continuous_regFineField`).
+
+A LINE in the plane of the sharpness and the setting is `τ ↦ (a₀ + p τ, β₀ + q τ)`; its
+observable is `p` times `kernelDial` plus `q` times the sum of the reading over the squares
+(`plaqSum`). For a bounded measurable function `F` of the fine field, the integral of kernel
+times weight times `F` over the region has along the line the derivative the integral of kernel
+times weight times the observable of the line times `F` (`hasDerivAt_regNumerator_line`, and
+`hasDerivAt_regTreeGaugePartition_line` for `F = 1`; with
+`hasDerivAt_blockKer_mul_boltzmann_line`, `abs_lineObservable_le`, `abs_line_integrand_le`).
+THE IDENTITY OF A CONDITIONAL MEAN OF A REGION: the conditional mean of `F`
+(`regTreeGaugeCondExpect`) has along the line the derivative the conditional covariance of `F`
+with the observable of the line (`hasDerivAt_regTreeGaugeCondExpect_line`, with `quotient_rule`,
+`abs_pos_mul_le`, `ratio_integral_linear`, `regTreeGaugeCondExpect_add_mul`). Minus the
+logarithm of the partition integral has the derivative minus `p` times the conditional mean of
+`kernelDial` minus `q` times the conditional mean of `plaqSum`
+(`hasDerivAt_neg_log_regTreeGaugePartition_line`), with its three cases: along the ray
+`x ↦ (a_ker x, x)`, in the sharpness, and in the setting
+(`hasDerivAt_neg_log_regTreeGaugePartition_ray`,
+`hasDerivAt_neg_log_regTreeGaugePartition_sharpness`,
+`hasDerivAt_neg_log_regTreeGaugePartition_coupling`).
+
+`regFreeSecondDiff` is the second difference over three coarse fields, at one field outside, of
+minus the logarithm of the partition integral, and `regMeanSecondDiff` that of the conditional
+means of three functions of the fine field. The first has along the ray, in the setting and in
+the sharpness derivatives that are second differences of conditional means
+(`hasDerivAt_regFreeSecondDiff_ray`, `hasDerivAt_regFreeSecondDiff_coupling`,
+`hasDerivAt_regFreeSecondDiff_sharpness`). THE IDENTITY OF THE TWO SLOPES: the slope along the
+ray of the second difference, less its slope in the setting at a fixed sharpness, is minus
+`a_ker` times the second difference of the conditional means of `kernelDial`
+(`ray_slope_sub_coupling_slope`, `ray_slope_eq_coupling_slope_add_sharpness_slope`). So for
+`a_ker ≥ 0`: if the second difference of the conditional means of `kernelDial` is not positive,
+minus the second difference of the conditional means of `plaqSum` is at most the slope along
+the ray (`coupling_slope_le_ray_slope_of_kernel_mean_concave`). The sign of that second
+difference is the hypothesis of the last statement; the others take the continuity of the
+reading alone.
+
+**Proven** (`plaqCentred`, `plaqCentred_zero`, `plaqCentred_eq_re`,
+`plaqCentred_congr_of_slices`, `plaqCentred_moved_sub`, `plaqCentred_moved_add_sub_two`,
+`plaqTrace_ball`, `abs_re_sub_line_le`, `abs_plaqCentred_line`,
+`abs_plaqCentred_moved_sub_line`, `abs_plaqCentred_moved_add_sub_two_le`,
+`plaqCentred_embed_zero`, `continuous_plaqCentred_embed`, `readsShells_plaqCentred`,
+`lipOnBox_plaqCentred_embed`, `lipOnBox_plaqCentred_moved_sub_embed`,
+`abs_plaqCentred_moved_add_sub_two_embed_le`, `abs_plaqCentred_embed_le`, `plaq_val_move`,
+`plaqValue_step_of_frameCurve`, `ringPlaqCentred`, `continuous_ringPlaqCentred`,
+`abs_ringPlaqCentred_le`, `shellTerms_plaqCentred`, `su2_localStepData_plaqValue_of_frameCurve`,
+`su2PlaqMeanConst`, `su2_abs_meanSecondDiff3_plaqSum_le`). *The second difference over three
+frames of the box means of the sum of the squares of a ring of SU(2).* `plaqCentred` is the
+reading of a square at the chart field less its value at the centre of the chart, and
+`ringPlaqCentred` its sum over the squares of a ring. The centred reading is the real part of
+the trace of the word of the square less its value at the centre (`plaqCentred_eq_re`,
+`plaqCentred_zero`, `plaqCentred_congr_of_slices`, `plaqTrace_ball`). Its change between two
+frames and its second difference over three frames are the same functional of the first and of
+the second differences over the frames of the doubled word (`plaqCentred_moved_sub`,
+`plaqCentred_moved_add_sub_two`), with their bounds on a line (`abs_re_sub_line_le`,
+`abs_plaqCentred_line`, `abs_plaqCentred_moved_sub_line`,
+`abs_plaqCentred_moved_add_sub_two_le`) and on the chart of a region: the continuity, the
+shells that are read, two Lipschitz constants on the box and the bound of the second difference
+(`plaqCentred_embed_zero`, `continuous_plaqCentred_embed`, `readsShells_plaqCentred`,
+`lipOnBox_plaqCentred_embed`, `lipOnBox_plaqCentred_moved_sub_embed`,
+`abs_plaqCentred_moved_add_sub_two_embed_le`, `abs_plaqCentred_embed_le`). Along a curve of
+exact frames the changes of the centred readings are Lipschitz with the step times a weight
+that falls with the shell, and their second differences are at most the square of the step
+times such a weight on the box (`plaq_val_move`, `plaqValue_step_of_frameCurve`). These are the
+local data of a step for the chart potentials of SU(2) and the centred sum of the ring
+(`continuous_ringPlaqCentred`, `abs_ringPlaqCentred_le`, `shellTerms_plaqCentred`,
+`su2_localStepData_plaqValue_of_frameCurve`).
+
+THE SECOND DIFFERENCE OF THE MEANS. There is a radius `r₀ > 0`, at most `1/100` and below the
+radius of the Haar chart, with the following property. Take a pair of lattices with the fine
+sides twice the coarse sides, a punctured ring, and a curve of exact frames of SU(2) with moves
+of the first order (`FrameCurve`). Let the sharpness have `0 < a_ker ≤ 1` and `4 ≤ a_ker κ₀`,
+the ray parameter `c > 0` have `8 ≤ c √κ₀` and `c √D₀ R ≤ 1/161280` (`D₀` the number
+`blockFibreLieDim` of SU(2)), the moves be small in the four ways of the statement, and the box
+have `√D₀ R/√κ₀ ≤ r₀` with the two further bounds of the radii of the statement. Then at every
+setting `κ ≥ κ₀`, with the sharpness `a_ker κ` of the kernel, on the chart box of the radius
+`R/√κ`,
+
+    | second difference over the frames −t, 0, t of the box means of the centred sum of the ring |  ≤  su2PlaqMeanConst · t² / √κ
+
+(`su2_abs_meanSecondDiff3_plaqSum_le`): the means of the sums at the three frames have a second
+difference within that bound of the second difference of the sums of the three frames
+themselves. The constant `su2PlaqMeanConst` holds no setting and no number of shells.
+
+**Proven** (`abs_div_sub_div_add_le`, `abs_boxProbExpect_small_sub_le`, `setPlaqSum`,
+`continuous_setPlaqSum`, `regTreeGaugeCondExpect_const`, `regTreeGaugeCondExpect_sub_const`,
+`framePlaqSum`, `carrierPlaqCentred`, `continuous_carrierPlaqCentred`,
+`abs_carrierPlaqCentred_le`, `carrierPlaqCentred_carrierOnto`, `carrierPlaqCentred_chart`,
+`setPlaqCentred`, `continuous_setPlaqCentred`, `setPlaqCentred_eq_carrier`,
+`abs_setPlaqCentred_le`, `abs_regCondMean_setPlaqSum_sub_boxMean_le`, `shellTerms_subset`,
+`su2_localStepData_setPlaqValue_of_frameCurve`, `su2_abs_meanSecondDiff3_setPlaqSum_le`,
+`su2_abs_fibreMeanSecondDiff_setPlaqSum_le`). *The conditional means of sums of squares of SU(2)
+over three frames, on the fibre integral of the lattice.* A BOX MEAN ON A BOX AND ON A SMALLER
+BOX INSIDE IT. Take a continuous potential that on the box `[−r, r]^D` is strongly midpoint
+convex with a modulus `κ ≥ 0` and whose value at the centre is at most `η` above its value at
+every point of the box, a continuous `f` with `|f| ≤ B` on the box, `0 < ρ ≤ r` and
+`2^D e^{η − κρ²/4} ≤ δ`. Then the means of `f` under the law of the potential on the box of the
+radius `ρ` and on the box of the radius `r` differ by at most `2 B δ`
+(`abs_boxProbExpect_small_sub_le`, with `abs_div_sub_div_add_le`).
+
+`setPlaqSum` is the sum over a set `S` of squares of the reading of a field, `framePlaqSum` the
+same at a carrier field, and `carrierPlaqCentred`, `setPlaqCentred` the sum over `S` of the
+centred readings on the chart of a region. They are continuous, bounded by the number of the
+squares of `S` times the bound of one centred reading, and carried one to the other
+(`continuous_setPlaqSum`, `continuous_carrierPlaqCentred`, `abs_carrierPlaqCentred_le`,
+`carrierPlaqCentred_carrierOnto`, `carrierPlaqCentred_chart`, `continuous_setPlaqCentred`,
+`setPlaqCentred_eq_carrier`, `abs_setPlaqCentred_le`). The conditional mean of a region of a
+constant is the constant, and of `F − c` the mean of `F` less `c`
+(`regTreeGaugeCondExpect_const`, `regTreeGaugeCondExpect_sub_const`).
+
+THE CONDITIONAL MEAN OF A REGION AGAINST THE MEAN ON A BOX OF ITS CHART, for every compact
+connected simple Lie group of the library. At a background, let the chart potential of the
+region be continuous and, on the chart box of a radius `r` inside the Haar chart, strongly
+midpoint convex with a modulus `κ_m ≥ 0`, with its value at the centre at most `η` above its
+value at every point of the box; let `0 < ρ ≤ r` and `2^D e^{η − κ_m ρ²/4} ≤ δ`, `D` the
+dimension of the chart. Then the conditional mean of `setPlaqSum S`, less the sum at the
+background, less the mean on the box of the radius `ρ` of the centred sum, is in absolute value
+at most twice the bound of the centred sum times `δ + w`, with `w` the weight
+`regOffChartRatio` of the complement of the chart event of the radius `r`
+(`abs_regCondMean_setPlaqSum_sub_boxMean_le`).
+
+For SU(2) the bound of the passage before this one holds for the squares of any subset `S` of
+the squares of the ring, with the same constant (`shellTerms_subset`,
+`su2_localStepData_setPlaqValue_of_frameCurve`, `su2_abs_meanSecondDiff3_setPlaqSum_le`). THE
+SECOND DIFFERENCE ON THE FIBRE INTEGRAL OF THE LATTICE. Take a curve of exact frames of SU(2)
+under the conditions of that passage, a chart box of a radius `r_b`, a number `δ` that bounds
+the tail `2^D e^{η − κρ²/4}` of the two boxes, and a number `ε` that bounds, at every setting
+`κ ≥ κ₀` and at the three frames `−t`, `0`, `t`, the weight of the complement of the chart
+event of the radius `r_b`. Then for every set `S` of squares of the ring and every `κ ≥ κ₀`
+
+    | regMeanSecondDiff (setPlaqSum S) − (second difference of framePlaqSum S at the frames −t, 0, t) |
+        ≤  su2PlaqMeanConst · t² / √κ  +  16 · card S · d · (δ + ε)
+
+(`su2_abs_fibreMeanSecondDiff_setPlaqSum_le`), `d` the bound of half the range of one reading.
+The bound `ε` of the weight of the complement of the chart event is a hypothesis.
+
+**Proven** (`linkDial`, `kernelDialOn`, `kernelDial_eq_sum_linkDial`,
+`kernelDial_eq_kernelDialOn_univ`, `continuous_stapledLinkKer_value`,
+`integral_stapledBlockKer_mul_linkDial`, `integral_stapledBlockKer_mul_kernelDialOn`,
+`integral_stapledBlockKer_mul_kernelDial`, `continuous_linkDial_pair`,
+`continuous_kernelDialOn_pair`, `integral_exp_mul_stapledLinkKer`,
+`integral_stapledBlockKer_mul_exp_sum_linkAct`,
+`integral_stapledBlockKer_mul_exp_kernelDialOn`). *The observables of the coarse links have the
+mean zero under the block kernel.* `linkDial` is, at a fine field, a coarse field and a coarse
+link, the link action at the sharpness one at the coarse value less its mean under the link
+kernel of the sharpness `a`. `kernelDialOn` is the sum over a set `S` of coarse links of weights
+`c(ℓ)` times `linkDial` at `ℓ`, and `kernelDial` is the sum over all the coarse links with the
+weights one (`kernelDial_eq_sum_linkDial`, `kernelDial_eq_kernelDialOn_univ`). THE MEAN UNDER
+THE BLOCK KERNEL IS ZERO: for every continuous reading of a square, at every fine field, every
+sharpness, every set `S` and all weights, the Haar integral over the coarse fields of the block
+kernel times `kernelDialOn` is zero (`integral_stapledBlockKer_mul_linkDial`,
+`integral_stapledBlockKer_mul_kernelDialOn`, `integral_stapledBlockKer_mul_kernelDial`, with
+`continuous_stapledLinkKer_value`). Both observables are continuous in the pair of the coarse
+field and the fine field (`continuous_linkDial_pair`, `continuous_kernelDialOn_pair`).
+
+THE EXPONENTIAL MOMENT. The mean under the link kernel of the sharpness `a` of the exponential
+of `t` times the link action at the sharpness one is the ratio of the normalisers at the
+sharpnesses `a + t` and `a` (`integral_exp_mul_stapledLinkKer`). The mean under the block kernel
+of the exponential of `kernelDialOn` with the weights `t(ℓ)` is the product over the links `ℓ`
+of `S` of the ratio of the normalisers at `a + t(ℓ)` and `a`, times the exponential of minus
+`t(ℓ)` times the mean of the link action (`integral_stapledBlockKer_mul_exp_sum_linkAct`,
+`integral_stapledBlockKer_mul_exp_kernelDialOn`). The statements are identities; they hold no
+constant.
+
+**Proven** (`abs_boxFreeEnergy_add_sub_sub_le`, `abs_boxFreeEnergy_dilation_sub_le`,
+`su2OneFrameConst`, `su2_abs_boxFreeEnergy_two_dials_sub_le`,
+`su2_abs_fibreFreeEnergy_two_dials_sub_le`, `su2_abs_fibreFreeEnergy_two_dials_sub_closed_le`).
+*The free energy of the fibre integral of SU(2) between two settings, at one frame.* A tilt of
+a box potential by a function within `a` of a constant `c₀` on the box moves the free energy by
+`c₀` up to `a` (`abs_boxFreeEnergy_add_sub_sub_le`). For a family of continuous potentials in a
+parameter, `μ > 0` and `r > 0`: if the centred dilation defect `famDefect` at `κ` and `μ` is at
+most `a` on the box of the radius `r`, the free energy at the parameter `μ² κ` on that box,
+less the free energy at `κ` on the box of the radius `μ r`, is `D log μ` plus the change of the
+value of the potential at the centre, up to `a` (`abs_boxFreeEnergy_dilation_sub_le`). No
+derivative in the parameter is taken.
+
+SU(2), ONE FRAME OF A CURVE OF EXACT FRAMES. Under the conditions on the sharpness and on the
+ray parameter of the two passages before the last one (`0 < a_ker ≤ 1`, `4 ≤ a_ker κ₀`,
+`c > 0`, `8 ≤ c √κ₀`, `c √D₀ R ≤ 1/161280`), for `κ ≥ κ₀`, `1 ≤ μ ≤ 2` and a frame of the
+curve: the free energy of the chart box of the radius `R/√(μ² κ)` at the setting `μ² κ`, less
+that of the chart box of the radius `R/√κ` at the setting `κ`, is `D log μ` plus the change of
+the chart potential at the centre, up to `(μ − 1) su2OneFrameConst / √κ`
+(`su2_abs_boxFreeEnergy_two_dials_sub_le`); the constant `su2OneFrameConst` holds no setting
+and no step of a curve. THE SAME FOR THE FIBRE INTEGRAL OF THE LATTICE: if at every setting
+`κ' ≥ κ₀` the weight of the complement of the chart event of the radius `R/√κ'` is at most
+`ε < 1`, then `su2FibreFreeEnergy` at `μ² κ` less at `κ` is `D log μ` plus the change of the
+chart potential at the centre, up to `(μ − 1) su2OneFrameConst / √κ − log(1 − ε)`
+(`su2_abs_fibreFreeEnergy_two_dials_sub_le`). In closed form that change is `(μ² − 1) κ` times
+the classical level of the frame, less the change of the sum of the peaks, less the change of
+the kernels of the coarse links that are not active
+(`su2_abs_fibreFreeEnergy_two_dials_sub_closed_le`). The bound `ε` is a hypothesis; the tail
+`−log(1 − ε)` is not multiplied by `μ − 1`.
+
+**Proven** (`dialCorrection`, `continuous_dialCorrection`,
+`integral_stapledBlockKer_mul_dialCorrection`, `pyrMeanOfPair_const_add_sum`,
+`ladder_bound_of_pair_decomposition`,
+`annulusCondCentred_mgf_and_compl_of_dialCorrected_decomposition`). *The moment bound of the
+annulus mean from the terms of a decomposition of the corrected field.* On an iterated stapled
+ladder, the pyramid mean of a function of the pair that is a constant `K` plus a finite sum of
+continuous functions `Z_i` of the pair is `K` plus the sum of the pyramid means of the `Z_i`
+(`pyrMeanOfPair_const_add_sum`). THE LADDER BOUND ALONG A DECOMPOSITION: for a continuous weight
+`W ≥ 0` of the ladder, positive numbers `θ_i` of sum one, every real `a` and all reals `c_i`,
+
+    ⟨ W · exp( a (pyramid mean of Φ − (K + Σ c_i)) ) ⟩  ≤  Σ_i θ_i ⟨ W · exp( (a/θ_i)(pyramid mean of Z_i − c_i) ) ⟩
+
+with the ladder's mean on both sides (`ladder_bound_of_pair_decomposition`). `dialCorrection` is
+a number `c₀` times `kernelDialOn` of a set of coarse links with weights, as a function of the
+pair of the coarse and the fine configuration of one block step; it is continuous, and its mean
+under the kernel of the step is zero at every fine configuration (`continuous_dialCorrection`,
+`integral_stapledBlockKer_mul_dialCorrection`).
+
+THE MOMENT BOUND. Take a continuous field `ψ` on the finest lattice of a ladder of `r + 1`
+rungs, a ball of a radius `R ≥ 1` with `2^{r+1} (R' + 1) ≤ R + 1`, a number `B` that bounds the
+distance of the conditional mean of `ψ` given the outside of the ball from the mean of `ψ`, and
+a continuous cutoff `χ` with values in `[0, 1]` that reads the links outside the ball alone.
+Suppose that `ψ` at the top configuration plus the correction at the top pair is a constant `K`
+plus the sum of continuous functions `Z_0, …, Z_{N−1}` of the pair, that `K + Σ c_i` is the mean
+of `ψ`, and that for every `i` the two ladder means of the cutoff times
+`exp(±(a/θ_i)(pyramid mean of Z_i − c_i))` are at most `M_i`. Then, for `a ≥ 0`, on the soft
+event of the cutoff at the level `1/(aB + 1)`,
+
+    ⟨ 1_event · exp( a |Ā_R| ) ⟩  ≤  e (2 Σ_i θ_i M_i + 1),        weight of the complement  ≤  R (aB + 1) ⟨ 1 − χ ⟩
+
+with `Ā_R` the centred annulus mean of `ψ`
+(`annulusCondCentred_mgf_and_compl_of_dialCorrected_decomposition`). The decomposition and the
+bounds `M_i` of its terms are hypotheses; no number of the lattice and no setting enters the
+bound.
+
+**Proven** (`pairLevelMean`, `pairLevelDiff`, `coarsestMean`, `continuous_pairLevelMean`,
+`pairLevelMean_top`, `pairLevelMean_zero_congr`, `pairLevelMean_zero_eq_coarsestMean`,
+`continuous_coarsestMean`, `levelTermOfPair`, `continuous_levelTermOfPair`,
+`sum_levelTermOfPair`, `towerMeanOfPair_coarsestMean`,
+`ladder_bound_of_coarsestMean_osc_and_pair_level_differences`, `correctedCellField`,
+`continuous_correctedCellField`, `towerMeanOfPair_correctedCellField`,
+`annulusCondCentred_mgf_and_compl_of_dialCorrected_level_differences`). *The level differences
+of the corrected field and the moment bound of the annulus mean.* `pairLevelMean` is the level
+mean of a function of the pair: its conditional mean over the ladder's links of the levels
+above `j`; `pairLevelDiff` is the difference of the level means at `k + 1` and `k`, and
+`coarsestMean` the level mean at the level zero as a function of the coarsest field. They are
+continuous; at the finest level the level mean is the function itself
+(`continuous_pairLevelMean`, `pairLevelMean_top`, `pairLevelMean_zero_congr`,
+`pairLevelMean_zero_eq_coarsestMean`, `continuous_coarsestMean`). A function of the pair is its
+coarsest mean plus the sum of its level differences (`levelTermOfPair`,
+`continuous_levelTermOfPair`, `sum_levelTermOfPair`), and the ladder's mean of the coarsest mean
+is the ladder's mean of the function (`towerMeanOfPair_coarsestMean`).
+
+THE LADDER BOUND FROM THE OSCILLATION OF THE COARSEST MEAN AND THE LEVEL DIFFERENCES. Take a
+ladder of `n` rungs, a continuous function `Φ` of the pair, a continuous cutoff with values in
+`[0, 1]`, positive numbers `θ_0, …, θ_n` of sum one and a real `t`. If the coarsest mean of `Φ`
+has values at any two coarsest fields that differ by at most `K₀`, and for every `k < n` the
+ladder's mean of the cutoff times `exp((t/θ_{k+1})(pyramid mean of the level difference k))` is
+at most `M_{k+1}`, then the ladder's mean of the cutoff times
+`exp(t (pyramid mean of Φ − ladder's mean of Φ))` is at most
+
+    θ_0 exp( (|t|/θ_0) K₀ )  +  Σ_{k<n} θ_{k+1} M_{k+1}
+
+(`ladder_bound_of_coarsestMean_osc_and_pair_level_differences`). `correctedCellField` is the
+field at the top configuration plus the correction at the top pair, as a function of the pair;
+it is continuous and its ladder's mean is the mean of the field
+(`continuous_correctedCellField`, `towerMeanOfPair_correctedCellField`). THE MOMENT BOUND FROM
+THE LEVEL DIFFERENCES: under the two conditions above at `t = a` and at `t = −a` for the
+corrected field on the ladder of `r + 1` rungs, the two bounds of the passage before this one
+hold with `M₁ = θ_0 exp((a/θ_0) K₀) + Σ θ_{k+1} M_{k+1}` in the place of `Σ θ_i M_i`
+(`annulusCondCentred_mgf_and_compl_of_dialCorrected_level_differences`). The bound `K₀` of the
+oscillation of the coarsest mean and the bounds `M_{k+1}` of the level differences are
+hypotheses.
+
+**Proven** (`iterTowerExpect4D_cutoff_mul_exp_le_of_abs_le_on_support`,
+`annulusCondCentred_mgf_and_compl_of_dialCorrected_pointwise_level_bounds`). *The moment bound
+of the annulus mean from bounds of the level differences at the points of the cutoff.* For a
+continuous weight `w ≤ 1` of the ladder and a continuous `X` with `|X| ≤ ε` at every point
+where `w` is not zero, the ladder's mean of `w exp(t X)` is at most `exp(|t| ε)`, for every real
+`t` (`iterTowerExpect4D_cutoff_mul_exp_le_of_abs_le_on_support`). So for the corrected field on
+a ladder of `r + 1` rungs: if its coarsest mean has values at any two coarsest fields that
+differ by at most `K₀`, and for every `k < r + 1` the pyramid mean of its level difference `k`
+is at most `ε_{k+1}` in absolute value at every point of the ladder where the cutoff is not
+zero, then the two bounds of the moment bound hold with
+
+    M₁  =  θ_0 exp( (a/θ_0) K₀ )  +  Σ_{k<r+1} θ_{k+1} exp( (a/θ_{k+1}) ε_{k+1} )
+
+(`annulusCondCentred_mgf_and_compl_of_dialCorrected_pointwise_level_bounds`). `M₁` is at most
+`e` when `K₀ ≤ θ_0/a` and `ε_{k+1} ≤ θ_{k+1}/a` for every `k`. The bounds `K₀` and `ε_{k+1}`
+are hypotheses: the statement asks the bound of the pyramid mean of each level difference
+itself, at every point of the support of the cutoff.
+
+**Proven** (`trajLevelConfig_towerToTraj_below_top`, `topStepPairOfTower_eq_traj`,
+`correctedCellField_apply`). *The top pair of a point of the ladder in the coordinates of its
+trajectory.* For a point of a ladder of `r + 1` rungs, the configuration of the level `r` of
+its trajectory is the top configuration of the ladder point of `r` rungs below it
+(`trajLevelConfig_towerToTraj_below_top`), and the top pair of the point is the pair of the
+level `r` and the top configuration of its trajectory (`topStepPairOfTower_eq_traj`). At every
+pair of a coarsest field and a trajectory, the corrected field is the field at the top
+configuration plus the correction at the pair of the level `r` and the top configuration
+(`correctedCellField_apply`). The statements are identities.
+
+**Proven** (`trajCondExpect_congr_on_patches`,
+`trajCondExpect_finestLevel_pair_eq_stepSetCondExpect`, `correctedOneRungField`,
+`trajCondExpect_finestLevel_correctedCellField`, `pairLevelMean_top_rung_correctedCellField`).
+*The conditional means of the corrected field over the finest level are means of one rung.* Two
+functions of the trajectory with the same values at every patch of a trajectory on the links of
+a set `P` have the same conditional mean over `P` at that trajectory
+(`trajCondExpect_congr_on_patches`). THE SLICE IS ONE RUNG: for a set `P` of the ladder's links
+in the finest level and a function of the pair of the configuration of the level `r` and the
+finest configuration, the conditional mean over `P` is the mean of one rung over the fine links
+of `P`, at the coarse field of the level `r` and the finest configuration of the trajectory
+(`trajCondExpect_finestLevel_pair_eq_stepSetCondExpect`). `correctedOneRungField` is the field
+plus the correction at a fixed coarse field, as a function of the fine field. The conditional
+mean of the corrected field over links of the finest level is the mean of one rung of
+`correctedOneRungField` at the level `r` of the trajectory
+(`trajCondExpect_finestLevel_correctedCellField`), and the level mean of the corrected field at
+the level `r` is the mean of one rung over all the fine links
+(`pairLevelMean_top_rung_correctedCellField`). The statements are identities.
+
+**Proven** (`classTower_E_sub_le_contract`, `classTower_osc_iterate`). *The oscillation of a
+conditional mean falls at every clean level of a tower.* On a tower of conditional means `E_M`
+of a class of admissible functions: ONE LEVEL, NO ADDITIVE TERM. Take an admissible `g` with
+`a ≤ g ≤ b`, an admissible cutoff `χ` with values in `[0, 1]` whose complement has conditional
+weight at most `p ≤ 1` at the level `M`, and numbers `u, v ≥ 0` with the two-sided ratios
+
+    e^{−δ} u E_M[χ] ≤ E_M[(g − a) χ] ≤ e^{δ} u E_M[χ],        e^{−δ} v E_M[χ] ≤ E_M[(b − g) χ] ≤ e^{δ} v E_M[χ]
+
+at every point. Then the values of `E_M[g]` at any two points differ by at most
+`(1 − (1 − p) e^{−2δ}) (b − a)` (`classTower_E_sub_le_contract`). THE PRODUCT OVER THE LEVELS:
+for a growing row of levels, an admissible `f` with `a₀ ≤ f ≤ b₀`, and at every `k < K` the
+conditions above at the level `k + 1` of the row for the conditional mean of `f` at the level
+`k` and every pair of bounds of it, with numbers `δ_k ≥ 0` and `0 ≤ p_k ≤ 1`: the values of the
+conditional mean of `f` at the level `K` of the row at any two points differ by at most
+
+    ∏_{k<K} ( 1 − (1 − p_k) e^{−2δ_k} ) · (b₀ − a₀)        (`classTower_osc_iterate`).
+
+The two-sided ratios are hypotheses. The factor of one level is below one as soon as `p < 1`, at
+any `δ`, and the bound holds no additive term.
+
+**Proven** (`runFrom`, `wFrom`, `screenA`, `screenB`, `screenCert`, `screenQ`, `screenRate`,
+`runFrom_zero_apply`, `runFrom_succ_apply`, `screenCert_succ_apply`, `runFrom_nonneg`,
+`wFrom_nonneg`, `adm_runFrom`, `adm_screenCert`, `screenCert_nonneg`, `screenCert_congr`,
+`functional_cert_run_le`, `classTower_screened_contraction`,
+`classTower_screened_sub_globalE_le`). *The contraction of a conditional mean through screens,
+from the weights of runs of unclean screens.* For a row of screens `χ_k` with values in
+`[0, 1]`: `runFrom χ l d` is the product of `1 − χ_i` over the `d` screens from `l` on, the run
+of unclean screens, and `wFrom w l d` the product of numbers `w_i` over the same screens
+(`runFrom_zero_apply`, `runFrom_succ_apply`, `runFrom_nonneg`, `wFrom_nonneg`, `adm_runFrom`).
+`screenCert` is the certificate `Δ_0 = r₀`, `Δ_{k+1} = Δ_k (1 − χ_k) + u_k (B χ_k + A (1 − χ_k))`
+(`screenCert_succ_apply`, `adm_screenCert`, `screenCert_nonneg`, `screenCert_congr`), `screenQ`
+the numbers `Q_0 = r₀`, `Q_{k+1} = w_k Q_k + (B + A w_k) u_k`, with `screenA δ = 2 e^{2δ}` and
+`screenB δ = (e^{δ} − 1)(2 e^{2δ} + 1)`. `screenRate` is the rate of one screen:
+`w_k + 2 e^{δ} (screenB δ + screenA δ · w_k)` at an active screen, `w_k` at a skipped one. For a
+positive linear functional `Λ` on the admissible functions under which the runs that end at `m`
+weigh at most `wFrom`, the certificate times a run weighs at most `wFrom` times `Q`
+(`functional_cert_run_le`).
+
+THE CONTRACTION THROUGH THE SCREENS. Take a growing row of classes of functions, each closed
+under constants, sums and products, with the screen `χ_k` in the class `k + 1`, and a function
+`f` of the first class with `a₀ ≤ f ≤ b₀`. Suppose that at every active screen `k < K` the
+conditional mean at the level `k + 1` takes the screen out of the conditional mean at the level
+`k` of every function `Y` of the class `k`; that the two-sided ratio
+
+    e^{−δ} u E_{k+1}[χ_k]  ≤  E_{k+1}[Y χ_k]  ≤  e^{δ} u E_{k+1}[χ_k]
+
+holds at every point, with a number `u ≥ 0`, for every `Y` of the class `k` whose conditional
+mean at the level `k` is nonnegative; that the screen has global mean at least `1/2`; that
+`χ_k = 0` at every skipped screen; and that under the global mean the runs of unclean screens
+weigh at most `wFrom`. Then there is a number `c` with
+
+    | global mean of f − c |  ≤  (b₀ − a₀)/2 · ∏_{k<K} screenRate_k ,
+
+and the same bound holds for the conditional mean of `f` at the level `K` at every point at
+which the runs that end at `K` weigh at most `wFrom` under that conditional mean
+(`classTower_screened_contraction`); at such a point the conditional mean is within
+`(b₀ − a₀) ∏_{k<K} screenRate_k` of the global mean (`classTower_screened_sub_globalE_le`). The
+rule of the screens, the two-sided ratios and the weights of the runs are hypotheses. The rate
+of an active screen is `5 w` at `δ = 0` and `0.6285` at `δ = 0.05`, `w = 0.05`; the bound holds
+no additive term.
+
+**Proven** (`screenCert_mono`, `screenU`, `screenRate_nonneg`, `screenU_nonneg`,
+`screenQ_screenU_le`, `functional_abs_sub_le_of_cert`, `classTower_screened_certificate`). *The
+certificate of the contraction through screens, at every point.* The certificate grows with its
+numbers `u` (`screenCert_mono`). `screenU` are the explicit numbers: `2 e^{δ} r₀` times the
+product of the rates of the screens before `j` at an active screen `j`, zero at a skipped one
+(`screenRate_nonneg`, `screenU_nonneg`); with them `Q_j` is at most `r₀` times the product of
+the rates of the screens before `j` (`screenQ_screenU_le`). FROM A CERTIFICATE TO ANY MEAN: if
+`|E_M[f] − c|` is at most the conditional mean of the certificate at every point, then for every
+positive linear functional `Λ` on the admissible functions that fixes the constants and has
+`Λ(E_M[g]) = Λ g`, under which the runs that end at `K` weigh at most `wFrom`, the number
+`|Λ f − c|` is at most `screenQ` at `K` (`functional_abs_sub_le_of_cert`). THE CERTIFICATE AT
+EVERY POINT: under the hypotheses of `classTower_screened_contraction` there is a number `c`
+within `(b₀ − a₀)/2 · ∏_{k<K} screenRate_k` of the global mean of `f` such that, at every point,
+the conditional mean of `f` at the level `K` is within the conditional mean of the certificate
+with the explicit numbers of `c` (`classTower_screened_certificate`). The certificate is the
+conditional mean of an explicit polynomial in the screens, so it passes to every positive
+functional that is compatible with the last level; the weights that enter are those of the runs
+under that functional.
+
+**Proven** (`extendTreeOne_of_mem`, `extendTreeOne_of_notMem`,
+`readsTreeGaugeOn_stepSetCondExpect_regNonTree`, `strideAnnulusGroupCutoff4D_patchLinks_inner`,
+`stepSetCondExpect_mul_strideCutoff_of_inner`). *A mean of one rung reads the tree gauge of its
+collar, and the cutoffs of the stride groups leave inner means.* If a function `Y` of the fine
+field reads the tree-gauge values at the blocks of a set `Λ_Y`, and a set `Λ'` holds `Λ_Y` and
+the 2-collar of a region `Λ`, then the mean of one rung of `Y` over the links of `Λ` off the
+trees, as a function of the fine field outside, reads the tree-gauge values at the blocks of
+`Λ'` (`readsTreeGaugeOn_stepSetCondExpect_regNonTree`, with `extendTreeOne_of_mem`,
+`extendTreeOne_of_notMem`). If every block `z` of `Λ` is closer to the centre than the stride
+group `q` by more than two blocks, the cutoff of the stride group has the same value at a fine
+configuration and at the configuration patched on the links of `Λ` off the trees
+(`strideAnnulusGroupCutoff4D_patchLinks_inner`), and so the cutoff leaves the mean of one rung
+over those links: the mean of `Y χ` is `χ` times the mean of `Y`
+(`stepSetCondExpect_mul_strideCutoff_of_inner`).
+
+**Proven** (`strideGroups_jointRough_allOutsides_noCentre`, `runFrom_eq_roughRangeProd`,
+`wFrom_const`, `innerAt`, `oneRung_strideGroups_screened_all_outsides_noCentre`, `screenIdx`,
+`screenIdx_zero`, `screenIdx_add_two`, `screenIdx_even`, `screenIdx_odd`, `screenIdx_step`,
+`exists_screenFamily`, `oneRung_shield_of_screens_chosen_by_the_coarse_field`). *The shield of
+one rung at every outside, with the screens chosen by the coarse field.* THE JOINT WEIGHTS OF
+ROUGH STRIDE GROUPS, WITH NO CONDITION AT THE CENTRE BALL. Take stride groups whose indices are
+at least `D₀ + 2` apart, a set `S` of links that holds the `D₀`-collars of the 3-collars of the
+first `K` groups, a coarse field whose squares have deficits at most `T_c ≤ T_c_max` on the
+`(D₀ + 4)`-collars of those 3-collars, and a setting `β ≥ β_c`. Then at every fine
+configuration, for `a ≤ b ≤ K`, the mean of one rung over `S` of the product of the rough
+functions of the groups `a, …, b − 1` is at most `(g e^{−c_gain β/4})^{b−a}`
+(`strideGroups_jointRough_allOutsides_noCentre`, with `runFrom_eq_roughRangeProd`,
+`wFrom_const`, `innerAt`). Nothing is asked of the coarse field, of `S` or of `g` at the ball
+around the centre.
+
+THE SHIELD. With every second group as a screen: for a measurable `F` with `a₀ ≤ F ≤ b₀` that
+reads the tree-gauge values of the blocks within `n + 3` of the centre there is a number `c`
+with
+
+    | mean of one rung of F over S, at the coarse field and the fine field outside  −  c |  ≤  (b₀ − a₀)/2 · rate^K
+
+at every fine field, `rate = p + 2 e^{δ_max} (screenB δ_max + screenA δ_max · p)` and
+`p = g e^{−c_gain β/4}` (`oneRung_strideGroups_screened_all_outsides_noCentre`). THE COUNT FORM.
+A finite set `Q` of stride indices, each at least `3 (D₀ + 2)` and any two at least
+`2 (D₀ + 2)` apart, is the set of the even places from two on of a family of stride indices
+with the spacing `D₀ + 2` (`screenIdx`, `screenIdx_zero`, `screenIdx_add_two`,
+`screenIdx_even`, `screenIdx_odd`, `screenIdx_step`, `exists_screenFamily`). So for every such
+set `Q` at whose groups the coarse field has deficits at most `T_c`, and a set `S` that holds
+the links off the trees of the blocks within a radius of the centre that reaches beyond the
+groups of `Q`, the bound of the shield holds with `rate` to the power of the number of the
+members of `Q` (`oneRung_shield_of_screens_chosen_by_the_coarse_field`). The set `Q` may depend
+on the coarse field: at a coarse field with irregular squares the bound holds with the number
+of the screens that the field leaves smooth. The smoothness of the coarse field on the screens
+and the bound `β ≥ β_c` are the hypotheses; a ball of a radius `ρ` holds at most of the order of
+`ρ / log ρ` screens.
+
+**Proven** (`kernelMean`, `continuous_kernelMean_of_bdd`,
+`abs_kernelMean_le_of_abs_le_add_indicator`, `continuous_patch_of_set`,
+`integral_weight_mul_kernelMean_stepSetCondExpect`,
+`ballCondExpect_eq_ballCondExpect_kernelMean_stepSetCondExpect`,
+`integrable_stapledBlockKer_mul_of_bdd`, `continuous_kernelMean`,
+`continuous_kernelMean_indicator`, `continuous_kernelMean_stepSetCondExpect`,
+`abs_kernelMean_stepSetCondExpect_sub_kernelMean_le`, `abs_ballCondExpect_sub_kernelMean_le`,
+`abs_ymExpect4D_sub_kernelMean_le`, `abs_annulusCondCentred_sub_le_on_softEvent`). *The ball
+mean of a field against the kernel mean of its means of one rung.* `kernelMean` is the mean
+under the block kernel at a fine field of a function of the coarse field. The kernel mean of a
+bounded integrand that is continuous in the fine field and measurable in the coarse field is
+continuous, and a kernel mean of a function `D` of the coarse field with `|D| ≤ ε + C 1_Bad` is
+at most `ε` plus `C` times the kernel weight of `Bad` (`continuous_kernelMean_of_bdd`,
+`abs_kernelMean_le_of_abs_le_add_indicator`, with `continuous_patch_of_set`,
+`integrable_stapledBlockKer_mul_of_bdd`, `continuous_kernelMean`,
+`continuous_kernelMean_indicator`, `continuous_kernelMean_stepSetCondExpect`,
+`abs_kernelMean_stepSetCondExpect_sub_kernelMean_le`). THE FIBRE IDENTITY: for any set `S` of
+fine links and any field outside, the integral over the links of `S` of Wilson's weight times
+the kernel mean of the mean of one rung of `Φ` over `S` is the integral of Wilson's weight
+times `Φ` (`integral_weight_mul_kernelMean_stepSetCondExpect`). THE BALL MEAN THROUGH THE BLOCK
+FIELD: for a continuous `Φ`, every radius and every outside, the ball mean of `Φ` is the ball
+mean of the kernel mean of the mean of one rung of `Φ` over the links of the ball
+(`ballCondExpect_eq_ballCondExpect_kernelMean_stepSetCondExpect`).
+
+THE BALL MEAN AGAINST THE KERNEL MEAN OF A FUNCTION OF THE COARSE FIELD. If at every coarse
+field `V` and every outside the mean of one rung of `Φ` over the links of the ball is within
+`ε + C 1_Bad(V)` of a number `m(V)`, then at every outside the ball mean of `Φ` is within
+`ε + C · (ball mean of the kernel weight of Bad)` of the ball mean of the kernel mean of `m`
+(`abs_ballCondExpect_sub_kernelMean_le`), and Wilson's mean of `Φ` is within
+`ε + C · (Wilson's mean of the kernel weight of Bad)` of Wilson's mean of the kernel mean of `m`
+(`abs_ymExpect4D_sub_kernelMean_le`). THE ANNULUS MEANS: for two fields with the values `Φ` and
+the kernel mean of `m` at the origin, under the same condition at the radii `R + j`, `j < R`,
+at every configuration of the soft event of the cutoff one minus the kernel weight of `Bad` at
+the level `t`, the two annulus means differ by at most
+`2 ε + C (t + Wilson's mean of the kernel weight of Bad)`
+(`abs_annulusCondCentred_sub_le_on_softEvent`). The closeness of the means of one rung to `m`
+off the set `Bad` is the hypothesis; no constant of the lattice enters.
+
+**Proven** (`smoothScreenSet`, `measurableSet_smoothScreenSet`, `manySmoothScreens`,
+`measurableSet_manySmoothScreens`, `stepSetCondExpect_mem_Icc`,
+`abs_stepSetCondExpect_sub_le_of_subset`, `oneRung_centreField_sub_reference_le`). *The means of
+one rung of a field at the centre, at every coarse field and every outside.* `smoothScreenSet`
+is the set of the coarse fields whose squares on the collar of the screen of a stride group
+have deficits at most `T_c`, and `manySmoothScreens` the set of the coarse fields with `K₀`
+such stride indices in a finite set `Q₀`; both are measurable (`measurableSet_smoothScreenSet`,
+`measurableSet_manySmoothScreens`). A bound `|E_{S₀} f − c| ≤ η` of a mean of one rung at every
+outside passes to every set `S` of links that holds `S₀`, with the same `c` and `η`
+(`abs_stepSetCondExpect_sub_le_of_subset`), and a mean of one rung of a function with values in
+`[a₀, b₀]` has its values there (`stepSetCondExpect_mem_Icc`). So, for a finite set `Q₀` of
+stride indices, each at least `3 (D₀ + 2)` and any two at least `2 (D₀ + 2)` apart, the set
+`S₀` of the links off the trees of the blocks within a radius of the centre that reaches beyond
+the screens, a measurable `F` with `a₀ ≤ F ≤ b₀` that reads the tree-gauge values of the blocks
+within `n + 3` of the centre, and a reference fine field `U_ref`: at every coarse field `V`,
+every set `S` that holds `S₀` and every fine field `U`,
+
+    | E_S F (V, U) − E_{S₀} F (V, U_ref) |  ≤  (b₀ − a₀) rate^{K₀}  +  (b₀ − a₀) · 1[V has fewer than K₀ smooth screens]
+
+(`oneRung_centreField_sub_reference_le`), under the conditions on the setting and on the
+screens of the shield of one rung. The bound holds at every coarse field, with the function
+`V ↦ E_{S₀} F (V, U_ref)` of the coarse field in the place of an unnamed constant.
+
+**Proven** (`add_pow_le_two_pow_mul`, `kernelMean_indicator_mem_Icc`,
+`abs_annulusCondCentred_sub_le`, `ymExpect4D_abs_annulusCondCentred_sub_pow_le`). *The moments of
+the annulus mean of a field less the kernel mean of a function of the block field.* For
+nonnegative `x`, `y`, `(x + y)^k ≤ 2^k (x^k + y^k)` (`add_pow_le_two_pow_mul`), and the kernel
+weight of a measurable set of coarse fields lies in `[0, 1]` at every fine field
+(`kernelMean_indicator_mem_Icc`). AT EVERY CONFIGURATION: for two fields with the values `Φ` and
+the kernel mean of `m` at the origin, if at every coarse field `V` and every outside the mean
+of one rung of `Φ` over the links of each ball of the radii `R + j`, `j < R`, is within
+`ε + C 1_Bad(V)` of `m(V)`, then at every configuration the two centred annulus means differ by
+at most the mean over `j` of `2 ε + C (P_j + p)`, with `P_j` the ball mean at the radius
+`R + j` of the kernel weight of `Bad` and `p` Wilson's mean of that weight
+(`abs_annulusCondCentred_sub_le`). THE MOMENTS: under the same condition, for every `k ≥ 1`,
+
+    ⟨ | annulus mean of ψ − annulus mean of ψ' |^k ⟩  ≤  (4 ε)^k  +  2 (4 C)^k · p
+
+(`ymExpect4D_abs_annulusCondCentred_sub_pow_le`). The ball mean of the kernel weight lies in
+`[0, 1]`, so its powers are at most itself, and Wilson's mean of it is `p`: the moment takes no
+event and no bound of a conditional weight. The closeness of the means of one rung to `m` off
+the set `Bad` is the hypothesis.
+
+**Proven** (`oneRung_expect_eq_wilson_kernelMean_of_bdd`, `oneRung_indicator_le_sum`,
+`screenCells`, `disjoint_screenCells`, `exists_badCell_of_not_smoothScreen`,
+`exists_badCellSet_of_not_manySmoothScreens`, `oneRung_fewSmoothScreens_le`,
+`ymExpect4D_kernelMean_fewSmoothScreens_le`,
+`ymExpect4D_kernelMean_fewSmoothScreens_le_of_double`). *The weight of the coarse fields with
+few smooth screens under the law of one block step.* The ladder of one block step, on a bounded
+measurable function of the pair of the coarse field and the fine field, is Wilson's mean over
+the fine field of the mean under the kernel at that field
+(`oneRung_expect_eq_wilson_kernelMean_of_bdd`), and it obeys the union bound
+(`oneRung_indicator_le_sum`). `screenCells` is the set of the cells within one step of the
+collar of the screen of a stride group; for stride indices at least `2 (D₀ + 2)` apart these
+sets are disjoint (`disjoint_screenCells`). At a coarse field whose screen is not smooth at the
+threshold `T_c ≥ 64 δ_f + 24 δ_w`, and at every fine field, one of the cells of the screen is
+bad at `(δ_f, δ_w)` (`exists_badCell_of_not_smoothScreen`); at a coarse field with fewer than
+`K₀` smooth screens among the stride indices of `Q₀`, and at every fine field, there are
+`card Q₀ + 1 − K₀` different bad cells among the cells of the screens of `Q₀`
+(`exists_badCellSet_of_not_manySmoothScreens`).
+
+THE WEIGHT. On every coarse box with even sides, for `β ≥ 1`, a bound `g'` of the numbers of
+the cells of the screens and every `K₀`, the ladder of one block step gives the coarse fields
+with fewer than `K₀` smooth screens among `Q₀` the weight at most
+
+    ( card Q₀ · g' · C_bad e^{−c_bad β} )^{k₁},        k₁ = card Q₀ + 1 − K₀
+
+(`oneRung_fewSmoothScreens_le`), with `C_bad`, `c_bad` the constants of the joint weight of a
+set of bad cells. The same bound holds for Wilson's mean of the kernel weight of the complement
+of `manySmoothScreens` (`ymExpect4D_kernelMean_fewSmoothScreens_le`), on every fine box with the
+sides twice those of the coarse box (`ymExpect4D_kernelMean_fewSmoothScreens_le_of_double`). No
+hypothesis is taken beyond `β ≥ 1` and the spacing of the screens.
+
+**Proven** (`pow_le_factorial_div_mul_exp`, `carrier_annulus_moment`,
+`carrier_annulus_moment_below_crossover`, `simple_annulus_moment`,
+`simple_annulus_moment_below_crossover`). *The moments of the annulus mean of the cell field
+below the crossover, for every carrier.* For `a > 0` and `x ≥ 0`, `x^k ≤ k!/a^k · e^{a x}`
+(`pow_le_factorial_div_mul_exp`). For every continuous unitary representation of the dimension
+`d ≥ 1`, on every torus of an even side `M = 2 m`, `m ≥ 2`, at every setting `β > 0`, every
+radius `r ≥ 1` and every order `k`, with `Ā_r` the centred annulus mean of the cell field,
+
+    ⟨ |Ā_r|^k ⟩  ≤  k! / (d β)^k · (1 + e^{25 d²})        (`carrier_annulus_moment`),
+
+and at the radii with `r⁴ ≤ c β`
+
+    ⟨ |Ā_r|^k ⟩  ≤  k! (c/d)^k r^{−4k} (1 + e^{25 d²})        (`carrier_annulus_moment_below_crossover`).
+
+The two bounds hold for the reading of a square of every compact connected simple group of the
+library with `d` the dimension of its carrier (`simple_annulus_moment`,
+`simple_annulus_moment_below_crossover`). No hypothesis is taken. At the radii below the
+crossover these are the moment bounds that the second premise asks; above the crossover the
+bound `(d β)^{−k}` is larger than `r^{−4k}`.
+
+**Proven** (`siteInfDist_le_two_mul_fineBlock4D_add_one`, `readsTreeGaugeOn_of_gaugeInv_of_local`,
+`continuous_cellZero`, `abs_cellZero_le`, `readsTreeGaugeOn_cellZero`,
+`ballLinkPred_of_regNonTreeLinkSet`, `cellRefPickup`, `measurable_cellRefPickup`,
+`abs_cellRefPickup_le`, `pairDeficit_le_of_mem_smoothScreenSet`,
+`abs_cellMean_sub_cellRefPickup_le`, `topStep_plaqCubeCellField_annulus_moments`,
+`card_screenCells_le`, `canonScreens`, `canonRadius`, `canonCells`, `card_canonScreens`,
+`mem_canonScreens`, `canonScreens_ge`, `canonScreens_sep`, `canonScreens_le`,
+`canonScreens_radius`, `card_screenCells_canon_le`,
+`topStep_plaqCubeCellField_annulus_moments_canon`). *The top step of the cell field in the
+moments of its annulus mean, for every group.* On a fine box with doubled sides the distance of
+two sites is at most twice the distance of their blocks plus one
+(`siteInfDist_le_two_mul_fineBlock4D_add_one`). A gauge-invariant function of the fine field
+that reads a set of links whose blocks lie in a region reads the tree-gauge values of the
+region (`readsTreeGaugeOn_of_gaugeInv_of_local`); the cell field at the origin is continuous,
+bounded by one, and reads the tree-gauge values of every region that holds the blocks within
+one step of the block of the origin (`continuous_cellZero`, `abs_cellZero_le`,
+`readsTreeGaugeOn_cellZero`, `ballLinkPred_of_regNonTreeLinkSet`). `cellRefPickup` is the mean
+of one rung of the cell field at the origin over the links off the trees of the blocks within
+`ρ_c` of the block of the origin, at a coarse field and the fine field one outside; it is
+measurable with values in `[−1, 1]` (`measurable_cellRefPickup`, `abs_cellRefPickup_le`).
+
+For every compact connected simple group of the library and every sharpness
+`0 < a_ker ≤ 1/(10¹⁷ d²)`, `d` the dimension of the carrier, there are constants `D₀`, `A`,
+`r < 1`, `c_gain`, `T_c` and `β_c ≥ 1` such that for `β ≥ β_c`, a thickness `n`, a number `J`,
+a radius `ρ_c` of blocks with `(2 ρ_c + 1)⁴ e^{−c_gain β/4} ≤ 1/16` and
+`A β (2 ρ_c + 1)⁴ rⁿ ≤ 1/16`, and a finite set `Q₀` of stride indices, each at least
+`3 (D₀ + 2)`, any two at least `2 (D₀ + 2)` apart, whose screens lie within `ρ_c`: at every
+coarse field `V`, every radius `ρ ≥ 2 ρ_c + 1` and every fine field, the mean of one rung of
+the cell field over the ball of the radius `ρ` differs from `cellRefPickup` at `V` by at most
+`2 (1/2)^J` plus twice the indicator of the coarse fields with fewer than `3 J + 1` smooth
+screens among `Q₀` (`abs_cellMean_sub_cellRefPickup_le`, with
+`pairDeficit_le_of_mem_smoothScreenSet`).
+
+THE TOP STEP. Under those conditions, with `g'` a bound of the numbers of the cells of the
+screens of `Q₀`: for every radius `R ≥ 2 ρ_c + 1`, every field `ψ'` whose value at the origin
+is the kernel mean of `cellRefPickup`, and every `k ≥ 1`,
+
+    ⟨ | annulus mean of the cell field − annulus mean of ψ' |^k ⟩  ≤  (8 (1/2)^J)^k  +  2 · 8^k ( card Q₀ · g' · C_bad e^{−c_bad β} )^{k₁}
+
+with `k₁ = card Q₀ − 3 J` (`topStep_plaqCubeCellField_annulus_moments`). A screen of the stride
+index `q` and the thickness `n` has at most `(2 (q (n + 9) + n + D₀ + 9) + 1)⁴` cells
+(`card_screenCells_le`). WITH THE CANONICAL SCREENS: `canonScreens` are the `6 J + 2` stride
+indices `3 (D₀ + 2) + 2 (D₀ + 2) i`, `canonRadius` the radius
+`(D₀ + 2)(12 J + 5)(n + 9) + n + 4` and `canonCells` the bound of the cells of one of them
+(`card_canonScreens`, `mem_canonScreens`, `canonScreens_ge`, `canonScreens_sep`,
+`canonScreens_le`, `canonScreens_radius`, `card_screenCells_canon_le`). For `β ≥ β_c`, `n` and
+`J` with the two conditions at `ρ_c = canonRadius`, every `R ≥ 2 ρ_c + 1` and every `k ≥ 1`,
+the mean above is at most
+
+    (8 (1/2)^J)^k  +  2 · 8^k ( (6 J + 2) · canonCells · C_bad e^{−c_bad β} )^{3J+2}
+
+(`topStep_plaqCubeCellField_annulus_moments_canon`). The moments of the annulus mean of the
+cell field are so carried to those of the annulus mean of the kernel mean of a function of the
+block field, with no hypothesis beyond the conditions on `β`, `n` and `J`; the moments of that
+second annulus mean are not bounded in these statements.
+
+**Proven** (`abs_ymExpect4D_sub_le_of_ballCondExpect`,
+`abs_annulusCondCentred_sub_le_of_ballCondExpect`,
+`ymExpect4D_abs_annulusCondCentred_sub_pow_le_of_ballCondExpect`,
+`continuous_annulusCondCentred_zero`, `ymExpect4D_abs_annulusCondCentred_chain_pow_le`). *The
+moments of the difference of two annulus means from a comparison of their ball means.* If at
+every configuration the ball means of `Φ` and `Φ'` at one radius differ by at most `ε` plus `C`
+times the ball mean of a function `b`, then Wilson's means of `Φ` and `Φ'` differ by at most
+`ε + C ⟨b⟩` (`abs_ymExpect4D_sub_le_of_ballCondExpect`). AT EVERY CONFIGURATION: if that holds
+at the radii `R + j`, `j < R`, the annulus means of two fields with the values `Φ`, `Φ'` at the
+origin differ by at most the mean over `j` of `2 ε + C (ball mean of b at R + j, plus ⟨b⟩)`
+(`abs_annulusCondCentred_sub_le_of_ballCondExpect`). THE MOMENTS: under the same condition, for
+`b` with values in `[0, 1]`, `R ≥ 1` and every `k ≥ 1`,
+
+    ⟨ | annulus mean of ψ − annulus mean of ψ' |^k ⟩  ≤  (4 ε)^k  +  2 (4 C)^k ⟨b⟩
+
+(`ymExpect4D_abs_annulusCondCentred_sub_pow_le_of_ballCondExpect`). The annulus mean at the
+origin is continuous when the value of the field at the origin is
+(`continuous_annulusCondCentred_zero`). THE CHAIN: for fields `ψ_0, …, ψ_n` with continuous
+values at the origin, functions `b_i` with values in `[0, 1]`, constants `ε_i, C_i ≥ 0` with the
+condition above for each pair `ψ_i`, `ψ_{i+1}`, and weights `θ_i > 0` of sum one, for `R ≥ 1`
+and `k ≥ 1`,
+
+    ⟨ | annulus mean of ψ_0 − annulus mean of ψ_n |^k ⟩  ≤  Σ_{i<n} θ_i ( (4 ε_i/θ_i)^k + 2 (4 C_i/θ_i)^k ⟨b_i⟩ )
+
+(`ymExpect4D_abs_annulusCondCentred_chain_pow_le`). The comparison of the ball means is the
+hypothesis; the statements hold for any continuous functions and take no event.
+
+**Proven** (`integrable_weight_mul_prod`, `integral_weight_mul_integral_swap`,
+`integrable_mul_setIntegral`, `abs_setIntegral_kernel_sub_le`,
+`abs_ballCondExpect_kernel_sub_le`, `ballCondExpect_one`,
+`abs_ballCondExpect_kernel_sub_le_of_normalised`). *The ball means of two integrals over a block
+field, compared at every value of that field.* For a bounded measurable `g` of a variable `y`
+and a jointly continuous `H`, the integral over the links of a set `S` of Wilson's weight times
+the integral over `y` of `g(y) H(·, y)` is the integral over `y` of `g(y)` times the integral
+over the links of `S` of Wilson's weight times `H(·, y)`, and the integrands are integrable
+(`integral_weight_mul_integral_swap`, `integrable_weight_mul_prod`,
+`integrable_mul_setIntegral`). AT ONE OUTSIDE: if at every `y`
+
+    | ∫_S w N(·, y) − m'(y) ∫_S w K(·, y) |  ≤  (ε + C 1_Bad(y)) ∫_S w K(·, y),
+
+with `w` Wilson's weight, then `∫_S w ∫ N dy` is within `ε ∫_S w ∫ K dy + C ∫_S w ∫ 1_Bad K dy`
+of `∫_S w ∫ m' K dy` (`abs_setIntegral_kernel_sub_le`). THE BALL MEANS: under that condition for
+the links of a ball, the ball means of `∫ N dy` and of `∫ m' K dy` differ by at most `ε` times
+the ball mean of `∫ K dy` plus `C` times the ball mean of `∫ 1_Bad K dy`
+(`abs_ballCondExpect_kernel_sub_le`). The ball mean of the constant one is one
+(`ballCondExpect_one`), so for `K` of integral one over `y` at every fine field the bound is
+`ε` plus `C` times the ball mean of `∫ 1_Bad K dy`
+(`abs_ballCondExpect_kernel_sub_le_of_normalised`). The condition at every `y` and at the one
+outside is the hypothesis; `K` and `N` are any jointly continuous functions.
+
+**Proven** (`shiftSite4D_left_injective`, `PlaqCand`, `candSite`, `card_plaqCand`,
+`card_fibre_candSite_le`, `ymExpect4D_kernelMean_roughPlaquetteSet_le`). *The large-field bound
+for sets of squares of the first block field.* The shift of a site along a direction is
+injective (`shiftSite4D_left_injective`). `PlaqCand` and `candSite` name the three cells next
+to a coarse square: its base site and the two shifts of the base site along the directions of
+its plane (`card_plaqCand`). For a set `S` of squares with different base sites and a choice of
+one of the three cells at each square of `S`, at most 48 squares of `S` have the same chosen
+cell (`card_fibre_candSite_le`). THE BOUND: with `C_bad`, `c_bad` the constants of the joint
+weight of a set of bad cells at `(δ_f, δ_w)`, on every coarse box with even sides, for a
+setting `β₀ ≥ 1`, a threshold `δ > 64 δ_f + 24 δ_w` and every set `S` of coarse squares with
+different base sites, Wilson's mean of the kernel weight of the first block fields whose
+squares of `S` all have deficit at least `δ` is at most
+
+    ( 3 max(1, C_bad) e^{−(c_bad/48) β₀} )^{card S}        (`ymExpect4D_kernelMean_roughPlaquetteSet_le`).
+
+No hypothesis is taken beyond `β₀ ≥ 1` and the threshold. The bound is below one once
+`β₀ ≥ 48 log(3 max(1, C_bad)) / c_bad`.
+
+**Proven** (`twoStepNum`, `integral_pos_of_continuous_of_pos`, `continuous_twoStepNum`,
+`twoStepNum_one_pos`, `integral_mul_twoStepNum`, `integral_twoStepNum_eq_kernelMean`,
+`integral_twoStepNum_one`, `integral_mul_twoStepNum_one_eq`, `twoStepSetCondExpect`,
+`twoStepSetDen_pos`, `abs_sub_mul_le_of_abs_div_sub_le`,
+`abs_ballCondExpect_kernelMean_sub_twoStep_le`, `kernelMean_mem_Icc`,
+`ymExpect4D_abs_annulusCondCentred_twoStep_pow_le`). *The mean over a ball and the first block
+field, given the second block field, and the ball means at the second level.* `twoStepNum` is,
+for a function `f` of the first block field `V₁`, the integral over `V₁` of the kernel from the
+fine field to `V₁` times the kernel from `V₁` to the second block field `V₂` times `f(V₁)`. For
+a bounded measurable `f` it is jointly continuous in the fine field and `V₂`, and at `f = 1` it
+is positive (`continuous_twoStepNum`, `twoStepNum_one_pos`, with
+`integral_pos_of_continuous_of_pos`). The integral over `V₂` of a bounded measurable `g(V₂)`
+times `twoStepNum f` is the mean under the first kernel of the product of `f` with the mean of
+`g` under the second kernel (`integral_mul_twoStepNum`). So the integral over `V₂` of
+`twoStepNum f` is the kernel mean of
+`f`, of `twoStepNum 1` is one, and of `g` times `twoStepNum 1` is the kernel mean of the kernel
+mean of `g` (`integral_twoStepNum_eq_kernelMean`, `integral_twoStepNum_one`,
+`integral_mul_twoStepNum_one_eq`). `twoStepSetCondExpect` is the mean over the links of a set
+`S` and the first block field, given the second block field and the fine field outside: the
+integral over the links of `S` of Wilson's weight times `twoStepNum f`, over the same with
+`f = 1`; the denominator is positive (`twoStepSetDen_pos`, `abs_sub_mul_le_of_abs_div_sub_le`).
+
+THE BALL MEANS AT THE SECOND LEVEL. If at every second block field `V₂` and every fine field
+outside the mean of `m₁` over the links of the ball and the first block field is within
+`ε + C 1_Bad(V₂)` of `m₂(V₂)`, then at every configuration the ball means of the kernel mean of
+`m₁` and of the kernel mean of the kernel mean of `m₂` differ by at most `ε` plus `C` times the
+ball mean of the kernel mean of the kernel weight of `Bad`
+(`abs_ballCondExpect_kernelMean_sub_twoStep_le`, with `kernelMean_mem_Icc`). THE MOMENTS AT THE
+SECOND LEVEL: under that condition at the radii `R + j`, `j < R`, for `R ≥ 1` and `k ≥ 1`,
+
+    ⟨ | annulus mean of ψ − annulus mean of ψ' |^k ⟩  ≤  (4 ε)^k  +  2 (4 C)^k ⟨b⟩
+
+where the value of `ψ` at the origin is the kernel mean of `m₁`, that of `ψ'` the kernel mean
+of the kernel mean of `m₂`, and `b` the kernel mean of the kernel weight of `Bad`
+(`ymExpect4D_abs_annulusCondCentred_twoStep_pow_le`). The closeness of the mean of `m₁` to `m₂`
+at every second block field and every fine field outside is the hypothesis.
+
+**Proven** (`IsBlockKernel`, `isBlockKernel_stapledBlockKer`, `IsBlockKernel.exists_bound`,
+`kerMean`, `integrable_kernel_mul_of_bdd`, `continuous_kerMean`, `kerMean_mem_Icc`, `compNum`,
+`compKer`, `integral_pos_of_pos_continuous`, `continuous_compNum`, `compKer_pos`,
+`integral_mul_compNum`, `integral_compNum_eq_kerMean`, `isBlockKernel_compKer`,
+`kerMean_compKer`, `levelSetCondExpect`, `levelSetDen_pos`, `abs_sub_mul_le_of_div`,
+`abs_ballCondExpect_kerMean_sub_compKer_le`, `iterKer`, `isBlockKernel_iterKer`,
+`ymExpect4D_abs_annulusCondCentred_ladder_pow_le`). *The ladder of the ball means through the
+composite kernels of the block steps.* A function `K` of a fine field and a coarse field is a
+block kernel (`IsBlockKernel`) when it is jointly continuous, positive, and of integral one
+over the coarse field at every fine field; the stapled block kernel at every sharpness is one
+(`isBlockKernel_stapledBlockKer`, `IsBlockKernel.exists_bound`). `kerMean` is the mean of a
+function of the coarse field under `K`; it is continuous for a bounded measurable function and
+has its values in `[0, 1]` for a function with values in `[0, 1]`
+(`integrable_kernel_mul_of_bdd`, `continuous_kerMean`, `kerMean_mem_Icc`). `compNum` is the
+integral over the middle field `V₁` of `K₁(U, V₁) K₂(V₁, V₂) f(V₁)`, and `compKer` is `compNum`
+at `f = 1`: the composition of two block kernels is a block kernel, and the mean under the
+composition is the mean under `K₁` of the mean under `K₂` (`continuous_compNum`, `compKer_pos`,
+`integral_pos_of_pos_continuous`, `integral_mul_compNum`, `integral_compNum_eq_kerMean`,
+`isBlockKernel_compKer`, `kerMean_compKer`). `levelSetCondExpect` is the mean of a function of
+the middle field, given the next field and the fine field outside, with the fine links of a set
+`S` and the middle field integrated; its denominator is positive (`levelSetDen_pos`,
+`abs_sub_mul_le_of_div`).
+
+THE BALL MEANS AT A LEVEL. If at every next field `V₂` and every fine field outside the mean of
+`m₁` is within `ε + C 1_Bad(V₂)` of `m₂(V₂)`, then at every configuration the ball means of
+`kerMean K₁ m₁` and of `kerMean (compKer K₁ K₂) m₂` differ by at most `ε` plus `C` times the
+ball mean of `kerMean (compKer K₁ K₂) 1_Bad` (`abs_ballCondExpect_kerMean_sub_compKer_le`).
+`iterKer` is the composite kernel from the fine lattice to the lattice of the level `j`; it is
+a block kernel at every level (`isBlockKernel_iterKer`). THE LADDER. Take `J` levels, functions
+`m_j` of the fields of the level `j`, sets `Bad_j` of fields of the level `j + 1`, numbers
+`ε_j, C_j ≥ 0` and positive weights `θ_j` of sum one. If at every level `j < J`, at the radii
+`R + i`, `i < R`, at every field `V'` of the level `j + 1` and every fine field outside the
+mean of `m_j` given `V'` is within `ε_j + C_j 1_{Bad_j}(V')` of `m_{j+1}(V')`, then for `R ≥ 1`
+and `k ≥ 1` the `k`-th moment of the difference of the centred annulus means of the kernel
+means of `m_0` and of `m_J`, each under the composite kernel of its level, is at most
+
+    Σ_{j<J} θ_j ( (4 ε_j/θ_j)^k + 2 (4 C_j/θ_j)^k ⟨ kernel weight of Bad_j under the composite kernel ⟩ )
+
+(`ymExpect4D_abs_annulusCondCentred_ladder_pow_le`). What the ladder takes at a level is one
+statement at every field of the next level and every fine field outside, and Wilson's mean of
+the kernel weight of the exceptional set of that level; both are hypotheses.
+
+**Proven** (`add_four_sq_le`, `plaqLinkAbs`, `plaqLinkAbs_nonneg`, `plaqLinkAbs_sq_le`,
+`sum_plaqLinkAbs_sq_le`, `plaquette_chart_change_first_diff_le`, `plaqBgDist_sq_le`,
+`sum_plaqBgDist_sq_le`, `abs_wilsonAction_chart_change_first_diff_le`,
+`sq_wilsonAction_chart_change_first_diff_le`). *The first difference of the change of the Wilson
+action of the chart between two backgrounds.* `plaqLinkAbs` is the sum over the four links of a
+square of the norms of the chart vectors; its square is at most four times `plaqLinkSq`, and
+the sum of the squares over the squares of the lattice at most `24 Σ_j v_j²`
+(`plaqLinkAbs_nonneg`, `plaqLinkAbs_sq_le`, `sum_plaqLinkAbs_sq_le`, `add_four_sq_le`). For two
+backgrounds `V`, `V'` and chart vectors `u`, `v` of the box (`√m r ≤ 1/16`), the change of the
+term of a square between the backgrounds has the first difference
+
+    | (Re tr U'_p − Re tr U_p)(u + v) − (Re tr U'_p − Re tr U_p)(u) |  ≤  2 · plaqBgDist p · plaqLinkAbs v p
+
+(`plaquette_chart_change_first_diff_le`). The square of the distance of the backgrounds on a
+square is at most four times the sum of the squares on its four links, and the sum over the
+squares at most `24` times the sum over the links of the squared Frobenius distances of the
+two backgrounds (`plaqBgDist_sq_le`, `sum_plaqBgDist_sq_le`). So the first difference in the
+chart coordinates of the change of the Wilson action between the two backgrounds is at most
+`|β|` times the sum over the squares of `2 · plaqBgDist p · plaqLinkAbs v p`
+(`abs_wilsonAction_chart_change_first_diff_le`), and its square at most
+
+    2304 β² ( Σ_e ‖V'_e − V_e‖² ) ( Σ_j v_j² )        (`sq_wilsonAction_chart_change_first_diff_le`).
+
+No hypothesis is taken beyond the size of the box. The bound is of the first order in the move
+of the background and of the first order in the displacement of the chart coordinates.
+
+**Proven** (`midpoint_le_of_second_deriv_ge`,
+`boxMarginalNegLog_midpoint_of_second_variation_ge`,
+`boxMarginalNegLog_midpoint_of_mean_ge_and_variance_le`,
+`boxMarginalNegLog_midpoint_of_mean_ge_and_lipschitz`,
+`boxMarginalNegLog_midpoint_of_mean_ge_and_local_slope`). *The midpoint inequality of a box
+marginal from its second variation, with the variance of the fibre.* A real function with a
+derivative at every point whose derivative has a derivative at least `m` on `[−1, 1]` has
+`g(0) + m/2 ≤ (g(−1) + g(1))/2` (`midpoint_le_of_second_deriv_ge`). THE MIDPOINT INEQUALITY FROM
+THE SECOND VARIATION. For a family `Φ_τ` of potentials on a box with two derivatives `Φ₁`, `Φ₂`
+in the parameter, jointly continuous: if at every `t` of `[−1, 1]`
+
+    m  ≤  E_t[Φ₂] − ( E_t[Φ₁²] − E_t[Φ₁]² ),
+
+`E_t` the box mean under `Φ_t`, then the marginal `G` has `G(0) + m/2 ≤ (G(−1) + G(1))/2`
+(`boxMarginalNegLog_midpoint_of_second_variation_ge`). The same holds with `m = e − v` from a
+floor `e` of the means of `Φ₂` and a ceiling `v` of the variances of `Φ₁` along the segment
+(`boxMarginalNegLog_midpoint_of_mean_ge_and_variance_le`); with `m = e − L²/κ` from a midpoint
+modulus `κ` of every `Φ_t` on the box and an `L`-Lipschitz `Φ₁`
+(`boxMarginalNegLog_midpoint_of_mean_ge_and_lipschitz`); and with `m = e − g/κ` from a midpoint
+modulus `κ` and a local slope `|Φ₁(x) − Φ₁(y)| ≤ √Γ(x) |x − y| + M |x − y|²` of `Φ₁`, with a
+ceiling `g` of the box means of `Γ` (`boxMarginalNegLog_midpoint_of_mean_ge_and_local_slope`).
+The loss on the segment is the variance of the fibre itself, with no constant in front of it;
+the floor of the means of `Φ₂` and the bounds of `Φ₁` are hypotheses.
+
+**Proven** (`re_trace_plaqWord_conjTranspose`, `abs_re_trace_plaqWord_right_sub_second_le`,
+`bgWordSecond`, `bgFirst_nonneg`, `bgSecond_nonneg`, `word_second_arith`,
+`bgWordSecond_nonneg`, `bgWordSecond_le`, `plaquette_chart_threeBg_first_diff_le`,
+`wilsonThreeBg`, `wilsonThreeBg_eq_sum`, `abs_wilsonThreeBg_first_diff_le`,
+`sq_wilsonThreeBg_first_diff_le`). *The first difference in the chart of the Wilson action over
+three backgrounds.* The real trace of the word of a square of four matrices is the real trace
+of the word of their conjugate transposes in the order `2, 1, 4, 3`
+(`re_trace_plaqWord_conjTranspose`). The second difference along four triples of left factors
+of the change of a word under a change of its constant right factors is at most the sum of the
+Frobenius norms of the changes of the four right factors times the second bound of the word of
+the four triples (`abs_re_trace_plaqWord_right_sub_second_le`). `bgWordSecond` is the second
+bound of the word of three backgrounds on a square: the sum of the four distances of the second
+order and twice the products of the pairs of the distances of the first order; it is at most
+`2 σ²` when the sum of the distances of the first order is at most `σ` and that of the second
+order at most `σ²` (`bgFirst_nonneg`, `bgSecond_nonneg`, `word_second_arith`,
+`bgWordSecond_nonneg`, `bgWordSecond_le`). For chart vectors `u`, `v` of the box the second
+difference `plaqThreeBg` of the term of a square over three backgrounds has
+
+    | plaqThreeBg V p (u + v) − plaqThreeBg V p u |  ≤  2 · plaqLinkAbs v p · bgWordSecond V p
+
+(`plaquette_chart_threeBg_first_diff_le`). `wilsonThreeBg`, the second difference of the Wilson
+action over three backgrounds, is `β` times the sum of `plaqThreeBg` (`wilsonThreeBg_eq_sum`);
+its first difference in the chart coordinates is at most
+`|β| Σ_p 2 · plaqLinkAbs v p · bgWordSecond V p` (`abs_wilsonThreeBg_first_diff_le`), and the
+square of that first difference at most
+
+    96 β² ( Σ_p (bgWordSecond V p)² ) ( Σ_j v_j² )        (`sq_wilsonThreeBg_first_diff_le`).
+
+No hypothesis is taken beyond the size of the box. The bound is of the first order in the
+displacement of the chart coordinates and of the second order in the move of the backgrounds.
+
+**Proven** (`embedRegChartVec_abs_le`, `half_sub_half_sq_le`, `abs_sub_apply_le_two_mul`,
+`sq_wilsonAction_regChart_change_first_diff_le`, `sq_half_wilsonAction_regChart_change_sub_le`,
+`sq_wilsonThreeBg_regChart_first_diff_le`, `sq_half_wilsonThreeBg_regChart_sub_le`). *The first
+differences on the chart of a region of the Wilson action at two and at three backgrounds.* The
+chart vector of a region of a vector with coordinates of size at most `r` has coordinates of
+size at most `r` (`embedRegChartVec_abs_le`). THE CHANGE BETWEEN TWO BACKGROUNDS: for `u`, `v`
+with coordinates of size at most `r`, `√m r ≤ 1/16`, the square of the first difference between
+`u + v` and `u` of the change of the Wilson action between the two backgrounds is at most
+`2304 β² (Σ_e ‖V'_e − V_e‖²)(Σ_i v_i²)` (`sq_wilsonAction_regChart_change_first_diff_le`). THE
+ODD DIFFERENCE: for two points `x`, `x'` of the box of the radius `r`, `√m · 2r ≤ 1/16`, and `s`
+half the change of the Wilson action between the two backgrounds,
+
+    ( s(x) − s(x') )²  ≤  576 β² ( Σ_e ‖V'_e − V_e‖² ) ( Σ_i (x_i − x'_i)² )
+
+(`sq_half_wilsonAction_regChart_change_sub_le`, with `half_sub_half_sq_le`,
+`abs_sub_apply_le_two_mul`). THE SECOND DIFFERENCE OVER THREE BACKGROUNDS: the square of its
+first difference between `u + v` and `u` is at most
+`96 β² (Σ_p (bgWordSecond V p)²)(Σ_i v_i²)` (`sq_wilsonThreeBg_regChart_first_diff_le`), and
+for `λ` half the second difference of the Wilson action over the three backgrounds
+
+    ( λ(x) − λ(x') )²  ≤  24 β² ( Σ_p (bgWordSecond V p)² ) ( Σ_i (x_i − x'_i)² )
+
+(`sq_half_wilsonThreeBg_regChart_sub_le`). No hypothesis is taken beyond the size of the box.
+These are the two bounds in the form in which a marginal step takes them: the square of the
+difference of the odd difference, and of the envelope, at two points of the box against the sum
+of the squares of the differences of their coordinates.
+
+**Proven** (`peak_mean_le_of_slope`, `kernel_scalar_midpoint_sharp`,
+`kernel_matrix_midpoint_sharp`, `kernel_joint_link_midpoint_sharp`). *The midpoint of the kernel
+term of a coarse link, with the constant of the kernel.* For a sharpness `a ≥ 4` and radii at
+least `9/10`: if the mean of two radii exceeds a third by at most `g/2 + E`, with `g, E ≥ 0`,
+the mean of `peak` at the two radii exceeds `peak` at the third by at most `(5/2) g + 5 E`
+(`peak_mean_le_of_slope`). THE MIDPOINT IN NUMBERS: under the hypotheses of
+`kernel_scalar_midpoint`, the term `a (2ρ − t) − peak(aρ)` at the third point is at most the
+mean of the terms at the two, less `(a − 5/2)/8 · (1 − 4ε²)` times the square of the distance
+of the two, plus `2 a ε² b² + 3 a ε δ + 5 (e₃ + ε δ + δ²)` (`kernel_scalar_midpoint_sharp`); the
+same holds for matrices of the dimension two with the Frobenius distance
+(`kernel_matrix_midpoint_sharp`). THE KERNEL TERM OF A COARSE LINK AT THREE PAIRS: under the
+hypotheses of `kernel_joint_link_midpoint` (a group of the dimension two whose normalisers obey
+the law of the peak among them), without its hypothesis on the tree links of the first field
+outside, minus the link action plus the logarithm of the normaliser at the middle
+pair is at most the mean of the same at the two outer pairs, less
+
+    (a − 5/2)/8 · (1 − 4ε²) · ‖A − B‖² ,
+
+plus `2 a ε² (B₁ + w₁)² + 3 a ε δ + 10 ε δ + (15/2) δ²`, with `A`, `B` the means of the 192
+path matrices at the two outer pairs (`kernel_joint_link_midpoint_sharp`). At a sharpness of
+the order of a setting `β` the constant is `(β/8)(1 − 5/(2β))(1 − 4ε²)`, four times the
+constant `β/32` of the two statements it sharpens, up to `5/(2β) + 4ε²`.
+
+**Proven** (`pow_tangent_nonneg`, `abs_pow_tangent`,
+`ymExpect4D_abs_pow_exteriorMean_le_iterTowerExpect4D_pyrCondExpect`,
+`ymExpect4D_abs_pow_ballCondExpect_le_iterTowerExpect4D_pyrCondExpect`,
+`ymExpect4D_abs_pow_annulusCondCentred_le_iterTowerExpect4D_pyrCondExpect`,
+`ladder_moment_of_decomposition`, `ladder_moment_of_decomposition_cast`,
+`ladder_moment_of_level_functions`, `iterTowerExpect4D_abs_div_pow_coarsest_le`,
+`ladder_moment_of_pinnedBlock_osc_and_level_differences`,
+`ladder_moment_of_rung_contractions_and_level_differences`,
+`annulus_moment_of_rung_contractions_and_level_differences`). *The moments of the annulus mean
+in fixed orders, from the pinned block and the level differences of a ladder.* The tangent line
+of a power: `|x|^{n+2} + (n + 2) x |x|^n (y − x) ≤ |y|^{n+2}` for all real `x`, `y`
+(`pow_tangent_nonneg`, `abs_pow_tangent`). THE MOMENTS OF A MEAN GIVEN THE OUTSIDE ARE AT MOST
+THOSE OF THE PYRAMID'S MEAN UNDER THE LADDER: for a function `b` of the finest configuration
+that reads only the links outside a set that holds the top of the pyramid and has the law of
+the conditional mean of `ψ` against every such function, `⟨|b − c|^{n+2}⟩` is at most the
+ladder's mean of `|pyramid mean of ψ − c|^{n+2}`, for every real `c` and every `n`
+(`ymExpect4D_abs_pow_exteriorMean_le_iterTowerExpect4D_pyrCondExpect`). The same holds for the
+conditional mean over a ball of the cube
+(`ymExpect4D_abs_pow_ballCondExpect_le_iterTowerExpect4D_pyrCondExpect`), and for the annulus
+mean: with `2^{r+1} (R' + 1) ≤ R + 1`, the moment `⟨|Ā_R|^{n+2}⟩` of the centred annulus mean
+of `ψ` is at most the ladder's mean of `|pyramid mean of ψ − Wilson's mean of ψ|^{n+2}`
+(`ymExpect4D_abs_pow_annulusCondCentred_le_iterTowerExpect4D_pyrCondExpect`).
+
+THE SPLIT IN A FIXED ORDER. If a continuous function `F` of the finest configuration is a
+constant plus the sum of continuous functions `Z_0, …, Z_{N−1}` of the coarsest field and the
+trajectory, then for positive `θ_i` of sum one and every `q` the ladder's mean of
+`|pyramid mean of F − Wilson's mean of F|^q` is at most the sum over `i` of `θ_i` times the
+ladder's mean of `(|pyramid mean of Z_i − ladder's mean of Z_i| / θ_i)^q`
+(`ladder_moment_of_decomposition`, `ladder_moment_of_decomposition_cast`,
+`ladder_moment_of_level_functions`). The term of a function of the coarsest field whose values
+at any two fields differ by at most `K₀` is at most `(K₀/θ_0)^q`
+(`iterTowerExpect4D_abs_div_pow_coarsest_le`). THE LADDER BOUND IN A FIXED ORDER: from a bound
+`K₀` of the oscillation of the pinned block (from contractions `Θ_j` at the rungs,
+`K₀ = (M − m) ∏ Θ_j`) and, for `k < r`, bounds `M_{k+1}` of the ladder's means of
+`(|pyramid mean of the level difference k − its ladder's mean| / θ_{k+1})^q`, the ladder's mean
+of `|pyramid mean of ψ − Wilson's mean of ψ|^q` is at most
+
+    θ_0 (K₀/θ_0)^q  +  Σ_{k<r} θ_{k+1} M_{k+1}
+
+(`ladder_moment_of_pinnedBlock_osc_and_level_differences`,
+`ladder_moment_of_rung_contractions_and_level_differences`). So for a ladder of `r + 1` rungs
+with `2^{r+1} (R' + 1) ≤ R + 1` the moment `⟨|Ā_R|^{n+2}⟩` is at most that bound at `q = n + 2`
+(`annulus_moment_of_rung_contractions_and_level_differences`). The contractions at the rungs
+and the bounds of the level differences are hypotheses; no cutoff and no event enters.
+
+**Proven** (`abs_pow_trajCondExpect_le`, `abs_pow_pyrMeanOfPair_le`,
+`iterTowerExpect4D_abs_pow_pyrMeanOfPair_le_slice`, `trajCondExpect_sub_of_patch_invariant`,
+`levelBlock_patchTraj_of_level`, `levelDiffOfPair_top_apply`,
+`trajCondExpect_ladderFinestSet_levelDiff_eq`, `topStepDiff`, `continuous_topStepDiff`,
+`trajCondExpect_ladderFinestSet_levelDiff_eq_topStepDiff`,
+`towerMeanOfPair_levelDiffOfPair_top`,
+`abs_stepSetCondExpect_sub_stepSetCondExpect_le_of_screens`, `div_le_const_add_mul_div`,
+`oneRung_le_const_add_mul_indicator`, `oneRung_le_const_add_mul_indicator_fst`,
+`topLevelDiff_moment_of_screens`). *The top level difference of a ladder, in fixed orders, from
+the smooth screens of the level below the finest.* For a ladder of `r + 1` block steps and a
+continuous function `F` of the finest configuration, the level difference at the top is `F`
+less its conditional mean over all links of the finest level. Jensen's inequality of the power
+`|x|^{n+2}` holds for a conditional mean over a set of the ladder's links and for the pyramid's
+mean (`abs_pow_trajCondExpect_le`, `abs_pow_pyrMeanOfPair_le`), and for a set `S` of links
+inside the pyramid the ladder's mean of `|pyramid mean of Φ|^{n+2}` is at most the ladder's mean
+of `|conditional mean of Φ over S|^{n+2}` (`iterTowerExpect4D_abs_pow_pyrMeanOfPair_le_slice`).
+The conditional mean of the top level difference over a set `S` of links of the finest level is
+the mean of one rung of `F` over `S` less the mean of one rung of `F` over all links of the
+finest level (`trajCondExpect_sub_of_patch_invariant`, `levelBlock_patchTraj_of_level`,
+`levelDiffOfPair_top_apply`, `trajCondExpect_ladderFinestSet_levelDiff_eq`); for `S` the links
+of the finest level in the pyramid it is the function `topStepDiff` of the pair of the top step
+(`continuous_topStepDiff`, `trajCondExpect_ladderFinestSet_levelDiff_eq_topStepDiff`). The
+ladder's mean of the top level difference is zero (`towerMeanOfPair_levelDiffOfPair_top`).
+
+With the constants of the decay by selected screens: for two sets of fine links that both hold
+the links off the tree of the blocks within `ρ_c` of a block `z₀`, and a measurable `F` with
+`|F| ≤ B` that reads the tree gauge of the blocks within three steps of `z₀`, at every coarse
+field and every fine field the two means of one rung of `F` differ by at most `4 B (1/2)^J`
+plus `4 B` times the indicator of the coarse fields with fewer than `3 J + 1` smooth screens
+(`abs_stepSetCondExpect_sub_stepSetCondExpect_le_of_screens`). Under the ladder of one block
+step, a continuous function below a constant plus a multiple of the indicator of a measurable
+set has its mean below the constant plus the multiple of the weight of the set
+(`div_le_const_add_mul_div`, `oneRung_le_const_add_mul_indicator`,
+`oneRung_le_const_add_mul_indicator_fst`). THE TOP RUNG IN FIXED ORDERS: for a ladder whose top
+step has the sharpness `a_ker β₀` of the screens, a pyramid whose links of the finest level
+hold the links off the tree of the blocks within `ρ_c` of `z₀`, and `F` continuous with
+`|F| ≤ B` that reads the tree gauge of the blocks within three steps of `z₀`,
+
+    ⟨ | pyramid mean of the top level difference − its ladder mean |^{m+2} ⟩  ≤  (4 B (1/2)^J)^{m+2}  +  (8 B)^{m+2} · W
+
+with `W` the bound of the weight of the coarse fields with fewer than `3 J + 1` smooth screens
+among `Q₀` (`topLevelDiff_moment_of_screens`). No hypothesis is taken beyond the conditions on
+the setting, the thickness and the number `J` of the screens: this is the term of the top level
+among the bounds of the level differences that the ladder bound in a fixed order takes.
+
+**Proven** (`pyrAbovePred`, `iterTowerExpect4D_le_const_add_mul_indicator`,
+`iterTowerExpect4D_abs_div_pow_le`, `towerMeanOfPair_levelDiffOfPair_eq_zero`,
+`trajCondExpect_pyrAbovePred_levelDiff_eq`, `levelDiff_moment_of_screened_comparison`,
+`levelDiff_scaled_moment_of_screened_comparison`). *A level difference of a ladder, in fixed
+orders, from a comparison of conditional means.* The level difference `k` of a continuous
+function `F` of the finest configuration is its level block at `k + 1` less its level block at
+`k`. A continuous function of the ladder below `c₁ + c₂ 1_E`, `E` a measurable set of the
+ladder's points, has its ladder mean at most `c₁` plus `c₂` times the ladder's weight of `E`
+(`iterTowerExpect4D_le_const_add_mul_indicator`); a bound `T` of the ladder's mean of `|X|^q`
+gives the bound `T/θ^q` of the ladder's mean of `(|X|/θ)^q` (`iterTowerExpect4D_abs_div_pow_le`);
+and the ladder's mean of every level difference is zero
+(`towerMeanOfPair_levelDiffOfPair_eq_zero`). `pyrAbovePred` is the set of the links of the
+pyramid at the levels from `k` on: the conditional mean of the level difference `k` over those
+links is the conditional mean of the level block at `k + 1` over them less the level block at
+`k` (`trajCondExpect_pyrAbovePred_levelDiff_eq`). THE LEVEL DIFFERENCE IN FIXED ORDERS: if at
+every point of the ladder the conditional mean of the level block at `k + 1` over the links of
+the pyramid at the levels from `k` on differs from the level block at `k` by at most
+`ε + C 1_E`, then
+
+    ⟨ | pyramid mean of the level difference k − its ladder mean |^{m+2} ⟩  ≤  ε^{m+2}  +  (ε + C)^{m+2} · (weight of E)
+
+(`levelDiff_moment_of_screened_comparison`), and the ladder's mean of the same divided by `θ`
+before the power is at most `(ε^{m+2} + (ε + C)^{m+2} W)/θ^{m+2}` for every bound `W` of the
+ladder's weight of `E` (`levelDiff_scaled_moment_of_screened_comparison`). The comparison of the
+two conditional means outside the set `E` is the hypothesis.
+
+**Proven** (`two_pow_mul_siteInfDist_coarseProjSite_add_one_le`,
+`finestLinkSet_pyrLinkPred_of_regNonTreeLinkSet`, `fineBlock4D_castSite`,
+`readsTreeGaugeOn_comp_castCfg`, `fineBlock4D_cube_zero_of_cast`,
+`readsTreeGaugeOn_cellZero_castCfg`,
+`annulus_moment_of_rung_contractions_lower_level_differences_and_screens`). *The moments of the
+annulus mean of the cell field in fixed orders, with the top rung of the ladder proved.* The
+coarse projection halves the distances at every level: for two sites `x`, `y` of the lattice of
+the level `r`, `2^r dist(proj x, proj y) + 1 ≤ dist(x, y) + 2^r`
+(`two_pow_mul_siteInfDist_coarseProjSite_add_one_le`). For `ρ_c ≤ 2^r R'`, in a ladder of
+`r + 1` block steps the links off the tree of the blocks of the level `r` within `ρ_c` of the
+origin are links of the finest level of the pyramid of the radius `R'` at the origin
+(`finestLinkSet_pyrLinkPred_of_regNonTreeLinkSet`). The cell field at the origin, read on the
+finest lattice of the ladder, reads the tree gauge of the blocks within three steps of the
+origin (`fineBlock4D_castSite`, `readsTreeGaugeOn_comp_castCfg`,
+`fineBlock4D_cube_zero_of_cast`, `readsTreeGaugeOn_cellZero_castCfg`).
+
+THE MOMENTS WITH THE TOP RUNG PROVED. Take a ladder of `r + 1` block steps whose top step has
+the sharpness `a_ker β₀`, with `2^{r+1} (R' + 1) ≤ R + 1` and screens among `Q₀` inside the
+radius `ρ_c ≤ 2^r R'`. Suppose contractions `Θ_j` at the rungs `j < r`, bounds `M_{k+1}` of the
+moments of the level differences `k < r`, and
+`M_{r+1} ≥ ((4 (1/2)^J)^q + 8^q W)/θ_{r+1}^q`, `W` the bound of the weight of the coarse fields
+with fewer than `3 J + 1` smooth screens. Then, with `q = m + 2` and `Ā_R` the centred annulus
+mean of the cell field,
+
+    ⟨ |Ā_R|^q ⟩  ≤  θ_0 ( (2 ∏_{j<r} Θ_j)/θ_0 )^q  +  Σ_{k<r+1} θ_{k+1} M_{k+1}
+
+(`annulus_moment_of_rung_contractions_lower_level_differences_and_screens`). The contractions at
+the rungs below the top and the bounds of the level differences below the top are hypotheses;
+the term of the top level is proved.
+
+**Proven** (`basePatch`, `basePatch_of_pos`, `basePatch_of_neg`, `basePatch_eq_self`,
+`continuous_basePatch`, `patchTraj_eq_base_off`, `ladderSets_nested_of_succ`, `capSet`,
+`capSet_iff_of_le`, `capSet_iff_of_lt`, `capSet_mono`, `capSet_sub_top`, `ladderClassTower`,
+`ladder_pin_of_ratios_and_clean_weights`, `abs_trajCondExpect_sub_le_of_pin`,
+`abs_levelBlock_comparison_le_of_pin`, `abs_levelBlock_comparison_le_two_mul`,
+`levelDiff_moment_of_comparison_outside_an_event`). *The pin of a level of a ladder from
+two-sided ratios across clean screens.* For a ladder of block steps, a coarsest field, a set
+`L` of the ladder's links (the links that vary) and a base configuration `ω₀`: `basePatch` is
+the configuration that is `u` on `L` and `ω₀` off `L` (`basePatch_of_pos`, `basePatch_of_neg`,
+`basePatch_eq_self`, `continuous_basePatch`, `patchTraj_eq_base_off`), and `capSet` an
+increasing family of sets of links cut at an index, with a top set beyond it
+(`ladderSets_nested_of_succ`, `capSet_iff_of_le`, `capSet_iff_of_lt`, `capSet_mono`,
+`capSet_sub_top`). The conditional means over an increasing family of sets of links inside `L`,
+at the configurations that agree with `ω₀` off `L`, are a tower of conditional means on the
+continuous functions (`ladderClassTower`).
+
+THE PIN OF A LEVEL. Take an increasing family `S_m` of sets of links inside a set `S_top`
+inside `L`, a growing row of levels, a continuous `Φ` with `|Φ| ≤ B` and continuous cutoffs
+`χ_i` with values in `[0, 1]`. Suppose that for `i < J`, at every configuration that agrees
+with `ω₀` off `L`: (a) the mean over the set of the level `i + 1` of the product of `χ_i` with
+the mean of `Φ` over the set of the level `i` less a lower bound lies between `e^{−δ} μ` and
+`e^{δ} μ` times the mean of `χ_i` over the set of the level `i + 1`, for a number `μ ≥ 0` free
+of the configuration; (b) the mean of `χ_i` over the set of the level `i + 1` is at least
+`1 − p`. Then the mean of `Φ` over `S_top` at any two such configurations differs by at most
+
+    2 B ( e^{2δ} − 1 + 2 p )^J        (`ladder_pin_of_ratios_and_clean_weights`).
+
+A bound `K` of the differences of the mean over `S_top` between the configurations that agree
+with `ω₀` off `L` and `ω₀` is a bound of the mean over `S_top` less the mean over `L`, at `ω₀`
+(`abs_trajCondExpect_sub_le_of_pin`). So the pin of the level block of `F` at `k + 1` over the
+links of the pyramid at the levels from `k` on gives the comparison of the passage before the
+last one at that point, with `K` (`abs_levelBlock_comparison_le_of_pin`); at every point that
+difference is at most `2 B` for `|F| ≤ B` (`abs_levelBlock_comparison_le_two_mul`). THE LEVEL
+DIFFERENCE FROM THE COMPARISON OUTSIDE AN EVENT: if the comparison holds with `ε` at every
+point of the ladder outside a measurable set `E`, the ladder's mean of
+`|pyramid mean of the level difference k − its ladder mean|^{m+2}` is at most
+`ε^{m+2} + (ε + 2 B)^{m+2}` times the ladder's weight of `E`
+(`levelDiff_moment_of_comparison_outside_an_event`). The two-sided ratios (a) and the clean
+weights (b) are hypotheses.
+
+**Proven** (`iterTowerExpect4D_abs_div_pow_coarsest_le_of_event`,
+`ladder_moment_of_pinnedBlock_and_level_differences_outside_events`,
+`annulus_moment_of_pinnedBlock_and_level_differences_outside_events`,
+`annulus_moment_of_bounds_outside_events`). *The moments of the annulus mean in fixed orders
+from bounds of the terms of the ladder outside events.* THE TERM OF A FUNCTION OF THE COARSEST
+FIELD: for a continuous `g` of the coarsest field, a number `c` and a measurable set `E₀` of
+the ladder's points of weight at most `w₀`, if `|g − c| ≤ K₀` at the points outside `E₀` and
+`|g − c| ≤ B₀` at every field, the ladder's mean of
+`(|pyramid mean of g − ladder's mean of g|/θ_0)^q` is at most
+
+    ( (2 K₀ + B₀ w₀)/θ_0 )^q  +  ( (K₀ + B₀ + B₀ w₀)/θ_0 )^q · w₀
+
+(`iterTowerExpect4D_abs_div_pow_coarsest_le_of_event`). THE LADDER BOUND IN A FIXED ORDER: with
+the pinned block of `ψ` within `K₀` of a number outside `E₀` and within `B₀` of it everywhere,
+and bounds `M_{k+1}` of the moments of the level differences, the ladder's mean of
+`|pyramid mean of ψ − Wilson's mean of ψ|^q` is at most `θ_0` times the bound above plus
+`Σ_{k<r} θ_{k+1} M_{k+1}` (`ladder_moment_of_pinnedBlock_and_level_differences_outside_events`),
+and the same bound holds for the moment `⟨|Ā_R|^{n+2}⟩` of the centred annulus mean on the
+finest box of a ladder of `r + 1` block steps when `2^{r+1} (R' + 1) ≤ R + 1`
+(`annulus_moment_of_pinnedBlock_and_level_differences_outside_events`). FROM BOUNDS OUTSIDE
+EVENTS AT EVERY LEVEL: for `|ψ| ≤ B` at the origin, if the pinned block is within `K₀` of a
+number outside `E₀` and within `B₀` of it everywhere, and at every level `k < r + 1` the
+comparison of the conditional mean of the level block at `k + 1` with the level block at `k`
+holds with `ε_k` at the points outside a measurable set `E_k` of weight at most `w_k`, then
+
+    ⟨ |Ā_R|^{n+2} ⟩  ≤  θ_0 ( ((2 K₀ + B₀ w₀)/θ_0)^{n+2} + ((K₀ + B₀ + B₀ w₀)/θ_0)^{n+2} w₀ )
+                        +  Σ_{k<r+1} θ_{k+1}^{−(n+1)} ( ε_k^{n+2} + (ε_k + 2 B)^{n+2} w_k )
+
+(`annulus_moment_of_bounds_outside_events`). The pin of the pinned block outside `E₀`, the
+comparisons outside the sets `E_k` and the weights of those sets are hypotheses.
+
+**Proven** (`ladder_moment_of_moments_of_the_level_terms`,
+`annulus_moment_with_top_level_from_moments_below`). *The moments of the annulus mean with the
+top level supplied, from moments of the terms of the ladder below.* THE LADDER BOUND FROM MEANS
+ALONE: for a ladder of `r` rungs, a pyramid, a continuous `ψ` of the finest configuration and
+shares `θ_i > 0` of sum one, if the ladder's mean of
+`(|pyramid mean of the pinned block of ψ − its ladder mean|/θ_0)^q` is at most `M_0`, and for
+every level `k < r` the ladder's mean of
+`(|pyramid mean of the level difference k − its ladder mean|/θ_{k+1})^q` is at most `M_{k+1}`,
+then the ladder's mean of `|pyramid mean of ψ − Wilson's mean of ψ|^q` is at most
+`Σ_{i<r+1} θ_i M_i` (`ladder_moment_of_moments_of_the_level_terms`). WITH THE TOP LEVEL
+SUPPLIED: on the finest box of a ladder of `r + 1` block steps whose top step has the sharpness
+`a_ker β₀`, with `2^{r+1} (R' + 1) ≤ R + 1`, for a field `ψ` with `|ψ| ≤ B` at the origin that
+reads the tree gauge of the blocks within three steps of a block `z₀`, and a pyramid whose
+links of the finest level hold the links off the tree of the blocks within `ρ_c` of `z₀`: if
+the moment of the pinned block is at most `M_0` and the moments of the level differences
+`k < r` are at most `M_{k+1}`, then
+
+    ⟨ |Ā_R|^{m+2} ⟩  ≤  Σ_{i<r+1} θ_i M_i
+                        +  θ_{r+1}^{−(m+1)} ( (4 B (1/2)^J)^{m+2} + (8 B)^{m+2} ( card Q₀ · g' · C_bad e^{−c_bad β₀} )^{k₁} )
+
+with `k₁ = card Q₀ − 3 J` (`annulus_moment_with_top_level_from_moments_below`). The moments of
+the pinned block and of the level differences below the top are hypotheses, each a mean of one
+function under the ladder; the top level is proved.
+
+**Proven** (`stepPairIntegralW`, `wTotal`, `wMean`, `stepPairMeanW`,
+`kernel_integral_atomChoice_le`, `stepPairIntegralW_badCellSet_le_sum`,
+`stepPairMeanW_badCellSet_le_of_selected_sets`, `stepPairMeanW_badCellSet_le_of_plaqSetBound`,
+`iterTowerExpect4D_one_eq_stepPairMeanW`). *The joint weight of the bad cells of a block step,
+from any fine weight.* For a continuous weight `W_f ≥ 0` of the fine field, `stepPairIntegralW`
+is the integral of a function of the pair of the fine field and the coarse field against the
+kernel and `W_f`, `wTotal` and `wMean` the total and the mean of `W_f`, and `stepPairMeanW` the
+mean under the law of the pair. THE KERNEL ON A CHOICE OF ATOMS: at every fine field, for every
+set `B` of coarse cells and every choice of one atom at each cell of `B`, the integral over the
+coarse field of the kernel times the product of the indicators of the chosen atoms is at most
+`(C_wire e^{−a_ker δ_w β₀/16})` to the power of the number of the selected wires, times the
+indicator that every selected square of the fine field has deficit at least `δ_f`
+(`kernel_integral_atomChoice_le`); no weight stands in it. THE REDUCTION FOR ANY FINE WEIGHT:
+the integral of the indicator that every cell of `B` is bad, against the kernel and `W_f`, is
+at most the sum over the choices of `p_wire` to the power of the number of the selected wires
+times the integral of `W_f` over the fields whose selected squares all have deficit at least
+`δ_f` (`stepPairIntegralW_badCellSet_le_sum`). THE JOINT WEIGHT: if moreover `W_f` has a
+positive total and, for every choice, the mean under `W_f` of the indicator that the selected
+squares all have deficit at least `δ_f` is at most `p_plaq` to the power of their number, then
+the mean under the law of the pair of the indicator that every cell of `B` is bad is at most
+
+    ( 96 p_plaq + 4 p_wire )^{card B}        (`stepPairMeanW_badCellSet_le_of_selected_sets`),
+
+and the same follows from that bound for every finite set of squares
+(`stepPairMeanW_badCellSet_le_of_plaqSetBound`). For Wilson's weight the mean under the law of
+the pair is the mean of the ladder of one step (`iterTowerExpect4D_one_eq_stepPairMeanW`). The
+bound `p_plaq` of the weight of sets of rough squares under `W_f` is the hypothesis: the
+product bound that Wilson's weight has is asked of the fine weight of the level.
+
+**Proven** (`mul_abs_pow_mul_self`, `abs_mul_abs_pow`, `mul_pow_le_young`,
+`ymExpect4D_comp_mul_field_eq`,
+`ymExpect4D_abs_pow_ballCondExpect_sub_le_of_weighted_pairings`,
+`ymExpect4D_abs_ballCondExpect_sub_le_of_weighted_pairings`,
+`ymExpect4D_abs_pow_ballCondExpect_sub_le_of_pairings`,
+`ymExpect4D_abs_pow_annulusCondCentred_le_of_weighted_pairings`). *The moments of the annulus
+mean from weighted pairings of the field with functions of the outside.* Write `Y` for the ball
+mean of a continuous `Φ` less a number `c`. For real `y`, `y |y|^k y = |y|^{k+2}` and
+`|y |y|^k| = |y|^{k+1}`, and for `g, y ≥ 0`, `(n + 2) g y^{n+1} ≤ g^{n+2} + (n + 1) y^{n+2}`
+(`mul_abs_pow_mul_self`, `abs_mul_abs_pow`, `mul_pow_le_young`). THE PAIRING IS A MEAN OF THE
+CONDITIONAL MEAN: for every continuous `φ` of a real variable, Wilson's mean of `φ(Y)(Φ − c)` is
+Wilson's mean of `φ(Y) Y` (`ymExpect4D_comp_mul_field_eq`). EVERY ORDER FROM TWO ON: let `G_f`
+be a continuous nonnegative function of the field and `|Y| ≤ S`. If for every continuous `H`
+that reads only the links outside the ball and every bound `H_b` of `|H|`
+
+    ⟨ H (Φ − c) ⟩  ≤  ⟨ G_f |H| ⟩  +  δ H_b ,
+
+then `⟨|Y|^{k+2}⟩ ≤ ⟨G_f^{k+2}⟩ + (k + 2) δ S^{k+1}`
+(`ymExpect4D_abs_pow_ballCondExpect_sub_le_of_weighted_pairings`), and `⟨|Y|⟩ ≤ ⟨G_f⟩ + δ`
+(`ymExpect4D_abs_ballCondExpect_sub_le_of_weighted_pairings`); with a number `A ≥ 0` in the
+place of the weight the moment is at most `A^{k+2} + (k + 2) δ S^{k+1}`
+(`ymExpect4D_abs_pow_ballCondExpect_sub_le_of_pairings`). THE LEFT SIDE OF THE MOMENT CLAUSE:
+for a field `ψ` with a continuous value at a site `z`, `R ≥ 1`, under the condition above at
+the ball of the radius `R` with `Φ` the value of `ψ` at `z` and `c` the mean of `ψ`,
+
+    ⟨ |Ā_R|^{k+2} ⟩  ≤  ⟨ G_f^{k+2} ⟩  +  (k + 2) δ S^{k+1}
+
+(`ymExpect4D_abs_pow_annulusCondCentred_le_of_weighted_pairings`). The bound of the pairings by
+a weight function is the hypothesis. The weight is a function and not a number for a reason
+that is an argument and not a statement of the library: given the links outside the ball of the
+radius `R`, a smooth field of the strength `√t/R²` across the ball raises the conditional mean
+of the cell energy above `t R⁻⁴` on an event whose weight falls like `e^{−cβt}`, with no factor
+that falls in `R`.
+
+**Proven** (`CurlReading`, `curlReading_id`, `curlReading_step`, `curlReading_ge_parallel`,
+`curlReading_split_step`, `DominatesSplit`, `dominatesSplit_iterBlockSchurForm4D`,
+`iterBlockSchurForm4D_ge_parallel`, `splitThrough_id_ge_min_mul_curl`,
+`iterBlockSchurForm4D_ge_curl`, `iterBlockSchurForm4D_ge_parallel_euclidean`,
+`iterBlockSchurForm4D_ge_curl_euclidean`, `midpoint_parallel_of_iterBlockSchurForm4D`). *The
+form of `J` block steps: from below by the parallel form of its level at every depth, the
+potential of a current under it, and the pairing of a current with the potential of another.*
+`iterBlockSchurForm4D` is the form of `J` block steps on the link fields of a lattice, with a
+sharpness of the kernel at each step. `CurlReading` is a pair of readings of a source into the
+link fields of a lattice with a form `C` of the source: the first reading is additive and
+reaches the gradients under `C`, `C` is nonnegative, the curl form of the second reading is at
+most `C`, and the first is, up to a gradient, within a constant `M_c` times `C` of the second
+in the squared norm. The identity with the curl form is such a pair (`curlReading_id`), and one
+block step keeps the pair with the same constant, under the contraction `b` of the stapled
+average modulo gradients and `(1 + θ) b M_c + (1 + 1/θ) 1024 ≤ M_c` (`curlReading_step`). The
+split form through a pair of readings is at least the parallel form of the lattice with one
+additive loss (`curlReading_ge_parallel`, `curlReading_split_step`), and the form of `J` block
+steps is above the split form of a pair of readings at every depth, with the coefficient one of
+the curl form (`DominatesSplit`, `dominatesSplit_iterBlockSchurForm4D`).
+
+FROM BELOW BY THE PARALLEL FORM, WITH NO NUMBER OF STEPS IN THE CONSTANTS. With sharpnesses in
+`[a_min, a_max]`, `a_min > 0`, the contraction `b < 1` of the stapled average between every
+lattice and its double, `(1 + θ) b M_c + (1 + 1/θ) 1024 ≤ M_c`, and `t > 0` with
+`M_c a_max / t ≤ 1`: for every number `J` of steps and every link field `Y`, the parallel form
+with the coefficients `1 − M_c a_max/t` of the curl form and `a_min (1 − b)/(1 + t)` of the
+squared norm is at most the form of `J` block steps at `Y` (`iterBlockSchurForm4D_ge_parallel`).
+The parallel form with the coefficients `c`, `κ` is at least `min(c/2, κ/48)` times the curl
+form (`splitThrough_id_ge_min_mul_curl`), so one multiple of the curl form, the same at every
+depth, is below the form of `J` block steps (`iterBlockSchurForm4D_ge_curl`). For fields with
+values in a Euclidean space the contraction is proved and no hypothesis on the reading is
+taken: for `t > 0` with `10533 a_max / t ≤ 1` the coefficients are `1 − 10533 a_max/t` and
+`(19/36) a_min/(1 + t)` (`iterBlockSchurForm4D_ge_parallel_euclidean`,
+`iterBlockSchurForm4D_ge_curl_euclidean`). A weight whose midpoint defect is `κ/8` times the
+form of `J` block steps has `κ/8` times that parallel form as a midpoint defect, with the same
+`κ` and the same form at every depth (`midpoint_parallel_of_iterBlockSchurForm4D`).
+
+THE POTENTIAL OF A CURRENT. `linkPair`, `curlPair`, `platePair` are the pairings of two link
+fields, of their curls, and of a field of the squares with the curl of a link field
+(`linkPair_add_right`, `linkPair_sub_right`, `linkPair_smul_right`, `linkPair_self`,
+`curlPair_self`, `curlPair_two_sub_le`, `two_inner_sub_le`, `linkNormSq_smul`). A link field
+`u` is a potential of a current `h` under a form `q`, with the value `d` (`IsPotential`), when
+`2 ⟨h, Y⟩ − q(Y) ≤ d` at every field `Y`, `q(u) = d` and `⟨h, u⟩ = d` (`isPotential_le_form`);
+a current `h'` of the fine lattice is the pull of `h` (`IsPull`) when it pairs with a fine field
+as `h` pairs with its stapled average. ONE BLOCK STEP: for a sharpness `a > 0` and a
+nonnegative form `q` of the fine lattice unchanged by the gradients, if `h'` is the pull of `h`
+and `u'` a potential of `h'` under `q` with the value `d'`, then the stapled average of `u'`
+plus `h/a` is a potential of `h` under the form of the block step with the value
+`d' + |h|²/a`: the compliance `1/a` of the kernel is added, with no loss
+(`isPotential_blockSchurStepForm4D`, `blockSchurStepForm4D_stapAvg_add_le`). `PotChain` is the
+chain of the potentials through `J` block steps (`potChain_zero`, `potChain_succ`,
+`iterBlockSchurForm4D_succ_eq`); for positive sharpnesses the potential of a chain is a
+potential of its current under the form of `J` block steps with the value of the chain: the
+curl form of the potential on the finest lattice plus the sum over the steps of the squared
+norm of the pulled current over the sharpness (`isPotential_of_potChain`, `potChain_form_step`).
+For a finite-dimensional space of values and a linear map of fields over finite index sets,
+every field has an adjoint image and the normal equation has a solution for every current that
+annihilates the kernel of the map (`l2Map`, `l2Map_apply`, `exists_adjoint_field`,
+`exists_normal_solution`, `linPlaqCurl_smul_field`, `curlMapLin`, `stapMapLin`). A current is
+`ClosedNull` when it annihilates the fields of curl form zero; the curl form of the stapled
+average is at most `49154` times the curl form of the fine field (`exists_isPull`,
+`coarseCurlForm_stapAvg_le`, `closedNull_of_isPull`, `exists_base_potential`). EVERY CURRENT
+THAT ANNIHILATES THE CLOSED FIELDS HAS A POTENTIAL UNDER THE FORM OF `J` BLOCK STEPS, AT EVERY
+DEPTH, WITH THE VALUE OF ITS CHAIN, for positive sharpnesses and a finite-dimensional space of
+values (`exists_potChain`, `exists_isPotential_iterBlockSchurForm4D`); so does the current of a
+curl observable (`exists_potential_of_curl_observable`). The same holds over any nonnegative
+form of the finest lattice unchanged by the gradients, and over another form of the finest
+lattice the form of `J` block steps at the potential rises by at most the change of the finest
+form at the finest field of the chain (`isPotential_descendBlockSchurForm4D`,
+`descendBlockSchurForm4D_le_along_chain`).
+
+THE PAIRING OF A CURRENT WITH THE POTENTIAL OF ANOTHER. The pairings are symmetric
+(`linkPair_comm`, `curlPair_comm`), and the pairing of a current with the fields of a chain
+telescopes over the levels (`linkPair_chain_telescope`). Over the curl form of the finest
+lattice, the pairing of a current with the potential of another is the pairing of the curls of
+the two finest potentials plus the sum over the steps of the pairing of the two pulled currents
+over the sharpness (`linkPair_potential_eq`), and it is reciprocal (`linkPair_potential_comm`).
+The stapled average of a field that vanishes on the links of the two blocks of a coarse link is
+zero at that link, so a link that carries the pull of a current lies in one of the two blocks
+of a link that carries the current (`innerOneByOne`, `stapAvg_eq_zero_of_two_blocks`,
+`singleLink`, `singleLink_same`, `singleLink_ne`, `exists_link_of_isPull_ne_zero`).
+`TailWithin` says that the tails of the links that carry a current lie within a radius of a
+site; the pull of a current carried within `r` of a site is carried within `2 r + 3` of a fine
+site of its block (`tailWithin_pull`), and the current of a curl observable whose squares have
+their base sites within `ρ` of a site is carried within `ρ + 1` of it
+(`tailWithin_of_platePair`). AT A SEPARATION: if the currents of two chains at the level zero
+are carried within `r` and within `r'` of two sites at the distance at least `r + r' + 7`,
+their pulls do not meet at any level (`linkPair_pulls_eq_zero`), and the pairing of one current
+with the potential of the other is the pairing of the curls of the two finest potentials, at
+every depth (`linkPair_potential_of_separated`). The separation holds no number of levels.
+
+THE PARALLELOGRAM LAW AND THE EQUATION OF A POTENTIAL. `ParaLaw` is the law
+`q(Y + Z) + q(Y − Z) = 2 q(Y) + 2 q(Z)` and `polarOf` the polar `(q(u + Y) − q(u − Y))/4`
+(`paraLaw_add_eq`, `polarOf_zero`, `polarOf_add_sub`, `polarOf_nsmul`). The curl form has the
+parallelogram law (`linPlaqCurl_sub_fields`, `paraLaw_coarseCurlForm`), one block step keeps it
+for a nonnegative form homogeneous of the degree two (`paraLaw_blockSchurStepForm4D`), and so
+the form of `J` block steps has it at every depth (`paraLaw_iterBlockSchurForm4D`). For a form
+with the parallelogram law, homogeneous of the degree two, and a potential `u` of a current `h`
+with the value `d`: the polar at `u` is the pairing with `h`, `q(u + Y) = d + 2 ⟨h, Y⟩ + q(Y)`,
+and `⟨h, Y⟩² ≤ d · q(Y)` (`polarOf_eq_linkPair_of_isPotential`, `form_add_of_isPotential`,
+`linkPair_sq_le_of_isPotential`); both hold for the form of `J` block steps with nonnegative
+sharpnesses (`iterBlockSchurForm4D_add_of_isPotential`). In all of this the contraction `b` of
+the stapled average is a hypothesis for a general space of values and is proved for a Euclidean
+one; the statements are on the forms of the Gaussian part of the weight of a level, and no
+statement on the weight itself is concluded in them.
+
+THE CURL FORM WITH THE COEFFICIENT ONE. For `t > 0`, `2 ⟨h, W⟩ ≤ t |h|² + |W|²/t`, and the same
+holds for the pairing of two curls (`two_linkPair_le`, `two_curlPair_le`); the curl form of a
+gradient is zero, and a current that pairs with every field as the curls of a fixed field
+annihilates the closed fields (`linPlaqCurl_zero_field`, `coarseCurlForm_latticeGrad_eq_zero`,
+`closedNull_of_curlPair`, `linkPair_latticeGrad_of_closedNull`). THE MAXWELL CURRENT of a link
+field `Y`, for a finite-dimensional space of values, is a current `h` whose pairing with every
+field `A` is the pairing of the curls of `Y` and of `A` (`exists_maxwell_current`). Under the
+contraction `b` of the stapled average modulo gradients, the pull `h'` of a current that
+annihilates the closed fields has `|h'|² ≤ b |h|²` (`linkNormSq_pull_le`). `compBound` is zero
+at the depth zero, and at the next depth it is `b` times itself plus the compliance of the
+step; with sharpnesses at least `a > 0` and `b < 1` it is at most `1/(a (1 − b))` at every
+depth (`compBound_zero`, `compBound_succ`, `compBound_nonneg`, `compBound_le`). The value of a
+chain of every depth of a current that annihilates the closed fields is read through a pair of
+readings (`ChainReads`, `chainReads_of_potChain`, `chainReads_value_le`). So for a field `Y`
+with its Maxwell current `h` and every `s > 0`, at every depth `J`,
+
+    (1 − s) curl(Y)  −  ( (1 + 1/s) M_c + compBound ) |h|²  ≤  Q_J(Y)        (`iterBlockSchurForm4D_ge_curl_one`),
+
+where the right side is the form of `J` block steps at `Y`; what the bound leaves out is the
+form of `Y` less a potential of its Maxwell current
+(`iterBlockSchurForm4D_eq_two_curl_sub_value_add`). For fields
+with values in a Euclidean space and sharpnesses at least `a > 0`, with no hypothesis on the
+reading, the bound holds with `10533` in the place of the constant of the readings and
+`36/(19 a)` in the place of
+`compBound` (`iterBlockSchurForm4D_ge_curl_one_euclidean`).
+
+THE FORM ON A PROFILE OF ONE COORDINATE. `profileFieldE` is the link field of one direction `μ`
+whose value is a profile `u` with values in a space `E` (`profileFieldE_same`,
+`profileFieldE_ne`; for real profiles it is `profileField`, `profileFieldE_real`). For a profile
+that reads one coordinate `ν` other than `μ`, the curl vanishes off the plane of `μ` and `ν`
+(`ordPlane`, `ordPlane_eq_of_lt`, `ordPlane_eq_of_gt`, `inner_linPlaqCurl_ordPlane`,
+`linOrientedCurl_profileFieldE`, `linPlaqCurl_profileFieldE_eq_zero`), and THE CURL FORM IS THE
+SUM OF THE SQUARED INCREMENTS `Σ |u(y) − u(y + e)|²` over the sites `y`, with `e` the step of
+`ν` (`coarseCurlForm_profileFieldE`, with `shiftSite4D_eq_add_coordStep`, `coordStep_apply_ne`).
+THE MAXWELL CURRENT OF SUCH A PROFILE IS THE PROFILE OF ITS SECOND INCREMENTS: with `profileLap`
+the second increment `(u(y) − u(y + e)) − (u(y − e) − u(y))`, the pairing of its profile field
+with every field `A` is the pairing of the curls of the profile and of `A`
+(`linkPair_profileLap_eq_curlPair`, with `linkPair_profileFieldE`, `linkNormSq_profileFieldE`).
+So, under the hypotheses of the bound by the curl form, for every `s > 0` and every depth `J`,
+
+    (1 − s) Σ |u(y) − u(y + e)|²  −  ( (1 + 1/s) M_c + compBound ) Σ |lap u(y)|²  ≤  Q_J(u)
+
+(`iterBlockSchurForm4D_profile_ge`), with `lap u` the second increment; and for a real profile
+and sharpnesses at least `a > 0`, with no hypothesis on the reading,
+
+    (1 − s) incSq  −  ( (1 + 1/s) 10533 + 36/(19 a) ) inc2Sq  ≤  Q_J(u)
+
+(`iterBlockSchurForm4D_real_profile_ge`), where `incSq` and `inc2Sq` are the sums of the squared
+increments and of the squared second increments (`sum_norm_sq_increment_eq_incSq`,
+`sum_norm_sq_profileLap_eq_inc2Sq`). In the second bound the multiple of the squared second
+increments is free of the depth. The statements are for a coordinate `ν` other than `μ`. They
+are statements on the forms of the Gaussian part of the weight of a level as well; the
+stiffness of the potential of a level is not concluded in them.
+
+THE STAPLED AVERAGE OF A PROFILE. For a profile `w` of the direction `μ` of the fine lattice
+that reads one coordinate `ν` other than `μ`, the stapled average of its profile field is the
+profile field of its pair sums plus a gradient,
+
+    stapAvg (profile of w)  =  profile of the pair sums of w  +  gradient of halfGauge w
+
+(`stapAvg_profileFieldE`), where `profilePairSum` gives the coarse site `x` the value
+`w(2x) + w(2x + e)`, `e` the step of `ν`, and `halfGauge` is minus one half of `w` at the
+doubled sites (`halfGauge_shift_of_ne`). At a coarse link of the direction `μ` the transports
+vanish and the two-step wires give the pair sum (`stapAvg_profileFieldE_same`); at a link of
+the direction `ν` the wires vanish and the transports give half the difference of the values
+at the two doubled sites (`stapAvg_profileFieldE_read`); at the two other directions the two
+transports are equal (`stapAvg_profileFieldE_other`). The steps: one conditional step of a
+profile and the coordinate `ν` of the sites of a path (`linCondStep_profileFieldE`,
+`linCondStep_profileFieldE_congr`, `condStepSite_coord_congr`, `condStepSite_coord_of_false`,
+`dblSite4D_shift_coord`); the transport of a profile along an offset in every order of the
+directions (`linFwdTrans_unfold`, `linFwdTrans_profileFieldE_eq_zero`,
+`linFwdTrans_profileFieldE_congr`, `linFwdTrans_profileFieldE_of_false`); the two-step wire of
+a profile (`linLongTwoStep_profileFieldE_same`, `linLongTwoStep_profileFieldE_ne`,
+`profile_blockSite4D`, `linStapledPath_unfold`); and the sums over the eight offsets of a face
+and over the 24 orders (`card_faceOffsets4D_true`, `card_faceOffsets4D_not_true`,
+`sum_faceOffsets4D_coord`, `card_orders_of_four`, `sum_orders_const`, `faceOffsets4D_flag`).
+The forms of the tower are null on gradients, so for positive sharpnesses, at every depth `J`,
+the form of `J + 1` block steps on the profile of the pair sums is at most the form of `J`
+block steps on the profile (`iterBlockSchurForm4D_succ_profile_le`), with no constant. The
+upper side of the form of a level on profiles is thereby a statement on the profiles of the
+finest lattice; no bound of it by the squared increments is concluded in these statements.
+
+**Proven** (`crossLift`, `crossLift_blockSite4D`, `crossLift_eq_extendTreeZero`,
+`stapAvg_crossLift`, `crossLift_latticeGrad4D`, `linPlaqCurl_crossLift`,
+`card_flags_both_true`, `coarseCurlForm_crossLift`, `scaleBox4D_one_apply`,
+`iterBlockSchurForm4D_succ_le_crossLift`, `iterBlockSchurForm4D_le_four_pow`). *The crossing
+lift: an exact right inverse of the stapled average, with four times the curl form.* For a
+lattice and the lattice of the doubled sides, `crossLift` carries a coarse link field `Y` to the
+fine link field that is `Y (z, μ)` at the fine link of the direction `μ` that leaves the block
+of `z` towards the next block, and zero at every link inside a block (`crossLift_blockSite4D`;
+it is the lift `canonicalEuclLift` of the library read on all links,
+`crossLift_eq_extendTreeZero`). THE EXACT RIGHT INVERSE: the stapled average of the crossing
+lift of `Y` is `Y` (`stapAvg_crossLift`): every path of the stapled average of a coarse link
+crosses from its block to the next one once, and its transports lie inside blocks. The lift of
+a gradient is the gradient of the function that is constant on every block
+(`crossLift_latticeGrad4D`). The curl of the lift at a fine plaquette of a plane is the coarse
+curl of that plane at the block when both flags of the plane are set at the site, and zero
+otherwise (`linPlaqCurl_crossLift`); four of the sixteen sites of a block have both flags set
+(`card_flags_both_true`), so THE CURL FORM OF THE LIFT IS FOUR TIMES THE COARSE CURL FORM
+(`coarseCurlForm_crossLift`). For fields with values in a real inner product space and positive
+sharpnesses, at every depth `J`, the form of `J + 1` block steps at `Y` is at most the form of
+`J` block steps at the crossing lift of `Y` (`iterBlockSchurForm4D_succ_le_crossLift`, typed
+with `scaleBox4D_one_apply`: the sides of the box of one doubling are twice the sides), and so
+
+    Q_J(Y)  ≤  4^J · curl(Y)        (`iterBlockSchurForm4D_le_four_pow`),
+
+a bound of the form of `J` block steps that does not grow with the sharpnesses; the bound of
+the library before it grew like their sum. On a field that spreads a coarse link evenly over
+its two fine links the curl form keeps the coefficient one, so `4^J` is not the size of the
+form on slowly varying fields. No clause of the class of a level is concluded in these
+statements.
+
+**Proven** (`kS`, `jointLinkErrS`, `kS_nonneg`, `kernel_joint_region_midpoint_sharp`,
+`threePart_joint_region_midpoint_sharp`, `RegChartJointMidpointSharp`,
+`regChart_joint_midpoint_sharp_of_peakNormaliserLaw`, `su2_regChart_joint_midpoint_sharp`,
+`joint_err_arith_two`, `jointLinkErrS_le`, `regChart_stap_defect_sharp_of_joint`,
+`regChart_stap_defect_sharp_of_peakNormaliserLaw`, `su2_regChart_stap_defect_sharp`). *The chart
+potential of a region at three coarse fields, with the constant of the kernel.* `kS` is the
+coefficient `(a − 5/2)/8 · (1 − 4ε²)` of a sharpness `a` and `jointLinkErrS` the error of one
+link; `kS ≥ 0` for `a ≥ 4` and `0 ≤ ε ≤ 10⁻⁸` (`kS_nonneg`). The joint midpoint inequalities for
+the kernel terms of a region at three pairs, and for the potential of three parts, hold with
+`kS` in the place of the coefficient `a/32`, and without the hypothesis on the tree links of the
+first field outside (`kernel_joint_region_midpoint_sharp`,
+`threePart_joint_region_midpoint_sharp`). THE JOINT MIDPOINT INEQUALITY OF THE CHART POTENTIAL
+OF A REGION AT THREE COARSE FIELDS, WITH THE CONSTANT OF THE KERNEL, is the statement
+`RegChartJointMidpointSharp`, with `kS` at `ε = 2 r_align + 15 √m r_sf`: it holds for every
+group of the dimension two whose normalisers obey the law of the peak
+(`regChart_joint_midpoint_sharp_of_peakNormaliserLaw`), and for SU(2)
+(`su2_regChart_joint_midpoint_sharp`). With the weights `2 B` and `3 B²` the error of a link is
+at most `a ϑ (K² + H² + B²)` (`joint_err_arith_two`, `jointLinkErrS_le`). THE DEFECT THROUGH THE
+STAPLED AVERAGE AT THE CONSTANT OF THE KERNEL: the statement `RegChartStapDefectAt` with `kS`
+follows from the joint midpoint inequality (`regChart_stap_defect_sharp_of_joint`,
+`regChart_stap_defect_sharp_of_peakNormaliserLaw`), and for SU(2) it is proved with no
+hypothesis (`su2_regChart_stap_defect_sharp`). The kernel part of the defect is `4 kS σ` times
+the sum over the coarse links of the squared distances of the coarse displacement from the
+stapled average of the fine one. At a sharpness of the order of a setting `β` the coefficient
+is `(β/8)(1 − 5/(2β))(1 − 4ε²)`.
+
+**Proven** (`lawInTheDial_of_localStepData`). *The law in the setting of the three chart
+potentials of a region at three frames of a curve, from the local data of a step.* For a group
+with `SharpChartConvexity` and `DialBracketLaw` there is a radius `r₀ > 0`, at most `1/100`,
+with the following property. Take a punctured ring, a curve of backgrounds and of coarse
+fields, `t ≥ 0`, a first setting `κ₀ > 0`, a bound `1 < μ₀ ≤ 2` of the dilations, `R > 0`,
+numbers `A, B, K ≥ 0` with `(μ₀ − 1) K ≤ 1/8`, and `0 < c₀ ≤ 1/2016` with `8 √m R ≤ c₀ √κ₀`.
+Suppose that at the frames `−t`, `0`, `t` the centred classical part of the chain has a local
+point of minimum at zero and the constant `dialSupConst` is at most `K`. Suppose that at every
+setting `κ ≥ κ₀` and every dilation `1 < μ ≤ μ₀` the exterior is clean (`CleanSharpExterior`) at
+the setting `μ² κ` on the box of the radius `R/√(μ² κ)`, the local data of a step
+(`LocalStepData`) hold for the chart potentials at the setting `μ² κ` and for the centred
+dilation defects at every base point and step, and
+`localStepConst · t² ≤ (μ − 1)(A/√κ) + (μ − 1)² B`. Then the second difference
+`natFreeSecondDiffFam` of the free energies of the three families of potentials of the region
+has a limit at the infinite setting, is within `μ₀ A/√κ` of the limit at every `κ ≥ κ₀`, and
+between two settings `κ₀ ≤ κ ≤ κ₁` it moves by at most `μ₀ A/√κ − μ₀ A/√κ₁`. The clean exterior
+and the local data of a step are hypotheses.
+
+**Proven** (`levelBlockOfPair`, `levelDiffOfPair`, `continuous_levelBlockOfPair`,
+`levelBlockOfPair_top`, `levelBlockOfPair_zero`, `continuous_pinnedBlock_coarsest`,
+`continuous_levelDiffOfPair`, `pyrMeanOfPair_of_coarsest`,
+`iterTowerExpect4D_cutoff_mul_exp_coarsest_le`, `shareProd_one`, `consBound`,
+`two_ladder_bounds_of_pinnedBlock_osc_and_level_differences`). *The two bounds of the ladder
+from the oscillation of the pinned block and the level differences.* `levelBlockOfPair` is the
+level block at a level of a function of the finest configuration, as a function of the coarsest
+field and the trajectory, and `levelDiffOfPair` the level block at `k + 1` less the level block
+at `k`. They are continuous; at the finest level the level block is the function, and at the
+level zero it is the pinned block (`continuous_levelBlockOfPair`, `continuous_levelDiffOfPair`,
+`levelBlockOfPair_top`, `levelBlockOfPair_zero`, `continuous_pinnedBlock_coarsest`). The
+pyramid's mean of a function of the coarsest field is the function
+(`pyrMeanOfPair_of_coarsest`), and if the values of `g` at any two coarsest fields differ by at
+most `K₀`, the ladder's mean of a cutoff `χ ≤ 1` times
+`exp(t (pyramid mean of g − ladder's mean of g))` is at most `e^{|t| K₀}`
+(`iterTowerExpect4D_cutoff_mul_exp_coarsest_le`). THE TWO BOUNDS: for a ladder of `r` rungs, a
+pyramid, a continuous `ψ` and a continuous cutoff with values in `[0, 1]`, if the pinned block
+of `ψ` has values at any two coarsest fields that differ by at most `K₀`, and for `k < r` the
+two ladder means of the cutoff times
+`exp(±(a/θ_{k+1})(pyramid mean of the level difference k − its ladder's mean))` are at most
+`M_{k+1}`, with positive `θ_0, …, θ_r` of sum one, then the two means of the cutoff times
+`exp(±a (pyramid mean of ψ − Wilson's mean of ψ))` are at most
+
+    θ_0 exp( (|a|/θ_0) K₀ )  +  Σ_{k<r} θ_{k+1} M_{k+1}
+
+(`two_ladder_bounds_of_pinnedBlock_osc_and_level_differences`, with `shareProd_one`,
+`consBound`). The oscillation `K₀` of the pinned block and the bounds `M_{k+1}` of the level
+differences are hypotheses.
+
+**Proven** (`one_le_pow_mul_inv_pow`, `frameCurve_of_regionCurve`). *A curve of coarse fields
+that moves the links of a region is a curve of exact frames with moves of the first order.*
+For `r ≥ 1` and `k ≤ ρ`, `1 ≤ r^ρ r^{−k}` (`one_le_pow_mul_inv_pow`). Under `SharpChartConvexity`
+and the law of the radius there is a radius `r₀ > 0`, at most `1/4032`, with the following
+property. Take a punctured ring of `n + 2` shells with a clean collar, at a background that is
+an exact frame of the member at zero of a curve of coarse fields that moves every coarse link
+along its own one-parameter subgroup with a vector `X(ℓ)`, the links of the shells beyond `ρ` at
+rest; a bound `E` of the speed of every link with `t E ≤ 1/4`; a bound `E_w` of the weighted
+speed of the region; and a bound `C₂` of the second constant of the curve. Then there is a
+curve of backgrounds that, with the curve of coarse fields, is a curve of exact frames
+`FrameCurve` with moves of the first order, with the radii
+`r_plaq + 3 √m r'` and `r_al + (15/2) √m r'`, the first bounds `8 c E_w/κ₂` and `2 c E_w/κ₂`
+(`c` the constant of the force of a link), the second bounds `4 C₂/κ₂` and `C₂/κ₂`, and the
+weights `2 E r^ρ` and `4 E² r^ρ` of the shells, for a rate `r > 1` and the modulus `κ₂` of the
+statement (`frameCurve_of_regionCurve`). The inner radius of the ring is any number, zero
+included: no block is at rest at the centre. `SharpChartConvexity` and the law of the radius
+are the hypotheses on the group.
+
+**Proven** (`chainActDiff`, `frameClassical_movedBg_sub_coarse`, `frameClassical_envelope`,
+`abs_chainActDiff_sub_le`, `frameClassical_secondDiff_two_sided`,
+`frameCurve_of_regionCurve_points_decay`, `softenConst`,
+`frameCurve_of_regionCurve_two_sided`). *The envelope of the classical levels of two frames, and
+their second difference from both sides.* `chainActDiff` is minus the sum over the active
+coarse links of the link action, at the chart point of a point of the chain, with the
+difference of the matrices of two coarse values; at one frame the classical levels of two
+coarse fields differ by exactly `chainActDiff` at the point of the frame
+(`frameClassical_movedBg_sub_coarse`). THE ENVELOPE: for two points `x`, `x'` of the chain and
+two coarse fields `V`, `V'`, each point a point of minimum of the classical chain of its field
+among the two,
+
+    chainActDiff V V' x'  ≤  level(x', V') − level(x, V)  ≤  chainActDiff V V' x        (`frameClassical_envelope`).
+
+On the box of a radius `r` with `√m r ≤ 1/240`, the values of `chainActDiff` at two points
+whose coordinates differ by at most `ρ` differ by at most a constant times `|a_ker| √m ρ` times
+the sum of the norms of the differences of the coarse matrices (`abs_chainActDiff_sub_le`). So
+the second difference of the classical levels of three frames of one chart with their fields is
+at most the second difference of the link actions at the middle frame, and at least that less
+the same constant times the sum over the active coarse links of the sizes of the two
+displacements of the points times the changes of the coarse matrices
+(`frameClassical_secondDiff_two_sided`). FOR A CURVE OF A REGION: the curve of exact frames of
+the passage before the last one has points of its frames whose size falls with the shell
+(`frameCurve_of_regionCurve_points_decay`), and for every `0 < τ ≤ t` the second difference
+`level(τ) + level(−τ) − 2 level(0)` of the classical levels lies between the second difference
+of the link actions at the middle frame less `softenConst · τ² Σ_ℓ |X(ℓ)|` and that second
+difference itself (`frameCurve_of_regionCurve_two_sided`). The hypotheses are those of the
+curve of exact frames.
+
+**Proven** (`integral_kerProd_mul_top`, `KernelNull`,
+`kernelNull_continuous_and_integral_eq_zero`, `ladder_top_mul_kernelNull_eq_zero`,
+`topLaw_of_kernelNull_correction`,
+`annulusCondCentred_mgf_and_compl_of_pyramid_kernelNullCorrection`). *The kernel-null functions
+of a ladder, and the bound of the annulus mean for a field corrected at every step.* The
+integral over a ladder of the product of its kernels times a continuous function of the finest
+configuration is the Haar integral of the function (`integral_kerProd_mul_top`). `KernelNull`
+is the class of the functions of a ladder of `r` steps generated by: a continuous function of
+the pair of the top step whose mean under the kernel of that step is zero at every finest
+configuration; a kernel-null function of the ladder below, read on the ladder with one more
+step; sums; and multiples. A kernel-null `H` is continuous, and for every continuous `φ` of the
+finest configuration the integral over the ladder of the product of the kernels times `φ` at
+the top times `H` is zero (`kernelNull_continuous_and_integral_eq_zero`); so the ladder's mean
+of `g` at the top times `H` is zero for every continuous `g`
+(`ladder_top_mul_kernelNull_eq_zero`), and against every continuous `g` of the finest
+configuration the ladder's mean of a field at the top plus `H` is that of the field at the top
+(`topLaw_of_kernelNull_correction`). THE ANNULUS MEAN OF A FIELD CORRECTED AT EVERY STEP: the
+exponential moment of the annulus mean on the soft event, and the weight of the complement of
+the event, are bounded as for the field itself from the two ladder means of the cutoff at the
+top times `exp(±a (pyramid mean of the field at the top plus H − mean of the field))`
+(`annulusCondCentred_mgf_and_compl_of_pyramid_kernelNullCorrection`). The bounds of those two
+ladder means are the hypothesis: a correction of the field by a kernel-null function at every
+step is free.
+
+**Proven** (`gibbs_sub_half_exp_mul_gibbsVar_le_neg_log_gibbs_exp_neg`,
+`gibbs_sub_var_le_neg_log_integral_sub_of_measurePreserving`,
+`gibbs_sub_var_le_neg_log_integral_secondDifference_of_measurePreserving`,
+`mean_sub_var_le_neg_log_iterTrajPartition_secondDifference`,
+`mean_sub_var_le_neg_log_iterStapledBoltzmann4D_secondDifference_of_ladderMove`,
+`neg_log_iterStapledBoltzmann4D_secondDifference_two_sided_of_ladderMove`,
+`mean_sub_var_le_stapled_integratedSlice_secondDifference_of_transMove`). *The second difference
+along any move from below, with the variance, at every depth of the ladder.* THE CUMULANT FROM
+BELOW: for a measurable `D` with `|D| ≤ δ`, under any Gibbs weight on any finite product,
+
+    E[D] − (e^{2δ}/2) Var(D)  ≤  −log E[e^{−D}]
+
+(`gibbs_sub_half_exp_mul_gibbsVar_le_neg_log_gibbs_exp_neg`). ONE MOVE AND TWO MOVES of a
+finite product: when the first difference of the logarithms of the weights along a
+measure-preserving move is at most `δ` in absolute value, the first difference of minus the
+logarithm of the integral is at least its Gibbs mean minus `e^{2δ}/2` times its Gibbs variance,
+and the second difference along two moves at least the two means minus `e^{2δ}/2` times the two
+variances (`gibbs_sub_var_le_neg_log_integral_sub_of_measurePreserving`,
+`gibbs_sub_var_le_neg_log_integral_secondDifference_of_measurePreserving`). THE LADDER AT EVERY
+DEPTH: for every number of rungs, every row of sharpnesses, every setting, three coarsest
+fields and any two measure-preserving moves of the whole trajectory whose first differences are
+at most `δ` in absolute value, the second difference of minus the logarithm of the partition of
+the ladder is at least the two trajectory means of the first differences minus `e^{2δ}/2` times
+their two trajectory variances (`mean_sub_var_le_neg_log_iterTrajPartition_secondDifference`);
+the same holds for the effective weight of the coarsest field along a coarse field, the whole
+ladder moving with it
+(`mean_sub_var_le_neg_log_iterStapledBoltzmann4D_secondDifference_of_ladderMove`). THE TWO
+SIDES TOGETHER: for `δ ≤ 1/2` the second difference of the effective action of the coarsest
+field lies between the two trajectory means minus `e^{2δ}/2` times the two trajectory variances
+and the two trajectory means minus `(1/2 − δ)` times them
+(`neg_log_iterStapledBoltzmann4D_secondDifference_two_sided_of_ladderMove`). ONE RUNG: the
+second difference of the integrated slice along a coarse field, the fine field moved by the
+transported move, is at least the fibre means of the two first differences minus `e^{2δ}/2`
+times their fibre variances
+(`mean_sub_var_le_stapled_integratedSlice_secondDifference_of_transMove`). The bound `δ` of the
+first differences along the moves is the hypothesis.
+
+**Proven** (`step_coercivity_with_errors`, `massErrorSeq`, `massErrorSeq_nonneg`,
+`massErrorSeq_ge_pow`, `massErrorSeq_le_of_le_one`,
+`midpointCoercive_boxMarginal_of_splitThrough_step`). *The step of the ladder in the split form,
+with errors proportional to the norms of the displacements.* THE COERCIVITY OF THE STEP WITH
+ERRORS: with the hypotheses of `splitThrough_step`, suppose the defect of the fine weight at a
+fine displacement `Z` is at least the split form less `ε_Ψ N_f(Z)`, the defect of the kernel at
+the pair `(Z, Y)` is at least `α N_c(Y − B Z)` less `ε₁ N_f(Z) + ε₂ N_c(Y)`, and the inequality
+of the chart `N_f(Z) ≤ K_p · (split form at Z) + K_w · α N_c(Y − B Z) + K_y N_c(Y)` holds. Then
+for `(ε_Ψ + ε₁) max(K_p, K_w) ≤ τ ≤ 1` the sum of the two defects is at least
+
+    (1 − τ) · (the split form through B ∘ T with the coefficient α/(1 + γ b₂), at Y)  −  ((ε_Ψ + ε₁) K_y + ε₂) N_c(Y)
+
+(`step_coercivity_with_errors`). `massErrorSeq` is the coefficient of the norm in the defect
+after `k` steps, `e_{k+1} = (e_k + ε₁) K_y + ε₂`; it is nonnegative, at least `K_y^k` times the
+first one, and for `K_y ≤ 1` at most the first one plus `k (ε₁ + ε₂)` (`massErrorSeq_nonneg`,
+`massErrorSeq_ge_pow`, `massErrorSeq_le_of_le_one`). ONE STEP OF THE LADDER: for a fine weight
+with the statement `MidpointCoercive` on a set that holds the box, a joint penalty with a joint
+midpoint defect and a bound of its first differences in the coarse variable, and the three
+inequalities above at every pair of displacements, the effective potential
+`y ↦ −log ∫ exp(−(Ψ(x) + P(x, y))) dx` over the box has the statement `MidpointCoercive` on the
+coarse set, with the defect above and the force of the penalty
+(`midpointCoercive_boxMarginal_of_splitThrough_step`). The three inequalities are hypotheses.
+
+**Proven** (`wireHalfDiff`, `wireLinkErr`, `kernel_joint_region_midpoint_wire`,
+`threePart_joint_region_midpoint_wire`, `RegChartJointMidpointWire`,
+`regChart_joint_midpoint_wire_of_peakNormaliserLaw`, `su2_regChart_joint_midpoint_wire`). *The
+joint midpoint inequality of the chart potential of a region, in the form of the reference
+wire.* The reference wire of a coarse link is the pair of the two fine links from the corner of
+its block along its direction. `wireHalfDiff` is the half difference, at two pairs of a fine
+and a coarse field, of the matrices of the reference wire, inverted, times the coarse value,
+and `wireLinkErr` the error of one link. The kernel terms and the potential of three parts of a
+region at three pairs obey the joint midpoint inequality with `a/17` times the sum over the
+active coarse links of the squares of `wireHalfDiff`, in the place of `a/32` times the squares
+of the distances of the means of the 192 paths (`kernel_joint_region_midpoint_wire`,
+`threePart_joint_region_midpoint_wire`). The joint midpoint inequality of the chart potential
+of a region at three coarse fields in that form is the statement `RegChartJointMidpointWire`;
+it holds for the groups of the dimension two whose normalisers obey the law of the peak
+(`regChart_joint_midpoint_wire_of_peakNormaliserLaw`) and for SU(2)
+(`su2_regChart_joint_midpoint_wire`).
+
+**Proven** (`shiftSite4D_blockSite4D_false_gci`, `fineBlock4D_shiftSite4D_of_mem_treeLinkFinset`,
+`fineLiftGauge_apply_eq`, `InsideGauge`, `insideGauge_one`, `extendTreeOne_patchNonTree_gauge`,
+`integral_regFineField_gauge`, `regTreeGaugePartition_gaugeTransform4D`,
+`regTreeGaugeCondExpect_gaugeTransform4D`, `regFreeSecondDiff_gaugeTransform4D`,
+`le_regFreeSecondDiff_of_gauge_moved`). *The partition integral of a region is unchanged by a
+gauge change of the coarse field inside the region.* The two ends of a tree link are sites of
+one block, and the block-constant lift of a coarse gauge function reads the coarse function at
+the block of the fine site (`shiftSite4D_blockSite4D_false_gci`,
+`fineBlock4D_shiftSite4D_of_mem_treeLinkFinset`, `fineLiftGauge_apply_eq`). A coarse gauge
+function is inside a region (`InsideGauge`) when it is the unit at every site outside the
+region and at every forward neighbour of a site outside the region (`insideGauge_one`). For
+such a function, moving the values inside link by link by the lifted gauge function is the
+gauge change of the whole fine field in the tree gauge: the tree links and the values outside
+are not moved (`extendTreeOne_patchNonTree_gauge`). So for a continuous function of the fine
+field, the integral over the links inside at one field outside is the integral of the function
+at the gauge change of the fine field (`integral_regFineField_gauge`). THE PARTITION INTEGRAL
+OF A REGION IS UNCHANGED BY A GAUGE CHANGE OF THE COARSE FIELD INSIDE THE REGION, for every
+continuous class function as the reading of a square, every sharpness and every setting, at one
+field outside (`regTreeGaugePartition_gaugeTransform4D`); the conditional mean of a continuous
+function that the lifted gauge change does not move is unchanged too
+(`regTreeGaugeCondExpect_gaugeTransform4D`). The second difference of the free energy of the
+region over three coarse fields is unchanged when each of the three fields is moved by its own
+gauge function inside the region, so a lower bound at the moved triple is a lower bound at the
+triple (`regFreeSecondDiff_gaugeTransform4D`, `le_regFreeSecondDiff_of_gauge_moved`). No
+hypothesis is taken beyond the continuity and the class property of the reading.
+
+**Proven** (`exp_mul_cosh_sub_one_le`, `level_alone_arith`, `firstBlockLevel_chart_midpoint`).
+*The midpoint convexity of the chart potential of the first block level alone, on a region.*
+For `0 ≤ x`, `0 ≤ K₁` and `x + 2 K₁ ≤ 1/2`, `e^x cosh(x + 2 K₁) − 1 ≤ 6 x + 32 K₁²`
+(`exp_mul_cosh_sub_one_le`, with `level_alone_arith`). THE CHART POTENTIAL OF THE FIRST BLOCK
+LEVEL ALONE. Let `F₁(V)` be minus the logarithm of the partition integral of a region `Λ₁` at a
+first block field `V` and a reference field outside (the fine level integrated in the region),
+and `D₂` the chart potential of a region `Λ₂` of the second block lattice at a sharpness `a₂`
+and the setting zero. For three first block fields `V₊`, `V₋`, `V₀` whose carrier values are
+the chart fields of `Λ₂` at `y`, `y'` and at their midpoint, and a bound `p₀` of the share of
+the complement of the chart of `Λ₁` at `V₀`,
+
+    F₁(V₀) + D₂((y + y')/2)  ≤  ( F₁(V₊) + F₁(V₋) + D₂(y) + D₂(y') )/2  −  (κ/8) Σ (y − y')²
+
+(`firstBlockLevel_chart_midpoint`). The hypotheses are the statement `RegChartCoarseDefect` at
+the first level and the statement `RegChartKernelDefect` at the second, `r₂ ≤ r₁` for the radii
+of the two charts, a bound of the error of the mass kind of the first level, a bound `n` of the
+number of the first block links of the blocks of `Λ₂`, a smallness of `n` times the radius of
+the second chart, and two inequalities between the errors, the sharpnesses `a₁`, `a₂` and the
+share `p₀` that the statement spells out. Under them the law of the first block field given the
+second is the law of a potential with a midpoint modulus on the chart.
+
+**Proven** (`expLayerForce_condMean_halving_iter`, `blockRatioOsc`,
+`outerBlockMarginal_nonneg_ratio_two_exteriors`,
+`expCoupledFlatBox_twoExteriors_nonnegPickup_ratio`). *The ratio of the means of a nonnegative
+pickup at two exteriors, for layers with couplings that decay exponentially.* Take layers
+`0, …, M` of coordinates in a box `[a, b]` and a continuous potential `W` on them with a midpoint
+modulus `κ > 0` and the couplings `(ℓ₀, γ)` of its layers (`ExpLayerCrossLipOn`), `0 ≤ γ < 1`.
+Let `N` be the macro step `expLayerMacroStep` at `ℓ₀/κ` and `γ`, the outer block the layers
+`0, …, m` with `m + 1 = k N`, `k ≥ 1`, and the inner block the layers `m + 1, …, m + 1 + r`.
+THE CONDITIONAL MEAN OF A FORCE GIVEN THE INNER BLOCK: for a continuous `h` with the force
+constants `(Λ₀, γ)` (`ExpLayerForceLipOn`), the mean of `h` over the outer block at a fixed
+inner block, as a function of the inner block, has the force constants `(Λ₀ (1/2)^k, γ)` on the
+inner layers (`expLayerForce_condMean_halving_iter`). `blockRatioOsc` is the number
+`Λ₀ (1/2)^k / √(1 − γ²)` times the diameter `√D (b − a)` of the box of the inner block, `D` the
+dimension of that block. THE RATIO: for two continuous potentials `W₀`, `W₁` with the modulus
+`κ` and the couplings `(ℓ₀, γ)` whose difference has the force constants `(Λ₀, γ)`, and every
+continuous function `F` of the inner block that is nonnegative on the box,
+
+    ⟨F⟩ under the marginal potential of W₁  ≤  e^{2 · blockRatioOsc} · ⟨F⟩ under the marginal potential of W₀
+
+(`outerBlockMarginal_nonneg_ratio_two_exteriors`), and the same holds for the mean of a
+continuous nonnegative pickup of the last layer under `W₁` and under `W₀`
+(`expCoupledFlatBox_twoExteriors_nonnegPickup_ratio`). The flat form of the two potentials (the
+modulus, the couplings and the force constants of their difference) is the hypothesis; for the
+weight of a level of the lattice in a chart that form is not concluded in these statements.
+
+**Proven** (`flatLayeredDensity_congr_couplings`, `puncturedChart_minimiser_displacement`). *The
+point of minimum of the chart potential of a clean ring moves little far from its innermost
+shell.* The flat density of the layers `0, …, n` reads the couplings of the layers below `n`
+alone (`flatLayeredDensity_congr_couplings`). There is a radius `r₀ > 0` such that for every
+simple group, every punctured ring of `n + 2` shells with a clean collar (a sharpness
+`a_ker ≤ 1/(10¹⁷ d²)`, the box of the chart, the background smooth on the collar), and two
+coarse fields `V`, `V'`, both aligned with the background, that agree on every coarse link
+outside the innermost shell: for every rate `r ≥ 1` with `ℓ_c (r − 1/r) < κ/2`, `ℓ_c` the cross
+constant of the clean ring and `κ` the modulus of the chart, the chains of the chart potentials
+at `V'` and at `V` have points of minimum `x`, `y` of the box, from which they grow at least
+like `κ/4` times the square of the distance, and on the `m`-th shell from the inside
+
+    dist_m(x, y)  ≤  15 |a| Σ_ℓ ‖V'(ℓ) − V(ℓ)‖ / ( (κ/2 − ℓ_c (r − 1/r)) r^m )
+
+with the sum over the coarse links of the innermost shell
+(`puncturedChart_minimiser_displacement`). The clean collar and the alignment of the two coarse
+fields with the background are the hypotheses.
+
+**Proven** (`midConvexOn_sub_const`,
+`puncturedChart_classical_minimiser_displacement_of_centred`). *The classical points of minimum
+of the chart of a clean ring, from the centred potentials.* A midpoint convex function less a
+constant is midpoint convex with the same modulus (`midConvexOn_sub_const`). The displacement
+of the classical points of minimum of the chart of a clean ring at two coarse fields holds with
+the chains centred at the zero of the chart: if the chain of the chart potential, less its
+value at zero, is within `η β` of `β w` on the box, at settings with `η` as small as wanted,
+then `w'` and `w` have points of minimum with the growth `κ₀/4`, and on the `m`-th shell from
+the inside their distance is at most the cross constant of the two coarse fields on the
+innermost shell over `(κ₀/2 − ℓ₁ (r − 1/r)) r^m`
+(`puncturedChart_classical_minimiser_displacement_of_centred`). The closeness of the centred
+chain to its classical part is the hypothesis.
+
+**Proven** (`sum_four_split`, `wordsChart`, `classicalChart_eq_wordsChart_add`,
+`regPotentialFam`, `famDefect_regPotentialFam`, `haarJacobianChartSum_smul_sub`). *The dilation
+defect of the chart potential of a region as words, normalisers and Jacobians.* For every
+compact connected simple Lie group in its carrier and every region: `wordsChart` is the part of
+the chart potential of the region that the words of the chart field carry, at the setting one:
+minus Wilson's action, minus the link actions of the active coarse links at the sharpness
+`a_ker`; the classical part of the chart is `wordsChart` plus a sum of terms of the coarse links
+(`classicalChart_eq_wordsChart_add`, `sum_four_split`). `regPotentialFam` is the chart potential
+of the region as a family in one parameter `κ`: the setting `κ` with the sharpness `a_ker κ` of
+the kernel. THE CENTRED DILATION DEFECT of that family at `κ` and `μ² κ` is
+
+    κ ( wordsChart(μ x) − μ² wordsChart(x) − (1 − μ²) wordsChart(0) ),
+
+plus the sum over the active coarse links of the change of the logarithm of the normaliser
+between the sharpness `a_ker κ` at `μ x` and the sharpness `a_ker μ² κ` at `x`, less the same
+at zero, minus the change of the Jacobian sum between `μ x` and `x`
+(`famDefect_regPotentialFam`); the kernels of the coarse links that are not active leave in the
+centring. The change of the Jacobian sum along a ray is minus the sum over the links of the
+Jacobian defect of the slice of the link (`haarJacobianChartSum_smul_sub`). The statements are
+identities.
+
+**Proven** (`joinSlices`, `coordBlockSlice_joinSlices`, `apply_eq_coordBlockSlice`,
+`norm_toLp_slice_le`, `eventually_exp_mul_exp`, `chartCompose`,
+`toLp_coordBlockSlice_chartCompose`, `eventually_chartCompose`, `patchNonTree_of_mem`,
+`patchNonTree_of_not_mem`, `nonTreeBgToGroupField_of_nonTree`, `nonTreeBgToGroupField_of_tree`,
+`regEuclField_of_mem`, `regEuclField_of_not`, `movedBg`, `nonTreeBgToGroupField_movedBg`,
+`regChartField_movedBg`, `isLocalMin_movedChart`). *The moved background of the chart of a
+region, and a point of minimum as the zero of its own chart.* A chart vector is joined from its
+slices at the links, and the norm of a slice is bounded on a box (`joinSlices`,
+`coordBlockSlice_joinSlices`, `apply_eq_coordBlockSlice`, `norm_toLp_slice_le`). For a closed
+subgroup of a unitary group, `x` below the radius of the exponential chart and every `y` near
+zero, the logarithm of `exp x · exp y` has that product as its exponential and is within
+`3 ‖y‖` of `x` (`eventually_exp_mul_exp`). `chartCompose` is the chart vector whose slice at
+every link is the logarithm of the product of the exponentials of the slices of `x` and `y`; for
+`x` with coordinates of size at most `r' < r` and every `y` near zero the exponentials of its
+slices are those products and it is a point of the box of the radius `r`
+(`toLp_coordBlockSlice_chartCompose`, `eventually_chartCompose`). `movedBg` is the background
+of the region whose field is the fine field of the chart at a chart point
+(`nonTreeBgToGroupField_movedBg`, with `patchNonTree_of_mem`, `patchNonTree_of_not_mem`,
+`nonTreeBgToGroupField_of_nonTree`, `nonTreeBgToGroupField_of_tree`, `regEuclField_of_mem`,
+`regEuclField_of_not`); the chart field of the moved background at `y` is the chart field of
+the first background at any point whose slices have the products of the exponentials
+(`regChartField_movedBg`). A POINT OF MINIMUM INSIDE THE BOX IS A LOCAL POINT OF MINIMUM AT THE
+ZERO OF ITS OWN CHART: for every function `F` of the fine field and a chart point with
+coordinates of size at most `r' < r` at which `F` of the chart field is least on the box of the
+radius `r`, in the chart of the region at the background moved to that point the function `F`
+of the chart field has a local point of minimum at zero (`isLocalMin_movedChart`). No
+hypothesis is taken beyond those of the statement.
+
+**Proven** (`boxLogMoment`, `boxExcessVar`, `boxLogMoment_eq_cgf`,
+`ymExpect4D_exp_condLogMoment_sub_boxLogMoment`, `mul_condMean_sub_mean_le`,
+`exists_continuous_majorant_box`, `ymExpect4D_indicator_exp_abs_condMean_sub_mean_le`,
+`regionCondExpect_sum`, `coreSum`, `coreOsc`, `continuous_coreOsc_exp`,
+`card_mul_annulusCondCentred`, `ymExpect4D_indicator_exp_annulusCondCentred_le`, `coreBox`,
+`card_coreBox`, `pow_four_le_card_coreBox`, `eventually_window_lt_side`,
+`momentClause_of_boxExcessVar`, `CoverExcessVarianceLayer2AHyp`,
+`coverSpanningCutSetLayer2AHyp_of_excessVariance`). *The moment clause of the annulus mean from
+the excess conditional variance of one box.* `boxLogMoment` is the logarithm of the mean of
+`e^{aH}` (`boxLogMoment_eq_cgf`). `boxExcessVar` is THE EXCESS CONDITIONAL VARIANCE OF ONE BOX:
+the variance of a function `H` under the conditional law given the links outside a set `P`,
+tilted by `a H`, less its variance under Wilson's law on the torus tilted by `a H`. The mean of
+the exponential of the conditional logarithmic moment less `boxLogMoment` is one
+(`ymExpect4D_exp_condLogMoment_sub_boxLogMoment`). ONE BOX, EVERY SET OF LINKS, EVERY TORUS: for
+every compact group, every continuous reading of a square, every real setting, every set `P` of
+links and every continuous `H`, if the excess variance at the tilts `|r| ≤ σ` is at least `−C`
+on an event `E`, then
+
+    ⟨ 1_E · exp( σ | conditional mean of H given the outside of P − mean of H | ) ⟩  ≤  2 e^{Cσ²/2}
+
+(`ymExpect4D_indicator_exp_abs_condMean_sub_mean_le`, with `mul_condMean_sub_mean_le`,
+`exists_continuous_majorant_box`). THE DECOMPOSITION: for a finite set `Y` of sites and a
+continuous field that is covariant under the shifts, the number of the sites times the annulus
+mean at a site is the mean over the radii `R, …, 2R − 1` of the
+conditional mean of `coreSum`, the sum of the field over `Y`, less its mean, plus `coreOsc`,
+the interior oscillation: the mean over the radii of the sum over the sites `y` of `Y` of the
+conditional mean of the field at the site less that of the field at `y`
+(`card_mul_annulusCondCentred`, `regionCondExpect_sum`, `continuous_coreOsc_exp`). So for
+`R ≥ 1`, if `2 λ ≤ σ · card Y`, the excess variance at the balls of the radii `R, …, 2R − 1` is
+at least
+`−C` on a measurable event `E` for `|r| ≤ σ`, and the mean of `1_E e^{σ|coreOsc|}` is at most
+`D`, then the mean of `1_E e^{λ|Ā_R|}` is at most `e^{Cσ²/2} + D/2`
+(`ymExpect4D_indicator_exp_annulusCondCentred_le`).
+
+THE MOMENT CLAUSE. Along the schedule of two loops with a divergent number of doublings, with
+`Y` the box `coreBox` of the sites with the coordinates `0, …, R/2` (`card_coreBox`,
+`pow_four_le_card_coreBox`, `eventually_window_lt_side`) and `σ = 32/(c_R C_ann₀)`: if on the
+spanning event, for all large rungs and all radii of the window, the excess conditional
+variance of the cell field summed over the box is at least `−C_v` for `|r| ≤ σ`, and the
+exponential moment of `σ |coreOsc|` is at most `D`, then the first conjunct of
+`CoverSpanningCutSetLayer2AHyp` holds with the constant `e^{C_v σ²/2} + D/2`
+(`momentClause_of_boxExcessVar`). `CoverExcessVarianceLayer2AHyp` is the bundle of the second
+premise with these two statements in the place of its first conjunct, and it gives
+`CoverSpanningCutSetLayer2AHyp` (`coverSpanningCutSetLayer2AHyp_of_excessVariance`). The two
+statements are hypotheses: the lower bound `−C_v` of the excess conditional variance on the
+spanning event, and the bound `D` of the exponential moment of the interior oscillation.
+Neither is proved for Wilson's law of a group that is not abelian.
+
+**Proven** (`sourceSum`, `jointExcessVar`, `continuous_sourceSum`, `ymExpect4D_sourceSum`,
+`continuous_condLogMoment`, `ymExpect4D_exp_sum_condLogMoment_sub`,
+`sum_mul_condMean_sub_mean_le`, `exists_continuous_majorant_joint`,
+`ymExpect4D_indicator_exp_sum_abs_condMean_le`, `torusTiltMean_const_mul`,
+`torusTiltCov_sourceSum`, `torusTiltVar_sourceSum`, `jointExcessVar_eq_sum_sub_cov`,
+`neg_sum_le_jointExcessVar`, `plaqInside_ball_of_reads`, `coreBoxAt`,
+`torusInfDist_le_of_mem_coreBoxAt`, `coreSum_coreBoxAt_congr`, `continuous_coreOsc`,
+`mul_abs_annulusCondCentred_le`, `ymExpect4D_indicator_exp_sum_annulusCondCentred_le`,
+`boxTilt`, `boxTilt_nonneg`, `two_mul_le_boxTilt_mul_card`, `eventually_uvAnnulusRadius`,
+`JointExcessVarianceHyp`, `one_le_jointConstant`, `jointMomentClause_of_jointExcessVariance`,
+`idc_jointMomentClause_of_jointExcessVariance`). *Several annulus means from the joint excess
+variance of their boxes.* THE JOINT CALIBRATION: for regions `P_i` such that the function `H_i`
+and the squares that read `P_i` stay off the other regions, the mean of the exponential of the
+sum of the conditional logarithmic moments of the `a_i H_i`, less the logarithmic moment of
+their sum, is one (`ymExpect4D_exp_sum_condLogMoment_sub`, with `sourceSum`,
+`continuous_sourceSum`, `ymExpect4D_sourceSum`, `continuous_condLogMoment`).
+`jointExcessVar` is the sum of `a_i²` times the tilted conditional variances, less the variance
+of the sum of the `a_i H_i` under Wilson's law tilted by `r` times that sum. If on an event `E`
+it is at least `−C` for every choice of the signs of the sources and all `0 ≤ r ≤ 1`, the
+exponential moment on `E` of the sum of the sources times the sizes of the conditional means
+less the means is at most `2ⁿ e^{C/2}`, `n` the number of the regions
+(`ymExpect4D_indicator_exp_sum_abs_condMean_le`, `sum_mul_condMean_sub_mean_le`,
+`exists_continuous_majorant_joint`). The joint excess variance is the sum of those of the
+boxes, less the covariances of different boxes under the tilted law; a bound `−C_i` for each
+box and a bound `D_i` for the sum of the sizes of its covariances with the others give
+`−Σ_i (C_i + D_i)` (`torusTiltMean_const_mul`, `torusTiltCov_sourceSum`,
+`torusTiltVar_sourceSum`, `jointExcessVar_eq_sum_sub_cov`, `neg_sum_le_jointExcessVar`).
+SEVERAL ANNULUS MEANS: at sites at distances above `4R`, from the bound `−C` of the joint excess
+variance on `E` at the radii `R, …, 2R − 1` and the bound `D` of the exponential moment of the
+interior oscillations, the exponential moment on `E` of the sum of the sizes of the annulus
+means, each times at most half the number of the sites of its box times its source, is at most
+`2ⁿ e^{C/2}/2 + D/2` (`ymExpect4D_indicator_exp_sum_annulusCondCentred_le`, with
+`plaqInside_ball_of_reads`, `coreBoxAt`, `torusInfDist_le_of_mem_coreBoxAt`,
+`coreSum_coreBoxAt_congr`, `continuous_coreOsc`, `mul_abs_annulusCondCentred_le`, `boxTilt`,
+`boxTilt_nonneg`, `two_mul_le_boxTilt_mul_card`, `eventually_uvAnnulusRadius`).
+
+THE JOINT MOMENT CLAUSE. `JointExcessVarianceHyp` says that along the schedule of two loops the
+joint excess variance is at least `−n C_v` and the moment of the oscillations at most `Dⁿ`, on
+events whose complement weighs at most `C_lf e^{−γ_lf R}`. From it follows the joint moment
+clause of the annulus means at `n` sites, with the constant `max(2 e^{C_v/2}, D)` and the
+exponent one, for the raw fields of all the channels (`one_le_jointConstant`,
+`jointMomentClause_of_jointExcessVariance`, `idc_jointMomentClause_of_jointExcessVariance`).
+`JointExcessVarianceHyp` is a hypothesis.
+
+**Proven** (`condTiltMean_congr_exterior`, `condTiltMean_congr_closure`,
+`continuous_condTiltMean`, `continuous_condTiltVar`, `torusTiltMean_mul_condTiltMean`,
+`torusTiltMean_const`, `torusTiltMean_sub`, `torusTiltMean_mono`, `torusTiltMean_boxExcessVar`,
+`variance_condTiltMean_le`, `torusTiltMean_zero`, `condTiltMean_zero`,
+`ymExpect4D_sq_condMean_sub_mean`, `torusTiltMean_jointExcessVar`, `torusTiltVar_nonneg`,
+`ymExpect4D_sq_condMean_sub_mean_le`, `mul_mul_add_sq_le`,
+`mul_sq_le_mul_sq_condMean_sub_mean`, `mul_sq_le_of_neg_le_boxExcessVar`). *The mean of the
+excess variance is minus the variance of the conditional means.* THE PULL-OUT UNDER A TILT: if
+the tilt is `c H` plus a function that reads no link of a set `P`, then under the tilted law the
+mean of `T` times the tilted conditional mean of `Φ` is the mean of `T Φ`, for `T` that reads no
+link of `P` (`torusTiltMean_mul_condTiltMean`, with `condTiltMean_congr_exterior`,
+`condTiltMean_congr_closure`, `continuous_condTiltMean`, `continuous_condTiltVar`,
+`torusTiltMean_const`, `torusTiltMean_sub`, `torusTiltMean_mono`). THE MEAN OF THE EXCESS
+VARIANCE: for every set `P` of links, every continuous `H` and every tilt `a`, the mean of the
+excess variance under Wilson's law tilted by `a H` is minus the variance of the tilted
+conditional mean of `H` (`torusTiltMean_boxExcessVar`); so a bound `−C` of the excess variance
+at every configuration asks `C` to be at least that variance (`variance_condTiltMean_le`). At
+the tilt zero the second moment of the conditional mean less the mean is minus the mean of the
+excess variance, and with the bound `−C` on an event `E` it is at most `C` plus the variance of
+`H` times the weight of the complement of `E` (`torusTiltMean_zero`, `condTiltMean_zero`,
+`ymExpect4D_sq_condMean_sub_mean`, `torusTiltVar_nonneg`,
+`ymExpect4D_sq_condMean_sub_mean_le`). The same law holds for the joint excess variance of
+several separated regions (`torusTiltMean_jointExcessVar`). WHAT TWO PHASES FORCE ON THE
+CONSTANT: if the conditional mean of `H` is at least `m₁` on an event of the weight `p` and at
+most `m₂ < m₁` on an event of the weight `q`, then `p q (m₁ − m₂)²` is at most `p + q` times
+the sum of `C` and the variance of `H` times the weight of the complement of `E`
+(`mul_mul_add_sq_le`, `mul_sq_le_mul_sq_condMean_sub_mean`,
+`mul_sq_le_of_neg_le_boxExcessVar`). No hypothesis is taken: this is a condition that the lower
+bound of the excess variance of the passage before the last one has to meet.
+
+**Proven** (`regionCondExpect_sub_const`, `ymExpect4D_prod_sub_const_eq`,
+`abs_ymExpect4D_le_indicator_add`, `abs_ymExpect4D_le_of_abs_le`, `continuous_tileShift`,
+`abs_ymExpect4D_prod_translate_sub_mean_le`, `abs_ymExpect4D_prod_family_sub_mean_le`,
+`val_lt_of_near`, `cellFieldSum_local`, `cellFieldSum_tileShift`, `continuous_cellFieldSum`,
+`abs_cellFieldSum_le`, `cornerDiff`, `sum_shift_corner`, `sum_cornerDiff_mul_prod`, `boxTest`,
+`boxTest_ne_zero`, `coordFn`, `mixedVariation`, `eq_sum_cornerDiff_mul_boxTest`,
+`ymExpect4D_sum_mul`, `prod_cellFieldSum_sub`, `abs_sum_mul_ymExpect4D_prod_le`,
+`sum_abs_boxTest_le`, `threeChannels`). *Separated products of smeared fields from the excess
+variance of their tiles.* For regions such that each function and the squares that read its
+region stay off the other regions, the mean of the product of the centred functions is the mean
+of the product of their centred conditional means (`ymExpect4D_prod_sub_const_eq`, with
+`regionCondExpect_sub_const`, `abs_ymExpect4D_le_indicator_add`,
+`abs_ymExpect4D_le_of_abs_le`). SEPARATED PRODUCTS: for one function in each of several
+different closed tiles, bounded by `K_t`, with the excess variance at least `−C_t` on events
+`E_t` for the tilts of the size at most `1/√C_t`, the mean of the product of the centred
+functions is in size at most the product of the numbers `2 e^{−1/2} √C_t` plus the product of the
+numbers `2 K_t` times the weight of the complement of the intersection of the events
+(`abs_ymExpect4D_prod_translate_sub_mean_le`, `abs_ymExpect4D_prod_family_sub_mean_le`, with
+`continuous_tileShift`). A smeared field whose test function stays one cell away from the faces
+of the base tile reads only the closed base tile, and its translate is the smeared field of the
+shifted cells (`val_lt_of_near`, `cellFieldSum_local`, `cellFieldSum_tileShift`,
+`continuous_cellFieldSum`, `abs_cellFieldSum_le`). SUMMATION BY PARTS: a function of several
+coordinates that vanishes past a bound is the sum over the corners of its mixed difference
+times the indicator of the box below the corner (`cornerDiff`, `sum_shift_corner`,
+`sum_cornerDiff_mul_prod`, `boxTest`, `boxTest_ne_zero`, `coordFn`,
+`eq_sum_cornerDiff_mul_boxTest`, `sum_abs_boxTest_le`). GENERAL TEST FUNCTIONS OF SEVERAL
+SEPARATED POINTS: for one point in each of several different tiles, a channel for each point
+and any function `g` of the points with its support in the cores of the tiles, the sum of `g`
+against the centred functions of the channels is in size at most the mixed variation of `g`
+(`mixedVariation`) times the bound of the separated products for the sums of the channels over
+boxes of the cores (`ymExpect4D_sum_mul`, `prod_cellFieldSum_sub`,
+`abs_sum_mul_ymExpect4D_prod_le`); no bound at a single site enters. The scalar field, the
+pseudoscalar field and the components of the stress tensor have the three properties that the
+statement asks of a channel (`threeChannels`). The lower bounds `−C_t` of the excess variance on
+the events `E_t` are hypotheses, and the bound keeps the term with the weight of the complement
+of the events. The statements hold for every compact group, every continuous class function
+that has the same value at a member and at its inverse, every real setting, and tori whose
+sides are even numbers of tiles; the functions are continuous and read only the closed base
+tile, the regions lie in the interiors of the tiles, and the events are measurable.
+
+**Proven** (`ymExpect4D_cut_nonneg`, `ReadsHalfFrom`, `halfWeight`, `continuous_halfWeight`,
+`halfWeight_reads`, `exp_tileSum_eq`, `tileSum_reflAtConf`, `torusTiltMean_reflAtConf`,
+`torusTiltMean_cut_nonneg`, `torusTiltMean_add`, `torusTiltMean_sq_add`,
+`two_mul_torusTiltCov_mirror_le`, `torusTiltCov_arrangement_le`, `torusTiltCov_combination_le`,
+`torusTiltCov_self_le`, `excessCondVar_le`, `torusTiltMean_closed_tile_chessboard`). *The tilted
+law is reflection positive at the faces of the tiles, and the sum of the copies has the largest
+variance.* Wilson's law is reflection positive at every hyperplane of a coordinate
+(`ymExpect4D_cut_nonneg`). The weight of the tilt by the sum of all copies of a function of the
+closed base tile is the weight of one half of the torus times its mirror image, at every face
+of the tiles (`ReadsHalfFrom`, `halfWeight`, `continuous_halfWeight`, `halfWeight_reads`,
+`exp_tileSum_eq`, `tileSum_reflAtConf`, `torusTiltMean_reflAtConf`); so THE TILTED LAW IS
+REFLECTION POSITIVE AT EVERY FACE OF THE TILES (`torusTiltMean_cut_nonneg`). THE MIRROR
+INEQUALITY OF THE VARIANCE: for two functions `A` and `B` of one half, twice the variance of
+`A` plus the mirror image of `B` is at most the sum of the variances of `A` and of `B`, each
+with its own mirror image added (`two_mul_torusTiltCov_mirror_le`, with `torusTiltMean_add`,
+`torusTiltMean_sq_add`). For one function of the closed base tile at each tile, the variance of
+the sum is at most the mean over the tiles of the variances of the sums of all copies of the
+one function (`torusTiltCov_arrangement_le`). THE SUM OF THE COPIES HAS THE LARGEST VARIANCE FOR
+ONE TILE: the variance of the combination of the copies of `H` with numbers `r_t` is at most the
+sum of the `r_t²` times the variance for one tile of the sum of the copies
+(`torusTiltCov_combination_le`). The covariances of `H` with its copies at the other tiles have
+a sum that is not negative, and the excess conditional variance is at most the conditional
+variance less the variance of `H` under the tilted law (`torusTiltCov_self_le`,
+`excessCondVar_le`); the chessboard of closed tiles holds under the tilted law
+(`torusTiltMean_closed_tile_chessboard`). No hypothesis is taken: the statements hold for every
+compact group, every continuous class function that has the same value at a member and at its
+inverse, every real setting, and tori whose sides are even numbers of tiles.
+
+**Proven** (`projMat`, `projMat_isStarProjection`, `projMat_mul_of_le`, `projMat_mulVec`,
+`projMat_apply`, `permMatrix_mul_projMat`, `setProj`, `setProj_isStarProjection`,
+`setProj_mul_eq_zero`, `trace_setProj_mul`, `projMat_mul_setProj`, `permMatrix_conj_setProj`,
+`TSite`, `TFace`, `red`, `red_add`, `red_shift`, `red_unshift`, `red_inj`, `curlLin`,
+`curlLin_apply`, `skewComp`, `skewComp_plane`, `skewComp_skew`, `skewComp_curlLin`,
+`sum_plane_skew`, `inner_curlLin`, `innerPot`, `allCurls`, `innerCurls`, `innerCurls_le`,
+`coDeriv_eq_zero`, `lap_eq_zero`, `value_le`, `harmonicPart_diag_le`, `coreAt`, `centre`,
+`translate`, `centre_add`, `centre_zero`, `centre_eq_zero_of_near`, `coreAt_centre_add`,
+`sum_coreAt_le`, `translate_curl`, `translate_symm`, `coreForm`, `trace_core_le`,
+`excessVariance_free_ge`, `excessVariance_free_ge_uniform`). *The excess variance of the free
+lattice field is bounded below at every side of the box.* This passage is on the free lattice
+field, the curl of a link function with a Gaussian law, and not on Wilson's law of a compact
+group. `projMat` and `setProj` are the projections on a subspace and on a set of coordinates as
+matrices; a permutation of the coordinates that keeps a subspace commutes with its projection
+(`projMat_isStarProjection`, `projMat_mul_of_le`, `projMat_mulVec`, `projMat_apply`,
+`permMatrix_mul_projMat`, `setProj_isStarProjection`, `setProj_mul_eq_zero`,
+`trace_setProj_mul`, `projMat_mul_setProj`, `permMatrix_conj_setProj`). `curlLin` is the curl
+of a link function on the torus of a side `M`, with its adjoint, the divergence (`TSite`,
+`TFace`, `red`, `red_add`, `red_shift`, `red_unshift`, `red_inj`, `curlLin_apply`, `skewComp`,
+`skewComp_plane`, `skewComp_skew`, `skewComp_curlLin`, `sum_plane_skew`, `inner_curlLin`,
+`innerPot`). `allCurls` is the space of the fields of the lattice without boundary and
+`innerCurls` that of the fields that are free when every link outside the box of a radius `t`
+is held (`innerCurls_le`); a curl orthogonal to `innerCurls` has components that are harmonic
+inside the box (`coDeriv_eq_zero`, `lap_eq_zero`). THE DIAGONAL OF THE HARMONIC PART INSIDE THE
+BOX: at a face with its base at most `r` from the centre, with `r + 2d + 1 ≤ t`, on a torus of
+a side above `4d`, the diagonal entry of the projection on `allCurls` less the projection on
+`innerCurls` lies between `0` and `64/d⁴` (`value_le`, `harmonicPart_diag_le`), and the trace of
+that difference over the faces of the core of the radius `r` is at most `384 ((2r + 1)/d)⁴`
+(`coreAt`, `centre`, `translate`, `centre_add`, `centre_zero`, `centre_eq_zero_of_near`,
+`coreAt_centre_add`, `sum_coreAt_le`, `translate_curl`, `translate_symm`, `coreForm`,
+`trace_core_le`).
+
+THE EXCESS VARIANCE. Cut the torus of the side `m l` into `m⁴` tiles of the side `l`; let the
+field be the curl of a link function with the action `(β/2)|F|²`, tilted by `a` times the sum
+over the tiles of `|F|²/2` on their cores, `|a| < β`. At every boundary field, the variance of
+the energy of the central core with the links outside the box held, less the variance for one
+tile of the sum of the energies of all cores, is at least
+
+    −( (3/2) β² e/μ⁴ + (1/2) (β² e/μ³)² ),        μ = β − |a|,   e = 384 ((2r + 1)/d)⁴
+
+(`excessVariance_free_ge`). ONE CONSTANT FOR EVERY SIDE: for the core of any radius `r`, the box
+of the radius `3r + 3` and tiles of a side at least `4r + 5`, the bound is
+`−(9216 β²/μ⁴ + 18874368 β⁴/μ⁶)`, with no power of `r` (`excessVariance_free_ge_uniform`). No
+hypothesis is taken. For this field the excess variance in the form of the tiles (the variance
+of the energy of the core with the outside of the box held, less the variance for one tile of
+the sum over all tiles) has a lower bound with one constant for every side. It is the
+counterpart for a Gaussian field of the lower bound that the passages on the moment clause take
+as a hypothesis for Wilson's law; it is not that hypothesis.
+
+**Proven** (`norm_sq_le_mul_norm_sq_starProjection`, `smul_pinnedCov_sub_proj_posSemidef`,
+`inv_mul_dotProduct_proj_le`, `tilt_le`, `coreProj`, `coreProj_isStarProjection`,
+`coreProj_mulVec`, `floor_core`, `variance_pinned_ge_floor`, `coreForm_zero`,
+`sum_coreForm_isStarProjection`, `excessVariance_free_ge_floor`). *The variance of the core of
+the free lattice field rises with the boundary field on the core.* This passage is on the free
+lattice field of the passage before it. In a real inner product space, if a vector `H` of a
+subspace has the inner product `|v|²` with `v` and `|H|² ≤ K |v|²`, then `|v|²` is at most `K`
+times the square norm of the projection of `v` on the subspace
+(`norm_sq_le_mul_norm_sq_starProjection`). For an action between `0` and `κ`, `κ` times the
+covariance on the range of a projection is at least the projection
+(`smul_pinnedCov_sub_proj_posSemidef`, `inv_mul_dotProduct_proj_le`), and the tilted unit action
+`β − a U` is at most `β + |a|` (`tilt_le`). THE FLOOR: on the torus of a side `M`, for `1 ≤ r`,
+`2r ≤ t`, `4r < M` and every curl `F`, the square norm of `F` on the faces of the box of the
+radius `r` is at most `315171` times the square norm of the projection of that field on the
+curls of the links of the box of the radius `t`; the constant holds none of `r`, `t`, `M`
+(`coreProj`, `coreProj_isStarProjection`, `coreProj_mulVec`, `floor_core`). So for an action
+between `0` and `κ` and the links outside the box of the radius `t` held, under the law with a
+mean `h` that is a curl the variance of the energy of the core is at least the variance under
+the law with the mean zero plus `1/(315171 κ)` times the square norm of `h` on the core
+(`variance_pinned_ge_floor`). THE EXCESS VARIANCE WITH THE FIELD OF THE BOUNDARY: for `r ≥ 1`,
+at every boundary field `h` that is a curl and every tilt `|a| < β`, with `μ = β − |a|`, the
+excess variance is at least
+
+    |h on the core|² / ( 315171 (β + |a|) )  −  ( 9216 β²/μ⁴ + 18874368 β⁴/μ⁶ )
+
+(`excessVariance_free_ge_floor`, with `coreForm_zero`, `sum_coreForm_isStarProjection`). No
+hypothesis is taken.
+
+**Proven** (`boxProbExpect_mul_eq_mul_boxProbExpect_sub_log`,
+`nonTreeIn_regInChartSet_weighted_integral_eq`, `nonTreeIn_regInChartSet_weighted_ratio_eq`).
+*The chart form of a conditional mean of a region, for any positive fine weight.* For a
+continuous potential `P` and a continuous function `w > 0`, the box mean of `w f` under `P` is
+the box mean of `w` under `P` times the box mean of `f` under `P − log w`
+(`boxProbExpect_mul_eq_mul_boxProbExpect_sub_log`). For a continuous positive weight `W_H` and a
+continuous function `F_H` of the fine field, the integral over the chart set of a region of
+kernel times Wilson's weight times `W_H F_H` is the integral of kernel times Wilson's weight
+times `W_H`, times the box mean of `F_H` at the chart field under the chart potential of the
+region less the logarithm of `W_H` at the chart field
+(`nonTreeIn_regInChartSet_weighted_integral_eq`); so the quotient of the two integrals is that
+box mean (`nonTreeIn_regInChartSet_weighted_ratio_eq`). The three statements are identities.
+The modulus, the couplings and the force constants of the chart potential of a level are not
+supplied by them.
+
+**Proven** (`annulusBox_nonnegPickup_ratio_of_flat`,
+`annulus_weighted_chartMean_ratio_two_exteriors`). *The ratio of the chart means of an annulus
+at two exteriors, for any positive fine weight.* On the chart box of the concentric annulus
+`concentricBlockAnnulus4D` with the parameter `m + 1 + r`, where `m + 1 = k N` for a `k ≥ 1` and
+`N` the macro step `expLayerMacroStep` at `ℓ₀/κ` and `γ`: if two continuous potentials have, in
+the coordinates of the shells, the modulus `κ` and the couplings `(ℓ₀, γ)`, and their
+difference has the force constants `(Λ₀, γ)`, then for a nonnegative continuous function of
+the innermost shell the box mean under the one potential is at most `e^{2 · blockRatioOsc}`
+times the box mean under the other (`annulusBox_nonnegPickup_ratio_of_flat`). So for two
+exteriors, a continuous positive weight `W_H` and a continuous function `F_H` of the fine field
+that reads the chart field as that function of the innermost shell at both exteriors: if the
+chart potentials of the region less the logarithm of `W_H`, at the chart fields of the two
+exteriors, have those three properties, the conditional mean of `F_H` on the chart set under
+kernel times Wilson's weight times `W_H` at the one exterior is at most
+`e^{2 · blockRatioOsc}` times that at the other
+(`annulus_weighted_chartMean_ratio_two_exteriors`). The three properties of the chart potential
+of a level, its modulus, its couplings and its force constants, are hypotheses of both
+statements. For the kernel with Wilson's weight, whose shells couple to their neighbours only,
+the ratio at two exteriors is held by `concentricBlockAnnulus_boxProbExpect_fading_and_ratio`
+under hypotheses of its own: a small sharpness of the kernel, small radii and clean collars.
+
 ### 7.3 Hyperoctahedral isotropy, Brillouin dispersion, Weyl `7/11` contraction, and the test-free midpoint reduction
 
 **Proven** (`siteCorr_offGrid_and_latticeSchwinger_signedPerm4_eq`,
@@ -17088,6 +20755,694 @@ identity distinguishes disjoint from coincident plaquettes; and under a Symanzik
 off-diagonal shells) the mixed correlators of the channels transform covariantly under
 `SO(4)` in the limit (`mtsr_cllc1_hso4_log_of_symanzik_covariant_kernel`,
 `mtsr_mgfw3a_hrot_sc_of_symanzik_covariant_kernel`).
+
+For two points the turns by any angle follow from a cold schedule, the convergence of the two-point
+functions and a bound on them from above (11.7, by hand).
+
+**Proven** (`posRoot`, `posRoot_pos`, `posRoot_sq`, `analyticAt_posRoot`,
+`eq_of_analytic_off_zero_of_eq_small`, `sqNorm`, `axisPoint`, `sqNorm_pos`, `sqNorm_update`,
+`sqNorm_eq_sq_add`, `sqNorm_axisPoint`, `axisPoint_ne_zero`, `continuous_sqNorm`,
+`continuous_axisPoint`, `eq_axisPoint_of_coords_ne_zero`, `eq_axisPoint_of_ne_zero`,
+`eq_of_sqNorm_eq`, `eq_of_sqNorm_eq_four`, `controlFn`, `continuous_controlFn`,
+`controlFn_eq_zero_of_small`, `analyticity_cannot_be_dropped`). *A function of two points that
+is round at short separations is round at every separation.* Let `S` be a real function of a
+displacement with finitely many coordinates (four, for a two-point function read in the
+difference of its two points), `sqNorm` the sum of the squares of the coordinates and `axisPoint`
+the point of one axis at a given coordinate (`sqNorm_pos`, `sqNorm_update`, `sqNorm_eq_sq_add`,
+`sqNorm_axisPoint`, `axisPoint_ne_zero`, `continuous_sqNorm`, `continuous_axisPoint`). Let `S`
+be analytic along every line parallel to a coordinate axis, at every point of the line whose
+moving coordinate is not zero; let it be continuous off the origin; and let it take one value at
+any two nonzero displacements of the same sum of squares below `r₀²`, for one `r₀ > 0`. Then it
+takes one value at any two nonzero displacements of the same sum of squares (`eq_of_sqNorm_eq`;
+with four coordinates, `eq_of_sqNorm_eq_four`). The three are hypotheses on `S` alone; no
+statement in two variables at once is among them.
+
+The steps. Two real functions that are analytic at every nonzero point and agree at the nonzero
+points of small square agree at every nonzero point (`eq_of_analytic_off_zero_of_eq_small`, the
+identity theorem on each half line). The value of `S` on one axis at the distance of `x` is
+written with the positive root `posRoot` (`posRoot_pos`, `posRoot_sq`, `analyticAt_posRoot`), so
+it is analytic along every coordinate line. One coordinate at a time, the agreement of `S` with
+it passes from the small values of that coordinate to all its nonzero values
+(`eq_axisPoint_of_coords_ne_zero`), and continuity gives every nonzero displacement
+(`eq_axisPoint_of_ne_zero`).
+
+The control. `controlFn` is zero where the sum of squares is below `1`, and beyond it the excess
+of the sum of squares over `1` times the square of the coordinate `0`. It is continuous
+(`continuous_controlFn`), it vanishes at the short separations (`controlFn_eq_zero_of_small`),
+and it takes two values at two points of the same sum of squares `4`
+(`analyticity_cannot_be_dropped`): without the analyticity the statement is false.
+
+**Proven** (`eq_on_Ioi_of_eq_small`, `AnalyticAlongSines`, `analyticAlongSines_of_analytic`,
+`eq_of_analyticAlongSines_of_eq_below`, `scalePt`, `rotPt`, `scalePt_self`, `scalePt_of_ne`,
+`scalePt_one`, `scalePt_injective`, `rotPt_fst`, `rotPt_snd`, `rotPt_of_ne`, `rotPt_neg_rotPt`,
+`rotPt_injective`, `rotPt_scalePt`, `rotPt_scalePt_scalePt`, `scaleCoord`, `rotPlane`,
+`scaleCoord_one`, `scaleCoord_injective`, `rotPlane_injective`, `rotPlane_scaleCoord`,
+`rotPlane_scalePlane`, `continuous_rotPlane`, `isOpen_setOf_injective`,
+`rot_eq_of_small_outside`, `rot_eq_of_planar_analyticAlongSines`, `controlFn`, `controlPt`,
+`continuous_controlFn`, `controlFn_eq_zero_of_small`, `rotPlane_quarter_fst`,
+`rotPlane_quarter_snd`, `rot_eq_cannot_drop_planar_analyticity`). *A function of many points
+that a turn leaves unchanged at short separations is left unchanged by it at every
+configuration of distinct points.* Let `S` be a real function of a configuration of finitely
+many points with finitely many coordinates. `scaleCoord` multiplies one coordinate of every
+point by a factor, and `rotPlane` turns every point by an angle `θ` in the plane of two
+coordinates `μ`, `ν` (for one point: `scalePt`, `rotPt`, with `scalePt_self`, `scalePt_of_ne`,
+`scalePt_one`, `rotPt_fst`, `rotPt_snd`, `rotPt_of_ne`). The turn by `−θ` undoes the turn by `θ`
+(`rotPt_neg_rotPt`); a turn commutes with the scaling of a coordinate outside its plane and with
+the scaling of both coordinates of its plane by one factor (`rotPt_scalePt`,
+`rotPt_scalePt_scalePt`, `rotPlane_scaleCoord`, `rotPlane_scalePlane`); scalings by a nonzero
+factor and turns keep distinct points distinct (`scalePt_injective`, `rotPt_injective`,
+`scaleCoord_injective`, `rotPlane_injective`, `scaleCoord_one`); the turn is continuous
+(`continuous_rotPlane`), and the configurations of distinct points are an open set
+(`isOpen_setOf_injective`).
+
+A function `h` of one real variable is `AnalyticAlongSines` when at every `t₀`, for every small
+`a > 0`, the function `φ ↦ h (t₀ + a sin φ)` is analytic on the line. An analytic function is
+(`analyticAlongSines_of_analytic`), and two such functions that agree below one number agree
+everywhere (`eq_of_analyticAlongSines_of_eq_below`). Let (1) for every coordinate `j` other than
+`μ`, `ν` and every configuration `x` of distinct points the function `c ↦ S (scaleCoord j c x)`
+be analytic on the positive half line; (2) on a set of configurations of distinct points that is
+dense in them and is mapped to itself by the turn, the function of `t` that scales both
+coordinates of the plane by `e^t` be analytic along sines; (3) `S` be continuous on the
+configurations of distinct points; (4) the turn leave `S` unchanged at the configurations of
+distinct points all of whose coordinates are below one `r₁ > 0` in size. Then the turn leaves `S`
+unchanged at every configuration of distinct points (`rot_eq_of_planar_analyticAlongSines`). The
+four are hypotheses; the second is analyticity in two coordinates at once, along the ray that
+scales both by one factor.
+
+The steps. Two functions analytic on the positive half line that agree near zero agree on the
+half line (`eq_on_Ioi_of_eq_small`). A turn commutes with the scaling of a coordinate outside its
+plane, so both sides are analytic in that scaling and agree at the small scales: one coordinate
+outside the plane at a time, the turn leaves `S` unchanged at every configuration of distinct
+points whose other coordinates are below `r₁` in size (`rot_eq_of_small_outside`). Along the ray
+that scales both coordinates of the plane the two sides are analytic along sines and agree at the
+small scales, hence everywhere; the dense set and the continuity give every configuration.
+
+The control. For one point in the plane and the quarter turn (`rotPlane_quarter_fst`,
+`rotPlane_quarter_snd`), `controlFn` is zero where the sum of the two squares is at most `1`, and
+beyond it the excess over `1` times the square of the first coordinate. It is continuous
+(`continuous_controlFn`), it vanishes at the short separations (`controlFn_eq_zero_of_small`),
+it meets (1), (3) and (4), and it takes two values at the point `controlPt` and at its quarter
+turn (`rot_eq_cannot_drop_planar_analyticity`): hypothesis (2) cannot be dropped.
+
+**Proven** (`strip`, `isOpen_strip`, `ofReal_mem_strip`, `summable_exp_neg_mul_abs`,
+`norm_cexp_neg_I_mul`, `norm_cexp_neg_I_mul_ofReal`, `continuous_cexp_neg_I_mul`,
+`norm_cexp_I_mul_le`, `one_div_two_pi_mul`, `circleCoeff`, `circleCoeff₂`, `norm_circleCoeff_le`,
+`twist`, `twist_add_two_pi`, `differentiableOn_twist`, `norm_circleCoeff_le_of_strip`,
+`norm_circleCoeff_le_exp`, `intervalIntegral_swap`, `circleCoeff_iterate`, `circleCoeff_comm`,
+`fourier_coe_two_pi`, `hasSum_circleCoeff`, `exists_differentiableOn_strip_of_separately`,
+`analyticOnNhd_of_strip`, `norm_sin_le_exp_abs_im`, `norm_sin_le_of_mem_strip`,
+`sineMap_mem_strip`, `abs_re_sineMap_le`, `abs_sineMap_le`,
+`analyticAlongSines_diag_of_strip_extensions`, `strip_extension_mul`,
+`continuous_scaleCoord_exp_exp`, `rot_eq_of_strip_extensions`,
+`rot_eq_of_strip_extensions_at_all`). *Analyticity in two coordinates at once from analyticity in
+each alone, and the turns of a function of many points from it.* `strip β` is the open strip
+`|Im z| < β` of the complex plane (`isOpen_strip`, `ofReal_mem_strip`), `circleCoeff` the Fourier
+coefficient over the period `2π` of a function on the line, and `circleCoeff₂` the double
+coefficient of a function of two variables.
+
+THE DIAGONAL OF A SEPARATELY ANALYTIC FUNCTION. Let `P` be a continuous complex function of two
+real variables. If for every real `ψ` the function `φ ↦ P φ ψ` is the restriction of a function
+differentiable on `strip β`, of the period `2π` and bounded by `M` there, and for every real `φ`
+the function `ψ ↦ P φ ψ` is such a restriction too, then the diagonal `φ ↦ P φ φ` is the
+restriction of a function differentiable on the strip of the half width `β / 8`
+(`exists_differentiableOn_strip_of_separately`). The steps: for `0 ≤ b < β` the `n`-th
+coefficient of such a restriction is at most `M e^{−b |n|}` (`norm_circleCoeff_le_exp`; the
+integral over one period may be taken at any height of the strip,
+`norm_circleCoeff_le_of_strip`, with the function `twist` and its rules `twist_add_two_pi`,
+`differentiableOn_twist`, and `norm_circleCoeff_le` for a bounded function); the double
+coefficient does not depend on the order of the two integrations (`circleCoeff_comm`, through
+`intervalIntegral_swap` and `circleCoeff_iterate`), so it decays in both indices; a continuous
+function of the period `2π` with summable coefficients is the sum of its Fourier series at every
+point (`hasSum_circleCoeff`, `fourier_coe_two_pi`); and the double series converges on the
+smaller strip (`summable_exp_neg_mul_abs`, `norm_cexp_neg_I_mul`, `norm_cexp_neg_I_mul_ofReal`,
+`continuous_cexp_neg_I_mul`, `norm_cexp_I_mul_le`, `one_div_two_pi_mul`).
+
+FROM SEPARATE STRIPS TO THE DIAGONAL ALONG SINES. Let `h` be a continuous real function of two
+real variables. If for every `T` there is one bound `M` such that for every `|w| ≤ T` the
+function `s ↦ h s w` is the restriction of a function differentiable on `strip ρ` and bounded by
+`M` at the points of the strip with `|Re z| ≤ T`, and the same holds for `w ↦ h s w` at every
+`|s| ≤ T`, then `t ↦ h t t` is analytic along sines
+(`analyticAlongSines_diag_of_strip_extensions`). The substitution `t₀ + a sin z` maps `strip 1`
+into `strip ρ` when `a exp 1 < ρ`, and its real part stays within `|t₀| + exp 1`
+(`sineMap_mem_strip`, `abs_re_sineMap_le`, `abs_sineMap_le`, `norm_sin_le_exp_abs_im`,
+`norm_sin_le_of_mem_strip`); a real function that is the restriction of a function
+differentiable on a strip is analytic on the line (`analyticOnNhd_of_strip`). The product
+`h s w = s w` meets the hypothesis (`strip_extension_mul`).
+
+THE TURNS. Let `S` be a real function of a configuration of finitely many points, and let a turn
+in the plane of the coordinates `μ`, `ν` be given. Let (1) `S` be analytic in the scaling of each
+coordinate outside the plane, on the positive half line; (2) on a set of configurations of
+distinct points, dense in them and mapped to itself by the turn, the function `h s w`, the value
+of `S` at the configuration with the coordinate `μ` scaled by `e^s` and the coordinate `ν` scaled
+by `e^w`, meet the two strip hypotheses above (it is continuous,
+`continuous_scaleCoord_exp_exp`); (3) `S` be continuous on the configurations of distinct points;
+(4) the turn leave `S` unchanged at the configurations of distinct points with all coordinates
+below one `r₁ > 0` in size. Then the turn leaves `S` unchanged at every configuration of distinct
+points (`rot_eq_of_strip_extensions`; with the strip hypotheses at every configuration of
+distinct points and no dense set, `rot_eq_of_strip_extensions_at_all`). The four are hypotheses.
+Each strip hypothesis is analyticity in one logarithmic scale with the other scale real; no
+statement in two complex variables is among them.
+
+**Proven** (`o4EquivN_one_apply`, `o4EquivN_mul_apply`, `injective_o4EquivN`,
+`injective_of_injective_o4EquivN`, `continuous_o4EquivN_left`, `o4EquivN_rot01Orthogonal`,
+`symmetrySubmonoid`, `mem_symmetrySubmonoid`, `isClosed_symmetrySubmonoid`,
+`o4_invariant_of_one_turn_at_short_separations`, `zeroOnCoincidences`,
+`zeroOnCoincidences_o4EquivN`, `zeroOnCoincidences_o4_invariant`). *Every turn of a function of
+many points, from one turn at short separations.* Let `S` be a real function of a configuration
+of `k` points of the four-dimensional space. Let (1) `S` be continuous on the configurations of
+distinct points; (2) the twenty-four permutations of the axes leave `S` unchanged there; (3) `S`
+be analytic in the scaling of the axes `2` and `3`, on the positive half line; (4) at every
+configuration of distinct points the scalings of the axes `0` and `1` meet the two strip
+hypotheses of the statement before this one, in the logarithms of the two scales, with bounds
+uniform on their bounded sets; (5) for one angle `θ` with `cos θ = 3/5` and `sin θ = 4/5` the
+turn by `θ` in the plane of the axes `0`, `1` leave `S` unchanged at the configurations of
+distinct points all of whose coordinates are below one `r₁ > 0` in size. Then every element of
+`O(4)` leaves `S` unchanged at every configuration of distinct points
+(`o4_invariant_of_one_turn_at_short_separations`). The function `zeroOnCoincidences`, which is
+`S` at the configurations of distinct points and zero at the others, is then unchanged under
+`O(4)` at every configuration (`zeroOnCoincidences_o4_invariant`, by
+`zeroOnCoincidences_o4EquivN`): the form in which the midpoint clause asks its kernels. The five
+are hypotheses.
+
+The steps. The rotation with the cosine `cos θ` and the sine `sin θ` in the plane of the axes
+`0`, `1` acts on a configuration as `rotPlane` (`o4EquivN_rot01Orthogonal`), so
+`rot_eq_of_strip_extensions_at_all` gives the turn by `θ` at every configuration of distinct
+points. The elements of `O(4)` that leave `S` unchanged at the configurations of distinct points
+form `symmetrySubmonoid` (`mem_symmetrySubmonoid`; the action on configurations has the rules
+`o4EquivN_one_apply`, `o4EquivN_mul_apply`, `injective_o4EquivN`,
+`injective_of_injective_o4EquivN`, `continuous_o4EquivN_left`). It is closed
+(`isClosed_symmetrySubmonoid`), it holds the permutations of the axes and that one rotation, and
+a closed submonoid of `O(4)` that holds them is all of `O(4)`
+(`closedSubmonoid_perm_and_rot01_eq_top`).
+
+**Proven** (`cos_pos_of_abs_lt`, `cos_le_cos_of_abs_le`, `one_lt_half_pi`, `semigroupBound`,
+`cE_core_le`, `cE_le_semigroupBound`, `strip_extension_of_semigroup`, `expGaps`, `expGaps_re`,
+`norm_expGaps`, `expGaps_mem_halfN`, `differentiable_expGaps`, `expGaps_ofReal`, `wordStrip`,
+`differentiableOn_wordStrip`, `wordStrip_ofReal`, `wordBound`, `wordBound_nonneg`,
+`norm_wordStrip_le`, `ReadByWords`, `strip_extension_of_readByWords`, `permConf`,
+`o4EquivN_ofPerm`, `injective_permConf`, `permConf_scaleCoord`, `scaleCoord_comm`,
+`scale_exchange`, `o4_invariant_of_one_direction`, `o4_invariant_of_words_of_one_direction`,
+`zeroOnCoincidences_o4_invariant_of_words`). *The strip hypotheses from the semigroup of one
+direction, in the form of a system of words; one direction is enough.* ONE GAP. For a symmetric
+contraction semigroup `T` on a Hilbert space, vectors `u`, `v` and `τ > 0`, the function
+`s ↦ ⟨u, T(e^s τ) v⟩` is the restriction to the line of the pairing with the semigroup at the
+complex time `e^z τ`, a function differentiable on `strip ρ` for `ρ < π/2` and bounded by
+`‖u‖ ‖v‖` times `semigroupBound` at its points with `|Re z| ≤ T₀`
+(`strip_extension_of_semigroup`, `cE_le_semigroupBound`, `cE_core_le`, `cos_pos_of_abs_lt`,
+`cos_le_cos_of_abs_le`, `one_lt_half_pi`).
+
+EVERY NUMBER OF GAPS. Let `W` be a system of words with its laws, its adjoint, a symmetric
+semigroup, the growth bound and a dense span of vectors. `wordStrip` is the pairing of a vector
+`u` with the vector of a word at the gaps `e^z τ` (`expGaps`, with `expGaps_re`, `norm_expGaps`,
+`expGaps_mem_halfN`, `differentiable_expGaps`, `expGaps_ofReal`: for `|Im z| < π/2` the gaps have
+positive real parts). It is differentiable on `strip ρ` for `ρ < π/2`
+(`differentiableOn_wordStrip`), at a real point it is the pairing with the vector of the word at
+the real gaps (`wordStrip_ofReal`), and at the points of the strip with `|Re z| ≤ T` it is at
+most `‖u‖` times `wordBound` (`norm_wordStrip_le`, `wordBound_nonneg`), a number fixed by a bound
+of the sum of the orders of the letters and a bound of the product of their sizes.
+
+A function `h` of two real variables is `ReadByWords` when at every `w` the function `s ↦ h s w`
+is such a pairing, with gaps that do not depend on `w` and with the vector, the orders and the
+sizes bounded on the bounded sets of `w`. For such a function, for every `T` there is `M` such
+that for every `|w| ≤ T` the function `s ↦ h s w` is the restriction of a function
+differentiable on `strip ρ` and bounded by `M` at its points with `|Re z| ≤ T`
+(`strip_extension_of_readByWords`): the strip hypothesis of the two statements before this one.
+
+ONE DIRECTION IS ENOUGH. `permConf` is a configuration with its axes permuted (`o4EquivN_ofPerm`,
+`injective_permConf`). A permutation of the axes carries the scaling of one axis to the scaling
+of another (`permConf_scaleCoord`), the scalings of two axes commute (`scaleCoord_comm`), and the
+exchange of the axes `0`, `1` exchanges their two scalings (`scale_exchange`). So the conclusion
+of `o4_invariant_of_one_turn_at_short_separations` follows from the continuity, the permutations
+of the axes, the one turn at short separations and the strip hypothesis for the scaling of the
+axis `0` alone, uniform on the bounded sets of the scale of the axis `1`
+(`o4_invariant_of_one_direction`). It follows as well when at every configuration of distinct
+points the scaling of the axis `0` is read by the words of `W`, uniformly on the bounded sets of
+the scale of the axis `1` (`o4_invariant_of_words_of_one_direction`; for the function that is
+zero at the coincidences, `zeroOnCoincidences_o4_invariant_of_words`). In each statement the
+properties its sentence names are hypotheses.
+
+**Proven** (`readByWords_bounded`, `norm_cexp_I_mul_le`, `exists_periodic_extension_of_tendsto`,
+`window`, `ofReal_mem_window`, `sineMap_mem_window`, `exists_sine_extension_of_limits`,
+`analyticAlongSines_of_limits`, `analyticAlongSines_diag_of_limits`, `GenPos`,
+`injective_of_coord`, `coord_scaleCoord_injective`, `coord_rotPlane_injective`,
+`rot_eq_of_small_outside_genPos`, `rot_eq_of_general_position`, `eventually_add_mul_ne_zero`,
+`nudge`, `nudge_apply`, `tendsto_nudge`, `index_sub_ne_zero`, `eventually_genPos_of_pairs`,
+`eventually_genPos_nudge`, `eventually_genPos_rot_nudge`, `mem_closure_genPos`,
+`o4_invariant_of_limits_in_one_direction`). *The turns from limits of bounded extensions at the
+configurations in general position.* THE CONTROL OF THE WORDS. A function read by the words of a
+system with the growth bound is bounded in its first variable on the whole line, at every value
+of the second (`readByWords_bounded`). A function of several points that is not bounded where
+two points that differ in the coordinate `0` alone are scaled together is therefore not read by
+words at that configuration: the hypothesis of `o4_invariant_of_words_of_one_direction` is met
+only by functions bounded at the coincidences. The statements that follow ask the analytic side
+at the configurations in general position alone.
+
+THE LIMIT. Let functions `Φ_n` be differentiable on the strip of the half width `1`, of the
+period `2π` and bounded there by one `M`, and let them converge at every real point to a
+continuous `P`. Then `P` is the restriction of a function differentiable on the strip of the
+half width `1/4`, of the period `2π`, bounded by `M` times the sum of `e^{−|n|/4}` over the
+integers (`exists_periodic_extension_of_tendsto`, with `norm_cexp_I_mul_le`). `window` is the
+part of a strip whose points have real parts below `T` in size (`ofReal_mem_window`,
+`sineMap_mem_window`). A continuous function that on every window is the limit, at the real
+points, of functions differentiable and bounded by one constant on the window is analytic along
+sines (`analyticAlongSines_of_limits`, through `exists_sine_extension_of_limits`); so is the
+diagonal of a function of two variables with such limits in each variable, the bound uniform in
+the other variable on bounded sets (`analyticAlongSines_diag_of_limits`).
+
+GENERAL POSITION. A configuration is in `GenPos` when along every axis the coordinates of its
+points are pairwise distinct. Points whose coordinates along one axis are pairwise distinct are
+distinct (`injective_of_coord`); a scaling by a nonzero factor keeps the coordinates along an
+axis distinct (`coord_scaleCoord_injective`), and a turn keeps the coordinates along an axis
+outside its plane (`coord_rotPlane_injective`). The turn in a plane leaves `S` unchanged at a
+configuration of distinct points when the scalings are analytic along sines at the
+configurations whose coordinates along the scaled axis are pairwise distinct, `S` is continuous
+on the configurations of distinct points, the turn leaves `S` unchanged at short separations,
+and the configuration is in the closure of the configurations in general position whose turn is
+in general position (`rot_eq_of_general_position`, with the step
+`rot_eq_of_small_outside_genPos`). Every configuration of points of the four-dimensional space
+is in that closure for the turn of the cosine `3/5` and the sine `4/5` in the plane of the axes
+`0`, `1` (`mem_closure_genPos`): the point of the index `i` is moved by `i/(n+1)` along every
+axis (`nudge`, `nudge_apply`, `tendsto_nudge`, `index_sub_ne_zero`,
+`eventually_add_mul_ne_zero`, `eventually_genPos_of_pairs`, `eventually_genPos_nudge`,
+`eventually_genPos_rot_nudge`).
+
+THE STATEMENT. Let `S` be a real function of `k` points of the four-dimensional space, continuous
+on the configurations of distinct points and unchanged there by the permutations of the axes;
+let the turn of the cosine `3/5` and the sine `4/5` in the plane of the axes `0`, `1` leave it
+unchanged at the configurations of distinct points all of whose coordinates are below one
+`r₁ > 0` in size; and at every configuration whose coordinates `0` are pairwise distinct, on
+every window, let the function of `s` that scales the axis `0` by `e^s`, with the axis `1` scaled
+by `e^w`, be the limit at the real points of functions differentiable and bounded by one constant
+on the window, the constant uniform in `|w| ≤ T`. Then every element of `O(4)` leaves `S`
+unchanged at every configuration of distinct points (`o4_invariant_of_limits_in_one_direction`).
+The four are hypotheses.
+
+**Proven** (`boxBound`, `norm_cw_le_boxBound`, `MCStanding`, `mcWordSys_tubeHyp_of_standing`,
+`inner_vac_bumpWord_eq`, `exists_pos_le_of_pos`, `gapD_scale`, `gapT_scale`, `gapY_scale`,
+`mcNuL_bump`, `window_limits_of_bump_words`, `exists_perm_gapD_pos`,
+`o4_invariant_of_bump_words`). *The turns of the functions of the points of a multi-channel
+family, from its words of bumps.* `MCStanding` holds the standing hypotheses on a multi-channel
+family with its Wick phases and its translations in space: the symmetry under the permutations
+of the points, the reflection of the time, reality, the Wick phases, the growth on the shells,
+and the translations with their four laws. Under them the system of words of the family has its
+tube hypotheses (`mcWordSys_tubeHyp_of_standing`); no cone hypothesis is among them. The pairing
+of the vacuum with the vector of the word of one bump in each of its `m + 1` places, at the gaps
+and the space differences of a configuration whose time gaps are above twice the radius of the
+bumps, is the family on the product of the bumps centred at the configuration
+(`inner_vac_bumpWord_eq`; the size of one bump letter is `mcNuL_bump`). The vector of a word at
+complex gaps whose real parts are at least `g` and whose norms are at most `Z` is bounded by
+`boxBound`, one constant for all letters with bounded orders and sizes (`norm_cw_le_boxBound`).
+
+THE SUPPLY OF THE LIMITS. Let `S` be a function of the points such that at every configuration
+ordered in time the family on the products of bumps centred at it converges, as the radius of
+the bumps goes to zero, to the product of the Wick phases times `S`. Then at every configuration
+`u` ordered in time, for every `T` there is `M` such that for every `|v| ≤ T` there are functions
+differentiable on the window `|Im z| < ρ`, `|Re z| < T` and bounded there by `M` that converge,
+at every real `|s| < T`, to `S` at `u` with the axis `0` scaled by `e^s` and the axis `1` scaled
+by `e^v` (`window_limits_of_bump_words`). The functions are the words of bumps at the gaps `e^z`
+times the time differences of `u`, less a margin of twice the radius (`gapD_scale`, `gapT_scale`,
+`gapY_scale`: the space differences do not see the scaling of the axis `0`; a floor of the
+gaps: `exists_pos_le_of_pos`).
+
+THE STATEMENT. Let functions `Sf β` of `m + 1` points, one for each tuple `β` of channels, be
+continuous on the configurations of distinct points, unchanged there by the permutations of the
+axes, covariant under the permutations of the points with their channels, limits of the family
+on the products of bumps at the configurations ordered in time, and unchanged by the one turn of
+the cosine `3/5` and the sine `4/5` in the plane of the axes `0`, `1` at the configurations all
+of whose coordinates are below one `r₁ > 0` in size. Under `MCStanding`, every element of `O(4)`
+leaves every `Sf β` unchanged at every configuration of distinct points
+(`o4_invariant_of_bump_words`; a configuration whose times are pairwise distinct is ordered in
+time by a permutation of its points, `exists_perm_gapD_pos`). The five properties and the
+standing hypotheses are the hypotheses of the statement; the one turn at short separations is
+among them.
+
+**Proven** (`smear`, `hasFDerivAt_smear`, `contDiff_smear`, `norm_smear_le`, `quad`, `quad_o4`,
+`sq_coord_le_quad`, `norm_le_one_of_quad_le_one`, `contDiff_quad`, `bump`, `bump_o4`,
+`bump_nonneg`, `norm_le_one_of_bump_ne_zero`, `contDiff_bump`, `support_bump_subset`,
+`tsupport_bump_subset`, `hasCompactSupport_bump`, `integral_bump_pos`, `orbitMean`,
+`orbitMean_o4`, `measurable_uncurry_orbit`, `measurable_orbitMean`, `abs_orbitMean_sub_le`,
+`isoKernel`, `isoKernel_o4`, `abs_orbitMean_le`, `locallyIntegrable_orbitMean_smul`,
+`norm_smul_sub_le_of_norm_le_one`, `abs_isoKernel_sub_le`, `hasFDerivAt_smear_smul`,
+`fderiv_isoKernel`, `fderiv_fderiv_isoKernel`, `contDiff_isoKernel`,
+`exists_invariant_kernel_at_resolution`, `resol`, `one_le_logBase`, `resol_pos`,
+`resol_succ_le`, `tendsto_logBase`, `tendsto_resol_succ`, `eventually_le_resol`,
+`exists_seq_of_eventually`, `euclidNormSq4_le_of_norm_le`, `norm_o4EquivN_le`,
+`mem_offDiagShell4D_half_of_near`, `euclidNormSq4_le_of_near`, `o4EquivN_mem_offDiagShell4D`,
+`cellIdx_midpoint`, `norm_midpoint_cell_sub_le`, `OnShell`, `OnShell.half`, `KernelClause`,
+`ResolutionInvariance`, `kernelClause_of_resolutionInvariance`,
+`resolutionInvariance_of_kernelClause`, `kernelClause_iff_resolutionInvariance`, `rungCorr`,
+`exists_bound_rungCorr`, `testFreeOffDiagMidpoint_iff_kernelClause`,
+`kernelClause_rungCorr_iff`, `testFreeOffDiagMidpoint_iff_resolutionInvariance`). *The midpoint
+clause is the invariance of the correlators at a logarithmic resolution.* THE KERNEL AT A SCALE.
+`smear` of a function `g` by a function `Ψ` is the integral over `t` of `g(t) Ψ(w − t)`; for a
+`Ψ` of compact support its derivative is the smear of the derivative of `Ψ`
+(`hasFDerivAt_smear`, `hasFDerivAt_smear_smul`, `contDiff_smear`), and it is at most a bound of
+`g` where `Ψ(w − t)` is not zero times the integral of the norm of `Ψ` (`norm_smear_le`). `quad`
+is the sum of the squares of all coordinates of a configuration, unchanged under `O(4)`
+(`quad_o4`, `sq_coord_le_quad`, `norm_le_one_of_quad_le_one`, `contDiff_quad`), and `bump` is a
+smooth function of it that is not negative, vanishes off the unit ball and is unchanged under
+`O(4)` (`bump_o4`, `bump_nonneg`, `norm_le_one_of_bump_ne_zero`, `contDiff_bump`,
+`support_bump_subset`, `tsupport_bump_subset`, `hasCompactSupport_bump`, `integral_bump_pos`).
+`orbitMean` of a function `u` is its mean over the orbit of a configuration under `O(4)`: it is
+unchanged under `O(4)`, measurable, bounded by a bound of `u`, and within `ε` of a number if `u`
+is so at every turn (`orbitMean_o4`, `measurable_uncurry_orbit`, `measurable_orbitMean`,
+`abs_orbitMean_le`, `abs_orbitMean_sub_le`, `locallyIntegrable_orbitMean_smul`). `isoKernel` is
+the mean over the orbits smeared with the bump at a scale `h` (`isoKernel_o4`,
+`abs_isoKernel_sub_le`, `norm_smul_sub_le_of_norm_le_one`, `fderiv_isoKernel`,
+`fderiv_fderiv_isoKernel`, `contDiff_isoKernel`). So for every number `k` of points there are
+`C₁`, `C₂` such that for every bounded measurable function `u` of the configurations and every
+`h > 0` there is a twice continuously differentiable `K`, unchanged under `O(4)`, with: at every
+`y`, if `u` is within `ε` of a number `c` at every turn of every point within `h` of `y`, then
+`K(y)` is within `ε` of `c`; and if `|u| ≤ M` at those points, then `|K(y)| ≤ M` and the first
+two derivatives of `K` at `y` are at most `C₁ M / h` and `C₂ M / h²`
+(`exists_invariant_kernel_at_resolution`).
+
+THE CLAUSE AND THE INVARIANCE AT ONE NUMBER OF POINTS. `resol a q` is the inverse of
+`(1 + |log a|)^q` (`one_le_logBase`, `resol_pos`, `resol_succ_le`, `tendsto_logBase`,
+`tendsto_resol_succ`; the spacing is below every resolution from a rung on,
+`eventually_le_resol`). For functions `S(m)` of `k` cells at the spacings `a(m)`, `KernelClause`
+is the midpoint clause at this `k`, and `OnShell` says that the midpoints of a tuple of cells
+lie on a shell, within a radius (`OnShell.half`, `cellIdx_midpoint`,
+`norm_midpoint_cell_sub_le`, `mem_offDiagShell4D_half_of_near`, `euclidNormSq4_le_of_near`,
+`euclidNormSq4_le_of_norm_le`, `norm_o4EquivN_le`, `o4EquivN_mem_offDiagShell4D`).
+`ResolutionInvariance` says: on every shell there are `C ≥ 0`, `p`, `q` such that, eventually in
+the rung, `|S(m)| ≤ C (1 + |log a(m)|)^p` on the shell, and, for every `ε > 0`, eventually in the
+rung, the values of `S(m)` at two tuples of cells differ by at most `ε` whenever the midpoints of
+the second are within `resol a(m) q` of a turn of the midpoints of the first. For spacings that
+are positive and tend to zero, and functions `S(m)` bounded at every rung,
+
+    KernelClause a S    if and only if    ResolutionInvariance a S        (`kernelClause_iff_resolutionInvariance`),
+
+by `kernelClause_of_resolutionInvariance` (the kernel of a rung is the kernel above for the
+function of the cells, at the scale `resol a(m) (q + 1) / 4`; `exists_seq_of_eventually`) and
+`resolutionInvariance_of_kernelClause` (the mean value inequality for the kernel).
+
+FOR WILSON'S CORRELATORS. `rungCorr` is the `k`-point function of the rescaled cube field at a
+rung, at `k` cells; at every rung it takes finitely many values (`exists_bound_rungCorr`). The
+midpoint clause of the second premise, in its form with no test function, is `KernelClause` of
+`rungCorr` at every `k ≥ 2` (`testFreeOffDiagMidpoint_iff_kernelClause`). So for `0 < ℓ`, every
+faithful carrier, every schedule of settings and all exponents of the tori, the clause at one
+`k` holds if and only if `rungCorr` is invariant at a logarithmic resolution
+(`kernelClause_rungCorr_iff`), and the midpoint clause holds if and only if that is so at every
+`k ≥ 2` (`testFreeOffDiagMidpoint_iff_resolutionInvariance`). No hypothesis is taken on Wilson's
+law: the invariance of the correlators at a logarithmic resolution is what the clause asks.
+
+**Proven** (`injective_of_mem_offDiagShell4D`, `exists_shell_of_injective`,
+`euclidNormSq4_o4EquivN_le`, `onShell_of_near`, `tendsto_midpoint_cell`,
+`eventually_onShell_of_tendsto`, `eventually_mul_le_resol`, `ShellBound`, `ShellModulus`,
+`CellLimit`, `cauchySeq_of_eventually_near`, `exists_cellLimit_subseq`, `CellLimit.continuousAt`,
+`InvariantLimits`, `invariantLimits_of_resolutionInvariance`, `exists_subseq_midpoints`,
+`exists_subseq_turns`, `tendsto_turned`, `tendsto_abs_sub_of_cellLimit`,
+`resolutionInvariance_of_invariantLimits`, `resolutionInvariance_iff_invariantLimits`,
+`kernelClause_iff_invariantLimits`, `shellBound_rungCorr_of_offDiag_bound`,
+`kernelClause_rungCorr_iff_invariantLimits`, `testFreeOffDiagMidpoint_iff_invariantLimits`).
+*With a bound and a common modulus on the shells, the midpoint clause is the invariance of the
+limits of the correlators.* For functions `S(m)` of `k` cells at the spacings `a(m)`:
+`ShellBound` says that on every shell `|S(m)|` is at most one constant, eventually in the rung;
+`ShellModulus` says that on every shell, for every `ε > 0` there is `η > 0` such that,
+eventually in the rung, the values of `S(m)` at two tuples of cells are within `ε` of each other
+if their midpoints are within `η`. A function `G` of the configurations is a `CellLimit` along a
+subsequence of the rungs when at every configuration `x` of pairwise distinct points, along all
+cells whose midpoints at the spacings of the subsequence tend to `x`, the values tend to `G(x)`.
+
+THE EXTRACTION. With a bound and a common modulus on the shells, every subsequence of the rungs
+has a further subsequence along which there is a limit (`exists_cellLimit_subseq`, with
+`cauchySeq_of_eventually_near`, `tendsto_midpoint_cell`, `exists_shell_of_injective`,
+`injective_of_mem_offDiagShell4D`); with the modulus, a limit is continuous at every
+configuration of pairwise distinct points (`CellLimit.continuousAt`). `InvariantLimits` says
+that every limit is unchanged under `O(4)`.
+
+The invariance at a logarithmic resolution passes to every limit, with neither the bound nor
+the modulus (`invariantLimits_of_resolutionInvariance`). With the bound and the modulus on the
+shells, the invariance of every limit gives the invariance at the resolution `resol a 1`
+(`resolutionInvariance_of_invariantLimits`; its steps are `exists_subseq_midpoints`,
+`exists_subseq_turns`, `tendsto_turned`, `tendsto_abs_sub_of_cellLimit`,
+`eventually_onShell_of_tendsto`, `onShell_of_near`, `euclidNormSq4_o4EquivN_le`,
+`eventually_mul_le_resol`). So, with a bound and a common modulus on the shells,
+
+    ResolutionInvariance a S    if and only if    InvariantLimits a S        (`resolutionInvariance_iff_invariantLimits`),
+
+and the clause at one number of points holds if and only if every limit is unchanged under
+`O(4)` (`kernelClause_iff_invariantLimits`). For Wilson's correlators the bound on the shells
+follows from the bound of the `k`-point functions off the diagonal, in the form in which the
+moment clause gives it (`shellBound_rungCorr_of_offDiag_bound`); and for `0 < ℓ`, with a bound
+and a common modulus on the shells, the clause at one `k` and the midpoint clause at every
+`k ≥ 2` are the invariance of the limits (`kernelClause_rungCorr_iff_invariantLimits`,
+`testFreeOffDiagMidpoint_iff_invariantLimits`). The bound and the common modulus on the shells
+are hypotheses of these statements, and so is the invariance of the limits.
+
+**Proven** (`AnalyticAlongSines.sum_const_mul`, `window_limits_sum`,
+`turn_of_small_outside_genPos`, `turn_of_general_position`, `covarianceSubmonoid`,
+`mem_covarianceSubmonoid`, `isClosed_covarianceSubmonoid`, `permConf_swap_permConf_swap`,
+`LimitsAlongAxisZero`, `continuous_scalings`, `analyticAlongSines_axis_zero`,
+`coord_permConf_swap_injective`, `analyticAlongSines_axis`, `analyticAlongSines_plane`,
+`turn_of_family`, `o4_covariant_of_limits_in_one_direction`,
+`o4_invariant_of_trivial_representation`). *The turns of a finite family of functions of many
+points that mix under a representation, from one turn at short separations.* The components of
+a tensor field are not unchanged by a turn: a permutation of the axes and a turn mix them by
+constant matrices. Let `D` be a continuous homomorphism of `O(4)` into the real matrices on a
+finite index type, and `S(β)` a family of real functions of `k` points of the four-dimensional
+space, one for each index `β`. `covarianceSubmonoid` holds the elements `Q` of `O(4)` with
+
+    S(β)(Q x)  =  Σ_γ  D(Q)(β, γ) · S(γ)(x)        at every configuration x of distinct points
+
+(`mem_covarianceSubmonoid`); it is closed when `D` and the family are continuous
+(`isClosed_covarianceSubmonoid`). `LimitsAlongAxisZero` is, for one member, the hypothesis of
+limits of bounded extensions in the scaling of the axis `0` of the statement on one function.
+
+THE STATEMENT. Let the family be continuous on the configurations of distinct points and
+covariant with `D` under the twenty-four permutations of the axes; let every member have limits
+of bounded extensions along the axis `0`; and let the one turn of the cosine `3/5` and the sine
+`4/5` in the plane of the axes `0`, `1` act by its matrix at the configurations of distinct
+points all of whose coordinates are below one `r₁ > 0` in size. Then the equality of the display
+holds for every `Q` of `O(4)`, every index and every configuration of distinct points
+(`o4_covariant_of_limits_in_one_direction`). With one function and the trivial representation
+it is the statement on one function (`o4_invariant_of_trivial_representation`). The four are
+hypotheses; the one turn at short separations is among them.
+
+The steps. If the turn in a plane carries a function `S` to a function `H` at the configurations
+under `r₁`, both continuous on the configurations of distinct points and analytic along sines in
+the scalings of the axes, it carries `S` to `H` at every configuration of distinct points in the
+closure of the general position (`turn_of_small_outside_genPos`, `turn_of_general_position`).
+Limits of bounded extensions on a window pass to finite combinations with constant coefficients
+(`window_limits_sum`), and so does analyticity along sines (`AnalyticAlongSines.sum_const_mul`).
+The scaling of an axis of a member is a combination with constant coefficients of the scalings
+of the axis `0` at the exchanged configuration (`permConf_swap_permConf_swap`,
+`coord_permConf_swap_injective`, `continuous_scalings`), so the scalings of every axis and of
+the plane of the axes `0`, `1` are analytic along sines (`analyticAlongSines_axis_zero`,
+`analyticAlongSines_axis`, `analyticAlongSines_plane`), and the one turn holds at every
+separation (`turn_of_family`).
+
+**Proven** (`kform`, `kform_single`, `push`, `push_single`, `push_push`, `push_id`,
+`kform_push_apply`, `kform_apply`, `form_ext`, `kform_push`, `kform_push_push`, `Motion`, `datum`,
+`vec`, `inner_vec`, `vec_o`, `hcont`, `spc`, `spc_embed`, `norm_spc`, `spc_zero`, `spc_add`,
+`denseRange_embed`, `tendsto_spc_embed`, `continuous_spc`, `rep`, `spaceRep`, `uni`, `laws`,
+`massless`, `time_vec`, `space_vec`, `clm_ext_vec`, `null_of_vec`, `push_pow`, `push_eq_sum`,
+`ins_bdd`, `insOp`, `norm_insOp_le`, `insOp_vec`, `insOp_star`, `Word`, `ins`, `kern`,
+`OneMirror`, `isWord_mv`, `map_mir_mv`, `map_mir_mir`, `neg_conj_ofReal`, `neg_conj_axis`, `tmv`,
+`smv`, `tmv_coe`, `insW`, `insW_iterate`, `kern_symm`, `kern_tmv`, `kern_insW`, `motion`,
+`front_eighth`, `isWord_eighth`, `turned_shift`, `second_reading`, `exists_into_cone`,
+`cone_side`, `cone`, `rateOf`, `rateOf_nonneg`, `rate_nonneg`, `growth`, `insB`, `insB_eq`,
+`insB_vec`, `insB_star`, `norm_insB_le`, `evp`, `evm`, `ev_time`, `ev_move`, `insB_shift`,
+`lightSystem`, `turn_of_two_mirrors`).
+*The turns of a function of labelled places of the plane with two mirrors.* The plane has the
+time as its first direction. Let `g` be a function of the finite lists of places of the plane,
+each with a label. `OneMirror` says what one mirror of the time gives. The function is one at the
+empty list; at every list of pairwise distinct places it is unchanged under the order of the
+list, the moves of the plane and the mirror; and for finitely many words `w(i)`, lists of
+pairwise distinct places of positive time, and real numbers `c(i)`,
+
+    Σ over i and j of  c(i) c(j) g( the mirror image of w(i), then w(j) )  ≥  0.
+
+It is bounded and continuous as the second word is moved on in time and along the axis of the
+space. For every label there is a number `R` such that, when `n` new letters with this label are
+put in front of a word one after the other, each at the time `q` with the letters before it moved
+on by `2q`, the value of `g` at the new word and its mirror image is at most `C` times
+
+    ( R (1 + q^(−κ)) )^(2n),        `C` free of `n`.
+
+THE STATEMENT. Let `g` have a mirror, and let the function of the lists turned by an eighth of
+the circle have one too, both with one `κ`, `0 ≤ κ < 4`; let `g` be unchanged under a quarter
+turn and continuous along the turns. Then `g` is unchanged under every turn of the plane, at
+every list of pairwise distinct places (`turn_of_two_mirrors`). The two mirrors, the quarter
+turn and the bound `κ < 4` are the hypotheses; no turn by another angle, no operator and no
+spectrum is among them.
+
+The steps. (1) A symmetric kernel with positive sums over the pairs, with a motion in the time
+and a motion along the axis (`Motion`), gives a datum on the finite combinations of the points
+(`datum`, `kform`), the vectors of the points (`vec`, `inner_vec`) and the laws of the
+translations of space and time (`laws`). An insertion is a bounded operator, of the size `R`
+that the growth along its iterates gives (`insOp`, `norm_insOp_le`). (2) THE CONE. A matrix
+element of a vector of the datum of `g` in the time and along the axis is, after an eighth of a
+turn, a matrix element between two vectors of the datum of the second mirror (`second_reading`),
+and then no vector of the datum of `g` has more momentum along the axis than energy
+(`cone_side`, `cone`); the statement on two finite measures is `momentum_le_energy_of_reading`,
+and its form for the vectors of two data is `cone_of_matrix_element`
+(`ConeOfTheSpectrumOfAVectorThatASecondMirrorReads4D`). (3) With the cone the evolutions along
+the two light rays are contractions, analytic on the open half plane, and their product is the
+evolution in the time with the translation along the axis (`along_light` of
+`EvolutionsAlongTheTwoLightRaysOfADatumWithItsSpectrumInTheCone4D`). They make a light system of
+`g` (`lightSystem`) and one of the turned function. (4) For two light systems the turns follow
+(`turn_invariant` of `TurnsOfThePlaneFromTwoMirrorsAndFewerThanFourPowersForEachInsertion4D`).
+The vector of a chain of gaps continues to complex angles, and the square of its size grows at
+most exponentially along the imaginary angles; a function of the angle that is analytic on a
+band, unchanged under a quarter turn and of such a growth is a finite sum of the waves
+`exp(4lθi)` (`waves`). The second mirror makes the growth of the square of a vector a multiple of
+`8`, rounded down (`round`). The cut of a chain moved by one insertion makes the levels of the
+growth convex in the number of insertions (`vec_sq_le`). Levels that start at zero, are convex
+and are at most `κa/4` at `a` insertions with `κ < 4` are zero (`levels_zero`), so every wave
+but the constant one has the coefficient zero. At `κ = 4` the levels `a ↦ a` satisfy the three
+conditions: the bound `κ < 4` is used.
+
+**Proven** (`lintegral_update`, `lintegral_prod_le_pow`, `lintegral_prod_add_le`, `wt`,
+`wt_nonneg`, `wt_le`, `measurable_wt`, `wtc`, `wtc_nonneg`, `integral_wt`, `lintegral_wt_le`,
+`zet`, `summable_zet`, `zet_nonneg`, `sum_rpow_le_zet`, `zet_two_mul`, `side`, `fac`, `side_eq`,
+`side_update`, `side_le`, `measurable_side`, `sum_erase_split`, `split_exp`, `two_sides_le`,
+`powers`, `endC`, `endC_nonneg`, `rate`, `rate_nonneg`, `lintegral_side_le`, `chain_bound`,
+`abs_integral_le_of_chain`).
+*A chain of insertions, each smeared across the plane, costs half the transverse dimension less
+for each.* A chain of `N` places stands with at least `2q` from one place to the next. At every
+place a point is drawn in a transverse space of the dimension `d` from a law of density at most
+`M`, all of them independent; further points, the ends, stand at distances from the chain that
+grow by `2q` from place to place. The factor of the point `i` is
+
+    1 + A · Σ over j ≠ i of ( r(i, j) + |y(i) − y(j)| )^(−s),
+
+`r(i, j)` the distance of the places and `y(i)`, `y(j)` the points drawn (`wt`, `fac`, `side`).
+
+THE STATEMENT. For `d + 1 < s` the mean of the product of the factors of all the points, the ends
+among them, is at most
+
+    endC · ( rate · (1 + q^(−(s − d/2))) )^N        for every number `N` of places of the chain
+
+(`chain_bound`). The number `rate` depends on `A`, `s`, `d` and `M` alone and `endC` does not
+depend on `N`. The same holds for the mean of a function that is at most a constant times the
+product of the factors (`abs_integral_le_of_chain`). For a field of the dimension four in the
+four-dimensional space, `d = 2` and `s = 4`, an insertion costs three powers of `1/q`, below the
+four powers that `turn_of_two_mirrors` admits.
+
+The steps. A point with no smearing costs `s` powers, and two neighbours of a chain come close
+only together, so the gain of `d` powers is one gain for two points. The mean of one weight over
+a law of bounded density is at most a constant times `r^(d − s)` (`lintegral_wt_le`,
+`integral_wt`), and the sum over the distances along the chain is finite for `d + 1 < s`
+(`sum_rpow_le_zet`). Factors that do not see the later coordinates, each with a mean of at most
+`I` in its own, have a product of mean at most `I^n` (`lintegral_prod_le_pow`). The factor of a
+place is at most the sum of its two sides, to the left and to the right along the chain, times
+the exponential of what the ends give it (`split_exp`), and the sum of those exponents over the
+chain is free of `N`. A product of sums of two sides, one blind to the later and the other blind
+to the earlier coordinates, each at most `S` and with a mean of at most `I` in its own
+coordinate, has a mean of at most `(2J)^n` when `S·I ≤ J²` (`lintegral_prod_add_le`). Here `S`
+is one and a constant times `q^(−s)`, `I` is one and a constant times `q^(d−s)`
+(`lintegral_side_le`), and `J` is a constant times `1 + q^(−(s − d/2))` (`powers`,
+`two_sides_le`).
+
+**Proven** (`FilterLimit`, `filterLimit_of_cellLimit`, `tendsto_midpoint`, `eventually_onShell`,
+`exists_filterLimit`, `FilterLimit.continuousAt`, `actIdx`, `actCellIso_idxSite`,
+`cellRefl0_idxSite`, `idxSite_add`, `midpoint_actIdx`, `gridMidpointN_actIdx`, `continuous_act`,
+`tendsto_midpoint_act`, `tendsto_midpoint_append`, `rungField`, `actField`, `rungCorr_eq`,
+`continuous_rungField`, `rungField_shift`, `rungField_act`, `rungField_refl`,
+`canonicalCubeScale_nonneg`, `abs_rungField_le`, `rungCorr_shift`, `rungCorr_act`,
+`rungCorr_perm`, `rungCorr_zero`, `expect_image`, `time_mirror_at_rung`, `walkTo`, `place_walkTo`,
+`walkTo_eq`, `rungField_congr`, `exch`, `exch_inv`, `exch_smul`, `actIdx_exch`, `actField_exch`,
+`exchange_mirror_at_rung`, `two_scale_eq`, `tendsto_loss`, `limit_add`, `limit_act`, `limit_perm`,
+`limit_zero`, `time_mirror_of_limits`, `eventually_in_corner`, `eventually_ahead`,
+`exchange_mirror_of_limits`).
+*The limits of the correlators have two mirrors and the symmetries of the lattice.* Let
+`rungCorr` be the function of `k` points of the rescaled cube field at the rung `m`, at `k` cells.
+A function `G` of the configurations is a limit along a filter of the rungs (`FilterLimit`) when,
+at every configuration `x` of pairwise distinct points, along all cells whose midpoints tend to
+`x`, the values at the rungs tend to `G(x)`. A limit along a subsequence is one
+(`filterLimit_of_cellLimit`). With a bound and a common modulus on the shells there is a limit
+along every ultrafilter of the rungs that runs to infinity (`exists_filterLimit`), so one
+ultrafilter serves all numbers of points together, and the limit is continuous at every
+configuration of pairwise distinct points (`FilterLimit.continuousAt`).
+
+THE STATEMENT. For `0 < ℓ` a limit is one at no point (`limit_zero`), and it is unchanged under
+the translations of the space (`limit_add`), the signed permutations of the axes (`limit_act`)
+and the order of its points (`limit_perm`). Let the exponents `K(m)` of the tori tend to
+infinity. For finitely many configurations `w(i)`, of any numbers of pairwise distinct points,
+all of positive time, and real numbers `c(i)`,
+
+    Σ over i and j of  c(i) c(j) G( the mirror image of w(i), then w(j) )  ≥  0,
+
+the mirror that of the time (`time_mirror_of_limits`). Along a cold schedule, with `m ≤ K(m)`,
+the same holds for the mirror that exchanges the time and the first axis of the space, for
+configurations whose points all have the time ahead of the first axis
+(`exchange_mirror_of_limits`). The limits, at the numbers of points that occur, are the
+hypotheses, and for the second mirror the cold schedule.
+
+The steps. At a rung the correlators do not change when all cells are moved, under the signed
+permutations of the axes and under the order of the cells (`rungCorr_shift`, `rungCorr_act`,
+`rungCorr_perm`), and the mirror of the time is exact, for words whose cells have times from zero
+to under half the side of the torus (`time_mirror_at_rung`). The mirror of the exchange holds at
+a rung with a loss, for words whose cells lie in a corner of the torus with the time ahead of the
+first axis (`exchange_mirror_at_rung`): the sum is at least the negative of
+
+    (18/5) · B² · √( (2/19) · (19/160)^(2^K(m)) ),
+
+`B` the sum of `|c(i)|` times the bound of the field to the power of the number of points of
+`w(i)`. The field at the rung `m` is at most a constant times `16^m` in size (`abs_rungField_le`,
+`two_scale_eq`), so the loss tends to zero for words of any length (`tendsto_loss`). The
+translations bring a word into the corner (`eventually_in_corner`), and from some rung on its
+cells have the time ahead by three steps (`eventually_ahead`).
+
+**Proven** (`law_of_two`, `sum_mean_nonneg`, `Tr`, `integral_pi_equiv`, `continuous_append`,
+`integral_pi_append`, `pt`, `continuous_pt`, `pt_sub`, `injective_pt`, `norm_add_norm_le`,
+`rpow_norm_pt_le`, `exists_pos_le`, `exists_sep_of_injective`, `injective_of_sep`, `MirrorFamily`,
+`Patch`, `mean`, `onList`, `cap`, `fac_nonneg`, `fac_le`, `prod_fac_equiv`, `equiv`, `abs_le`,
+`abs_le_cap`, `continuous_transverse`, `abs_mean_le`, `tendsto_mean`, `mean_equiv`, `mean_congr`,
+`onList_ofFn`, `ofFn_get_map`, `injective_places`, `injective_places_ofFn`, `onList_nil`,
+`onList_perm`, `onList_map`, `exp_ne_zero'`, `norm_turned`, `norm_mirror`, `pt_add_plane`,
+`pt_mirror`, `pt_quarter`, `pt_diagonal`, `pairing`, `ofFn_pairing`, `pairing_left`,
+`pairing_right`, `pairing_snd`, `continuous_pairing`, `exists_sep_pairing`, `reflAxis_reflAxis`,
+`onList_pairing`, `onList_pairing_zero`, `kern_eq_mean`, `pos_of_mirror`, `diagonal_pos`,
+`chainWord`, `iterate_ins`, `Idx`, `num`, `place`, `label`, `isNew`, `rk`, `chainPairing`,
+`ofFn_chainPairing`, `chainPairing_num`, `rk_lt`, `place_re`, `rk_injOn`, `card_new`, `card_old`,
+`old_places`, `chain_growth`, `oneMirror`, `oneMirror_zero`, `oneMirror_eighth`, `quarter`,
+`continuous_turns`, `onList_turn`, `ballPatch`, `ae_mem_ballPatch`, `eq_of_means`, `under`,
+`across`, `pt_under_across`, `pt_turn`, `eventually_injective_spread`, `mirrorFamily_one`,
+`turn_over`, `tendsto_spread`, `rot_invariant`, `rotation_invariant`).
+*A family of many-point functions of the four-space with two mirrors and the symmetries of the
+lattice is unchanged under every rotation.* Let `H(k)` be a function of `k` points of the
+four-dimensional space, for every `k`. `MirrorFamily` collects nine properties. `H(k)` is
+continuous at the configurations of pairwise distinct points, `H(0)` is one, and `H(k)` is
+unchanged under the translations of the space, the signed permutations of the axes and the order
+of its points. For finitely many configurations `w(i)`, of any numbers of pairwise distinct
+points, and real numbers `c(i)`,
+
+    Σ over i and j of  c(i) c(j) H( the mirror image of w(i), then w(j) )  ≥  0
+
+for the mirror of the time, when all times are positive, and for the mirror that exchanges the
+time and the first axis, when the time is ahead of the first axis at every point. And there are
+`K₀ ≥ 0` and `s` with
+
+    |H(k)(x)|  ≤  K₀^k · Π over i of ( 1 + Σ over j ≠ i of |x(i) − x(j)|^(−s) ).
+
+THE STATEMENT. If `3 < s < 5`, then `H(k)(Q x) = H(k)(x)` for every `k`, every `Q` of `O(4)` and
+every configuration `x` of pairwise distinct points (`rotation_invariant`). The nine properties
+are the hypotheses; no turn by an angle other than the quarter turns of the lattice, no analytic
+continuation and no operator is among them. The function that is one everywhere is such a family
+(`mirrorFamily_one`), and the exchange is used: a product over the axes of functions of one
+coordinate, each with the mirror of its own axis, has the symmetries of the lattice and is not
+unchanged under the turns.
+
+The steps. (1) Every point is spread across the plane of the time and the first axis by a law of
+bounded density (`Patch`, `mean`). The means are a function of the finite lists of places of the
+plane with these laws as labels (`onList`). (2) The two mirrors pass to the means. A kernel with
+positive sums over the pairs of finitely many points has a mean over two independent points that
+is not negative: over `N` independent samples the mean of the sum over all pairs is
+`N(N·I + c)`, `I` the mean and `c` the part of the equal samples, so `I ≥ 0` as `N` grows
+(`sum_mean_nonneg`, `pos_of_mirror`). The mirror of the time, seen after a turn by an eighth of
+the circle, is the exchange of the time and the first axis (`pt_diagonal`), so the means and
+the means turned by an eighth have one mirror each (`oneMirror_zero`, `oneMirror_eighth`).
+(3) A new letter at the time `q` costs `s − 1` powers of `1/q` and not `s`, by
+`abs_integral_le_of_chain`, the new letters and their images the chain, the places of the first
+word and their images its ends (`chain_growth`). With `s < 5` this is fewer than four powers,
+and `turn_of_two_mirrors` gives every turn of the plane for the means (`onList_turn`). (4) Laws
+spread over small balls bring the turns back to the points, first over distinct places of the
+plane (`turn_over`), then by continuity at every configuration of pairwise distinct points
+(`rot_invariant`). The permutations of the axes and one turn with the cosine `3/5` leave only
+all of `O(4)` as a closed set of symmetries, which is the statement.
 
 ### 7.4 First-principles `cAFCube`, planar-square `16`-cycle kurtosis, and Wilson's own correlators
 
@@ -17821,6 +22176,297 @@ no logarithm and no coefficient of the step: the constant `9/7744` and the squar
 the clause are read off the law of the pair at the rung at which the pair is `t_j` cells apart.
 The windows of the proof have `t ≥ 13`, so its rungs have settings `b ≥ 13³⁰⁰`.
 
+**Proven** (`lam`, `continuous_lam`, `lam_nonneg`, `lam_le_four`, `lam_le_sq`, `lam_ge`,
+`sq_sub_lam_le`, `q`, `continuous_integrand`, `cos_shift`, `integral_lam_cos`, `hasDerivAt_q`,
+`q_zero`, `Lam`, `Lam_ofReal`, `ker`, `differentiable_ker`, `continuous_ker`, `integral_shift`,
+`ker_periodic`, `ker_tilt`, `re_cos_add_mul_I`, `norm_ker_le`, `Q`, `abs_Q_le`,
+`re_integral_ker`, `mZ`, `mF`, `mB`, `mS`, `differentiable_mZ`, `differentiable_mF`,
+`differentiable_mB`, `differentiable_mS`, `mZ_periodic`, `mF_periodic`, `mB_periodic`,
+`mS_periodic`, `norm_mF_le`, `norm_mB_le`, `ker_mF`, `ker_mB`, `ker_mS`, `Kind`, `ord`, `sym`,
+`ord_le_two`, `differentiable_sym`, `sym_periodic`, `norm_sym_le`, `lk`, `ker_mZ_re`,
+`continuous_mZ`, `q_eq_Q`, `lk_eq_Q`, `hasDerivAt_lk`, `abs_lk_le_integral`, `continuous_weight`,
+`integral_weight_le_crude`, `integral_gauss_le`, `weight_pointwise`, `integral_weight_le`, `cE`,
+`cK`, `cE_pos`, `cK_pos`, `abs_lk_le_crude`, `abs_lk_le_const`, `cosh_one_sub_one_le`,
+`abs_lk_le_exp`, `abs_lk_le_tilt`, `abs_lk_le_pow`, `abs_lk_le_gauss`, `gam`, `gam_nonneg`,
+`gam_eq_integral`, `gk`, `abs_integral_sub_integral_le`, `exp_sub_exp_le`,
+`pow_four_mul_exp_le`, `pow_six_mul_exp_le`, `abs_weighted_sub_le`, `cQ`, `cS`, `cQ_nonneg`,
+`cS_nonneg`, `abs_q_sub_gam_le`, `abs_snd_sub_le`, `cG`, `cG_nonneg`, `abs_lk_sub_gk_le`,
+`abs_gk_le`). *The heat kernel of the integer line, its differences, and their Gaussian bounds.*
+`lam` is the symbol `2 − 2 cos k` of the lattice Laplacian of the integer line (`continuous_lam`,
+`lam_nonneg`, `lam_le_four`, `lam_le_sq`, `sq_sub_lam_le`; on `|k| ≤ π` it is at least
+`(4/π²) k²`, `lam_ge`), and `q t n` is the heat kernel at the time `t` and the point `n`, the
+mean over a period of `cos (n k) e^{−t λ(k)}` (`continuous_integrand`). THE HEAT EQUATION: at
+every real `t` the derivative of `q t n` in `t` is `q t (n + 1) + q t (n − 1) − 2 q t n`, and
+`q 0 n` is `1` at `n = 0` and `0` elsewhere (`hasDerivAt_q`, `q_zero`, with `cos_shift`,
+`integral_lam_cos`).
+
+THE TILT. `Lam` is the symbol at a complex frequency (`Lam_ofReal`), `ker` the integrand of the
+kernel with a symbol `m` at a complex frequency (`differentiable_ker`, `continuous_ker`,
+`ker_periodic`), and `Q` the real part of its integral over a period (`re_integral_ker`). For an
+entire function of the period `2π` the integral over `[−π, π]` is the integral over the same
+segment moved by `s` in the imaginary direction (`integral_shift`, `ker_tilt`), which bounds the
+kernel with the weight `e^{−n s + 2 t (cosh s − 1)}` (`re_cos_add_mul_I`, `norm_ker_le`,
+`abs_Q_le`). The four kernels of a `Kind` are the heat kernel, its forward difference, its
+backward difference and its second difference, with the symbols `mZ`, `mF`, `mB`, `mS` and the
+orders `0`, `1`, `1`, `2` (`ord`, `sym`, `ord_le_two`, `differentiable_mZ`, `differentiable_mF`,
+`differentiable_mB`, `differentiable_mS`, `mZ_periodic`, `mF_periodic`, `mB_periodic`,
+`mS_periodic`, `norm_mF_le`, `norm_mB_le`, `ker_mF`, `ker_mB`, `ker_mS`, `differentiable_sym`,
+`sym_periodic`, `norm_sym_le`, `ker_mZ_re`, `continuous_mZ`); `lk` is the kernel of a kind
+(`q_eq_Q`, `lk_eq_Q`), and each satisfies the heat equation (`hasDerivAt_lk`).
+
+THE BOUNDS, with the constants `cE = 9 (π + 1)²` and `cK = 288 π³` (`cE_pos`, `cK_pos`). For
+`t ≥ 0`, `|lk κ t n| ≤ cE`, and `|lk κ t n| ≤ cE e^{−|n|/2}` when `4 t ≤ |n|`
+(`abs_lk_le_const`, `abs_lk_le_exp`, from `abs_lk_le_integral`, `abs_lk_le_crude`,
+`integral_weight_le_crude`, `cosh_one_sub_one_le`). For `t > 0`,
+
+    |lk κ t n|  ≤  cK · t^{−(ord κ + 1)/2},    and for |n| ≤ 4 t:    |lk κ t n|  ≤  cK · t^{−(ord κ + 1)/2} · e^{−n²/(16 t)}
+
+(`abs_lk_le_pow`, `abs_lk_le_gauss`, from `abs_lk_le_tilt`, `continuous_weight`,
+`weight_pointwise`, `integral_weight_le`, `integral_gauss_le`).
+
+THE GAUSSIAN LIMIT. `gam t y` is the Gaussian `(2π)⁻¹ √(π/t) e^{−y²/(4t)}`, the heat kernel of
+the real line in the normalisation of the lattice kernel (`gam_nonneg`, `gam_eq_integral`), and
+`gk` is the same difference of the Gaussian at the integers. For `t ≥ 1`,
+
+    |lk κ t n − gk κ t n|  ≤  cG · t^{−(ord κ + 2)/2}        (`abs_lk_sub_gk_le`),
+
+one more power of `t^{−1/2}` than the size of the kernel, with `cG = 2 cQ + cS` (`cG_nonneg`,
+`cQ`, `cS`, `cQ_nonneg`, `cS_nonneg`; for the kernel itself and for its second difference:
+`abs_q_sub_gam_le`, `abs_snd_sub_le`; the steps: `abs_integral_sub_integral_le`,
+`exp_sub_exp_le`, `pow_four_mul_exp_le`, `pow_six_mul_exp_le`, `abs_weighted_sub_le`); for
+`t ≥ 1` the Gaussian kernel of a kind has the size of the lattice kernel (`abs_gk_le`). No
+hypothesis is taken; the constants are not sharp, and no statement asks them to be.
+
+**Proven** (`pk`, `tord`, `kz`, `tord_kz`, `abs_prod_le`, `abs_prod_le_mul`, `prod_bound_eq`,
+`abs_pk_le_const`, `abs_pk_le_pow`, `abs_pk_le_exp`, `abs_pk_le_gauss`, `pk_split`, `pk_shift`,
+`pk_unshift`, `hasDerivAt_pk`, `continuous_pk`, `sqrt_inv_pow_four`, `sqrt_inv_sq`,
+`sqrt_inv_le_one`, `abs_pk_le_majorant`, `integrableOn_pk`, `tendsto_pk_atTop`, `kern`,
+`lapZ4_pk_eq`, `integrableOn_summand`, `integrableOn_lapZ4_pk`, `lapZ4_kern`, `green`,
+`pk_kz_zero`, `neg_lapZ4_green`, `integral_Ioi_inv_sq`, `abs_integral_Ioi_le_of_split`, `cGr`,
+`cGr_nonneg`, `abs_green_le`, `exists_coord_eq_infNorm`, `abs_coord_eq_infNorm`,
+`abs_green_le_infNorm`, `tendsto_green_cofinite`). *The Green function of the lattice `ℤ⁴` as
+the integral over the time of its heat kernel.* `pk κ t x` is the product over the four
+coordinates of the kernels of the kinds `κ` of the integer line (`pk_split`, `pk_shift`,
+`pk_unshift`, `continuous_pk`), `tord` the total order of the kinds and `kz` the kinds of the
+heat kernel itself (`tord_kz`). It has the bounds of its factors: at every time `t ≥ 0` a
+constant, and an exponential decay in a coordinate with `4t ≤ |x_μ|`; at every time `t > 0` a
+power of `t^{−1/2}`, and a Gaussian decay in a coordinate with `|x_μ| ≤ 4t` (`abs_pk_le_const`,
+`abs_pk_le_exp`, `abs_pk_le_pow`, `abs_pk_le_gauss`, from
+`abs_prod_le`, `abs_prod_le_mul`, `prod_bound_eq`), and THE HEAT EQUATION of `ℤ⁴`: the
+derivative of `pk κ t x` in `t` is the lattice Laplacian of `pk κ t` at `x` (`hasDerivAt_pk`,
+`lapZ4_pk_eq`). It is integrable over the positive times and tends to zero (`abs_pk_le_majorant`,
+`integrableOn_pk`, `integrableOn_summand`, `integrableOn_lapZ4_pk`, `tendsto_pk_atTop`, with
+`sqrt_inv_pow_four`, `sqrt_inv_sq`, `sqrt_inv_le_one`), so `kern κ x`, its integral over the
+positive times, has the lattice Laplacian `−pk κ 0 x` (`lapZ4_kern`).
+
+THE GREEN FUNCTION. `green x` is the integral over the positive times of the product of the
+four heat kernels `q t (x_μ)`; at the time zero that product is `1` at the origin and `0`
+elsewhere (`pk_kz_zero`), so
+
+    −( the lattice Laplacian of green ) at x  =  1 at x = 0,  and 0 elsewhere        (`neg_lapZ4_green`).
+
+THE DECAY. With `cGr = 2 cE⁴ + 4 cK⁴` (`cGr_nonneg`), `|green x| ≤ cGr / |x_μ|` for every
+coordinate with `|x_μ| ≥ 1` (`abs_green_le`, by `abs_integral_Ioi_le_of_split` and
+`integral_Ioi_inv_sq`), so `|green x|` is at most `cGr` over the largest coordinate of `x` in
+size (`abs_green_le_infNorm`, `exists_coord_eq_infNorm`, `abs_coord_eq_infNorm`), and `green`
+tends to zero along the cofinite filter of `ℤ⁴` (`tendsto_green_cofinite`). No hypothesis is
+taken. The bound has the first power of the distance; the second power with its constant is the
+subject of the passages that follow.
+
+**Proven** (`lapZ4_add`, `lapZ4_sub`, `lapZ4_neg`, `lapZ4_const_mul`, `lapZ4_sum`,
+`lapZ4_comp_shift`, `lapZ4_comp_unshift`, `shiftZ4_sub`, `unshiftZ4_sub`, `lapZ4_comp_sub`,
+`le_zero_of_lapZ4_eq_zero`, `eq_zero_of_lapZ4_eq_zero`, `dd`, `dd_eq`, `dd_neg`, `lapZ4_dd`,
+`lop`, `lapZ4_lop`, `lop_neg`, `shiftZ4_injective`, `unshiftZ4_injective`, `tendsto_dd`,
+`tendsto_lop`, `tendsto_forms`, `tendsto_val`, `tendsto_green_sub`, `cst`, `delta`,
+`val_basis_of_ne`, `val_basis_eq`, `cst_eq`, `source_eq`, `wcand`, `lapZ4_green_sub`,
+`val_globalProj_basis`, `globalProj_basis_apply`, `wcand_eq`). *The entries of the lattice
+projection are second differences of the Green function.* The lattice Laplacian `lapZ4` is
+linear and commutes with the shifts (`lapZ4_add`, `lapZ4_sub`, `lapZ4_neg`, `lapZ4_const_mul`,
+`lapZ4_sum`, `lapZ4_comp_shift`, `lapZ4_comp_unshift`, `lapZ4_comp_sub`, `shiftZ4_sub`,
+`unshiftZ4_sub`, `shiftZ4_injective`, `unshiftZ4_injective`). UNIQUENESS. A function on `ℤ⁴`
+whose lattice Laplacian is zero and that tends to zero along the cofinite filter is zero
+(`eq_zero_of_lapZ4_eq_zero`, from `le_zero_of_lapZ4_eq_zero`: the maximum is attained, and a
+point of maximum of a harmonic function passes its value to its neighbours).
+
+`dd α β φ x` is `φ(x + e_α) − φ(x + e_α − e_β) − φ(x) + φ(x − e_β)`, the forward difference in
+the direction `α` of the backward difference in the direction `β` (`dd_eq`, `dd_neg`); it
+commutes with the lattice Laplacian (`lapZ4_dd`) and keeps the decay (`tendsto_dd`). `lop` is
+the operator that the two-form of a basis vector asks at a pair of indices (`lapZ4_lop`,
+`lop_neg`, `tendsto_lop`), and `wcand` is that operator applied to the Green function with its
+pole at `y`, the candidate of an entry (`lapZ4_green_sub`, `tendsto_green_sub`, `delta`). The
+two-form of a basis vector at the base point `y` and the plane `a = (a₁ < a₂)` is `cst y a κ j`
+times the unit function at `y`, with `cst` equal to `1` at `(κ, j) = (a₁, a₂)`, to `−1` at
+`(a₂, a₁)`, and to `0` elsewhere (`val_basis_eq`, `val_basis_of_ne`, `cst_eq`, `source_eq`), and
+the forms and their values tend to zero (`tendsto_forms`, `tendsto_val`).
+
+THE ENTRIES. For every base point `y`, plane `a`, indices `μ`, `ν` and site `x`, with `G_y` the
+Green function with its pole at `y`,
+
+    the entry (μ, ν) at x of the projection of the basis vector (y, a)
+        =  Σ_κ cst y a κ μ · dd ν κ G_y x  −  Σ_κ cst y a κ ν · dd μ κ G_y x
+
+(`val_globalProj_basis`, `globalProj_basis_apply`): every entry of the lattice projection is a
+combination of at most four second differences of the Green function, which written out is
+`[μ = a₂] dd ν a₁ − [μ = a₁] dd ν a₂ − [ν = a₂] dd μ a₁ + [ν = a₁] dd μ a₂` at `G_y` and `x`
+(`wcand_eq`). No hypothesis is taken.
+
+**Proven** (`dk`, `lk_eq_dk`, `gk_eq_dk`, `prodZ`, `prodZ_split`, `prodZ_shift`, `prodZ_unshift`,
+`prodZ_update`, `prodZ_fwd`, `prodZ_bwd`, `dd_prodZ`, `pf`, `kdd`, `dd_pf`, `tord_update`,
+`tord_kdd`, `pk_eq_pf`, `dd_pk`, `dd_green`, `normSq`, `normSq_nonneg`, `natAbs_le_infNorm`,
+`abs_coord_le_infNorm`, `sq_infNorm_le_normSq`, `normSq_le`, `infNorm_le_add_one`,
+`infNorm_le_shift`, `infNorm_le_unshift`, `infNorm_le_unshift_shift`, `tendsto_infNorm_cofinite`,
+`prod_gam`, `hasDerivAt_gaussPrim`, `integral_gauss_Ioi`, `gpr`, `gpr_eq`, `gpr_kz`, `dd_gpr`,
+`phi`, `psi`, `integral_gpr_kz`, `integral_gpr_kdd`, `abs_mul_four_le`, `abs_add_four_le`,
+`abs_prod_sub_prod_le`, `abs_pk_sub_gpr_le`, `abs_integral_Ioc_le`, `abs_integral_Ioi_le`,
+`abs_integral_pk_Ioc_le_exp`, `abs_integral_pk_Ioc_le_gauss`, `abs_integral_pk_sub_gpr_le`,
+`psi_le`, `abs_dd_le_of_mem`, `abs_three_sub_le`, `abs_dd_green_sub_dd_phi_le`, `errN`,
+`tendsto_errN`, `scaled_error_le`, `tendsto_scaled_error`). *The second differences of the Green
+function of `ℤ⁴` against the continuum kernel.* The second difference `dd α β` of a product over
+the four coordinates of one function of the integers is the product with the kinds `kdd α β`: a
+second difference in the coordinate `α` if `α = β`, a forward difference in `α` and a backward
+difference in `β` otherwise, of the total order two in both cases (`dk`, `lk_eq_dk`, `gk_eq_dk`,
+`prodZ`, `prodZ_split`, `prodZ_shift`, `prodZ_unshift`, `prodZ_update`, `prodZ_fwd`, `prodZ_bwd`,
+`dd_prodZ`, `pf`, `dd_pf`, `pk_eq_pf`, `tord_update`, `tord_kdd`, `dd_pk`). So `dd α β green x` is
+the integral over the positive times of `pk (kdd α β) t x` (`dd_green`). `normSq` is the sum of
+the squares of the coordinates of a site; the largest coordinate in size is bounded by it, bounds
+it, and changes by at most one under a shift (`normSq_nonneg`, `natAbs_le_infNorm`,
+`abs_coord_le_infNorm`, `sq_infNorm_le_normSq`, `normSq_le`, `infNorm_le_add_one`,
+`infNorm_le_shift`, `infNorm_le_unshift`, `infNorm_le_unshift_shift`,
+`tendsto_infNorm_cofinite`).
+
+THE CONTINUUM SIDE. The product of the four Gaussians is `(16 π² t²)⁻¹ e^{−|x|²/(4t)}`
+(`prod_gam`), and its integral over `t > θ` is `(1 − e^{−|x|²/(4θ)}) / (4 π² |x|²)`
+(`integral_gauss_Ioi`, `hasDerivAt_gaussPrim`). Let `gpr` be the product of the Gaussian kernels
+of four kinds (`gpr_eq`, `gpr_kz`, `dd_gpr`), `phi z = 1 / (4 π² |z|²)` the continuum kernel and
+`psi θ z = e^{−|z|²/(4θ)} phi z`. The integral over `t > θ` of `gpr` of the kinds `kdd α β` is
+`dd α β phi x − dd α β (psi θ) x` (`integral_gpr_kz`, `integral_gpr_kdd`). For `t ≥ 1` the
+product of the lattice kernels differs from the product of the Gaussian kernels by at most
+`4 (cK + cG)⁴ t^{−(tord κ + 5)/2}` (`abs_pk_sub_gpr_le`, with `abs_mul_four_le`,
+`abs_add_four_le`, `abs_prod_sub_prod_le`).
+
+THE COMPARISON. For a site `x` whose largest coordinate has the size `N ≥ 4`, and every
+`θ ≥ max 1 (N/4)`,
+
+    |dd α β green x − dd α β phi x|
+        ≤  (N/4) cE⁴ e^{−N/2}  +  (16 cK⁴ + 2/π²) N⁻² e^{−N²/(16θ)}  +  4 (cK + cG)⁴ θ^{−5/2}
+
+(`abs_dd_green_sub_dd_phi_le`, from `abs_integral_Ioc_le`, `abs_integral_Ioi_le`,
+`abs_integral_pk_Ioc_le_exp`, `abs_integral_pk_Ioc_le_gauss`, `abs_integral_pk_sub_gpr_le`,
+`psi_le`, `abs_dd_le_of_mem`, `abs_three_sub_le`). With `θ = N² / (48 log N)` the fourth power
+`N⁴` times the left side is at most `errN N` (`scaled_error_le`), which tends to zero
+(`tendsto_errN`); so `N⁴ |dd α β green x − dd α β phi x|` tends to zero along the cofinite
+filter of `ℤ⁴` (`tendsto_scaled_error`): the second differences of the Green function are those
+of `1 / (4 π² |x|²)` up to a term below every multiple of the inverse fourth power of the
+distance. No hypothesis is taken; the statement is a limit, and its constants are not sharp.
+
+**Proven** (`tendsto_normSq_cofinite`, `eventually_one_le_normSq`, `tendsto_inv_normSq`,
+`sq_coord_le_normSq`, `tendsto_coord_div_normSq`, `infNorm_le_add`, `Small`, `Small.congr`,
+`small_const`, `small_coord`, `Small.add`, `Small.const_mul`, `Small.neg`, `Small.sub`, `rem`,
+`rem_eq`, `tendsto_rem`, `normSq_add`, `normSq_shift`, `normSq_unshift`, `sS`, `sA`, `sB`, `kr`,
+`s1`, `s2`, `s4`, `normSq_site3`, `normSq_site1`, `normSq_site4`, `normSq_site2`, `small_sS`,
+`small_sA`, `small_sB`, `small_s1`, `small_s4`, `small_s2`, `sR`, `small_sR`, `hess`, `hess_eq`,
+`abs_kr_le`, `abs_hess_le`, `phi_eq`, `tendsto_dd_phi`, `tendsto_scaled_diff`,
+`tendsto_dd_green`). *The limit of the second differences of the Green function of `ℤ⁴` at large
+distance.* `hess α β x` is `(8 x_α x_β − 2 δ_αβ |x|²) / (4 π² |x|²)`: the fourth power of the
+distance times the second derivative in the directions `α`, `β` of `1 / (4 π² |x|²)`
+(`hess_eq`, `kr`, `abs_kr_le`), and `|hess α β x| ≤ 1` (`abs_hess_le`). A function `s` of the
+sites is `Small` when `s(x) / |x|²` tends to zero along the cofinite filter and `s(x)²` is at
+most a constant times `|x|²` at all but finitely many sites; constants, coordinates, sums,
+differences and multiples are of this kind (`Small.congr`, `small_const`, `small_coord`,
+`Small.add`, `Small.const_mul`, `Small.neg`, `Small.sub`). For such `s`,
+
+    |x|⁴ / ( |x|² + s(x) )  −  ( |x|² − s(x) + s(x)² / |x|² )   →  0        (`tendsto_rem`, with `rem`, `rem_eq`).
+
+The squares of the distances of the four sites of a second difference are `|x|²` plus functions
+of this kind (`normSq_add`, `normSq_shift`, `normSq_unshift`, `sS`, `sA`, `sB`, `s1`, `s2`, `s4`,
+`sR`, `normSq_site1`, `normSq_site2`, `normSq_site3`, `normSq_site4`, `small_sS`, `small_sA`,
+`small_sB`, `small_s1`, `small_s2`, `small_s4`, `small_sR`; and `tendsto_normSq_cofinite`,
+`eventually_one_le_normSq`, `tendsto_inv_normSq`, `sq_coord_le_normSq`,
+`tendsto_coord_div_normSq`, `infNorm_le_add`). So for every fixed site `c` the difference
+`|x|⁴ dd α β phi (x + c) − hess α β x` tends to zero (`tendsto_dd_phi`, `phi_eq`), and with the
+comparison of the passage before this one (`tendsto_scaled_diff`),
+
+    |x|⁴ · dd α β green (x + c)  −  hess α β x   →  0   along the cofinite filter of ℤ⁴        (`tendsto_dd_green`),
+
+for every fixed site `c` and all `α`, `β`: the second differences of the Green function of the
+lattice at the sites `x + c` are `(8 x_α x_β − 2 δ_αβ |x|²) / (4 π² |x|⁶)` up to a term below
+every multiple of `|x|⁻⁴`. No hypothesis is taken.
+
+**Proven** (`dd_comp_sub`, `ite_eq_kr`, `wcand_plane`, `entry_eq`, `tt`, `hess_eq_tt`, `pnum`,
+`pim`, `pim_eq`, `abs_pim_le`, `tendsto_entry`, `tendsto_entry_sq`, `p01`, `p02`, `p03`, `p12`,
+`p13`, `p23`, `univ_plane`, `sum_plane`, `card_fiber_plane`, `sum_cubeFace`, `kr_self`,
+`kr_of_ne`, `kr_01`, `kr_02`, `kr_03`, `kr_10`, `kr_12`, `kr_13`, `kr_20`, `kr_21`, `kr_23`,
+`kr_30`, `kr_31`, `kr_32`, `sum_pnum_sq`, `sum_pim_sq`, `tendsto_pairKernel`). *The limit of the
+pair kernel of two cube fields at large distance.* An entry of the lattice projection between a
+face `q` and a face `p` at the displacement `x` is a combination, with the Kronecker symbols of
+the planes of the two faces, of four second differences of `green` at the site `x` plus the
+difference of the offsets of the two faces (`entry_eq`, from `dd_comp_sub`, `ite_eq_kr`,
+`wcand_plane`). Let `pnum a b x` be the same combination of the numerators `tt` of the second
+derivatives of `1 / (4 π² |x|²)` (`hess_eq_tt`), and `pim a b x` that combination of the second
+derivatives times `|x|⁴`, for the planes `a`, `b` of `q`, `p` (`pim_eq`, `abs_pim_le`). Then
+along the cofinite filter of `ℤ⁴`
+
+    |x|⁴ · entry  −  pim a b x  →  0,        |x|⁸ · entry²  −  (pim a b x)²  →  0        (`tendsto_entry`, `tendsto_entry_sq`).
+
+THE ANGULAR SUM. A sum over the six planes `p01`, `p02`, `p03`, `p12`, `p13`, `p23` is written
+out (`univ_plane`, `sum_plane`), and a sum over the twenty-four faces of a cube of a function of
+the plane of the face is four times the sum over the planes (`card_fiber_plane`,
+`sum_cubeFace`). With the values of the Kronecker symbol (`kr_self`, `kr_of_ne`, `kr_01`,
+`kr_02`, `kr_03`, `kr_10`, `kr_12`, `kr_13`, `kr_20`, `kr_21`, `kr_23`, `kr_30`, `kr_31`,
+`kr_32`): for every site `x` other than the origin the sum over the faces `q` and `p` of
+`(pim a b x)²` is `96 / π⁴` (`sum_pnum_sq`, `sum_pim_sq`). It does not depend on the direction of
+`x`.
+
+THE LIMIT. The pair kernel is `1/1536` times the sum over the faces of the two cubes of the
+squares of the entries, so
+
+    |x|⁸ · pairKernel x  →  1 / (16 π⁴)    along the cofinite filter of ℤ⁴        (`tendsto_pairKernel`).
+
+No hypothesis is taken.
+
+**Proven** (`cubePairCost_nonneg`, `su2_cube_pair_law`, `su2_cube_pair_pos`,
+`cAFCube_su2_value`, `cAFCube_su2`). *The two-point function of the cube field of SU(2) at the
+scale of the lattice, with its constant.* THE LAW AT THE SCALE OF THE LATTICE. For every `ε > 0`
+there is `T₀` such that for every `t ≥ T₀`, every even side `M ≥ 16 t³⁶`, every setting
+`β ≥ t³⁰⁰`, every site `z` and every displacement `x` whose largest coordinate has a size
+between `t` and `8 t − 1`, with `Cov` the covariance of the cube fields at `z` and at `z + x`
+under Wilson's law of SU(2),
+
+    | |x|⁸ β² · Cov  −  1 / (16 π⁴) |  ≤  ε        (`su2_cube_pair_law`, with `cubePairCost_nonneg`).
+
+The connected two-point function of the cube field, at distances between `t` and `8 t` lattice
+units and settings above `t³⁰⁰`, is `1 / (16 π⁴ β² |x|⁸)` up to a relative error that tends to
+zero, with the same constant in every direction. Under the same conditions, with
+`ε = 1 / (32 π⁴)`, the covariance of every pair at those distances is positive:
+`β² |x|⁸ · Cov ≥ 1 / (32 π⁴)` (`su2_cube_pair_pos`). The constant of the two-point clause for
+SU(2) in the fundamental representation is `cAFCube 2 4 3 = 9/7744` (`cAFCube_su2_value`), and
+`cAFCube 2 4 3 · c₁² = (1 / (16 π⁴)) / c_R²` with `c_R = 4` and `c₁ = (11 / (24 π²)) c_R`
+(`cAFCube_su2`): the constant of the clause is the constant of the law divided by `c_R² c₁²`.
+No hypothesis is taken beyond the window of the statement; its distances are at most
+`β^{1/300}` lattice units.
+
+**Proven** (`clause_form_bound`, `scaled_radius`, `clause_expression`, `ratio_near`, `tail_le`,
+`window_bounds`, `su2_clause_form_at_the_lattice_scale`). *The two-point clause of SU(2) at the
+scale of the lattice, with the constant of the clause.* Take any sequence of spacings
+`a(k) > 0`, settings `β(k)`, window sizes `t(k) → ∞` and even sides `M(k) ≥ 16 t(k)³⁶`, with
+`β(k) ≥ t(k)³⁰⁰` and the relation of one loop `log (1 / a(k)) / β(k) → 1 / c₁`,
+`c₁ = (11 / (24 π²)) · 4`. For every `ε > 0`, at all but finitely many `k`, for every site `z`
+and every displacement `x` whose largest coordinate has a size between `t(k)` and `8 t(k) − 1`,
+with the distance `r = a(k) |x|`, the scale `Z = 4⁻¹ a(k)⁻⁴` and `Cov` the covariance of the cube
+fields at `z` and at `z + x`,
+
+    r⁸ log²(1/r) · | Z² · Cov  −  twoPointRadialAF (cAFCube 2 4 3) r |  ≤  ε        (`su2_clause_form_at_the_lattice_scale`).
+
+This is the inequality of the two-point clause, with its constant `9/7744` for SU(2) in the
+fundamental representation, at pairs of sites whose distance is between `t(k)` and `8 t(k)`
+lattice units. The steps: the arithmetic of the comparison, with the relation `cA c₁² = L / 16`
+between the constant `cA` of the clause, the one-loop coefficient and the constant `L` of the
+law (`clause_form_bound`); the radius in the units of the spacing and the expression of the
+clause (`scaled_radius`, `clause_expression`); and the estimates on the window (`ratio_near`,
+`tail_le`, `window_bounds`). The relation of one loop along the sequence is the hypothesis. A
+fixed distance of the clause is of the order `e^{β(k)/c₁}` lattice units, beyond the window of
+this statement.
+
 **Proven** (`shortDistance_of_law_and_carry`, `two_point_clause_of_law_and_carry`,
 `TwoPointLawAndCarry`, `CoverTwoPointLawAndCarryLayer2AHyp`,
 `coverSpanningCutSetLayer2AHyp_of_law_and_carry`,
@@ -17870,6 +22516,42 @@ relation of one loop the carry gives `TwoPointLawAndCarry` with the constant `1/
 (`su2_twoPointLawAndCarry_at_group_constant`). For a group other than SU(2) the clause stands
 on two statements: the law of the pair at the lattice scale, with the constant
 `N_g / (12 π⁴ d²)`, and the carry.
+
+**Proven** (`CoverAnnulusOrdersLayer2AHyp`, `coverAnnulusOrdersLayer2AHyp_of_spanningCutSet`,
+`faithful_layer2A_of_annulus_orders_midpointTendsto_and_coarseAF`). *The second premise with
+moment bounds in the place of its exponential moment clause.* `CoverAnnulusOrdersLayer2AHyp` is
+the bundle of the second premise in which the good events, their measurability, the exponential
+moment clause and the large-field clause are replaced by one clause: for every order `k ≥ 2`
+there is a constant `C_k` such that, at every large rung and every whole radius `R ≥ 1` of the
+window,
+
+    ⟨ |Ā_R|^k ⟩  ≤  (c_R C)^k · k! · R^{−4k}  +  C_k · e^{−κ R} ,
+
+with `Ā_R` the centred annulus mean of the cell field and `κ` the constant `kappaBanachUV`. The
+three other clauses (the midpoint clause, the two-point clause and the four-point floor) are
+those of the bundle, word for word. Along every schedule of settings that tends to infinity the
+statement on the spanning cut-set event gives this bundle, with `C` the product of the two
+constants of that statement (`coverAnnulusOrdersLayer2AHyp_of_spanningCutSet`). From the moment
+bounds, the midpoint approximation and the coarse short-distance law follow the conclusions of
+the rigid branch of the master weld: the bounds off the diagonal with the constant
+`2 (24⁴ C) (1 + δ⁻⁷)`, the rotation limit, the short-distance law of the two-point function and
+the variance floor (`faithful_layer2A_of_annulus_orders_midpointTendsto_and_coarseAF`). The
+moment bounds ask, for each order, a bound of one mean, with no event. They are a hypothesis of
+every statement that takes the bundle; no statement here concludes them.
+
+**Proven** (`complete_on_one_torus_sequence_of_annulus_orders`,
+`complete_of_cold_schedule_and_annulus_orders`). *The complete theory from moment bounds of the
+annulus mean.* The statement on one sequence of tori holds with `CoverAnnulusOrdersLayer2AHyp`
+in the place of its second premise with good events, an exponential moment on them and a
+large-field bound off them; every other premise and the conclusion stand as they are
+(`complete_on_one_torus_sequence_of_annulus_orders`). THE END THEOREM WITH MOMENT BOUNDS. For a
+simply connected compact simple group with a faithful carrier: from one cold schedule
+`ColdSchedule`, the second premise with moment bounds along the schedule of two loops of that
+cold schedule, and the tower statement, on the tori of any `K` with `m ≤ K(m)`, the three
+structures `GroundedYangMills4D`, `ClayCompleteYangMills4D` and `ClayCompleteFaithfulYangMills4D`
+are inhabited (`complete_of_cold_schedule_and_annulus_orders`). The three are hypotheses. The
+second premise asks here, for each order `k`, one mean of a power of the annulus mean: no event,
+no exponential moment, and no bound of a complement at the rate `e^{−κ R}`.
 
 **Proven** (`complete_of_cold_schedule_law_and_carry`,
 `complete_of_cold_schedule_annulus_orders_law_and_carry`,
@@ -19428,6 +24110,572 @@ stress cube of SU(2) is not zero at the scale of the lattice. In the clause abov
 along the schedule and the strict inequality between them are hypotheses; the law of SU(2) of this
 passage is at the scale of the lattice, at a fixed number of steps between the positions.
 
+**Proven** (`signed_centre`, `signed_product`, `signed_double_sub`, `stress_angle_bounds`,
+`stress_angle_cone`, `weightedCube`, `continuous_weightedCube`, `stress_eq_weightedCube`,
+`weightedCube_mean`, `weightedCube_source`, `wCov_centred`, `plane_pair_sum`, `planePairKernel`,
+`plane_pair`, `all_plane_pairs`, `abs_planePairKernel_le`, `planePairKernel_third`, `angSum`,
+`sum_weight_pim_sq`, `tendsto_planePairKernel`, `sum_sg0_pnum_sq`, `sum_one_sg0_pnum_sq`,
+`stressLimit`, `tendsto_stressPairKernel`, `stressLimit_ax`, `stressLimit_bounds`,
+`stressLimit_cone`, `normSq_pos_of_infNorm`, `su2_stress_pair_law`, `su2_stress_pair_abs`,
+`su2_stress_pair_cone`). *The pair of two stress cubes of SU(2) at the scale of the lattice.* The
+number `⟨D, D⟩` of the clause above is a double sum of the covariance of two stress cubes. Give
+every plane of the lattice a weight of size at most one, and let the field of a cube with the
+weight be one sixteenth of the sum over its twenty-four faces of the character of the square of the
+face times the weight of its plane (`weightedCube`, `continuous_weightedCube`); with the sign of the
+stress field as the weight it is the stress field of the cube (`stress_eq_weightedCube`). The
+covariance of two such fields is a sum over the pairs of faces of the two cubes of the covariances
+of single squares (`wCov_centred`, `weightedCube_mean`, `weightedCube_source`, `plane_pair_sum`,
+with the three rules of finite sums `signed_centre`, `signed_product`, `signed_double_sub`). The law
+of two squares of one chart then gives, on the window `t ≥ 2`, the side even, `2m` with `m ≥ 2`, and
+at least `16 t³⁶`,
+`β ≥ t³⁰⁰`, at every displacement `x` within `8t`, for two weights `σ`, `τ`:
+
+    t¹⁸ · | β² · Cov(field of σ at z, field of τ at z + x) − K(σ, τ, x) | ≤ (9/4) · C        (`all_plane_pairs`),
+
+`C` the constant of the pair of two cubes and `K` three parts in 512 of the sum over the pairs of
+faces of the product of the weights times the square of the entry of the lattice projection
+(`planePairKernel`). At one radius `r` of the chart and one length `K₁ ≥ 1` of its lines, the same
+difference without the factor `t¹⁸` is at most `9/4` of the cost of the pair of two cubes at `β`,
+`r`, `K₁`, for `β > 0`, an even side `2m` with `m ≥ 2` that is at least the width of `r`,
+`2d + 2K₁ + 1 < r`, `32` times the cube of the line length of `K₁` at most `β`, and `|x|_∞ + 1 ≤ 2d`
+(`plane_pair`); the display is its form on the window. In size `K` is at most nine times the kernel
+of two cubes
+(`abs_planePairKernel_le`), and with the weight one third on every plane it is that kernel
+(`planePairKernel_third`). At large distance `|x|⁸ K` is three parts in 32 of the sum over the pairs
+of planes of the product of the weights times the square of the limit numerator, over `(4π²|x|²)²`
+(`angSum`, `sum_weight_pim_sq`, `tendsto_planePairKernel`). For two stress cubes that sum is
+`32 (3Q² − 16 x₀² Q + 16 x₀⁴)`, `Q = |x|²`; with the sign on one of the two planes only it is zero
+in every direction (`sum_sg0_pnum_sq`, `sum_one_sg0_pnum_sq`): a cube field and a stress cube have
+no pair at this order. So for two stress cubes
+
+    |x|⁸ · K  →  L(x) = 3 (3Q² − 16 x₀² Q + 16 x₀⁴) / (16 π⁴ Q²)        (`stressLimit`, `tendsto_stressPairKernel`).
+
+`L` is `9 / (16π⁴)` on the time axis (`stressLimit_ax`), nine times the constant of two cubes. It
+lies between `−3 / (16π⁴)` and `9 / (16π⁴)` in every direction (`stress_angle_bounds`,
+`stressLimit_bounds`), is negative between the two cones `x₀² = Q/4` and `x₀² = 3Q/4`, and is at
+least `6 / (16π⁴)` in the cone `15 Q ≤ 16 x₀²` (`stress_angle_cone`, `stressLimit_cone`). For
+Wilson's weight of SU(2): for every `ε > 0` there is `T₀` such that for `t ≥ T₀`, on the window
+above, at every displacement with `t ≤ |x|_∞ ≤ 8t − 1` (`normSq_pos_of_infNorm`),
+
+    | |x|⁸ · β² · Cov(stress cube at z, stress cube at z + x) − L(x) |  ≤  ε        (`su2_stress_pair_law`);
+
+with `ε = 1 / (16π⁴)` the size of the left term is at most `10 / (16π⁴)` in every direction, and
+the term is at least `5 / (16π⁴)` in the cone (`su2_stress_pair_abs`, `su2_stress_pair_cone`). The
+pair of two stress cubes has a sign that depends on the direction, as the two-point function of a
+tensor without a trace has; a test function whose reflected displacements lie in the cone has
+`⟨D, D⟩ > 0` at this order. The law is at the scale of the lattice, at a fixed number of steps
+between the cubes.
+
+**Proven** (`cum3Of`, `wCum3_eq_cum3Of`, `tripleDefect`, `cum3Of_fine_sub_cum3Of_pinnedBlock`,
+`condCov`, `condCum3`, `condCum3_eq`, `ladderCov`, `wCum3_through_ladder`,
+`reflCumulant3_through_ladder`). *The third cumulant through a ladder of block steps.* The number
+`k` of the clause above is a third cumulant under Wilson's weight on the finest lattice. Through a
+ladder of block steps it is read at any level by an identity, as the two-point and the four-point
+functions are. Write `P(A)` for the pinned block of a function `A` of the finest field, its mean at
+a fixed field of the level, and `E` for the mean under the weight of the level. For three continuous
+functions `A`, `B`, `D`,
+
+    κ₃(A, B, D) − κ₃ᴱ(P(A), P(B), P(D))  =  E[P(ABD) − P(A)P(B)P(D)] − d(A,B)·⟨D⟩ − d(A,D)·⟨B⟩ − d(B,D)·⟨A⟩        (`cum3Of_fine_sub_cum3Of_pinnedBlock`),
+
+`κ₃ᴱ` the third cumulant under the weight of the level (`cum3Of`, `wCum3_eq_cum3Of`), `d` the pair
+defect, which is the mean of the conditional covariance, and the first term on the right the
+three-fold defect (`tripleDefect`). In the form of the law of total cumulance: with `c(A,B)` the
+covariance and `c₃(A,B,D)` the third cumulant of the finest field at a fixed field of the level
+(`condCov`, `condCum3`, `condCum3_eq`) and `Covᴱ` the covariance under the weight of the level
+(`ladderCov`),
+
+    κ₃(A, B, D)  =  κ₃ᴱ(P(A), P(B), P(D)) + E[c₃(A,B,D)] + Covᴱ(c(A,B), P(D)) + Covᴱ(c(A,D), P(B)) + Covᴱ(c(B,D), P(A))        (`wCum3_through_ladder`),
+
+and the same holds for the third cumulant of a reflected pair with a third function
+(`reflCumulant3_through_ladder`). No estimate is made: the identity holds for every compact group,
+every coupling, every number of steps and every sharpness of the kernels. At the level whose cells
+are as far apart as the three test functions it reads the third cumulant of the clause as the third
+cumulant of three pinned blocks under the law of that level, plus four terms that each hold a
+cumulant of the finest field at a fixed field of the level.
+
+**Proven** (`InCone`, `coord_prod_near`, `tt_near`, `pnum_near`, `fq`, `four_pi_sq_mul_pim`,
+`cone_entry_abs`, `coneOpening`, `stressKernel_scaled`, `stress_cone_kernel`,
+`su2_cone_stress_third`). *The kernel of a stress cube and two cubes in a cone round the axis.* The
+floor of the kernel of a stress cube and two cubes is stated above for three cubes on the axis of
+time. A smeared field is a sum over the cells of its test function, so the third cumulant of the
+clause is a sum over triples of cells, and for test functions supported in thin tubes round three
+points of the axis the three differences of a triple lie in a thin cone round the axis and not on
+it. Say that a site `x` lies in the cone of the opening `ε` when each of its three other
+coordinates is at most `ε |x₀|` in size (`InCone`). For `0 ≤ ε ≤ 1` the limit numerators of the
+entries of the lattice projection are, in the cone, within `96 ε |x|²` of `|x|²` times their values
+on the axis (`coord_prod_near`, `tt_near`, `pnum_near`), so for `96 ε ≤ η / 2` every scaled entry
+`4π² |x|⁴ entry x q p` (`fq`, `four_pi_sq_mul_pim`) is within `η` of the numerator of the axis at
+every site of the cone of large sup norm (`cone_entry_abs`). With the opening `1/200000`
+(`coneOpening`) and `η = 1/1000` the signed triangle of the entries keeps its sign and its size
+(`stressKernel_scaled`): there is `R` such that for three sites whose three differences lie in the
+cone and have sup norm at least `R`,
+
+    (|x₂ − x₁|² |x₃ − x₂|² |x₁ − x₃|²)² · K(x₁, x₂, x₃)  ≥  3/36864 · 23000 / (4π²)³        (`stress_cone_kernel`)
+
+`K` the kernel of a stress cube at `x₁` and two cubes at `x₂`, `x₃`, and the right side the floor of
+the kernel on the axis. Under Wilson's weight of SU(2), on the power window of the law of two cubes
+and a stress cube (`T ≥ 2`; the side even, `2m` with `m ≥ 2`, and at least `16 T³⁶`; `β ≥ T³⁰⁰`; the
+three displacements within `8T`), for three displacements with this bound, `P` the left factor of
+the display, and
+the cost of that law times `3 P` at most `4 T³` times the floor, `β³` times the third cumulant of
+the two cube fields and the stress field is at least the floor over `2 P`
+(`su2_cone_stress_third`). Each term of the triple sum over the cells of three thin tubes thus has
+the sign and the size of its kernel at the scale of the lattice.
+
+**Proven** (`scaled_excess`, `cubePairConst`, `cubePairConst_pos`, `stressFloor_sq`,
+`excess_geometry`, `ax_add`, `atSite_ax_step`, `axis_cube_pair`, `axis_stress_pair`,
+`su2_lattice_excess`). *The excess at the scale of the lattice.* The clause above asks, at the
+large rungs, that the square of the third cumulant `k` of the reflected pair with the stress field
+exceed `(δ + a b + c c') d`, with `a`, `b` the pairs of the two cube fields with their reflections,
+`c`, `c'` the two mixed pairs and `d` the pair of the stress field. For Wilson's weight of SU(2) at
+the scale of the lattice this inequality is a theorem, with no hypothesis. Take the cube fields of
+the cells at the positions `t` and `2t` of the axis of time and the stress cube at the position `t`;
+the reflection of the time sends a position `p` to `1 − p`. In the units of the coupling the pairs
+are known with their constants: `(j − i)⁸ β²` times the covariance of the cube fields at two
+positions `i`, `j` of the axis is within any `ε` of `α = 1/(16π⁴)` (`axis_cube_pair`,
+`cubePairConst`, `cubePairConst_pos`, `ax_add`, `atSite_ax_step`), the same number for two stress
+cubes lies between `5α` and `10α` (`axis_stress_pair`), and the third cumulant has the floor of its
+kernel. The square of that floor is a rational multiple of `α³`,
+
+    floor²  =  (3/36864 · 23000)² · α³  =  3.5034 · α³        (`stressFloor_sq`)
+
+so no power of `π` stands between the two sides and the comparison is one of the distances alone
+(`scaled_excess`, `excess_geometry`): with `p = 2t − 1`, `q = 4t − 1`, `r = 3t − 1` the left side is
+at most `1.908` and the right side at least `3.5` times `p¹⁶ q⁸ r¹⁶`. There is `T₀` such that for
+`t ≥ T₀`, on the power window of a parameter `T ≥ t` (the side even, `2m` with `m ≥ 2`, and at least
+`16 T³⁶`; `β ≥ T³⁰⁰`) at which `3 tripleCost 1 6 1 1 ((2t − 1) t (3t − 1))⁴ ≤ 4 stressFloor T³` (the
+cost of the law of two cubes and a stress cube against the floor of the kernel at these positions),
+
+    ( α² / (3t − 1)¹⁶ + (β²a)(β²b) + (β²c)(β²c') ) · (β²d)  ≤  (β³k)²,      β²d > 0        (`su2_lattice_excess`)
+
+With the exact kernels the ratio of `k²` to `(a b + c c') d` tends to `817.8` at these positions;
+the bounds used keep a factor `1.83`. The inequality stands at a fixed number of lattice steps. At
+the rungs of the schedule the test functions are a growing number of lattice steps apart, and the
+same comparison is read at a level of the ladder through the identity of the third cumulant above.
+
+**Proven** (`wCov_comm`, `wCov_wsum_right`, `wCum3_wsum_right`, `expect_smeared_mul_smeared`,
+`wCov_smeared`, `wCum3_smeared`, `stress_cellRefl0`, `rungSmeared_refl`, `rungStress_refl`,
+`rungPairing_eq_sum`, `rungStressPairing_eq_sum`, `rungStressThird_eq_sum`). *The numbers of the
+clause as sums over the cells.* A smeared field is the sum over the cells of the lattice of the
+cell integrals of its test function times the field of the cell, so the mean of the product of two
+smeared fields, their covariance and the third cumulant of three are sums over the cells of the
+same numbers of the cell fields (`wCov_comm`, `wCov_wsum_right`, `wCum3_wsum_right`,
+`expect_smeared_mul_smeared`, `wCov_smeared`, `wCum3_smeared`; the five after the first for a
+continuous plaquette function and continuous fields of the cells). The reflection of the time acts
+on
+the cells. The cube field reads the cell, and so does the component `T₀₀` of the stress field, for
+every class function `s` with `s(u⁻¹) = s(u)` (`stress_cellRefl0`); a component `T₀ᵢ` changes sign.
+So a smeared field at the reflected configuration is the smeared field of the reflected test
+function (`rungSmeared_refl`, `rungStress_refl`). With `c(x, σ)` the cell integral of the symbol `x`
+over the cell `σ`, `θ` the reflection of the cells, `Z` the scale of the rung and `φ` the rescaled
+cube field, the three numbers of the clause at a rung are
+
+    ⟨x, y⟩  =  Σ_σ Σ_τ  c(x, θσ) c(y, τ) · Z² Cov(cube σ, cube τ)        (`rungPairing_eq_sum`)
+    ⟨D, D⟩  =  Σ_σ Σ_τ  c(x, θσ) c(x, τ) · Z² E[T₀₀(σ) T₀₀(τ)]        (`rungStressPairing_eq_sum`)
+    k  =  Σ_ρ Σ_τ Σ_σ  c(x₂, ρ) c(x₁, θτ) c(x₀, θσ) · κ₃(φ(σ), φ(τ), Z T₀₀(ρ))        (`rungStressThird_eq_sum`)
+
+These are identities, for every group with a faithful carrier and every rung. For nonnegative
+symbols supported in thin tubes round three points of the axis the coefficients are nonnegative and
+every triple of cells of the third sum has its three differences in the cone of the passage on the
+kernel above.
+
+**Proven** (`weighted_excess`, `wsum_le_wsum`, `wsum2_le`, `wsum2_ge`, `wsum2_const_mul`,
+`wsum3_ge`, `wsum3_const_mul`, `excess_of_cell_bounds`). *From the cells to the smeared fields.* The
+three numbers of the clause are sums over cells with the cell integrals of the test functions as
+weights, and the comparison of the passage on the excess is one of single cells. The step between
+them is a statement of finite sums. For nonnegative weights a bound of the numbers at the cells of
+nonzero weight passes to the weighted sums, with the product of the total weights (`wsum_le_wsum`,
+`wsum2_le`, `wsum2_ge`, `wsum2_const_mul`, `wsum3_ge`, `wsum3_const_mul`), and the comparison
+carries the weights with the same degree on its two sides (`weighted_excess`). So, with `W₀`, `W₁`
+the total weights of the two fields of the pair and `W₂` that of the third field, if at the cells
+of nonzero weight the pairs and the triples have the bounds of their laws at the least distances
+between the supports and the comparison of the distances holds there, then
+
+    ( δ' α² (W₀W₁)² + S_A S_B + S_C S_C' ) · S_D  ≤  S_K²,      S_D ≥ 0        (`excess_of_cell_bounds`)
+
+`S_A`, `S_B` the weighted sums of the pairs of each field with its reflection, `S_C`, `S_C'` those
+of the mixed pairs, `S_D` that of the pairs of the third field and `S_K` the weighted sum of the
+triples. No field enters this statement: it reads the laws of the cells at the scale of the lattice
+and at a level of the ladder alike.
+
+**Proven** (`Tube`, `Tube.sub`, `Tube.facts`, `Tube.sq_le_normSq`, `Tube.normSq_le`, `Tube.inCone`,
+`Tube.stress_cone`, `pair_bounds`, `stress_bounds`, `triple_bound`, `excess_geometry_wide`,
+`tube_comparison`). *Thin tubes round the axis.* A site lies in the tube of the radius `r` round
+the position `n` of the axis when its coordinate of time is within `r` of `n` and its three other
+coordinates are at most `r` in size (`Tube`); the difference of two sites of two tubes lies in the
+tube of twice the radius round the difference of the positions (`Tube.sub`). For a site `d` of a
+tube of the radius `R < |n|`, `(|n| − R)² ≤ d₀² ≤ |d|² ≤ d₀² + 3R² ≤ (|n| + 2R)²`, with the same
+bounds for its sup norm (`Tube.facts`, `Tube.sq_le_normSq`, `Tube.normSq_le`); it lies in the cone
+of the opening `ε` when `R ≤ ε(|n| − R)` (`Tube.inCone`) and in the cone of the pair of two stress
+cubes when `7R ≤ |n| − R` (`Tube.stress_cone`). A law of a pair or of a triple at its own distance
+gives the uniform bound at the least distance of two tubes, or at the largest product of the three
+distances (`pair_bounds`, `stress_bounds`, `triple_bound`). The comparison of the distances keeps
+room for the radius: with a hundredth of slack in each of the three long distances of the triangle
+its left side is at most `2.48` and its right side at least `3.5` times `p¹⁶ q⁸ r¹⁶`
+(`excess_geometry_wide`, `tube_comparison`).
+
+**Proven** (`tube_diff`, `tube_diff_cone`, `tube_diff_stress_cone`, `tube_cube_pair`,
+`tube_stress_pair`, `tube_triple`, `su2_tube_excess`). *The excess for weighted sums over three
+thin tubes, at the scale of the lattice.* There is `T₀` such that the following holds for Wilson's
+weight of SU(2) and `t ≥ T₀`, on the power window (for the two pairs: the side even, `2m` with
+`m ≥ 2`, and at least `16 t³⁶`, `β ≥ t³⁰⁰`; for the triple and for the excess: the same with a
+parameter `T ≥ t` in the place of `t`), with a radius `r` with `1000000 r ≤ t`, and the tubes of the
+radius `r` round the
+positions `t`, `2t` of the axis and their reflections `1 − t`, `1 − 2t`: the difference of two
+sites of two tubes whose positions are `c` apart has its length between `c − 2r` and `c + 4r`
+(`tube_diff`) and lies in the cone of the kernel and in the cone of the pair of two stress cubes
+(`tube_diff_cone`, `tube_diff_stress_cone`). The laws of the cells hold over the tubes with the
+constants of the single cells. The pair of two cube fields, times `β²`, is nonnegative and at most
+`101/100` of `1/(16π⁴)` over the eighth power of the least distance `c − 2r` (`tube_cube_pair`).
+The pair of two stress cubes, times `β²`, is nonnegative, at most `10/(16π⁴)` over the eighth power
+of `c − 2r` and at least `5/(16π⁴)` over the eighth power of `c + 4r` (`tube_stress_pair`). The
+third cumulant of two cube fields and a stress cube, times `β³`, is at least `stressFloor` over
+twice the fourth power of the product of the three largest distances (`tube_triple`). For
+nonnegative weights supported in the tubes, with the totals `W₀`, `W₁`, `W₂`, the weighted sums of
+the cells satisfy
+`(cubePairConst² (W₀W₁)² / (3t − 1 − 2r)¹⁶ + S_A S_B + S_C S_C') S_D ≤ S_K²`, and `S_D > 0` when
+`W₂ > 0` (`su2_tube_excess`). This is the inequality of the four-point conjunct for the sums over
+the cells that the three numbers of a rung are, at a fixed number of lattice steps; its hypotheses
+are the window, the bound of the radius and the condition
+`3 tripleCost 1 6 1 1 ((2t − 1 + 4r)(t + 4r)(3t − 1 + 4r))⁴ ≤ 4 stressFloor T³` on the window
+parameter `T ≥ t`.
+
+**Proven** (`rungCell`, `rungCubePair`, `rungStressPair`, `rungTriple`, `rungPairing_eq_wsum`,
+`rungStressPairing_eq_wsum`, `rungStressThird_eq_wsum`, `sum_rungCell_refl`, `rungCell_nonneg`,
+`RungCellLaws`, `rung_excess_of_cellLaws`, `stressExcessAtLargeRungs_of_cellLaws`). *The excess at
+the large rungs from the laws of the cells of the rungs.* At a rung, with `Z` its scale, write
+`rungCell` for the cell integral of a symbol, `rungCubePair` for `Z²` times the covariance of the
+cube fields of two cells, `rungStressPair` for `Z²` times the mean of the product of the stress
+fields of two cells and `rungTriple` for the third cumulant of two rescaled cube fields and `Z`
+times a stress field. The three numbers of the clause at the rung are nested weighted sums of
+these over the cells, the weights being the cell integrals of the symbols at the cells and at the
+reflected cells (`rungPairing_eq_wsum`, `rungStressPairing_eq_wsum`, `rungStressThird_eq_wsum`);
+the cell integrals of a nonnegative symbol are nonnegative and their total is the same over the
+reflected cells (`rungCell_nonneg`, `sum_rungCell_refl`). The statement `RungCellLaws` collects,
+for three symbols, a constant `δ₄` and a rung, the hypotheses of the excess over cells at the
+cells where the cell integrals do not vanish: the bounds of the pairs of cube fields, of the pairs
+of stress fields with a positive floor, and of the triples, in one unit `α` with scales that
+satisfy the comparison, and `δ₄ ≤ δ' α² (W₀W₁)²`. Under it the pairing of the stress field is
+positive and the excess of the clause holds at the rung with the constant `δ₄`
+(`rung_excess_of_cellLaws`). So for three symbols supported in a ball of a radius below `ℓ_conf`
+at positive times, the first two apart, and one `δ₄ > 0`: if `RungCellLaws` holds at every large
+rung, the excess at the large rungs holds (`stressExcessAtLargeRungs_of_cellLaws`), which is the
+hypothesis `StressExcessAtLargeRungs` of the end theorem of SU(2). The statement holds for every
+group with a faithful carrier and every coupling sequence, and `RungCellLaws` names pairs and
+triples of cells alone.
+
+**Proven** (`carried_nonneg`, `carried_abs`, `carried_two_sided`, `carried_floor`, `Over`,
+`over_of_rungCell_ne_zero`, `levelPair`, `levelStressPair`, `levelTriple`, `CubePairCarried`,
+`StressPairCarried`, `TripleCarried`, `rungCellLaws_of_level_and_carries`,
+`stressExcessAtLargeRungs_of_level_and_carries`). *The laws of the cells of the large rungs from
+one level and its carries.* Take three symbols whose supports lie in three cells of ONE level of
+the schedule. A cell of a later rung with a nonzero cell integral of such a symbol lies over the
+cell of the level (`Over`, `over_of_rungCell_ne_zero`). Write `levelPair`, `levelStressPair`,
+`levelTriple` for the six numbers of the level at those cells, and say that a number is carried
+within `θ` to a rung when, at every arrangement of cells of the rung over the cells of the level,
+the number of the rung is within `θ` times the size of the number of the level of it
+(`CubePairCarried`, `StressPairCarried`, `TripleCarried`). A number carried within `θ < 1` keeps
+its sign, its upper bound up to the factor `1 + θ` and its floor up to the factor `1 − θ`
+(`carried_nonneg`, `carried_abs`, `carried_two_sided`, `carried_floor`). So the bounds of the six
+numbers of the level, the six carries to a rung and the comparison of the scales with these
+factors give the laws of the cells of the rung (`rungCellLaws_of_level_and_carries`), with the
+constant `δ' α² (∫x₀ ∫x₁)²`, the same at every rung. With the carries at every large rung, the
+excess at the large rungs follows (`stressExcessAtLargeRungs_of_level_and_carries`). The
+comparison has room for wide carries: with the constants of single cells of SU(2) at the
+positions `t`, `2t` its two sides stand `123.9` apart at `θ = 0`, `10.4` apart at `θ = 1/2` and
+`1.69` apart at `θ = 3/4`. The statements hold for every group with a faithful carrier; the
+carries are their hypotheses. The carries of the pair of the stress field and of the triple of
+this passage compare the numbers of a rung with the numbers of the level with the factor one;
+the passage that follows admits one positive factor of the stress field of the rung.
+
+**Proven** (`two_sided_under_factor`, `floor_under_factor`, `comparison_under_factor`,
+`StressPairCarriedUpTo`, `TripleCarriedUpTo`, `stressPairCarriedUpTo_one`,
+`tripleCarriedUpTo_one`, `stressPairCarried_floor`, `rungCellLaws_of_level_and_scaled_carries`,
+`stressExcessAtLargeRungs_of_level_and_scaled_carries`). *The laws of the cells of the large rungs
+with the stress carries up to a factor.* The excess `(δ₄ + A B + C C') D ≤ K²` holds the pair of
+the stress field `D` on its left side and the square of the triple `K`, which holds one stress
+field, on its right side: both sides take the factor `λ²` when the stress field of a rung is
+multiplied by `λ > 0`. Say that the pair of the stress field is carried within `θ` up to the
+factor `λ` when, at every arrangement of cells of the rung over the cells of the level, the pair
+of the rung differs from `λ²` times the pair of the level by at most `θ` times the size of the
+latter; and the triple, when the triple of the rung differs from `λ` times the triple of the
+level by at most `θ` times the size of the latter (`StressPairCarriedUpTo`,
+`TripleCarriedUpTo`). The carries of the passage before are the case
+`λ = 1` (`stressPairCarriedUpTo_one`, `tripleCarriedUpTo_one`), under which the pair of the rung
+stays above `1 − θ` times the pair of the level (`stressPairCarried_floor`). The bounds of the
+level pass to the multiplied numbers (`two_sided_under_factor`, `floor_under_factor`), and the
+comparison of the scales is divided by `λ²` on both sides (`comparison_under_factor`). So the six
+bounds of one level, the four carries of the pair of the cube field and the two carries up to one
+factor give the laws of the cells of the rung (`rungCellLaws_of_level_and_scaled_carries`) with the
+same constant `δ' α² (∫x₀ ∫x₁)²`, and, with a factor of its own at every large rung, the excess
+at the large rungs (`stressExcessAtLargeRungs_of_level_and_scaled_carries`). No bound of the
+factor is asked, and `RungCellLaws` chooses its scales rung by rung, so no earlier statement is
+changed.
+
+**Argued** (on the definition `rungStress`, on
+`weyl_polarization_21x21_spectrum_and_seven_elevenths` and on the running of the coupling along
+the schedule; no kernel statement holds the conclusion). *The stress field of a rung at the scale
+`a⁻⁴` falls with the coupling.* The stress field of a rung is `canonicalCubeScale`, which holds
+`a⁻⁴` and no power of the coupling, times `plaqStressTensorField` (`rungStress`). The one-loop
+operator on the 21 curvature bilinears is `0` on the scalar and `−11/3` on the nine stress
+components, with `11/3` the coefficient of the running (the Argued paragraph after item (iii) of
+8.4): the cube field is of the scalar kind and keeps its size along the schedule, and the stress
+field `T₀₀` is of the stress kind and falls like `β_m⁻¹`. So at a fixed distance the pair of the
+stress field of the rung `m` falls like the square of the ratio of the coupling of a level to
+the coupling of the rung against the pair of that level, and the triple with two cube fields
+like that ratio. Three consequences. The carries with the factor one fail from a rung on
+(`stressPairCarried_floor`), and the carries up to that ratio are the statements that are asked.
+The two forms of the four-point member that ask a positive limit of `rungStressPairing`,
+`StressThreePointLimits` and `StressTwoLimitsAtSmallSupports`, ask it of a number that tends to
+zero. The form `StressExcessAtLargeRungs` is unchanged by a factor of the stress field of a rung
+and is the form to prove. What would refute the argument: a schedule with growing couplings
+along which `rungStressPairing` of one symbol stays above a positive number.
+
+**Proven** (`carried_comparison`, `su2_axis_six_bounds`). *The six numbers of one level of SU(2),
+and the comparison under carries within one half.* There is `T₀` such that for `t ≥ T₀`, on the
+power window of a parameter `T ≥ t` (the side even, `2m` with `m ≥ 2`, and at least `16 T³⁶`;
+`β ≥ T³⁰⁰`) with `3 tripleCost 1 6 1 1 ((2t − 1) t (3t − 1))⁴ ≤ 4 stressFloor T³`, for the
+cube fields at the positions `t`, `2t` of the axis and their reflections `1 − t`, `1 − 2t`, and
+the stress field at `t`, the six numbers of single cells have their bounds as one statement
+(`su2_axis_six_bounds`): with `p = 2t − 1`, `q = 4t − 1`, `r = 3t − 1`, the two pairs of a cube
+field with its reflection, times `β²`, are nonnegative and at most `101/100` of `1/(16π⁴)` over
+`p⁸` and over `q⁸`; the two mixed pairs are at most `101/100` of `1/(16π⁴)` over `r⁸` in absolute
+value; the pair of the stress field lies between `5/(16π⁴)` and `10/(16π⁴)` over `p⁸`; and the
+third cumulant, times `β³`, is at least `stressFloor` over `2 (p t r)⁴`. With the six numbers
+carried within one half, the comparison of the scales reads
+`40 P² (ua ub + ((1 + 1/2)(101/100))² (ua ub + uc²)) ≤ ((1 − 1/2) cf)² ua ub uc² w / (1 + 1/2)`
+and holds for `199 s/100 ≤ p`, `399 s/100 ≤ q`, `299 s/100 ≤ r ≤ 3s` (`carried_comparison`), so
+for the positions above from `t = 100` on; its left side is at most `0.068` and its right side at
+least `0.583` times `p¹⁶ q⁸ r¹⁶`.
+
+**Proven** (`rungTriple_eq`, `idxSite_ax`, `cellRefl0_idxSite_ax`, `sum_abs_ax`, `cellBump_cell`,
+`cellBump_ball`, `cellBump_ball_ax`, `cellBump_time`, `cellBump_sep`, `cellBump_int_pos`,
+`cellSym`, `cellSym_int_pos`, `cellSym_cell`, `cellSym_re_nonneg`, `cellSym_ball_ax`,
+`cellSym_time`, `cellSym_sep`, `su2_stress_mean`, `su2_stress_pair_mean`, `su2_rungCubePair_ax`,
+`su2_rungStressPair_ax`, `su2_rungTriple_ax`, `StressExcessAxisCarry`,
+`su2_stressExcessAtLargeRungs_of_axisCarry`). *The excess at the large rungs of SU(2) from the
+carries of its three cell numbers on the axis.* For SU(2) the six bounds of one level are theorems,
+so the excess at the large rungs is left with the carries as its one hypothesis. Say that the
+stress excess is carried on the axis (`StressExcessAxisCarry`) when there are window sizes `t` of
+the levels, unbounded, with `t¹⁵⁰⁰ ≤ β` from a level on, such that at infinitely many levels and
+all but finitely many rungs, from the cells of the axis at the times `t − 1` and `2t − 1` of
+the level to the rung, the pair of the cube field (at its four arrangements) is carried within
+one half, and the pair of the stress field and the triple are carried within one half up to one
+positive factor of the stress field of the rung. Along couplings with the one-loop relation,
+`StressExcessAxisCarry` gives `StressExcessAtLargeRungs`
+(`su2_stressExcessAtLargeRungs_of_axisCarry`). At such a level the window is `T = t⁵`; the numbers
+of the cells of the axis are those of the lattice at the positions `t`, `2t` in the units of the
+coupling (`su2_rungCubePair_ax`, `su2_rungStressPair_ax`, `su2_rungTriple_ax`, with
+`rungTriple_eq` for every group and the zero mean of `T₀₀`, `su2_stress_mean`,
+`su2_stress_pair_mean`); the cell at the time `n` is the cell at the position `n + 1` from the
+cell at the time `−1`, and its reflection the cell at the position `−n` (`idxSite_ax`,
+`cellRefl0_idxSite_ax`, `sum_abs_ax`); the comparison under carries within one half holds from
+`t = 100` on; and the three symbols are bumps of the radius `a/4` inside the cells (`cellSym`,
+`cellSym_int_pos`, `cellSym_cell`, `cellSym_re_nonneg`, `cellSym_ball_ax`, `cellSym_time`,
+`cellSym_sep`, from `cellBump_cell`, `cellBump_ball`, `cellBump_ball_ax`, `cellBump_time`,
+`cellBump_sep`, `cellBump_int_pos`), in a ball of the radius `2(2t + 1)a`, which is below the
+length of the torus because `t⁵ a` tends to zero along the levels. The carried numbers have two
+and three points: the pair of the cube field, the pair of the stress field and one third
+cumulant; the factor of the stress field of a rung is free.
+
+**Proven** (`CoverAnnulusOrdersStepsAndStressAxisCarryLayer2AHyp`,
+`su2_stressExcessBundle_of_axisCarryBundle_twoLoop`,
+`su2_coverAnnulusOrdersLayer2AHyp_of_steps_and_stress_axis_carry_twoLoop`,
+`su2_complete_of_cold_schedule_annulus_orders_steps_and_stress_axis_carry`). *The end theorem of
+SU(2) with the carries of the stress excess in the place of the four-point member.* Put the
+carries `StressExcessAxisCarry` into the bundle of the second premise, in the place of its
+four-point conjunct, beside the moment bounds of the annulus mean, the midpoint clause and the
+steps of the two-point function (`CoverAnnulusOrdersStepsAndStressAxisCarryLayer2AHyp`). Along a
+faithful schedule of two loops the bundle gives the bundle with the excess at the large rungs
+(`su2_stressExcessBundle_of_axisCarryBundle_twoLoop`), hence the second premise with moment
+bounds (`su2_coverAnnulusOrdersLayer2AHyp_of_steps_and_stress_axis_carry_twoLoop`). So from one
+cold schedule of the defining carrier of SU(2), this bundle and the tower statement, on the tori
+of any `K` with `m ≤ K m`, the three structures of the finish line are inhabited
+(`su2_complete_of_cold_schedule_annulus_orders_steps_and_stress_axis_carry`). The four-point
+member of the end theorem is now a statement on numbers of two and three points; the moment
+bounds, the midpoint clause, the steps of the two-point function, the cold schedule and the
+tower statement are its other hypotheses. The tower statement is taken as typed in root 937;
+the wider statement with growth (`FreeBaseTowerClassWithGrowthAtScheduleLimitHyp`) is given by
+it (`withGrowth_of_typed`), and an end theorem at the wider statement reads the same second
+premise.
+
+**Proven** (`wsum3_le`, `wsum2_near`, `wsum3_near`, `carried_excess`, `PairingCarried`,
+`StressPairingCarriedUpTo`, `StressThirdCarriedUpTo`,
+`rung_excess_of_level_numbers_and_carries`,
+`stressExcessAtLargeRungs_of_level_numbers_and_carries`, `wsum2_eq`, `wsum3_eq`,
+`near_of_weights2`, `near_of_weights3`, `eq_idxSite_of_over`, `sum_rungCell_eq_symInt`,
+`symInt_nonneg_of_re`, `rungPairing_level`, `rungStressPairing_level`,
+`rungStressThird_level`, `pairingCarried_of_cubePairCarried`,
+`stressPairingCarriedUpTo_of_cells`, `stressThirdCarriedUpTo_of_cells`,
+`stressExcessAtLargeRungs_of_level_and_smeared_carries`). *The carries on the six numbers that
+stand in the excess.* The excess at the large rungs is an inequality between six numbers of
+three symbols at a rung: the four reflected pairings of the smeared cube fields, the pairing of
+the smeared stress field, and the third cumulant with it. The carries of the passages above
+speak of every arrangement of cells of the rung over the cells of the level. Here the carry is
+put on the six numbers themselves. The pairing of two symbols is carried from the level `j` to
+the rung `m` within `θ` when its value at the rung differs from its value at the level by at
+most `θ` times the size of the latter (`PairingCarried`); the pairing of the stress field and
+the third cumulant are carried up to a factor `λ` when they are within `θ` of `λ²` times, and
+of `λ` times, their values at the level (`StressPairingCarriedUpTo`,
+`StressThirdCarriedUpTo`). Six numbers with the bounds of a level in the units of total weights
+`W₀`, `W₁`, `W₂`, and six numbers carried from them, satisfy the excess with the constant
+`δ' α² (W₀ W₁)²` under the comparison of the scales of the passage on the factor
+(`carried_excess`). So the bounds of the six smeared numbers at one level and the six carries
+at every large rung, each rung with a positive factor of its own, give the excess at the large
+rungs (`rung_excess_of_level_numbers_and_carries`,
+`stressExcessAtLargeRungs_of_level_numbers_and_carries`). For symbols supported in single cells
+of the level, the smeared numbers at the level are the products of the integrals of the symbols
+times the numbers of the cells (`rungPairing_level`, `rungStressPairing_level`,
+`rungStressThird_level`): the cell integrals of a symbol sum to its integral at every rung
+(`sum_rungCell_eq_symInt`), a site of the level over a cell of the level is the site of that
+cell (`eq_idxSite_of_over`), and a weighted sum of numbers equal to `L` at the indices of
+nonzero weight is the total weight times `L` (`wsum2_eq`, `wsum3_eq`). Hence the six bounds of
+the cells of one level and the six carries of the smeared numbers give the excess, with no sign
+condition on the symbols (`stressExcessAtLargeRungs_of_level_and_smeared_carries`). The new
+hypothesis is the weaker one: for symbols with nonnegative real parts supported in single cells
+of the level, the carries cell by cell give the carries of the smeared numbers, with the same
+`θ` and the same factor (`pairingCarried_of_cubePairCarried`,
+`stressPairingCarriedUpTo_of_cells`, `stressThirdCarriedUpTo_of_cells`), because a weighted sum
+with nonnegative weights of numbers within `ε` of `L` is within the total weight times `ε` of
+the total weight times `L` (`wsum3_le`, `wsum2_near`, `wsum3_near`, `near_of_weights2`,
+`near_of_weights3`) and the integral of a symbol with nonnegative real part is nonnegative
+(`symInt_nonneg_of_re`). At each pair of a level and a rung the carries are six inequalities
+between twelve numbers of three fixed symbols.
+
+**Proven** (`axisSym`, `StressExcessSmearedAxisCarry`,
+`stressExcessSmearedAxisCarry_of_axisCarry`,
+`su2_stressExcessAtLargeRungs_of_smearedAxisCarry`,
+`CoverAnnulusOrdersStepsAndStressSmearedAxisCarryLayer2AHyp`,
+`smearedAxisCarryBundle_of_axisCarryBundle`,
+`su2_stressExcessBundle_of_smearedAxisCarryBundle_twoLoop`,
+`su2_coverAnnulusOrdersLayer2AHyp_of_steps_and_stress_smeared_axis_carry_twoLoop`,
+`su2_complete_of_cold_schedule_annulus_orders_steps_and_stress_smeared_axis_carry_grow`,
+`su2_complete_of_cold_schedule_annulus_orders_steps_and_stress_smeared_axis_carry`). *For SU(2)
+the four-point member is a statement on six smeared numbers of two explicit symbols.* Let the
+symbol of the cell of the axis at the time `k` of the level `j` be the bump inside that cell
+(`axisSym`). The carries `StressExcessSmearedAxisCarry` are these: there are window sizes
+`t j`, unbounded, with `(t j)¹⁵⁰⁰ ≤ β j` from a level on, such that at infinitely many levels
+`j`, at all but finitely many rungs `m`, for the two symbols at the times `t j − 1` and
+`2 t j − 1`, the four pairings of the smeared cube fields are carried from the level to the
+rung within one half, and the pairing of the smeared stress field and the third cumulant with
+it are carried within one half up to one positive factor of the stress field of the rung. The
+carries cell by cell on the axis give them, for every group
+(`stressExcessSmearedAxisCarry_of_axisCarry`). For SU(2) with the fundamental plaquette
+function, along couplings with the one-loop relation, they give the excess at the large rungs
+(`su2_stressExcessAtLargeRungs_of_smearedAxisCarry`): the six bounds of the cells of the level
+and the comparison of the scales are those of the passage on the axis, and the last step is the
+statement of the passage before this one. Put into the bundle of the second premise in the
+place of its four-point conjunct (`CoverAnnulusOrdersStepsAndStressSmearedAxisCarryLayer2AHyp`;
+the bundle with the carries cell by cell gives this one,
+`smearedAxisCarryBundle_of_axisCarryBundle`), along a faithful schedule of two loops they give
+the bundle with the excess and the second premise with moment bounds
+(`su2_stressExcessBundle_of_smearedAxisCarryBundle_twoLoop`,
+`su2_coverAnnulusOrdersLayer2AHyp_of_steps_and_stress_smeared_axis_carry_twoLoop`). So from one
+cold schedule of the defining carrier of SU(2), this bundle and the tower statement at the class
+law with growth, on the tori of any `K` with `m ≤ K m`, the three structures of the finish line
+are inhabited
+(`su2_complete_of_cold_schedule_annulus_orders_steps_and_stress_smeared_axis_carry_grow`), and
+the same holds with the tower statement as typed in root 937
+(`su2_complete_of_cold_schedule_annulus_orders_steps_and_stress_smeared_axis_carry`). At each
+pair of a level and a rung the fourth member of the bundle is six inequalities between twelve
+numbers; the moment bounds, the midpoint clause, the steps of the two-point function, the cold
+schedule and the tower statement are the other hypotheses.
+
+**Proven** (`gronwall_steps_up_to_factors`, `pairingCarried_mono`,
+`stressPairingCarriedUpTo_mono`, `stressThirdCarriedUpTo_mono`, `pairingCarried_of_steps`,
+`stressPairingCarriedUpTo_of_steps`, `stressThirdCarriedUpTo_of_steps`,
+`smeared_carries_of_steps`, `StressExcessSmearedAxisSteps`,
+`stressExcessSmearedAxisCarry_of_steps`,
+`CoverAnnulusOrdersStepsAndStressSmearedAxisStepsLayer2AHyp`,
+`smearedAxisCarryBundle_of_smearedAxisStepsBundle`). *The carries follow from steps between
+consecutive rungs.* A carry compares a level with every later rung. It follows from steps over
+single rungs. If from an index `j` on the number `u (m + 1)` is within `e m` times the size of
+`c m · u m` of `c m · u m`, with `c m > 0` and `e m ≥ 0`, then at every later index `M` the
+number `u M` is within `exp (∑ e) − 1` times the size of `(∏ c) · u j` of `(∏ c) · u j`, the
+sum and the product over the indices from `j` to `M − 1` (`gronwall_steps_up_to_factors`; with
+the factors one this is the statement used for the two-point function). So if at every rung
+`m ≥ j` the six smeared numbers of three symbols are carried from the rung `m` to the rung
+`m + 1` within `e m`, the two numbers with the stress field up to a positive factor `λ m`, with
+the partial sums of `e` from `j` at most `σ`, then at every rung `m ≥ j` they are carried from
+the level `j` within every `θ ≥ exp σ − 1`, the two numbers with the stress field up to the
+product of the factors (`pairingCarried_of_steps`, `stressPairingCarriedUpTo_of_steps`,
+`stressThirdCarriedUpTo_of_steps`, `smeared_carries_of_steps`; a carry within `θ` is a carry
+within every larger tolerance, `pairingCarried_mono`, `stressPairingCarriedUpTo_mono`,
+`stressThirdCarriedUpTo_mono`). The steps on the axis, `StressExcessSmearedAxisSteps`, are these:
+window sizes `t j`, unbounded, with `(t j)¹⁵⁰⁰ ≤ β j` from a level on, errors `e j m`, positive
+factors `λ j m` and bounds `σ j → 0`, such that at infinitely many levels `j` the errors are
+nonnegative at `m ≥ j`, their partial sums from `j` are at most `σ j`, and at every rung
+`m ≥ j` the six smeared numbers of the two symbols of the passage before this one are carried
+from the rung `m` to the rung `m + 1` within `e j m`, the two numbers with the stress field up
+to the factor `λ j m`. For every group they give the carries of the passage before this one
+(`stressExcessSmearedAxisCarry_of_steps`), and the bundle of the second premise with them in the
+place of its four-point conjunct gives the bundle with the carries
+(`CoverAnnulusOrdersStepsAndStressSmearedAxisStepsLayer2AHyp`,
+`smearedAxisCarryBundle_of_smearedAxisStepsBundle`), so the end theorems of the passage before
+this one hold with the steps as the fourth member. A step is a statement on two consecutive
+rungs: six inequalities between twelve numbers of two fixed symbols, whose supports are single
+cells of the level `j`, `2^(m − j)` cells of the rung `m` wide. This is the shape of the steps
+of the two-point function.
+
+**Proven** (`spacing_eq_two_pow_mul`, `floor_mirror`, `floor_mirror_self`, `cellRefl0_idxSite_of`,
+`cubePairCarried_of_torusPair`, `infNormZ4_gap_ax`, `pairingCarried_axis_of_torusPair`,
+`TwoPointCarryWithStressAxisCarry`, `twoPointCarry_of_carryWithStress`,
+`stressExcessSmearedAxisCarry_of_carryWithStress`, `eight_window_pow_le`,
+`TwoPointStepsWithStressAxisSteps`, `twoPointStepsBeyondReach_of_stepsWithStress`,
+`su2_twoPointCarryWithStressAxisCarry_of_steps`,
+`CoverAnnulusOrdersTwoPointCarryWithStressAxisCarryLayer2AHyp`,
+`CoverAnnulusOrdersTwoPointStepsWithStressAxisStepsLayer2AHyp`,
+`su2_coverAnnulusOrdersLayer2AHyp_of_twoPointCarry_with_stress_axis_carry`,
+`su2_coverAnnulusOrdersLayer2AHyp_of_twoPointCarry_with_stress_axis_carry_twoLoop`,
+`su2_twoPointCarryWithStressBundle_of_stepsBundle`,
+`su2_smearedAxisCarryBundle_of_twoPointStepsWithStressBundle`,
+`su2_smearedAxisCarryBundle_of_twoPointStepsWithStressBundle_twoLoop`,
+`su2_coverAnnulusOrdersLayer2AHyp_of_twoPointSteps_with_stress_axis_steps_twoLoop`). *Four of the
+six carries are carries of the two-point function.* Of the six smeared numbers, four are pairings of
+the cube field with itself. The pair of the cube field at two cells of a rung is the two-point
+function of that rung at any pair of points of the two cells, so a carry of the two-point function
+at pairs of points gives the carry of the pair cell by cell. The points are chosen as follows. For
+cells `σ`, `τ` of the rung `m` over the mirror of a cell `n` and over a cell `n′` of the level `j`,
+take a point of the cell that is the mirror of `σ`, move its time to the middle of the mirror of its
+cell, and take a point of `τ`. The spacing of the level is `2^(m − j)` times the spacing of the rung
+(`spacing_eq_two_pow_mul`), and for spacings `a` and `A = D a` the middle of the mirror of the cell
+of `w` at the spacing `a` lies in the cell `−⌊w / A⌋ − 1` at the spacing `A` (`floor_mirror`,
+`floor_mirror_self`); so this pair of points has the cells `σ`, `τ` at the rung and the mirror of
+`n` and `n′` at the level (`cellRefl0_idxSite_of`, `cubePairCarried_of_torusPair`). For the cells of
+the axis at the times `k₁` and `k₂` the gap of such a pair has the largest coordinate `k₁ + k₂ + 1`
+(`infNormZ4_gap_ax`), so a carry of the two-point function within `η` on the window of the gaps from
+`t` to `8 t − 1` gives the carry within `η` of the pairing of the two symbols when `k₁ + k₂ + 1`
+lies in the window (`pairingCarried_axis_of_torusPair`). The four pairings among the six carries are
+at the gaps `2 t − 1`, `4 t − 1`, `3 t − 1` and `3 t − 1`. One statement then stands in the place of
+the two-point member and the six carries, `TwoPointCarryWithStressAxisCarry`: window sizes `t j`,
+monotone and unbounded, with `(t j)¹⁵⁰⁰ ≤ β j` from a level on, errors `η j → 0`, the carry of the
+two-point function on the window of the level from a level on, and at infinitely many levels the
+carries within one half, up to one positive factor, of the two numbers with the stress field. For
+every group it gives the carry of the two-point function (`twoPointCarry_of_carryWithStress`; a
+window with the exponent 1500 has the exponent 300 once `t j ≥ 1`) and the six carries on the axis
+(`stressExcessSmearedAxisCarry_of_carryWithStress`). With steps over single rungs the statement is
+`TwoPointStepsWithStressAxisSteps`: the same windows, errors `e j m ≥ 0` with partial sums at most
+`σ j → 0`, from a level on the steps of the two-point function at the pairs of the window beyond the
+reach of its law, and at infinitely many levels the steps, up to factors `λ j m > 0`, of the two
+numbers with the stress field. For every group it gives the steps of the two-point function beyond
+the reach of its law (`twoPointStepsBeyondReach_of_stepsWithStress`; once `t j ≥ 2`,
+`8 t j ≤ (t j)⁵`, so `(8 t j)³⁰⁰ ≤ β j`, `eight_window_pow_le`), and for SU(2) along couplings with
+the relation of one loop it gives the statement with the carries
+(`su2_twoPointCarryWithStressAxisCarry_of_steps`). The bundle of the second premise with either
+statement as its one further member (`CoverAnnulusOrdersTwoPointCarryWithStressAxisCarryLayer2AHyp`,
+`CoverAnnulusOrdersTwoPointStepsWithStressAxisStepsLayer2AHyp`) gives the second premise of SU(2)
+with the moment bounds, along couplings with the relation of one loop and along the faithful
+schedules of two loops (`su2_coverAnnulusOrdersLayer2AHyp_of_twoPointCarry_with_stress_axis_carry`,
+`su2_coverAnnulusOrdersLayer2AHyp_of_twoPointCarry_with_stress_axis_carry_twoLoop`,
+`su2_coverAnnulusOrdersLayer2AHyp_of_twoPointSteps_with_stress_axis_steps_twoLoop`), and the bundle
+with the steps gives the bundle with the six carries
+(`su2_twoPointCarryWithStressBundle_of_stepsBundle`,
+`su2_smearedAxisCarryBundle_of_twoPointStepsWithStressBundle`,
+`su2_smearedAxisCarryBundle_of_twoPointStepsWithStressBundle_twoLoop`). This passage concludes
+neither the carry of the two-point function on the window nor the carries or the steps of the two
+numbers with the stress field: they are its hypotheses. With them the four pairings of the cube
+field are theorems.
+
 **Proven** (`StressThreePointLimits`, `fourPointConjunct_of_stressThreePointLimits`,
 `CoverSplitVarianceCarryAndStressLimitsLayer2AHyp`,
 `coverTwoPointCarryLayer2AHyp_of_split_and_stress_limits`,
@@ -19469,6 +24717,243 @@ The moment clause enters through the split of the excess variance at a reference
 two-point clause through the carry, and the four-point conjunct through the six limits of the stress
 field; the six members of the bundle, the cold schedule and the tower statement are the hypotheses
 of the end theorem in this form.
+
+**Proven** (`CoverAnnulusOrdersWithLayer2AHyp`, `coverAnnulusOrdersWith_mono`,
+`su2_coverAnnulusOrdersLayer2AHyp_of_carry_and_floor`, `su2_one_loop_relation_twoLoop`,
+`StressExcessAtLargeRungs`, `fourPointConjunct_of_stressExcessAtLargeRungs`,
+`CoverAnnulusOrdersStepsAndFourPointCarryLayer2AHyp`,
+`CoverAnnulusOrdersStepsAndStressLimitsLayer2AHyp`,
+`CoverAnnulusOrdersStepsAndTwoStressLimitsLayer2AHyp`,
+`CoverAnnulusOrdersStepsAndStressExcessLayer2AHyp`,
+`su2_coverAnnulusOrdersLayer2AHyp_of_steps_and_four_point_carry_twoLoop`,
+`su2_coverAnnulusOrdersLayer2AHyp_of_steps_and_stress_limits_twoLoop`,
+`su2_coverAnnulusOrdersLayer2AHyp_of_steps_and_two_stress_limits_twoLoop`,
+`su2_coverAnnulusOrdersLayer2AHyp_of_steps_and_stress_excess_twoLoop`,
+`su2_complete_of_cold_schedule_annulus_orders_steps_and_four_point_carry`,
+`su2_complete_of_cold_schedule_annulus_orders_steps_and_stress_limits`,
+`su2_complete_of_cold_schedule_annulus_orders_steps_and_two_stress_limits`,
+`su2_complete_of_cold_schedule_annulus_orders_steps_and_stress_excess`). *The end theorem of
+SU(2) on moment bounds, the steps of the two-point function, and each form of the four-point
+part.* THE BUNDLE WITH TWO OPEN PLACES. `CoverAnnulusOrdersWithLayer2AHyp` holds two members of
+the second premise in its form with moment bounds, `CoverAnnulusOrdersLayer2AHyp`, as they stand
+there, and two further members `P₂`, `P₄` in the places of its two-point clause and of its
+four-point floor. The first member: there are constants `C ≥ 1` and `0 < δ ≤ 1`, and for every
+order `k ≥ 2` a constant `C_k`, such that at every large rung `m` and every whole radius `R ≥ 1`
+with `R a_m ≤ δ / 16`, for the centred annulus mean `Ā_R` of the cell field at the origin,
+
+    ⟨ |Ā_R|^k ⟩  ≤  (c_R C)^k · k! · R^{−4k}  +  C_k · e^{−κ R} ,
+
+with `κ` the constant `kappaBanachUV`.
+
+The second member is the midpoint clause of 7.3: for every number `k ≥ 2` of points and every test
+function supported off the diagonals there are kernels that do not change under `O(4)`, twice
+continuously differentiable against the turned test function with second derivatives at most
+a constant times a power of `1 + |log a_m|`, that lie within an error that tends to zero of the
+correlators of the rescaled cube field at the midpoints of the cells on the off-diagonal shell of
+the test function. A member in an open place may be exchanged for a member it gives
+(`coverAnnulusOrdersWith_mono`).
+
+For a datum of SU(2) whose plaquette function is the character of the fundamental representation,
+with `c_R = 4` and the dimension `3`, along settings with the relation of one loop, the bundle
+with `TwoPointCarry` in the first open place and the four-point floor on one separated test
+quadruple in the second gives `CoverAnnulusOrdersLayer2AHyp`
+(`su2_coverAnnulusOrdersLayer2AHyp_of_carry_and_floor`, through `su2_two_point_clause_of_carry`).
+A faithful schedule of two loops with the first setting `β₀ ≥ 2 c₁` and corrections `δ_m ≥ −c₁`
+that tend to zero has that relation: `log (1 / a_m) / β_m` tends to `1 / ((11 / (24 π²)) · 4)`
+(`su2_one_loop_relation_twoLoop`).
+
+THE EXCESS AT THE LARGE RUNGS. `StressExcessAtLargeRungs` asks three test functions supported in
+a ball of a radius `R < ℓ` at times at least `t₀ > 0`, the first two at a positive distance from
+each other, and a number `δ₄ > 0` such that at every large rung, with `⟨A, A⟩`, `⟨B, B⟩`,
+`⟨A, B⟩`, `⟨B, A⟩` the four pairings of the smeared cube fields of the first two, `e` the pairing
+of the smeared stress field of the third and `k` the third cumulant of the reflected pair with
+that stress field,
+
+    e > 0    and    (δ₄ + ⟨A, A⟩ ⟨B, B⟩ + ⟨A, B⟩ ⟨B, A⟩) · e  ≤  k² .
+
+No limit is asked. For every carrier it gives the four-point floor: a separated test quadruple
+and a positive constant below the size of the fourth cumulant at every large rung
+(`fourPointConjunct_of_stressExcessAtLargeRungs`, through
+`exists_fourPointClause_of_stress_excess`).
+
+THE FOUR BUNDLES AND THE FOUR END THEOREMS. In each of four bundles the first open place holds the
+steps of the two-point function beyond the reach of its law, `TwoPointStepsBeyondReach`. The
+second holds `FourPointCarry` (`CoverAnnulusOrdersStepsAndFourPointCarryLayer2AHyp`), the six
+limits `StressThreePointLimits` (`CoverAnnulusOrdersStepsAndStressLimitsLayer2AHyp`), the two
+limits of the stress field at test functions of small support, `StressTwoLimitsAtSmallSupports`
+(`CoverAnnulusOrdersStepsAndTwoStressLimitsLayer2AHyp`), or `StressExcessAtLargeRungs`
+(`CoverAnnulusOrdersStepsAndStressExcessLayer2AHyp`). For a datum of SU(2) as above, along every
+faithful schedule of two loops with the first setting `β₀ ≥ 2 c₁` and corrections `δ_m ≥ −c₁`
+that tend to zero, each of the four gives `CoverAnnulusOrdersLayer2AHyp`
+(`su2_coverAnnulusOrdersLayer2AHyp_of_steps_and_four_point_carry_twoLoop`,
+`su2_coverAnnulusOrdersLayer2AHyp_of_steps_and_stress_limits_twoLoop`,
+`su2_coverAnnulusOrdersLayer2AHyp_of_steps_and_two_stress_limits_twoLoop`,
+`su2_coverAnnulusOrdersLayer2AHyp_of_steps_and_stress_excess_twoLoop`): the steps give the carry
+(`su2_twoPointCarry_of_steps_beyond_reach_twoLoop`), and the member in the second place gives the
+floor (`su2_hUrs_of_carry`, `fourPointConjunct_of_stressThreePointLimits`,
+`su2_stressThreePointLimits_of_steps_and_small_supports_twoLoop`, and the statement on the excess
+above). From one cold schedule `ColdSchedule` of the defining datum of SU(2), one of the four
+bundles along the schedule of two loops of that cold schedule, and the tower statement
+`FreeBaseTowerClassLayer3BAtScheduleLimitHyp`, on the tori of any `K` with `m ≤ K(m)`, the
+complete theory of SU(2) follows in its three forms
+(`su2_complete_of_cold_schedule_annulus_orders_steps_and_four_point_carry`,
+`su2_complete_of_cold_schedule_annulus_orders_steps_and_stress_limits`,
+`su2_complete_of_cold_schedule_annulus_orders_steps_and_two_stress_limits`,
+`su2_complete_of_cold_schedule_annulus_orders_steps_and_stress_excess`), by
+`complete_of_cold_schedule_and_annulus_orders`. The cold schedule, the tower statement and the
+four members of the bundle are the hypotheses of each of the four.
+
+**Proven** (`one_le_uvTwoLoopEntranceThreshold`,
+`su2_complete_of_coldSequence_split_steps_and_two_stress_limits`,
+`su2_complete_of_oneSided_matching_split_steps_and_two_stress_limits`,
+`su2_exists_coldSchedule_of_anchor_and_endpoint_bounds`,
+`su2_complete_of_anchor_endpoint_bounds_split_steps_and_two_stress_limits`,
+`su2_complete_of_one_cold_box_endpoint_bounds_split_steps_and_two_stress_limits`). *The end
+theorem of SU(2) from the forms of the first premise that ask the least.* The first premise of
+the end theorem of SU(2), `ColdSchedule`, is taken in its entered forms that ask the least. The
+cold schedule that a form gives is not chosen: its base side, its first setting and its
+corrections come out of the proof. So the bundle
+`CoverSplitVarianceStepsAndTwoStressLimitsLayer2AHyp` and the tower statement are asked at every
+cold schedule of two loops of the carrier, and with them, on the tori of any `K` with
+`m ≤ K(m)`, the complete theory of SU(2) follows in its three forms from each of the following.
+
+THE HINGE: a cold sequence with summable two-loop steps, `ColdSequenceWithSummableTwoLoopSteps`
+(`su2_complete_of_coldSequence_split_steps_and_two_stress_limits`).
+
+THE ONE-SIDED MATCHING ON ONE ORBIT: one box of a side `M₁` whose reading at a setting `x₀` at or
+above the one-loop slope is under the bar `1/80` by `Δ`, and, along the orbit of `x₀` under the
+two-loop step, the reading of the box of twice the side at the next point at most the reading of
+this box at this point plus a loss, the partial sums of the losses at most `Δ`
+(`su2_complete_of_oneSided_matching_split_steps_and_two_stress_limits`). No bound from above and
+no last cold setting is asked.
+
+THE LANDING AND THE ENDPOINT BOUNDS, for one constant `C`: the free landing
+`CompactWindowColdGainHyp` from `241/2000` to the threshold `uvTwoLoopEntranceThreshold`, and at
+every box whose last cold setting `b` is at or above the threshold, with `Δ₂(b)` the increment of
+one doubling at two loops: the doubled box is cold at `b + Δ₂(b) − C/b²`, and it is not cold at
+any setting above `b + Δ₂(b) + C/b²`. These give a base side, a first setting and corrections
+with `ColdSchedule` (`su2_exists_coldSchedule_of_anchor_and_endpoint_bounds`), and the complete
+theory (`su2_complete_of_anchor_endpoint_bounds_split_steps_and_two_stress_limits`).
+
+ONE COLD BOX ABOVE THE THRESHOLD, with the same endpoint bounds: one box of a side `N > 0` that
+is cold at one setting at or above the threshold
+(`su2_complete_of_one_cold_box_endpoint_bounds_split_steps_and_two_stress_limits`).
+
+The threshold is at least one, for every carrier, every dimension and every constant
+(`one_le_uvTwoLoopEntranceThreshold`), so the proved window of SU(2), which ends below one, does
+not hold that one cold box. In each statement its form of the first premise, the bundle and the
+tower statement are hypotheses; no form of the first premise is proved in these statements.
+
+**Proven** (`su2_exists_coldSchedule_of_coldSequence`,
+`su2_exists_coldSchedule_of_oneSided_matching`,
+`su2_exists_coldSchedule_of_one_cold_box_and_endpoint_bounds`,
+`su2_complete_of_exists_coldSchedule_annulus_orders_steps_and_stress_excess`,
+`su2_complete_of_coldSequence_annulus_orders_steps_and_stress_excess`,
+`su2_complete_of_oneSided_matching_annulus_orders_steps_and_stress_excess`,
+`su2_complete_of_anchor_endpoint_bounds_annulus_orders_steps_and_stress_excess`,
+`su2_complete_of_one_cold_box_endpoint_bounds_annulus_orders_steps_and_stress_excess`). *A cold
+schedule of SU(2) from each form of the first premise, as a statement of its own, and the end
+theorem on the bundle with moment bounds and the excess.* Each form of the first premise of the
+passage before this one gives, with no second and no third premise, a base side, a first setting
+and corrections with `ColdSchedule` of the carrier of SU(2): the hinge
+(`su2_exists_coldSchedule_of_coldSequence`), the one-sided matching on one orbit
+(`su2_exists_coldSchedule_of_oneSided_matching`), and one cold box at a setting at or above the
+threshold with the endpoint bounds (`su2_exists_coldSchedule_of_one_cold_box_and_endpoint_bounds`;
+for the landing with the endpoint bounds the statement is
+`su2_exists_coldSchedule_of_anchor_and_endpoint_bounds`).
+
+From the existence of a cold schedule and, at every cold schedule of two loops of the carrier,
+the bundle `CoverAnnulusOrdersStepsAndStressExcessLayer2AHyp` (the moment bounds of the annulus
+mean, the midpoint clause, the steps of the two-point function, the excess of the third cumulant
+with the stress field at the large rungs) and the tower statement, on the tori of any `K` with
+`m ≤ K(m)`, the complete theory of SU(2) follows in its three forms
+(`su2_complete_of_exists_coldSchedule_annulus_orders_steps_and_stress_excess`). So it follows
+from each form of the first premise with that bundle and the tower statement
+(`su2_complete_of_coldSequence_annulus_orders_steps_and_stress_excess`,
+`su2_complete_of_oneSided_matching_annulus_orders_steps_and_stress_excess`,
+`su2_complete_of_anchor_endpoint_bounds_annulus_orders_steps_and_stress_excess`,
+`su2_complete_of_one_cold_box_endpoint_bounds_annulus_orders_steps_and_stress_excess`). In each
+statement the form of the first premise, the bundle and the tower statement are hypotheses; none
+of them is proved in these statements.
+
+**Proven** (`coverAnnulusOrdersLawAndCarryLayer2AHyp_of_floor`,
+`CoverAnnulusOrdersLawCarryAndStressExcessLayer2AHyp`,
+`CoverAnnulusOrdersLawCarryAndStressLimitsLayer2AHyp`,
+`coverAnnulusOrdersLawAndCarryLayer2AHyp_of_stress_excess`,
+`coverAnnulusOrdersLawAndCarryLayer2AHyp_of_stress_limits`,
+`complete_of_cold_schedule_annulus_orders_law_carry_and_stress_excess`,
+`complete_of_cold_schedule_annulus_orders_law_carry_and_stress_limits`). *The end theorem of
+every simply connected group on moment bounds, the law of the pair with its carry, and the
+excess at the large rungs.* For every compact group with a datum and a faithful carrier, the
+bundle `CoverAnnulusOrdersWithLayer2AHyp` with the law and the carry `TwoPointLawAndCarry`, at
+the constant of the group `N_g / (12 π⁴ d²)`, in its first open place and the four-point floor on
+one separated test quadruple in its second is the bundle `CoverAnnulusOrdersLawAndCarryLayer2AHyp`
+(`coverAnnulusOrdersLawAndCarryLayer2AHyp_of_floor`).
+`CoverAnnulusOrdersLawCarryAndStressExcessLayer2AHyp` has the excess `StressExcessAtLargeRungs` in
+the second place, and `CoverAnnulusOrdersLawCarryAndStressLimitsLayer2AHyp` has the six limits
+`StressThreePointLimits` there. Each gives `CoverAnnulusOrdersLawAndCarryLayer2AHyp`, for every
+sequence of settings (`coverAnnulusOrdersLawAndCarryLayer2AHyp_of_stress_excess`,
+`coverAnnulusOrdersLawAndCarryLayer2AHyp_of_stress_limits`; the floor comes from
+`fourPointConjunct_of_stressExcessAtLargeRungs` and from
+`fourPointConjunct_of_stressThreePointLimits`, which hold for every carrier).
+
+Let the group be a simply connected compact simple Lie group, with a datum whose representation
+is injective, so that its carrier is faithful. From one cold schedule `ColdSchedule` of the
+carrier, one of the two bundles along the schedule of two loops of that cold schedule, and the
+tower statement `FreeBaseTowerClassLayer3BAtScheduleLimitHyp`, on the tori of any `K` with
+`m ≤ K(m)`, the three structures `GroundedYangMills4D`, `ClayCompleteYangMills4D` and
+`ClayCompleteFaithfulYangMills4D` are inhabited
+(`complete_of_cold_schedule_annulus_orders_law_carry_and_stress_excess`,
+`complete_of_cold_schedule_annulus_orders_law_carry_and_stress_limits`), by
+`complete_of_cold_schedule_annulus_orders_law_and_carry`. The second premise of every such group
+stands here on four members: the bounds of the moments of the centred annulus mean, the midpoint
+clause, the law of the pair at the scale of the lattice with its carry, and the excess of the
+third cumulant with the stress field at the large rungs. The cold schedule, the tower statement
+and the four members are the hypotheses of both statements; for SU(2) the law of the pair is the
+theorem `su2_cube_pair_law`.
+
+**Proven** (`CoverExcessVarianceAndTwoCarriesLayer2AHyp`,
+`coverTwoAndFourPointCarryLayer2AHyp_of_excessVariance`,
+`su2_coverSpanningCutSetLayer2AHyp_of_excessVariance_and_two_carries_twoLoop`). *The second
+premise of SU(2) from the excess variance of one box and the two carries.*
+`CoverExcessVarianceAndTwoCarriesLayer2AHyp` is the bundle of: the lower bound `−C_v` of the
+excess conditional variance of the box on the spanning event, with the bound `D` of the
+exponential moment of the interior oscillation; the midpoint clause as it stands; and the two
+carries `TwoPointCarry` and `FourPointCarry`. For every carrier and every divergent number of
+doublings the bundle gives the bundle `CoverTwoAndFourPointCarryLayer2AHyp`, with the moment
+constant `max(1, e^{C_v σ²/2} + D/2)`, `σ = 32/(c_R C_ann₀)`
+(`coverTwoAndFourPointCarryLayer2AHyp_of_excessVariance`). THE SECOND PREMISE OF SU(2): for
+SU(2) in the fundamental representation, along every schedule of two loops with corrections
+that tend to zero, the bundle gives `CoverSpanningCutSetLayer2AHyp`
+(`su2_coverSpanningCutSetLayer2AHyp_of_excessVariance_and_two_carries_twoLoop`). The members of
+the bundle are hypotheses: the lower bound of the excess variance, the moment of the interior
+oscillation, the midpoint clause and the two carries; none of them is concluded by a statement
+of the library.
+
+**Proven** (`completeTheory_of_coldChains_and_sandwich`, `su2DefCarrier`,
+`su2_complete_of_cold_schedule_excess_variance_and_two_carries`,
+`su2_complete_of_coldChains_sandwich_excess_variance_and_two_carries`). *The complete theory
+from cold chains of the hierarchy at settings beyond every bound, and the sandwich.* For a
+simply connected compact connected simple Lie group whose carrier is faithful (the
+representation of the carrier is injective), and a positive length `ℓ_conf`: FROM cold chains
+of the hierarchy of Wilson's weight at settings beyond every bound (`ColdChainAt`), the two
+size conditions on a threshold, the sandwich above it (`UVColdTiltTwoLoopSandwichAboveHyp`),
+the four statements on the fields (`FieldStatements`) and the statement on the tower
+(`TowerStatement`), the three structures `GroundedYangMills4D`, `ClayCompleteYangMills4D` and
+`ClayCompleteFaithfulYangMills4D` are inhabited (`completeTheory_of_coldChains_and_sandwich`).
+For SU(2) with its defining carrier `su2DefCarrier`: FROM one cold schedule, the bundle of the
+second premise with the excess conditional variance of one box and the two carries, and the
+tower statement, the three structures are inhabited
+(`su2_complete_of_cold_schedule_excess_variance_and_two_carries`); and FROM cold chains of the
+hierarchy at settings beyond every bound, the two size conditions and the sandwich, and, at
+every cold schedule of two loops, that bundle and the tower statement, the three structures are
+inhabited (`su2_complete_of_coldChains_sandwich_excess_variance_and_two_carries`). The two
+statements on SU(2) take a positive length `ℓ_conf` and a sequence `K` of natural numbers with
+`m ≤ K m`, at which the bundle and the tower statement are read. The cold
+chains, the sandwich, the bundle and the tower statement are hypotheses; no statement of the
+library concludes any of the four for SU(2). A cold box at the setting itself is a cold chain
+with no zoom, so the first hypothesis holds wherever cold boxes at settings beyond every bound
+are known by another road.
 
 ### 7.5 Osterwalder–Schrader reconstruction to Wightman quantum field theory
 
@@ -19584,7 +25069,8 @@ spacings carry exact `384`-element `SignedPerm4` invariance, `O(a²)` Brillouin 
 and cell-midpoint cancellation of all `O(a)` quadrature biases; the `21 × 21` Weyl identity
 gives the ratio `7/11`, and the products of its step factors tend to zero; and rotational
 restoration reduces to test-free
-cell-midpoint convergence against `O(4)`-invariant `C²` kernels (7.3). First-principles
+cell-midpoint convergence against `O(4)`-invariant `C²` kernels (7.3); for two points, to
+convergence alone (11.7, by hand). First-principles
 four-dimensional harmonic Green-function calculus derives `cAFCube = 48 N_g / (121 d² c_R⁴)`
 and eliminates `hv_floor` directly from off-diagonal two-point matching, while the fourth
 statement simplifies to a bare positive pointwise floor of Wilson's connected four-point
@@ -19678,6 +25164,24 @@ consistency (7.5).
 | `MatCont4`, `MatFree4`, `matCont4_mul`, `matCont4_trace`, `matCont4_link`, `matCont4_one`, `norm_trace_le_card_mul_opNorm`, `opNorm_le_one_of_mul_conjTranspose`, `norm_sum_conj_mul_le`, `opNorm_rho_le_one`, `sum_normSq_rho_mul`, `sum_normSq_integral_le`, `avgMat`, `opNorm_avgMat_le`, `tiltMat`, `opNorm_tiltMat_le`, `integral_rho_eq_zero_of_irreducible`, `linkMean4`, `matCont4_linkMean4`, `matFree4_linkMean4`, `condLink4_trace_sandwich`, `Slot4`, `wordProd4`, `meanProd4`, `SlotsOver4`, `wordProd4_update_of_not_mem`, `matCont4_wordProd4`, `matCont4_meanProd4`, `matFree4_meanProd4`, `integral_wordProd4_eq_integral_meanProd4`, `norm_integral_mul_le_of_bound`, `norm_integral_wordProd4_le`, `opNorm_meanProd4_le`, `linkMean4_eq_tiltMat`, `opNorm_linkMean4_le`, `opNorm_linkMean4_wilson_le`, `norm_integral_wordProd4_le_prod`, `integral_two_wordProd4_eq`, `norm_integral_two_wordProd4_le_prod`, `shiftSite4D_injective`, `card_starSet4_le_six`, `opNorm_linkMean4_wilson_le_six` | `MeanOfAWordOfMutuallyFreeLinksOfTheTorusAndARateForEveryCompactGroup4D` |
 | `boxExcessVar_split`, `excessCondVar_split`, `casimir`, `continuous_condTiltVar`, `continuous_boxExcessVar`, `condLogMoment_sub_boxLogMoment_eq`, `condTiltMean_eq_deriv_cgf`, `torusTiltMean_eq_deriv_cgf`, `casimir_eq_deriv`, `hasDerivAt_casimir`, `casimir_zero`, `integral_casimir_sub`, `condLogMoment_sub_boxLogMoment_split`, `ymExpect4D_indicator_exp_abs_condMean_sub_mean_le_of_split`, `ymExpect4D_indicator_exp_abs_centredCondMean_le_of_split`, `momentClause_of_split` | `SplitOfTheExcessVarianceOfABoxAtAReferenceOutsideFieldWithItsCasimirTerm4D` |
 | `sg0`, `abs_sg0`, `wCum3_rotate`, `wCum3_const_mul_right`, `reflCumulant3_eq_wCum3_of_mean_zero`, `hasDerivAt_dialCov_reflected_pair`, `rungStress`, `rungStress_facts`, `rungStressPairing`, `rungStressThird`, `reflectedThreePointFloorAt_of_stress_third`, `reflectedThreePointFloorAt_of_stress_dial_slope`, `eventually_floor_of_stress_excess`, `exists_fourPointClause_of_stress_excess`, `exists_fourPointClause_of_stress_limits`, `sg0_p01`, `sg0_p02`, `sg0_p03`, `sg0_p12`, `sg0_p13`, `sg0_p23`, `planeFaces`, `sum_plane_mul_planeFaces`, `stress00_eq_half`, `stress00_eq_faces`, `prod_three_near`, `sum_cubeFace3`, `tri_diag`, `pn0_diag_vals`, `sum_pn0_cube`, `sum_sg0_pn0_cube`, `stress_main_cycle`, `sum_add_const3`, `sum3_upper`, `stress_cycle_upper`, `axis_entry_abs`, `stressKernel`, `stressKernel_eq`, `stressKernel_axis`, `stressFloor`, `stressFloor_pos`, `stress_axis_kernel`, `signed_sum_sub`, `stress_eq_faces`, `stress_cube_cube`, `su2_axis_stress_third` | `StressFieldAsTheThirdFunctionOfAReflectedPairAndTheStressCubeOfSU2OnTheAxis4D` |
+| `signed_centre`, `signed_product`, `signed_double_sub`, `stress_angle_bounds`, `stress_angle_cone`, `weightedCube`, `continuous_weightedCube`, `stress_eq_weightedCube`, `weightedCube_mean`, `weightedCube_source`, `wCov_centred`, `plane_pair_sum`, `planePairKernel`, `plane_pair`, `all_plane_pairs`, `abs_planePairKernel_le`, `planePairKernel_third`, `angSum`, `sum_weight_pim_sq`, `tendsto_planePairKernel`, `sum_sg0_pnum_sq`, `sum_one_sg0_pnum_sq`, `stressLimit`, `tendsto_stressPairKernel`, `stressLimit_ax`, `stressLimit_bounds`, `stressLimit_cone`, `normSq_pos_of_infNorm`, `su2_stress_pair_law`, `su2_stress_pair_abs`, `su2_stress_pair_cone` | `PairOfTwoStressCubesOfSU2AtTheScaleOfTheLatticeWithItsKernel4D` |
+| `cum3Of`, `wCum3_eq_cum3Of`, `tripleDefect`, `cum3Of_fine_sub_cum3Of_pinnedBlock`, `condCov`, `condCum3`, `condCum3_eq`, `ladderCov`, `wCum3_through_ladder`, `reflCumulant3_through_ladder` | `ThirdCumulantThroughALadderOfRungs4D` |
+| `InCone`, `coord_prod_near`, `tt_near`, `pnum_near`, `fq`, `four_pi_sq_mul_pim`, `cone_entry_abs`, `coneOpening`, `stressKernel_scaled`, `stress_cone_kernel`, `su2_cone_stress_third` | `KernelOfAStressCubeAndTwoCubesInAConeRoundTheAxis4D` |
+| `scaled_excess`, `cubePairConst`, `cubePairConst_pos`, `stressFloor_sq`, `excess_geometry`, `ax_add`, `atSite_ax_step`, `axis_cube_pair`, `axis_stress_pair`, `su2_lattice_excess` | `ExcessOfTheThirdCumulantWithAStressCubeOverThePairsOfSU2AtTheLatticeScale4D` |
+| `wCov_comm`, `wCov_wsum_right`, `wCum3_wsum_right`, `expect_smeared_mul_smeared`, `wCov_smeared`, `wCum3_smeared`, `stress_cellRefl0`, `rungSmeared_refl`, `rungStress_refl`, `rungPairing_eq_sum`, `rungStressPairing_eq_sum`, `rungStressThird_eq_sum` | `RungNumbersOfTheExcessWithTheStressFieldAsSumsOverTheCells4D` |
+| `weighted_excess`, `wsum_le_wsum`, `wsum2_le`, `wsum2_ge`, `wsum2_const_mul`, `wsum3_ge`, `wsum3_const_mul`, `excess_of_cell_bounds` | `ExcessOverThePairsForWeightedSumsOverCells4D` |
+| `Tube`, `Tube.sub`, `Tube.facts`, `Tube.sq_le_normSq`, `Tube.normSq_le`, `Tube.inCone`, `Tube.stress_cone`, `pair_bounds`, `stress_bounds`, `triple_bound`, `excess_geometry_wide`, `tube_comparison` | `TubesRoundTheAxisAndTheBoundsOfTheCellPairsAndTriplesOverThem4D` |
+| `tube_diff`, `tube_diff_cone`, `tube_diff_stress_cone`, `tube_cube_pair`, `tube_stress_pair`, `tube_triple`, `su2_tube_excess` | `ExcessForWeightedSumsOverThreeThinTubesOfSU2AtTheLatticeScale4D` |
+| `rungCell`, `rungCubePair`, `rungStressPair`, `rungTriple`, `rungPairing_eq_wsum`, `rungStressPairing_eq_wsum`, `rungStressThird_eq_wsum`, `sum_rungCell_refl`, `rungCell_nonneg`, `RungCellLaws`, `rung_excess_of_cellLaws`, `stressExcessAtLargeRungs_of_cellLaws` | `ExcessAtTheLargeRungsWithTheStressFieldFromTheLawsOfTheCellsOfTheRungs4D` |
+| `carried_nonneg`, `carried_abs`, `carried_two_sided`, `carried_floor`, `Over`, `over_of_rungCell_ne_zero`, `levelPair`, `levelStressPair`, `levelTriple`, `CubePairCarried`, `StressPairCarried`, `TripleCarried`, `rungCellLaws_of_level_and_carries`, `stressExcessAtLargeRungs_of_level_and_carries` | `LawsOfTheCellsOfTheLargeRungsFromOneLevelAndTheCarriesOfItsCellNumbers4D` |
+| `two_sided_under_factor`, `floor_under_factor`, `comparison_under_factor`, `StressPairCarriedUpTo`, `TripleCarriedUpTo`, `stressPairCarriedUpTo_one`, `tripleCarriedUpTo_one`, `stressPairCarried_floor`, `rungCellLaws_of_level_and_scaled_carries`, `stressExcessAtLargeRungs_of_level_and_scaled_carries` | `LawsOfTheCellsOfTheLargeRungsFromOneLevelWithTheStressCarriesUpToAFactor4D` |
+| `carried_comparison`, `su2_axis_six_bounds` | `BoundsOfTheSixNumbersOfSingleCellsOfSU2OnTheAxisAndTheComparisonUnderCarries4D` |
+| `rungTriple_eq`, `idxSite_ax`, `cellRefl0_idxSite_ax`, `sum_abs_ax`, `cellBump_cell`, `cellBump_ball`, `cellBump_ball_ax`, `cellBump_time`, `cellBump_sep`, `cellBump_int_pos`, `cellSym`, `cellSym_int_pos`, `cellSym_cell`, `cellSym_re_nonneg`, `cellSym_ball_ax`, `cellSym_time`, `cellSym_sep`, `su2_stress_mean`, `su2_stress_pair_mean`, `su2_rungCubePair_ax`, `su2_rungStressPair_ax`, `su2_rungTriple_ax`, `StressExcessAxisCarry`, `su2_stressExcessAtLargeRungs_of_axisCarry` | `ExcessAtTheLargeRungsOfSU2FromTheCarriesOfItsThreeCellNumbersOnTheAxis4D` |
+| `CoverAnnulusOrdersStepsAndStressAxisCarryLayer2AHyp`, `su2_stressExcessBundle_of_axisCarryBundle_twoLoop`, `su2_coverAnnulusOrdersLayer2AHyp_of_steps_and_stress_axis_carry_twoLoop`, `su2_complete_of_cold_schedule_annulus_orders_steps_and_stress_axis_carry` | `EndTheoremOfSU2WithTheAnnulusMomentsTheTwoPointStepsAndTheStressAxisCarry4D` |
+| `wsum3_le`, `wsum2_near`, `wsum3_near`, `carried_excess`, `PairingCarried`, `StressPairingCarriedUpTo`, `StressThirdCarriedUpTo`, `rung_excess_of_level_numbers_and_carries`, `stressExcessAtLargeRungs_of_level_numbers_and_carries`, `wsum2_eq`, `wsum3_eq`, `near_of_weights2`, `near_of_weights3`, `eq_idxSite_of_over`, `sum_rungCell_eq_symInt`, `symInt_nonneg_of_re`, `rungPairing_level`, `rungStressPairing_level`, `rungStressThird_level`, `pairingCarried_of_cubePairCarried`, `stressPairingCarriedUpTo_of_cells`, `stressThirdCarriedUpTo_of_cells`, `stressExcessAtLargeRungs_of_level_and_smeared_carries` | `ExcessAtTheLargeRungsFromTheSmearedNumbersOfOneLevelAndTheirCarries4D` |
+| `axisSym`, `StressExcessSmearedAxisCarry`, `stressExcessSmearedAxisCarry_of_axisCarry`, `su2_stressExcessAtLargeRungs_of_smearedAxisCarry`, `CoverAnnulusOrdersStepsAndStressSmearedAxisCarryLayer2AHyp`, `smearedAxisCarryBundle_of_axisCarryBundle`, `su2_stressExcessBundle_of_smearedAxisCarryBundle_twoLoop`, `su2_coverAnnulusOrdersLayer2AHyp_of_steps_and_stress_smeared_axis_carry_twoLoop`, `su2_complete_of_cold_schedule_annulus_orders_steps_and_stress_smeared_axis_carry_grow`, `su2_complete_of_cold_schedule_annulus_orders_steps_and_stress_smeared_axis_carry` | `ExcessAtTheLargeRungsOfSU2FromTheCarriesOfTheSmearedNumbersOnTheAxis4D` |
+| `gronwall_steps_up_to_factors`, `pairingCarried_mono`, `stressPairingCarriedUpTo_mono`, `stressThirdCarriedUpTo_mono`, `pairingCarried_of_steps`, `stressPairingCarriedUpTo_of_steps`, `stressThirdCarriedUpTo_of_steps`, `smeared_carries_of_steps`, `StressExcessSmearedAxisSteps`, `stressExcessSmearedAxisCarry_of_steps`, `CoverAnnulusOrdersStepsAndStressSmearedAxisStepsLayer2AHyp`, `smearedAxisCarryBundle_of_smearedAxisStepsBundle` | `CarriesOfTheSmearedNumbersOnTheAxisFromTheirStepsOverSingleRungs4D` |
+| `spacing_eq_two_pow_mul`, `floor_mirror`, `floor_mirror_self`, `cellRefl0_idxSite_of`, `cubePairCarried_of_torusPair`, `infNormZ4_gap_ax`, `pairingCarried_axis_of_torusPair`, `TwoPointCarryWithStressAxisCarry`, `twoPointCarry_of_carryWithStress`, `stressExcessSmearedAxisCarry_of_carryWithStress`, `eight_window_pow_le`, `TwoPointStepsWithStressAxisSteps`, `twoPointStepsBeyondReach_of_stepsWithStress`, `su2_twoPointCarryWithStressAxisCarry_of_steps`, `CoverAnnulusOrdersTwoPointCarryWithStressAxisCarryLayer2AHyp`, `CoverAnnulusOrdersTwoPointStepsWithStressAxisStepsLayer2AHyp`, `su2_coverAnnulusOrdersLayer2AHyp_of_twoPointCarry_with_stress_axis_carry`, `su2_coverAnnulusOrdersLayer2AHyp_of_twoPointCarry_with_stress_axis_carry_twoLoop`, `su2_twoPointCarryWithStressBundle_of_stepsBundle`, `su2_smearedAxisCarryBundle_of_twoPointStepsWithStressBundle`, `su2_smearedAxisCarryBundle_of_twoPointStepsWithStressBundle_twoLoop`, `su2_coverAnnulusOrdersLayer2AHyp_of_twoPointSteps_with_stress_axis_steps_twoLoop` | `FourPairingsOfTheStressExcessOnTheAxisFromTheCarryOfTheTwoPointFunction4D` |
 | `StressThreePointLimits`, `fourPointConjunct_of_stressThreePointLimits`, `CoverSplitVarianceCarryAndStressLimitsLayer2AHyp`, `coverTwoPointCarryLayer2AHyp_of_split_and_stress_limits`, `su2_coverSpanningCutSetLayer2AHyp_of_split_carry_and_stress_limits_twoLoop`, `su2_h2A_of_split_carry_and_stress_limits`, `su2_complete_of_cold_schedule_split_carry_and_stress_limits` | `SecondPremiseOfSU2FromTheSplitVarianceTheTwoPointCarryAndTheStressLimits4D` |
 | `WilsonPlanarSquareBox`, `WilsonTwoLoopTwoPointMatch`, `named_statements_of_wilson_statements_along_cold_twoLoop` | `FourthAndSixthStatementsFromWilsonsOwnCorrelators4D` |
 | `box`, `slope`, `slope_pos`, `rate`, `cutoff`, `retained`, `cost`, `cost_summable`, `diagonal_escape`, `Z`, `scaled_cost`, `weighted_summable`, `scaled_cost_zero`, `fullTwo`, `sparseTwo`, `fullFour`, `sparseFour`, `diagonal_excision`, `schedule_floor`, `testFloor`, `cube_floor_iff`, `pairTest`, `sparsePair`, `pair_match_iff`, `wilson_match_iff`, `sourceRate`, `sourceError`, `sparseMoment`, `fullMoment`, `sourceError_nonneg`, `sourceError_summable`, `moment_excision`, `midpointTest`, `midpoint_iff`, `seats`, `witness_powerset`, `escape_powerset`, `ballCap`, `weighted_escape`, `annulusIntegrand`, `annulus_integrand_bound`, `annulusWeight`, `annulus_excision` | `SparseWilsonCubeCorrelators4D` |
@@ -19697,8 +25201,238 @@ consistency (7.5).
 | `secondOrders`, `orderTransport`, `transport_at_order_two`, `restricted_power_le`, `signal_orders_of_transport`, `innerOrders_of_transport`, `dyadicBound_of_transport`, `su2_largeOrders_of_transport`, `su2_spanning_estimate_of_transport` | `OrdersOfTheShellSignalFromItsSecondOrdersAndATransportOfTheOrderBetweenTwoRadii4D` |
 | `absoluteOrderTransport`, `weightedSecondOrders`, `weightedOrderTransport`, `signal_orders_of_absolute_transport`, `absoluteOrderTransport_mono`, `absolute_of_weighted`, `signal_orders_of_weighted_transport`, `innerOrders_of_absolute_transport`, `dyadicBound_of_absolute_transport`, `rowUnit`, `rowUnit_two_pow`, `weightedSecondOrders_of_row`, `unweighted_constant_ge_of_floor`, `su2_largeOrders_of_row_and_transport`, `su2_spanning_estimate_of_row_and_transport` | `OrdersOfTheShellSignalFromTheRowAndATransportInTheUnitsOfTheRow4D` |
 | `projected_orders`, `restricted_abs_le_sqrt`, `weighted_transport_at_order_two`, `weighted_transport_at_order_one`, `ordersInUnit`, `rowFloor`, `absoluteOrderTransport_of_ordersInUnit`, `weightedOrderTransport_of_ordersInUnit_and_floor`, `orders_below_of_absolute_transport`, `ordersInUnit_of_weighted`, `su2_weightedOrderTransport_of_ordersInUnit_and_floor`, `su2_largeOrders_of_ordersInUnit`, `su2_spanning_estimate_of_ordersInUnit` | `TransportInTheUnitsOfTheRowFromTheOrdersAtOneRadiusAndAFloor4D` |
+| `lam`, `continuous_lam`, `lam_nonneg`, `lam_le_four`, `lam_le_sq`, `lam_ge`, `sq_sub_lam_le`, `q`, `continuous_integrand`, `cos_shift`, `integral_lam_cos`, `hasDerivAt_q`, `q_zero`, `Lam`, `Lam_ofReal`, `ker`, `differentiable_ker`, `continuous_ker`, `integral_shift`, `ker_periodic`, `ker_tilt`, `re_cos_add_mul_I`, `norm_ker_le`, `Q`, `abs_Q_le`, `re_integral_ker`, `mZ`, `mF`, `mB`, `mS`, `differentiable_mZ`, `differentiable_mF`, `differentiable_mB`, `differentiable_mS`, `mZ_periodic`, `mF_periodic`, `mB_periodic`, `mS_periodic`, `norm_mF_le`, `norm_mB_le`, `ker_mF`, `ker_mB`, `ker_mS`, `Kind`, `ord`, `sym`, `ord_le_two`, `differentiable_sym`, `sym_periodic`, `norm_sym_le`, `lk`, `ker_mZ_re`, `continuous_mZ`, `q_eq_Q`, `lk_eq_Q`, `hasDerivAt_lk`, `abs_lk_le_integral`, `continuous_weight`, `integral_weight_le_crude`, `integral_gauss_le`, `weight_pointwise`, `integral_weight_le`, `cE`, `cK`, `cE_pos`, `cK_pos`, `abs_lk_le_crude`, `abs_lk_le_const`, `cosh_one_sub_one_le`, `abs_lk_le_exp`, `abs_lk_le_tilt`, `abs_lk_le_pow`, `abs_lk_le_gauss`, `gam`, `gam_nonneg`, `gam_eq_integral`, `gk`, `abs_integral_sub_integral_le`, `exp_sub_exp_le`, `pow_four_mul_exp_le`, `pow_six_mul_exp_le`, `abs_weighted_sub_le`, `cQ`, `cS`, `cQ_nonneg`, `cS_nonneg`, `abs_q_sub_gam_le`, `abs_snd_sub_le`, `cG`, `cG_nonneg`, `abs_lk_sub_gk_le`, `abs_gk_le` | `HeatKernelOfTheIntegerLineItsDifferencesAndTheirGaussianBounds` |
+| `pk`, `tord`, `kz`, `tord_kz`, `abs_prod_le`, `abs_prod_le_mul`, `prod_bound_eq`, `abs_pk_le_const`, `abs_pk_le_pow`, `abs_pk_le_exp`, `abs_pk_le_gauss`, `pk_split`, `pk_shift`, `pk_unshift`, `hasDerivAt_pk`, `continuous_pk`, `sqrt_inv_pow_four`, `sqrt_inv_sq`, `sqrt_inv_le_one`, `abs_pk_le_majorant`, `integrableOn_pk`, `tendsto_pk_atTop`, `kern`, `lapZ4_pk_eq`, `integrableOn_summand`, `integrableOn_lapZ4_pk`, `lapZ4_kern`, `green`, `pk_kz_zero`, `neg_lapZ4_green`, `integral_Ioi_inv_sq`, `abs_integral_Ioi_le_of_split`, `cGr`, `cGr_nonneg`, `abs_green_le`, `exists_coord_eq_infNorm`, `abs_coord_eq_infNorm`, `abs_green_le_infNorm`, `tendsto_green_cofinite` | `GreenFunctionOfTheLatticeZ4AsTheTimeIntegralOfItsHeatKernel4D` |
+| `lapZ4_add`, `lapZ4_sub`, `lapZ4_neg`, `lapZ4_const_mul`, `lapZ4_sum`, `lapZ4_comp_shift`, `lapZ4_comp_unshift`, `shiftZ4_sub`, `unshiftZ4_sub`, `lapZ4_comp_sub`, `le_zero_of_lapZ4_eq_zero`, `eq_zero_of_lapZ4_eq_zero`, `dd`, `dd_eq`, `dd_neg`, `lapZ4_dd`, `lop`, `lapZ4_lop`, `lop_neg`, `shiftZ4_injective`, `unshiftZ4_injective`, `tendsto_dd`, `tendsto_lop`, `tendsto_forms`, `tendsto_val`, `tendsto_green_sub`, `cst`, `delta`, `val_basis_of_ne`, `val_basis_eq`, `cst_eq`, `source_eq`, `wcand`, `lapZ4_green_sub`, `val_globalProj_basis`, `globalProj_basis_apply`, `wcand_eq` | `EntriesOfTheLatticeProjectionAsSecondDifferencesOfTheGreenFunction4D` |
+| `dk`, `lk_eq_dk`, `gk_eq_dk`, `prodZ`, `prodZ_split`, `prodZ_shift`, `prodZ_unshift`, `prodZ_update`, `prodZ_fwd`, `prodZ_bwd`, `dd_prodZ`, `pf`, `kdd`, `dd_pf`, `tord_update`, `tord_kdd`, `pk_eq_pf`, `dd_pk`, `dd_green`, `normSq`, `normSq_nonneg`, `natAbs_le_infNorm`, `abs_coord_le_infNorm`, `sq_infNorm_le_normSq`, `normSq_le`, `infNorm_le_add_one`, `infNorm_le_shift`, `infNorm_le_unshift`, `infNorm_le_unshift_shift`, `tendsto_infNorm_cofinite`, `prod_gam`, `hasDerivAt_gaussPrim`, `integral_gauss_Ioi`, `gpr`, `gpr_eq`, `gpr_kz`, `dd_gpr`, `phi`, `psi`, `integral_gpr_kz`, `integral_gpr_kdd`, `abs_mul_four_le`, `abs_add_four_le`, `abs_prod_sub_prod_le`, `abs_pk_sub_gpr_le`, `abs_integral_Ioc_le`, `abs_integral_Ioi_le`, `abs_integral_pk_Ioc_le_exp`, `abs_integral_pk_Ioc_le_gauss`, `abs_integral_pk_sub_gpr_le`, `psi_le`, `abs_dd_le_of_mem`, `abs_three_sub_le`, `abs_dd_green_sub_dd_phi_le`, `errN`, `tendsto_errN`, `scaled_error_le`, `tendsto_scaled_error` | `SecondDifferencesOfTheGreenFunctionOfZ4AgainstTheContinuumKernel4D` |
+| `tendsto_normSq_cofinite`, `eventually_one_le_normSq`, `tendsto_inv_normSq`, `sq_coord_le_normSq`, `tendsto_coord_div_normSq`, `infNorm_le_add`, `Small`, `Small.congr`, `small_const`, `small_coord`, `Small.add`, `Small.const_mul`, `Small.neg`, `Small.sub`, `rem`, `rem_eq`, `tendsto_rem`, `normSq_add`, `normSq_shift`, `normSq_unshift`, `sS`, `sA`, `sB`, `kr`, `s1`, `s2`, `s4`, `normSq_site3`, `normSq_site1`, `normSq_site4`, `normSq_site2`, `small_sS`, `small_sA`, `small_sB`, `small_s1`, `small_s4`, `small_s2`, `sR`, `small_sR`, `hess`, `hess_eq`, `abs_kr_le`, `abs_hess_le`, `phi_eq`, `tendsto_dd_phi`, `tendsto_scaled_diff`, `tendsto_dd_green` | `LimitOfTheSecondDifferencesOfTheGreenFunctionOfZ4AtLargeDistance4D` |
+| `dd_comp_sub`, `ite_eq_kr`, `wcand_plane`, `entry_eq`, `tt`, `hess_eq_tt`, `pnum`, `pim`, `pim_eq`, `abs_pim_le`, `tendsto_entry`, `tendsto_entry_sq`, `p01`, `p02`, `p03`, `p12`, `p13`, `p23`, `univ_plane`, `sum_plane`, `card_fiber_plane`, `sum_cubeFace`, `kr_self`, `kr_of_ne`, `kr_01`, `kr_02`, `kr_03`, `kr_10`, `kr_12`, `kr_13`, `kr_20`, `kr_21`, `kr_23`, `kr_30`, `kr_31`, `kr_32`, `sum_pnum_sq`, `sum_pim_sq`, `tendsto_pairKernel` | `LimitOfThePairKernelOfTwoCubeFieldsAtLargeDistance4D` |
+| `cubePairCost_nonneg`, `su2_cube_pair_law`, `su2_cube_pair_pos`, `cAFCube_su2_value`, `cAFCube_su2` | `TwoPointFunctionOfTheSU2CubeFieldAtTheScaleOfTheLatticeWithItsConstant4D` |
+| `clause_form_bound`, `scaled_radius`, `clause_expression`, `ratio_near`, `tail_le`, `window_bounds`, `su2_clause_form_at_the_lattice_scale` | `TwoPointClauseOfSU2AtTheScaleOfTheLatticeWithTheConstantOfTheClause4D` |
 | `scaleBox_cube`, `clause_box_eq`, `two_le_half_side`, `siteCorr_box_congr`, `siteCorr_two_eq_cov`, `iterCoarse_eq_siteCorr_torus`, `torusPair`, `cellGap`, `idxSite_one_eq`, `abs_floor_sub_floor_sub_lt`, `sq_coord_le_euclidNormSq4`, `abs_coord_le_of_euclidNormSq4_le`, `cellGap_window`, `normSq_cellGap_near`, `ratio_normSq_near`, `abs_pow_four_sub_one_le`, `scaled_law_bound`, `level_estimate`, `clause_weight_le`, `weight_mul_model_le`, `log_le_half`, `log_ratio_at_distance`, `log_ge_of_ratio`, `eta_two_le`, `level_total`, `carry_combine`, `exists_level`, `eventually_coupling_spacing`, `tendsto_const_mul_sqrt`, `tendsto_window_mul_spacing`, `eventually_side_of_window`, `su2_level_estimate`, `TwoPointCarry`, `su2_two_point_clause_of_carry`, `CoverTwoPointCarryLayer2AHyp`, `su2_coverSpanningCutSetLayer2AHyp_of_carry`, `one_loop_relation_twoLoop`, `su2_coverSpanningCutSetLayer2AHyp_of_carry_twoLoop` | `TwoPointClauseOfSU2FromTheCarryOfItsTwoPointFunctionBeyondTheScaleOfTheLattice4D` |
 | `clause_form_bound_gen`, `clause_expression_gen`, `level_estimate_gen`, `level_total_gen`, `window_geometry`, `eventually_coupling_spacing_pow`, `shortDistance_of_law_and_carry`, `cAFCube_pos_of_pos`, `cAFCube_mul_scale_mul_slope`, `TwoPointLawAndCarry`, `two_point_clause_of_law_and_carry`, `CoverTwoPointLawAndCarryLayer2AHyp`, `coverSpanningCutSetLayer2AHyp_of_law_and_carry`, `coverSpanningCutSetLayer2AHyp_of_law_and_carry_twoLoop`, `scale_cancel`, `su2_twoPointLawAndCarry_of_carry`, `su2_twoPointLawAndCarry_at_group_constant` | `ShortDistanceLawOfATwoPointFunctionFromItsLatticeScaleLawAndItsCarry4D` |
+| `CoverAnnulusOrdersLayer2AHyp`, `coverAnnulusOrdersLayer2AHyp_of_spanningCutSet`, `faithful_layer2A_of_annulus_orders_midpointTendsto_and_coarseAF` | `AnnulusMomentBoundsInThePlaceOfTheExponentialMomentClauseOfTheSecondPremise4D` |
+| `complete_on_one_torus_sequence_of_annulus_orders`, `complete_of_cold_schedule_and_annulus_orders` | `CompleteTheoryFromAnnulusMomentBoundsInThePlaceOfTheExponentialMomentClause4D` |
+| `LipOnBox`, `LipOnBox.mono`, `lipOnBox_sum`, `one_le_shellConst`, `sum_shell_weights_le`, `ShellTerms`, `LocalStepData`, `localStepConst`, `cleanSharpExterior_mono`, `movingStep_of_localStepData`, `abs_meanSecondDiff3_le_of_localStepData` | `StepOfACurveOfChartLawsOfACleanRingGroupFromSumsOfLocalTerms4D` |
+| `exists_four_point_bound_of_contDiff`, `peakBox`, `mem_peakBox`, `exists_radialCorrection_four_point_bound`, `peakLip`, `peakMix`, `peakLip_nonneg`, `peakMix_nonneg`, `abs_radialCorrection_four_point_le`, `norm_zero_pair`, `norm_pair_zero`, `abs_radialCorrection_four_le`, `abs_radialCorrection_sub_le`, `abs_radialCorrection_mixed_le`, `peakPart`, `peak_mul_eq`, `stepSize_nonneg`, `stepSize_le_one`, `stepSize_sq_mul`, `abs_stepSize_sub_le`, `one_sub_inv_sq_le`, `dial_identity_of_closedForms`, `peakDial`, `abs_peakDial_sub_le`, `linkGauge_real_smul`, `linkGauge_real_add_le`, `abs_chartPathRadius_ray_le`, `abs_chartPathRadius_ray_sub_le`, `radBall_su2`, `sqrt_three_repDim_su2`, `sqrt_six_le_three`, `su2_chartPathRadius_mem`, `su2_log_stapledLinkNorm_gaugeBall`, `su2_gaugeBall_of_box`, `su2_dial_log_stapledLinkNorm_chartField`, `su2_dial_log_stapledLinkNorm_chartField_realDefect`, `abs_su2_peakDial_centred_le`, `abs_su2_peakDial_sub_le` | `NormaliserOfSU2InTheDialAndThePartOfPeakOfTheOrderOfTheInverseSharpness4D` |
+| `normPair_nu_le_mu_mul`, `normPair_nu_sum_le`, `jet3_nu_parts_le`, `jet2_nu_parts_le`, `jet3_jet3_nu_one`, `jet2_jet3_nu_one`, `jet3_nu_one`, `jet3_jet3_nu_readings`, `jet2_jet3_nu_readings`, `jet3_nu_readings`, `pathPairSum`, `pathPairSum_apply_one`, `pathPairSum_apply_two`, `mu_pairProduct_le`, `nu_pathPairSum_le`, `pairTr`, `pairTr_sub`, `pairTr_add`, `abs_pairTr_le`, `matPairMean`, `pathPairMean_eq_matPairMean`, `le_mul_of_inv_mul_le`, `le_mul_sq_of_inv_sq_mul_le`, `abs_pairTr_le_of_le`, `Diff33Le`, `Diff23Le`, `Diff3Le`, `diff33Le_of_jet`, `diff23Le_of_jet`, `diff3Le_of_jet`, `diff33Le_matPairMean`, `diff23Le_matPairMean`, `diff3Le_matPairMean` | `PairMeanOfThePathsOfACoarseLinkOverOneTwoAndThreeBackgroundsAndItsDifferences4D` |
+| `logRootHalf`, `rootHalf`, `half_mul_re`, `norm_half_mul`, `differentiableAt_logRootHalf`, `differentiableAt_rootHalf`, `norm_rootHalf`, `norm_logRootHalf_le`, `rootHalf_ofReal`, `logRootHalf_ofReal`, `rootHalf_disc`, `nodeC`, `nodeB`, `norm_nodeC_le`, `norm_nodeB_le`, `interp3_nodeC`, `interp33_nodeC`, `interp23_node`, `diff33_sum_le`, `diff23_sum_le`, `diff3_sum_le`, `inv_six_facts`, `abs_mixed22_comp_of_diff33`, `abs_mixed12_comp_of_diff23`, `abs_secondDiff3_comp_of_diff3`, `abs_mixed22_sqrt_half_of_diff33`, `abs_mixed22_log_sqrt_half_of_diff33`, `abs_mixed12_sqrt_half_of_diff23`, `abs_mixed12_log_sqrt_half_of_diff23`, `abs_secondDiff3_sqrt_half_of_diff3`, `abs_secondDiff3_log_sqrt_half_of_diff3`, `pairConst`, `matPathRadius`, `abs_mixed22_matPathRadius_le`, `abs_mixed22_log_matPathRadius_le`, `abs_mixed12_matPathRadius_le`, `abs_mixed12_log_matPathRadius_le`, `abs_secondDiff3_matPathRadius_le`, `abs_secondDiff3_log_matPathRadius_le`, `rangePathRadius_eq_matPathRadius`, `pathPairMean_eq_of_matrices`, `rangePathRadius_eq_of_matrices`, `abs_mixed22_rangePathRadius_le`, `abs_mixed12_rangePathRadius_le`, `abs_secondDiff3_rangePathRadius_le` | `RadiusOfThePathsOfACoarseLinkAndItsLogarithmOverOneTwoAndThreeBackgrounds4D` |
+| `norm_two_complex`, `iterDiff_one_one`, `iterDiff_two_zero`, `iterDiff_two_one`, `norm_mixed11_comp_le`, `norm_second20_comp_le`, `norm_mixed21_comp_le`, `abs_mixed11_comp_le`, `abs_second20_comp_le`, `abs_mixed21_comp_le`, `half_le_of_diff33`, `half_le_of_diff23`, `abs_mixed11_comp_of_diff23`, `abs_second20_comp_of_diff33`, `abs_mixed21_comp_of_diff33`, `half_le_sqrt_half`, `abs_sqrt_half_sub_le`, `abs_log_sub_log_le_of_half_le`, `abs_diff10_sqrt_half_of_diff23`, `abs_mixed11_sqrt_half_of_diff23`, `abs_mixed11_log_sqrt_half_of_diff23`, `abs_second20_sqrt_half_of_diff33`, `abs_second20_log_sqrt_half_of_diff33`, `abs_mixed21_sqrt_half_of_diff33`, `abs_mixed21_log_sqrt_half_of_diff33`, `abs_diff10_matPathRadius_le`, `abs_mixed11_matPathRadius_le`, `abs_second20_matPathRadius_le`, `abs_mixed21_matPathRadius_le`, `abs_lower_rangePathRadius_two_le`, `abs_lower_rangePathRadius_three_le` | `LowerOrdersOfTheDifferencesOfTheRadiusOfThePathsOverTwoAndThreeBackgrounds4D` |
+| `puncturedChartLaw_cov_and_bracket_le_sharp` | `CovarianceAndBracketUnderTheChartLawOfACleanRingGroupAtSharpnessOne4D` |
+| `concentricFatBall_boxCov_core_outerBlock_le_sharp` | `BoxCovarianceOfACorePickupAndAnOuterPickupOnTheCleanBallAtSharpnessOne4D` |
+| `concentricFatBall_cov_and_bracket_outer_core_le_sharp`, `concentricFatBall_second_difference_outer_pickup_le_sharp` | `MixedThirdCumulantAndSecondDifferenceOfAnOuterPickupOnTheCleanBallAtSharpnessOne4D` |
+| `concentricBall_second_difference_in_coarseLink_outer_pickup_le_sharp` | `SecondDifferenceInACoarseLinkOfTheMeanOfAnOuterPickupOnTheCleanBallAtSharpnessOne4D` |
+| `concentricBall_second_difference_along_coarseLink_curve_le_sharp` | `SecondDifferenceAlongACurveOfCoarseFieldsOnTheCleanBallWithNoRemainderSharp4D` |
+| `concentricBall_second_difference_along_curve_at_radius_le_sharp`, `concentricBall_second_difference_along_curve_sum_le_sharp` | `SecondDifferenceInACoarseLinkOfTheMeanOfASumOfLocalTermsOnTheCleanBallSharp4D` |
+| `concentricBall_second_difference_along_curve_region_le_sharp` | `SecondDifferenceOfTheMeanOfASumOverARegionHoldsNoSizeOfTheBallAtSharpnessOne4D` |
+| `concentricBall_second_variation_along_oneParam_region_le_sharp` | `SecondVariationAlongAOneParameterSubgroupAtACoarseLinkOfASumOverARegionSharp4D` |
+| `concentricBall_second_variation_along_oneParam_family_le_sharp`, `concentricBall_second_variation_of_plaquetteDeficits_le_sharp` | `SecondVariationAtACoarseLinkOfTheMeanOfThePlaquetteDeficitsOfARegionSharp4D` |
+| `concentricBall_second_variation_of_farPlaquettes_le_sharp` | `SecondVariationAtACoarseLinkOfTheDeficitsOfThePlaquettesFarFromTheLinkSharp4D` |
+| `append_cast_apply_of_lt`, `append_cast_apply_of_ge`, `append_apply_mem_Icc`, `continuous_append_apply_left`, `continuous_append_apply_right`, `sum_sq_append_cast_left`, `sum_sq_append_cast_right`, `coreBlockDim_add_flatDim`, `coalesceFatDim_head_eq`, `coalesceFatDim_of_ne`, `flatDim_coalesceFatDim_of_le`, `exists_head_rep`, `exists_outer_rep`, `abs_sub_mul_le_of_eq`, `abs_boxCov_inner_outer_positions_le`, `puncturedChartLaw_boxCov_inner_outer_le_sharp` | `CovarianceOfInnerAndOuterPickupsOfAFlatChainAndOfTheChartOfACleanRingGroup4D` |
+| `MovingStep`, `abs_step_le_of_movingStep`, `abs_meanSecondDiff3_curve_le` | `SecondDifferenceOfThreeMeansAlongACurveInAMovingFrameWithNoCubicRemainder4D` |
+| `flatDim_le_flatDim_of_le`, `flatLayerProj_congr_of_outer`, `flatLayerProj_congr_of_inner`, `mem_annulusBlockShell_of_mem_punctured`, `puncturedField_eq_of_inner`, `puncturedField_eq_of_outer`, `puncturedChartLaw_boxCov_innerShells_outerShells_le_sharp` | `PickupsOfTheInnerAndOfTheOuterShellsOfACleanRingGroupAndTheirCovariance4D` |
+| `abs_boxCov_le_of_lipschitz`, `sum_le_of_shell_decay_poly`, `card_filter_natDist_le`, `sum_sum_le_of_shell_decay`, `abs_boxCov_sum_sum_shells_le`, `abs_boxProbExpect_sum_shells_le`, `pair_bound_merge` | `CovarianceOfTwoSumsOfLocalTermsOverTheShellsHoldsNoSizeOfTheRegion4D` |
+| `shellGap`, `card_filter_shellGap_le`, `sum_le_of_shellGap_decay`, `sum_sum_sum_le_of_shellGap_decay`, `abs_boxCov_sum_sq_sum_shells_le` | `CovarianceOfASumOfLocalTermsWithTheSquareOfASumOverTheShellsHoldsNoSize4D` |
+| `puncturedChart_apply_eq_outerPair`, `puncturedCoord_eq_of_inner`, `puncturedCoord_eq_of_outer`, `puncturedChartLaw_boxCov_innerLinks_outerLinks_le_sharp`, `regionalTerm_congr_of_slices` | `RegionalChartCoordinatesOfTheLinksOfTheShellsOfARingGroupAndTheirCovariance4D` |
+| `CleanSharpExterior`, `ReadsShells`, `readsShells_mono`, `readsShells_mul`, `sharpChartLaw_boxCov_le_of_lipschitz`, `puncturedChartLaw_boxCov_shellWindows_le_sharp`, `pair_bound_merge_shift`, `puncturedChartLaw_boxCov_shellGap_le_sharp` | `CovarianceOfTwoFunctionsOfTheChartByTheirShellWindowsOnACleanRingGroup4D` |
+| `abs_mul_sub_mul_le_on_box`, `puncturedChartLaw_boxCov_sums_le_sharp`, `puncturedChartLaw_boxCov_sum_sq_sum_le_sharp` | `CovariancesOfSumsOfLocalTermsOfTheChartOfACleanRingGroupOverItsShells4D` |
+| `lipOnBox_of_line_bound`, `LipOnBox.const_mul`, `re_fderiv_zero_congr`, `coordBlockSlice_smul`, `blockFibreEuclField_congr_of_slice`, `blockFibreGroupField_congr_of_slice`, `lipOnBox_embed_of_line_bound`, `norm_linkWordTrace_le`, `abs_re_chartDefect_linkWord_sub_le`, `continuous_re_chartDefect_ofReal`, `OnPlaquette`, `linkLetter_plaqLetters`, `plaqDefectTerm_eq_re_chartDefect`, `plaquetteHolonomy4D_chartField_congr`, `plaqDefectTerm_congr_of_slices`, `plaqDefectTerm_zero`, `plaqShell`, `ringPlaquettes`, `onPlaquette_blockDist_near`, `readsShells_plaqDefectTerm`, `plaqDefectTerm_embed_eq_zero`, `sum_plaqDefectTerm_embed_eq`, `card_ringPlaquettes_shell_le`, `continuous_plaqDefectTerm_embed`, `lipOnBox_plaqDefectTerm_embed`, `shellTerms_plaqDefect` | `PlaquetteTermsOfTheDilationDefectAsLocalTermsOfTheChartOfARingGroup4D` |
+| `norm_taylor2_le_of_analytic`, `taylor2`, `norm_taylor2_le_of_gauge`, `differentiableOn_taylor2_line_of_gauge`, `norm_taylor2_sub_le_of_gauge`, `taylor2_sub`, `chartDefect_sub`, `rayDefect_sub`, `fderiv_add_sub_two`, `taylor2_add_sub_two`, `chartDefect_add_sub_two`, `rayDefect_add_sub_two`, `frameDiff`, `frameDiff2`, `differentiableAt_slice`, `norm_frameDiff_le`, `norm_frameDiff2_le`, `frameDiff_ball`, `frameDiff2_ball` | `TermsOnADoubledChartAndTheirDifferencesOverFramesByCauchyEstimates4D` |
+| `su2RayDialG`, `su2RayDialU`, `su2RayDialU2`, `su2RayDialB`, `su2RayDialD`, `su2RayDialM`, `su2RayLawConst`, `su2RayDial_signs`, `su2RayLawConst_nonneg`, `su2_stepData_in_the_dial_ray`, `su2_lawInTheDial_of_frameCurve_ray`, `su2_lawInTheDial_of_frameCurve_ray_rate_two`, `su2_boxStiffness_in_the_dial_ray` | `LawAndStiffnessInTheDialOfSU2WithAConstantFreeOfTheFirstDial4D` |
+| `movedLeft`, `movedRight`, `chartWordVal_movedLeft`, `chartWordVal_movedRight`, `chartWordVal_movedLeft_zero`, `chartWordVal_movedRight_zero`, `DoubledLetter`, `doubledLetter_movedLeft`, `doubledLetter_movedRight`, `norm_doubledWordTrace_le`, `chartLetterVal_fwdLetter_moved`, `chartLetterVal_adjLetter_moved`, `dblPlaqLetters`, `plaqLetters_eq`, `chartWordVal_plaqLetters_moved`, `chartWordVal_dblPlaqLetters_zero`, `chartWordTrace_plaqLetters_moved`, `chartWordTrace_dblPlaqLetters_zero`, `plaqGauge`, `plaqGauge_nonneg`, `plaqGauge_smul`, `plaqGauge_add_le`, `plaqGauge_ofReal`, `plaqGauge_ofReal_le`, `doubledLetter_dblPlaqLetters`, `norm_dblPlaqTrace_le`, `plaqTaylor2`, `plaqTaylor2_eq_re_taylor2`, `dblPlaqTrace_slice`, `dblPlaqTrace_slice_zero`, `plaqTaylor2_moved_sub`, `plaqDefectTerm_moved_sub`, `plaqTaylor2_moved_add_sub_two`, `plaqDefectTerm_moved_add_sub_two` | `WordOfAPlaquetteAtAMovedFrameAsAWordOfTheDoubledChart4D` |
+| `abs_re_taylor2_le_real`, `abs_re_taylor2_sub_le_real`, `abs_re_chartDefect_le_real`, `abs_re_chartDefect_sub_le_real`, `plaqDblBound`, `plaqDblBound_nonneg`, `plaqFrameDiff_ball`, `plaqFrameDiff2_ball`, `plaqGauge_line_le`, `abs_plaqTaylor2_moved_sub_le`, `abs_plaqTaylor2_moved_sub_line`, `abs_plaqTaylor2_moved_add_sub_two_line`, `abs_plaqDefectTerm_moved_sub_line`, `abs_plaqDefectTerm_moved_add_sub_two_le`, `plaqLinear_congr_of_slices`, `plaqTaylor2_congr_of_slices`, `plaqTaylor2_zero`, `readsShells_plaqTaylor2`, `plaqTaylor2_embed_eq_zero`, `sum_plaqTaylor2_embed_eq`, `continuous_plaqTaylor2_embed`, `plaq_line_radius_le`, `lipOnBox_plaqTaylor2_moved_sub_embed`, `abs_plaqTaylor2_moved_sub_embed_le`, `lipOnBox_plaqTaylor2_moved_add_sub_two_embed`, `lipOnBox_plaqDefectTerm_moved_sub_embed`, `abs_plaqDefectTerm_moved_add_sub_two_embed_le` | `ChangesOfThePlaquetteTermsBetweenFramesAsLocalTermsOfARingGroup4D` |
+| `frameSlice`, `reVal`, `reTaylor2`, `reDefect`, `reRay`, `frameSlice_zero`, `frameDiff_eq_frameSlice_sub`, `frameDiff2_eq_frameSlice`, `re_two_mul`, `differentiableAt_frameSlice_zero`, `reVal_frameSlice_sub`, `reVal_frameSlice_add_sub_two`, `reTaylor2_frameSlice_sub`, `reDefect_frameSlice_sub`, `reRay_frameSlice_sub`, `reTaylor2_frameSlice_add_sub_two`, `reDefect_frameSlice_add_sub_two`, `reRay_frameSlice_add_sub_two`, `abs_reVal_frame_sub_centred_le`, `abs_reVal_frame_sub_line`, `abs_reTaylor2_frame_sub_le`, `abs_reTaylor2_frame_sub_line`, `abs_reDefect_frame_sub_line`, `abs_reRay_frame_sub_line`, `abs_reVal_frame_add_sub_two_line`, `abs_reTaylor2_frame_add_sub_two_line`, `abs_reDefect_frame_add_sub_two_le`, `abs_reRay_frame_add_sub_two_le` | `RealBoundsOfATermOfTheDoubledChartOverTwoAndThreeFrames4D` |
+| `hasDerivAt_re_ray`, `re_fderiv_zero_congr_fun`, `reTaylor2_eq`, `reRay_eq`, `reDefect_eq`, `clm_sum_apply`, `chartWordTrace_append_const`, `chartWordTrace_append_const_sub`, `chartWordTrace_append_const_add_sub_two`, `norm_doubledWordTrace_const_le`, `chartWordVal_movedLeft_oneLetter`, `chartWordVal_movedRight_oneLetter`, `norm_pathAverage_le`, `chartLetterVal_condFwdLetter_moved`, `chartLetterVal_condAdjLetter_moved`, `dblFwdTrans`, `dblAdjTrans`, `chartWordVal_fwdTransLetters_moved`, `chartWordVal_adjTransLetters_moved`, `dblPathCore`, `length_dblPathCore`, `chartWordVal_pathLetters_moved`, `doubledLetter_movedLeft_condFwd`, `doubledLetter_movedRight_condAdj`, `doubledLetter_movedRight_adj`, `doubledLetter_movedLeft_fwd`, `doubledLetter_dblFwdTrans`, `doubledLetter_dblAdjTrans`, `doubledLetter_dblPathCore`, `pathDblBound`, `pathDblBound_nonneg`, `dblPathTerm`, `differentiable_dblPathTerm`, `norm_dblPathTerm_le`, `dblPathTerm_sub`, `dblPathTerm_add_sub_two`, `chartWordTrace_pathLetters_moved`, `linkActHol`, `differentiable_linkActHol`, `re_linkActHol_ofReal`, `fderiv_linkActHol_zero`, `re_fderiv_linkActHol_zero`, `reDefect_linkActHol`, `dblLinkAct`, `dblLinkAct_ofReal_move`, `differentiable_dblLinkAct`, `norm_dblLinkAct_le`, `dblLinkAct_sub`, `dblLinkAct_add_sub_two`, `stapledLinkAct_moved_eq_re`, `blockFibreGroupField_congr_bg`, `reVal_dblLinkAct_mask`, `re_fderiv_dblLinkAct_mask`, `reTaylor2_dblLinkAct_mask`, `reDefect_dblLinkAct_mask` | `LinkActionOfTheKernelAtAMovedFrameAsATermOfTheDoubledChart4D` |
+| `re_fderiv_zero_congr_fun_ev`, `dblGauge`, `dblGauge_nonneg`, `dblGauge_smul`, `dblGauge_add_le`, `dblFwdPathCore`, `chartWordVal_fwdPathLetters_moved`, `doubledLetter_dblFwdPathCore`, `dblPairLetters`, `length_dblPairLetters`, `chartWordVal_pairLetters_moved`, `doubledLetter_dblPairLetters`, `pairMeanDbl`, `pairMeanDbl_ofReal_move`, `differentiable_pairMeanDbl`, `norm_dblPairWordTrace_le`, `norm_pairMeanDbl_le`, `pairMeanDbl_zero`, `radBallDbl`, `radBallDbl_pos`, `radBallDbl_le`, `norm_pairMeanDbl_sub_centre_le`, `radDbl`, `logRadDbl`, `radDbl_ofReal_move`, `logRadDbl_ofReal_move`, `radDblBound`, `logRadDblBound`, `pathPairMean_centre_le`, `radDbl_ball`, `logRadDbl_ball`, `pathPairMean_moved_ge`, `radDbl_real`, `logRadDbl_real`, `chartPathRadius_moved_mask`, `reVal_radDbl_mask`, `reVal_logRadDbl_mask`, `frameSlice_radDbl_eq`, `frameSlice_radDbl_zero`, `frameSlice_dblLinkAct_zero`, `re_fderiv_radDbl_mask` | `RadiusOfThePathsOfACoarseLinkAtAMovedFrameAsATermOfTheDoubledChart4D` |
+| `LipOnBox.add`, `LipOnBox.sub`, `ReadsTwoBlocks`, `readsTwoBlocks_const`, `ReadsTwoBlocks.add`, `ReadsTwoBlocks.sub`, `ReadsTwoBlocks.const_mul`, `ReadsTwoBlocks.comp`, `ReadsTwoBlocks.smul_arg`, `blockFibreGroupField_congr_twoBlock`, `readsTwoBlocks_stapledLinkAct`, `readsTwoBlocks_log_stapledLinkNorm`, `readsTwoBlocks_pathPairMean`, `readsTwoBlocks_chartPathRadius`, `eventually_linkGauge_smul_le`, `readsTwoBlocks_re_fderiv_zero`, `readsTwoBlocks_linkActLinear`, `readsTwoBlocks_linkActDefect`, `readsTwoBlocks_re_fderiv_radHol`, `linkShell`, `readsShells_of_readsTwoBlocks`, `linkShell_le_of_mem_active`, `card_activeLinks_shell_le`, `shellTerms_activeLinks` | `TermsOfACoarseLinkThatReadItsTwoBlocksTheirShellsAndTheirCounts4D` |
+| `gauge_line_box_le`, `bound_nonneg_of_gauge`, `LipOnBox.congr_on_box`, `lipOnBox_reVal`, `lipOnBox_reTaylor2`, `abs_reTaylor2_le_on_box`, `lipOnBox_reDefect`, `abs_reDefect_le_on_box`, `lipOnBox_reRay`, `abs_reRay_le_on_box`, `bound_nonneg_of_doubled`, `lipOnBox_reVal_frame_sub`, `abs_reVal_frame_sub_le_on_box`, `lipOnBox_reTaylor2_frame_sub`, `abs_reTaylor2_frame_sub_le_on_box`, `lipOnBox_reDefect_frame_sub`, `abs_reDefect_frame_sub_le_on_box`, `lipOnBox_reRay_frame_sub`, `abs_reRay_frame_sub_le_on_box`, `lipOnBox_reVal_frame_add_sub_two`, `abs_reVal_frame_add_sub_two_le_on_box`, `lipOnBox_reTaylor2_frame_add_sub_two`, `abs_reDefect_frame_add_sub_two_le_on_box`, `abs_reRay_frame_add_sub_two_le_on_box` | `LipschitzOnABoxOfTheRealFunctionalsOfATermAndOfADoubledTermOverFrames4D` |
+| `continuous_ofReal_chart`, `continuous_reVal`, `continuous_reTaylor2`, `continuous_reDefect`, `differentiable_frameSlice`, `LipOnBox.comp_embed`, `maskChart_add`, `maskChart_zero`, `linkGauge_kit`, `norm_carrierMatrix`, `linkActBound`, `linkActBound_nonneg`, `dblLinkAct_kit`, `dblLinkAct_slice_zero_kit`, `reTaylor2_slice_dblLinkAct_sub`, `reTaylor2_slice_dblLinkAct_add`, `reDefect_slice_dblLinkAct_sub`, `reDefect_slice_dblLinkAct_add`, `linkActT2`, `linkActT2_base_eq`, `linkActT2_moved_eq`, `linkActDefect_base_eq`, `readsTwoBlocks_linkActT2`, `continuous_linkActT2_embed`, `continuous_linkActDefect_embed`, `linkActT2_frame_sub_eq`, `linkActT2_frame_add_sub_two_eq`, `linkActDefect_frame_sub_eq`, `linkActDefect_frame_add_sub_two_eq`, `lipOnBox_linkActT2_frame_sub_embed`, `abs_linkActT2_frame_sub_embed_le`, `lipOnBox_linkActT2_frame_add_sub_two_embed`, `lipOnBox_linkActDefect_embed`, `lipOnBox_linkActDefect_frame_sub_embed`, `abs_linkActDefect_frame_sub_embed_le`, `abs_linkActDefect_frame_add_sub_two_embed_le` | `LinkActionOfACoarseLinkOverOneTwoAndThreeFramesOnTheRegionalBox4D` |
+| `rcSlope`, `rcSlope_smooth`, `radialCorrection_sub_eq_slope`, `dialDeriv`, `dialDeriv_smooth`, `dialSlope`, `dialSlope_smooth`, `hasDerivAt_dial`, `dial_sub_eq_slope`, `abs_inv_sub_one_le`, `peakDial_eq_slopes`, `slopeBox`, `dialBox`, `mem_slopeBox`, `mem_dialBox`, `exists_sup_and_four_point_bound`, `exists_rcSlope_bounds`, `exists_dialSlope_bounds`, `slopeSup`, `slopeLip`, `slopeMix`, `slope_spec`, `dialSup`, `dialLip`, `dialMix`, `dial_spec`, `norm_zero_triple_le`, `norm_zero_zero_triple_le`, `FourPt`, `fourPt_rcSlope`, `fourPt_radialCorrection`, `fourPt_dialSlope`, `FourPt.abs_sub_le`, `FourPt.abs_second_le`, `lipOnBox_const`, `FourPt.lipOnBox_comp`, `FourPt.lipOnBox_sub_comp`, `LipOnBox.mul_of_bounds`, `one_mem_Icc`, `abs_radialCorrection_sub_le_of_abs`, `lipOnBox_radialCorrection_sub`, `lipOnBox_radialCorrection_add_sub_two`, `lipOnBox_dial`, `lipOnBox_dial_frame_sub`, `abs_dial_add_sub_two_le` | `SlopesOfThePartOfPeakInTheRadiusAndTheDialAndTheirCompositesOnABox4D` |
+| `RadiusPair`, `slice_ball`, `RadiusPair.zero_le`, `RadiusPair.bound_nonneg`, `RadiusPair.boundl_nonneg`, `RadiusPair.slice_kit`, `RadiusPair.slice_kit_log`, `RadiusPair.rad_mem`, `RadiusPair.rad_smul_mem`, `normModel`, `dialAt`, `bracketModel`, `RadiusPair.lipOnBox_normModel_frame_sub`, `RadiusPair.abs_normModel_frame_sub_le`, `RadiusPair.lipOnBox_normModel_frame_add_sub_two`, `dial_const_le`, `dial_frame_const_le`, `dial_second_const_le`, `dialConst`, `dialFrameConst`, `dialSecondConst`, `RadiusPair.lipOnBox_bracketModel`, `RadiusPair.lipOnBox_bracketModel_frame_sub`, `RadiusPair.abs_bracketModel_frame_add_sub_two_le` | `NormaliserModelWithARadiusTermItsLogarithmAndThePartOfPeakOverFramesOnABox4D` |
+| `normT2`, `bracketT`, `continuous_log_stapledLinkNorm_chart`, `continuous_re_fderiv_ofReal`, `continuous_normT2`, `continuous_bracketT`, `continuous_normT2_embed`, `continuous_bracketT_embed`, `readsTwoBlocks_normT2`, `readsTwoBlocks_bracketT`, `linkGauge_ofReal_zero`, `linkGauge_embed_le`, `normFrameLip`, `normFrameSup`, `normSecondLip`, `bracketLip`, `bracketFrameLip`, `bracketSecondSup`, `normT2_of_closedForms`, `radBallDbl_su2`, `radDblBound_su2_le`, `su2_radiusPair`, `su2_normT2_moved_eq_model`, `su2_normT2_base_eq_model`, `su2_bracketT_moved_eq_model`, `su2_bracketT_base_eq_model`, `su2_lipOnBox_normT2_frame_sub_embed`, `su2_abs_normT2_frame_sub_embed_le`, `su2_lipOnBox_normT2_frame_add_sub_two_embed`, `su2_lipOnBox_bracketT_embed`, `su2_lipOnBox_bracketT_frame_sub_embed`, `su2_abs_bracketT_frame_add_sub_two_embed_le` | `NormaliserOfACoarseLinkOfSU2OverOneTwoAndThreeFramesOnTheRegionalBox4D` |
+| `norm_toLp_slice_le_sqrt_sum`, `abs_jacDefect_zero_sub_le`, `jacLinkLog`, `haarJacobianChartSum_eq_sum`, `jacTerm`, `jacTerm_zero`, `neg_haarJacobianChartSum_smul_sub`, `continuous_jacLinkLog`, `continuous_jacTerm`, `jacLinkLog_congr`, `jacTerm_congr`, `jacTerm_zero_slice`, `jacTerm_eq_jacDefect`, `lipOnBox_jacTerm`, `lipOnBox_jacTerm_embed`, `continuous_jacTerm_embed`, `ntShell`, `ringNonTree`, `readsShells_jacTerm`, `jacTerm_embed_eq_zero`, `sum_jacTerm_embed_eq`, `neg_jacobianSum_smul_sub_embed_eq`, `card_ringNonTree_shell_le`, `shellTerms_jacTerm` | `JacobianTermsOfTheDilationDefectAsLocalTermsOfTheChartOfARingGroup4D` |
+| `LipOnBox.abs_sub_zero_le`, `lipOnBox_zero_fun`, `forall_mem_disjSum`, `filter_elim_disjSum`, `ShellTerms.mono`, `ShellTerms.disjSum`, `localStepData_of_frame_terms` | `LocalDataOfAStepOfACurveFromTheTermsOfThreeFramesAndFamiliesOverASum4D` |
+| `readsShells_sub`, `ShellTerms.congr`, `frameConst`, `dialPotential_eq_terms`, `potTerm`, `potIndex`, `potShell`, `sum_potIndex`, `regPotential_eq_sum_potTerm`, `defTerm`, `defIndex`, `defShell`, `sum_defIndex`, `famDefect_eq_sum_defTerm`, `shellTerms_defTerm`, `potTerm_facts`, `card_potIndex_shell_le` | `RegionalChartPotentialAndItsDilationDefectAtAnExactFrameAsSumsOfTerms4D` |
+| `FrameCurve`, `linkGauge_chainToFull_le`, `linkShell_eq_zero_of_max`, `frameCurve_of_linkCurve` | `CurveOfExactFramesWithMovesOfTheFirstOrderFromACurveOfCoarseFieldsAtOneLink4D` |
+| `stepGP`, `stepGL`, `stepGJ`, `stepUP`, `stepBP`, `stepU2P`, `stepUL`, `stepBL`, `stepU2L`, `stepDP`, `stepDL`, `stepMP`, `stepML`, `scale_le_of_split`, `normFrameLip_mul`, `normFrameSup_mul`, `bracketFrameLip_mul`, `normSecondLip_scale`, `normSecondLip_split`, `normSecondLip_quad_nonneg`, `normSecondLip_scale_le`, `bracketSecondSup_scale`, `bracketSecondSup_split`, `bracketSecondSup_quad_nonneg`, `bracketSecondSup_scale_le`, `stepUP_scale`, `stepBP_scale`, `stepU2P_scale_le`, `stepUL_scale`, `stepBL_scale`, `stepU2L_scale_le`, `stepDP_scale`, `stepDL_scale`, `stepMP_scale_le`, `stepML_scale_le`, `bracketFrameLip_nonneg`, `bracketSecondSup_nonneg`, `stepDP_nonneg`, `stepMP_nonneg`, `stepDL_nonneg`, `stepML_nonneg` | `ConstantsOfAStepOfACurveOfFramesAndTheirScalingInTheStep4D` |
+| `abs_mul_sub_le`, `abs_lin_sub_le`, `abs_neg_mul_second_le`, `abs_sub_mul_second_le`, `bracketT_zero`, `linkActDefect_zero`, `defTerm_zero`, `shellWeight`, `sum_shellWeight_le`, `frameField`, `frameValue`, `frameCurve_pairMean`, `frameCurve_frame`, `plaq_pot_move`, `plaq_def_move`, `radDblBound_nonneg`, `logRadDblBound_nonneg`, `su2_link_pot_move`, `su2_link_def_move`, `su2_potential_step_of_frameCurve`, `su2_defect_step_of_frameCurve`, `su2_localStepData_of_frameCurve` | `LocalStepDataOfTheChartPotentialsOfSU2AlongACurveOfExactFrames4D` |
+| `shellTerms_map`, `localStepData_map`, `lawInTheDial_of_localStepData_countable` | `LawInTheDialFromLocalStepDataWithOneRadiusForEveryCountableIndexType4D` |
+| `div_two_mul_div`, `inv_mul_sq_le`, `kappa_term_dial`, `kappa_term_dial_second`, `three_term_dial`, `three_term_dial_second`, `normFrameLip_radius`, `normSecondLip_radius`, `dialConst_radius`, `dialFrameConst_radius`, `normFrameLip_coupling_le`, `normFrameSup_coupling_le`, `normSecondLip_coupling_le`, `normFrameLip_dial_le`, `normSecondLip_dial_le`, `stepUP_dial`, `stepBP_dial`, `stepU2P_dial`, `stepUL_dial_le`, `stepBL_dial_le`, `stepU2L_dial_le`, `dialConst_anti`, `dialFrameConst_anti`, `dialSecondConst_anti`, `dialConst_nonneg`, `dialFrameConst_nonneg`, `dialSecondConst_nonneg`, `bracketLip_dial_le`, `bracketFrameLip_dial_le`, `bracketSecondSup_dial_le`, `stepGP_dial_le`, `stepGL_dial_le`, `stepGJ_dial_le`, `stepDP_dial_le`, `stepDL_dial_le`, `stepMP_dial_le`, `stepML_dial_le`, `dialG`, `dialU`, `dialU2`, `dialB`, `dialD`, `dialM`, `bracketLip_nonneg`, `dialG_pos`, `dialU_pos`, `dialU2_pos`, `dialB_pos`, `dialD_pos`, `step_constants_in_the_dial`, `localStepConst_dial_le`, `sqrt_ratio_le`, `sqrt_ratio_pos`, `sqrt_ratio_lt_one` | `ScalingInTheDialOfTheConstantsOfAStepAndOfTheConstantOfTheStepLaw4D` |
+| `localStepConst_nonneg`, `dialM_nonneg`, `frameCurve_cleanSharpExterior`, `su2_lipOnBox_defTerm_of_frameCurve`, `su2_abs_famDefect_le_of_frameCurve`, `su2ModulusRate`, `su2CrossRate`, `su2FadingRate`, `su2DialG`, `su2DialU`, `su2DialU2`, `su2DialB`, `su2DialD`, `su2DialM`, `su2StepLawConst`, `su2ModulusRate_pos`, `su2CrossRate_pos`, `su2Dial_signs`, `su2StepLawConst_nonneg`, `su2_stepData_in_the_dial`, `su2_lawInTheDial_of_frameCurve`, `su2_lawInTheDial_of_frameCurve_rate_two` | `LawInTheDialOfTheChartPotentialsOfSU2AlongACurveOfExactFrames4D` |
+| `inv_sqrt_sub_le`, `abs_add_sub_add_le`, `abs_add_sub_sub_add_sub_le`, `freeSecondDiffFam_eq_nat_add`, `frameLevel`, `offKernelSum`, `regPotentialFam_zero`, `offKernelSum_congr`, `linkGauge_zero_real`, `su2_log_stapledLinkNorm_bg`, `su2ClassicalLevel`, `su2PeakSum`, `su2_regPotentialFam_zero`, `su2ClassicalStiffness`, `su2PeakSecondDiff`, `su2_centre_secondDiff`, `su2BoxStiffness`, `su2_boxStiffness_in_the_dial` | `StiffnessInTheDialOfTheIntegratedChartBoxesOfSU2AlongACurveOfExactFrames4D` |
+| `neg_log_regTreeGaugePartition_eq`, `su2FibreFreeEnergy`, `su2FibreStiffness`, `su2_fibreStiffness_in_the_dial` | `StiffnessInTheDialOfTheFibreIntegralOfTheStapledStepOfSU2AlongACurveOfFrames4D` |
+| `exp_neg_double_le`, `setIntegral_diff_box_le`, `boxFreeEnergy_small_sub_nonneg_le`, `abs_freeSecondDiffFam_small_sub_le` | `TailOfABoxLawOutsideASmallerBoxAndTheFreeEnergiesOfTheTwoBoxes4D` |
+| `su2FrameEta`, `su2_frame_approx_min`, `su2_wholeBox_join`, `su2_wholeBoxStiffness_in_the_dial` | `StiffnessOfTheWholeChartBoxesOfSU2InTheDialAlongACurveOfExactFrames4D` |
+| `su2_abs_fibreStiffness_sub_boxStiffness_le`, `su2_fibreStiffness_slope_in_the_dial` | `SlopeInTheDialOfTheFibreIntegralOfTheStapledStepOfSU2AlongACurveOfFrames4D` |
+| `stapledLinkAct_eq_mul`, `continuous_stapledLinkAct_value`, `hasDerivAt_stapledLinkNorm`, `hasDerivAt_log_stapledLinkNorm`, `hasDerivAt_log_stapledLinkKer`, `hasDerivAt_log_stapledBlockKer` | `DerivativeInTheSharpnessOfTheNormaliserAndTheKernelOfACoarseLink4D` |
+| `quotient_rule`, `abs_pos_mul_le`, `ratio_integral_linear`, `kernelDial`, `hasDerivAt_stapledBlockKer`, `continuous_stapledLinkAct_pair`, `continuous_stapledLinkKer_valuePair`, `continuous_stapledLinkKerMean`, `continuous_kernelDial`, `abs_kernelDial_le`, `hasDerivAt_blockKer_mul_boltzmann_line`, `abs_lineObservable_le`, `abs_line_integrand_le`, `continuous_regFineField`, `hasDerivAt_regNumerator_line`, `hasDerivAt_regTreeGaugePartition_line`, `regTreeGaugePartition_pos`, `hasDerivAt_regTreeGaugeCondExpect_line`, `regTreeGaugeCondExpect_add_mul`, `hasDerivAt_neg_log_regTreeGaugePartition_line`, `hasDerivAt_neg_log_regTreeGaugePartition_ray`, `hasDerivAt_neg_log_regTreeGaugePartition_sharpness`, `hasDerivAt_neg_log_regTreeGaugePartition_coupling`, `regFreeSecondDiff`, `regMeanSecondDiff`, `hasDerivAt_regFreeSecondDiff_ray`, `hasDerivAt_regFreeSecondDiff_coupling`, `hasDerivAt_regFreeSecondDiff_sharpness`, `ray_slope_sub_coupling_slope`, `ray_slope_eq_coupling_slope_add_sharpness_slope`, `coupling_slope_le_ray_slope_of_kernel_mean_concave` | `DialDerivativesOfTheRegionalPartitionIntegralOfTheStapledStepAsFibreMeans4D` |
+| `plaqCentred`, `plaqCentred_zero`, `plaqCentred_eq_re`, `plaqCentred_congr_of_slices`, `plaqCentred_moved_sub`, `plaqCentred_moved_add_sub_two`, `plaqTrace_ball`, `abs_re_sub_line_le`, `abs_plaqCentred_line`, `abs_plaqCentred_moved_sub_line`, `abs_plaqCentred_moved_add_sub_two_le`, `plaqCentred_embed_zero`, `continuous_plaqCentred_embed`, `readsShells_plaqCentred`, `lipOnBox_plaqCentred_embed`, `lipOnBox_plaqCentred_moved_sub_embed`, `abs_plaqCentred_moved_add_sub_two_embed_le`, `abs_plaqCentred_embed_le`, `plaq_val_move`, `plaqValue_step_of_frameCurve`, `ringPlaqCentred`, `continuous_ringPlaqCentred`, `abs_ringPlaqCentred_le`, `shellTerms_plaqCentred`, `su2_localStepData_plaqValue_of_frameCurve`, `su2PlaqMeanConst`, `su2_abs_meanSecondDiff3_plaqSum_le` | `SecondDifferenceOfTheMeansOfThePlaquetteSumOfSU2OverThreeExactFramesInTheDial4D` |
+| `abs_div_sub_div_add_le`, `abs_boxProbExpect_small_sub_le`, `setPlaqSum`, `continuous_setPlaqSum`, `regTreeGaugeCondExpect_const`, `regTreeGaugeCondExpect_sub_const`, `framePlaqSum`, `carrierPlaqCentred`, `continuous_carrierPlaqCentred`, `abs_carrierPlaqCentred_le`, `carrierPlaqCentred_carrierOnto`, `carrierPlaqCentred_chart`, `setPlaqCentred`, `continuous_setPlaqCentred`, `setPlaqCentred_eq_carrier`, `abs_setPlaqCentred_le`, `abs_regCondMean_setPlaqSum_sub_boxMean_le`, `shellTerms_subset`, `su2_localStepData_setPlaqValue_of_frameCurve`, `su2_abs_meanSecondDiff3_setPlaqSum_le`, `su2_abs_fibreMeanSecondDiff_setPlaqSum_le` | `FibreMeansOfPlaquetteSumsOfSU2OverThreeFramesAgainstTheFramesInTheDial4D` |
+| `linkDial`, `kernelDialOn`, `kernelDial_eq_sum_linkDial`, `kernelDial_eq_kernelDialOn_univ`, `continuous_stapledLinkKer_value`, `integral_stapledBlockKer_mul_linkDial`, `integral_stapledBlockKer_mul_kernelDialOn`, `integral_stapledBlockKer_mul_kernelDial`, `continuous_linkDial_pair`, `continuous_kernelDialOn_pair`, `integral_exp_mul_stapledLinkKer`, `integral_stapledBlockKer_mul_exp_sum_linkAct`, `integral_stapledBlockKer_mul_exp_kernelDialOn` | `ZeroMeanUnderTheBlockKernelOfTheDialObservablesOfTheCoarseLinks4D` |
+| `abs_boxFreeEnergy_add_sub_sub_le`, `abs_boxFreeEnergy_dilation_sub_le`, `su2OneFrameConst`, `su2_abs_boxFreeEnergy_two_dials_sub_le`, `su2_abs_fibreFreeEnergy_two_dials_sub_le`, `su2_abs_fibreFreeEnergy_two_dials_sub_closed_le` | `FreeEnergyOfTheFibreIntegralOfSU2BetweenTwoDialsAtOneExactFrame4D` |
+| `dialCorrection`, `continuous_dialCorrection`, `integral_stapledBlockKer_mul_dialCorrection`, `pyrMeanOfPair_const_add_sum`, `ladder_bound_of_pair_decomposition`, `annulusCondCentred_mgf_and_compl_of_dialCorrected_decomposition` | `AnnulusMomentBoundFromTheTermsOfADecompositionOfTheDialCorrectedCellField4D` |
+| `pairLevelMean`, `pairLevelDiff`, `coarsestMean`, `continuous_pairLevelMean`, `pairLevelMean_top`, `pairLevelMean_zero_congr`, `pairLevelMean_zero_eq_coarsestMean`, `continuous_coarsestMean`, `levelTermOfPair`, `continuous_levelTermOfPair`, `sum_levelTermOfPair`, `towerMeanOfPair_coarsestMean`, `ladder_bound_of_coarsestMean_osc_and_pair_level_differences`, `correctedCellField`, `continuous_correctedCellField`, `towerMeanOfPair_correctedCellField`, `annulusCondCentred_mgf_and_compl_of_dialCorrected_level_differences` | `LevelDifferencesOfTheDialCorrectedCellFieldAndTheAnnulusMomentBound4D` |
+| `iterTowerExpect4D_cutoff_mul_exp_le_of_abs_le_on_support`, `annulusCondCentred_mgf_and_compl_of_dialCorrected_pointwise_level_bounds` | `AnnulusMomentBoundFromPointwiseBoundsOfTheLevelDifferencesOnTheCutoff4D` |
+| `trajLevelConfig_towerToTraj_below_top`, `topStepPairOfTower_eq_traj`, `correctedCellField_apply` | `TopPairOfALadderPointInTrajectoryCoordinatesAndTheCorrectedCellField4D` |
+| `trajCondExpect_congr_on_patches`, `trajCondExpect_finestLevel_pair_eq_stepSetCondExpect`, `correctedOneRungField`, `trajCondExpect_finestLevel_correctedCellField`, `pairLevelMean_top_rung_correctedCellField` | `ConditionalMeansOfTheCorrectedCellFieldOverTheFinestLevelAreOneRungMeans4D` |
+| `classTower_E_sub_le_contract`, `classTower_osc_iterate` | `OscillationOfAConditionalMeanFallsAtEveryCleanLevelOfAClassTower4D` |
+| `runFrom`, `wFrom`, `screenA`, `screenB`, `screenCert`, `screenQ`, `screenRate`, `runFrom_zero_apply`, `runFrom_succ_apply`, `screenCert_succ_apply`, `runFrom_nonneg`, `wFrom_nonneg`, `adm_runFrom`, `adm_screenCert`, `screenCert_nonneg`, `screenCert_congr`, `functional_cert_run_le`, `classTower_screened_contraction`, `classTower_screened_sub_globalE_le` | `ScreenedContractionOfAConditionalMeanFromRunWeightsOnAClassTower4D` |
+| `screenCert_mono`, `screenU`, `screenRate_nonneg`, `screenU_nonneg`, `screenQ_screenU_le`, `functional_abs_sub_le_of_cert`, `classTower_screened_certificate` | `PointwiseCertificateOfTheScreenedContractionOfAConditionalMeanOnAClassTower4D` |
+| `extendTreeOne_of_mem`, `extendTreeOne_of_notMem`, `readsTreeGaugeOn_stepSetCondExpect_regNonTree`, `strideAnnulusGroupCutoff4D_patchLinks_inner`, `stepSetCondExpect_mul_strideCutoff_of_inner` | `OneRungMeanReadsTheTreeGaugeOfItsCollarAndStrideCutoffsLeaveInnerMeans4D` |
+| `strideGroups_jointRough_allOutsides_noCentre`, `runFrom_eq_roughRangeProd`, `wFrom_const`, `innerAt`, `oneRung_strideGroups_screened_all_outsides_noCentre`, `screenIdx`, `screenIdx_zero`, `screenIdx_add_two`, `screenIdx_even`, `screenIdx_odd`, `screenIdx_step`, `exists_screenFamily`, `oneRung_shield_of_screens_chosen_by_the_coarse_field` | `OneRungShieldAtEveryOutsideWithScreensChosenByTheCoarseField4D` |
+| `kernelMean`, `continuous_kernelMean_of_bdd`, `abs_kernelMean_le_of_abs_le_add_indicator`, `continuous_patch_of_set`, `integral_weight_mul_kernelMean_stepSetCondExpect`, `ballCondExpect_eq_ballCondExpect_kernelMean_stepSetCondExpect`, `integrable_stapledBlockKer_mul_of_bdd`, `continuous_kernelMean`, `continuous_kernelMean_indicator`, `continuous_kernelMean_stepSetCondExpect`, `abs_kernelMean_stepSetCondExpect_sub_kernelMean_le`, `abs_ballCondExpect_sub_kernelMean_le`, `abs_ymExpect4D_sub_kernelMean_le`, `abs_annulusCondCentred_sub_le_on_softEvent` | `BallMeanOfAFieldAgainstTheBlockKernelMeanOfItsOneRungMeans4D` |
+| `smoothScreenSet`, `measurableSet_smoothScreenSet`, `manySmoothScreens`, `measurableSet_manySmoothScreens`, `stepSetCondExpect_mem_Icc`, `abs_stepSetCondExpect_sub_le_of_subset`, `oneRung_centreField_sub_reference_le` | `OneRungMeansOfACentreFieldAtEveryOutsideByTheSmoothScreensOfTheCoarseField4D` |
+| `add_pow_le_two_pow_mul`, `kernelMean_indicator_mem_Icc`, `abs_annulusCondCentred_sub_le`, `ymExpect4D_abs_annulusCondCentred_sub_pow_le` | `MomentsOfTheAnnulusMeanOfAFieldLessTheKernelMeanOfAFunctionOfTheBlockField4D` |
+| `oneRung_expect_eq_wilson_kernelMean_of_bdd`, `oneRung_indicator_le_sum`, `screenCells`, `disjoint_screenCells`, `exists_badCell_of_not_smoothScreen`, `exists_badCellSet_of_not_manySmoothScreens`, `oneRung_fewSmoothScreens_le`, `ymExpect4D_kernelMean_fewSmoothScreens_le`, `ymExpect4D_kernelMean_fewSmoothScreens_le_of_double` | `WeightOfTheCoarseFieldsWithFewSmoothScreensUnderTheLawOfOneBlockStep4D` |
+| `pow_le_factorial_div_mul_exp`, `carrier_annulus_moment`, `carrier_annulus_moment_below_crossover`, `simple_annulus_moment`, `simple_annulus_moment_below_crossover` | `MomentsOfTheAnnulusMeanOfTheCellFieldBelowTheCrossoverForEveryCarrier4D` |
+| `siteInfDist_le_two_mul_fineBlock4D_add_one`, `readsTreeGaugeOn_of_gaugeInv_of_local`, `continuous_cellZero`, `abs_cellZero_le`, `readsTreeGaugeOn_cellZero`, `ballLinkPred_of_regNonTreeLinkSet`, `cellRefPickup`, `measurable_cellRefPickup`, `abs_cellRefPickup_le`, `pairDeficit_le_of_mem_smoothScreenSet`, `abs_cellMean_sub_cellRefPickup_le`, `topStep_plaqCubeCellField_annulus_moments`, `card_screenCells_le`, `canonScreens`, `canonRadius`, `canonCells`, `card_canonScreens`, `mem_canonScreens`, `canonScreens_ge`, `canonScreens_sep`, `canonScreens_le`, `canonScreens_radius`, `card_screenCells_canon_le`, `topStep_plaqCubeCellField_annulus_moments_canon` | `TopStepOfThePlaquetteCellFieldInMomentsOfItsAnnulusMeanForEveryGroup4D` |
+| `abs_ymExpect4D_sub_le_of_ballCondExpect`, `abs_annulusCondCentred_sub_le_of_ballCondExpect`, `ymExpect4D_abs_annulusCondCentred_sub_pow_le_of_ballCondExpect`, `continuous_annulusCondCentred_zero`, `ymExpect4D_abs_annulusCondCentred_chain_pow_le` | `MomentsOfTheDifferenceOfTwoAnnulusMeansFromAComparisonOfTheirBallMeans4D` |
+| `integrable_weight_mul_prod`, `integral_weight_mul_integral_swap`, `integrable_mul_setIntegral`, `abs_setIntegral_kernel_sub_le`, `abs_ballCondExpect_kernel_sub_le`, `ballCondExpect_one`, `abs_ballCondExpect_kernel_sub_le_of_normalised` | `BallMeansOfTwoIntegralsOverABlockFieldComparedAtEveryValueOfThatField4D` |
+| `shiftSite4D_left_injective`, `PlaqCand`, `candSite`, `card_plaqCand`, `card_fibre_candSite_le`, `ymExpect4D_kernelMean_roughPlaquetteSet_le` | `LargeFieldBoundForSetsOfPlaquettesOfTheFirstBlockField4D` |
+| `twoStepNum`, `integral_pos_of_continuous_of_pos`, `continuous_twoStepNum`, `twoStepNum_one_pos`, `integral_mul_twoStepNum`, `integral_twoStepNum_eq_kernelMean`, `integral_twoStepNum_one`, `integral_mul_twoStepNum_one_eq`, `twoStepSetCondExpect`, `twoStepSetDen_pos`, `abs_sub_mul_le_of_abs_div_sub_le`, `abs_ballCondExpect_kernelMean_sub_twoStep_le`, `kernelMean_mem_Icc`, `ymExpect4D_abs_annulusCondCentred_twoStep_pow_le` | `MeanOverTheBallAndTheFirstBlockFieldGivenTheSecondBlockFieldAndTheBallMeans4D` |
+| `IsBlockKernel`, `isBlockKernel_stapledBlockKer`, `IsBlockKernel.exists_bound`, `kerMean`, `integrable_kernel_mul_of_bdd`, `continuous_kerMean`, `kerMean_mem_Icc`, `compNum`, `compKer`, `integral_pos_of_pos_continuous`, `continuous_compNum`, `compKer_pos`, `integral_mul_compNum`, `integral_compNum_eq_kerMean`, `isBlockKernel_compKer`, `kerMean_compKer`, `levelSetCondExpect`, `levelSetDen_pos`, `abs_sub_mul_le_of_div`, `abs_ballCondExpect_kerMean_sub_compKer_le`, `iterKer`, `isBlockKernel_iterKer`, `ymExpect4D_abs_annulusCondCentred_ladder_pow_le` | `LadderOfTheBallMeansThroughTheCompositeKernelsOfTheBlockSteps4D` |
+| `add_four_sq_le`, `plaqLinkAbs`, `plaqLinkAbs_nonneg`, `plaqLinkAbs_sq_le`, `sum_plaqLinkAbs_sq_le`, `plaquette_chart_change_first_diff_le`, `plaqBgDist_sq_le`, `sum_plaqBgDist_sq_le`, `abs_wilsonAction_chart_change_first_diff_le`, `sq_wilsonAction_chart_change_first_diff_le` | `FirstDifferenceOfTheChangeOfTheWilsonActionOfTheChartBetweenTwoBackgrounds4D` |
+| `midpoint_le_of_second_deriv_ge`, `boxMarginalNegLog_midpoint_of_second_variation_ge`, `boxMarginalNegLog_midpoint_of_mean_ge_and_variance_le`, `boxMarginalNegLog_midpoint_of_mean_ge_and_lipschitz`, `boxMarginalNegLog_midpoint_of_mean_ge_and_local_slope` | `MidpointInequalityOfABoxMarginalFromItsSecondVariationWithTheFibreVariance4D` |
+| `re_trace_plaqWord_conjTranspose`, `abs_re_trace_plaqWord_right_sub_second_le`, `bgWordSecond`, `bgFirst_nonneg`, `bgSecond_nonneg`, `word_second_arith`, `bgWordSecond_nonneg`, `bgWordSecond_le`, `plaquette_chart_threeBg_first_diff_le`, `wilsonThreeBg`, `wilsonThreeBg_eq_sum`, `abs_wilsonThreeBg_first_diff_le`, `sq_wilsonThreeBg_first_diff_le` | `FirstDifferenceInTheChartOfTheWilsonActionOverThreeBackgrounds4D` |
+| `embedRegChartVec_abs_le`, `half_sub_half_sq_le`, `abs_sub_apply_le_two_mul`, `sq_wilsonAction_regChart_change_first_diff_le`, `sq_half_wilsonAction_regChart_change_sub_le`, `sq_wilsonThreeBg_regChart_first_diff_le`, `sq_half_wilsonThreeBg_regChart_sub_le` | `FirstDifferencesOnTheChartOfARegionOfTheWilsonActionAtTwoAndThreeBackgrounds4D` |
+| `peak_mean_le_of_slope`, `kernel_scalar_midpoint_sharp`, `kernel_matrix_midpoint_sharp`, `kernel_joint_link_midpoint_sharp` | `SharpMidpointOfTheKernelTermOfACoarseLinkByTheSlopeOfThePeak4D` |
+| `pow_tangent_nonneg`, `abs_pow_tangent`, `ymExpect4D_abs_pow_exteriorMean_le_iterTowerExpect4D_pyrCondExpect`, `ymExpect4D_abs_pow_ballCondExpect_le_iterTowerExpect4D_pyrCondExpect`, `ymExpect4D_abs_pow_annulusCondCentred_le_iterTowerExpect4D_pyrCondExpect`, `ladder_moment_of_decomposition`, `ladder_moment_of_decomposition_cast`, `ladder_moment_of_level_functions`, `iterTowerExpect4D_abs_div_pow_coarsest_le`, `ladder_moment_of_pinnedBlock_osc_and_level_differences`, `ladder_moment_of_rung_contractions_and_level_differences`, `annulus_moment_of_rung_contractions_and_level_differences` | `AnnulusMomentsInFixedOrdersFromThePinnedBlockAndTheLevelDifferencesOfALadder4D` |
+| `abs_pow_trajCondExpect_le`, `abs_pow_pyrMeanOfPair_le`, `iterTowerExpect4D_abs_pow_pyrMeanOfPair_le_slice`, `trajCondExpect_sub_of_patch_invariant`, `levelBlock_patchTraj_of_level`, `levelDiffOfPair_top_apply`, `trajCondExpect_ladderFinestSet_levelDiff_eq`, `topStepDiff`, `continuous_topStepDiff`, `trajCondExpect_ladderFinestSet_levelDiff_eq_topStepDiff`, `towerMeanOfPair_levelDiffOfPair_top`, `abs_stepSetCondExpect_sub_stepSetCondExpect_le_of_screens`, `div_le_const_add_mul_div`, `oneRung_le_const_add_mul_indicator`, `oneRung_le_const_add_mul_indicator_fst`, `topLevelDiff_moment_of_screens` | `TopLevelDifferenceOfALadderInFixedOrdersFromTheSmoothScreensOfTheLevelBelow4D` |
+| `pyrAbovePred`, `iterTowerExpect4D_le_const_add_mul_indicator`, `iterTowerExpect4D_abs_div_pow_le`, `towerMeanOfPair_levelDiffOfPair_eq_zero`, `trajCondExpect_pyrAbovePred_levelDiff_eq`, `levelDiff_moment_of_screened_comparison`, `levelDiff_scaled_moment_of_screened_comparison` | `LevelDifferenceOfALadderInFixedOrdersFromAScreenedComparisonOfConditionalMeans4D` |
+| `two_pow_mul_siteInfDist_coarseProjSite_add_one_le`, `finestLinkSet_pyrLinkPred_of_regNonTreeLinkSet`, `fineBlock4D_castSite`, `readsTreeGaugeOn_comp_castCfg`, `fineBlock4D_cube_zero_of_cast`, `readsTreeGaugeOn_cellZero_castCfg`, `annulus_moment_of_rung_contractions_lower_level_differences_and_screens` | `AnnulusMomentsInFixedOrdersWithTheTopRungOfTheLadderFromItsSmoothScreens4D` |
+| `basePatch`, `basePatch_of_pos`, `basePatch_of_neg`, `basePatch_eq_self`, `continuous_basePatch`, `patchTraj_eq_base_off`, `ladderSets_nested_of_succ`, `capSet`, `capSet_iff_of_le`, `capSet_iff_of_lt`, `capSet_mono`, `capSet_sub_top`, `ladderClassTower`, `ladder_pin_of_ratios_and_clean_weights`, `abs_trajCondExpect_sub_le_of_pin`, `abs_levelBlock_comparison_le_of_pin`, `abs_levelBlock_comparison_le_two_mul`, `levelDiff_moment_of_comparison_outside_an_event` | `PinOfALadderLevelFromTwoSidedRatiosAcrossCleanScreensInTheLaddersOwnLetters4D` |
+| `iterTowerExpect4D_abs_div_pow_coarsest_le_of_event`, `ladder_moment_of_pinnedBlock_and_level_differences_outside_events`, `annulus_moment_of_pinnedBlock_and_level_differences_outside_events`, `annulus_moment_of_bounds_outside_events` | `AnnulusMomentsInFixedOrdersFromBoundsOfTheLadderTermsOutsideEvents4D` |
+| `ladder_moment_of_moments_of_the_level_terms`, `annulus_moment_with_top_level_from_moments_below` | `AnnulusMomentsWithTheTopLevelSuppliedFromMomentsOfTheLadderTermsBelow4D` |
+| `stepPairIntegralW`, `wTotal`, `wMean`, `stepPairMeanW`, `kernel_integral_atomChoice_le`, `stepPairIntegralW_badCellSet_le_sum`, `stepPairMeanW_badCellSet_le_of_selected_sets`, `stepPairMeanW_badCellSet_le_of_plaqSetBound`, `iterTowerExpect4D_one_eq_stepPairMeanW` | `JointWeightOfTheBadCellsOfAStepFromAnyFineWeight4D` |
+| `mul_abs_pow_mul_self`, `abs_mul_abs_pow`, `mul_pow_le_young`, `ymExpect4D_comp_mul_field_eq`, `ymExpect4D_abs_pow_ballCondExpect_sub_le_of_weighted_pairings`, `ymExpect4D_abs_ballCondExpect_sub_le_of_weighted_pairings`, `ymExpect4D_abs_pow_ballCondExpect_sub_le_of_pairings`, `ymExpect4D_abs_pow_annulusCondCentred_le_of_weighted_pairings` | `MomentsOfTheAnnulusMeanFromWeightedPairingsOfTheFieldWithFunctionsOfTheOutside4D` |
+| `expLayerForce_condMean_halving_iter`, `blockRatioOsc`, `outerBlockMarginal_nonneg_ratio_two_exteriors`, `expCoupledFlatBox_twoExteriors_nonnegPickup_ratio` | `ExponentiallyCoupledLayersNonnegativePickupRatioTwoExteriors4D` |
+| `boxProbExpect_mul_eq_mul_boxProbExpect_sub_log`, `nonTreeIn_regInChartSet_weighted_integral_eq`, `nonTreeIn_regInChartSet_weighted_ratio_eq` | `ChartFormOfARegionalConditionalMeanForAnyPositiveFineWeight4D` |
+| `annulusBox_nonnegPickup_ratio_of_flat`, `annulus_weighted_chartMean_ratio_two_exteriors` | `AnnulusChartMeanRatioAtTwoExteriorsForAnyPositiveFineWeight4D` |
+| `CurlReading`, `curlReading_id`, `curlReading_step`, `curlReading_ge_parallel`, `curlReading_split_step`, `DominatesSplit`, `dominatesSplit_iterBlockSchurForm4D`, `iterBlockSchurForm4D_ge_parallel`, `splitThrough_id_ge_min_mul_curl`, `iterBlockSchurForm4D_ge_curl`, `iterBlockSchurForm4D_ge_parallel_euclidean`, `iterBlockSchurForm4D_ge_curl_euclidean`, `midpoint_parallel_of_iterBlockSchurForm4D` | `IteratedBlockSchurFormFromBelowByTheParallelFormOfItsLevelAtEveryDepth4D` |
+| `condStepVec`, `condStepSite_eq_add`, `condStepSite_shift2`, `ordSite1`, `ordSite2`, `ordSite3`, `ordSite1_eq_add`, `ordSite2_eq_add`, `ordSite3_eq_add`, `ordSite1_shift2`, `ordSite2_shift2`, `ordSite3_shift2`, `ordSite3_step_eq_blockSite`, `addTwoStep`, `linLongTwoStep_eq_addTwoStep`, `linPlaqCurl_eq_add`, `sum_four_linPlaqCurl_eq`, `shiftedDecimation`, `allOffsetsAvg`, `linPlaqCurl_shiftedDecimation_eq`, `linPlaqCurl_linStapledPath_eq`, `norm_add_four_sq_le`, `norm_sq_avg16_le`, `sum_blockSite_add`, `linPlaqCurl_allOffsetsAvg_eq`, `norm_sq_linPlaqCurl_shiftedDecimation_le`, `sum_linPlaqCurl_allOffsetsAvg_sq_le`, `ribbonTerm`, `ribbonSq`, `norm_ribbonTerm_le`, `norm_sq_ribbonTerm_le`, `linFwdTrans_one`, `linStapledPath_one_sub_corner_eq`, `norm_sq_linStapledPath_one_sub_corner_le`, `sum_dblSite_add_le`, `sum_site_linOrientedCurl_sq_le`, `sum_ribbonSq_dbl_add_le`, `norm_sq_allOffsetsAvg_sub_corner_le`, `sum_site_allOffsetsAvg_sub_corner_sq_le`, `sum_allOffsetsAvg_sub_corner_sq_le`, `sum_linStapledAvg_sub_allOffsetsAvg_sq_le`, `coarseCurlForm`, `mul_norm_add_sq_le`, `mul_linkNormSq_add_le`, `parallel_arith`, `splitThrough_stap_ge_coarse_parallel` | `SplitFormThroughTheStapledAverageFromBelowByTheCoarseParallelForm4D` |
+| `avgConnector`, `avgDecimation`, `allOffsetsAvg_eq_avgDecimation_sub_grad`, `norm_sq_shiftedDecimation_le`, `sum_avgDecimation_sq_le`, `sum_allOffsetsAvg_add_grad_sq_le`, `linCondStep_latticeGrad`, `linFwdTrans_latticeGrad`, `linStapledPath_latticeGrad`, `allOffsetsAvg_latticeGrad`, `exists_grad_allOffsetsAvg_sub_sq_le`, `coarseCurlForm_add_latticeGrad`, `hK2_allOffsetsAvg`, `allOffsetsAvg_add`, `allOffsetsAvg_add_fun`, `linkNormSq_add_le_par`, `splitThrough_step_allOffsetsAvg`, `avgReading`, `splitThrough_stap_ge_avgReading`, `splitThrough_avgReading_ge_coarse` | `SixteenOffsetAverageContractsTheLinkNormModuloACoarseGradient4D` |
+| `ReachesGrad`, `reachesGrad_id_coarseCurlForm`, `allOffsetsAvg_latticeGrad_fineBlock`, `reachesGrad_allOffsetsAvg`, `allOffsetsAvg_contraction_modulo_gradients`, `splitThrough_step_allOffsetsAvg_of_reaches`, `coarseCurlForm_allOffsetsAvg_le`, `curlBound_allOffsetsAvg`, `linPlaqCurl_add_fields`, `coarseCurlForm_add_le`, `coarseCurlForm_le_linkNormSq`, `seqAvg`, `seqAvg_succ`, `seqAvg_add`, `seqAvg_reachesGrad`, `seqAvg_curl_le`, `splitThrough_step_seqAvg`, `norm_le_splitThrough_seqAvg_add_kernel`, `kernel_arith`, `kernel_stap_ge_allOffsetsAvg` | `TwoHypothesesOfTheLadderStepForTheSixteenOffsetReadingsAtEveryLevel4D` |
+| `stapAvg`, `stapAvg_add`, `stapAvg_sub`, `stapAvg_latticeGrad`, `StapContracts`, `stap_step_modulo_grad`, `seqStap`, `seqStap_succ`, `seqStap_add`, `seqStap_sub_seqAvg_modulo_grad`, `seqStap_curl_le`, `seqStap_curl_le_of_contraction`, `reachesGrad_stapAvg`, `stapAvg_contraction_modulo_gradients`, `seqStap_reachesGrad`, `splitThrough_step_seqStap`, `norm_le_splitThrough_seqStap_add_kernel` | `CurlBoundOfTheIteratedStapledAverageFromItsContractionModuloGradients4D` |
+| `stepTorus_eq_shiftSite4D`, `blockSiteEquiv_eq_blockSite4D`, `condStepSite_blockSite4D_cornerN`, `linFwdTrans_dbl_eq`, `transportTerm_eq_linCondStep_sub`, `stapledReading_eq_linStapledAvg`, `reEntry`, `oneByOneField`, `reEntry_oneByOneField`, `frobNormSqC_oneByOneField`, `sq_reEntry_le_frobNormSqC`, `stapContracts_real_dbl`, `stapContracts_real`, `coordLin`, `stapContracts_euclidean`, `seqStap_curl_le_euclidean`, `splitThrough_step_seqStap_euclidean`, `norm_le_splitThrough_seqStap_add_kernel_euclidean` | `StapledAverageOfTheBlockStepIsTheStapledReadingAndContractsOnEuclideanFields4D` |
+| `parallel_arith_gen`, `splitThrough_mono_coeff`, `splitThrough_seqStap_ge_parallel`, `chainKappa`, `chainKappa_succ`, `chainKappa_pos`, `chainKappa_ge`, `chainKappa_le`, `linkNormSq_zero`, `splitThrough_seqStap_le_chain`, `ladder_gaussian_ge_parallel`, `ladder_gaussian_ge_parallel_euclidean` | `GaussianPartOfALadderFromBelowByTheParallelFormOfItsTopLevelInStapledReadings4D` |
+| `linkPair`, `curlPair`, `platePair`, `linkPair_add_right`, `linkPair_sub_right`, `linkPair_smul_right`, `linkPair_self`, `curlPair_self`, `curlPair_two_sub_le`, `two_inner_sub_le`, `linkNormSq_smul`, `IsPotential`, `IsPull`, `isPotential_le_form`, `blockSchurStepForm4D_stapAvg_add_le`, `isPotential_blockSchurStepForm4D`, `PotChain`, `potChain_zero`, `potChain_succ`, `iterBlockSchurForm4D_succ_eq`, `isPotential_of_potChain`, `potChain_form_step`, `l2Map`, `l2Map_apply`, `exists_adjoint_field`, `exists_normal_solution`, `linPlaqCurl_smul_field`, `curlMapLin`, `stapMapLin`, `ClosedNull`, `exists_isPull`, `coarseCurlForm_stapAvg_le`, `closedNull_of_isPull`, `exists_base_potential`, `exists_potChain`, `exists_isPotential_iterBlockSchurForm4D`, `exists_potential_of_curl_observable`, `isPotential_descendBlockSchurForm4D`, `descendBlockSchurForm4D_le_along_chain` | `PotentialOfACurrentUnderTheFormOfJBlockStepsWithTheSumOfTheCompliances4D` |
+| `linkPair_comm`, `curlPair_comm`, `linkPair_chain_telescope`, `linkPair_potential_eq`, `linkPair_potential_comm`, `innerOneByOne`, `stapAvg_eq_zero_of_two_blocks`, `singleLink`, `singleLink_same`, `singleLink_ne`, `exists_link_of_isPull_ne_zero`, `TailWithin`, `tailWithin_pull`, `linkPair_pulls_eq_zero`, `linkPair_potential_of_separated`, `tailWithin_of_platePair` | `PairingOfACurrentWithThePotentialOfAnotherAndItsLocalTermsAtASeparation4D` |
+| `ParaLaw`, `polarOf`, `paraLaw_add_eq`, `polarOf_zero`, `polarOf_add_sub`, `polarOf_nsmul`, `linPlaqCurl_sub_fields`, `paraLaw_coarseCurlForm`, `paraLaw_blockSchurStepForm4D`, `paraLaw_iterBlockSchurForm4D`, `polarOf_eq_linkPair_of_isPotential`, `form_add_of_isPotential`, `linkPair_sq_le_of_isPotential`, `iterBlockSchurForm4D_add_of_isPotential` | `FormOfJBlockStepsSatisfiesTheParallelogramLawAndTheEquationOfAPotential4D` |
+| `two_linkPair_le`, `two_curlPair_le`, `linPlaqCurl_zero_field`, `coarseCurlForm_latticeGrad_eq_zero`, `closedNull_of_curlPair`, `linkPair_latticeGrad_of_closedNull`, `exists_maxwell_current`, `linkNormSq_pull_le`, `compBound`, `compBound_zero`, `compBound_succ`, `compBound_nonneg`, `compBound_le`, `ChainReads`, `chainReads_of_potChain`, `chainReads_value_le`, `iterBlockSchurForm4D_ge_curl_one`, `iterBlockSchurForm4D_eq_two_curl_sub_value_add`, `iterBlockSchurForm4D_ge_curl_one_euclidean` | `FormOfJBlockStepsFromBelowByTheCurlFormWithTheCoefficientOneAtEveryDepth4D` |
+| `profileFieldE`, `profileFieldE_same`, `profileFieldE_ne`, `profileFieldE_real`, `shiftSite4D_eq_add_coordStep`, `coordStep_apply_ne`, `ordPlane`, `ordPlane_eq_of_lt`, `ordPlane_eq_of_gt`, `inner_linPlaqCurl_ordPlane`, `linOrientedCurl_profileFieldE`, `linPlaqCurl_profileFieldE_eq_zero`, `coarseCurlForm_profileFieldE`, `linkPair_profileFieldE`, `linkNormSq_profileFieldE`, `profileLap`, `linkPair_profileLap_eq_curlPair`, `iterBlockSchurForm4D_profile_ge`, `sum_norm_sq_increment_eq_incSq`, `sum_norm_sq_profileLap_eq_inc2Sq`, `iterBlockSchurForm4D_real_profile_ge` | `FormOfJBlockStepsOnAProfileOfOneCoordinateFromBelowByItsSquaredIncrements4D` |
+| `linCondStep_profileFieldE`, `linCondStep_profileFieldE_congr`, `condStepSite_coord_congr`, `condStepSite_coord_of_false`, `dblSite4D_shift_coord`, `linFwdTrans_unfold`, `linFwdTrans_profileFieldE_eq_zero`, `linFwdTrans_profileFieldE_congr`, `linFwdTrans_profileFieldE_of_false`, `linLongTwoStep_profileFieldE_same`, `linLongTwoStep_profileFieldE_ne`, `profile_blockSite4D`, `card_faceOffsets4D_true`, `card_faceOffsets4D_not_true`, `sum_faceOffsets4D_coord`, `card_orders_of_four`, `sum_orders_const`, `faceOffsets4D_flag`, `profilePairSum`, `halfGauge`, `halfGauge_shift_of_ne`, `linStapledPath_unfold`, `stapAvg_profileFieldE_same`, `stapAvg_profileFieldE_read`, `stapAvg_profileFieldE_other`, `stapAvg_profileFieldE`, `iterBlockSchurForm4D_succ_profile_le` | `StapledAverageOfAProfileOfOneCoordinateIsTheProfileOfItsPairSumsPlusAGradient4D` |
+| `kS`, `jointLinkErrS`, `kS_nonneg`, `kernel_joint_region_midpoint_sharp`, `threePart_joint_region_midpoint_sharp`, `RegChartJointMidpointSharp`, `regChart_joint_midpoint_sharp_of_peakNormaliserLaw`, `su2_regChart_joint_midpoint_sharp`, `joint_err_arith_two`, `jointLinkErrS_le`, `regChart_stap_defect_sharp_of_joint`, `regChart_stap_defect_sharp_of_peakNormaliserLaw`, `su2_regChart_stap_defect_sharp` | `RegionalChartPotentialAtThreeCoarseFieldsWithTheConstantOfTheKernel4D` |
+| `log_stapledBlockKer_sub_eq`, `regStapledChartNegLogDensity_change`, `regStapledChartNegLogDensity_congr_carrier`, `regStapledChartNegLogDensity_rightMove`, `regMoveForce`, `regMoveStiff`, `hasDerivAt_regStapledChartNegLogDensity_rightMove`, `hasDerivAt_regMoveForce`, `continuous_stapledLinkAct_rightMove`, `continuous_rayExpAt_joint`, `continuous_weightedForceAt_joint`, `continuous_regStapledChartNegLogDensity_rightMove`, `continuous_regMoveForce`, `continuous_regMoveStiff`, `hasDerivAt_regBoxFreeEnergy_rightMove`, `hasDerivAt_regBoxShift_rightMove`, `continuous_oneParam_time`, `continuous_simpleGroupOneParam`, `exists_rightMoveCurve` | `ShiftAndCurvatureOfTheRegionalChartFreeEnergyAlongARightMoveOfTheCoarseField4D` |
+| `re_trace_skew_sq_mul_le`, `simpleGroup_secondDeriv_le`, `stapledLinkAct_secondDeriv_le`, `mul_sum_le_neg_sum_of_le`, `regMoveStiff_ge_of_aligned`, `regBoxFreeEnergy_midpoint_rightMove` | `MidpointInequalityOfTheRegionalChartFreeEnergyAlongARightMoveFromItsStiffness4D` |
+| `linCondStep_eq_zero_of_link`, `linStapledPath_eq_zero_of_two_blocks`, `linStapledAvg_eq_zero_of_two_blocks`, `linStapledAvg_map_lin`, `lieMatLM`, `linStapledAvg_lieMat`, `regActive_shift_mem_collar_one`, `joint_err_arith`, `jointLinkErr_le`, `fineMassErrS`, `coarseMassErrS`, `stap_defect_arith`, `stap_defect_core`, `RegChartStapDefectAt`, `regChart_stap_defect_of_joint`, `regChart_stap_defect_of_peakNormaliserLaw`, `su2_regChart_stap_defect` | `DefectOfTheRegionalChartPotentialInTheSplitFormThroughTheStapledAverage4D` |
+| `carrierRange_mul_val`, `oneParam_val`, `regChartHalfDiff_self`, `frobNorm_regChart_path_moved_sub_one_le`, `regBoxFreeEnergy_midpoint_rightMove_of_chart` | `AlignmentOfThePathsOfARegionalChartWithACoarseValueMovedAlongASubgroup4D` |
+| `stapReading`, `fine_norm_le_curl_add_stap_add_coarse`, `fineMassErrS_nonneg`, `splitThrough_stap_sub_le`, `regFreeSecondDiff_ge_of_stapThrough_at_chart_triple` | `SecondDifferenceOfTheRegionalFreeEnergyFromBelowByTheFormOfTheBlockStep4D` |
+| `two_re_trace_skew_sq_mul_unitary_sub_one`, `re_trace_skew_sq_mul_unitary_le`, `simpleGroup_secondDeriv_le_sq`, `stapledLinkAct_secondDeriv_le_sq`, `regMoveStiff_ge_of_aligned_sq`, `regBoxFreeEnergy_midpoint_rightMove_sq`, `regBoxFreeEnergy_midpoint_rightMove_of_chart_sq` | `FloorOfTheStiffnessOfARightMoveWithTheLossOfTheSecondOrderAtUnitaryPaths4D` |
+| `lawInTheDial_of_localStepData` | `LawInTheDialOfACurveOfFramesOfACleanRingGroupFromItsLocalStepData4D` |
+| `dyadic_mem_box`, `midConvexOn_dyadic_le`, `isMinOn_box_of_isLocalMin`, `growth_of_isLocalMin`, `re_fderiv_eq_zero_of_isLocalMin`, `sqrt_sum_sq_le_of_growth_and_force`, `abs_le_of_growth_and_force` | `LocalPointOfMinimumOfAMidpointConvexFunctionOnABoxItsGrowthAndTheForceBound4D` |
+| `frobNorm_inv_mul_sub_one`, `frobNorm_plaquetteHolonomy4D_sub_le`, `frobNorm_regChartField_sub_le`, `movedBg_plaquette_le`, `movedBg_aligned_le` | `CollarAndAlignmentOfTheMovedBackgroundOfARegionalChart4D` |
+| `classicalField`, `classicalChart_radiusTerm`, `classicalChain_eq_classicalField`, `classicalChain_zero`, `midConvexOn_classicalChain`, `isLocalMin_classicalChain_movedBg`, `exactFrame_of_classical_minimum` | `ExactFrameOfTheClassicalChainAtTheBackgroundMovedToItsPointOfMinimum4D` |
+| `abs_sqrt_sub_sqrt_le`, `abs_sum_sub_sum_le`, `abs_sum2_sub_le`, `abs_sum4_sub_le`, `card_perm_fin_four`, `abs_matrixPlaq_sub_le`, `abs_matrixPlaq_sub_le_of_le`, `abs_matrixPlaq_plaquette_sub_le`, `abs_matrixPlaq_aligned_path_sub_le`, `abs_matrixPlaq_pair_sub_le`, `abs_stapledLinkAct_sub_le_aligned`, `abs_pathPairMean_sub_le_aligned`, `abs_rangePathRadius_sub_le`, `collarPlaqCount`, `abs_wilsonAction4D_sub_le_collar`, `forceConst`, `forceQuad`, `forceConst_nonneg`, `forceQuad_nonneg`, `frobNorm_regChartField_sub_le_sqrt`, `abs_classicalField_chart_sub_le`, `classicalChain_zero_sub_le`, `classical_minimum_near_zero`, `exists_exactFrame` | `ForceOfABackgroundOnTheClassicalChainAndTheClassicalPointInsideTheBox4D` |
+| `growth_point_unique`, `abs_sub_le_layerDist`, `stencil_point_at_exactFrame`, `stencil_exactFrame` | `StencilOfCoarseFieldsAtAnExactFrameAndTheFramesOfItsClassicalPoints4D` |
+| `peakSlope`, `peakSlope_nonneg`, `peakSlope_antitone`, `peakGap`, `hasDerivAt_peakGap`, `peak_le_tangent`, `peak_add_le`, `mul_peakSlope_le`, `half_le_charRatio`, `radius_ge_of_inner`, `radius_le_of_sq`, `radius_midpoint_defect`, `peak_mean_le`, `sq_radial_bound_le`, `kernel_scalar_midpoint`, `halfRad`, `halfRad_nonneg`, `halfRad_sq`, `frobNorm_eq_sqrt_two_mul_halfRad`, `sqrt_two_facts`, `abs_frobNorm_sub_le`, `abs_halfRad_sub_one_le`, `halfRad_le_one`, `frobInner_one_left`, `frobNorm_add_sq_eq_inner`, `frobNorm_mean_relations`, `frobNorm_halfSum_sub_one_le`, `abs_frobInner_sub_trace_le`, `trace_re_halfSum_sub`, `kernel_matrix_midpoint`, `pathMean`, `sum_paths_const_real`, `frobNorm_pathMean_le`, `pathMean_sub`, `pathMean_add`, `pathMean_smul`, `pathMean_const`, `pathMean_mul_right`, `trace_re_pathMean`, `abs_trace_re_pathMean_sub_le`, `frobInner_mul_unitary`, `frobInner_conjTranspose`, `frobNorm_half_sub_mul_unitary`, `normMidTuple_bounds`, `frobNorm_prod_second_diff_le`, `frobNorm_prod_first_diff_le`, `abs_matrixPlaq_sub_le_near`, `frobNorm_range_val`, `frobNorm_half_inv_mul_sub`, `frobNorm_half_inv_mul_add_sub`, `frobNorm_pathMean_range_mul_le`, `pathMeanMat`, `stapledLinkAct_eq_trace_pathMeanMat`, `pathPairMean_eq_frobNorm_sq`, `rangePathRadius_eq_halfRad`, `frobNorm_pathMeanMat_sub_one_le`, `frobNorm_pathMeanMat_sq_le`, `PeakNormaliserLaw`, `su2_peakNormaliserLaw`, `kernel_term_eq`, `kernel_b_sq_le`, `kernel_delta_le`, `kernel_delta_sq_le`, `kernel_wire_sum_le`, `kernel_link_arith`, `frobNorm_right_factor_le`, `frobNorm_eq_two_mul_half`, `wire_tuple`, `stapledPathHolonomy_one_of_tree`, `inactive_link_terms_eq`, `kernel_active_link_midpoint`, `sum_link_bound`, `kernel_inactive_arith`, `sharp_error_coeff_le`, `sharp_assembly_arith`, `kappaSharpChart`, `SharpChartConvexity`, `sharpChartConvexity_of_peakNormaliserLaw`, `su2_sharpChartConvexity` | `MidpointConvexityOfTheRegionalChartPotentialAtSharpnessOneFromTheLawOfThePeak4D` |
+| `puncturedChart_flatChainConvex_sharp`, `puncturedChart_response_to_outer_term_sharp` | `FlatChainOfTheChartOfACleanRingGroupAtSharpnessOneAndItsResponseToAnOuterTerm4D` |
+| `abs_comb_sum_le`, `DialBracketLaw`, `su2BracketConst`, `su2BracketConst_nonneg`, `bracket_arith`, `su2_dialBracketLaw`, `fullWords`, `normBracket`, `plaqDefectBound`, `linkDefectBound`, `defect_arith`, `abs_haarJacobianChartSum_smul_sub_le`, `abs_chartPotential_defect_le`, `plaqDefectTerm`, `chartPotential_defect_eq_local_terms`, `famDefect_regPotentialFam_eq_full`, `abs_famDefect_regPotentialFam_le`, `famDefect_regPotentialFam_eq_local_terms`, `classicalHol`, `fullClassical`, `classicalHol_re_of_real`, `hasFDerivAt_classicalHol_zero`, `frame_of_isLocalMin_ray`, `fullClassical_embed_eq`, `frame_regional_of_isLocalMin`, `isLocalMin_classicalChart_of_classicalChain`, `plaqWordSum`, `linkWordSum`, `plaqWordSum_nonneg`, `linkWordSum_nonneg`, `plaqDefectBound_eq`, `linkDefectBound_eq`, `sup_arith`, `dialSupConst`, `abs_famDefect_regPotentialFam_le_on_dial_box`, `su2_dialSup_group_hypotheses` | `SupremumOfTheDilationDefectOfTheRegionalChartPotentialAtAnExactFrameOnABox4D` |
+| `kappaSharpChart_eq_linear`, `pos_of_four_le_mul`, `puncturedChart_minimiser_displacement_sharp`, `puncturedChart_classical_minimiser_displacement_of_centred_sharp` | `PointsOfMinimumOfTheChartOfACleanRingGroupAtTwoCoarseFieldsAtSharpnessOne4D` |
+| `puncturedChart_centred_chains_approx_four`, `ClassicalMinimiserDisplacementSharp`, `classicalMinimiserDisplacementSharp_of_radiusLaw`, `su2_classicalMinimiserDisplacementSharp` | `ClassicalPointsOfMinimumOfTheChartOfACleanRingGroupAtSharpnessOne4D` |
+| `midConvexOn_classicalChain_sharp`, `exactFrame_of_classical_minimum_sharp`, `classical_minimum_near_zero_sharp`, `exists_exactFrame_sharp`, `stencil_point_at_exactFrame_sharp`, `stencil_exactFrame_sharp` | `ExactFramesOfTheClassicalChainAndOfAStencilOfCoarseFieldsAtSharpnessOne4D` |
+| `isLocalMin_zero_of_growth_on_box`, `hsup_of_three`, `continuous_regPotentialFam`, `one_le_pathPairMean_of_aligned`, `dialSupConst_nonneg`, `abs_famDefect_le_on_dial_box_of_chain_frame` | `SupremumOfTheDefectAtAFrameOfTheClassicalChainAndTheThreeFamiliesOfAStencil4D` |
+| `exists_tendsto_of_majorant`, `exists_limit_natFreeSecondDiffFam_of_chart_laws_inv_sqrt` | `LimitAtTheInfiniteDialOfTheSecondDifferenceOfTheFreeEnergiesOfThreeFamilies4D` |
+| `layerSq_of_half`, `layerDist_of_half`, `tail_second_difference_inequality`, `second_difference_of_growth_points_weighted` | `SecondDifferenceOfThreeGrowthPointsOfALayeredEnergyFromFunctionValues4D` |
+| `layerIncrement_eq_of_agree`, `eq_of_hybrid_of_layer_invariant`, `nearPart`, `nearPart_of_layer`, `abs_nearPart_le`, `sum_sq_nearPart_le`, `layerForceOn_secondDiff`, `second_difference_of_chain_growth_points` | `LayerForcesOfTheSecondDifferenceOfAChainEnergyAndThreeGrowthPointsOfAChain4D` |
+| `norm_secondDiff_le_of_analytic`, `gauge_nonneg`, `differentiable_line`, `norm_le_on_two_discs`, `norm_mixedSecondDiff_le`, `norm_mixedThirdDiff_le`, `le_of_forall_pos_le_shift`, `norm_mixedSecondDiff_le_gauge`, `norm_mixedThirdDiff_le_gauge`, `norm_mixedSecondDiff_chartWordTrace_le`, `norm_mixedThirdDiff_chartWordTrace_le` | `MixedSecondAndThirdDifferencesOfATermOnAComplexChartByCauchyEstimates4D` |
+| `lieDim_pos`, `chartIdxLink`, `chartIdxLink_slice`, `maskChart`, `maskChart_pos`, `maskChart_neg`, `abs_maskChart_le`, `maskChart_comb`, `abs_maskChart_le_sqrt_sum`, `coordBlockSlice_maskChart_pos`, `blockFibreEuclField_maskChart`, `blockFibreGroupField_maskChart`, `linkGauge_maskChart_le`, `TwoBlock`, `stapledPathHolonomy_maskChart`, `stapledLinkAct_maskChart`, `chartPathRadius_maskChart`, `card_filter_twoBlock_le`, `sum_sum_sq_maskChart_twoBlock_le` | `MaskOfAChartVectorByALinkSetAndTheTwoBlocksOfACoarseLink4D` |
+| `norm_thirdDiff_le_of_gauge`, `norm_mixedThirdDiff_le_of_gauge`, `norm_mixedThirdDiff_le_of_gauge_bounds`, `mixedThird`, `mixedThird_sum`, `mixedThird_const_mul`, `abs_mixedThird_le_of_gauge`, `third_bound_arith`, `mixedThird_maskChart`, `unitaryWordConst`, `unitaryWordConst_nonneg`, `abs_mixedThird_unitaryWord_le`, `plaqLetters_unitary`, `add_four_le_two_sqrt`, `plaqLinkSq_nonneg`, `chartWordGauge_plaqLetters_le_sqrt`, `sum_norm_sq_blockFibreEuclField`, `abs_mixedThird_plaq_le`, `length_pathLetters`, `linkActThirdConst`, `linkActThirdConst_nonneg`, `pathRadiusThirdConst`, `pathRadiusThirdConst_nonneg`, `abs_mixedThird_linkAct_le`, `abs_mixedThird_pathRadius_le`, `classicalThirdConst`, `classicalThirdConst_nonneg`, `abs_mixedThird_fullClassical_le`, `chainToFull`, `chainToFull_add`, `chainToFull_sub`, `abs_chainToFull_le`, `sum_sq_chainToFull`, `classicalChain_eq_fullClassical`, `abs_mixedThird_classicalChain_le`, `classicalChain_mixedThird_on_box` | `MixedThirdDifferenceOfTheClassicalPartOfTheChartWithAConstantFreeOfTheLattice4D` |
+| `layerCrossOn_of_dial_limit`, `layerCrossOn_sub_const`, `chainCoupling_mul`, `ClassicalChainCouplingsSharp`, `classicalChainCouplingsSharp_of_radiusLaw`, `su2_classicalChainCouplingsSharp`, `classicalChain_sub_congr_head`, `classicalChain_sub_setLayer_revLay` | `ShellCouplingsOfTheClassicalChainAndItsChangeWithTheInnermostCoarseLinks4D` |
+| `norm_firstDiff_le_of_gauge_bounds`, `abs_matrix_combination_le`, `abs_pathSum_le`, `pathPrefix`, `pathWordM`, `pathLetters_eq_pathWordM`, `length_pathPrefix`, `pathPrefix_unitary`, `chartWordVal_pathWordM`, `chartWordGauge_pathWordM`, `chartWordTrace_pathWordM_add`, `chartWordTrace_pathWordM_sub`, `norm_chartWordTrace_pathWordM_le`, `chartWordGauge_pathPrefix_le`, `pathRe`, `abs_pathRe_firstDiff_le`, `abs_pathRe_mixedSecond_le`, `linkActM`, `stapledLinkAct_eq_linkActM`, `linkActM_add`, `linkActM_sub`, `abs_linkActM_firstDiff_le`, `abs_linkActM_mixedSecond_le`, `abs_sum_linkActM_combination_le`, `classicalChain_sub_eq_linkActM`, `headPart`, `headPart_of_head`, `abs_headPart_le`, `sum_sq_headPart`, `flatHead_congr_of_layer`, `headSourceConst`, `headSourceConst_nonneg`, `classicalChain_head_source` | `HeadSourceOfTheSecondDifferenceOfTheClassicalFramesAtThreeCoarseFields4D` |
+| `ClassicalFrameSecondDifferenceSharp`, `classicalFrameSecondDifferenceSharp_of_radiusLaw`, `su2_classicalFrameSecondDifferenceSharp`, `sum_sq_le_sq_sum_of_nonneg`, `sqrt_sum_sq_le_sum_of_nonneg`, `sum_inv_pow_le`, `sqrt_sum_weighted_sources_le`, `layerSq_half_sub`, `secondDiff_closed_of_first` | `SecondDifferenceOfTheClassicalFramesOfACleanRingGroupAtThreeCoarseFields4D` |
+| `exists_composeRadius`, `norm_logVec_mul_le`, `norm_logVec_neg_mul_le`, `abs_apply_le_norm_slice`, `chartCompose_spec`, `chartCompose_neg_spec`, `movedBg_movedBg`, `movedBg_eq_of_minima`, `movedBg_chain_eq_of_growth`, `frames_of_two_coarse_fields_sharp` | `FramesOfTwoCoarseFieldsAsMovesOfOneAnotherByTheClassicalPointsOfTheirCharts4D` |
+| `one_le_sqrt_lieDim`, `headSourceConst_mono`, `frame_moves_of_three_coarse_fields_sharp`, `exists_frame_points_of_family_sharp` | `MovesBetweenTheFramesOfThreeCoarseFieldsAndTheirSecondDifference4D` |
+| `layerMask`, `flatLayerProj_layerMask`, `sum_sq_layerMask_eq`, `puncturedCoord_layerMask`, `norm_blockFibreEuclField_le_sqrt_sum`, `norm_blockFibreEuclField_chainToFull_le`, `blockFibreEuclField_chainToFull_of_not`, `norm_blockFibreEuclField_chainToFull_le_of_decay`, `plaqGauge_chainToFull_le`, `blockFibreEuclField_zero_vec`, `blockFibreEuclField_maskChart_of_not`, `linkGauge_maskChart_chainToFull_le` | `SlicesOfAPointOfTheChainAtTheLinksOfAShellAndTheGaugesOfAMoveOfTheFrame4D` |
+| `frobNorm_oneParam_curve_sub_le`, `frobNorm_oneParam_curve_second_diff_le`, `IsLinkCurve`, `exists_isLinkCurve`, `innerCoarseCrossConst_linkCurve_le`, `headSourceConst_linkCurve_le`, `linkCurve_aligned_le`, `linkCurveSecondConst`, `frames_of_linkCurve_sharp` | `FramesAndMovesOfACurveOfCoarseFieldsAtOneInnermostLink4D` |
+| `levelBlockOfPair`, `levelDiffOfPair`, `continuous_levelBlockOfPair`, `levelBlockOfPair_top`, `levelBlockOfPair_zero`, `continuous_pinnedBlock_coarsest`, `continuous_levelDiffOfPair`, `pyrMeanOfPair_of_coarsest`, `iterTowerExpect4D_cutoff_mul_exp_coarsest_le`, `shareProd_one`, `consBound`, `two_ladder_bounds_of_pinnedBlock_osc_and_level_differences` | `TwoLadderBoundsFromTheOscillationOfThePinnedBlockAndTheLevelDifferences4D` |
+| `shareProd`, `shareProd_self`, `shareProd_succ_top`, `trajCondExpect_telescope`, `abs_trajCondExpect_sub_le_of_telescope`, `iterTowerExpect4D_pyrCondExpect_eq_ymExpect4D`, `iterTowerExpect4D_cutoff_mul_exp_pyrCondExpect_le`, `ladder_bound_of_rung_identities`, `two_ladder_bounds_of_rung_identities` | `TelescopeOfThePyramidMeanDownTheLevelsAndTheTwoLadderBoundsFromRungIdentities4D` |
+| `iterTowerExpect4D_sum_range`, `iterTowerExpect4D_const_add_sum_range`, `trajCondExpect_const_add_sum_range`, `iterTowerExpect4D_weight_mul_exp_sum_le`, `pyrMeanOfPair`, `towerMeanOfPair`, `continuous_pyrMeanOfPair`, `pyrMeanOfPair_slice`, `iterTowerExpect4D_pyrMeanOfPair`, `ladder_bound_of_decomposition`, `two_ladder_bounds_of_decomposition`, `telescope_shareProd`, `levelTerm`, `top_eq_const_add_sum_levelTerm`, `continuous_levelTerm`, `two_ladder_bounds_of_level_functions` | `JensenSplitOfTheLadderMeanAlongADecompositionOfTheFinestFunction4D` |
+| `condMeanOfPair`, `continuous_condMeanOfPair`, `condMeanOfPair_congr_off`, `layerTerm`, `continuous_layerTerm`, `layerTerm_congr_off`, `sum_layerTerm`, `ladder_bound_of_layer_proxies`, `ladder_bound_of_layer_proxies_from_pyramid` | `LayersOfTheExteriorOfThePyramidAsRungTermsOfANestedChainOfLinkSets4D` |
+| `pinnedBlock_sub_le_of_rung_contractions`, `two_ladder_bounds_of_rung_contractions_and_level_differences` | `LadderBoundsFromRungContractionsOfTheLevelBlocksAndTheLevelDifferences4D` |
+| `pyrMeanOfPair_top_eq`, `towerMeanOfPair_top_eq`, `two_ladder_bounds_of_sum` | `TwoLadderBoundsOfASumOfFunctionsOfTheFinestLattice4D` |
+| `one_le_pow_mul_inv_pow`, `frameCurve_of_regionCurve` | `CurveOfExactFramesFromACurveOfCoarseFieldsThatMovesTheLinksOfARegion4D` |
+| `shellSpeed`, `shellSpeed_nonneg`, `frobNorm_le_shellSpeed`, `IsShellCurve`, `exists_isShellCurve`, `innerCoarseCrossConst_shellCurve_le`, `headSourceConst_shellCurve_le`, `shellCurve_aligned_le`, `frames_of_shellCurve_sharp` | `FramesAndMovesOfACurveOfCoarseFieldsThatMovesTheLinksOfTheInnermostShell4D` |
+| `frameCurve_of_shellCurve` | `CurveOfExactFramesFromACurveThatMovesTheLinksOfTheInnermostShell4D` |
+| `layerCoarseCrossConst`, `layerCoarseCrossConst_nonneg`, `innerCoarseCrossConst_eq_layer`, `layerCoarseCrossConst_eq_zero`, `twoShell_link_frobNorm_sub_le`, `twoShellField`, `puncturedLayerCoupling_congr_coarse_at`, `puncturedLayerCoupling_sub_eq`, `puncturedLayerCoupling_cross_coarse`, `puncturedLayerCoupling_cross_coarse_left`, `puncturedLayerCoupling_cross_coarse_right` | `CouplingsOfThePuncturedShellsAtTwoCoarseFieldsThatDifferOnAnyShell4D` |
+| `maskLayers`, `maskLayers_of`, `maskLayers_of_not`, `abs_maskLayers_le`, `sqrt_sum_sq_le_sum_nonneg`, `sum_mul_half_sum_ite`, `sum_sq_maskLayers`, `layerSq_neg_tailHalf`, `layerForceOn_sum_of_local`, `pairSource_sum_of_local`, `second_difference_of_chain_growth_points_of_sources`, `chain_displacement_of_layer_forces`, `chain_second_difference_of_sources` | `DisplacementAndSecondDifferenceOfGrowthPointsOfAChainWithForcesOnEveryLayer4D` |
+| `puncturedField_layerMask`, `LinkEndAt`, `stapledLinkAct_chainToFull_congr`, `linkActM_sub_chainToFull_congr`, `linkForceConst`, `linkForceConst_nonneg`, `shellForce`, `shellForce_nonneg`, `abs_linkActM_chainToFull_sub_le`, `layerForceOn_classicalChain_sub`, `sum_sq_maskLayers_le`, `linkSourceOne`, `linkSourceTwo`, `linkSourceOne_nonneg`, `linkSourceTwo_nonneg`, `shellSource`, `shellSource_nonneg`, `abs_linkActM_combination_chainToFull_le`, `classicalChain_pair_source`, `classicalFrames_displacement_of_shellForces`, `classicalFrames_secondDifference_of_shellSources` | `ClassicalChainOfARingGroupAtCoarseFieldsThatDifferOnEveryShellForcesAndSources4D` |
+| `shellCrossConst`, `shellCrossConst_nonneg`, `shellCrossConst_le_sum`, `sqrt_sum_weighted_shell_sources_le`, `secondDiff_closed_of_first_shells`, `stencil_point_at_exactFrame_shells`, `frames_of_two_coarse_fields_shells` | `FramesOfTwoCoarseFieldsThatDifferOnEveryShellAsMovesOfOneAnother4D` |
+| `shellSource_mono`, `frame_moves_of_three_coarse_fields_shells`, `exists_frame_points_of_family_shells` | `MovesBetweenTheFramesOfThreeCoarseFieldsThatDifferOnEveryShell4D` |
+| `IsRegionCurve`, `exists_isRegionCurve`, `regionSpeed`, `regionSpeed_nonneg`, `shellCrossConst_regionCurve_le`, `regionCurve_aligned_le`, `link_source_arith`, `sum_shellSource_regionCurve_le`, `regionCurveSecondConst`, `frames_of_regionCurve` | `FramesAndMovesOfACurveOfCoarseFieldsThatMovesEveryLinkOfARingGroup4D` |
+| `chainActDiff`, `frameClassical_movedBg_sub_coarse`, `frameClassical_envelope`, `abs_chainActDiff_sub_le`, `frameClassical_secondDiff_two_sided`, `frameCurve_of_regionCurve_points_decay`, `softenConst`, `frameCurve_of_regionCurve_two_sided` | `EnvelopeOfTheClassicalLevelsOfTwoFramesAndTheirSecondDifferenceFromBothSides4D` |
+| `frameClassical`, `frameClassical_movedBg_chain`, `frameActSecondDiff`, `frameClassical_secondDiff_coarse`, `frameClassical_secondDiff_le_linkActs`, `abs_linkActM_zero_le`, `abs_stapledLinkAct_secondDiff_le`, `kernelStiffConst`, `frameActSecondDiff_regionCurve_le`, `frameCurve_of_regionCurve_points`, `frameCurve_of_regionCurve_kernel` | `SecondDifferenceOfTheClassicalLevelsOfACurveOfFramesIsAtMostTheKernels4D` |
+| `su2ClassicalLevel_eq_frameClassical`, `su2ClassicalStiffness_eq_frameClassical`, `su2_frameCurve_of_regionCurve_kernel` | `ClassicalStiffnessOfSU2AlongACurveOfARegionIsAtMostTheStiffnessOfTheKernel4D` |
+| `integral_kerProd_mul_top`, `KernelNull`, `kernelNull_continuous_and_integral_eq_zero`, `ladder_top_mul_kernelNull_eq_zero`, `topLaw_of_kernelNull_correction`, `annulusCondCentred_mgf_and_compl_of_pyramid_kernelNullCorrection` | `KernelNullFunctionsOfTheLadderAndTheAnnulusBoundForAFieldCorrectedAtEveryStep4D` |
+| `expMoment_exteriorMean_le_ladder_pairMean`, `expMoment_abs_exteriorMean_le_ladder_pairMean`, `expMoment_abs_ballCondExpect_le_ladder_pyrMeanOfPair`, `expMoment_abs_ballCondExpect_origin_le_ladder_pyrMeanOfPair`, `annulusCondCentred_mgf_and_compl_of_pyramid_pairMean` | `AnnulusMomentBoundFromTheLadderMeansOfAFunctionOfTheTrajectory4D` |
+| `oneRung_expect_eq_wilson_kernelMean`, `continuous_topStepPairOfTower`, `ladder_topPair_eq_wilson_kernelMean`, `ladder_top_mul_topPair_eq_zero`, `towerFnOnPair`, `towerFnOnPair_apply`, `continuous_towerFnOnPair`, `topLaw_of_topPair_correction`, `annulusCondCentred_mgf_and_compl_of_pyramid_topPairCorrection` | `LadderLawOfTheTopPairAndTheAnnulusBoundForAFieldCorrectedAtTheTopStep4D` |
+| `splitValues`, `splitThrough`, `splitValues_nonempty`, `splitValues_bddBelow`, `splitThrough_le`, `le_splitThrough`, `splitThrough_nonneg`, `splitThrough_step`, `splitThrough_step_of_contraction`, `stepCompliance`, `stepCompliance_pos`, `stepCompliance_le`, `norm_le_splitThrough_add_kernel`, `midpointCoercive_of_defect_le`, `step_coercivity_of_splitThrough` | `LadderStepKeepsTheSplitFormOfTheEffectiveWeightAndAddsTheCompliances4D` |
+| `gibbs_sub_half_exp_mul_gibbsVar_le_neg_log_gibbs_exp_neg`, `gibbs_sub_var_le_neg_log_integral_sub_of_measurePreserving`, `gibbs_sub_var_le_neg_log_integral_secondDifference_of_measurePreserving`, `mean_sub_var_le_neg_log_iterTrajPartition_secondDifference`, `mean_sub_var_le_neg_log_iterStapledBoltzmann4D_secondDifference_of_ladderMove`, `neg_log_iterStapledBoltzmann4D_secondDifference_two_sided_of_ladderMove`, `mean_sub_var_le_stapled_integratedSlice_secondDifference_of_transMove` | `SecondDifferenceAlongAnyMoveFromBelowWithTheVarianceAtEveryDepthOfTheLadder4D` |
+| `step_coercivity_with_errors`, `massErrorSeq`, `massErrorSeq_nonneg`, `massErrorSeq_ge_pow`, `massErrorSeq_le_of_le_one`, `midpointCoercive_boxMarginal_of_splitThrough_step` | `LadderStepInTheSplitFormWithErrorsProportionalToTheNormsOfTheDisplacements4D` |
+| `stapledReadingField`, `transportTerm_add`, `stapledReading_add`, `stapledReadingField_add`, `cornerLift`, `stapledReadingField_siteGrad_cornerLift`, `stapledReadingField_sub_centreGradient`, `linkL2NormSq_stapledReadingField_sub_le`, `frobNormSqC_add_le`, `linkL2NormSq_nonneg`, `linkL2NormSq_add_le`, `ReachesGradients`, `reachesGradients_id`, `reachesGradients_stapledReadingField`, `stapledReadingField_contraction_modulo_gradients`, `splitThrough_step_stapledReadingField`, `stepCompliance_stapled_le` | `StapledReadingMeetsTheContractionOfTheSplitFormStepModuloGradients4D` |
+| `two_add_sq_le_exp_add_exp_neg`, `sq_add_var_le_integral_exp_mul_integral_exp_neg`, `log_one_add_var_le_log_add_log`, `log_integral_weight_mul_exp_le`, `meanActWeight`, `meanActMean`, `meanActVar`, `actHalfDiff`, `actSecondDiff`, `linkKer_midpoint_defect_ge` | `MidpointDefectOfTheLinkKernelFromTheVarianceOfTheLinkMeasureAtTheMeanAction4D` |
+| `matrixPlaq_midpoint_excess_le`, `trace_re_pathMean_midpoint_le`, `kernel_joint_arith`, `kernel_joint_link_midpoint`, `wireAgainstLin`, `wire_against_bounds` | `JointMidpointOfTheKernelTermOfACoarseLinkAtThreeFineFieldsAndThreeCoarseValues4D` |
+| `wireHalfDiff`, `wireLinkErr`, `kernel_joint_region_midpoint_wire`, `threePart_joint_region_midpoint_wire`, `RegChartJointMidpointWire`, `regChart_joint_midpoint_wire_of_peakNormaliserLaw`, `su2_regChart_joint_midpoint_wire` | `JointMidpointOfTheRegionalChartPotentialInTheFormOfTheReferenceWire4D` |
+| `kernelTerm`, `jointLinkErr`, `kernel_joint_region_midpoint`, `threePart_joint_region_midpoint` | `JointMidpointOfTheKernelTermsAndOfTheThreePartPotentialOfARegion4D` |
+| `liftField`, `liftCoarse`, `liftMatrix`, `oneParam_inv`, `treeLiftPotential_eq_kernelTerms`, `treeLiftPotential_midpoint_of_clean` | `SecondDifferenceOfThePotentialAlongTheTreeRightLiftAtACleanFineFieldFromBelow4D` |
+| `AlignedOnActive`, `regChartHalfDiff`, `RegChartJointMidpoint`, `regChart_joint_midpoint_of_peakNormaliserLaw`, `su2_regChart_joint_midpoint` | `JointMidpointOfTheRegionalChartPotentialAtThreeCoarseFieldsWithItsFormModulus4D` |
+| `integral_mul_integral_le_of_mul_le_of_range`, `neg_log_add_neg_log_ge_of_mul_le_of_range` | `ProductOfTwoMeansFromAPointwiseBoundOfTheProductAndTheRangeOfOneFactor4D` |
+| `frobNorm_unitary_mul_sub_one_le`, `frobNorm_unitary_inv_sub_one`, `frobNorm_conj_sub_le`, `frobNorm_covOrientedCurl_sub_le`, `frobNorm_covPlaqCurl_sub_linPlaqCurl_le`, `sum_plaq_four_links_eq`, `half_sum_linPlaqCurl_sq_sub_le_sum_covPlaqCurl_sq`, `frobNorm_wireAgainstLin_sub_le`, `frobNorm_coarse_sub_wire_le` | `CovariantPlaquetteCurlAndTheWireAgainstTheirLinearFormsNearTheUnit4D` |
+| `shiftSite4D_blockSite4D_false_gci`, `fineBlock4D_shiftSite4D_of_mem_treeLinkFinset`, `fineLiftGauge_apply_eq`, `InsideGauge`, `insideGauge_one`, `extendTreeOne_patchNonTree_gauge`, `integral_regFineField_gauge`, `regTreeGaugePartition_gaugeTransform4D`, `regTreeGaugeCondExpect_gaugeTransform4D`, `regFreeSecondDiff_gaugeTransform4D`, `le_regFreeSecondDiff_of_gauge_moved` | `RegionalPartitionIntegralUnchangedByAGaugeChangeOfTheCoarseFieldInside4D` |
+| `norm_sub_sq_le_two_mul`, `norm_sq_le_two_mul`, `sum_stapledAvg_sub_le_wire`, `coarse_curl_le_fine_curl_add_wire`, `fine_norm_le_curl_add_wire_add_coarse`, `wire_err_arith`, `wireLinkErr_le`, `twoCellLinkRms_sq_le`, `twoCellPlaqRms_sq_le`, `lieMat`, `frobNorm_lieMat`, `lieMat_add`, `lieMat_sub`, `lieMat_zero`, `lieMat_smul`, `lieMat_skew`, `regChartHalfDiffEucl`, `regChartHalfDiff_eq_lieMat`, `fineBlock4D_mem_collar_one_of_shift_mem`, `mem_collar_two_of_mem_collar_one`, `fineBlock4D_shift_mem_collar_two`, `regActive_fst_mem_collar_one`, `frobNorm_covOrientedCurl_sub_le_of_three`, `frobNorm_wireAgainstLin_sub_le_of_two`, `frobNorm_coarse_sub_wire_le_of_two`, `half_sum_linPlaqCurl_sq_sub_le_sum_covPlaqCurl_sq_of_region`, `regChart_three_fields_chart`, `fineBlock4D_dblSite4D`, `fineBlock4D_shiftSite4D_dblSite4D`, `sum_wire_links_le`, `fineMassErr`, `coarseMassErr`, `coarse_defect_arith`, `coarse_defect_core`, `RegChartCoarseDefect`, `regChart_coarse_defect_of_wire`, `regChart_coarse_defect_of_peakNormaliserLaw`, `su2_regChart_coarse_defect`, `neg_log_regBox_midpoint_of_pointwise` | `CoarseDefectOfTheRegionalChartPotentialFromTheFormOfTheWireNearTheUnit4D` |
+| `add_le_of_between`, `integral_mul_integral_le_of_two_ranges`, `neg_log_add_neg_log_ge_of_two_ranges` | `ProductOfTwoMeansWithARangeOnAGoodSetAndAWiderRangeOffIt4D` |
+| `weighted_sq_sub_le_sq`, `weighted_sum_linPlaqCurl_sq_sub_le_sum_covPlaqCurl_sq_of_region`, `fineMassErrW`, `coarseMassErrW`, `split_defect_arith`, `split_defect_core`, `RegChartSplitDefect`, `regChart_split_defect_of_wire`, `regChart_split_defect_of_peakNormaliserLaw`, `su2_regChart_split_defect` | `DefectOfTheRegionalChartPotentialInTheSplitFormWithTheWeightOfTheFineCurl4D` |
+| `newton_scalar`, `sum_norm_add_sq`, `sum_norm_sub_sq`, `sum_norm_add_sq_le`, `extendTreeZero_add`, `linPlaqCurl_add`, `linLongTwoStep_add`, `splitValue`, `splitGradient`, `splitValue_add`, `splitValue_ge_lift_value` | `ValueOfTheSplitFormFromBelowByTheValueAtAnyLiftLessItsGradientTerm4D` |
+| `abs_sum_stapledLinkAct_rightMove_le`, `sum_stapledLinkAct_pair_rightMove_le`, `stapledBlockKer_rightMove_bounds`, `scaled_add_le_of_between`, `regFreeSecondDiff_ge_of_box_law_of_kernel_bounds` | `SecondDifferenceOfTheRegionalFreeEnergyFromBelowByTheBoxLawAtOneExterior4D` |
+| `sum_covPlaqCurl_sq_le_two_sum_linPlaqCurl_sq_add_of_region`, `kernelMassErr`, `kernel_defect_arith`, `RegChartKernelDefect`, `regChart_kernel_defect_of_wire`, `regChart_kernel_defect_of_peakNormaliserLaw`, `su2_regChart_kernel_defect`, `two_level_arith`, `two_level_regChart_joint_midpoint` | `JointMidpointOfTheTwoLevelRegionalChartPotentialInBothCoordinates4D` |
+| `frobNorm_rep_inv_mul_sub_one_le_of_chart`, `frobNorm_rep_triple_sub_one_le_of_chart`, `kernel_sums_of_chart_triple` | `KernelSumsOfAChartTripleOfCoarseFieldsInTheNormsOfTheDisplacement4D` |
+| `exp_mul_cosh_sub_one_le`, `level_alone_arith`, `firstBlockLevel_chart_midpoint` | `MidpointConvexityOfTheChartPotentialOfTheFirstBlockLevelAloneOnARegion4D` |
+| `utriple_outer_sub_le`, `frobNorm_add_self`, `utriple_mul_outer_sub`, `frobNorm_exp_outer_sub_le`, `exp_outer_sub_le_small`, `frobNorm_exp_outer_sub_le_small`, `ULin`, `ulin_of_triple`, `ulin_const`, `ulin_mono`, `ulin_mul`, `ulin_const_mul`, `ulin_mul_const`, `ulin_conjTranspose`, `ulin_exp`, `frobNorm_lin_mul_sub_le`, `ULinS`, `ulinS_one`, `ulinS_mono`, `ulinS_sum_le`, `ulinS_mul`, `ulinS_conjTranspose`, `ulinS_exp_letter`, `ulinS_exp_letter_right`, `ULinWord`, `ulinWord_total_nonneg`, `ulinS_of_word` | `LinearPartOfTheOuterDifferenceOfAProductOfTriplesOfUnitaryMatrices4D` |
+| `stapledBlockKer_triple_bounds`, `fineMassErrW_nonneg`, `splitValue_zero_coercive`, `regFreeSecondDiff_ge_of_splitDefect_at_lift`, `regFreeSecondDiff_ge_of_coarseDefect_at_chart_triple`, `wireReading`, `fineCurlForm`, `linkNormSq`, `splitThrough_wire_sub_le`, `regFreeSecondDiff_ge_of_splitThrough_at_chart_triple` | `SecondDifferenceOfTheRegionalFreeEnergyFromBelowByTheSplitValueAtAnyLift4D` |
+| `mem_unitaryGroup_of_val_eq`, `mem_unitaryGroup_of_val_eq_right`, `ulinS_link`, `ulinS_link_inv`, `ulinS_size_nonneg`, `ulinS_congr_lin`, `ulinS_condStep`, `ulinS_condStep_inv`, `linCondStep_le`, `stepSite1`, `stepSite2`, `stepSite3`, `fineBlock4D_stepSites`, `linStapledPath_eq_steps`, `inv_staple_mul_eq`, `path_matrix_eq`, `ulinS_of_word_small`, `ulinS_path`, `frobNorm_le_twoCellLinkRms`, `twoCellLinkRms_nonneg`, `frobNorm_half_pathMean_sub_le`, `frobNorm_path_sub_one_le`, `four_sq_sub_le_sq_of_half_sub_le`, `four_sq_linStapledAvg_sub_le_sq_pathMean_sub` | `HalfDifferenceOfTheMeansOfThePathsOfACoarseLinkAgainstItsLinearForm4D` |
+| `flatLayeredDensity_congr_couplings`, `puncturedChart_minimiser_displacement` | `PointOfMinimumOfTheChartOfACleanRingGroupMovesLittleFarFromItsInnermostShell4D` |
+| `revLay`, `setLayer_revLay`, `setLayer_revLay_of_lt`, `layerDist_revLay`, `layerCrossOn_revLay`, `layerForceOn_revLay`, `sum_ite_eq_le`, `flatHead_mem`, `layerForceOn_comp_flatHead`, `chain_rows_le`, `flatChain_minimiser_displacement` | `PointOfMinimumOfAFlatChainMovesLittleFarFromAChangeOfItsHeadPotential4D` |
+| `midConvexOn_sub_const`, `puncturedChart_classical_minimiser_displacement_of_centred` | `ClassicalPointsOfMinimumOfTheChartOfACleanRingGroupFromTheCentredPotentials4D` |
+| `exists_second_difference_bound_of_contDiffOn`, `isQuadForm_const_mul_norm_sq`, `contDiff_adIntegral_left`, `contDiff_linComb`, `contDiff_det_jacMat`, `contDiff_jacEucl`, `negLogJac`, `negLogJac_neg`, `negLogJac_eq_chartTerm`, `exists_negLogJac_second_difference_bound`, `jacFormConst`, `jacFormConst_nonneg`, `abs_negLogJac_second_difference_le`, `secondDiffLe_negLogJac`, `abs_mixedDiff_negLogJac_le`, `abs_negLogJac_sub_le`, `jacDefect`, `abs_jacDefect_le`, `abs_jacDefect_sub_le` | `SecondDifferencesOfTheJacobianTermOfTheExponentialChartAndItsDilationDefect4D` |
+| `gauge_zero`, `gauge_line_le`, `differentiableOn_ray_of_gauge`, `deriv_ray_zero_of_differentiableAt`, `norm_chartDefect_le_of_gauge`, `differentiableOn_chartDefect_line_of_gauge`, `norm_chartDefect_sub_le_of_gauge`, `rayDefect`, `norm_rayDefect_le_of_gauge`, `differentiableOn_rayDefect_line_of_gauge`, `norm_rayDefect_sub_le_of_gauge` | `DilationDefectOnAGaugeBallOfAComplexChartOfATermWithADialAndOfATermWithNone4D` |
+| `sqrt_sum_sq_add_le_of_finset`, `layerSq_eq_sum_sq`, `layerDist_triangle`, `layerDist_le_sqrt_sum`, `midConvexOn_of_dial_limit`, `sum_sq_sub_le_of_dial_approx`, `exists_classical_min_with_growth`, `layerDist_le_of_dial_approx` | `ClassicalFrameOfAFamilyOfPotentialsInADialAsTheLimitOfItsPointsOfMinimum4D` |
+| `kappaStapledChart_eq_linear`, `annulusCleanCrossConst_mul`, `innerCoarseCrossConst_mul`, `puncturedChart_classical_minimiser_displacement` | `ClassicalPointsOfMinimumOfTheChartOfACleanRingGroupAtTwoCoarseFields4D` |
+| `sum_four_split`, `wordsChart`, `classicalChart_eq_wordsChart_add`, `regPotentialFam`, `famDefect_regPotentialFam`, `haarJacobianChartSum_smul_sub` | `DilationDefectOfTheRegionalChartPotentialAsWordsNormalisersAndJacobians4D` |
+| `star_path_mul`, `star_four_mul`, `dsum_comb`, `chartWordVal_append`, `chartWordGauge_append`, `oneLetter`, `constLetter`, `chartLetterVal_oneLetter`, `chartLetterVal_constLetter`, `norm_X_oneLetter`, `norm_X_constLetter`, `matrix_condStepHol`, `matrix_fwdTransPath`, `matrix_stapledPathHolonomy`, `matrix_stapledPath_inv_mul`, `fwdLetter`, `adjLetter`, `condFwdLetter`, `condAdjLetter`, `chartLetterVal_fwdLetter`, `chartLetterVal_adjLetter`, `chartLetterVal_condFwdLetter`, `chartLetterVal_condAdjLetter`, `fwdTransLetters`, `adjTransLetters`, `pathLetters`, `chartWordVal_fwdTransLetters`, `chartWordVal_adjTransLetters`, `chartWordVal_pathLetters`, `matrixPlaq_path_eq_re_chartWordTrace`, `stapledLinkAct_chartField_eq`, `norm_X_fwdLetter_le`, `norm_X_adjLetter_le`, `norm_X_condFwdLetter_le`, `norm_X_condAdjLetter_le`, `chartWordGauge_fwdTransLetters_le`, `chartWordGauge_adjTransLetters_le`, `chartWordGauge_pathLetters_le`, `pathLinear`, `pathDefect`, `pathDefect_eq_re_chartDefect`, `abs_path_dilationDefect_le`, `ofReal_add_chart`, `abs_pathDefect_sub_le`, `linkActLinear`, `linkActDefect`, `linkActDefect_eq_sum`, `abs_stapledLinkAct_dilationDefect_le`, `abs_linkActDefect_sub_le` | `LinkActionOfTheKernelOnTheChartFieldAsTracesOfWordsOnTheComplexifiedChart4D` |
+| `norm_sub_le_of_gauge`, `norm_secondDiff_le_of_gauge`, `UnitaryLetter`, `norm_chartLetterVal_mul_le`, `norm_chartWordVal_mul_le`, `norm_chartWordTrace_le_of_unitary`, `pathPairMean`, `pathPairMean_eq_mean_linkAct`, `im_sum_trace_star_mul`, `norm_pairAverage_le`, `su2_pathRadius_sq`, `su2_log_stapledLinkNorm`, `stapledLinkAct_carrierOnto`, `stapledLinkNorm_carrierOnto`, `pathPairMean_carrierOnto`, `rangePathRadius`, `rangePathRadius_nonneg`, `rangePathRadius_ge_half`, `su2_rangePathRadius_carrierOnto`, `su2_log_stapledLinkNorm_carrierOnto`, `su2_log_stapledLinkNorm_carrierOnto_range`, `su2_log_stapledLinkNorm_range`, `fwdPathLetters`, `chartWordVal_fwdPathLetters`, `pairLetters`, `length_pairLetters`, `chartWordVal_pairLetters`, `matrixPlaq_pair_eq_re_chartWordTrace`, `pairMeanHol`, `pathPairMean_chartField_eq_re`, `pairMeanHol_ofReal_im`, `pairMeanHol_ofReal`, `linkGauge`, `linkGauge_nonneg`, `linkGauge_smul`, `linkGauge_add_le`, `linkGauge_ofReal_le`, `LinkLetter`, `linkLetter_oneLetter`, `linkLetter_constLetter`, `linkLetter_fwdLetter`, `linkLetter_adjLetter`, `linkLetter_condFwdLetter`, `linkLetter_condAdjLetter`, `linkLetter_fwdTransLetters`, `linkLetter_adjTransLetters`, `linkLetter_pathLetters`, `linkLetter_fwdPathLetters`, `linkLetter_pairLetters`, `pairBound`, `pairBound_eq`, `norm_pairWordTrace_le`, `norm_pairMeanHol_le`, `differentiable_pairMeanHol`, `ofReal_zero_chart`, `abs_pathPairMean_chartField_sub_le`, `su2_log_stapledLinkNorm_chartField` | `NormaliserOfSU2AtTheChartFieldInClosedFormAndThePairsOfThePathsAsTracesOfWords4D` |
+| `exp_half_log`, `abs_log_le_add_inv`, `abs_peak_le`, `abs_peak_sub_le`, `abs_closedForm_centred_le`, `abs_real_sub_le_of_gauge`, `abs_real_secondDiff_le_of_gauge`, `realDefect`, `realDefect_eq_re_chartDefect`, `abs_realDefect_le_of_gauge`, `abs_realDefect_sub_le_of_gauge`, `abs_real_ray_le_of_gauge`, `abs_real_ray_sub_le_of_gauge`, `radBall`, `radBall_pos`, `radBall_le`, `pairMeanHol_zero`, `norm_pairMeanHol_sub_centre_le`, `radSqHol`, `radSqHol_ofReal`, `radSqHol_bounds`, `logRadHol`, `radHol`, `differentiableAt_logRadHol`, `differentiableAt_radHol`, `norm_radHol_le`, `norm_logRadHol_le`, `chartPathRadius`, `pathPairMean_chartField_ge`, `logRadHol_real`, `radHol_real`, `abs_chartPathRadius_sub_le`, `abs_chartPathRadius_secondDiff_le`, `abs_logChartPathRadius_sub_le`, `abs_logChartPathRadius_secondDiff_le`, `abs_chartPathRadius_dilationDefect_le`, `abs_chartPathRadius_dilationDefect_sub_le`, `abs_logChartPathRadius_ray_le`, `abs_logChartPathRadius_ray_sub_le`, `su2_centred_log_stapledLinkNorm_chartField` | `RadiusOfThePathsOfACoarseLinkAsATermOnAGaugeBallOfTheComplexifiedChart4D` |
+| `sum_centred_split`, `le_pathPairMean`, `frobNorm_mul_inv_sub_one_le`, `pathPairMean_ge_of_aligned`, `embedRegChartVec_zero`, `blockFibreGroupField_zero`, `continuous_blockFibreGroupField_chart`, `regChartField`, `continuous_regChartField`, `regChartField_zero`, `classicalChart`, `continuous_classicalChart`, `regStapledChartNegLogDensity_eq_dial`, `abs_regStapledChartNegLogDensity_centred_sub_le` | `RegionalChartPotentialInTheDialFromALawOfTheNormalisersOfItsCoarseLinks4D` |
+| `continuous_pathPairMean`, `RadiusNormaliserLaw`, `radiusTerm`, `continuous_radiusTerm`, `regional_normaliser_law`, `classicalChain`, `continuous_classicalChain`, `puncturedChart_centred_chains_approx`, `ClassicalMinimiserDisplacement`, `classicalMinimiserDisplacement_of_radiusLaw`, `su2_radiusNormaliserLaw`, `su2_classicalMinimiserDisplacement` | `ChartPotentialOfSU2InTheDialAndItsClassicalPointsOfMinimumAtTwoCoarseFields4D` |
+| `joinSlices`, `coordBlockSlice_joinSlices`, `apply_eq_coordBlockSlice`, `norm_toLp_slice_le`, `eventually_exp_mul_exp`, `chartCompose`, `toLp_coordBlockSlice_chartCompose`, `eventually_chartCompose`, `patchNonTree_of_mem`, `patchNonTree_of_not_mem`, `nonTreeBgToGroupField_of_nonTree`, `nonTreeBgToGroupField_of_tree`, `regEuclField_of_mem`, `regEuclField_of_not`, `movedBg`, `nonTreeBgToGroupField_movedBg`, `regChartField_movedBg`, `isLocalMin_movedChart` | `MovedBackgroundOfARegionalChartAndAPointOfMinimumAsTheZeroOfItsOwnChart4D` |
+| `iterDiff`, `iterDiff_nil`, `iterDiff_cons`, `norm_iterDiff_le_of_gauge`, `polyGauge`, `polyGauge_nonneg`, `polyGauge_smul`, `polyGauge_add_le`, `norm_le_of_polyGauge_le_one`, `polyGauge_mk`, `discGauge`, `discGauge_nonneg`, `discGauge_smul`, `discGauge_add_le`, `norm_quad_le`, `interp3`, `interp3_neg_one`, `interp3_zero`, `interp3_one`, `differentiable_interp3`, `norm_interp3_sub_le`, `interp33`, `interp33_neg_one`, `interp33_zero`, `interp33_one`, `differentiable_interp33`, `norm_interp33_sub_le`, `interp23`, `interp23_zero`, `interp23_one`, `differentiable_interp23`, `norm_interp23_sub_le`, `iterDiff_two_two`, `iterDiff_one_two`, `iterDiff_two`, `norm_mixed22_comp_le`, `norm_mixed12_comp_le`, `norm_secondDiff3_comp_le`, `norm_interp33_ofReal_sub_le`, `norm_interp23_ofReal_sub_le`, `norm_interp3_ofReal_sub_le`, `abs_mixed22_comp_le`, `abs_mixed12_comp_le`, `abs_secondDiff3_comp_le` | `DifferencesOfAHolomorphicFunctionOfAFamilyOnNodesByItsInterpolatingPolynomial4D` |
+| `boxLogMoment`, `boxExcessVar`, `boxLogMoment_eq_cgf`, `ymExpect4D_exp_condLogMoment_sub_boxLogMoment`, `mul_condMean_sub_mean_le`, `exists_continuous_majorant_box`, `ymExpect4D_indicator_exp_abs_condMean_sub_mean_le`, `regionCondExpect_sum`, `coreSum`, `coreOsc`, `continuous_coreOsc_exp`, `card_mul_annulusCondCentred`, `ymExpect4D_indicator_exp_annulusCondCentred_le`, `coreBox`, `card_coreBox`, `pow_four_le_card_coreBox`, `eventually_window_lt_side`, `momentClause_of_boxExcessVar`, `CoverExcessVarianceLayer2AHyp`, `coverSpanningCutSetLayer2AHyp_of_excessVariance` | `MomentClauseOfTheAnnulusMeanFromTheExcessConditionalVarianceOfOneBox4D` |
+| `mirrorTile`, `mirrorTile_same`, `mirrorTile_of_ne`, `mirrorTile_involutive`, `mirrorTile_half`, `keepTile`, `otherTile`, `keepTile_axis`, `otherTile_axis`, `tile_arrangement_le_one`, `tile_arrangement_le_prod`, `prod_mirror_split`, `mirror_inequality`, `axisSite`, `update_sub_axisSite`, `sub_axisSite_apply`, `isNegHalfLinkAt`, `shiftConfig_eq_sub`, `continuous_shiftConfig_sub`, `reflAtConf`, `reflAtConf_same`, `reflAtConf_of_ne`, `reflAtConf_shiftConfig`, `ymExpect4D_axis_refl_schwarz`, `ymExpect4D_cut_schwarz`, `tileOff`, `val_mirror_modEq`, `tileOff_mirror`, `tileOff_sub`, `val_mirror_odd`, `tileOff_add_val`, `tileSite`, `tileSite_odd`, `tileSite_even`, `tileSite_mirrorTile`, `closedTileLink`, `tileSite_eq_off_add`, `tilePull`, `tilePull_odd`, `tilePull_even`, `tilePull_reflAtConf`, `tilePull_agree`, `continuous_tilePull`, `tilePull_zero`, `ymExpect4D_tile_arrangement_le_prod`, `ymExpect4D_closed_tile_chessboard`, `ymExpect4D_closed_tile_chessboard_finset`, `ymExpect4D_closed_tile_le_rpow` | `ChessboardOfClosedTilesForSeveralFunctionsOnTheFourTorusAtEveryCoupling4D` |
+| `regionCondExpect_pos`, `ymExpect4D_mul_prod_regionCondExpect_eq`, `ymExpect4D_reflAtConf`, `exists_mirror_to_zero`, `ymExpect4D_tilePull`, `condLogMoment`, `tileSum`, `tileLogMoment`, `continuous_exp_mul`, `continuous_tileSum`, `exp_tileLogMoment`, `exp_condLogMoment`, `ymExpect4D_exp_le_exp_tileLogMoment`, `self_calibrating_tile`, `self_calibrating_tiles`, `one_le_ymExpect4D_exp_sub`, `mul_ymExpect4D_le_tileLogMoment`, `one_le_linear_counterterm` | `SelfCalibratingTiltedBoxChessboardForConditionalExponentialMoments4D` |
+| `mem_interior_integrableExpSet`, `hasDerivAt_cgf`, `hasDerivAt_deriv_cgf`, `continuous_iteratedDeriv_two_cgf`, `eq_add_integral_second`, `condTiltMean`, `condTiltVar`, `torusTiltMean`, `torusTiltVar`, `excessCondVar`, `centredCondMean`, `calibratedLogMoment`, `condLaw`, `wilsonLaw`, `integral_condLaw`, `integral_wilsonLaw`, `isProbabilityMeasure_condLaw`, `isProbabilityMeasure_wilsonLaw`, `condLogMoment_eq_cgf`, `tileLogMoment_eq_cgf`, `condTiltVar_eq_iteratedDeriv`, `torusTiltVar_eq_iteratedDeriv`, `condTiltVar_nonneg`, `ymExpect4D_tileSum`, `calibratedLogMoment_derivatives`, `calibratedLogMoment_eq`, `mul_centredCondMean_le`, `ymExpect4D_le_of_le_continuous`, `continuous_exp_calibratedLogMoment`, `exp_mul_abs_centredCondMean_le`, `ymExpect4D_indicator_exp_abs_centredCondMean_le`, `exists_continuous_majorant`, `ymExpect4D_indicator_exp_sum_abs_centredCondMean_le`, `pow_le_div_exp_pow_mul_exp`, `ymExpect4D_indicator_prod_abs_channel_le`, `ymExpect4D_indicator_prod_abs_centredCondMean_le`, `ymExpect4D_indicator_prod_abs_centredCondMean_le_sqrt`, `neg_torusTiltVar_le_excessCondVar` | `ExcessConditionalVarianceBoundsTheCentredConditionalMeanOfABox4D` |
+| `couplingAction`, `couplingAction_const`, `couplingAction_add_mul`, `faceBase`, `faceBase_cubeShiftSite`, `cubeShiftSite_faceBase`, `faceEquiv`, `cellCoupling`, `abs_cellCoupling_le`, `cellCoupling_one`, `cellSum`, `cellSum_eq_couplingAction`, `tiltedCoupling`, `wilsonAction4D_add_mul_cellSum`, `abs_tiltedCoupling_sub_le`, `couplingCondExpect`, `couplingCondExpect_const`, `couplingCondVar`, `couplingVar`, `condTiltMean_eq_couplingCondExpect`, `torusTiltMean_eq_expMean`, `boxExcessVar_cellSum`, `coreSum_eq_cellSum`, `neg_le_boxExcessVar_of_couplings` | `TiltOfWilsonsLawByTheCellFieldIsAWilsonLawWithACouplingOnEveryPlaquette4D` |
+| `val_add_one_cases`, `side_lt`, `val_sub_tileOff_mod`, `eq_of_sub_tileOff_eq`, `val_add_one_odd`, `tileOff_add_one`, `tileCoord`, `tileCoord_shift_of_ne`, `tileCoord_shift_same`, `closedTileLinkAt`, `innerTileLinkAt`, `plaqReads_mono`, `plaqInside_closed_of_reads_inner`, `not_inner_of_closed`, `tilePull_congr_closed`, `flipSite`, `flipSite_odd`, `flipSite_even`, `oddPart`, `oddSite`, `tileSite_oddPart`, `parityFlip`, `parityFlip_odd`, `parityFlip_even`, `tileShift`, `parityFlip_tilePull_self`, `parityFlip_tilePull`, `parityFlip_congr_closed`, `continuous_parityFlip`, `tileSum_comp_parityFlip`, `tileShift_eq_shiftConfig`, `self_calibrating_tile_interiors`, `tileLogMoment_comp_parityFlip`, `self_calibrating_translates`, `centredTranslateMean`, `excessTranslateVar`, `torusTiltVar_comp_parityFlip`, `centredCondMean_parityFlip`, `excessCondVar_parityFlip`, `ymExpect4D_indicator_exp_sum_abs_translate_le`, `ymExpect4D_indicator_prod_abs_translate_channel_le`, `tile_induction`, `tileSum_tilePull`, `torusTiltMean_tilePull`, `torusTiltMean_sum`, `torusTiltCov`, `torusTiltVar_tileSum_eq_sum_cov`, `excessCondVar_eq_sub_sum_cov` | `TileInteriorsTranslatesAndTheSusceptibilityFormOfTheCalibratedChessboard4D` |
+| `IsCellChannel`, `IsCellChannel.reflAt`, `tileCell`, `tileCell_odd`, `tileCell_even`, `tileCell_mirrorTile`, `tileCell_zero`, `tileSign`, `tileSign_zero`, `tileSign_one`, `tileSign_mirrorTile`, `abs_tileSign`, `IsCellChannel.tilePull_eq`, `isCellChannel_plaqCubeCellField`, `isCellChannel_plaqDualPseudoscalarField`, `isCellChannel_plaqStressTensorField`, `cellFieldSum`, `copyCoeff`, `allTileCoeff`, `cellFieldSum_tilePull`, `tileSum_cellFieldSum`, `tileCell_injective`, `tile_eq_of_tileCell_eq`, `abs_copyCoeff_le`, `abs_allTileCoeff_le`, `excessCondVar_cellSum`, `abs_tiltedCoupling_copies_sub_le` | `ThreeChannelsReadFromTheTilesAndTheCouplingsOfTheAllTileTilt4D` |
+| `sourceSum`, `jointExcessVar`, `continuous_sourceSum`, `ymExpect4D_sourceSum`, `continuous_condLogMoment`, `ymExpect4D_exp_sum_condLogMoment_sub`, `sum_mul_condMean_sub_mean_le`, `exists_continuous_majorant_joint`, `ymExpect4D_indicator_exp_sum_abs_condMean_le`, `torusTiltMean_const_mul`, `torusTiltCov_sourceSum`, `torusTiltVar_sourceSum`, `jointExcessVar_eq_sum_sub_cov`, `neg_sum_le_jointExcessVar`, `plaqInside_ball_of_reads`, `coreBoxAt`, `torusInfDist_le_of_mem_coreBoxAt`, `coreSum_coreBoxAt_congr`, `continuous_coreOsc`, `mul_abs_annulusCondCentred_le`, `ymExpect4D_indicator_exp_sum_annulusCondCentred_le`, `boxTilt`, `boxTilt_nonneg`, `two_mul_le_boxTilt_mul_card`, `eventually_uvAnnulusRadius`, `JointExcessVarianceHyp`, `one_le_jointConstant`, `jointMomentClause_of_jointExcessVariance`, `idc_jointMomentClause_of_jointExcessVariance` | `SeveralAnnulusMeansFromTheJointExcessVarianceOfTheirBoxes4D` |
+| `condTiltMean_congr_exterior`, `condTiltMean_congr_closure`, `continuous_condTiltMean`, `continuous_condTiltVar`, `torusTiltMean_mul_condTiltMean`, `torusTiltMean_const`, `torusTiltMean_sub`, `torusTiltMean_mono`, `torusTiltMean_boxExcessVar`, `variance_condTiltMean_le`, `torusTiltMean_zero`, `condTiltMean_zero`, `ymExpect4D_sq_condMean_sub_mean`, `torusTiltMean_jointExcessVar`, `torusTiltVar_nonneg`, `ymExpect4D_sq_condMean_sub_mean_le`, `mul_mul_add_sq_le`, `mul_sq_le_mul_sq_condMean_sub_mean`, `mul_sq_le_of_neg_le_boxExcessVar` | `MeanOfTheExcessVarianceIsMinusTheVarianceOfTheConditionalMeans4D` |
+| `regionCondExpect_sub_const`, `ymExpect4D_prod_sub_const_eq`, `abs_ymExpect4D_le_indicator_add`, `abs_ymExpect4D_le_of_abs_le`, `continuous_tileShift`, `abs_ymExpect4D_prod_translate_sub_mean_le`, `abs_ymExpect4D_prod_family_sub_mean_le`, `val_lt_of_near`, `cellFieldSum_local`, `cellFieldSum_tileShift`, `continuous_cellFieldSum`, `abs_cellFieldSum_le`, `cornerDiff`, `sum_shift_corner`, `sum_cornerDiff_mul_prod`, `boxTest`, `boxTest_ne_zero`, `coordFn`, `mixedVariation`, `eq_sum_cornerDiff_mul_boxTest`, `ymExpect4D_sum_mul`, `prod_cellFieldSum_sub`, `abs_sum_mul_ymExpect4D_prod_le`, `sum_abs_boxTest_le`, `threeChannels` | `SeparatedProductsOfSmearedFieldsFromTheExcessVarianceOfTheirTiles4D` |
+| `ymExpect4D_cut_nonneg`, `ReadsHalfFrom`, `halfWeight`, `continuous_halfWeight`, `halfWeight_reads`, `exp_tileSum_eq`, `tileSum_reflAtConf`, `torusTiltMean_reflAtConf`, `torusTiltMean_cut_nonneg`, `torusTiltMean_add`, `torusTiltMean_sq_add`, `two_mul_torusTiltCov_mirror_le`, `torusTiltCov_arrangement_le`, `torusTiltCov_combination_le`, `torusTiltCov_self_le`, `excessCondVar_le`, `torusTiltMean_closed_tile_chessboard` | `ReflectionPositivityOfTheTiltedLawAtTileFacesAndTheLargestVarianceOfItsCopies4D` |
+| `projMat`, `projMat_isStarProjection`, `projMat_mul_of_le`, `projMat_mulVec`, `projMat_apply`, `permMatrix_mul_projMat`, `setProj`, `setProj_isStarProjection`, `setProj_mul_eq_zero`, `trace_setProj_mul`, `projMat_mul_setProj`, `permMatrix_conj_setProj`, `TSite`, `TFace`, `red`, `red_add`, `red_shift`, `red_unshift`, `red_inj`, `curlLin`, `curlLin_apply`, `skewComp`, `skewComp_plane`, `skewComp_skew`, `skewComp_curlLin`, `sum_plane_skew`, `inner_curlLin`, `innerPot`, `allCurls`, `innerCurls`, `innerCurls_le`, `coDeriv_eq_zero`, `lap_eq_zero`, `value_le`, `harmonicPart_diag_le`, `coreAt`, `centre`, `translate`, `centre_add`, `centre_zero`, `centre_eq_zero_of_near`, `coreAt_centre_add`, `sum_coreAt_le`, `translate_curl`, `translate_symm`, `coreForm`, `trace_core_le`, `excessVariance_free_ge`, `excessVariance_free_ge_uniform` | `ExcessVarianceOfTheFreeLatticeFieldIsBoundedBelowAtEverySideOfTheBox4D` |
+| `hasDerivAt_mul_exp_sq_half`, `zero_mem_interior_integrableExpSet_gaussianReal`, `gaussianReal_moments`, `integrable_pow_gaussianReal`, `memLp_quadratic_gaussianReal`, `quadratic_gaussianReal`, `quadPoly`, `continuous_quadPoly`, `eigenvectorBasis_dotProduct`, `quadPoly_sum_eigenvectorBasis`, `sum_sq_dotProduct_eigenvectorBasis`, `quadPoly_stdGaussian`, `quadObs`, `dotProduct_mulVec_symm`, `quadObs_multivariateGaussian`, `covariance_quadObs_multivariateGaussian`, `conv_multivariateGaussian`, `multivariateGaussian_eq_map_add`, `integral_free_eq_integral_pinned`, `trace_mul_mul_le`, `trace_mul_sq_le`, `casimirShift`, `casimirShift_eq`, `casimirShift_nonneg`, `variance_pinned_zero_le`, `variance_free_sub_variance_pinned_le` | `ExcessVarianceOfAQuadraticObservableOfAGaussianVectorIsBoundedByTheCasimirShift` |
+| `proj_isHermitian`, `proj_mul_self`, `proj_posSemidef`, `proj_mul_of_mul`, `cutAction`, `pinnedCov`, `harmonicExt`, `pinnedCov_one`, `cutAction_posDef`, `isUnit_det_of_posDef`, `proj_mul_cutAction`, `cutAction_mul_proj`, `inv_cutAction_mul_proj`, `pinnedCov_mul_mul_proj`, `proj_mul_pinnedCov`, `pinnedCov_mul_proj`, `pinnedCov_isHermitian`, `proj_mul_mul_pinnedCov`, `pinnedCov_mul_mul_pinnedCov`, `pinnedCov_mul_mul_pinnedCov'`, `pinnedCov_mul_mul_self`, `pinnedCov_posSemidef`, `sub_mul_mul_sub`, `pinnedCov_sub_posSemidef`, `mul_mul_transpose_eq_pinnedCov`, `inv_smul_sub_mul_mul_posSemidef`, `harmonicExt_mul_proj`, `one_sub_proj_mul_pinnedCov`, `one_sub_proj_mul_harmonicExt`, `proj_mul_action_mul_harmonicExt`, `harmonicExt_mul_pinnedCov`, `harmonicExt_mul_sub`, `ae_mulVec_eq`, `integral_mul_eq_integral_pinned`, `covariance_quadObs_sum`, `inv_card_mul_variance_sum_eq`, `neg_le_variance_pinned_sub_variance_tile`, `sum_covariance_le_casimirShift`, `tiltedAction_posDef`, `pinnedCov_symmetry`, `neg_le_excessVariance_tilted`, `neg_casimirShift_le_excessVariance_tilted` | `GaussianFieldFromItsActionPinnedAtABoundaryAndTheCopiesOfAnObservable` |
+| `tilt_sub_posSemidef`, `tilt_posDef`, `proj_mul_mul_isStarProjection_le`, `tilt_mul_mul_sub_posSemidef`, `trace_mul_sub_le`, `isStarProjection_sum`, `neg_trace_le_excessVariance` | `CasimirShiftOfATiltedFieldFromTheTraceOfTheHarmonicPartOnTheCore` |
+| `shift_apply`, `shift_same`, `shift_ne`, `update_shift_same`, `update_shift_ne`, `shift_update`, `fwdDiff_add`, `fwdDiff_zero`, `lineSum`, `lineAvg`, `prim`, `spanLength_pos`, `card_interval`, `fwdDiff_lineSum_same`, `fwdDiff_lineSum_ne`, `throughLine_shift_same`, `fwdDiff_lineAvg_same`, `fwdDiff_lineAvg_ne`, `fwdDiff_prim_same`, `fwdDiff_prim_ne`, `sum_Ico_fwd_nat`, `sum_Ico_fwd`, `lineSum_fwdDiff`, `prim_fwdDiff`, `lineSum_congr`, `lineAvg_congr`, `prim_congr`, `lineSum_sub`, `lineAvg_sub`, `prim_sub`, `sq_lineSum_le`, `sum_sq_lineSum_le`, `sq_lineAvg_le`, `sum_sq_lineAvg_le`, `sum_sq_prim_le`, `pot1`, `pot2`, `pot3`, `pot`, `curl01`, `curl02`, `curl03`, `fwdDiff_skew`, `closed_eq`, `prim_closed`, `lineAvg_zero`, `curl12`, `curl13`, `curl23`, `fieldStrength_pot`, `sum_plane`, `sum_sq_pot_le` | `PotentialOfAClosedLatticeTwoFormOnACubeWithNormOfTheOrderOfTheSide4D` |
+| `cut`, `cut_nonneg`, `cut_le_one`, `cut_eq_one`, `cut_eq_zero`, `abs_cut_shift_sub_le`, `cutPot`, `cutPot_eq`, `cutPot_eq_zero`, `fieldStrength_cutPot`, `fieldStrength_cutPot_eq`, `fieldStrength_cutPot_eq_zero`, `sq_fieldStrength_cutPot_le`, `shift_mem_box`, `le_infNorm_of_coord`, `sum_shift_le`, `sum_sq_curl_cutPot_plane_le`, `sum_sq_curl_cutPot_le` | `CutoffOfALatticePotentialAndTheSumOfTheSquaresOfItsCurl4D` |
+| `foldZ`, `lowZ`, `sgnZ`, `labZ`, `sgnZ_pos`, `sgnZ_neg`, `sgnZ_sq`, `foldZ_lowZ_pos`, `foldZ_lowZ_neg`, `foldZ_mem`, `lowZ_mem`, `foldZ_eq`, `lowZ_eq`, `foldZ_inj`, `lowZ_inj`, `card_labels`, `linkBase`, `faceBase`, `reflPot`, `linkBase_apply`, `faceBase_apply`, `faceBase_comm`, `linkBase_shift_pos`, `linkBase_shift_neg`, `fwdDiff_reflPot`, `fieldStrength_reflPot`, `linkBase_eq`, `faceBase_eq`, `reflPot_eq`, `fieldStrength_reflPot_eq`, `sum_comp_le_card_mul`, `linkBase_mem`, `faceBase_mem`, `linkBase_inj`, `faceBase_inj`, `sum_sq_reflPot_le`, `sum_sq_curl_reflPot_le`, `inBox`, `inBox_eq`, `inBox_skew`, `bianchi_of_skew_of_eq`, `inBox_closed`, `exists_extension` | `ExtensionOfAClosedLatticeTwoFormFromACubeToACurlInTheDoubleCube4D` |
+| `norm_sq_le_mul_norm_sq_starProjection`, `smul_pinnedCov_sub_proj_posSemidef`, `inv_mul_dotProduct_proj_le`, `tilt_le`, `coreProj`, `coreProj_isStarProjection`, `coreProj_mulVec`, `floor_core`, `variance_pinned_ge_floor`, `coreForm_zero`, `sum_coreForm_isStarProjection`, `excessVariance_free_ge_floor` | `VarianceOfTheCoreOfTheFreeLatticeFieldRisesWithTheBoundaryFieldOnTheCore4D` |
 | `CoverAnnulusOrdersLawAndCarryLayer2AHyp`, `coverAnnulusOrdersLayer2AHyp_of_law_and_carry`, `coverAnnulusOrdersLayer2AHyp_of_law_and_carry_twoLoop`, `complete_of_cold_schedule_law_and_carry`, `complete_of_cold_schedule_annulus_orders_law_and_carry` | `EndTheoremsOfEveryGroupWithTheLawOfThePairAndTheCarryForTheTwoPointClause4D` |
 | `simpleLieDim_su2`, `su2_carrier_wilsonPlaq`, `su2_carrier_cR`, `su2_h2A_of_two_carries`, `su2_complete_of_cold_schedule_and_two_carries`, `su2_least_positive_energy_is_the_greatest_gap_of_two_carries` | `EndTheoremOfSU2WithTheCarriesOfItsTwoPointAndFourPointFunctions4D` |
 | `gronwall_steps`, `carry_of_steps`, `tendsto_exp_sub_one`, `TwoPointRungSteps`, `twoPointCarry_of_rungSteps`, `sum_half_pow_Ico_le`, `sum_inv_three_halves_Ico_le`, `tendsto_violation_bound`, `twoPointRungSteps_of_scaling_violation`, `twoPointCarry_of_scaling_violation_steps_twoLoop`, `axisVec`, `infNormZ4_axisVec`, `normSq_axisVec`, `axisPair`, `cellGap_axisPair`, `no_carry_of_law_at_every_distance` | `CarryOfTheTwoPointFunctionFromOneRungStepsWithViolationsOfScaling4D` |
@@ -19709,6 +25443,29 @@ consistency (7.5).
 | `twoPointStepsBeyondReach_of_scaling_violation`, `su2_twoPointCarry_of_scaling_violation_steps_beyond_reach_twoLoop` | `StepsOfTheTwoPointFunctionBeyondTheReachOfItsLawFromViolationsOfScaling4D` |
 | `tendsto_integral_mul_of_bounded_on_support`, `reflPairFam`, `reflPairFam_zero`, `reflPairFam_one`, `reflPairFam_bdd`, `reflPairFam_real`, `reflPairTest`, `reflPairTest_apply`, `reflPairTest_ne_zero`, `rungSmeared_refl`, `rungPairing_eq_integral`, `window_of_reflected_pair`, `abs_torusPair_le`, `measurable_torusPair`, `su2_rungPairing_tendsto_of_steps_beyond_reach`, `su2_stressThreePointLimits_of_steps_beyond_reach`, `StressTwoLimitsAtSmallSupports`, `su2_stressThreePointLimits_of_steps_and_small_supports`, `su2_stressThreePointLimits_of_steps_and_small_supports_twoLoop` | `LimitsOfTheReflectedPairingsOfTheSmearedCubeFieldsOfSU2FromItsTwoPointSteps4D` |
 | `CoverSplitVarianceStepsAndTwoStressLimitsLayer2AHyp`, `su2_coverSplitVarianceStepsAndStressLimitsLayer2AHyp_of_two_stress_limits_twoLoop`, `su2_complete_of_cold_schedule_split_steps_and_two_stress_limits` | `EndTheoremOfSU2WithTheStepsOfItsTwoPointFunctionAndTwoLimitsOfItsStressField4D` |
+| `CoverAnnulusOrdersWithLayer2AHyp`, `coverAnnulusOrdersWith_mono`, `su2_coverAnnulusOrdersLayer2AHyp_of_carry_and_floor`, `su2_one_loop_relation_twoLoop`, `StressExcessAtLargeRungs`, `fourPointConjunct_of_stressExcessAtLargeRungs`, `CoverAnnulusOrdersStepsAndFourPointCarryLayer2AHyp`, `CoverAnnulusOrdersStepsAndStressLimitsLayer2AHyp`, `CoverAnnulusOrdersStepsAndTwoStressLimitsLayer2AHyp`, `CoverAnnulusOrdersStepsAndStressExcessLayer2AHyp`, `su2_coverAnnulusOrdersLayer2AHyp_of_steps_and_four_point_carry_twoLoop`, `su2_coverAnnulusOrdersLayer2AHyp_of_steps_and_stress_limits_twoLoop`, `su2_coverAnnulusOrdersLayer2AHyp_of_steps_and_two_stress_limits_twoLoop`, `su2_coverAnnulusOrdersLayer2AHyp_of_steps_and_stress_excess_twoLoop`, `su2_complete_of_cold_schedule_annulus_orders_steps_and_four_point_carry`, `su2_complete_of_cold_schedule_annulus_orders_steps_and_stress_limits`, `su2_complete_of_cold_schedule_annulus_orders_steps_and_two_stress_limits`, `su2_complete_of_cold_schedule_annulus_orders_steps_and_stress_excess` | `EndTheoremsOfSU2WithTheAnnulusMomentsTheTwoPointStepsAndEachFourPointForm4D` |
+| `one_le_uvTwoLoopEntranceThreshold`, `su2_complete_of_coldSequence_split_steps_and_two_stress_limits`, `su2_complete_of_oneSided_matching_split_steps_and_two_stress_limits`, `su2_exists_coldSchedule_of_anchor_and_endpoint_bounds`, `su2_complete_of_anchor_endpoint_bounds_split_steps_and_two_stress_limits`, `su2_complete_of_one_cold_box_endpoint_bounds_split_steps_and_two_stress_limits` | `EndTheoremOfSU2FromOneColdBoxAboveAThresholdAndTheEndpointBoundsOfTheDoubledBox4D` |
+| `su2_exists_coldSchedule_of_coldSequence`, `su2_exists_coldSchedule_of_oneSided_matching`, `su2_exists_coldSchedule_of_one_cold_box_and_endpoint_bounds`, `su2_complete_of_exists_coldSchedule_annulus_orders_steps_and_stress_excess`, `su2_complete_of_coldSequence_annulus_orders_steps_and_stress_excess`, `su2_complete_of_oneSided_matching_annulus_orders_steps_and_stress_excess`, `su2_complete_of_anchor_endpoint_bounds_annulus_orders_steps_and_stress_excess`, `su2_complete_of_one_cold_box_endpoint_bounds_annulus_orders_steps_and_stress_excess` | `EndTheoremOfSU2OnTheAnnulusMomentsAndStressExcessFromTheFormsOfTheFirstPremise4D` |
+| `coverAnnulusOrdersLawAndCarryLayer2AHyp_of_floor`, `CoverAnnulusOrdersLawCarryAndStressExcessLayer2AHyp`, `CoverAnnulusOrdersLawCarryAndStressLimitsLayer2AHyp`, `coverAnnulusOrdersLawAndCarryLayer2AHyp_of_stress_excess`, `coverAnnulusOrdersLawAndCarryLayer2AHyp_of_stress_limits`, `complete_of_cold_schedule_annulus_orders_law_carry_and_stress_excess`, `complete_of_cold_schedule_annulus_orders_law_carry_and_stress_limits` | `EndTheoremOfEveryGroupWithTheAnnulusMomentsTheLawAndCarryAndTheStressExcess4D` |
+| `CoverExcessVarianceAndTwoCarriesLayer2AHyp`, `coverTwoAndFourPointCarryLayer2AHyp_of_excessVariance`, `su2_coverSpanningCutSetLayer2AHyp_of_excessVariance_and_two_carries_twoLoop` | `SecondPremiseOfSU2FromTheExcessVarianceOfOneBoxAndTheTwoCarries4D` |
+| `completeTheory_of_coldChains_and_sandwich`, `su2DefCarrier`, `su2_complete_of_cold_schedule_excess_variance_and_two_carries`, `su2_complete_of_coldChains_sandwich_excess_variance_and_two_carries` | `CompleteTheoryFromColdChainsOfTheHierarchyAtUnboundedCouplingsAndTheSandwich4D` |
+| `posRoot`, `posRoot_pos`, `posRoot_sq`, `analyticAt_posRoot`, `eq_of_analytic_off_zero_of_eq_small`, `sqNorm`, `axisPoint`, `sqNorm_pos`, `sqNorm_update`, `sqNorm_eq_sq_add`, `sqNorm_axisPoint`, `axisPoint_ne_zero`, `continuous_sqNorm`, `continuous_axisPoint`, `eq_axisPoint_of_coords_ne_zero`, `eq_axisPoint_of_ne_zero`, `eq_of_sqNorm_eq`, `eq_of_sqNorm_eq_four`, `controlFn`, `continuous_controlFn`, `controlFn_eq_zero_of_small`, `analyticity_cannot_be_dropped` | `RotationInvarianceOfATwoPointFunctionAtEverySeparationFromShortSeparations4D` |
+| `eq_on_Ioi_of_eq_small`, `AnalyticAlongSines`, `analyticAlongSines_of_analytic`, `eq_of_analyticAlongSines_of_eq_below`, `scalePt`, `rotPt`, `scalePt_self`, `scalePt_of_ne`, `scalePt_one`, `scalePt_injective`, `rotPt_fst`, `rotPt_snd`, `rotPt_of_ne`, `rotPt_neg_rotPt`, `rotPt_injective`, `rotPt_scalePt`, `rotPt_scalePt_scalePt`, `scaleCoord`, `rotPlane`, `scaleCoord_one`, `scaleCoord_injective`, `rotPlane_injective`, `rotPlane_scaleCoord`, `rotPlane_scalePlane`, `continuous_rotPlane`, `isOpen_setOf_injective`, `rot_eq_of_small_outside`, `rot_eq_of_planar_analyticAlongSines`, `controlFn`, `controlPt`, `continuous_controlFn`, `controlFn_eq_zero_of_small`, `rotPlane_quarter_fst`, `rotPlane_quarter_snd`, `rot_eq_cannot_drop_planar_analyticity` | `RotationInvarianceOfAManyPointFunctionAtEverySeparationFromShortSeparations4D` |
+| `strip`, `isOpen_strip`, `ofReal_mem_strip`, `summable_exp_neg_mul_abs`, `norm_cexp_neg_I_mul`, `norm_cexp_neg_I_mul_ofReal`, `continuous_cexp_neg_I_mul`, `norm_cexp_I_mul_le`, `one_div_two_pi_mul`, `circleCoeff`, `circleCoeff₂`, `norm_circleCoeff_le`, `twist`, `twist_add_two_pi`, `differentiableOn_twist`, `norm_circleCoeff_le_of_strip`, `norm_circleCoeff_le_exp`, `intervalIntegral_swap`, `circleCoeff_iterate`, `circleCoeff_comm`, `fourier_coe_two_pi`, `hasSum_circleCoeff`, `exists_differentiableOn_strip_of_separately`, `analyticOnNhd_of_strip`, `norm_sin_le_exp_abs_im`, `norm_sin_le_of_mem_strip`, `sineMap_mem_strip`, `abs_re_sineMap_le`, `abs_sineMap_le`, `analyticAlongSines_diag_of_strip_extensions`, `strip_extension_mul`, `continuous_scaleCoord_exp_exp`, `rot_eq_of_strip_extensions`, `rot_eq_of_strip_extensions_at_all` | `RotationInvarianceOfAManyPointFunctionFromSeparateAnalyticityInEachDirection4D` |
+| `o4EquivN_one_apply`, `o4EquivN_mul_apply`, `injective_o4EquivN`, `injective_of_injective_o4EquivN`, `continuous_o4EquivN_left`, `o4EquivN_rot01Orthogonal`, `symmetrySubmonoid`, `mem_symmetrySubmonoid`, `isClosed_symmetrySubmonoid`, `o4_invariant_of_one_turn_at_short_separations`, `zeroOnCoincidences`, `zeroOnCoincidences_o4EquivN`, `zeroOnCoincidences_o4_invariant` | `O4InvarianceOfAManyPointFunctionAtEverySeparationFromOneTurnAtShortSeparations4D` |
+| `cos_pos_of_abs_lt`, `cos_le_cos_of_abs_le`, `one_lt_half_pi`, `semigroupBound`, `cE_core_le`, `cE_le_semigroupBound`, `strip_extension_of_semigroup`, `expGaps`, `expGaps_re`, `norm_expGaps`, `expGaps_mem_halfN`, `differentiable_expGaps`, `expGaps_ofReal`, `wordStrip`, `differentiableOn_wordStrip`, `wordStrip_ofReal`, `wordBound`, `wordBound_nonneg`, `norm_wordStrip_le`, `ReadByWords`, `strip_extension_of_readByWords`, `permConf`, `o4EquivN_ofPerm`, `injective_permConf`, `permConf_scaleCoord`, `scaleCoord_comm`, `scale_exchange`, `o4_invariant_of_one_direction`, `o4_invariant_of_words_of_one_direction`, `zeroOnCoincidences_o4_invariant_of_words` | `O4InvarianceOfAManyPointFunctionFromTheWordsOfTheSemigroupOfOneDirection4D` |
+| `readByWords_bounded`, `norm_cexp_I_mul_le`, `exists_periodic_extension_of_tendsto`, `window`, `ofReal_mem_window`, `sineMap_mem_window`, `exists_sine_extension_of_limits`, `analyticAlongSines_of_limits`, `analyticAlongSines_diag_of_limits`, `GenPos`, `injective_of_coord`, `coord_scaleCoord_injective`, `coord_rotPlane_injective`, `rot_eq_of_small_outside_genPos`, `rot_eq_of_general_position`, `eventually_add_mul_ne_zero`, `nudge`, `nudge_apply`, `tendsto_nudge`, `index_sub_ne_zero`, `eventually_genPos_of_pairs`, `eventually_genPos_nudge`, `eventually_genPos_rot_nudge`, `mem_closure_genPos`, `o4_invariant_of_limits_in_one_direction` | `O4InvarianceOfAManyPointFunctionFromLimitsOfExtensionsInGeneralPosition4D` |
+| `boxBound`, `norm_cw_le_boxBound`, `MCStanding`, `mcWordSys_tubeHyp_of_standing`, `inner_vac_bumpWord_eq`, `exists_pos_le_of_pos`, `gapD_scale`, `gapT_scale`, `gapY_scale`, `mcNuL_bump`, `window_limits_of_bump_words`, `exists_perm_gapD_pos`, `o4_invariant_of_bump_words` | `O4InvarianceOfTheManyPointFunctionsOfAMultiChannelFamilyFromItsWordsOfBumps4D` |
+| `smear`, `hasFDerivAt_smear`, `contDiff_smear`, `norm_smear_le`, `quad`, `quad_o4`, `sq_coord_le_quad`, `norm_le_one_of_quad_le_one`, `contDiff_quad`, `bump`, `bump_o4`, `bump_nonneg`, `norm_le_one_of_bump_ne_zero`, `contDiff_bump`, `support_bump_subset`, `tsupport_bump_subset`, `hasCompactSupport_bump`, `integral_bump_pos`, `orbitMean`, `orbitMean_o4`, `measurable_uncurry_orbit`, `measurable_orbitMean`, `abs_orbitMean_sub_le`, `isoKernel`, `isoKernel_o4`, `abs_orbitMean_le`, `locallyIntegrable_orbitMean_smul`, `norm_smul_sub_le_of_norm_le_one`, `abs_isoKernel_sub_le`, `hasFDerivAt_smear_smul`, `fderiv_isoKernel`, `fderiv_fderiv_isoKernel`, `contDiff_isoKernel`, `exists_invariant_kernel_at_resolution`, `resol`, `one_le_logBase`, `resol_pos`, `resol_succ_le`, `tendsto_logBase`, `tendsto_resol_succ`, `eventually_le_resol`, `exists_seq_of_eventually`, `euclidNormSq4_le_of_norm_le`, `norm_o4EquivN_le`, `mem_offDiagShell4D_half_of_near`, `euclidNormSq4_le_of_near`, `o4EquivN_mem_offDiagShell4D`, `cellIdx_midpoint`, `norm_midpoint_cell_sub_le`, `OnShell`, `OnShell.half`, `KernelClause`, `ResolutionInvariance`, `kernelClause_of_resolutionInvariance`, `resolutionInvariance_of_kernelClause`, `kernelClause_iff_resolutionInvariance`, `rungCorr`, `exists_bound_rungCorr`, `testFreeOffDiagMidpoint_iff_kernelClause`, `kernelClause_rungCorr_iff`, `testFreeOffDiagMidpoint_iff_resolutionInvariance` | `MidpointClauseIsInvarianceOfTheCorrelatorsAtALogarithmicResolution4D` |
+| `injective_of_mem_offDiagShell4D`, `exists_shell_of_injective`, `euclidNormSq4_o4EquivN_le`, `onShell_of_near`, `tendsto_midpoint_cell`, `eventually_onShell_of_tendsto`, `eventually_mul_le_resol`, `ShellBound`, `ShellModulus`, `CellLimit`, `cauchySeq_of_eventually_near`, `exists_cellLimit_subseq`, `CellLimit.continuousAt`, `InvariantLimits`, `invariantLimits_of_resolutionInvariance`, `exists_subseq_midpoints`, `exists_subseq_turns`, `tendsto_turned`, `tendsto_abs_sub_of_cellLimit`, `resolutionInvariance_of_invariantLimits`, `resolutionInvariance_iff_invariantLimits`, `kernelClause_iff_invariantLimits`, `shellBound_rungCorr_of_offDiag_bound`, `kernelClause_rungCorr_iff_invariantLimits`, `testFreeOffDiagMidpoint_iff_invariantLimits` | `MidpointClauseIsTheInvarianceOfTheLimitsOfTheCorrelators4D` |
+| `AnalyticAlongSines.sum_const_mul`, `window_limits_sum`, `turn_of_small_outside_genPos`, `turn_of_general_position`, `covarianceSubmonoid`, `mem_covarianceSubmonoid`, `isClosed_covarianceSubmonoid`, `permConf_swap_permConf_swap`, `LimitsAlongAxisZero`, `continuous_scalings`, `analyticAlongSines_axis_zero`, `coord_permConf_swap_injective`, `analyticAlongSines_axis`, `analyticAlongSines_plane`, `turn_of_family`, `o4_covariant_of_limits_in_one_direction`, `o4_invariant_of_trivial_representation` | `O4CovarianceOfAFiniteFamilyOfManyPointFunctionsFromOneTurnAtShortSeparations4D` |
+| `kform`, `kform_single`, `push`, `push_single`, `push_push`, `push_id`, `kform_push_apply`, `kform_apply`, `form_ext`, `kform_push`, `kform_push_push`, `Motion`, `datum`, `vec`, `inner_vec`, `vec_o`, `hcont`, `spc`, `spc_embed`, `norm_spc`, `spc_zero`, `spc_add`, `denseRange_embed`, `tendsto_spc_embed`, `continuous_spc`, `rep`, `spaceRep`, `uni`, `laws`, `massless`, `time_vec`, `space_vec`, `clm_ext_vec`, `null_of_vec`, `push_pow`, `push_eq_sum`, `ins_bdd`, `insOp`, `norm_insOp_le`, `insOp_vec`, `insOp_star`, `Word`, `ins`, `kern`, `OneMirror`, `isWord_mv`, `map_mir_mv`, `map_mir_mir`, `neg_conj_ofReal`, `neg_conj_axis`, `tmv`, `smv`, `tmv_coe`, `insW`, `insW_iterate`, `kern_symm`, `kern_tmv`, `kern_insW`, `motion`, `front_eighth`, `isWord_eighth`, `turned_shift`, `second_reading`, `exists_into_cone`, `cone_side`, `cone`, `rateOf`, `rateOf_nonneg`, `rate_nonneg`, `growth`, `insB`, `insB_eq`, `insB_vec`, `insB_star`, `norm_insB_le`, `evp`, `evm`, `ev_time`, `ev_move`, `insB_shift`, `lightSystem`, `turn_of_two_mirrors` | `TurnsOfAFunctionOfLabelledPlacesOfThePlaneWithTwoMirrors4D` |
+| `lintegral_update`, `lintegral_prod_le_pow`, `lintegral_prod_add_le`, `wt`, `wt_nonneg`, `wt_le`, `measurable_wt`, `wtc`, `wtc_nonneg`, `integral_wt`, `lintegral_wt_le`, `zet`, `summable_zet`, `zet_nonneg`, `sum_rpow_le_zet`, `zet_two_mul`, `side`, `fac`, `side_eq`, `side_update`, `side_le`, `measurable_side`, `sum_erase_split`, `split_exp`, `two_sides_le`, `powers`, `endC`, `endC_nonneg`, `rate`, `rate_nonneg`, `lintegral_side_le`, `chain_bound`, `abs_integral_le_of_chain` | `ChainOfSmearedInsertionsGainsHalfTheTransverseDimensionForEach4D` |
+| `FilterLimit`, `filterLimit_of_cellLimit`, `tendsto_midpoint`, `eventually_onShell`, `exists_filterLimit`, `FilterLimit.continuousAt`, `actIdx`, `actCellIso_idxSite`, `cellRefl0_idxSite`, `idxSite_add`, `midpoint_actIdx`, `gridMidpointN_actIdx`, `continuous_act`, `tendsto_midpoint_act`, `tendsto_midpoint_append`, `rungField`, `actField`, `rungCorr_eq`, `continuous_rungField`, `rungField_shift`, `rungField_act`, `rungField_refl`, `canonicalCubeScale_nonneg`, `abs_rungField_le`, `rungCorr_shift`, `rungCorr_act`, `rungCorr_perm`, `rungCorr_zero`, `expect_image`, `time_mirror_at_rung`, `walkTo`, `place_walkTo`, `walkTo_eq`, `rungField_congr`, `exch`, `exch_inv`, `exch_smul`, `actIdx_exch`, `actField_exch`, `exchange_mirror_at_rung`, `two_scale_eq`, `tendsto_loss`, `limit_add`, `limit_act`, `limit_perm`, `limit_zero`, `time_mirror_of_limits`, `eventually_in_corner`, `eventually_ahead`, `exchange_mirror_of_limits` | `LimitsOfTheCorrelatorsHaveTwoMirrorsAndTheSymmetriesOfTheLattice4D` |
+| `law_of_two`, `sum_mean_nonneg`, `Tr`, `integral_pi_equiv`, `continuous_append`, `integral_pi_append`, `pt`, `continuous_pt`, `pt_sub`, `injective_pt`, `norm_add_norm_le`, `rpow_norm_pt_le`, `exists_pos_le`, `exists_sep_of_injective`, `injective_of_sep`, `MirrorFamily`, `Patch`, `mean`, `onList`, `cap`, `fac_nonneg`, `fac_le`, `prod_fac_equiv`, `equiv`, `abs_le`, `abs_le_cap`, `continuous_transverse`, `abs_mean_le`, `tendsto_mean`, `mean_equiv`, `mean_congr`, `onList_ofFn`, `ofFn_get_map`, `injective_places`, `injective_places_ofFn`, `onList_nil`, `onList_perm`, `onList_map`, `exp_ne_zero'`, `norm_turned`, `norm_mirror`, `pt_add_plane`, `pt_mirror`, `pt_quarter`, `pt_diagonal`, `pairing`, `ofFn_pairing`, `pairing_left`, `pairing_right`, `pairing_snd`, `continuous_pairing`, `exists_sep_pairing`, `reflAxis_reflAxis`, `onList_pairing`, `onList_pairing_zero`, `kern_eq_mean`, `pos_of_mirror`, `diagonal_pos`, `chainWord`, `iterate_ins`, `Idx`, `num`, `place`, `label`, `isNew`, `rk`, `chainPairing`, `ofFn_chainPairing`, `chainPairing_num`, `rk_lt`, `place_re`, `rk_injOn`, `card_new`, `card_old`, `old_places`, `chain_growth`, `oneMirror`, `oneMirror_zero`, `oneMirror_eighth`, `quarter`, `continuous_turns`, `onList_turn`, `ballPatch`, `ae_mem_ballPatch`, `eq_of_means`, `under`, `across`, `pt_under_across`, `pt_turn`, `eventually_injective_spread`, `mirrorFamily_one`, `turn_over`, `tendsto_spread`, `rot_invariant`, `rotation_invariant` | `ManyPointFunctionsWithTwoMirrorsAndTheLatticeSymmetriesAreInvariantUnderRotations4D` |
+| `band`, `isOpen_band`, `isPreconnected_band`, `frequently_real`, `eq_on_band`, `re_add_mul_I`, `im_add_mul_I`, `waves`, `top_zero`, `coeff_zero`, `levels_zero`, `mv`, `mir`, `turn`, `IsWord`, `map_mv_mv`, `map_mv_zero`, `turn_mv`, `map_turn_turn`, `map_turn_zero`, `mir_turn`, `pos`, `pos_re`, `nodup_mv`, `pos_apart`, `isWord_pos`, `pos_turn`, `sub_re`, `isWord_sub`, `re_div_two`, `isWord_ins`, `LightSystem`, `Fine`, `room`, `fine_of_lt_room`, `room_le_one`, `room_pos`, `continuousOn_room`, `ray`, `half_re`, `sub_ofReal_re`, `V`, `T`, `V_mul`, `V_star`, `V_apply_le`, `V_Om`, `T_Om`, `T_apply_le`, `T_add`, `T_V_T`, `ket`, `ket_shift`, `T_ket_eq`, `full`, `full_eq`, `norm_ket_le`, `differentiableOn_ket`, `differentiableOn_full`, `ket_ray`, `full_ray`, `atAngle`, `front`, `Narrow`, `im_div_two`, `conj_exp_mul_I`, `atAngle_ofReal`, `re_turn`, `re_atAngle_fst`, `re_atAngle_snd`, `front_ge`, `Narrow.re_pos`, `Narrow.front_pos`, `lt_room`, `exists_gap`, `room_atAngle`, `nodup_turn`, `nodup_mirror`, `differentiableAt_mirror`, `sq_norm_eq`, `vec`, `norm_vec_le`, `differentiableOn_vec`, `vec_ofReal`, `isWord_turn`, `both`, `nodup_both`, `pair`, `differentiableOn_pair`, `pair_ofReal`, `norm_pair_le`, `pair_self_im`, `pair_quarter`, `pair_eighth`, `exp_eighth`, `round`, `inner_V`, `inner_B`, `full_cons`, `dbl`, `sub_half_re`, `conj_sub_half`, `sq_full_cons`, `sq_le_nil`, `sq_le_cons`, `cutL`, `cutR`, `length_cutL`, `length_cutR`, `narrow_dbl`, `narrow_cutL`, `narrow_cutR`, `atAngle_im`, `conj_two`, `dbl_atAngle`, `half_atAngle`, `conj_half_atAngle`, `atAngle_im_pos`, `prod_le`, `vec_sq_le`, `Level`, `sq_vec_le`, `level_zero`, `turn_narrow`, `str`, `strA`, `strB`, `str_one`, `re_str`, `im_str`, `atAngle_str`, `differentiable_strA`, `differentiable_strB`, `ahead`, `isOpen_ahead`, `convex_ahead`, `mem_ahead`, `exists_small`, `exists_large`, `isWord_nil`, `stretched`, `differentiableOn_stretched`, `stretched_ofReal`, `turn_small`, `chain_of_sorted`, `exists_before`, `exists_chain`, `countable_front_zero`, `countable_meet`, `turn_invariant` | `TurnsOfThePlaneFromTwoMirrorsAndFewerThanFourPowersForEachInsertion4D` |
+| `measurable_form`, `average_exp`, `differentiableOn_laplace`, `integrable_damp`, `damp`, `norm_damp_le`, `damp_vacuum`, `inner_stOp_damp`, `measurable_exp_neg_abs`, `norm_exp_neg_abs_le`, `inner_damp`, `inner_damp_damp`, `damp_isSelfAdjoint`, `damp_add`, `isSymContrSemigroup_damp`, `damp_nonneg`, `damp_eq_hpow`, `along`, `along_ofReal`, `differentiableOn_along`, `norm_along_le`, `along_add`, `along_star`, `along_vacuum`, `inner_along_along`, `along_comm`, `ray₁`, `ray₂`, `alongAxis`, `form_ray₁`, `form_ray₂`, `form_alongAxis`, `nonneg_ray₁`, `nonneg_ray₂`, `along_light` | `EvolutionsAlongTheTwoLightRaysOfADatumWithItsSpectrumInTheCone4D` |
+| `test`, `integrable_side`, `integrable_test`, `ae_quarter`, `readE`, `measurable_readE`, `norm_readE_le`, `integrable_test_mul_reading`, `norm_second_reading_le`, `momentum_le_energy_of_reading`, `level`, `measurable_level`, `ae_energy_nonneg`, `ae_level_nonneg`, `inner_time_axis`, `cone_of_matrix_element`, `continuous_cxOfReal`, `cone_of_dense` | `ConeOfTheSpectrumOfAVectorThatASecondMirrorReads4D` |
 
 ---
 
@@ -20004,6 +25761,690 @@ generation, and short-distance Wilson OPE bounds and multi-spectator remainder),
 clauses on `Spin(4k)` (adding Bridge II) and `16` on the ten central quotients (adding
 Bridges I and II).
 
+**Argued** (on `claim` of `ClassLawBoundsCurvatureMultipliersByTheFigureEightLoop4D`, on
+`weyl_polarization_21x21_spectrum_and_seven_elevenths` and on the running of the coupling
+along the schedule; no kernel statement holds the conclusion). *No tower of the three-law
+class satisfies the thirteen clauses together.* The class law bounds every curvature
+multiplier and every mixing weight of a tower (the fields Z_curvQuad and curvQuadMix of
+`CurvatureRenormTower4D`) by a fixed multiple of the multiplier of each spatial figure-eight
+loop channel (`claim`), whose lattice field is the bare curvature bilinear of one plane; the
+joint clause `#13` and the upper norm bound of the closed-loop channels in clause `#43` keep
+that multiplier at the order `a_m⁻⁴`. The one-loop operator on the 21 curvature bilinears is
+`0` on the scalar, `0` on the pseudoscalar, `−11/3` on the nine stress components and `−6` on
+the ten components of the fourth kind, with `11/3` the coefficient of the running
+(`weyl_polarization_21x21_spectrum_and_seven_elevenths`); so at the multiplier `a_m⁻⁴` the
+stress part and the fourth part of a curvature channel tend to zero along the schedule, like
+`β_m⁻¹` and `β_m^(−18/11)`. In every limit every curvature state then lies in the span of the
+scalar and the pseudoscalar states, against the first member of clause `#43` (a curvature
+state outside the span of the scalar, the pseudoscalar and the sixteen stress states). The
+statement to prove is the same list of clauses at a class law that lets the curvature rows
+carry the factor of each kind on the four projections of the 21 bilinears: `1`, `1`, `β_m`,
+and a factor of the order `β_m^(18/11)`. That class law, its reduction and its weld to the end
+statements are not in the library. The pseudoscalar and stress rows of the tuned tower are the
+rows of such a tower, and the statements on those rows
+(`tunedTower_pseudoscalar_and_betaSq_stress_floors_on_ymExpect4D`,
+`su2_tunedTower_floors_of_carries`) are stated on them. What would refute the argument: a
+tower of the class with a curvature state outside that span in one limit.
+
+**Proven** (`entry_mul`, `chi_pair_mul`, `curvBilinear_pair`, `curvBilinear_eq_sum_coordinate`,
+`curvBilinear_conj`, `curvBilinear_eq_sum_reading`, `curvBilinear_self`, `sq_curvBilinear_le`,
+`chi_sq_le`, `sq_curvBilinear_le_defects`, `stress_offDiag_eq_readings`,
+`cornerDualDensity_eq_readings`, `pseudoscalar_eq_readings`). *The bilinear curvature of SU(2) is
+the dot product of the Pauli readings of its two plaquettes.* For the character `χ` of the
+fundamental representation of SU(2), the bilinear curvature of two members `A`, `B` is
+`χ(A⁻¹ B) − χ(A B)`. For the members with the first columns `(a, b)` and `(c, d)` it is
+`4 (Im b · Im d + Re b · Re d + Im a · Im c)` (`curvBilinear_pair`, from `entry_mul`,
+`chi_pair_mul`). THE BILINEAR CURVATURE IS THE DOT PRODUCT OF THE PAULI COORDINATES: the sum over
+the three colours of the product of the coordinates of `A` and of `B`, with no remainder
+(`curvBilinear_eq_sum_coordinate`). It does not change when both members are conjugated by one
+member (`curvBilinear_conj`), so in every frame it is the sum over the three colours of the
+product of the readings of `A` and of `B` in that frame (`curvBilinear_eq_sum_reading`). At
+`B = A` it is `4 − χ(A)²` (`curvBilinear_self`); its square is at most the product of the powers
+of `A` and of `B` in a frame, and at most `16 (2 − χ(A)) (2 − χ(B))` (`sq_curvBilinear_le`,
+`chi_sq_le`, `sq_curvBilinear_le_defects`).
+
+THE TWO FIELDS IN READINGS. For two different directions `μ`, `ν` and any frames at the sixteen
+corners of a cube, the component `(μ, ν)` of the lattice stress field is the sum, over the
+corners, over the axes `α` and over the three colours, of the product of the readings, in the
+frame of the corner, of the two corner plaquettes of the planes `(μ, α)` and `(ν, α)`, over
+`64 χ(1)` (`stress_offDiag_eq_readings`). The pseudoscalar field is the sum over the corners and
+the colours of the three products of readings on the pairs of complementary planes `(01, 23)`,
+`(02, 13)`, `(03, 12)`, with the signs `+`, `−`, `+`, over `96 χ(1)`
+(`cornerDualDensity_eq_readings`, `pseudoscalar_eq_readings`). No hypothesis is taken. These are
+the fields of two clauses of the tower statement (the reflected two-point functions of the
+pseudoscalar field and of a stress component off the diagonal); no clause of the tower statement
+is concluded in these statements.
+
+**Proven** (`two_sub`, `three_add`, `four_add`, `four_sub`, `move_swap`, `double_move`,
+`same_kick`, `sum_double_kick`, `kick_cross_deriv`, `cross`, `cross_cont`, `field_cross_deriv`,
+`cross_square`, `face_dot`, `defect_dot`, `field_cost`, `flux_cost`, `cross_cost`,
+`cycle_normal`, `dot_pair`, `dot_scaled`, `triple_identity`, `cross_identity`, `framePrice`,
+`frame_shift`, `localPrice`, `leg_bound`, `triple`, `tripleRowPrice`, `triple_row`,
+`triple_cycle`, `tripleSource`, `tripleForm`, `tripleForm_apply`, `tripleForm_row`,
+`tripleForm_cycle`, `crossed`, `crossRowPrice`, `crossed_row`, `crossed_cycle`, `crossSource`,
+`crossForm`, `crossForm_apply`, `crossForm_row`, `crossForm_cycle`, `tripleTail`,
+`tripleForm_tail`, `crossTail`, `crossForm_tail`, `tripleLapPrice`, `tripleContactPrice`,
+`triple_contact`, `crossLapPrice`, `crossContactPrice`, `cross_contact`, `four_current`,
+`four_current_cross`). *The Wick estimate for four signed Wilson currents, of one colour and of
+two, in an axial chart.* A plaquette of a link after a quarter turn in the colour `i` that
+follows a turn `τ` in the colour `j` is `cos τ` times its value at `τ = 0` plus `sin τ` times its
+value at `τ = π/2`; two quarter turns of one colour reverse the plaquette; and the squares of
+the three double quarter turns sum to `4` less the square of the single one (`double_move`,
+`same_kick`, `sum_double_kick`, with `move_swap`, `kick_cross_deriv`). The derivative of a
+current of the colour `i` along the move of the colour `j` is `cross`, the plaquette under the
+two quarter turns with the sign of the link (`field_cross_deriv`, `cross_cont`), and for
+`i ≠ j` its square is at most four times the defect of the plaquette (`cross_square`). Of these
+statements `move_swap`, `double_move`, `same_kick`, `sum_double_kick`, `kick_cross_deriv`,
+`field_cross_deriv` and `cross_square` take a frame that does not read the link (`Fixed`), and
+all of them but the first a side of the torus at least `2`; the four on the turns
+(`double_move`, `same_kick`, `sum_double_kick`, `kick_cross_deriv`) are at a plaquette of the
+staples of the link; in `field_cross_deriv` the frames of the plaquettes off the staples do not
+read the link either; `cross_cont` takes a continuous frame.
+
+THE IDENTITY OF THREE CURRENTS OF ONE COLOUR at a link, in the frame adapted to the link: the
+mean of a pair of currents of the colour `j` at two faces against `β` times the current at a
+third face times the row of the link is the sum, over the three faces in turn, of the incidence
+of the link at a face times the mean of that face times the pair of the two others
+(`triple_identity`). The same holds for a pair of the colour `i` and a third current of the
+colour `j` (`cross_identity`). Both take a side of the torus at least `2`, and the frame is the
+one adapted to a site, the link and a plaquette of which the link is the first or the fourth
+link (`Bypass`).
+
+THE WICK ESTIMATE. On an even torus of the side `M = 2 m`, `m ≥ 2`, at a setting `β > 0`, with
+the chart box of the width of `r` inside the torus, a smoothing `K ≥ 1`, `2 d + 2 K + 1 < r` and
+`β` at least `32` times the cube of the length of a line of the smoothing: for faces `a`, `b`,
+`c` of the chart box of a site and a moved cube face `t` whose displacement lies in the box of
+the radius `2 d`, with `⟨F, G⟩` the
+dot product under Wilson's law and `κ(p, q)` the correlation of the currents of one colour at
+two faces in the frame of the chart, for four currents of one colour
+
+    ( ⟨pair(a, b), pair(c, t)⟩ − κ(a, b) κ(c, t) − κ(b, c) κ(a, t) − κ(a, c) κ(b, t) )²  ≤  tripleContactPrice β r K
+
+(`four_current`), and for a pair of a colour `i` and a pair of another colour `j`
+
+    ( ⟨pair_i(a, b), pair_j(c, t)⟩ − κ_i(a, b) κ_j(c, t) )²  ≤  crossContactPrice β r K        (`four_current_cross`).
+
+Each price is the sum of a term that falls like `1/K` and of a power of `K` times terms of the
+orders `r²/β` and `1/β²`: both are small on the power window of the chart chain (`K = T⁷`, `r`
+of the order `T³⁶`, `β ≥ T³⁰⁰`), and on no window with `β` below a power of `K`.
+
+The steps, in the order of the text: sums of two, three and four terms (`two_sub`, `three_add`,
+`four_add`, `four_sub`); the dot product and its costs (`face_dot`, `defect_dot`, `field_cost`,
+`flux_cost`, `cross_cost`, `cycle_normal`, `dot_pair`, `dot_scaled`); the prices of a frame and
+of a leg (`framePrice`, `frame_shift`, `localPrice`, `leg_bound`); the form of three currents
+with its row, its cycle, its source and its tail (`triple`, `tripleRowPrice`, `triple_row`,
+`triple_cycle`, `tripleSource`, `tripleForm`, `tripleForm_apply`, `tripleForm_row`,
+`tripleForm_cycle`, `tripleTail`, `tripleForm_tail`); the same for the pair of two colours
+(`crossed`, `crossRowPrice`, `crossed_row`, `crossed_cycle`, `crossSource`, `crossForm`,
+`crossForm_apply`, `crossForm_row`, `crossForm_cycle`, `crossTail`, `crossForm_tail`); and the
+contact with the lattice Laplacian (`tripleLapPrice`, `triple_contact`, `crossLapPrice`,
+`cross_contact`). The hypotheses of the steps: the even torus `M = 2 m` with `m ≥ 2` and
+`β > 0` in every cost, row, cycle, tail and contact; a continuous function in `face_dot` and a
+function with a square cost in `defect_dot`; continuous frames of the plaquettes in
+`field_cost`, `flux_cost` and `cross_cost`, the last with a continuous frame that does not read
+the link and two different colours; in the rows, in `frame_shift` and in `leg_bound` the link
+inside the box of the frame and the three faces in that box, with two different colours in the
+rows of the pair of two colours; in the cycles a site of that box with no coordinate at the
+wrap of the torus; in the tails `K ≥ 1` and the fourth moment of the function at most the line
+constant over `K²`; the two contacts take the hypotheses of the Wick estimate. No clause of the
+tower statement is concluded in these statements.
+
+**Proven** (`baseCorner`, `base_left`, `base_right`, `base_else`, `shift_apply_self`,
+`shift_apply_ne`, `site_ff`, `site_tf`, `site_ft`, `site_tt`, `cornerPath`, `cornerTile`,
+`cornerPath_cont`, `corner_conj`, `two_steps`, `corner_frame`, `reading_conj`,
+`corner_bilinear`, `corner_pair`). *The corner bilinears of the unit cube of SU(2) as pairs of
+signed currents in the axial chart.* For two directions `μ < ν` the corner plaquette at a corner
+`ε` of a cube is the plaquette of the face `cornerTile`, based at the corner `baseCorner` of the
+face and carried to `ε` along the path `cornerPath` of at most two links of the face
+(`corner_conj`, with `base_left`, `base_right`, `base_else`, `cornerPath_cont`). The site of the
+corner is the base site of the face moved by no step, one step or two steps, by the two bits of
+`ε` in the plane (`site_ff`, `site_tf`, `site_ft`, `site_tt`, `shift_apply_self`,
+`shift_apply_ne`). The frame of the chart at the base site of the face and the frame at the
+corner carried back along the path differ within the area bound of the chart box of the side
+`R`, when the cube lies in that box, away from the wrap of the torus (`two_steps`,
+`corner_frame`). For members `g₁⁻¹ P₁ g₁` and
+`g₂⁻¹ P₂ g₂` and any frame `h`, the bilinear curvature of the two is the sum over the colours of
+the product of the reading of `P₁` in the frame `h g₁⁻¹` and of the reading of `P₂` in the frame
+`h g₂⁻¹` (`corner_bilinear`, `reading_conj`).
+
+THE CORNER BILINEAR IN THE CHART. On an even torus of the side `M = 2 m`, `m ≥ 2`, at a setting
+`β > 0`, for two different
+planes and a corner of a cube that lies in the chart box of the side `R`, away from the wrap of
+the torus: `β` times the bilinear curvature of the two corner plaquettes, less the sum over the
+three colours of the signed pairs of the two faces in the frame of the chart, has under Wilson's
+law a second moment of at most `9 · 256 · (8 R + 5)² · 3125 / (4 e³ β)` (`corner_pair`): of the
+order `R²/β`, against a summand of the order one. No clause of the tower statement is concluded
+in these statements; they put the fields of two of its clauses into the letters of the chart
+chain.
+
+**Proven** (`lawCov`, `lawCov_add_left`, `lawCov_add_right`, `lawCov_sum_left`,
+`lawCov_sum_right`, `lawCov_sum`, `lawCov_sq_le`, `abs_le_sqrt`, `prod_close`, `cornerOffset`,
+`cube_site`, `corner_bound`, `cube_box`, `cornerFace`, `cornerBil`, `cornerBil_cont`,
+`cornerPrice`, `cornerBil_pair`, `corr_entry`, `far_box`, `near_box`, `bilPairCost`,
+`pairSum_cost`, `bilinear_pair`). *The pair of two corner bilinears of SU(2) in one chart, and
+the lattice projection.* `lawCov` is the covariance of two functions under Wilson's law. It is
+additive in each argument, the covariance of two sums over the three colours is the double sum,
+and its square is at most four times the product of the two second moments (`lawCov_add_left`,
+`lawCov_add_right`, `lawCov_sum_left`, `lawCov_sum_right`, `lawCov_sum`, `lawCov_sq_le`, with
+`abs_le_sqrt`, `prod_close`). The corners of the unit cube at a site of the chart are sites of
+the chart, inside its box and one step inside the torus, and the faces of the cube at the
+origin and at a displacement inside the inner box lie in the box of the chart (`cornerOffset`,
+`corner_bound`, `cube_site`, `cube_box`, `near_box`, `far_box`). `cornerFace` is the face of
+the unit cube in a plane that contains a corner, and `cornerBil` is `β` times the bilinear
+curvature of the two corner plaquettes of two planes at one corner of the cube at a site. It is
+continuous (`cornerBil_cont`), and it is the sum over the colours of the signed pairs of its two
+faces in the frame of the chart, up to a function of the second moment `cornerPrice`
+(`cornerBil_pair`); that sum has a bounded second moment (`pairSum_cost`). The mean of a signed
+pair of a face of the cube at the displacement `x` and a face of the cube at the origin is
+twice the entry of the lattice projection, within the square root of the free error
+(`corr_entry`).
+
+THE PAIR OF TWO CORNER BILINEARS. On an even torus of the side `M = 2 m`, `m ≥ 2`, at a setting
+`β > 0`, with the chart box of the width of `r` inside the torus, a smoothing `K ≥ 1`,
+`2 d + 2 K + 1 < r`, `β` at least `32` times the cube of the length of a line of the smoothing,
+and a displacement `x` whose largest coordinate has a size below `2 d`: for a corner of the cube
+at `x` with two different planes `l₁`, `l₂` and a corner of the cube at the origin with two
+different planes `k₁`, `k₂`,
+
+    | lawCov( cornerBil at x, cornerBil at 0 )  −  12 ( e(k₁', l₂') e(k₂', l₁') + e(k₁', l₁') e(k₂', l₂') ) |  ≤  bilPairCost β r K
+
+with `e` the entries of the lattice projection at the displacement `x` and `kᵢ'`, `lᵢ'` the
+faces of the two cubes in those planes at those corners (`bilinear_pair`). The cost
+`bilPairCost` is three times the square root of the price of the Wick estimate for four
+currents of one colour, six times that of two colours, six times the square root of the free
+error times a bounded factor, and two terms with the square root of `cornerPrice`: of the
+orders `K^{−1/2}`, `K² r/√β` and `r/√β`. It is small on the power window of the chart chain and
+on no window with `β` below a power of `K`. No clause of the tower statement is concluded in
+these statements.
+
+**Proven** (`lawCov_wsum`, `lawCov_smul`, `wCov_eq_lawCov`, `Word`, `wordField`,
+`continuous_wordField`, `pairEntries`, `wordKernel`, `wordSize`, `wordSize_nonneg`,
+`wordSize_eq`, `word_pair`, `chi_one`, `pseudoWord`, `offWord`, `pseudo_field`, `off_field`,
+`pseudo_size`, `off_size`, `sq_wCov_eq`, `pseudoscalar_pair`, `offdiag_pair`). *The pair of two
+words of corner bilinears of SU(2) in one chart, with its kernel.* The covariance of two
+weighted finite sums is the weighted double sum of the covariances, and the covariance under
+Wilson's mean of two continuous functions is `lawCov` (`lawCov_wsum`, `lawCov_smul`,
+`wCov_eq_lawCov`). A `Word` is a finite family of pairs of different planes with real weights.
+Its field at a site (`wordField`) is the sum over the sixteen corners of the unit cube and over
+the letters of the weight times the scaled corner bilinear; it is continuous
+(`continuous_wordField`). The kernel of two words (`wordKernel`) is twelve times the double sum
+of the products of the weights times `pairEntries`, the two products of two entries of the
+lattice projection; the size of a word (`wordSize`) is sixteen times the sum of the sizes of
+its weights (`wordSize_nonneg`, `wordSize_eq`). THE PAIR OF TWO WORDS IN ONE CHART: on an even
+torus of the side `M = 2 m`, `m ≥ 2`, at a setting `β > 0`, with the chart box of the width of
+`r` inside the torus, a smoothing `K ≥ 1`, `2 d + 2 K + 1 < r`, `β` at least `32` times the cube
+of the length of a line of the smoothing, and a displacement `x` whose largest coordinate has a
+size below `2 d`, for two words `w`, `w'`,
+
+    | lawCov( wordField of w at x, wordField of w' at 0 )  −  wordKernel w w' x |  ≤  wordSize w · wordSize w' · bilPairCost β r K
+
+(`word_pair`). THE TWO FIELDS AS WORDS. The character of SU(2) at the unit is two (`chi_one`).
+`β` times the pseudoscalar field is the field of the word `pseudoWord`, with the pairs of
+planes `(01, 23)`, `(02, 13)`, `(03, 12)` and the weights `1/192`, `−1/192`, `1/192`
+(`pseudo_field`); `β` times the component `(0, 1)` of the stress field is the field of the word
+`offWord`, with the pairs of planes `(02, 12)`, `(03, 13)` and the weights `1/128`
+(`off_field`). Each of the two words has the size `1/4` (`pseudo_size`, `off_size`). So, under
+the same conditions, for each of the two fields at a site and at the site displaced by `x`,
+`β²` times the covariance under Wilson's mean is within `bilPairCost β r K / 16` of the kernel
+of its word with itself (`sq_wCov_eq`, `pseudoscalar_pair`, `offdiag_pair`). These are the
+fields of two clauses of the tower statement; no clause of the tower statement is concluded in
+these statements.
+
+**Proven** (`outer_scale`, `width_scale`, `len_scale`, `flux_length`, `flux_scale`,
+`div_scale`, `cycle_scale`, `product_nn`, `second_nn`, `reciprocal`, `smooth_scale`,
+`change_scale`, `fluxOver_scale`, `invSq_scale`, `inv_scale`, `frame_scale`, `local_scale`,
+`tripleRow_scale`, `crossRow_scale`, `tripleLap_scale`, `crossLap_scale`,
+`tripleContact_scale`, `crossContact_scale`, `corner_scale`, `bil_scale`, `bil_bound`,
+`all_word_pairs`, `all_pseudoscalar_pairs`, `all_offdiag_pairs`). *The scale of the pair of two
+words of corner bilinears of SU(2) on the power window.* The power window is: `t ≥ 2`, an even
+side `M = 2 m ≥ 16 t³⁶` (so `m ≥ 2`, which the three statements on pairs also take), a setting
+`β ≥ t³⁰⁰`, the chart of the radius `6 t³⁶` and the smoothing
+`t³⁶`. On it each price of the Wick estimate for four currents on the chart box is at most its
+value at the setting one on the box of the side `16`, times `t⁻²²⁸` (`frame_scale`,
+`local_scale`, `tripleRow_scale`, `crossRow_scale`, `tripleLap_scale`, `crossLap_scale`, with
+the scalings of their parts: `outer_scale`, `width_scale`, `len_scale`, `flux_length`,
+`flux_scale`, `div_scale`, `cycle_scale`, `product_nn`, `second_nn`, `reciprocal`,
+`smooth_scale`, `change_scale`, `fluxOver_scale`, `invSq_scale`, `inv_scale`). The two prices
+of the Wick estimate on the window are at most their values at the setting one, the radius six
+and the smoothing one, times `t⁻³⁶` (`tripleContact_scale`, `crossContact_scale`), the price of
+a corner at most its value there times `t⁻²²⁸` (`corner_scale`), and
+
+    t¹⁸ · bilPairCost β (6 t³⁶) (t³⁶)  ≤  bilPairCost 1 6 1        (`bil_scale`, `bil_bound`).
+
+THE PAIR OF TWO WORDS ON THE POWER WINDOW: for two words `w`, `w'`, every site and every
+displacement `x` whose largest coordinate has a size below `8t`,
+
+    t¹⁸ · | lawCov( wordField of w at x, wordField of w' at 0 ) − wordKernel w w' x |  ≤  wordSize w · wordSize w' · bilPairCost 1 6 1
+
+(`all_word_pairs`); for the pseudoscalar field and for the component `(0, 1)` of the stress
+field, `t¹⁸` times the distance of `β²` times the covariance under Wilson's mean from the
+kernel of the word with itself is at most `bilPairCost 1 6 1 / 16` (`all_pseudoscalar_pairs`,
+`all_offdiag_pairs`). The number `bilPairCost 1 6 1` is fixed, of the order `10¹⁴`. No
+hypothesis is taken beyond the window; no clause of the tower statement is concluded in these
+statements.
+
+**Proven** (`tendsto_entry_mul`, `cornerFace_plane`, `pairPim`, `angWord`,
+`tendsto_pairEntries`, `sum_pairPim`, `tendsto_wordKernel`, `pseudo_fst_zero`,
+`pseudo_fst_one`, `pseudo_fst_two`, `pseudo_snd_zero`, `pseudo_snd_one`, `pseudo_snd_two`,
+`pseudo_wt_zero`, `pseudo_wt_one`, `pseudo_wt_two`, `off_fst_zero`, `off_fst_one`,
+`off_snd_zero`, `off_snd_one`, `off_wt_zero`, `off_wt_one`, `angWord_pseudo`, `angWord_off`,
+`tendsto_pseudoKernel`, `offLimit`, `tendsto_offKernel`, `offLimit_ax`, `two_sq_le_normSq`,
+`off_angle_cone`, `offLimit_cone`, `law_of_window`, `wCov_comm`, `su2_pseudoscalar_pair_law`,
+`su2_offdiag_pair_law`, `su2_pseudoscalar_pair_neg`, `su2_offdiag_pair_cone`). *The laws of the
+pseudoscalar field and of a stress component of SU(2) at the scale of the lattice.* `|x|⁸` times
+the product of two entries of the lattice projection, less the product of the two limits, tends
+to zero along the cofinite filter of `ℤ⁴` (`tendsto_entry_mul`, `cornerFace_plane`, `pairPim`,
+`tendsto_pairEntries`, `sum_pairPim`). For two words, `|x|⁸` times their kernel less
+`3072 · angWord / (4π² |x|²)²` tends to zero, `angWord` the sum over the pairs of letters of the
+product of the weights times the two products of two limit numerators (`tendsto_wordKernel`).
+THE ANGULAR SUMS: with `Q = |x|²`, the sum of the pseudoscalar word with itself is `−Q²/768`,
+the same in every direction, and that of the word of the component `(0, 1)` of the stress field
+with itself is `(Q² − 2Q(x₀² + x₁²) + 8 x₀² x₁²)/512` (`angWord_pseudo`, `angWord_off`, with the
+letters of the two words: `pseudo_fst_zero`, `pseudo_fst_one`, `pseudo_fst_two`,
+`pseudo_snd_zero`, `pseudo_snd_one`, `pseudo_snd_two`, `pseudo_wt_zero`, `pseudo_wt_one`,
+`pseudo_wt_two`, `off_fst_zero`, `off_fst_one`, `off_snd_zero`, `off_snd_one`, `off_wt_zero`,
+`off_wt_one`). So `|x|⁸` times the kernel of two pseudoscalar fields tends to `−1/(4π⁴)`
+(`tendsto_pseudoKernel`), and `|x|⁸` times the kernel of two components `(0, 1)` of the stress
+field less `offLimit`, the number `3 (Q² − 2Q(x₀² + x₁²) + 8 x₀² x₁²)/(8π⁴ Q²)`, tends to zero
+(`tendsto_offKernel`); on the axis `0` that number is `−3/(8π⁴)`, and in the cone
+`15 Q ≤ 16 x₀²` it is at most `−3/(16π⁴)` (`offLimit_ax`, `two_sq_le_normSq`,
+`off_angle_cone`, `offLimit_cone`).
+
+THE LAWS AT THE SCALE OF THE LATTICE. For every `ε > 0` there is `T₀` such that for `t ≥ T₀`,
+an even side `M ≥ 16 t³⁶`, a setting `β ≥ t³⁰⁰`, every site `z` and every displacement `x` whose
+largest coordinate has a size between `t` and `8t − 1`, with `P` the pseudoscalar field and
+`T₀₁` the component `(0, 1)` of the stress field,
+
+    | |x|⁸ β² Cov( P(z), P(z + x) ) + 1/(4π⁴) |  ≤  ε,        | |x|⁸ β² Cov( T₀₁(z), T₀₁(z + x) ) − offLimit x |  ≤  ε
+
+(`su2_pseudoscalar_pair_law`, `su2_offdiag_pair_law`, with `law_of_window`, `wCov_comm`). Under
+the same conditions `|x|⁸ β² Cov(P(z), P(z + x)) ≤ −1/(8π⁴)` in every direction
+(`su2_pseudoscalar_pair_neg`), and `|x|⁸ β² Cov(T₀₁(z), T₀₁(z + x)) ≤ −3/(32π⁴)` in the cone
+`15 |x|² ≤ 16 x₀²` (`su2_offdiag_pair_cone`): both pairs are negative on the axis `0`. The
+number `T₀` is not computed. No hypothesis is taken beyond the window. No clause of the tower
+statement is concluded in these statements: the floors of its two clauses on these fields are
+asked at the rungs of the schedule, beyond the window.
+
+**Proven** (`PairCarry`, `pairCarry_of_levels`, `floor_of_level_and_carry`, `OnSupport`,
+`axisCentre`, `axisBump`, `axisBump_support`, `abs_div_sub_lt`, `abs_div_lt`, `cellGap_axis`,
+`floor_on_axisBump`, `pair_level_floor`, `su2_means_zero`, `su2_pseudoscalar_level`,
+`su2_offdiag_level`, `pseudoPair`, `stressPair`, `su2_pseudoscalar_floor_of_carry`,
+`su2_offdiag_floor_of_carry`, `su2_tunedTower_floors_of_carries`). *The floors of the reflected
+pairs of the pseudoscalar field and of a stress component of SU(2), from a carry.* `PairCarry`
+is THE CARRY OF A PAIR FROM BELOW WITHIN A FACTOR, AT ONE LEVEL: for a sequence `S_m` of
+functions of two points, spacings, sides, settings and a set of displacements (a cone), for
+every `T₀` there are a level `j` and a window `t ≥ T₀` with `16 t³⁶` at most the side and `t³⁰⁰`
+at most the setting of the level `j`, such that at all but finitely many rungs `m`, at every
+pair of points whose cells at the level `j` are between `t` and `8t − 1` apart with their gap
+in the cone, `S_m ≤ θ S_j`. It is a bound from one side, with a free factor `θ`. A carry with
+two-sided errors that tend to zero along windows that tend to infinity, at pairs where the
+value at the level is not positive, gives `PairCarry` with the factor `1/2`
+(`pairCarry_of_levels`). If `θ ≥ 0`, `S_j ≤ −c` on a set and `S_m ≤ θ S_j` on it at all large
+`m`, then `θ c ≤ −S_m` on the set at all large `m` (`floor_of_level_and_carry`).
+
+`axisBump` is a time-positive test function supported in the cube of the half side `r/64`
+about the point `axisCentre`, `(r/2, 0, 0, 0)`; on the support of its reflected pair
+(`OnSupport`) the two points differ by `r` in the time within `r/32` and by less than `r/32` in
+each other coordinate (`axisBump_support`), and for `r = 3 (t + 1) a` and `t ≥ 4` the gap of
+the cells of such a pair lies in the window and in the cone `15 |n|² ≤ 16 n₀²` (`cellGap_axis`,
+with `abs_div_sub_lt`, `abs_div_lt`). So a bound `−c` at a level on the window, with the carry,
+gives the floor `θ c ≤ −S_m` on the support of the reflected pair of that test function
+(`floor_on_axisBump`; the spacing `a` is positive, and the set of displacements of the carry
+holds that cone). The statements on SU(2) that follow are typed for a structure of compact
+connected simple Lie group on SU(2) and a faithful carrier of the group whose two plaquette
+functions are the character of the fundamental representation: Wilson's weight of SU(2) in the
+letters of the tower statement. The means of
+the pseudoscalar field and of the component `(0, 1)` of the stress field of SU(2) vanish at
+every site, every setting and every side (`su2_means_zero`).
+The laws at the scale of the lattice, read at the cells of two physical points: `a⁻⁸` times the
+pair of the pseudoscalar field is at most `−a⁻⁸ (1/(8π⁴)) / (256 t²)⁴ / β²`, and `β² a⁻⁸` times
+the pair of the stress component, in the cone, at most `−a⁻⁸ (3/(32π⁴)) / (256 t²)⁴`
+(`pair_level_floor`, `su2_pseudoscalar_level`, `su2_offdiag_level`). They hold for some
+`T₀ ≥ 4` at every `t ≥ T₀`, even side `M ≥ 16 t³⁶`, setting `β ≥ t³⁰⁰`, spacing `a > 0` and pair
+of points whose cells are between `t` and `8t − 1` apart; no further hypothesis is taken.
+
+THE FLOORS FROM THE CARRIES. `pseudoPair` and `stressPair` are the pairs of the two fields at
+the rung `m` of the tower: `a_m⁻⁸` times the mean under Wilson's weight of SU(2) of the product
+of the field at the cells of the two points, the stress pair times `β_m²`. If `PairCarry`
+holds for the pair of a field with a factor `θ > 0` (for the stress pair at the gaps in the
+cone), there are a time-positive test function and a number `c > 0` with `c` at most minus the
+pair of the rung `m` on the support of the reflected pair of the test function, at all large
+`m` (`su2_pseudoscalar_floor_of_carry`, `su2_offdiag_floor_of_carry`; the length of the
+schedule is positive). So, along a schedule of two loops with a positive length and positive
+settings, for the tuned tower with a positive diagonal stress factor, if `PairCarry` holds for
+the pseudoscalar pair and for the stress pair with positive factors, the two floors of the
+reflected two-point functions of the tuned tower hold at all large rungs: the two clauses of
+the tower statement on these fields
+(`su2_tunedTower_floors_of_carries`). The two carries are hypotheses. No statement of the
+library concludes `PairCarry`, and without it no clause of the tower statement is concluded
+here.
+
+**Proven** (`curvQuadRaw_eq_bilinear`, `corner_false`, `diff_eq`, `cornerWordField`,
+`continuous_cornerWordField`, `cornerWordKernel`, `letterSize`, `letterSize_nonneg`,
+`cornerWord_pair`, `all_cornerWord_pairs`, `diffWord`, `diff_field`, `continuous_diff`,
+`diff_size`, `sq_wCov_fields`, `diff_pair`, `all_diff_pairs`, `sum_letters_pairPim`,
+`tendsto_cornerWordKernel`, `diff_fst_zero`, `diff_fst_one`, `diff_snd_zero`, `diff_snd_one`,
+`diff_wt_zero`, `diff_wt_one`, `angWord_diff`, `diffLimit`, `tendsto_diffKernel`,
+`diff_angle_cone`, `diffLimit_cone`, `su2_curvDiff_pair_law`, `su2_curvDiff_pair_cone`). *The
+law of the difference of two curvature components of SU(2), at the scale of the lattice.* For
+every continuous unitary representation of a group, every four directions and every site, the
+raw curvature quadratic `latticeCurvQuadRaw` is twice the bilinear of the character at the two
+oriented plaquettes of the site (`curvQuadRaw_eq_bilinear`; the corner plaquette at the corner
+with every sign false is the oriented plaquette of the site, `corner_false`). So for SU(2) the
+difference `D` of the curvature components `(0 1 2 3)` and `(0 2 3 1)`, the field
+`ivfsWeylCurvDiff`, is `2 bil(P₀₁, P₂₃) + 2 bil(P₀₂, P₁₃)` (`diff_eq`), and `β D` is the field
+of the word `diffWord`, with the letters `(01, 23)` and `(02, 13)` of the weight `2`, at the
+one corner with every sign false (`diff_field`, `continuous_diff`; `diff_fst_zero`,
+`diff_fst_one`, `diff_snd_zero`, `diff_snd_one`, `diff_wt_zero`, `diff_wt_one`).
+
+`cornerWordField` is the field of a word at one corner of the unit cube of a site
+(`continuous_cornerWordField`), `cornerWordKernel` the kernel of the pair of two such fields,
+and `letterSize` the sum of the sizes of the weights of the letters of a word
+(`letterSize_nonneg`; it is `4` for `diffWord`, `diff_size`). In one chart the covariance of
+the fields of two words at two corners is the kernel within the product of the two letter
+sizes times the cost of a pair of two bilinears, and on the power window `t¹⁸` times the error
+is bounded (`cornerWord_pair`, `all_cornerWord_pairs`); the same holds for `β²` times the
+covariance of two fields `D` (`sq_wCov_fields`, `diff_pair`, `all_diff_pairs`). The chart
+statements take an even side `M = 2m` with `m ≥ 2`, `β > 0`, a chart with `width r ≤ M`,
+`2d + 2K + 1 < r`, `K ≥ 1` and `32 (lineLength K)³ ≤ β`, and displacements with
+`|x|_∞ + 1 ≤ 2d`; the statements on the power window take an even side `M = 2m` with `m ≥ 2`,
+`t ≥ 2`, `16 t³⁶ ≤ M`, `t³⁰⁰ ≤ β` and displacements with `|x|_∞ + 1 ≤ 8t`. `|x|⁸` times
+the kernel of two words at two corners, less `12 angWord / (4π² |x|²)²`, tends to zero along
+the sites (`tendsto_cornerWordKernel`, `sum_letters_pairPim`), and the angular sum of the word
+of the difference with itself is
+
+    1024 (x₀² x₃² + x₁² x₂²) − 128 ((x₀² + x₃²)² + (x₁² + x₂²)²)        (`angWord_diff`).
+
+With `diffLimit` the number `3 (256 (x₀² x₃² + x₁² x₂²) − 32 ((x₀² + x₃²)² + (x₁² + x₂²)²))`
+over `π⁴ |x|⁴`, `|x|⁸` times the kernel of two differences less `diffLimit` tends to zero
+(`tendsto_diffKernel`), and in the cone `15 |x|² ≤ 16 x₀²` it is at most `−51/π⁴`
+(`diff_angle_cone`, `diffLimit_cone`). So for every `ε > 0` there is `T₀` such that for
+`t ≥ T₀`, an even side `M = 2m ≥ 16 t³⁶` with `m ≥ 2`, `β ≥ t³⁰⁰`, every site `z` and every
+displacement `x` with `t ≤ |x|_∞ ≤ 8t − 1`,
+
+    | |x|⁸ β² Cov(D(z), D(z + x)) − diffLimit x |  ≤  ε        (`su2_curvDiff_pair_law`),
+
+and in the cone, under the same conditions with another `T₀`, `|x|⁸ β²` times the covariance is
+at most `−48/π⁴` (`su2_curvDiff_pair_cone`). The law is at the scale of the lattice, for
+Wilson's weight of SU(2) with the character of the fundamental representation, with
+no hypothesis beyond the power window. No clause of the tower statement is concluded: a floor
+of the reflected pair of this field at a fixed physical separation is asked with the factor of
+the fourth kind of the argued paragraph of this subsection, and no carry of the pair is held.
+
+**Proven** (`stressDiagSign`, `stressDiagSign_of_ne`, `stressDiagSign_symm`,
+`stressDiagSign_mul_self`, `abs_stressDiagSign`, `stressDiagSign_perm`,
+`plaqStressTensorFieldCov`, `plaqStressTensorFieldCov_diag`, `plaqStressTensorFieldCov_of_ne`,
+`plaqStressTensorField_self_eq`, `plaqStressTensorFieldCov_self_eq`,
+`abs_plaqStressTensorFieldCov`, `plaqStressTensorFieldCov_mul_self`, `latSymDiffStressCov`,
+`latSymDiffStressCov_eq`, `latSymDivStressCov`, `latSymDivStressCov_eq`,
+`sum_latSymDivStressCov_eq_zero`, `continuous_plaqStressTensorFieldCov`,
+`plaqStressTensorFieldCov_shift`, `plaqStressTensorFieldCov_gaugeTransform`,
+`plaqStressTensorFieldCov_gauge_inv`, `plaqStressTensorFieldCov_local`,
+`plaqStressTensorFieldCov_symm`, `sum_diag_plaqStressTensorFieldCov_eq_zero`,
+`plaqStressTensorFieldCov_actConf`, `plaqStressTensorFieldCov_actConfIso`,
+`ymExpect4D_stressCov_eq_zero`, `ymExpect4D_scalar_mul_stressCov_same_site_eq_zero`,
+`sum_torus_plaqStressCov00`, `hasDerivAt_log_anisoWilsonPartition4D_stressCov00`). *The lattice
+stress field with the sign of its four diagonal components changed.* `stressDiagSign μ ν` is
+`−1` at `μ = ν` and `1` otherwise; it is symmetric, its square is `1`, its absolute value is
+`1`, and a permutation of the axes does not change it (`stressDiagSign_of_ne`,
+`stressDiagSign_symm`, `stressDiagSign_mul_self`, `abs_stressDiagSign`, `stressDiagSign_perm`).
+`plaqStressTensorFieldCov` is that sign times `plaqStressTensorField`: off the diagonal it is
+the field as defined, on the diagonal it is minus the field as defined
+(`plaqStressTensorFieldCov_of_ne`, `plaqStressTensorFieldCov_diag`). A diagonal component of
+the field as defined is the sum of the plane averages through its axis less a quarter of the
+sum of all plane averages, and that of the changed field is the same difference with the sign
+changed (`plaqStressTensorField_self_eq`, `plaqStressTensorFieldCov_self_eq`). The two fields
+have one absolute value, and a product of two values of one component is the same for both
+(`abs_plaqStressTensorFieldCov`, `plaqStressTensorFieldCov_mul_self`): a statement that reads a
+component only through such a product, or through its absolute value, does not see the change.
+
+THE LAWS CARRIED OVER. The changed field is continuous in the configuration, is carried by the
+shifts as the field as defined is, is unchanged by the gauge transformations, reads the links
+near its site alone, is symmetric in its two indices, and the sum of its four diagonal
+components is zero (`continuous_plaqStressTensorFieldCov`, `plaqStressTensorFieldCov_shift`,
+`plaqStressTensorFieldCov_gaugeTransform`, `plaqStressTensorFieldCov_gauge_inv`,
+`plaqStressTensorFieldCov_local`, `plaqStressTensorFieldCov_symm`,
+`sum_diag_plaqStressTensorFieldCov_eq_zero`). Under the 384 signed permutations of the axes it
+takes the two axis signs of the field as defined (`plaqStressTensorFieldCov_actConf`,
+`plaqStressTensorFieldCov_actConfIso`): a signed permutation carries a diagonal component to a
+diagonal component, so that law holds for either sign of the diagonal and does not tell the two
+fields apart. The expectation of a component is zero, and so is the expectation of its product
+with the cell field at one site (`ymExpect4D_stressCov_eq_zero`,
+`ymExpect4D_scalar_mul_stressCov_same_site_eq_zero`).
+
+THE DIFFERENCES. `latSymDiffStressCov` is the symmetric lattice difference of a component of
+the changed field, the sign times that of the field as defined (`latSymDiffStressCov_eq`).
+`latSymDivStressCov` is its sum over the second index: the sum for the field as defined less
+twice its diagonal term (`latSymDivStressCov_eq`). Its sum over the torus is zero
+(`sum_latSymDivStressCov_eq_zero`).
+
+THE COMPONENT `0 0`. The sum over the torus of the component `0 0` of the changed field is the
+sum of the characters of the three planes without the axis `0` less that of the three planes
+through it, over `2 s 1` (`sum_torus_plaqStressCov00`). Raising the weight of the planes through
+the axis `0` and lowering that of the others moves the logarithm of the partition function by
+MINUS `2 s 1` times the expectation of that sum
+(`hasDerivAt_log_anisoWilsonPartition4D_stressCov00`).
+
+The hypotheses: for the continuity, a continuous plaquette function; for the law under the
+gauge transformations, a plaquette function that is a class function
+(`plaqStressTensorFieldCov_gaugeTransform`) or the plaquette function of a carrier of the gauge
+group (`plaqStressTensorFieldCov_gauge_inv`); for the symmetry, for the laws under the signed
+permutations and for the sum over the torus, a plaquette function that is a class function and
+is unchanged by the inverse; under a signed permutation the sides of the two tori are carried
+into each other by its permutation (`plaqStressTensorFieldCov_actConf`), and
+`plaqStressTensorFieldCov_actConfIso` is the law on a cubic torus; the sums over a torus are
+over a torus of positive sides; for the two expectations, a carrier of the gauge group on a
+cubic torus of a positive side; for the response, a continuous plaquette function that is a
+class function, is unchanged by the inverse and has `s 1 ≠ 0`, on a torus of positive sides. No
+statement here reads a limit of the spacing, and no row of the target or of a tower is changed.
+
+**Proven** (`sum_latSymDiffStressCov_eq_zero`, `continuous_shiftConfig_stressCov`,
+`ymExpect4D_pseudoscalar_mul_stressCov_same_site_eq_zero`,
+`hasDerivAt_anisoWilsonExpect4D_cube4_stressCov00`, `ymExpect4D_latSymDiffStressCov_mul`,
+`ymExpect4D_latSymDivStressCov_mul`, `ymExpect4D_latSymDivStressCov_mul_shiftInv_eq_zero`,
+`plaqStressTensorFieldCov_su2ShearWitnessConfig`,
+`plaqStressTensorFieldCov_su2AnisoWitnessConfig`). *Further laws of the lattice stress field
+with the sign of its diagonal changed.* These are the laws of the field as defined that the
+modules below the target and the tower call by name, in the form for the changed field. The sum
+over the torus of one symmetric difference of the changed field is zero
+(`sum_latSymDiffStressCov_eq_zero`). The expectation of the product of the pseudoscalar field
+and a component of the changed field at one site is zero
+(`ymExpect4D_pseudoscalar_mul_stressCov_same_site_eq_zero`).
+
+THE RESPONSE OF AN EXPECTATION. For a continuous observable `O`, raising the weight of the
+planes through the axis `0` and lowering that of the others moves the expectation of `O` by
+MINUS `2 s 1` times the expectation of the sum over the torus of the component `0 0` of the
+changed field times `O`, and the logarithm of the partition function has the slope `0` there
+(`hasDerivAt_anisoWilsonExpect4D_cube4_stressCov00`). For the field as defined the same slope
+has the sign `+`.
+
+THE DIFFERENCES AGAINST AN OBSERVABLE. The shift of a configuration by a site is continuous
+(`continuous_shiftConfig_stressCov`). For a continuous plaquette function and a continuous
+observable `O`, the expectation of the symmetric difference of a component of the changed field
+times `O` is half the expectation of the component at the site times the difference of the two
+shifts of `O` (`ymExpect4D_latSymDiffStressCov_mul`); the sum over the second index is the same
+law for `latSymDivStressCov` (`ymExpect4D_latSymDivStressCov_mul`); and against an observable
+that the shifts do not change that sum has the expectation zero
+(`ymExpect4D_latSymDivStressCov_mul_shiftInv_eq_zero`). The proof is the invariance of the
+expectation under the shifts with the law of the changed field under a shift.
+
+TWO CONTROLS. At the shear witness of SU(2) the component `(0, 1)` of the changed field is
+`1/2`, the value of the field as defined (`plaqStressTensorFieldCov_su2ShearWitnessConfig`). At
+the anisotropic witness its four diagonal components are `3/4`, `−1/4`, `−1/4`, `−1/4`, where
+those of the field as defined are `−3/4`, `1/4`, `1/4`, `1/4`
+(`plaqStressTensorFieldCov_su2AnisoWitnessConfig`): the two fields differ there.
+
+The hypotheses: for the product with the pseudoscalar field and for the response of an
+expectation, a carrier of the gauge group on a cubic torus of a positive side, and `s` in the
+slope is the plaquette function of the carrier; for the differences against an observable, a
+torus of positive sides with the hypotheses named there; at the two witnesses, a side of the
+torus at least `2`. No statement here reads a limit of the spacing, and no row of the target or
+of a tower is changed.
+
+**Proven** (`normSq_exp_mul_I_add_zero`, `dgl`, `dgl_val`, `dgl_mul`, `dgl_zero`, `dgl_inv`,
+`dgl_conj`, `wilsonPlaq_dgl`, `wilsonPlaq_one_eq_two`, `curvBilinear_dgl`, `fld`, `fld_self`,
+`fld_smul`, `linAngle`, `linConf`, `one_ne_zero_zmod_cube4`, `cubeShiftSite_zero_apply_of_false`,
+`linAngle_shift`, `plaquetteHolonomy4D_linConf`, `orientedCornerPlaq_linConf_of_lt`,
+`orientedCornerPlaq_linConf`, `card_corners`, `cubePlanePlaqAvg_linConf`,
+`plaqStressTensorField_linConf_of_ne`, `plaqStressTensorField_linConf_self`,
+`cos_eq_one_sub_two_sin_half_sq`, `sum_ite_ne`, `sum_sum_ite_ne`,
+`plaqStressTensorField_linConf_self_sin`, `tendsto_sin_mul_div`, `tendsto_sin_mul_sin_div_sq`,
+`tendsto_sin_half_sq_div_sq`, `tendsto_plaqStressTensorField_linConf_of_ne`,
+`tendsto_plaqStressTensorField_linConf_self`, `stressOfField`,
+`tendsto_plaqStressTensorField_linConf`, `tendsto_plaqStressTensorFieldCov_linConf`, `stressMat`,
+`stressMat_apply`, `stressMat_conj`, `fldMat_conj`, `fld_matrix`, `secondOrderSignChanged`,
+`secondOrderAsDefined`, `tendsto_plaqStressTensorFieldCov_matrix`,
+`tendsto_plaqStressTensorField_matrix`, `secondOrderSignChanged_conj`,
+`tendsto_plaqStressTensorFieldCov_turned`, `turn34`, `pot13`, `turn34_transpose_mul`,
+`turn34_mul_transpose`, `stressMat_pot13`, `secondOrderAsDefined_pot13`,
+`secondOrderAsDefined_turned_apply`, `turned_secondOrderAsDefined_apply`,
+`secondOrderAsDefined_turn_ne`, `exists_turn_secondOrderAsDefined_ne`, `shearPot`,
+`plaqStressTensorField_linConf_shearPot`). *The lattice stress field of SU(2) on constant fields
+of one colour, and the law of a tensor at the second order.* `dgl θ` is the diagonal member of
+SU(2) with the entries `exp (iθ)` and `exp (−iθ)` (`normSq_exp_mul_I_add_zero`, `dgl_val`). Two
+such members multiply by adding their angles, the angle `0` gives the unit, the inverse has the
+angle `−θ`, and conjugation by one of them fixes every other (`dgl_mul`, `dgl_zero`, `dgl_inv`,
+`dgl_conj`). The character of `dgl θ` is `2 cos θ` (`wilsonPlaq_dgl`, `wilsonPlaq_one_eq_two`),
+and the bilinear curvature of `dgl x` and `dgl y` is `4 sin x sin y` (`curvBilinear_dgl`).
+
+A CONSTANT FIELD OF ONE COLOUR. A potential `a` is a table of sixteen real numbers `a κ ν`. The
+configuration `linConf a` puts on the link `(y, ν)` the member `dgl` of the angle `linAngle`,
+the sum of the `a κ ν` over the axes `κ` with `y κ ≠ 0`, and `fld a μ ν` is `a μ ν − a ν μ`
+(`fld_self`, `fld_smul`). On a torus of a side at least `2`, a step along the axis `μ` from a
+site with `y μ = 0` adds `a μ ν` to the angle (`linAngle_shift`, with `one_ne_zero_zmod_cube4`,
+`cubeShiftSite_zero_apply_of_false`); so the plaquette of every face of the unit cube at `0` in
+a plane `(μ, ν)`, `μ < ν`, is `dgl (fld a μ ν)` (`plaquetteHolonomy4D_linConf`), and so is every
+corner plaquette of that cube, at each of its sixteen corners and for every `μ`, `ν`
+(`orientedCornerPlaq_linConf_of_lt`, `orientedCornerPlaq_linConf`, from
+`orientedCornerPlaq_eq_of_const_comm`; `card_corners`).
+
+THE EXACT VALUES. At the cube at `0` of such a torus the average of the plane `(μ, ν)`, `μ ≠ ν`,
+is `cos (fld a μ ν)` (`cubePlanePlaqAvg_linConf`). For `μ ≠ ν` the component `(μ, ν)` of the
+lattice stress field `plaqStressTensorField` is
+
+    (1/2) Σ_α sin (fld a μ α) · sin (fld a ν α)        (`plaqStressTensorField_linConf_of_ne`).
+
+The component `(μ, μ)` is the sum of the averages of the three planes through `μ` less a quarter
+of the sum of the averages of the twelve ordered planes (`plaqStressTensorField_linConf_self`),
+which is
+
+    (1/2) Σ_{α, β} sin² (fld a α β / 2) − 2 Σ_α sin² (fld a μ α / 2)        (`plaqStressTensorField_linConf_self_sin`),
+
+by `cos_eq_one_sub_two_sin_half_sq` and the two counts `sum_ite_ne`, `sum_sum_ite_ne`.
+
+THE SECOND ORDER. Take the potential `t a` and let `t` tend to `0` through `t ≠ 0`; the sines
+have the limits of `tendsto_sin_mul_div`, `tendsto_sin_mul_sin_div_sq`,
+`tendsto_sin_half_sq_div_sq`. Let `stressOfField` be the tensor of a field `f`,
+
+    stressOfField f μ ν  =  Σ_α f μ α · f ν α  −  (1/4) δ_μν Σ_{α, β} (f α β)².
+
+Over `t²` the field as defined tends to `(1/2) stressOfField (fld a) μ ν` off the diagonal
+(`tendsto_plaqStressTensorField_linConf_of_ne`) and to MINUS `(1/2) stressOfField (fld a) μ μ`
+on it (`tendsto_plaqStressTensorField_linConf_self`). With `stressDiagSign`, the sign `−1` at
+`μ = ν` and `+1` otherwise, it tends to that sign times `(1/2) stressOfField (fld a) μ ν`
+(`tendsto_plaqStressTensorField_linConf`). The field with the sign of its diagonal components
+changed, `plaqStressTensorFieldCov` of the module
+`LatticeStressFieldWithTheSignOfItsDiagonalComponentsChanged4D`, tends over `t²` to
+`(1/2) stressOfField (fld a) μ ν` at all sixteen components, with the one constant `1/2`
+(`tendsto_plaqStressTensorFieldCov_linConf`).
+
+THE LAW OF A TENSOR. For a real matrix `F` of four rows let `stressMat F` be
+`F Fᵀ − (1/4) tr (F Fᵀ)`; its entries are `stressOfField` of the entries of `F` (`stressMat`,
+`stressMat_apply`). For every matrix `R` with `Rᵀ R = 1` and `R Rᵀ = 1`,
+
+    stressMat (R F Rᵀ)  =  R (stressMat F) Rᵀ        (`stressMat_conj`),
+
+and the field of the turned potential is the turned field (`fldMat_conj`, `fld_matrix`).
+`secondOrderSignChanged A` is `(1/2) stressMat (A − Aᵀ)`, and `secondOrderAsDefined A` is the
+same matrix with the sign of its diagonal entries changed; they are the limits of the two fields
+at the potential `A` (`tendsto_plaqStressTensorFieldCov_matrix`,
+`tendsto_plaqStressTensorField_matrix`). So the second order of the field with the sign changed
+turns as a tensor under EVERY orthogonal matrix,
+
+    secondOrderSignChanged (R A Rᵀ)  =  R (secondOrderSignChanged A) Rᵀ        (`secondOrderSignChanged_conj`),
+
+and at the turned potential `R A Rᵀ` that field over `t²` tends to the entries of the turned
+matrix (`tendsto_plaqStressTensorFieldCov_turned`).
+
+THE FIELD AS DEFINED DOES NOT KEEP THAT LAW. Let `pot13` be the potential with the one entry `1`
+at `(1, 3)`, and `turn34` the turn in the plane `(1, 2)` with the cosine `3/5` and the sine
+`4/5`, an orthogonal matrix (`turn34_transpose_mul`, `turn34_mul_transpose`). The tensor of the
+field of `pot13` is diagonal with the entries `−1/2`, `1/2`, `−1/2`, `1/2` (`stressMat_pot13`),
+and the second order of the field as defined is diagonal with `1/4`, `−1/4`, `1/4`, `−1/4`
+(`secondOrderAsDefined_pot13`). At the turned potential its entry `(1, 2)` is `6/25`
+(`secondOrderAsDefined_turned_apply`); the entry `(1, 2)` of the turned matrix is `−6/25`
+(`turned_secondOrderAsDefined_apply`). The two matrices differ
+(`secondOrderAsDefined_turn_ne`): there are an orthogonal matrix and a potential at which the
+second order of the field as defined is not the turned matrix
+(`exists_turn_secondOrderAsDefined_ne`).
+
+A CONTROL. At the potential `shearPot`, with `π/2` at the entries `(0, 2)` and `(1, 2)`, the
+component `(0, 1)` of the field as defined is `1/2` (`plaqStressTensorField_linConf_shearPot`),
+the value of the witness `plaqStressTensorField_su2ShearWitnessConfig`.
+
+The hypotheses are a side of the torus at least `2` and, for the law of a tensor, `Rᵀ R = 1` and
+`R Rᵀ = 1`. The statements are on the configurations `linConf` at the cube at `0`: they read no
+measure, no limit of the spacing and no field of several colours. The target and the tower read
+the field as defined at their stress rows, with one positive multiplier off the diagonal and one
+on it, where a trace term is added; no row is changed here, and no clause of the target or of
+the tower statement is concluded.
+
+**Proven** (`rowOf`, `rowOf_apply_self`, `rowOf_apply_of_ne`, `rowOf_of_diagonal`,
+`rowSecondOrder`, `rowSecondOrder_turned_apply`, `secondOrderAsDefined_pot13_of_ne`,
+`rowSecondOrder_pot13`, `turned_rowSecondOrder_apply`, `rowSecondOrder_turn_entry_iff`,
+`rowSecondOrder_turn_ne_of_pos`, `exists_turn_rowSecondOrder_ne_of_pos`,
+`neg_of_rowSecondOrder_turns`, `rowSecondOrder_neg_eq`, `signChanged_row_turns`,
+`rowSecondOrder_neg_turns`, `tendsto_stressRow_linConf`). *No pair of positive multipliers
+makes the second order of the stress row turn as a tensor.* The stress row of the target and of
+a tower is one multiplier on the diagonal and one off it times the lattice field as defined,
+with a term added on the diagonal. On a matrix `S` of four rows, `rowOf` with the multipliers
+`z_d`, `z_o` and a number `c` has the entries `z_d * S μ μ + c` on the diagonal and
+`z_o * S μ ν` off it (`rowOf_apply_self`, `rowOf_apply_of_ne`); on a diagonal matrix it is
+`z_d` times the matrix plus `c` times the unit matrix, and the off-diagonal multiplier is not
+read (`rowOf_of_diagonal`). `rowSecondOrder` is that row on the matrix `secondOrderAsDefined`
+at a potential `A`, the second order of the field as defined, with the term `q A` on the
+diagonal; `q` is any function of the potential.
+
+THE ONE ENTRY. Take the turn `turn34` and the potential `pot13`. The second order of the field
+as defined at `pot13` is a diagonal matrix (`secondOrderAsDefined_pot13_of_ne`), so the row
+there is `z_d` times it plus `q pot13` times the unit matrix (`rowSecondOrder_pot13`), and the
+turn of the unit matrix is the unit matrix. With `R = turn34` and `A = pot13`, whatever the
+term `q`,
+
+    rowSecondOrder z_d z_o q (R A Rᵀ) 1 2  =  z_o * (6/25)        (`rowSecondOrder_turned_apply`),
+    (R (rowSecondOrder z_d z_o q A) Rᵀ) 1 2  =  −(z_d * (6/25))        (`turned_rowSecondOrder_apply`):
+
+the entry `(1, 2)` of the row at the turned potential reads the off-diagonal multiplier, and
+that of the turned row reads the diagonal multiplier alone. The two entries are equal if and
+only if `z_o = −z_d` (`rowSecondOrder_turn_entry_iff`).
+
+NO PAIR OF POSITIVE MULTIPLIERS. With `0 < z_d` and `0 < z_o`, for every term `q`, the row at
+the turned potential is not the turned row (`rowSecondOrder_turn_ne_of_pos`): there are an
+orthogonal matrix and a potential at which the second order of the row does not turn as a
+tensor (`exists_turn_rowSecondOrder_ne_of_pos`). If the second order of the row turns as a
+tensor under every orthogonal matrix at every potential, then `z_o = −z_d`
+(`neg_of_rowSecondOrder_turns`).
+
+THE ROW WITH OPPOSITE SIGNS. With the multiplier `−z` on the diagonal and `z` off it, the row is
+`z` times the matrix `secondOrderSignChanged` at `A` plus `q A` times the unit matrix
+(`rowSecondOrder_neg_eq`): the row of the field with the sign of its diagonal components
+changed, with ONE multiplier. For a term `q` with `q (R A Rᵀ) = q A` at every orthogonal `R`,
+that matrix turns as a tensor under every orthogonal matrix (`signChanged_row_turns`), and so
+does the row with opposite signs (`rowSecondOrder_neg_turns`).
+
+THE LATTICE ROW. On a torus of a side at least `2`, at the configurations `linConf` with the
+potential `t A`, take the row of the lattice field as defined with the multiplier `z_d` and a
+term `g t` on the diagonal and the multiplier `z_o` off it. As `t` tends to zero through values
+that are not zero, the row over `t²` tends, at each of the sixteen components, to the entry of
+`rowOf` on the second order of the field as defined, with the number `c`, when `g t / t²` tends
+to `c` in the same limit (`tendsto_stressRow_linConf`).
+
+The hypotheses are those named at each statement. The statements are on configurations, on the
+constant fields of one colour of SU(2): they read no measure and no limit of the spacing. The
+term on the diagonal is a free function, and the second order of the trace term of a tower is
+not computed. No row of the target or of a tower is changed here, and no clause of the target
+or of the tower statement is concluded.
+
 ### 8.5 The single-schedule complete-theory assembly across all twenty simple Lie families
 
 **Proven** (`clayComplete4D_of_subExpMGF_fourLayer_at`,
@@ -20028,6 +26469,8 @@ these hypotheses the grounded theory has the mass gap `log(20/17) / ℓ_conf > 0
 ultraviolet cold-tilt sandwich above `β_uv`, and, along every cold two-loop schedule, the four
 statements on the fields and the thirteen dynamical clauses
 (`completeTheory_of_one_cold_box_and_sandwich`).
+(Argued after item (iii) of 8.4: at the class law as typed the thirteen clauses have no common
+witness; they are meant at the class law retyped there.)
 (ii) For all compact connected simple Lie groups at once
 (`clayStatements4D_of_one_cold_schedule_per_group`,
 `clayStatements4D_of_one_cold_box_per_group`): suppose that every such group `(G, L)` has a
@@ -20101,6 +26544,8 @@ while any terminal hot boundary above `1/80` refutes `Wall1GroundedColdRoute4D F
 `complete_on_one_torus_sequence`, `mixed_of_one_free_tower`, `complete_on_diagonal`). The
 assembly (i)(a) of the first block of this subsection asks the four reduced forms on the tori
 of every exponent `K m ≥ K_min` and the thirteen dynamical clauses for every faithful carrier.
+(Argued after item (iii) of 8.4: at the class law as typed the thirteen clauses have no common
+witness; they are meant at the class law retyped there.)
 One sequence of exponents and one carrier are enough. Let `Z_m` be the normalisation
 `canonicalCubeScale` of the cube field at the spacing of the rung `m`, for a constant `c > 0`,
 a length `ℓ > 0` and a base side `M ≥ 1`. If `K m ≥ m` at every rung, then for every power `p`
@@ -20132,6 +26577,8 @@ sequence (`mixed_of_one_free_tower`; the clauses are
 schedule of 6.2), `FourScalarBounds` along it and the thirteen dynamical clauses along it give
 an inhabitant of `GroundedYangMills4D G L`, an inhabitant of `ClayCompleteYangMills4D G L` and
 an inhabitant of `ClayCompleteFaithfulYangMills4D G F` (`complete_on_diagonal`).
+(Argued after item (iii) of 8.4: at the class law as typed the thirteen clauses have no common
+witness; they are meant at the class law retyped there.)
 
 **Proven** (`carrier_exp_plaquette_deficit_le`, `carrier_plaquette_largeField`,
 `simple_exp_plaquette_deficit_le`, `simple_plaquette_largeField`, `carrier_annulus`,
@@ -20273,6 +26720,8 @@ two-import bridge links every repaired Wall-1 cold route and single-anchor summa
 along `dyadicLastColdSchedule` directly into `UnboundedCold`, unique transmuted `Λ > 0`,
 `GroundedYangMills4D`, `ClayCompleteYangMills4D`, and `ClayCompleteFaithfulYangMills4D`, paired
 with a terminal-hot refutation (8.5).
+(Argued after item (iii) of 8.4: at the class law as typed the thirteen clauses have no common
+witness; they are meant at the class law retyped there.)
 
 ### 8.7 Where each name stands
 
@@ -20297,6 +26746,20 @@ with a terminal-hot refutation (8.5).
 | `sqrt_sum_sq_add_le`, `embedded_deficit_eq`, `embedded_deficit_nonneg`, `sqrt_deficit_mul_le`, `embedded_cube_bianchi`, `embedded_exp_plaquette_deficit_le`, `entryIdx`, `carrierEmbed`, `carrierEmbed_continuous`, `carrierEmbed_dist_sq`, `carrier_exp_plaquette_deficit_le`, `carrier_plaquette_largeField`, `simple_exp_plaquette_deficit_le`, `simple_plaquette_largeField`, `third_axis`, `carrier_annulus`, `carrier_diagonal`, `ordersAbove`, `carrier_orders_all_radii`, `carrier_spanning_estimate` | `FullPlaquetteExponentAndSpanningAnnulusEstimateForEveryFaithfulCarrier4D` |
 | `momentBound`, `secondMoment`, `carrier_plaquette_mgf`, `carrier_plaquette_deficit_mean_le`, `carrier_plaquette_moment_bound`, `carrier_cube_second`, `carrier_initial_second`, `carrierTarget`, `carrierSource`, `carrier_target_mass`, `carrier_uniform_start`, `carrier_schedule_lower`, `carrier_schedule_product`, `carrierRow`, `carrier_cube_bounded`, `carrier_cube_continuous`, `carrier_target_open`, `carrier_cumulative_criterion`, `carrier_run_estimate`, `carrier_marked_estimate`, `carrier_excision_sum` | `PlaquetteMomentsAndTheShellEnergyRunForEveryFaithfulCarrier4D` |
 | `carrier_const_exp_cube`, `carrier_plaqDeficit_moments`, `carrier_cube_moments`, `carrier_stress_moment_dichotomy`, `carrier_subtractedPlaqCombo_subWeibull_mgf_evenBox`, `carrier_hexp_even`, `carrier_coldPair_mgf` | `ConstantPrefactorPlaquetteBoundForEveryCarrierAndItsConsumers4D` |
+| `entry_mul`, `chi_pair_mul`, `curvBilinear_pair`, `curvBilinear_eq_sum_coordinate`, `curvBilinear_conj`, `curvBilinear_eq_sum_reading`, `curvBilinear_self`, `sq_curvBilinear_le`, `chi_sq_le`, `sq_curvBilinear_le_defects`, `stress_offDiag_eq_readings`, `cornerDualDensity_eq_readings`, `pseudoscalar_eq_readings` | `BilinearCurvatureOfSU2AsTheDotProductOfThePauliReadingsOfItsTwoPlaquettes4D` |
+| `two_sub`, `three_add`, `four_add`, `four_sub`, `move_swap`, `double_move`, `same_kick`, `sum_double_kick`, `kick_cross_deriv`, `cross`, `cross_cont`, `field_cross_deriv`, `cross_square`, `face_dot`, `defect_dot`, `field_cost`, `flux_cost`, `cross_cost`, `cycle_normal`, `dot_pair`, `dot_scaled`, `triple_identity`, `cross_identity`, `framePrice`, `frame_shift`, `localPrice`, `leg_bound`, `triple`, `tripleRowPrice`, `triple_row`, `triple_cycle`, `tripleSource`, `tripleForm`, `tripleForm_apply`, `tripleForm_row`, `tripleForm_cycle`, `crossed`, `crossRowPrice`, `crossed_row`, `crossed_cycle`, `crossSource`, `crossForm`, `crossForm_apply`, `crossForm_row`, `crossForm_cycle`, `tripleTail`, `tripleForm_tail`, `crossTail`, `crossForm_tail`, `tripleLapPrice`, `tripleContactPrice`, `triple_contact`, `crossLapPrice`, `crossContactPrice`, `cross_contact`, `four_current`, `four_current_cross` | `WickEstimateForFourSignedWilsonCurrentsOfTwoColoursInAnAxialChart4D` |
+| `baseCorner`, `base_left`, `base_right`, `base_else`, `shift_apply_self`, `shift_apply_ne`, `site_ff`, `site_tf`, `site_ft`, `site_tt`, `cornerPath`, `cornerTile`, `cornerPath_cont`, `corner_conj`, `two_steps`, `corner_frame`, `reading_conj`, `corner_bilinear`, `corner_pair` | `CornerBilinearsOfTheUnitCubeOfSU2AsPairsOfSignedCurrentsInTheAxialChart4D` |
+| `lawCov`, `lawCov_add_left`, `lawCov_add_right`, `lawCov_sum_left`, `lawCov_sum_right`, `lawCov_sum`, `lawCov_sq_le`, `abs_le_sqrt`, `prod_close`, `cornerOffset`, `cube_site`, `corner_bound`, `cube_box`, `cornerFace`, `cornerBil`, `cornerBil_cont`, `cornerPrice`, `cornerBil_pair`, `corr_entry`, `far_box`, `near_box`, `bilPairCost`, `pairSum_cost`, `bilinear_pair` | `PairOfTwoCornerBilinearsOfSU2InOneChartAndTheLatticeProjection4D` |
+| `lawCov_wsum`, `lawCov_smul`, `wCov_eq_lawCov`, `Word`, `wordField`, `continuous_wordField`, `pairEntries`, `wordKernel`, `wordSize`, `wordSize_nonneg`, `wordSize_eq`, `word_pair`, `chi_one`, `pseudoWord`, `offWord`, `pseudo_field`, `off_field`, `pseudo_size`, `off_size`, `sq_wCov_eq`, `pseudoscalar_pair`, `offdiag_pair` | `PairOfTwoWordsOfCornerBilinearsOfSU2InOneChartWithItsKernel4D` |
+| `outer_scale`, `width_scale`, `len_scale`, `flux_length`, `flux_scale`, `div_scale`, `cycle_scale`, `product_nn`, `second_nn`, `reciprocal`, `smooth_scale`, `change_scale`, `fluxOver_scale`, `invSq_scale`, `inv_scale`, `frame_scale`, `local_scale`, `tripleRow_scale`, `crossRow_scale`, `tripleLap_scale`, `crossLap_scale`, `tripleContact_scale`, `crossContact_scale`, `corner_scale`, `bil_scale`, `bil_bound`, `all_word_pairs`, `all_pseudoscalar_pairs`, `all_offdiag_pairs` | `ScaleOfThePairOfTwoWordsOfCornerBilinearsOfSU2OnThePowerWindow4D` |
+| `tendsto_entry_mul`, `cornerFace_plane`, `pairPim`, `angWord`, `tendsto_pairEntries`, `sum_pairPim`, `tendsto_wordKernel`, `pseudo_fst_zero`, `pseudo_fst_one`, `pseudo_fst_two`, `pseudo_snd_zero`, `pseudo_snd_one`, `pseudo_snd_two`, `pseudo_wt_zero`, `pseudo_wt_one`, `pseudo_wt_two`, `off_fst_zero`, `off_fst_one`, `off_snd_zero`, `off_snd_one`, `off_wt_zero`, `off_wt_one`, `angWord_pseudo`, `angWord_off`, `tendsto_pseudoKernel`, `offLimit`, `tendsto_offKernel`, `offLimit_ax`, `two_sq_le_normSq`, `off_angle_cone`, `offLimit_cone`, `law_of_window`, `wCov_comm`, `su2_pseudoscalar_pair_law`, `su2_offdiag_pair_law`, `su2_pseudoscalar_pair_neg`, `su2_offdiag_pair_cone` | `LawsOfThePseudoscalarFieldAndOfAStressComponentOfSU2AtTheScaleOfTheLattice4D` |
+| `PairCarry`, `pairCarry_of_levels`, `floor_of_level_and_carry`, `OnSupport`, `axisCentre`, `axisBump`, `axisBump_support`, `abs_div_sub_lt`, `abs_div_lt`, `cellGap_axis`, `floor_on_axisBump`, `pair_level_floor`, `su2_means_zero`, `su2_pseudoscalar_level`, `su2_offdiag_level`, `pseudoPair`, `stressPair`, `su2_pseudoscalar_floor_of_carry`, `su2_offdiag_floor_of_carry`, `su2_tunedTower_floors_of_carries` | `FloorsOfTheReflectedPairsOfThePseudoscalarAndStressFieldsOfSU2FromACarry4D` |
+| `curvQuadRaw_eq_bilinear`, `corner_false`, `diff_eq`, `cornerWordField`, `continuous_cornerWordField`, `cornerWordKernel`, `letterSize`, `letterSize_nonneg`, `cornerWord_pair`, `all_cornerWord_pairs`, `diffWord`, `diff_field`, `continuous_diff`, `diff_size`, `sq_wCov_fields`, `diff_pair`, `all_diff_pairs`, `sum_letters_pairPim`, `tendsto_cornerWordKernel`, `diff_fst_zero`, `diff_fst_one`, `diff_snd_zero`, `diff_snd_one`, `diff_wt_zero`, `diff_wt_one`, `angWord_diff`, `diffLimit`, `tendsto_diffKernel`, `diff_angle_cone`, `diffLimit_cone`, `su2_curvDiff_pair_law`, `su2_curvDiff_pair_cone` | `LawOfTheDifferenceOfTwoCurvatureComponentsOfSU2AtTheScaleOfTheLattice4D` |
+| `normSq_exp_mul_I_add_zero`, `dgl`, `dgl_val`, `dgl_mul`, `dgl_zero`, `dgl_inv`, `dgl_conj`, `wilsonPlaq_dgl`, `wilsonPlaq_one_eq_two`, `curvBilinear_dgl`, `fld`, `fld_self`, `fld_smul`, `linAngle`, `linConf`, `one_ne_zero_zmod_cube4`, `cubeShiftSite_zero_apply_of_false`, `linAngle_shift`, `plaquetteHolonomy4D_linConf`, `orientedCornerPlaq_linConf_of_lt`, `orientedCornerPlaq_linConf`, `card_corners`, `cubePlanePlaqAvg_linConf`, `plaqStressTensorField_linConf_of_ne`, `plaqStressTensorField_linConf_self`, `cos_eq_one_sub_two_sin_half_sq`, `sum_ite_ne`, `sum_sum_ite_ne`, `plaqStressTensorField_linConf_self_sin`, `tendsto_sin_mul_div`, `tendsto_sin_mul_sin_div_sq`, `tendsto_sin_half_sq_div_sq`, `tendsto_plaqStressTensorField_linConf_of_ne`, `tendsto_plaqStressTensorField_linConf_self`, `stressOfField`, `tendsto_plaqStressTensorField_linConf`, `tendsto_plaqStressTensorFieldCov_linConf`, `stressMat`, `stressMat_apply`, `stressMat_conj`, `fldMat_conj`, `fld_matrix`, `secondOrderSignChanged`, `secondOrderAsDefined`, `tendsto_plaqStressTensorFieldCov_matrix`, `tendsto_plaqStressTensorField_matrix`, `secondOrderSignChanged_conj`, `tendsto_plaqStressTensorFieldCov_turned`, `turn34`, `pot13`, `turn34_transpose_mul`, `turn34_mul_transpose`, `stressMat_pot13`, `secondOrderAsDefined_pot13`, `secondOrderAsDefined_turned_apply`, `turned_secondOrderAsDefined_apply`, `secondOrderAsDefined_turn_ne`, `exists_turn_secondOrderAsDefined_ne`, `shearPot`, `plaqStressTensorField_linConf_shearPot` | `LatticeStressFieldOfSU2OnConstantFieldsOfOneColourAndTheTensorLawAtSecondOrder4D` |
+| `rowOf`, `rowOf_apply_self`, `rowOf_apply_of_ne`, `rowOf_of_diagonal`, `rowSecondOrder`, `rowSecondOrder_turned_apply`, `secondOrderAsDefined_pot13_of_ne`, `rowSecondOrder_pot13`, `turned_rowSecondOrder_apply`, `rowSecondOrder_turn_entry_iff`, `rowSecondOrder_turn_ne_of_pos`, `exists_turn_rowSecondOrder_ne_of_pos`, `neg_of_rowSecondOrder_turns`, `rowSecondOrder_neg_eq`, `signChanged_row_turns`, `rowSecondOrder_neg_turns`, `tendsto_stressRow_linConf` | `NoPairOfPositiveMultipliersMakesTheSecondOrderOfTheStressRowTurnAsATensor4D` |
+| `stressDiagSign`, `stressDiagSign_of_ne`, `stressDiagSign_symm`, `stressDiagSign_mul_self`, `abs_stressDiagSign`, `stressDiagSign_perm`, `plaqStressTensorFieldCov`, `plaqStressTensorFieldCov_diag`, `plaqStressTensorFieldCov_of_ne`, `plaqStressTensorField_self_eq`, `plaqStressTensorFieldCov_self_eq`, `abs_plaqStressTensorFieldCov`, `plaqStressTensorFieldCov_mul_self`, `latSymDiffStressCov`, `latSymDiffStressCov_eq`, `latSymDivStressCov`, `latSymDivStressCov_eq`, `sum_latSymDivStressCov_eq_zero`, `continuous_plaqStressTensorFieldCov`, `plaqStressTensorFieldCov_shift`, `plaqStressTensorFieldCov_gaugeTransform`, `plaqStressTensorFieldCov_gauge_inv`, `plaqStressTensorFieldCov_local`, `plaqStressTensorFieldCov_symm`, `sum_diag_plaqStressTensorFieldCov_eq_zero`, `plaqStressTensorFieldCov_actConf`, `plaqStressTensorFieldCov_actConfIso`, `ymExpect4D_stressCov_eq_zero`, `ymExpect4D_scalar_mul_stressCov_same_site_eq_zero`, `sum_torus_plaqStressCov00`, `hasDerivAt_log_anisoWilsonPartition4D_stressCov00` | `LatticeStressFieldWithTheSignOfItsDiagonalComponentsChanged4D` |
+| `sum_latSymDiffStressCov_eq_zero`, `continuous_shiftConfig_stressCov`, `ymExpect4D_pseudoscalar_mul_stressCov_same_site_eq_zero`, `hasDerivAt_anisoWilsonExpect4D_cube4_stressCov00`, `ymExpect4D_latSymDiffStressCov_mul`, `ymExpect4D_latSymDivStressCov_mul`, `ymExpect4D_latSymDivStressCov_mul_shiftInv_eq_zero`, `plaqStressTensorFieldCov_su2ShearWitnessConfig`, `plaqStressTensorFieldCov_su2AnisoWitnessConfig` | `FurtherLawsOfTheLatticeStressFieldWithTheSignOfItsDiagonalChanged4D` |
+| `crossLift`, `crossLift_blockSite4D`, `crossLift_eq_extendTreeZero`, `stapAvg_crossLift`, `crossLift_latticeGrad4D`, `linPlaqCurl_crossLift`, `card_flags_both_true`, `coarseCurlForm_crossLift`, `scaleBox4D_one_apply`, `iterBlockSchurForm4D_succ_le_crossLift`, `iterBlockSchurForm4D_le_four_pow` | `CrossingLiftIsAnExactRightInverseOfTheStapledAverageWithFourTimesTheCurlForm4D` |
 
 ## 9. What a box remembers
 
@@ -20352,6 +26815,46 @@ and by (ii) more than nothing. In (iii), read after division by the top level (2
 but one costs at least `m` per click. That is a gap, and with it the memory runs out. (i) and (ii)
 are statements about a list of levels and name no group; (iii) holds the levels of one slice
 fixed while the time knob grows.
+
+**Proven** (`level`, `sum_gramEig_pow_eq_ways`, `polyAxis0Defect_eq_left`,
+`hidden_le_polyAxis0Defect_le_hidden`, `eventually_hidden_le_exactAxis0Defect_le_hidden`,
+`eventually_hidden_le_swapDefect4D_le_hidden`, `swapDefect4D_le_of_frequently_hidden_le`,
+`eventually_hidden_le_of_swapDefect4D_le`, `unboundedCold_of_frequently_hidden_le`). *The reading
+of a box lies between the entropies of its levels at its height and at twice its height.* For a
+setting `β ≥ 0`, the truncated defect at a time `L` over a slice is `left` of the levels `level`
+of the slice, the positive eigenvalues of its Gram slice, at the height `L`
+(`polyAxis0Defect_eq_left`, `sum_gramEig_pow_eq_ways`). THE TRUNCATED DEFECT BETWEEN TWO
+ENTROPIES: it is at least the entropy `hidden` of the levels at the height `2L` and at most
+their entropy at the height `L` (`hidden_le_polyAxis0Defect_le_hidden`). THE READING OF A BOX:
+for `β ≥ 0` and `ε > 0`, at every large truncation, the reading of the box of the side `N` is at
+least the entropy of the levels of the slice `(2N)³` at the height `2N` less `ε`, and at most
+their entropy at the height `N` plus `ε` (`eventually_hidden_le_exactAxis0Defect_le_hidden`,
+`eventually_hidden_le_swapDefect4D_le_hidden`). So if at truncations as large as asked the
+entropy of the levels at the height `N` is at most `c`, the reading of the box is at most `c`
+(`swapDefect4D_le_of_frequently_hidden_le`); and if the reading is at most `c`, the entropy of
+the levels at the height `2N` is at most `c + ε` at every large truncation
+(`eventually_hidden_le_of_swapDefect4D_le`). These statements take no hypothesis. FROM settings
+beyond every bound, each with a side `N` whose levels hide at most `1/80` at the height `N` at
+truncations as large as asked, follows `UnboundedCold`
+(`unboundedCold_of_frequently_hidden_le`); that bound of the entropies of the levels at
+settings beyond every bound is a hypothesis.
+
+**Proven** (`sum_sq_eigenvalues_le`, `sum_sq_eigenvalues_le_sum_chance_div`,
+`sum_sq_eigenvalues_le_sum_sq_chance_of_one_way`, `sum_sq_eigenvalues_le_inv_of_ways_ge`,
+`log_le_neg_log_sum_sq_eigenvalues`). *The two-sheet reading of one side of a cut whose frame is
+free, from the ways of its flux.* For a positive semidefinite matrix `ρ` on the ways of one side
+of a cut whose frame is free, with irreducible turns, kinds that differ in kind, and at least
+one way for every flux, the sum of the squares of the eigenvalues of `ρ` is at most the sum
+over the kinds `J` of the square of the chance of `J` over the product over the cut links of
+the numbers of the ways of `J` (`sum_sq_eigenvalues_le`). With the trace one it is at most the
+sum of the chance of `J` over that product, the mean of one over the number of the ways
+(`sum_sq_eigenvalues_le_sum_chance_div`); where every kind has one way at every cut link the
+bound is the sum of the squares of the chances
+(`sum_sq_eigenvalues_le_sum_sq_chance_of_one_way`). With the trace one, if every kind that has
+a chance has at least `D` ways, the sum of the squares is at most `1/D`, and `log D` is at most
+minus the logarithm of the sum of the squares of the eigenvalues
+(`sum_sq_eigenvalues_le_inv_of_ways_ge`, `log_le_neg_log_sum_sq_eigenvalues`). These are
+statements on positive semidefinite matrices; nothing on Wilson's law is said in them.
 
 ### 9.2 Where the two flows of time meet
 
@@ -20522,7 +27025,7 @@ joining `q` squares divides the stiffness by `q` is the law by which heat spread
 into the rule. And of the sheets of colour it is proved that they are at least as wide as the rule
 says, not that they are no wider. For the full weights in four dimensions, that the recursion
 carries the wave to the setting zero from every start is due to Ito [12] and to Müller and
-Schiemann [13, 14].
+Schiemann [13, 14]. The library has a proof of its own (`exists_zoomLog_osc_le`, 11.9).
 
 The numbers. A numerical record of 2026-12-23 (not a statement of the library) runs the recursion
 itself for `SU(2)` with `b = 2`, from Wilson's weight, and reads after each zoom the setting at
@@ -20621,6 +27124,9 @@ moves stand at `u` above `1/16`.
 setting where no cold box is known.* It would be enough that at every
 setting of the dial the right side comes to `1/80` or below it. Then every setting would have a
 cold box, and cold boxes would exist beyond every bound of the dial (`UnboundedCold`, 4.3).
+The sum and the product are not needed. It is enough that each zoom, by itself, multiplies what a
+box keeps by some fixed number and loses less than a tenth besides, in large boxes; and the first
+term goes to zero by a theorem of the library (11.9).
 Sections 4, 6 and 8 reach that statement from hypotheses that they name; this section adds one
 more road to it, with one more hypothesis, and does not prove it.
 
@@ -20632,6 +27138,35 @@ itself turns round (9.4, (iii)).
 
 To compare the lattice with the hierarchy is the road that Tomboulis took [17]; Ito and Seiler
 showed what is missing there [18].
+
+**Proven** (`exists_equiv_antitone`, `padExp`, `nonempty_addEquiv_padExp`,
+`exists_antitone_addEquiv`, `nonempty_addEquiv_fibres`, `exists_addEquiv_towers_of_directSum`,
+`exists_addEquiv_towers`, `card_layer_congr`, `card_layer_le_prod_of_injective`,
+`exists_subgroup_of_addEquiv_towers`, `exists_subgroup_of_card_layer`,
+`tuple_occurs_iff_embeds`, `tuple_occurs_iff_card_layer`). *Finite abelian groups are entropy
+groups exactly when each embeds in the product of the others.* For a subgroup of a finite
+product of finite abelian groups, the entropy group of a party is isomorphic to a subgroup of
+the product of the entropy groups of the other parties: that law is held by the module
+`EntropyGroupOfAPartyEmbedsInTheProductOfTheEntropyGroupsOfTheOthers`, whose row stands beside
+this one. THE EMBEDDING LAW AND ITS CONVERSE: for finitely many finite abelian groups `H_i`,
+there is a subgroup of their product whose entropy group at every party `i` is isomorphic to
+`H_i` if and only if every `H_i` has an injective homomorphism into the product of the others
+(`tuple_occurs_iff_embeds`); no freeness is asked. THE LAW IN THE ORDERS OF THE LAYERS: the
+same holds if and only if, for every party, every prime `p` and every level `b ≥ 1`, the order
+of the layer of `H_i` at `(p, b)`, the elements killed by `p` among the multiples of `p^{b−1}`,
+is at most the product over the other parties of the orders of their layers
+(`tuple_occurs_iff_card_layer`, `exists_subgroup_of_card_layer`). An injective homomorphism into
+a finite product of finite groups bounds the order of a layer by the product of the orders of
+the layers of the factors, and the layers of isomorphic finite groups have the same order
+(`card_layer_le_prod_of_injective`, `card_layer_congr`). Finitely many finite abelian groups are
+towers of the same primes: there are a finite set of primes, a number `D` and exponents that
+fall along `D` places such that every `H_i` is isomorphic to the product over the primes of the
+towers of cyclic groups with those exponents (`exists_addEquiv_towers`, with
+`exists_addEquiv_towers_of_directSum`, `nonempty_addEquiv_fibres`, `exists_antitone_addEquiv`,
+`exists_equiv_antitone`, `padExp`, `nonempty_addEquiv_padExp`); and groups isomorphic to such
+products for which the count holds at every level are the entropy groups of a subgroup of
+their product (`exists_subgroup_of_addEquiv_towers`). No hypothesis is taken. The statements
+are on finite abelian groups and name no lattice.
 
 ### 9.6 What Section 9 establishes
 
@@ -20650,14 +27185,23 @@ comparison on the side `L` is at most `6 L⁴ (1/25)^j` (9.5).
 *Where there is a gap on every rung.* What is closed still draws, by no more than the square of a
 stir over the gap, and what is won on one rung is kept on all above it (9.3).
 
-*Not proved.* That over all zooms the blocks of a box tell each other little enough sideways for
-the bound of 9.5 to pass the bar. With that, every setting of the dial would have a cold box.
+*Not proved.* That at each zoom, taken alone, the blocks of a large box tell each other little
+enough sideways (11.9). With that, every setting of the dial would have a cold box.
 
 ### 9.7 Where each name stands
 
 | Names | Module of `LEAN/aperanton/Aperanton/` |
 |---|---|
 | `ways`, `often`, `left`, `hidden`, `wrong_odds`, `log_often`, `memory_is_hidden`, `light_never_runs_out`, `light_keeps_some`, `with_a_gap_it_runs_out`; `forth_meets_back`, `meets`, `it_is_somewhere`, `meeting_is_a_square`, `forth_look_and_back`, `forth_and_back_is_nothing`, `one_flow_shows_nothing`, `forth_times_back_shows`; `closed_does_not_show`, `trip_is_a_square`, `no_trip_counts_against`, `stir_dies`, `pull_is_all_the_trips`, `still_it_pulls`, `no_more_than_the_square_over_the_gap`, `lowest`, `one_rung`, `food_chain`, `weight_wins_in_the_end`; `sphere_has_less_room`, `colourWeight`, `lightWeight`, `colour_sheets_spread`, `light_sheets_only_stiffen`, `colourZoom`, `lightZoom`, `colour_falls_in_four`, `light_stays_in_four`, `light_never_moves`, `colour_comes_under_every_floor`, `colour_rises_in_five`, `grid_from_hierarchy` | `TimeFollowsFromSpace4D` |
+| `level`, `sum_gramEig_pow_eq_ways`, `polyAxis0Defect_eq_left`, `hidden_le_polyAxis0Defect_le_hidden`, `eventually_hidden_le_exactAxis0Defect_le_hidden`, `eventually_hidden_le_swapDefect4D_le_hidden`, `swapDefect4D_le_of_frequently_hidden_le`, `eventually_hidden_le_of_swapDefect4D_le`, `unboundedCold_of_frequently_hidden_le` | `ReadingOfABoxBetweenTheEntropiesOfItsLevelsAtItsHeightAndAtTwiceItsHeight4D` |
+| `sum_sq_eigenvalues_le`, `sum_sq_eigenvalues_le_sum_chance_div`, `sum_sq_eigenvalues_le_sum_sq_chance_of_one_way`, `sum_sq_eigenvalues_le_inv_of_ways_ge`, `log_le_neg_log_sum_sq_eigenvalues` | `TwoSheetReadingOfOneSideOfACutWhoseFrameIsFreeFromTheWaysOfItsFlux` |
+| `exists_equiv_antitone`, `padExp`, `nonempty_addEquiv_padExp`, `exists_antitone_addEquiv`, `nonempty_addEquiv_fibres`, `exists_addEquiv_towers_of_directSum`, `exists_addEquiv_towers`, `card_layer_congr`, `card_layer_le_prod_of_injective`, `exists_subgroup_of_addEquiv_towers`, `exists_subgroup_of_card_layer`, `tuple_occurs_iff_embeds`, `tuple_occurs_iff_card_layer` | `FiniteAbelianGroupsAreEntropyGroupsIffEachEmbedsInTheProductOfTheOthers` |
+| `exists_injective_of_surjective_mul`, `exists_injective_of_surjective`, `exists_injective_range_of_ker_le`, `loc`, `mem_loc`, `readAt`, `readAt_eq_zero_iff`, `entropyGroup`, `readOff`, `readOff_apply_coe`, `single_mem_of_others`, `ker_readOff_le`, `entropyGroup_embeds`, `card_entropyGroup_le`, `card_entropyGroup_le_of_two`, `card_entropyGroup_eq_of_two`, `zmod_four_not_embeds`, `card_zmod_four_eq`, `bell`, `bell_entropyGroup_ne_bot` | `EntropyGroupOfAPartyEmbedsInTheProductOfTheEntropyGroupsOfTheOthers` |
+| `spectral_transpose`, `det_le_one_of_le_one`, `exists_congruence_to_one`, `proj_idem`, `contraction_posSemidef`, `abs_det_transpose_mul_mul_le`, `J_transpose_mul_J`, `gram`, `sympGram`, `abs_det_sympGram_le`, `realTerm`, `placeTerm`, `realTerm_nonneg`, `placeTerm_nonneg`, `half_log_abs_eq_sum_placeTerm`, `sum_places`, `det_gram_mul`, `det_sympGram_mul`, `realTerm_mul`, `realTerm_eq_zero_of_complex`, `J_map_intCast`, `ofInt`, `det_sympGram_ofInt`, `sum_places_int`, `exFrame`, `det_gram_exFrame`, `det_sympGram_exFrame`, `one_sub_exp_neg_two_realTerm_exFrame`, `sq_rate_eq` | `EntropyOfAFrameSummedOverThePlacesIsTheLogarithmOfItsHeight` |
+| `entropyGroup_eq_top`, `card_entropyGroup_of_onto_of_loc_eq_bot`, `nonempty_addEquiv_entropyGroup`, `restr`, `restr_apply`, `restrGroup`, `exists_mem_restrGroup_apply_eq`, `loc_restrGroup_eq_bot`, `card_entropyGroup_restrGroup`, `nonempty_addEquiv_entropyGroup_restrGroup`, `exists_cover`, `exists_sets_of_polygon`, `exists_subgroup_entropyGroup_free`, `le_sum_of_card_entropyGroup_eq_pow`, `free_tuple_occurs_iff`, `ghz_orders`, `no_subgroup_of_orders_four_two_one` | `FreeTupleOfEntropyGroupsOccursIffEachRankIsAtMostTheSumOfTheOthers` |
+| `total`, `others`, `total_apply`, `others_apply`, `total_single`, `others_single`, `total_eq_add_others`, `sumKer`, `loc_sumKer_eq_bot`, `exists_mem_sumKer_apply_eq`, `nonempty_addEquiv_entropyGroup_sumKer`, `mulEmb`, `mulEmb_natCast`, `mulEmb_one`, `tiltHom`, `tiltHom_one`, `mulEmb_apply`, `mulEmb_injective`, `ht`, `le_ht`, `NeedyFor`, `needyFor_eq_ht`, `needyFor_unique`, `emb`, `emb_apply`, `emb_injective`, `single_one_mem_of_coord`, `single_mem_of_one`, `tilt_single_one`, `emb_single_same`, `emb_single_eq_zero`, `emb_single_eq_one`, `single_one_mem_range_others`, `exists_others_eq`, `exists_anchor`, `exists_donor`, `exists_scheme`, `exists_subgroup_entropyGroup_tower`, `exTower`, `exTower_le_two`, `exTower_antitone`, `exTower_level_count`, `exists_subgroup_entropyGroup_exTower`, `exControl`, `exControl_level_count_fails` | `ConverseOfTheEmbeddingLawOfEntropyGroupsOnTowersOfCyclicGroups` |
+| `layer`, `mem_layer`, `card_layer_le`, `card_layer_pi`, `layer_zmod_eq_bot`, `mulEmb_eq_cast`, `layer_zmod_eq_range`, `card_layer_zmod`, `card_layer_tower`, `card_filter_others`, `level_count_of_injective`, `exists_injective_of_entropyGroup`, `level_count_of_entropyGroup`, `tower_occurs_iff`, `tower_occurs_iff_embeds` | `TupleOfTowersOfCyclicGroupsOccursIffTheCountHoldsAtEveryLevel` |
+| `exists_spanning_tower`, `exists_spanning_towers`, `exists_subgroup_entropyGroup_towers`, `layer_zmod_eq_bot_of_coprime`, `card_layer_tower_of_coprime`, `card_layer_towers`, `level_count_of_injective_towers`, `exists_injective_of_addEquiv_entropyGroup`, `towers_occur_iff_embed` | `ConverseOfTheEmbeddingLawOnProductsOfTowersOfSeveralBases` |
 | `convLog`, `continuous_convLog`, `convLog_conj` | `FineSquaresOfTheCoarsePlanesUnderTheBlockFieldAndTheCoarseWeightTheyCarry4D` |
 | `swapDefect4D_le_convLog_of_le_moveCurv` | `QuarterOfTheSlopeOnTheSquaresOfTheCoarsePlanesAndTheMoveOfTheSettingOntoThem4D` |
 | `UnboundedCold` | `UnboundedColdCouplings4D` |
@@ -20703,7 +27247,8 @@ crossed through one wall alone have the total of the box with that one side doub
 
 So the comparison of 2.2, and the doubling of 2.5 and 2.6, are made of four of the fifteen. The
 eleven others are skewed: a walk along one side has to go round twice, or to go round another side
-as well, before it is home.
+as well, before it is home. Each of the six that cross two walls has a mirror that no straight box
+has (11.2).
 
 ### 10.2 The halves of a box
 
@@ -20786,6 +27331,8 @@ where every `s_h` is of the order of `R_0²`. Of the `2^k` halves one alone carr
 So `A(2N) ≤ 2 · 16.9 · a² ≤ 9.47 · A(N)²`. The bounds do not name the truncation, and pass to the
 wave.
 
+The law holds for every weight of positive type, and so after any number of the zooms of 9.5 (11.9).
+
 ### 10.4 Nothing, or more than a tenth
 
 Fix a compact group and a continuous unitary representation.
@@ -20825,7 +27372,44 @@ and the factor `68` the same step could add `1/80 − 17/1600 = 3/1600`, fourtee
 
 **The open step.** *That there is such a chain, or any box at `1/10`, at settings beyond every
 bound is not proved.* Every statement of this section takes the bound of one box, or of one step,
-and none proves such a bound at a high setting. What has changed is what is asked.
+and none proves such a bound at a high setting. What has changed is what is asked. Its smallest form
+is one zoom that, by itself, multiplies by a fixed number and loses less than a tenth besides, in
+large boxes (11.9). Along the dial it is a step of one fixed length that does so (11.8).
+
+**Proven** (`logCoth`, `logCoth_le`, `logCoth_anti`, `gain_le`, `sinh_sub_sinh_le`, `sinSum`,
+`sinSum_nonneg`, `halfEnergy`, `sinh_halfEnergy`, `halfEnergy_nonneg`, `sinh_halfEnergy_sq`,
+`halfEnergy_pos`, `modes`, `reading_eq`, `liftMode`, `liftMode_injective`,
+`four_mul_sin_sq_liftMode`, `half_le_sin_sq`, `coarse_half_le_fine`, `fine_rest_le`, `lowMode`,
+`lowest_gain`, `pow_five_lt`, `over_or_half`, `u1CompactTorusOSDefect4D_double_lt`,
+`u1CompactTorusOSDefect4D_doublings_le`, `u1CompactTorusOSDefect4D_falls_and_never_cold`). *The
+reading of free light falls at every doubling of the box, from the side eight on.*
+`u1CompactTorusOSDefect4D` is the reading (twice the logarithm of the total of the half box less
+that of the full box) of the free lattice photon field on a box `T × L³`: two polarizations
+over the momenta that are not zero, with the exact dispersion of the lattice, and the part of
+the three holonomies. For `T ≥ 1`, `L ≥ 1` and `β > 0` it is twice the sum over those momenta of
+`logCoth` at `T` times the half energy of the momentum, plus `(3/2) log(4π β L/T)`
+(`reading_eq`, with `sinSum`,
+`sinSum_nonneg`, `halfEnergy`, `sinh_halfEnergy`, `halfEnergy_nonneg`, `sinh_halfEnergy_sq`,
+`halfEnergy_pos`, `modes`); on the boxes of the reading, `L = 2T`, the part of the holonomies
+does not depend on the side. For `y > 0`, `log coth y ≤ 2/(e^{2y} − 1)`; `log coth` falls, and
+between `x ≤ y` it falls by at least `4 (y − x) e^{−2y}` (`logCoth_le`, `logCoth_anti`,
+`gain_le`, `sinh_sub_sinh_le`). Every momentum of the coarse box has a momentum of the fine box
+over it (`liftMode`, `liftMode_injective`, `four_mul_sin_sq_liftMode`, `half_le_sin_sq`), and
+the energy of the fine momentum over two fine steps is at least the energy of the coarse one
+over one coarse step: every coarse mode falls (`coarse_half_le_fine`). A fine momentum that
+lies over no coarse one has the sum of the squares of its sines at least `1/2`, and its term is
+at most `2/(12^N − 1)` (`over_or_half`, `fine_rest_le`, `pow_five_lt`); the lowest mode alone
+falls by at least `32/(1815 N²)` (`lowMode`, `lowest_gain`).
+
+FOR EVERY SIDE `N ≥ 8` AND EVERY SETTING `β > 0` the reading of the box of the side `2N` is
+less than the reading of the box of the side `N` (`u1CompactTorusOSDefect4D_double_lt`); after
+any number of doublings the reading is at most that of the first box
+(`u1CompactTorusOSDefect4D_doublings_le`); and from the setting `1/(4π)` on the reading is above
+the bar `1/80` after any number of doublings, though every doubling lowers it
+(`u1CompactTorusOSDefect4D_falls_and_never_cold`). No hypothesis is taken. This is a field whose
+reading falls at every doubling and whose boxes are never cold, so the sign of the change at a
+doubling alone gives no cold box. That the box of a compact group goes over into this field at
+large settings is not used and not stated here.
 
 ### 10.5 The law of the fifteen
 
@@ -20850,6 +27434,21 @@ Said with waves in the place of walks: a wave that fits into the box doubled all
 the box, fits into exactly one of the fifteen doubles. Along each side of the box such a wave comes
 back with its own sign or with the other one. Put `f_μ = 1` where it is the other one. Then the wave
 fits into `Λ_f`, and into no other of the fifteen.
+
+**Proven** (`comes_home_iff`, `wave_round`, `fits_iff`, `fits_zero_iff`, `fits_exactly_one`,
+`law_of_the_fifteen_for_waves`). Give a wave of the box doubled all round its number `q_μ` modulo
+`2 N_μ` on each side, and let `e_μ` be `q_μ` modulo two (`sign`). The walk that goes `m_μ` times
+round the side `μ` comes home in the double `f` exactly if `f · m` is even, and along it the wave is
+multiplied by `(−1)^{e·m}`. A pattern `e` with the sign `+` on every walk that comes home in the
+double `f` is `0` or `f`; into the box itself only the pattern `0` fits; and a pattern other than
+`0` fits into exactly one of the doubles. So for every real function `g` of the waves, in `n ≥ 1`
+dimensions,
+
+    ∏_{f ≠ 0} ∏_{q in Λ_f, q ≠ 0} g(q)  =  ( ∏_{q in Λ, q ≠ 0} g(q) )^{2ⁿ − 2} · ∏_{q in 2Λ, q ≠ 0} g(q) ,
+
+with the constant wave left out of every product. A wave of the box is kept `2ⁿ − 1` times on the
+left, and `2ⁿ − 2` and one time on the right; every other wave once on each side. No sum has to
+converge: the law holds for waves without a mass, whose walks have a weight that cannot be summed.
 
 *The free wave.* For the free wave of a mass `m > 0` on the lattice, `Z(Λ) = det(m² − Δ)^{−1/2}`,
 and its logarithm is `V · Σ_{v ∈ Λ} φ(v)` with
@@ -20963,14 +27562,21 @@ each of the four is `V^{1/2}` times as long as its value, so they give `V² / V 
 that are left at every other place of the spectrum give `det′(−Δ)^{−3/2}`. Together that is
 `V^{1/2} · det′(−Δ)^{−1}`.
 
-The levels obey the law by themselves: every wave that is left out is left out fifteen times on one
-side, and `14 + 1` times on the other. The power `V^{1/2}` is what the four constant fields and the
-one constant turn leave over; it stands where the units stand in the class numbers. So for light
+**Proven** (`level`, `level_pos`, `crossing_number_of_waves`, `crossing_number_with_a_power`,
+`crossing_number_of_light`). The levels obey the law by themselves (10.5): every wave that is left
+out is left out fifteen times on one side, and `14 + 1` times on the other. So let the total of a
+box be `V^κ · c · ∏ g(q)`, the product over its waves other than the constant one, with `c ≠ 0` and
+`g` without a zero. Then the crossing number is `2^(11κ)`, with no size, no shape and no `g` in it;
+in `n` dimensions the product of the totals of all the doubles is too big by `2^((2ⁿ − 1 − n)·κ)`.
+For `κ = 1/2` and `g(q) = 1/λ(q)`, where `λ(q) = Σ_μ 4 sin²( π q_μ / (2 N_μ) )` is the level of the
+wave `q` under the lattice Laplacian, the total is that of light above, and
 
     III(Λ)  =  2^(11/2)  =  45.2548… ,
 
-`√2` for each of the eleven, with no size, no shape and no charge in it. On a cube, at the charge
-that light has, `1/137`, the fluxes change it by less than one part in `10⁴⁰`.
+`√2` for each of the eleven, with no charge in it. The power `V^{1/2}` is what the four constant
+fields and the one constant turn leave over; it stands where the units stand in the class numbers.
+On a cube, at the charge that light has, `1/137`, the fluxes change it by less than one part in
+`10⁴⁰`.
 
 The numbers. A numerical record of 2026-12-24 (not a statement of the library; `fifteen-record.py`).
 *Free waves*: on boxes with the sides `3, 3, 3, 3` and `2, 3, 4, 5` and on one skew box, at
@@ -21000,8 +27606,12 @@ end, or more than a tenth; the gap from one box at `1/10`; and that the open ste
 `1/10`, or as a chain that loses `1/38` at every rung. The law of the fifteen for whatever meets
 nothing.
 
-*Derived by hand.* That the crossing number goes to `1` where a box is cold, and that for light at
-a weak charge it is `2^(11/2)`.
+*For the waves of a box, with no hypothesis.* The law of the fifteen as a finite identity over the
+waves, the constant wave left out (10.5); and the crossing number `2^(11κ)` of every total
+`V^κ · c · ∏ g(q)` over the waves of a box, which is `2^(11/2)` for the total of light of 10.6.
+
+*Derived by hand.* That the crossing number goes to `1` where a box is cold, and the form of the
+total of light at a weak charge (10.6).
 
 *Not proved.* That there is a box at `1/10` at settings beyond every bound. So `UnboundedCold`, and
 the gap of the continuum field, stay open here.
@@ -21039,11 +27649,638 @@ The other definitions and lemmas of the module are, in its order: `sg`, `sg_zero
 `par_eq_zero_iff`, `stays`, `reachCrossed`, `crossed_snd`, `reachCrossed_step`,
 `reachCrossed_eq_iff`, `reachCrossed_surjective`, `crossedTotal`.
 
+The other definitions and lemmas of the module of the waves are, in its order: `sg_eq_one_iff`,
+`sg_sum`, `ch_eq_one_iff`, `neg_one_zpow_eq_sg`, `exp_round`, `Wave`, `sign_zero`,
+`sign_eq_zero_iff`, `wave`, `fits`, `boxWaves`, `signWaves`, `wavesOf`, `ne_zero_of_mem_wavesOf`,
+`wavesOf_zero`, `signWaves_eq`, `wavesOf_of_ne`, `disjoint_boxWaves_signWaves`, `prod_signWaves`,
+`prod_all_waves`.
+
 | Names | Module of `LEAN/aperanton/Aperanton/` |
 |---|---|
 | `crossed`, `crossed_one_wall`, `crossedTotal`, `crossingNumber`, `fifteen`; `halves`, `one_step`, `law_of_levels`, `levels_with_signs`; `total`, `total_relabel`, `total_eq_of_reach`, `turned`, `tot`, `tot_eq_trace`, `tot_eq_trace_pow`, `box_levels`, `turned_swap`, `turned_down`; `tot_law`, `polyAxis0Defect_law`, `swapDefect4D_double_le`, `swapDefect4D_double_le_ten_sq`; `kept`, `kept_squares`, `forgets_of_le_tenth`, `nothing_or_a_tenth`, `least_kept`, `mass_from_one_box`, `cold_of_tenth`, `unboundedCold_iff_tenth`, `chain_may_lose`, `cold_beyond_every_bound_of_chain`; `sum_over_doubles`, `law_of_the_fifteen`, `power_among_the_doubles`, `eleven`, `light_among_the_fifteen`, `one_direction_leaves_nothing`, `count_stays`, `what_winds`; `sg`, `sg_zero`, `sg_one`, `zmod2_cases`, `sg_add`, `sg_eq`, `ch`, `ch_zero_right`, `ch_add_right`, `ch_add_left`, `ch_eq`, `ch_symm`, `abs_ch`, `sum_ch`, `small_branch`, `reach`, `reach'`, `linear_form`, `num_step`, `under_top`, `start`, `part`, `hol`, `hol_inv`, `boxWeight`, `continuous_boxWeight`, `turned_zero_cons`, `turned_succ_cons`, `reachSite`, `turn`, `succ_ediv`, `reachSite_step`, `reachSite_eq_iff`, `reachSite_surjective`, `tot_eq_of_ways`, `chains_last`, `cycles_last`, `moveLink`, `moveLink_apply`, `shiftSite3D_add`, `integral_move`, `halfSpat3D_move`, `moveMode`, `rawSliceFeat_move`, `avgSliceFeat_move`, `gramSlice_move`, `gramTurned`, `moveMode_zero`, `moveMode_add`, `turnMat`, `turnMat_mul`, `turnMat_zero`, `turnMat_add`, `turnMat_transpose`, `turnMat_comm`, `gramSlice_posSemidef`, `half`, `turn_half_add`, `turn_half_zero`, `tot_double_le_sq`, `tot_pos`, `hs`, `hs_self`, `hs_succ_self`, `hs_succ_ne`, `swap_symm_zero`, `swap_symm_self`, `swap_symm_ne`, `straight_swap`, `slice_swap`, `ext`, `first`, `ch_ext`, `half_zero`, `tot_slice_sq`, `tot_slice_lin`, `tot_congr`, `tot_zero_eq_poly`, `swapDefect4D_eq_exact`, `kept_nonneg`, `par`, `count_doubles`, `par_eq_zero_iff`, `stays`, `reachCrossed`, `crossed_snd`, `reachCrossed_step`, `reachCrossed_eq_iff`, `reachCrossed_surjective` | `FifteenDoublesOfABoxAndTheBarOneTenth4D` |
 | `swapDefect4D_double_le_sq_of_le_one_fortyfifth` | `OptimalFourDimSymBoxContraction4D` |
 | `UnboundedCold` | `UnboundedColdCouplings4D` |
+| `sg_eq_one_iff`, `sg_sum`, `ch_eq_one_iff`, `comes_home_iff`, `neg_one_zpow_eq_sg`, `exp_round`, `Wave`, `sign`, `sign_zero`, `sign_eq_zero_iff`, `wave`, `wave_round`, `fits`, `fits_iff`, `fits_zero_iff`, `fits_exactly_one`, `boxWaves`, `signWaves`, `wavesOf`, `ne_zero_of_mem_wavesOf`, `wavesOf_zero`, `signWaves_eq`, `wavesOf_of_ne`, `disjoint_boxWaves_signWaves`, `prod_signWaves`, `prod_all_waves`, `law_of_the_fifteen_for_waves`, `crossing_number_of_waves`, `level`, `level_pos`, `crossing_number_with_a_power`, `crossing_number_of_light` | `LawOfTheFifteenForTheWavesOfABoxAndTheCrossingNumberOfLight4D` |
+| `logCoth`, `logCoth_le`, `logCoth_anti`, `gain_le`, `sinh_sub_sinh_le`, `sinSum`, `sinSum_nonneg`, `halfEnergy`, `sinh_halfEnergy`, `halfEnergy_nonneg`, `sinh_halfEnergy_sq`, `halfEnergy_pos`, `modes`, `reading_eq`, `liftMode`, `liftMode_injective`, `four_mul_sin_sq_liftMode`, `half_le_sin_sq`, `coarse_half_le_fine`, `fine_rest_le`, `lowMode`, `lowest_gain`, `pow_five_lt`, `over_or_half`, `u1CompactTorusOSDefect4D_double_lt`, `u1CompactTorusOSDefect4D_doublings_le`, `u1CompactTorusOSDefect4D_falls_and_never_cold` | `ReadingOfFreeLightFallsAtEveryDoublingOfTheBoxFromTheSideEight4D` |
+
+## 11. The second mirror, and the endless world of one cold box
+
+The mirrors of 1.15 turn one knob round. There is another kind of mirror, the exchange of two
+knobs, and it stands at an eighth of a circle from the first. The straight box does not have it
+(11.1). The box that two copies make when they are crossed through time and length at once (10.1)
+has it, at every size (11.2). And a cold box cannot tell how it is glued: whatever looks only at
+half of its strokes shows the same in the straight box and in the crossed one, up to `9/5 · √A` of
+its size (11.4). So one cold box settles the endless world at its setting, and that world has no
+first direction and has both kinds of mirror (11.5). Where both kinds hold, no level has more
+momentum than energy, and a function of one separation is round if it rises more slowly than the
+eighth power of the distance (11.6).
+
+The open step of 10.4 stays open, and 11.9 makes it smaller. 9.5 asked that what the zooms of the
+hierarchy cost stay small together, as one sum or as one product. Now each zoom stands alone. It
+may multiply what a box keeps by any fixed number, and lose anything under a tenth besides, in
+boxes as large as one likes. If every zoom does this by itself, there is a cold box after every
+number of zooms, the number zero among them, which is the setting itself; and only then. At one
+setting only finitely many zooms are asked. 11.12 is the list of what is still owed. Every
+statement printed with a Lean name is a theorem of the library: proven, and checked by the kernel.
+The names of 11.8 and 11.9 stand in the namespace `Aperanton.EachZoom4D`, the others in
+`Aperanton.SecondMirror4D`.
+
+### 11.1 What the straight box lacks
+
+Exchange the knobs 0 and 1, time and length, on a box with `N` stops on both, `N` even. A mirror
+needs walls: places that stay where they are and part the box into two sides. The exchange turns
+`x_0 − x_1` into its negative, and on a circle of `N` two values are their own negatives, `0` and
+`N/2`. Where `x_0 − x_1 = 0` every place stays (`main_set_fixed`). Where it is `N/2` no place
+stays: each is carried half a side along the wall (`second_set_moved`). So one of the two walls is
+missing.
+
+The positivity goes with it. The page of 3 November 2026
+(`DOCS/III-ANAKLASIS-THE-REFLECTION-PREREGISTRATION.md`) has the counterexample in whole numbers:
+for Ising's magnet on a box of the side 6, at `t = 1/2`, the mean that would have to be at least
+zero is `−0.010961177372…`. The page names two ways to the mirror of the endless world and proves
+neither: boxes with free walls, if the endless world is one and the same for both; and a bound on
+what is missing, out of the clustering. This section takes a third way.
+
+### 11.2 The missing wall is the diagonal of the other copy
+
+Take two copies of a box whose time and length have `L` stops each, the other two sides as they
+like, and cross them through the walls of time and length at once (`both`). For the place `x` in
+the copy `c` count
+
+    ahead(x, c)  =  x_0 − x_1 + L · c        on a circle of 2L
+
+(`ahead`). A step in time adds one to it and a step in length takes one away, through the walls as
+well. The exchange turns it into its negative. Two values are their own negatives, `0` and `L`:
+the diagonal of the first copy, and the diagonal of the second. On both of them every place stays.
+
+**Proven** (`crossedDiagonal`, `Diagonal.positive`, `second_mirror`). For every compact group,
+every continuous unitary representation, every `β ≥ 0` and all sides: let `F` be continuous and
+look only at the links from the one diagonal to the other, on the side where the time is ahead.
+Then in the crossed box
+
+    ⟨ F(θU) · F(U) ⟩  ≥  0 ,
+
+where `θ` exchanges time and length.
+
+The steps (`LinkMirror.integral_act_mul`, `Diagonal.wave_split`, `Diagonal.sqc_cut`).
+
+(i) Hold the links that lie in the mirror. What is left on this side and what is left on the other
+do not know of each other. So the mean of a function of this side times the image of such a
+function is a mean of products of two equal numbers.
+
+(ii) The squares on this side and those on the other are images of one another, and a square that
+lies in the mirror gives half of its weight to each. A square of time and length that starts on a
+diagonal is cut by the mirror. It is `g · (θg)⁻¹`, where `g` is the way along its two links on
+this side.
+
+(iii) By the expansion of 2.3 the weight of `g · h⁻¹` is, for `β ≥ 0`, a sum of products
+`f(g) · f(h)`. So the whole mean is a sum of squares. On the straight box step (ii) fails: a
+square on the second wall is cut as well, but its other half is the image of a different square.
+
+By 1.14 the same holds for every pair of knobs: the six crossings of 10.1 that go through two
+walls carry the six mirrors of this kind. The crossed box has paid for it. In it the mirror of the
+time lacks its second wall. Each of the two boxes has the wall that the other one lacks.
+
+### 11.3 What a seam changes
+
+Let the slice be any finite set of places with three moves, and run it through a clock of `2n`
+strokes. As the clock closes, the places of the slice may be moved by some `g` that goes with the
+three moves (`seam`). Write `W` for the total of the box that closes straight, `W_g` for the total
+of the box that closes with `g`, and `D = 1 − W_g / W`.
+
+**Proven** (`seam_unseen`). For every compact group, every continuous unitary representation,
+every real `β` and every `g`: `D ≥ 0`; and if `F` is continuous, looks only at the strokes `0` to
+`n` and is at most `M` in size, its means in the two boxes differ by at most
+
+    M · ( √(2D) + D ) .
+
+The steps. Let `Q` be the factor by which the weight changes when the seam is moved. It looks only
+at the links by the seam. Pair functions of the one half of the clock with their images in the
+other, in the mirror of the time. The pairing of `Q` with `1` is `W_g`, and the pairing of `Q`
+with itself is `W` again, for it is the straight box with one half moved. So the pairing of
+`1 − Q` with itself is `2 · (W − W_g)`. It is a square, so `D ≥ 0`. And by the inequality of the
+two sides (`LinkMirror.cauchy`) the pairing of `1 − Q` with `F` is at most `M · W · √(2D)`. The
+change of the total costs the other `D`.
+
+**Proven** (`crossing_unseen`). So it is for two copies of a box that are crossed in any way
+through the walls of the three sides: whether they are crossed through the wall of the time as
+well changes the means of what is continuous and looks only at half of the strokes by at most
+`B · (√(2D) + D)`, where `B` bounds what is looked at.
+
+### 11.4 A cold box cannot tell how it is glued
+
+Let `A = A(β; N)` be the comparison of 2.2, of the box with the time `N` and the sides `2N`
+against the box with the time `2N`. The first of the two is also two copies of the box
+`N, N, 2N, 2N`, crossed through the length alone. Let `ρ` be the total of these two copies when
+they are crossed through time and length at once, in units of the first.
+
+**Proven** (`two_gluings`, `crossing_and_kept`). For every compact group, every continuous unitary
+representation, every `β ≥ 0` and every `N`, twice the total of the box doubled in time is at most
+the square of the straight total and the square of the crossed one together. That is
+
+    2 · e^{−A}  ≤  1 + ρ² .
+
+The steps. The crossed box is the box of length `N` over the slice with the sides `2N`, turned by
+half of one of them as it closes. So the straight one and the crossed one are the two halves of
+10.2 for that side, and the claim is `halves`.
+
+For `A ≤ 1/10` this gives `1 − ρ ≤ (17/16) · A` (`seam_numbers`).
+
+**Proven** (`cold_box_cannot_tell`, `second_mirror_of_cold_box`). Let `β ≥ 0` and
+`A = A(β; 2n) ≤ 1/10`. If `F` is continuous, at most `B` in size, and looks only at the strokes
+`0` to `n`, then
+
+    | ⟨F⟩ straight − ⟨F⟩ crossed |  ≤  (9/5) · B · √A .
+
+And the straight box has the second mirror up to that. If `F` is continuous, at most `b` in size
+and looks only at the side where the time is ahead, and `F(θU) · F(U)` looks only at the strokes
+`0` to `n`,
+then in the straight box
+
+    ⟨ F(θU) · F(U) ⟩  ≥  −(9/5) · b² · √A .
+
+So what the page of 3 November found missing is no more than what the box keeps.
+
+### 11.5 One cold box settles the endless world
+
+Let `Φ` be a function of the links of the endless lattice, continuous and at most `B` in size,
+that looks only at the links that start in the cube from `0` to `r` (`Within`). A box shows it in
+its corner (`boxMean`).
+
+**Proven** (`lost_on_the_way`, `double_side`, `one_rung`). Let `β ≥ 0`, `A = A(β; 2n) ≤ 1/10` and
+`r < n`. Go from the box with the time `2n` and the sides `4n` to the box doubled in all four
+directions.
+The doubling of the time loses at most `A`, and each of the three doublings of a side after it at
+most `4A²`, counted as `D` is in 11.3. The mean of `Φ` changes on the way by at most `5 · B · √A`.
+
+The steps. To double a side is to compare two copies that are apart with two copies that are
+crossed through one wall. So 11.3 applies, with the total of the doubled box in units of the
+square of the total of the box. For the time this is `e^{−A}` itself. For the sides it is the law
+of 10.3, read for the levels one side after the other (`levels_each`).
+
+**Proven** (`endless_world`). Let `β ≥ 0` and `A(β; 2n) ≤ 1/10` for one `n`. Then along the boxes
+that are doubled again and again the mean of every such `Φ` has a limit, and along the crossed
+boxes it has the same limit.
+
+So at this setting there is an endless world, and no trace of the gluing is left in it.
+
+**Proven** (`no_direction_is_time`). Under the same one condition, with `β ≥ 0`, the limit stays
+the same when the four directions are exchanged in any way.
+
+The boxes that lead to it are half as long in time as in their sides. The endless world does not
+know which side that was.
+
+**Proven** (`endless_second_mirror`). Under the same one condition, with `β ≥ 0`, let `Φ` look
+only at links on the side where the time is ahead of the length (`TimeAhead`). Then the limit of
+the means of `Φ(θW) · Φ(W)` is at least zero, with nothing taken off.
+
+The mirrors of the first kind hold in every straight box (1.15), so they hold in the limit too.
+The endless world of one cold box has both kinds, for every knob and for every pair of knobs. No
+box of 11.1 or 11.2 has both.
+
+### 11.6 Two mirrors: the cone of the light, and the round world
+
+This part does not speak of boxes. Let `S(t, x)` be a function of one separation, `t` in time and
+`x` in length. A function that is positive in the mirror of the time is a sum over levels: there
+is a weight `ρ` on energies `ω ≥ 0` and momenta `q` with
+
+    S(t, x)  =  ∫ e^{−ωt + iqx} dρ(ω, q)        for t > 0 .
+
+That positivity gives this form is a classical theorem of analysis [5, 6, 38]. It is not proved in
+the library, and the form itself is the hypothesis here (`Levels`). In the second mirror the same
+is asked of `S` turned by an eighth of the circle (`eighth`).
+
+**Proven** (`nothing_outruns_light`). Let `S` be a sum over levels in both mirrors, and let a
+quarter turn and the exchange of left and right leave it as it is. Then `|q| ≤ ω` for almost every
+level, in the one mirror and in the other.
+
+The steps (`momentum_le_energy`). Count along the two diagonals, `u` forward and up, `v` forward
+and down. In the first mirror a level fades along `u` with the rate `(ω − iq)/2` and along `v`
+with the conjugate one. In the second mirror one of the two rates is real and the other imaginary.
+Now test with `u^{−iF} · v^{iF}`, both cut off softly, and let `F` grow. A power of an imaginary
+order turns an angle into a size (`norm_powerSum`). In the first mirror each level gives a square,
+of the size `e^{2F·α}`, where `α` is the angle of its rate and `tan α = q/ω`. In the second mirror
+nothing is larger than a constant times `e^{F·π/2}`. So no level has `α > π/4` (`null_of_growth`).
+
+The speed of light, the same along every knob, is not put in. It comes out.
+
+**Proven** (`round_of_two_mirrors`). Let `S` be as before, and let `S(t, 0) ≤ C · t^{−p}` for
+`0 < t ≤ 1` with some `p < 8`. Then `S` depends on `t² + x²` alone.
+
+The steps (`round_of_levels`). By the cone the angle may leave the real line: `S` at the distance
+`r` and the angle `θ + iy` is analytic for `|θ| < π/2`, and at most `S` at the distance
+`r · cos θ · e^{−|y|}` along the time. So it grows at most as `e^{p·|y|}`. It has the period of a
+quarter turn, so it is made of the waves `e^{4kiθ}`, and growth less than `e^{8|y|}` leaves only
+`k = −1, 0, 1`. On the line `θ = 0` the first mirror makes the function a sum of positive numbers,
+for every `y`; so the two waves that turn have weights that are not negative. On the line
+`θ = π/4` the second mirror says the same, and there both waves have the opposite sign. So both
+are zero.
+
+**Proven** (`eighth_power_is_the_edge`). At `p = 8` this is false. The wave of eight arms
+
+    cos(8a) / r⁸        at the distance r and the angle a
+
+is a sum over levels in both mirrors, and the quarter turn and left and right leave it as it is.
+All its levels lie on the edge of the cone, with the weight `ω⁷`. It is not round.
+
+So the bar in the theorem before is the true one. The mirrors and turns of the lattice alone do
+not make a world round. Together with a rise that is not too steep they do.
+
+### 11.7 What this gives in the continuum
+
+Take a schedule as in the end theorem: settings that rise without bound, at the rung `m` a cold
+box of the side `2^m · M`, the spacing `a_m` in proportion to `2^{−m}`, and the torus of the rung
+another `K(m) ≥ m` doublings larger.
+
+(i) *The second mirror along the rungs.* **Proven** (`second_mirror_along_cold_schedule`,
+`tendsto_schedule_loss`). Let `F` be continuous and at most `B` in size, and let it look only at
+links on the side where the time is ahead, in a corner of the torus of the rung `m ≥ 1` that is
+less than a quarter of its side. Then
+
+    ⟨ F(θU) · F(U) ⟩  ≥  −(18/5) · B² · √( (2/19) · (19/160)^(2^K(m)) ) ,
+
+and this loss goes to zero even when it is multiplied by the `m`-th power of any number.
+
+The steps. The box of the schedule keeps at most `1/80`. After `K(m)` doublings it is the torus of
+the rung, but for one side, and each doubling squares what is kept (10.4). Then 11.4.
+
+*By hand, from here on.* The fields of the rung are scaled up by `a_m^{−4}`, so a product of `j`
+of them, smeared with fixed test functions, is at most `C · 2^{4jm}` in size. So every limit of
+the correlators along a cold schedule is positive in the second mirror, with nothing taken off,
+for every pair of knobs and any number of points. No clustering is asked for beyond the cold boxes
+themselves.
+
+(ii) *Two points.* Let `S(t, x, y, z)` be the limit of the two-point functions, and let
+`|S| ≤ C · r^{−p}` near the origin with `p < 10`. Smear it over `y` and `z` with `g = f ∗ f̃`, a
+function folded with its own mirror image. What comes out is positive in both mirrors of the plane
+of `t` and `x`, and since
+
+    ∫ (t² + y² + z²)^{−p/2} dy dz  =  2π / (p − 2) · t^{2−p} ,
+
+it rises no faster than the power `p − 2 < 8`. So by 11.6 it is round. The `g` of this kind span
+all, so `S` itself does not change under turns in this plane, nor in any of the six, and the six
+make up all rotations. For the density of the action asymptotic freedom has `p = 8`, up to
+logarithms that make it less. So half of the two-point clause, the bound from above, is enough,
+with room to spare.
+
+For two points, then, the clause of 7.3 on the cell midpoints asks only that the two-point
+functions of the rungs converge there, evenly at a distance from the origin. The kernel that does
+not change under rotations is the limit itself.
+
+(iii) *Three points and more.* For any number of points roundness follows in the same way from one
+more bound: a field put in at a point of the plane, smeared over the two other directions, between
+two short evolutions of the length `s`, has at most the size `C · s^{−k}` with `k < 4`
+(Theorem 8.1 of a working page of 2 November 2026). For the density of
+the action `k = 3` is what one expects. That bound is not proved.
+
+### 11.8 The open step along the dial
+
+A box is *cold* here when it keeps less than `21/200`, a little more than a tenth. By 10.3 what it
+keeps then goes to zero as it is doubled again and again; and between a side and its double it
+grows by at most the factor `176` (`swapDefect4D_le_176`). So one cold box is enough, and
+`A(β; N)` goes to zero as `N` grows through all numbers (`dies_out_every_side`).
+
+**Proven** (`cold_beyond_every_bound_of_long_steps`). Let there be a cold box at the setting `y₀`.
+Let there be one length `h > 0` such that from every setting `y ≥ y₀` with a cold box one can go
+to a `y′ ≥ y + h` and find numbers `c` and `ℓ < 21/200` with
+
+    A(y′; 2N)  ≤  c · A(y; N) + ℓ        for boxes as large as one likes,
+
+that is, for infinitely many `N`. Then there are cold boxes beyond every bound.
+
+The steps. At its own setting `y` a large enough box keeps so little that `c` times it is less
+than `21/200 − ℓ`. Then the box at `y′` keeps less than `21/200`, and is cold. So the step can be
+made again, and each goes at least `h` further.
+
+Nothing is asked about the law of the dial, about the sum of the losses or about their signs. The
+numbers `c` and `ℓ` and the size of the box may change from step to step, and `c` may be as large
+as one likes. If a box of the side `N` keeps at most `1/38` and the loss is asked for in that box
+alone, one doubling after the step is enough, and the step may lose `1/38`
+(`cold_beyond_every_bound_of_steps`, in `SecondMirror4D`). That such a step can be made at high
+settings *is not proved*, here or elsewhere in this paper.
+
+### 11.9 Each zoom stands alone
+
+Take the zooms of 9.5: `s_0 = β s` and `s_{k+1} = log( ( e^{4 s_k} )^{⋆4} )`, and `A_k(N)` for
+what the box of the side `N` keeps after `k` zooms (`levelDefect`). The bounds of 9.5 compare
+`A_k(2N)` with `A_{k+1}(N)`, and each zoom `k` costs a factor `c_k` or a loss `w_k/2`. A chain
+asked that all the factors together, or all the losses together, stay small. They need not.
+Between two zooms the box can be doubled, and the law of 10.3 squares away whatever the zoom has
+cost, if it holds for the weight `e^{s_k}` and not for Wilson's weight alone.
+
+**Proven** (`totOf_law`, `Reached.law`, `defect_double_le`, `Cold.dies`). *The law holds for every
+weight of positive type.* Let the weight `f` of a square be continuous and nowhere zero, and let
+it be the limit, under one bound, of weights that split into finitely many products,
+
+    f(g h⁻¹)  =  Σ_γ f_γ(g) · f_γ(h)        (`Ways`, `Reached`).
+
+If a box keeps `A < 21/200`, the box of twice the sides keeps at most `(19/2) · A²`, and what the
+box of the side `N` keeps goes to zero as `N` grows.
+
+The steps. The transfer matrix, its levels with their signs, the halves and the exchange of two
+sides (10.2, 10.3) use nothing of Wilson's weight but this splitting (`totOf_eq_trace_pow`,
+`levels_of_box`). The same is true of the comparison of all sides (`boxLaws_of_reached`).
+
+**Proven** (`Reached.zoom`, `reached_wilson`, `reached_zoomLog`, `levelDefect_double_le`). For
+every `β ≥ 0` all the weights `e^{s_k}` are of this kind. So the law holds after any number of
+zooms.
+
+The steps. The product of two such weights splits, a way for each pair of ways (`Ways.mul`). The
+convolution splits too (`Ways.conv`): `(f ⋆ f)(g h⁻¹) = Σ_{γδ} M_{γδ} · f_γ(g) · f_δ(h)` with
+`M_{γδ} = ∫ f_γ f_δ`, and such an `M` is a square `BᵀB`.
+
+**Proven** (`cold_back_through_a_step`, `cold_back_iff`). *One zoom.* Let there be a cold box
+after `k + 1` zooms. Then there is one after `k` zooms **if and only if** there are numbers `c`
+and `ℓ < 21/200` with
+
+    A_k(2N)  ≤  c · A_{k+1}(N) + ℓ        for infinitely many N
+
+(`LevelLosesLessThanATenth`). The number `c` may be as large as one likes. It may not grow with
+the box.
+
+The steps. After the zoom what a box keeps goes to zero as the box grows, so `c` times it is soon
+less than `21/200 − ℓ`; then go back through the zoom. The other way round, where there are cold
+boxes before the zoom and after it, both sides go to zero.
+
+**Proven** (`exists_zoomLog_osc_le`, `exists_forall_zoomLog_cold`, `wilson_levels_end_cold`). *The
+other end.* For every compact connected group with a faithful representation and every `β ≥ 0` the
+range of `s_k` over the group falls to zero at least as fast as a geometric series, and after
+enough zooms every box is cold. For a compact connected simple Lie group the carrier need not be
+faithful: the zooms of the group and those of its matrices are the same.
+
+The steps. Take the second difference `s(xh) + s(xh⁻¹) − 2 s(x)` along a turn `h`. Over the whole
+group its mean is zero, for the measure does not move. In a convolution the turn `h²` is shared,
+`h` at each of the two places, and the logarithm of a mean lies above the mean of the logarithm;
+and the weight of the mean is nowhere less than `e^{−2ω}` of its average, where `ω` is the range.
+So a second difference of at least `−a` along `h` becomes one of at least `−16a · (1 − e^{−8ω})`
+along `h⁴` after one zoom. Along a road the second difference grows with the square of the time,
+so a quarter of a turn has a sixteenth of it: the sixteen cancels, and the factor `1 − e^{−8ω}` is
+left. That the zooms end flat was known: Ito [12] has it, and Müller and Schiemann [13, 14] have
+it with a rate. The proof here is another one, and it stands in the library.
+
+**Proven** (`cold_levels_iff_each_zoom`, `wilson_cold_levels_iff_each_zoom`). *The open step, one
+zoom at a time.* For every compact connected group with a faithful representation, and for every
+compact connected simple Lie group with any carrier, at every `β ≥ 0`: there is a cold box after
+every number of zooms **if and only if** for every zoom `k`, looked at alone, there are numbers
+`c_k` and `ℓ_k < 21/200` with
+
+    A_k(2N)  ≤  c_k · A_{k+1}(N) + ℓ_k        for infinitely many N.
+
+No sum and no product is taken. No number and no size is shared by two zooms. The late zooms do
+this by themselves (`late_steps_lose_little`).
+
+**Proven** (`exists_count_coldCoupling_of_each_zoom`, `unboundedCold_of_each_zoom`). At one
+setting only finitely many zooms are asked: for every compact connected simple Lie group and every
+`β ≥ 0` there is a count `n`, and if each of the first `n` zooms does this, there is a cold box at
+`β`. If all zooms do it at settings beyond every bound, there are cold boxes beyond every bound
+(`UnboundedCold`).
+
+**Proven** (`levelLoses_of_curvature`, `levelLoses_of_relative_curvature`, `levelLoses_of_shift`).
+*What bounds the cost of one zoom.* Let `s` be a continuous class function, `β ≥ 0`, and `D_M` the
+comparison along the move of the zoom `k` (4.6, 9.5). Each of the following on `(0, 1)`, in boxes
+as large as one likes, is enough for this zoom:
+
+    D_M″  ≥  −w            with one w < 21/100 ;
+    D_M″  ≥  −w² · D_M     with one w, 0 < w < π/2 ;
+    D_M′  ≥  −κ · D_M      with one κ, whatever it is.
+
+A chained setting of 9.5 has to keep `c_0 ⋯ c_{n−1} · δ` under `1/80`. Here the number of each
+zoom is free of all the others.
+
+*With every box named* (`cold_box_of_factors_at_most_eight`, `cold_of_each_factor_at_one_box`,
+`cold_of_each_step_at_one_box`). If `A_n(N) ≤ 1/80`, and each zoom multiplies by at most eight
+what the one box of the side `2 · 4^{n−1−k} · N` keeps, then `A(β; 4^n N) ≤ 1/80`. Under the bar
+one doubling takes off more than a factor of eight. If the zooms add and do not multiply, each may
+add `1/38`, with `1/38` in the place of `1/80`.
+
+*A control: light.* **Proven** (`one_zoom_undoes_the_cold`). At a setting where no box is cold
+there is one zoom that undoes the cold: before it every box keeps at least `21/200`, after it
+large boxes keep as little as one likes, and no `c_k` and `ℓ_k` serve this zoom. Light is cold
+after enough zooms as colour is, and at high settings light has no cold box (9.5). So for light
+there is such a zoom, and colour has to have none. A proof that never uses that two turns need not
+commute would prove too much.
+
+*Not proved:* that every zoom of colour, by itself, has such numbers. This section turns a bound
+over all the zooms together into a bound of one zoom at a time, in boxes that one may choose. It
+does not prove that bound. And the row of zooms may be another one: `cold_of_each_step` holds for
+any row of weights of positive type.
+
+### 11.10 The numbers
+
+Two numerical records of 2026-12-24 (not statements of the library; `second-mirror-record.py`, and
+`each-zoom-record.py` for the last two tables).
+
+*The counterexample, read in both boxes.* Ising's magnet, the side 6, `t = 1/2`, the function of
+the page of 3 November:
+
+| the box | the mean that has to be at least zero |
+|---|---|
+| straight | −0.010961177372 |
+| crossed through both walls | +0.001610876137 |
+
+The first number comes out of the same whole numbers as on that page.
+
+*A free wave.* The lowest value of the whole form in the second mirror, in two dimensions:
+
+| side | straight | crossed |
+|---|---|---|
+| 4 | −0.364 | 0 |
+| 6 | −0.583 | 0 |
+| 8 | −0.852 | 0 |
+
+The zeros hold to `10⁻¹⁴`.
+
+*The cold box.* Ising's magnet in two dimensions, the box `4 × 8`, two neighbours looked at:
+
+| `β` | `A` | `1 − ρ` | its bound `(17/16) · A` | the boxes differ by | their bound `(9/5) · √A` |
+|---|---|---|---|---|---|
+| 0.10 | 0.00177 | 0.00088 | 0.00188 | 0.000055 | 0.076 |
+| 0.15 | 0.01007 | 0.00488 | 0.01070 | 0.00036 | 0.181 |
+| 0.20 | 0.03671 | 0.01667 | 0.03900 | 0.0012 | 0.345 |
+| 0.24 | 0.08592 | 0.03553 | 0.09129 | 0.0019 | 0.528 |
+
+*Worlds that are not round.* For `S = r^{−p} · (1 + e · cos 4a)` the lowest value of the form,
+scaled to ones on its diagonal, on 42 places:
+
+| `p` | `e` | mirror of the time | second mirror |
+|---|---|---|---|
+| 2 | +0.05 | 0 | −0.045 |
+| 2 | −0.05 | −0.045 | 0 |
+| 6 | +0.05 | 0 | −0.0010 |
+| 6 | −0.05 | −0.0010 | 0 |
+
+Four corners break one of the two mirrors, whichever way they are turned. The zeros hold to
+`10⁻⁵`. For `cos(8a) / r⁸` both come out as zero, to `10⁻¹⁵`.
+
+*The zooms of 11.9.* The range of the energy of a square after `k` zooms from Wilson's weight, and
+its bend: the greatest fall `2s(x) − s(xh) − s(xh⁻¹)`, over the square of the time that a road
+needs to reach `h`. On a road the half angle of a turn of `SU(2)`, or the angle of a turn of
+`U(1)`, grows by one in the time one.
+
+| `k` | colour, `SU(2)` from `β = 4`: range | bend | light, `U(1)` from `β = 1`: range | bend |
+|---|---|---|---|---|
+| 0 | 16 | 8 | 2 | 1 |
+| 1 | 32.14 | 7.593 | 3.353 | 0.89505 |
+| 5 | 29.15 | 6.573 | 3.673 | 0.88499 |
+| 10 | 23.12 | 5.309 | 3.672 | 0.88472 |
+| 20 | 11.19 | 2.767 | 3.669 | 0.88419 |
+| 30 | 0.272 | 0.123 | 3.667 | 0.88364 |
+| 31 | 0.0025 | 0.0013 | | |
+| 32 | `2 · 10⁻¹¹` | `1 · 10⁻¹¹` | | |
+
+The bend never grows. That of colour falls by `0.25` at each zoom, twice the eighth of 9.4, and is
+gone after 32 zooms. That of light falls by `5 · 10⁻⁵`. Both end flat; what tells them apart is
+what a zoom loses in the box.
+
+*What one zoom may cost*, if the box is doubled `j` times between two zooms, by the law of 10.3
+alone. The loss is counted with the doublings before the zoom, at the largest bar that carries it;
+the factor with the doublings after the zoom, at the bar `1/80`; both rows give the largest:
+
+| `j` | 1 | 2 | 3 | 4 | 5 | 6 | 8 |
+|---|---|---|---|---|---|---|---|
+| loss | 0.0263 | 0.0497 | 0.0684 | 0.0820 | 0.0912 | 0.0970 | 0.1026 |
+| factor | 8.42 | 597 | `3.0 · 10⁶` | `7.6 · 10¹³` | `4.9 · 10²⁸` | `2.0 · 10⁵⁸` | `9.3 · 10²³⁵` |
+
+The first loss is `1/38`, the first factor `160/19`. With as many doublings as one likes the loss
+is anything under `21/200 = 0.105`, and the factor anything at all.
+
+### 11.11 What Section 11 establishes
+
+*With no hypothesis.* For every compact group, every continuous unitary representation, every
+`β ≥ 0` and every size: the second mirror on the crossed box; that a seam changes the means by at
+most `M · (√(2D) + D)`, for every real `β`; that the crossing costs no more than
+`2 · e^{−A} ≤ 1 + ρ²` allows; and the law of 10.3 for every weight of positive type, the weights
+after the zooms of 9.5 among them.
+
+*For every compact simple group, at every `β ≥ 0`.* That there is a cold box after every number of
+zooms if and only if each zoom, looked at alone, multiplies what a box keeps by at most a fixed
+number and loses less than a tenth besides, in large boxes; and that at one setting only finitely
+many zooms are asked.
+
+*From one box at `1/10`, at the setting `β ≥ 0` of that box.* The endless world along its
+doublings, the same for the straight and the crossed boxes; that no direction in it is the first;
+and its second mirror.
+
+*For a function that is a sum over levels in both mirrors.* The cone of the light; the round world
+below the eighth power; and that the eighth power is the edge.
+
+*From a cold schedule.* The second mirror on the torus of every rung, up to a loss that fades
+against every power (11.7).
+
+*Derived by hand.* 11.7: that the continuum limit along a cold schedule has the second mirror; and
+that its two-point function is round, from that and a bound on it from above.
+
+*Not proved.* That every zoom of colour, by itself, has such numbers, at settings beyond every
+bound. So `UnboundedCold`, and the gap of the continuum field, stay open here.
+
+### 11.12 What is still owed
+
+What the end theorem of the library asks for (`complete_of_cold_schedule_and_spanning_cut_set`),
+and where each point stands after this section:
+
+| what is asked for | after this section |
+|---|---|
+| cold boxes along a schedule (4.3, 6.2) | open; each zoom alone: a factor, under a tenth (11.9) |
+| the other end of the zooms (9.5) | settled, for every compact simple group (11.9) |
+| the endless world at a cold setting | settled by one cold box (11.5) |
+| the mirror of two exchanged knobs in the limit | one cold box (11.5); along a schedule (11.7) |
+| turns by any angle, two points (7.3) | by hand, from a bound on two points from above (11.7) |
+| turns by any angle, three points and more (7.3) | open; a bound on one insertion, `k < 4` (11.7) |
+| moments on the good event (7.2) | open |
+| the two-point function at short distances (7.4) | open; `TwoPointCarry` for SU(2) |
+| the four-point floor (7.4) | open; `FourPointCarry` for SU(2) |
+| the clauses of the tower that are left (8.4) | open |
+
+Two theorems carry the first row on. For a simply connected group with a faithful carrier,
+`completeTheory_of_each_zoom_and_sandwich` asks it at settings beyond every bound, takes the other
+rows as hypotheses, and gives the complete theory. For `SU(2)`,
+`su2_exists_coldSchedule_of_each_zoom_and_endpoint_bounds` asks it at one setting above a
+threshold, together with the step of the doubled box at its two ends, and gives the whole cold
+schedule.
+
+Everything else waits for the first row. This section makes that row smaller. It does not close
+it.
+
+### 11.13 Works that stand beside this one
+
+That two mirrors at an eighth of a circle ought to make a world round, for two points at least,
+was proposed by Sokal in 1982 [31]. Alpöge and Sussman's files carry a manuscript, by its own
+heading written by an AI, with the argument for every number of points under a bound on the growth
+of the field [32]. The proof of the cone in 11.6, with powers of an imaginary order, is theirs,
+and so is the comparison of the waves in the two mirrors; 11.6 is their argument at two points.
+Qiu proves the turns by any angle for Ising's, Potts's and the `O(N)` magnets in three dimensions,
+for two points, with a formal proof in Lean [33, 34], and for all correlations [35]; the box used
+there for the mirrors of the diagonals has the shape of the crossed box of 11.2. The mirror itself
+is known for Wilson's weight, with the diagonal as the wall [36]. The mirrors of the first kind
+are Osterwalder and Seiler's [37].
+
+That the recursion of Migdal and Kadanoff ends flat from every start is Ito's [12] and Müller and
+Schiemann's [13, 14]; Ito and Seiler note that the recursion does not tell colour from light but
+by its speed [18]. 11.9 gives the reason why this does not hurt: what tells them apart is one zoom
+in the box.
+
+New here, as far as these works were read for this section: the second mirror on the crossed box
+for gauge fields, for every compact group, at every size; the price of the crossing in the
+comparison `A`; the endless world, its lost direction and its second mirror from one cold box;
+that the eighth power is the edge; and that each zoom stands alone, with the law of 10.3 for every
+weight of positive type under it. The theorem for two points with the bound below the eighth
+power, on paper, is of 2 November 2026 (Theorem 8.2 of that working page).
+
+### 11.14 Where each name stands
+
+The other definitions and lemmas of the module of 11.1 to 11.7 are, in its order: `LinkMirror`,
+`LinkMirror.act`,
+`LinkMirror.Sees`, `LinkMirror.mix`, `LinkMirror.join`, `LinkMirror.fixed_not_pos`,
+`LinkMirror.act_act`, `LinkMirror.sees_join`, `LinkMirror.sees_act_join`,
+`LinkMirror.measurePreserving_join`, `LinkMirror.continuous_act`, `LinkMirror.continuous_mix`,
+`LinkMirror.square_nonneg`, `LinkMirror.integral_act_symm`, `seam_zero`, `seam_id`, `seam_succ`,
+`wave`, `whole`, `mean`, `wave_pos`, `continuous_hol`, `continuous_wave`, `whole_pos`, `sum_planes`,
+`char_back`, `val_neg_sub_one`, `val_neg_eq`, `val_succ_eq`, `neg_eq_self_iff`, `clockMirror`,
+`clock_act_zero`, `clock_act_succ`, `clock_near`, `shareT`, `shareS`, `shareT_add`, `shareS_add`,
+`sqT`, `sqS`, `halfSum`, `seamSum`, `wave_eq_sq`, `sqT_act`, `sqS_act`, `wave_split`,
+`halfSum_sees`, `wave_seam`, `turnLinks`, `turnLinks_zero`, `turnLinks_succ`, `wave_turnLinks`,
+`Diagonal`, `Diagonal.mirror`, `Diagonal.act_apply`, `Diagonal.hol_act`, `sqc`, `sqc_comm`,
+`Diagonal.sqc_act`, `sum_six`, `sh01`, `sh0`, `sh1`, `sh2`, `cut`, `shares`, `val_pred_eq`,
+`Diagonal.near`, `Diagonal.val_zero`, `Diagonal.val_one`, `Diagonal.val_rest`, `Diagonal.halfD`,
+`Diagonal.halfD_sees`, `Diagonal.corner`, `Diagonal.corner_sees`, `dia`, `lengthOnly`, `swPlace`,
+`ahead_eq`, `fin4_cases`, `two_mul_cast`, `val_add_one_two`, `val_step`, `shift_same`, `shift_ne`,
+`renamed`, `integral_renamed`, `whole_renamed`, `mean_renamed`, `sideMoves`, `otherCopy`,
+`clockFirst`, `clockFirst_straight`, `clockFirst_crossed`, `Early`, `second_mirror_of_straight`,
+`Squares`, `tendsto_total`, `whole_eq_of_total`, `firstHalf`, `firstHalf_zero`, `firstHalf_one`,
+`firstHalf_two`, `total_both`, `total_lengthOnly`, `tot_two_gluings`, `box`, `whole_turned_zero`,
+`card_site`, `card_dia`, `exp_two_log`, `EndlessLinks`, `unrolled`, `place`, `place_step`,
+`place_surjective`, `place_eq_iff`, `same_of_reach`, `straight`, `boxWhole`, `box_congr`,
+`exchanged`, `box_exchanged`, `copy`, `twoCopies`, `integral_two_copies`, `wave_apart`, `apart`,
+`seamBound`, `seamBound_mono`, `one_wall_ker`, `seen`, `seen_eq`, `one_wall_mean`, `early_seen`,
+`double_time`, `top_share`, `share_bound`, `tot_each`, `onTheWay`, `card_onTheWay`, `cold`,
+`rung_numbers`, `to_the_cube`, `kept_fades`, `swPlace_place`, `seen_act`, `seen_sees`, `turnE`,
+`turnS`, `norm_turnE`, `rate`, `cosh_sinh_low`, `norm_turnE_le`, `halfTurn`, `cos_pos_of_halfTurn`,
+`isOpen_halfTurn`, `continuous_rate`, `measurable_turnE`, `differentiableOn_turnS`, `turnS_real`,
+`turnS_imag`, `norm_turnS_le`, `levels_anti`, `convex_strip`, `isOpen_strip`, `eq_on_strip`,
+`no_wave`, `halfLine`, `powerSum`, `norm_unit_power`, `integrable_fade`, `measurable_unit_power`,
+`norm_fade`, `powerSum_eq`, `pairing`, `powerSum_conj`, `arg_of_fast`, `eighth_eighth`,
+`levels_flip`, `norm_pow_fade_le`, `integrable_pow_fade`, `integral_pow_fade`, `eightArms`,
+`eightLevels`, `eight_reads`, `eightArms_eighth`, `eightArms_levels`.
+
+Its four instances say that the sides of the boxes named in it are not zero. Every name of the two
+modules of 11.8 and 11.9 stands in their rows of the table.
+
+| Names | Module of `LEAN/aperanton/Aperanton/` |
+|---|---|
+| `LinkMirror`, `LinkMirror.integral_act_mul`, `LinkMirror.square_nonneg`, `LinkMirror.integral_act_symm`, `LinkMirror.cauchy`; `seam`, `wave`, `whole`, `mean`, `clockMirror`, `seam_unseen`, `crossing_unseen`; `Diagonal`, `Diagonal.mirror`, `Diagonal.wave_split`, `Diagonal.sqc_cut`, `Diagonal.positive`, `both`, `lengthOnly`, `ahead`, `crossedDiagonal`, `second_mirror`, `second_mirror_of_straight`; `two_gluings`, `crossing_and_kept`, `seam_numbers`, `cold_box_cannot_tell`, `second_mirror_of_cold_box`; `EndlessLinks`, `Within`, `boxMean`, `boxWhole`, `exchanged`, `levels_each`, `lost_on_the_way`, `double_time`, `double_side`, `cold`, `one_rung`, `endless_world`, `no_direction_is_time`, `TimeAhead`, `endless_second_mirror`; `Levels`, `eighth`, `norm_powerSum`, `null_of_growth`, `momentum_le_energy`, `nothing_outruns_light`, `round_of_levels`, `round_of_two_mirrors`, `eightArms`, `eightLevels`, `eighth_power_is_the_edge`; `cold_beyond_every_bound_of_steps`; `LinkMirror.act`, `LinkMirror.Sees`, `LinkMirror.mix`, `LinkMirror.join`, `LinkMirror.fixed_not_pos`, `LinkMirror.act_act`, `LinkMirror.sees_join`, `LinkMirror.sees_act_join`, `LinkMirror.measurePreserving_join`, `LinkMirror.continuous_act`, `LinkMirror.continuous_mix`, `seam_zero`, `seam_id`, `seam_succ`, `wave_pos`, `continuous_hol`, `continuous_wave`, `whole_pos`, `sum_planes`, `char_back`, `val_neg_sub_one`, `val_neg_eq`, `val_succ_eq`, `neg_eq_self_iff`, `clock_act_zero`, `clock_act_succ`, `clock_near`, `shareT`, `shareS`, `shareT_add`, `shareS_add`, `sqT`, `sqS`, `halfSum`, `seamSum`, `wave_eq_sq`, `sqT_act`, `sqS_act`, `wave_split`, `halfSum_sees`, `wave_seam`, `turnLinks`, `turnLinks_zero`, `turnLinks_succ`, `wave_turnLinks`, `Diagonal.act_apply`, `Diagonal.hol_act`, `sqc`, `sqc_comm`, `Diagonal.sqc_act`, `sum_six`, `sh01`, `sh0`, `sh1`, `sh2`, `cut`, `shares`, `val_pred_eq`, `Diagonal.near`, `Diagonal.val_zero`, `Diagonal.val_one`, `Diagonal.val_rest`, `Diagonal.halfD`, `Diagonal.halfD_sees`, `Diagonal.corner`, `Diagonal.corner_sees`, `dia`, `swPlace`, `ahead_eq`, `fin4_cases`, `two_mul_cast`, `val_add_one_two`, `val_step`, `shift_same`, `shift_ne`, `renamed`, `integral_renamed`, `whole_renamed`, `mean_renamed`, `sideMoves`, `otherCopy`, `clockFirst`, `clockFirst_straight`, `clockFirst_crossed`, `Early`, `Squares`, `tendsto_total`, `whole_eq_of_total`, `firstHalf`, `firstHalf_zero`, `firstHalf_one`, `firstHalf_two`, `total_both`, `total_lengthOnly`, `tot_two_gluings`, `box`, `whole_turned_zero`, `card_site`, `card_dia`, `exp_two_log`, `unrolled`, `place`, `place_step`, `place_surjective`, `place_eq_iff`, `same_of_reach`, `straight`, `box_congr`, `box_exchanged`, `copy`, `twoCopies`, `integral_two_copies`, `wave_apart`, `apart`, `seamBound`, `seamBound_mono`, `one_wall_ker`, `seen`, `seen_eq`, `one_wall_mean`, `early_seen`, `top_share`, `share_bound`, `tot_each`, `onTheWay`, `card_onTheWay`, `rung_numbers`, `to_the_cube`, `kept_fades`, `swPlace_place`, `seen_act`, `seen_sees`, `turnE`, `turnS`, `norm_turnE`, `rate`, `cosh_sinh_low`, `norm_turnE_le`, `halfTurn`, `cos_pos_of_halfTurn`, `isOpen_halfTurn`, `continuous_rate`, `measurable_turnE`, `differentiableOn_turnS`, `turnS_real`, `turnS_imag`, `norm_turnS_le`, `levels_anti`, `convex_strip`, `isOpen_strip`, `eq_on_strip`, `no_wave`, `halfLine`, `powerSum`, `norm_unit_power`, `integrable_fade`, `measurable_unit_power`, `norm_fade`, `powerSum_eq`, `pairing`, `powerSum_conj`, `arg_of_fast`, `eighth_eighth`, `levels_flip`, `norm_pow_fade_le`, `integrable_pow_fade`, `integral_pow_fade`, `eight_reads`, `eightArms_eighth`, `eightArms_levels` | `SecondMirrorOfTheCrossedBoxAndTheEndlessWorld4D` |
+| `Ways`, `Ways.back`, `Ways.cont_wt`, `step`, `step_posSemidef`, `totOf_eq_trace`, `totOf_eq_trace_pow`, `levels_of_box`, `totOf_law`; `Ways.mul`, `Ways.scale`, `Ways.meet`, `Ways.conv`, `Reached`, `Reached.mul`, `Reached.conv`, `reached_wilson`, `Reached.law`, `defect_double_le`, `Ways.log_structure`, `Reached.axis_laws`, `boxLaws_of_reached`, `defect_le_176`, `dies_out`, `dies_out_every_side`, `Cold`, `Cold.dies`; `Reached.zoom`, `LosesLessThanATenth`, `cold_back_through_a_step`, `cold_back_iff`, `cold_of_each_step`, `cold_iff_each_step`, `late_steps_lose_little`, `one_step_undoes_the_cold`, `cold_of_each_step_at_one_box`, `cold_of_each_factor_at_one_box`; `cold_beyond_every_bound_of_long_steps`; `hconv_pull`, `defect_pull`; `faces`, `rootFaces`, `continuous_rootFaces`, `rootFaces_sq`, `rootFaces_gauge`, `SliceWay`, `feat`, `continuous_feat`, `freeFeat`, `continuous_freeFeat`, `freeFeat_gauge`, `integral_feat_mul_freeFeat`, `boxOf`, `totalOf`, `continuous_boxOf`, `totalOf_relabel`, `totalOf_eq_of_reach`, `totOf`, `totOf_eq_of_ways`, `rootFaces_move`, `moveWay`, `feat_move`, `freeFeat_move`, `step_move`, `stepTurned`, `moveWay_zero`, `moveWay_add`, `turnOf`, `turnOf_mul`, `turnOf_zero`, `turnOf_add`, `turnOf_transpose`, `turnOf_comm`, `totOf_double_le_sq`, `totalOf_pos`, `totOf_pos`, `totOf_straight_swap`, `totOf_turned_swap`, `totOf_slice_swap`, `totOf_turned_down`, `totOf_slice_sq`, `totOf_slice_lin`, `Ways.meet_posSemidef`, `Ways.hconv_split`, `hconv_pos_of`, `Ways.exists_root`, `hconv_le`, `Reached.back`, `Reached.conj`, `Reached.scale`, `tendsto_totalOf`, `keptOf`, `tendsto_keptOf`, `sides_none`, `sides_all`, `totOf_congr`, `keptOf_law`, `keptOf_nonneg`, `Reached.kept_nonneg`, `turned_rest`, `totOf_exp`, `keptOf_exp`, `defect_nonneg`, `Reached.cont_energy`, `Reached.conj_energy`, `defect_setting`, `Reached.four` | `EachZoomOfTheBoxStandsAlone4D` |
+| `reached_zoomLog`, `levelDefect_double_le`, `levels_end_cold`, `wilson_levels_end_cold`; `LevelLosesLessThanATenth`, `cold_levels_iff_each_zoom`, `wilson_cold_levels_iff_each_zoom`, `exists_count_coldCoupling_of_each_zoom`, `unboundedCold_of_each_zoom`; `levelLoses_of_curvature`, `levelLoses_of_relative_curvature`, `levelLoses_of_shift`, `cold_box_of_factors_at_most_eight`, `one_zoom_undoes_the_cold`; `levelFun_succ_eq_zoomLog`, `levelDefect_eq`, `zoomLog_pull`, `levelLoses_iff`, `cold_level_iff` | `TheOpenStepOneZoomAtATime4D` |
+| `exists_zoomLog_osc_le`, `exists_forall_zoomLog_cold` | `EndOfTheHierarchyOfEveryCompactConnectedGroupIsTheConstantWeight4D` |
+| `levelDefect` | `ColdBoxesAtUnboundedCouplingsFromTheHierarchyWithAFreeNumberOfZooms4D` |
+| `swapDefect4D_le_176` | `SwapDefectEverySide` |
+| `halves` | `FifteenDoublesOfABoxAndTheBarOneTenth4D` |
+| `main_set_fixed`, `second_set_moved` | `Anaklasis` |
+| `UnboundedCold` | `UnboundedColdCouplings4D` |
+| `complete_of_cold_schedule_and_spanning_cut_set` | `CompleteTheoryFromTheSpanningCutSetStatementWithItsGreatestGap4D` |
+| `completeTheory_of_each_zoom_and_sandwich`, `su2_exists_coldSchedule_of_each_zoom_and_endpoint_bounds` | `EndTheoremOfEveryGroupAndColdScheduleOfSU2FromEachZoomOfTheHierarchyAlone4D` |
+| `second_mirror_along_cold_schedule`, `tendsto_schedule_loss` | `SecondMirrorOfTheCubeOfAColdBoxAndAlongAColdSchedule4D` |
+| `TwoPointCarry` | `TwoPointClauseOfSU2FromTheCarryOfItsTwoPointFunctionBeyondTheScaleOfTheLattice4D` |
+| `FourPointCarry` | `FourPointClauseOfSU2FromTheCarryOfItsFourPointFunctionBeyondTheLatticeScale4D` |
 
 ---
 
@@ -21136,5 +28373,29 @@ S. Singha Roy, Proof of the Yang–Mills mass gap from a finite-volume bound, Pr
 
 [30] R. Brauer, Beziehungen zwischen Klassenzahlen von Teilkörpern eines galoisschen Körpers,
 Mathematische Nachrichten 4 (1951), 158–174.
+
+[31] A. D. Sokal, An alternate constructive approach to the φ⁴₃ quantum field theory, and a possible
+destructive approach to φ⁴₄, Annales de l'Institut Henri Poincaré A 37 (1982), 317–398.
+
+[32] L. Alpöge and E. Sussman, Yang–Mills LLM experiment, folder "RP O(d) trick (RP1)", with the
+manuscript "Rotation invariance from lattice symmetry and reflection positivity",
+https://github.com/ethanwsussman/Yang--Mills-LLM-experiment (2026).
+
+[33] Z. Qiu, Universal rotational invariance of two-point functions in cubic lattice models: Ising,
+Potts and O(N), arXiv:2611.35889 (30 November 2026).
+
+[34] The formal proof to [33], https://github.com/whyihaveyou/rp-rotation-lean.
+
+[35] Z. Qiu, Universal rotational invariance of three-dimensional spin models, arXiv:2612.26587
+(16 December 2026).
+
+[36] V. Kazakov and Z. Zheng, Bootstrap for finite N lattice Yang–Mills theory, arXiv:2404.16925
+(2024), Section 3.2.
+
+[37] K. Osterwalder and E. Seiler, Gauge field theories on a lattice, Annals of Physics 110 (1978),
+440–471.
+
+[38] D. V. Widder, Necessary and sufficient conditions for the representation of a function by a
+doubly infinite Laplace integral, Bulletin of the American Mathematical Society 40 (1934), 321–326.
 
 Claude (Anthropic) was used to assist the development of this research.

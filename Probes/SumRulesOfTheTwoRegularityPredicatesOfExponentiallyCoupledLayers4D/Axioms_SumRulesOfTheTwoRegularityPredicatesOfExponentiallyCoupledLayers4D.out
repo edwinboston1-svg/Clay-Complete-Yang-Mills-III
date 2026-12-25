@@ -1,0 +1,49 @@
+'Aperanton.SumRulesOfTheTwoRegularityPredicatesOfExponentiallyCoupledLayers4D.expLayerCross_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SumRulesOfTheTwoRegularityPredicatesOfExponentiallyCoupledLayers4D.expLayerCross_mono_rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SumRulesOfTheTwoRegularityPredicatesOfExponentiallyCoupledLayers4D.expLayerCross_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SumRulesOfTheTwoRegularityPredicatesOfExponentiallyCoupledLayers4D.expLayerCross_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SumRulesOfTheTwoRegularityPredicatesOfExponentiallyCoupledLayers4D.expLayerCross_const_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SumRulesOfTheTwoRegularityPredicatesOfExponentiallyCoupledLayers4D.expLayerCross_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SumRulesOfTheTwoRegularityPredicatesOfExponentiallyCoupledLayers4D.expLayerCross_add_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SumRulesOfTheTwoRegularityPredicatesOfExponentiallyCoupledLayers4D.expLayerCross_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SumRulesOfTheTwoRegularityPredicatesOfExponentiallyCoupledLayers4D.expLayerForce_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SumRulesOfTheTwoRegularityPredicatesOfExponentiallyCoupledLayers4D.expLayerForce_mono_rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SumRulesOfTheTwoRegularityPredicatesOfExponentiallyCoupledLayers4D.expLayerForce_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SumRulesOfTheTwoRegularityPredicatesOfExponentiallyCoupledLayers4D.expLayerForce_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SumRulesOfTheTwoRegularityPredicatesOfExponentiallyCoupledLayers4D.expLayerForce_const_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SumRulesOfTheTwoRegularityPredicatesOfExponentiallyCoupledLayers4D.expLayerForce_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SumRulesOfTheTwoRegularityPredicatesOfExponentiallyCoupledLayers4D.expLayerForce_add_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.SumRulesOfTheTwoRegularityPredicatesOfExponentiallyCoupledLayers4D.expLayerForce_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

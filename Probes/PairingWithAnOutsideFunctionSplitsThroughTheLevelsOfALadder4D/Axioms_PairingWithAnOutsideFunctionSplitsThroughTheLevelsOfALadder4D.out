@@ -1,0 +1,37 @@
+'Aperanton.PairingWithAnOutsideFunctionSplitsThroughTheLevelsOfALadder4D.iterTowerExpect4D_pair_mul_trajCondExpect_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairingWithAnOutsideFunctionSplitsThroughTheLevelsOfALadder4D.levelDiffOfPair_congr_off' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairingWithAnOutsideFunctionSplitsThroughTheLevelsOfALadder4D.iterTowerExpect4D_top_mul_levelDiff_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairingWithAnOutsideFunctionSplitsThroughTheLevelsOfALadder4D.iterTowerExpect4D_top_mul_coarsest_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairingWithAnOutsideFunctionSplitsThroughTheLevelsOfALadder4D.levelPairing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairingWithAnOutsideFunctionSplitsThroughTheLevelsOfALadder4D.levelPairing_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairingWithAnOutsideFunctionSplitsThroughTheLevelsOfALadder4D.levelPairing_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairingWithAnOutsideFunctionSplitsThroughTheLevelsOfALadder4D.ymExpect4D_mul_sub_eq_sum_levelPairing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairingWithAnOutsideFunctionSplitsThroughTheLevelsOfALadder4D.ymExpect4D_mul_sub_eq_sum_levelPairing_cast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairingWithAnOutsideFunctionSplitsThroughTheLevelsOfALadder4D.ymExpect4D_abs_pow_ballCondExpect_sub_le_of_ladder_weighted_pairings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairingWithAnOutsideFunctionSplitsThroughTheLevelsOfALadder4D.ymExpect4D_abs_pow_ballCondExpect_sub_le_of_level_pairings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aperanton.PairingWithAnOutsideFunctionSplitsThroughTheLevelsOfALadder4D.ymExpect4D_abs_pow_annulusCondCentred_le_of_level_pairings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_RC=0

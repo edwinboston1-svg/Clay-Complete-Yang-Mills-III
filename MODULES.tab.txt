@@ -2369,6 +2369,13 @@
 2584	cited, not imported by the main module	MidpointClauseFromTheProductBoundFromThreePointsOnAlongAColdSchedule4D	root 2584
 2585	cited, not imported by the main module	FourPairingsOfTheStressExcessOnTheAxisFromTheCarryOfTheTwoPointFunction4D	root 2585
 2586	cited, not imported by the main module	QuotientOfTwoPickupsOfAnAnnulusAtTwoExteriorsAndTwoCoarseFields4D	root 2586
+2587	cited, not imported by the main module	PairingWithAnOutsideFunctionSplitsThroughTheLevelsOfALadder4D	root 2587
+2588	cited, not imported by the main module	ExactLawOfTheIteratedPullOfACurrentThatAnnihilatesTheClosedFields4D	root 2588
+2589	cited, not imported by the main module	PairingAsCovariancesOfOneBlockStepAtTheWeightOfEachLevel4D	root 2589
+2590	cited, not imported by the main module	CrossingLiftIsAnExactRightInverseOfTheStapledAverageWithFourTimesTheCurlForm4D	root 2590
+2591	cited, not imported by the main module	RegionalChartPotentialAndTheMeanOverASetOfLinksOfAStepAtAnyFineWeight4D	root 2591
+2592	cited, not imported by the main module	CovarianceOfTheTopLevelOfAPairingAcrossSelectedAnnuli4D	root 2592
+2593	cited, not imported by the main module	GaussianBoundOfALipschitzPickupOnTheChartSetOfARegionForAnyPositiveFineWeight4D	root 2593
 -	cited, not imported by the main module	AffineNodeDeterminant	
 -	cited, not imported by the main module	AffineNodeEdgeForm	
 -	imported by the main module	BlockedWitnessTransport	
